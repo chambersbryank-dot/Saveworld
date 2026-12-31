@@ -1,296 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Propulsión",
-   "q": "Empuje de un motor aerobio ≈",
-   "why": "Cambio de cantidad de movimiento por segundo.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "ṁv₀",
-    "ṁ(v_e − v₀)",
-    "ṁv_e²",
-    "ρV²"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsión",
-   "q": "El rendimiento propulsivo es máximo cuando v_e/v₀ es…",
-   "why": "η_p = 2/(1 + v_e/v₀).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "grande",
-    "cercano a 1",
-    "cero",
-    "negativo"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsión",
-   "q": "En un turbofán de alto índice de derivación, la mayor parte del aire…",
-   "why": "El flujo del ventilador.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "pasa por la cámara de combustión",
-    "rodea el núcleo",
-    "se almacena",
-    "se calienta a 2000 K"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsión",
-   "q": "El I_sp se mide en…",
-   "why": "Empuje por flujo de peso de propulsante.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "m/s",
-    "segundos",
-    "newtons",
-    "kg"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Los reactores empujan contra el aire que tienen detrás.",
-   "why": "Aceleran el aire a través del motor; la reacción a eso es el empuje.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Una salida más rápida siempre significa un motor mejor.",
-   "why": "Para la eficiencia, la velocidad de salida debe estar cerca de la velocidad de vuelo.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "El impulso específico es una velocidad.",
-   "why": "Se mide en segundos; I_sp × g₀ es una velocidad de salida efectiva.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Propulsión",
-   "q": "Un turbofán mueve 500 kg/s de aire de 250 m/s a 320 m/s. Halla el empuje y el rendimiento propulsivo. Da la respuesta en kN.",
-   "why": "F = 35 kN, η_p ≈ 0.88.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 35,
-   "tol": 0.5,
-   "unit": "kN"
-  },
-  {
-   "type": "num",
-   "topic": "Propulsión",
-   "q": "Un motor genera 100 kN quemando 2.5 kg/s de combustible. Halla su I_sp.",
-   "why": "≈ 4079 s. Los motores aerobios superan a los cohetes en esta medida porque no llevan su oxidante.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 4079,
-   "tol": 40,
-   "unit": "s"
-  },
-  {
-   "type": "num",
-   "topic": "Propulsión",
-   "q": "Halla el empuje para ṁ = 200 kg/s, v₀ = 200 m/s, v_e = 300 m/s. Da la respuesta en kN.",
-   "why": "20 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 20,
-   "tol": 0.3,
-   "unit": "kN"
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "1.0, pero el empuje es cero: rendimiento y empuje se compensan.",
-   "why": "Esto está escrito en la unidad. Halla η_p cuando v_e = v₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Mueven lentamente una gran masa de aire, lo que eleva el rendimiento propulsivo y reduce el consumo y el ruido.",
-   "why": "Esto está escrito en la unidad. ¿Por qué los aviones de pasajeros usan turbofanes de alto índice de derivación?",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "v_e = 600 m/s, η_p ≈ 0.59: mucho menos eficiente.",
-   "why": "Esto está escrito en la unidad. Un turborreactor genera los mismos 35 kN con 100 kg/s de aire a v₀ = 250 m/s. ¿Qué velocidad de salida necesita y cuánto vale η_p?",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Un mayor rendimiento propulsivo es un ahorro directo de combustible y de CO₂. Cada kilogramo de combustible de aviación quemado produce unos 3.16 kg de CO₂ (el carbono del combustible combinado con oxígeno del aire; ver la unidad 10), así que las mejoras de eficiencia se acumulan durante las décadas de servicio de un motor.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "El combustible de aviación sostenible, fabricado con residuos y biomasa, se mezcla para igualar las propiedades del combustible de aviación convencional y garantizar una operación segura. La NASA señala que el SAF no libera CO₂ nuevo al ambiente.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Todo motor genera empuje acelerando un flujo de masa: F = ṁ(v_e − v₀) para un motor aerobio (despreciando la masa de combustible y los términos de presión).",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Rendimiento propulsivo η_p = 2/(1 + v_e/v₀): mover mucho aire un poco es más eficiente que mover poco aire mucho. Por eso los turbofanes tienen ventiladores enormes.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Turborreactor: todo el aire pasa por el núcleo. Turbofán: la mayor parte del aire rodea el núcleo a través del ventilador. Turbohélice: una hélice movida por una turbina de gas.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "El impulso específico I_sp = F/(ṁ_fuel g₀) mide el empuje por flujo de peso de combustible, en segundos.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsión",
-   "q": "Esta unidad te pide: Usar la ecuación de empuje por cantidad de movimiento.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Empuje por cantidad de movimiento",
-   "b": "F = ṁ(v_e − v₀)."
-  },
-  {
-   "f": "Rendimiento propulsivo",
-   "b": "2/(1 + v_e/v₀)."
-  },
-  {
-   "f": "Turbofán",
-   "b": "Ventilador más núcleo; la mayor parte del aire lo rodea."
-  },
-  {
-   "f": "Índice de derivación",
-   "b": "Aire derivado ÷ aire del núcleo."
-  },
-  {
-   "f": "Impulso específico",
-   "b": "F/(ṁ g₀), en segundos."
-  },
-  {
-   "f": "TSFC",
-   "b": "Flujo de combustible por unidad de empuje."
-  },
-  {
-   "f": "Los reactores empujan contra el aire que tienen detrás.",
-   "b": "Aceleran el aire a través del motor; la reacción a eso es el empuje."
-  },
-  {
-   "f": "Una salida más rápida siempre significa un motor mejor.",
-   "b": "Para la eficiencia, la velocidad de salida debe estar cerca de la velocidad de vuelo."
-  },
-  {
-   "f": "El impulso específico es una velocidad.",
-   "b": "Se mide en segundos; I_sp × g₀ es una velocidad de salida efectiva."
-  },
-  {
-   "f": "Un turbofán mueve 500 kg/s de aire de 250 m/s a 320 m/s. Halla el empuje y el rendimiento propulsivo.",
-   "b": "F = 35 kN, η_p ≈ 0.88."
-  },
-  {
-   "f": "Un turborreactor genera los mismos 35 kN con 100 kg/s de aire a v₀ = 250 m/s. ¿Qué velocidad de salida necesita y cuánto vale η_p?",
-   "b": "v_e = 600 m/s, η_p ≈ 0.59: mucho menos eficiente."
-  },
-  {
-   "f": "Un motor genera 100 kN quemando 2.5 kg/s de combustible. Halla su I_sp.",
-   "b": "≈ 4079 s. Los motores aerobios superan a los cohetes en esta medida porque no llevan su oxidante."
-  },
-  {
-   "f": "Halla el empuje para ṁ = 200 kg/s, v₀ = 200 m/s, v_e = 300 m/s.",
-   "b": "20 kN."
-  },
-  {
-   "f": "Halla η_p cuando v_e = v₀.",
-   "b": "1.0, pero el empuje es cero: rendimiento y empuje se compensan."
-  },
-  {
-   "f": "¿Por qué los aviones de pasajeros usan turbofanes de alto índice de derivación?",
-   "b": "Mueven lentamente una gran masa de aire, lo que eleva el rendimiento propulsivo y reduce el consumo y el ruido."
-  },
-  {
-   "f": "Todo motor genera empuje acelerando un flujo de masa",
-   "b": "F = ṁ(v_e − v₀) para un motor aerobio (despreciando la masa de combustible y los términos de presión)."
-  },
-  {
-   "f": "Rendimiento propulsivo η_p = 2/(1 + v_e/v₀)",
-   "b": "mover mucho aire un poco es más eficiente que mover poco aire mucho. Por eso los turbofanes tienen ventiladores enormes."
-  },
-  {
-   "f": "Turborreactor",
-   "b": "todo el aire pasa por el núcleo. Turbofán: la mayor parte del aire rodea el núcleo a través del ventilador. Turbohélice: una hélice movida por una turbina de gas."
-  },
-  {
-   "f": "El impulso específico I_sp = F/(ṁ_fuel g₀) mide el empuje por flujo de peso de combustible, en segundos.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Un mayor rendimiento propulsivo es un ahorro directo de combustible y de CO₂. Cada kilogramo de combustible de aviación quemado produce unos ____kg de CO₂ (el carbono del combustible combinado con oxígeno del aire; ver la unidad 10), así que las mejoras de eficiencia se acumulan durante las décadas de servicio de un motor.",
-   "b": "Un mayor rendimiento propulsivo es un ahorro directo de combustible y de CO₂. Cada kilogramo de combustible de aviación quemado produce unos 3.16 kg de CO₂ (el carbono del combustible combinado con oxígeno del aire; ver la unidad 10), así que las mejoras de eficiencia se acumulan durante las décadas de servicio de un motor."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "Sin contar la masa de combustible ni los términos de presión, el empuje de un motor que toma aire es aproximadamente…",
+      "why": "Es la cantidad de movimiento que se añade al aire cada segundo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ṁ/v<sub>e</sub>",
+        "ṁ(v<sub>e</sub> − v₀)",
+        "½ρV²",
+        "mgh"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Rendimiento",
+      "q": "El rendimiento propulsivo es máximo cuando la velocidad de escape dividida entre la de vuelo es…",
+      "why": "η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "cercana a 1",
+        "cercana a 10",
+        "cercana a 0",
+        "lo más grande posible"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Motores",
+      "q": "En un turbofán de alto índice de derivación, la mayor parte del aire…",
+      "why": "Lo mueve el gran ventilador, y produce la mayor parte del empuje.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "se quema en el núcleo",
+        "fluye alrededor del núcleo",
+        "se guarda en depósitos",
+        "sale hacia adelante por la toma de aire"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Impulso específico",
+      "q": "El impulso específico se mide en…",
+      "why": "Es el empuje dividido entre el peso de propulsante o combustible usado cada segundo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "newtons",
+        "kilogramos",
+        "segundos",
+        "vatios"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "¿De dónde viene el empuje de un motor a reacción?",
+      "why": "El motor empuja el aire hacia atrás, así que el aire empuja el motor hacia adelante.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Su escape empuja contra el suelo",
+        "Su escape empuja contra el aire quieto de detrás",
+        "Hace el avión más ligero",
+        "Acelera el aire que pasa por él"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Rendimiento",
+      "q": "Dos motores dan el mismo empuje a la misma velocidad de vuelo. El que tiene el escape más rápido tiene…",
+      "why": "Deja más energía atrás, en su estela.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "el mayor rendimiento propulsivo",
+        "el mismo rendimiento propulsivo",
+        "ningún flujo de combustible",
+        "el menor rendimiento propulsivo"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Impulso específico",
+      "q": "¿Qué se obtiene al multiplicar el impulso específico por g₀?",
+      "why": "Por ejemplo, 300 s × 9.80665 m/s² = 2 942 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Un empuje en newtons",
+        "Una masa en kilogramos",
+        "Una velocidad de escape efectiva",
+        "Un tiempo en horas"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Rendimiento",
+      "q": "El escape de un motor sale exactamente a la velocidad de vuelo. Su empuje es…",
+      "why": "F = ṁ(v<sub>e</sub> − v₀) = 0. Un rendimiento propulsivo perfecto no daría empuje.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la máxima posible",
+        "cero",
+        "igual al peso del avión",
+        "la mitad del máximo"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Motores",
+      "q": "¿Por qué los aviones de línea usan turbofanes de alto índice de derivación?",
+      "why": "También son más silenciosos que los turborreactores.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Mueven mucho aire un poco más rápido, lo que ahorra combustible",
+        "Mueven muy poco aire mucho más rápido, lo que ahorra combustible",
+        "Funcionan sin ningún combustible",
+        "No necesitan piezas móviles"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Empuje",
+      "q": "Un turborreactor vuela a 250 m/s y mueve 100 kg/s de aire. ¿Qué velocidad de escape da 35 kN de empuje?",
+      "why": "35 000/100 = 350 m/s de velocidad añadida, y 250 + 350 = 600 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "350 m/s",
+        "600 m/s",
+        "285 m/s",
+        "3 500 m/s"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Rendimiento",
+      "q": "El escape de un motor sale a 600 m/s mientras el avión vuela a 250 m/s. ¿Cuál es su rendimiento propulsivo, 2/(1 + v<sub>e</sub>/v₀)?",
+      "why": "2/(1 + 600/250) = 2/3.4 = 0.59.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "0.42",
+        "0.83",
+        "2.4",
+        "0.59"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Motores",
+      "q": "Un turbohélice es…",
+      "why": "Su hélice mueve despacio una gran masa de aire, lo que conviene a velocidades menores.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "una turbina de gas que mueve una hélice",
+        "un cohete con un ventilador delante",
+        "un motor de pistones sin hélice",
+        "una batería que hace girar una rueda"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Motores",
+      "q": "En un turborreactor, el aire…",
+      "why": "Un turbofán añade una segunda corriente alrededor del núcleo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "pasa sobre todo alrededor del núcleo",
+        "nunca se mezcla con el combustible",
+        "pasa todo por el núcleo",
+        "se lleva a bordo en depósitos"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Motores",
+      "q": "Un turbofán tiene un índice de derivación de 9. Por cada 1 kg de aire que pasa por el núcleo…",
+      "why": "El índice de derivación es el aire derivado dividido entre el aire del núcleo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "se queman 9 kg de combustible",
+        "0.9 kg pasan alrededor",
+        "9 kg pasan alrededor",
+        "8 kg pasan alrededor"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Clima",
+      "q": "El combustible sostenible de aviación puede hacerse a partir de…",
+      "why": "Se mezcla para igualar las propiedades del combustible de aviación convencional.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "residuos y biomasa",
+        "agua de mar sola",
+        "uranio",
+        "nitrógeno del aire solo"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Clima",
+      "q": "Quemar 1 kg de combustible de aviación produce unos 3.16 kg de CO₂. Un motor mejor ahorra 2 kg de combustible. ¿Cuánto CO₂ se evita?",
+      "why": "2 × 3.16 = 6.32 kg.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Unos 2 kg",
+        "Unos 1.6 kg",
+        "Unos 0.63 kg",
+        "Unos 6.3 kg"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "num",
+      "topic": "Empuje",
+      "q": "Un turbofán acelera 500 kg/s de aire de 250 m/s a 320 m/s. Halla su empuje, sin contar la masa de combustible ni los términos de presión. Da tu respuesta en kN.",
+      "why": "500 × (320 − 250) = 35 000 N = 35 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 35,
+      "tol": 0.3,
+      "unit": "kN"
+    },
+    {
+      "type": "num",
+      "topic": "Rendimiento",
+      "q": "Un avión vuela a 250 m/s y su escape sale a 320 m/s. Halla su rendimiento propulsivo con η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀), como decimal.",
+      "why": "2/(1 + 320/250) = 0.88.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 0.88,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Impulso específico",
+      "q": "Un motor produce 100 kN de empuje quemando 2.5 kg/s de combustible. Halla su impulso específico. Usa g₀ = 9.80665 m/s² y da tu respuesta en s.",
+      "why": "100 000/(2.5 × 9.80665) = 4 079 s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 4079,
+      "tol": 25,
+      "unit": "s"
+    },
+    {
+      "type": "num",
+      "topic": "Empuje",
+      "q": "Un motor lleva 200 kg/s de aire de 200 m/s a 300 m/s. Halla su empuje, sin contar la masa de combustible ni los términos de presión. Da tu respuesta en kN.",
+      "why": "200 × (300 − 200) = 20 000 N = 20 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 20,
+      "tol": 0.2,
+      "unit": "kN"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Empuje de un motor que toma aire",
+      "b": "F = ṁ(v<sub>e</sub> − v₀), sin contar la masa de combustible ni los términos de presión."
+    },
+    {
+      "f": "Flujo másico ṁ",
+      "b": "La masa de aire que pasa cada segundo, en kg/s."
+    },
+    {
+      "f": "Rendimiento propulsivo",
+      "b": "η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀)."
+    },
+    {
+      "f": "Turborreactor",
+      "b": "Todo el aire pasa por el núcleo."
+    },
+    {
+      "f": "Turbofán",
+      "b": "Un ventilador envía la mayor parte del aire alrededor del núcleo."
+    },
+    {
+      "f": "Turbohélice",
+      "b": "Una turbina de gas que mueve una hélice."
+    },
+    {
+      "f": "Índice de derivación",
+      "b": "Aire alrededor del núcleo dividido entre el aire que pasa por él."
+    },
+    {
+      "f": "Impulso específico",
+      "b": "I<sub>sp</sub> = F/(ṁg₀), en segundos, donde ṁ es el flujo de combustible o propulsante."
+    },
+    {
+      "f": "I<sub>sp</sub> × g₀",
+      "b": "La velocidad de escape efectiva."
+    },
+    {
+      "f": "Velocidad de escape igual a la de vuelo",
+      "b": "El rendimiento propulsivo es 1, pero el empuje es cero."
+    },
+    {
+      "f": "Dos maneras de producir el mismo empuje",
+      "b": "Acelerar un poco mucho aire, o acelerar mucho poco aire. La primera ahorra combustible."
+    },
+    {
+      "f": "500 kg/s acelerados de 250 a 320 m/s",
+      "b": "El empuje es 35 kN."
+    },
+    {
+      "f": "Rendimiento propulsivo a 250 m/s con escape a 320 m/s",
+      "b": "2/(1 + 1.28) = 0.88."
+    },
+    {
+      "f": "Rendimiento propulsivo a 250 m/s con escape a 600 m/s",
+      "b": "2/(1 + 2.4) = 0.59."
+    },
+    {
+      "f": "Por qué los reactores superan a los cohetes en impulso específico",
+      "b": "Toman el oxígeno del aire y no lo llevan a bordo."
+    },
+    {
+      "f": "La tercera ley de Newton en un motor",
+      "b": "El motor empuja el aire hacia atrás, y el aire empuja el motor hacia adelante."
+    },
+    {
+      "f": "Compresor",
+      "b": "La parte de una turbina de gas que comprime el aire que entra."
+    },
+    {
+      "f": "Turbina",
+      "b": "La parte que toma energía del gas caliente para mover el compresor y el ventilador."
+    },
+    {
+      "f": "Cámara de combustión",
+      "b": "Donde el combustible se quema y calienta el aire comprimido."
+    },
+    {
+      "f": "SAF",
+      "b": "Combustible sostenible de aviación, hecho por ejemplo a partir de residuos y biomasa."
+    }
+  ]
 }

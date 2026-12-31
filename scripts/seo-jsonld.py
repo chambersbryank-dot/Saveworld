@@ -253,7 +253,7 @@ def run(langs):
     for l in langs:
         d = '.' if l == 'en' else l
         for f in sorted(os.listdir(d)):
-            if f.endswith('.html') and not re.match(r'google[0-9a-f]+\.html$', f):
+            if f.endswith('.html') and not re.match(r'(?:google|yandex_)[0-9a-f]+\.html$', f):
                 n += enrich(f if l == 'en' else f'{l}/{f}')
     return n
 

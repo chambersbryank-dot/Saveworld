@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "What must exist for heat to flow between two places?",
+      "opts": [
+        "A fan",
+        "A metal path",
+        "A temperature difference",
+        "A fluid"
+      ],
+      "ok": 2,
+      "why": "Heat flows from hot to cold, by whatever mode is available.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A wall has k = 0.5 W/(m·K), is 0.25 m thick and has a 10 K difference across it. Its heat flux is…",
+      "opts": [
+        "20 W/m²",
+        "200 W/m²",
+        "50 W/m²",
+        "1.25 W/m²"
+      ],
+      "ok": 0,
+      "why": "0.5 × 10/0.25 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A surface at 60 °C loses heat to 20 °C air with h = 10 W/(m²·K). The heat flux is…",
+      "opts": [
+        "4 W/m²",
+        "40 W/m²",
+        "400 W/m²",
+        "600 W/m²"
+      ],
+      "ok": 2,
+      "why": "10 × (60 − 20) = 400.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Which mode of heat transfer works through empty space?",
+      "opts": [
+        "Natural convection",
+        "Radiation",
+        "Conduction",
+        "Forced convection"
+      ],
+      "ok": 1,
+      "why": "Electromagnetic waves need no material to carry them.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "The law q = kA ΔT/L is named after…",
+      "opts": [
+        "Stefan",
+        "Fourier",
+        "Newton",
+        "Nusselt"
+      ],
+      "ok": 1,
+      "why": "Newton’s name goes with convection, and Stefan’s with radiation.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A blackbody’s absolute temperature rises from 300 K to 600 K. Its emission grows by a factor of…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "2⁴ = 16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Which material has the highest thermal conductivity?",
+      "opts": [
+        "Still air",
+        "Copper",
+        "Wood",
+        "Glass"
+      ],
+      "ok": 1,
+      "why": "Free electrons carry heat well in metals.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "The unit of a convection coefficient h is…",
+      "opts": [
+        "W/(m²·K)",
+        "J/(kg·K)",
+        "W/m²",
+        "W/(m·K)"
+      ],
+      "ok": 0,
+      "why": "Multiplying h by an area and a temperature difference must give watts.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Double the thickness of a plane wall and keep everything else the same. The heat flow…",
+      "opts": [
+        "halves",
+        "drops to a quarter",
+        "doubles",
+        "stays the same"
+      ],
+      "ok": 0,
+      "why": "q is proportional to 1/L.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A plate receives 500 W/m² and is at steady state. How much must leave it per m²?",
+      "opts": [
+        "0 W/m²",
+        "250 W/m²",
+        "500 W/m²",
+        "1000 W/m²"
+      ],
+      "ok": 2,
+      "why": "A steady surface stores nothing, so out equals in.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "How is heat different from temperature?",
+      "opts": [
+        "Temperature is measured in joules",
+        "They are two words for the same thing",
+        "Heat is measured in kelvin",
+        "Heat is energy moving; temperature is a state"
+      ],
+      "ok": 3,
+      "why": "A spark is very hot but carries little energy.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Water flows at 0.20 kg/s and warms by 10 K. With c = 4180 J/(kg·K), the heating power is…",
+      "opts": [
+        "83.6 kW",
+        "20.9 kW",
+        "4.18 kW",
+        "8.36 kW"
+      ],
+      "ok": 3,
+      "why": "0.20 × 4180 × 10 = 8360 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "NASA says the Sun sends Earth a global average of about…",
+      "opts": [
+        "340 W/m²",
+        "1360 W/m²",
+        "34 W/m²",
+        "29 W/m²"
+      ],
+      "ok": 0,
+      "why": "That is 1360 W/m² spread over a whole turning sphere.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "According to NASA, about what share of incoming sunlight does Earth reflect?",
+      "opts": [
+        "5%",
+        "71%",
+        "48%",
+        "29%"
+      ],
+      "ok": 3,
+      "why": "Clouds do most of the reflecting.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Why does a metal spoon feel colder than a wooden one at the same room temperature?",
+      "opts": [
+        "Metal is really colder",
+        "Metal conducts heat away from your hand faster",
+        "Wood makes its own heat",
+        "Metal reflects cold"
+      ],
+      "ok": 1,
+      "why": "Your skin senses how fast heat leaves.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A heater puts 1000 W into a tank and 300 W leaks out. Energy builds up in the tank at…",
+      "opts": [
+        "1300 W",
+        "1000 W",
+        "700 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "1000 − 300 = 700.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "Blowing on hot soup cools it faster mainly because it…",
+      "opts": [
+        "removes gravity",
+        "lowers k of the soup",
+        "raises h",
+        "raises the soup’s emissivity"
+      ],
+      "ok": 2,
+      "why": "Moving air thins the warm layer above the soup and carries vapor away.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "In q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), the temperatures must be in…",
+      "opts": [
+        "degrees Celsius",
+        "degrees Fahrenheit",
+        "any unit",
+        "kelvin"
+      ],
+      "ok": 3,
+      "why": "The fourth power depends on absolute temperature.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "A 2 m² panel has a heat flux of 150 W/m². The total heat flow is…",
+      "opts": [
+        "300 W",
+        "75 W",
+        "152 W",
+        "150 W"
+      ],
+      "ok": 0,
+      "why": "2 × 150 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modes of Heat Transfer and Energy Balances",
+      "q": "For a stable climate, the energy that Earth radiates to space must match the energy it…",
+      "opts": [
+        "reflects",
+        "stores in the ocean",
+        "gets from volcanoes",
+        "absorbs from the Sun"
+      ],
+      "ok": 3,
+      "why": "That is a heat balance for a whole planet.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fourier’s law, plane wall",
+      "b": "q = kA ΔT/L."
+    },
+    {
+      "f": "Newton’s law of cooling",
+      "b": "q = hA(T<sub>s</sub> − T<sub>∞</sub>)."
+    },
+    {
+      "f": "Net radiation to large surroundings",
+      "b": "q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), in kelvin."
+    },
+    {
+      "f": "Energy balance in words",
+      "b": "In − out + generated = stored."
+    },
+    {
+      "f": "Heat flux",
+      "b": "Heat flow per unit area, W/m²."
+    },
+    {
+      "f": "Conduction in one line",
+      "b": "Energy passed along by neighboring particles."
+    },
+    {
+      "f": "Convection in one line",
+      "b": "A surface trades heat with a moving fluid."
+    },
+    {
+      "f": "Radiation in one line",
+      "b": "Electromagnetic waves carry energy, even through vacuum."
+    },
+    {
+      "f": "Units of k",
+      "b": "W/(m·K)."
+    },
+    {
+      "f": "Units of h",
+      "b": "W/(m²·K)."
+    },
+    {
+      "f": "Is h a property of the fluid?",
+      "b": "No. It also depends on speed, shape and size."
+    },
+    {
+      "f": "Good conductors",
+      "b": "Metals such as copper and aluminum."
+    },
+    {
+      "f": "Poor conductors",
+      "b": "Still air, foam and wool."
+    },
+    {
+      "f": "Steady state",
+      "b": "Temperatures do not change with time."
+    },
+    {
+      "f": "Surface energy balance",
+      "b": "A surface has no mass, so in equals out."
+    },
+    {
+      "f": "Heating a flowing fluid",
+      "b": "q = ṁcΔT."
+    },
+    {
+      "f": "Average sunlight on Earth",
+      "b": "About 340 W/m², one quarter of 1360."
+    },
+    {
+      "f": "Sunlight Earth absorbs",
+      "b": "About 240 W/m²."
+    },
+    {
+      "f": "Kelvin or Celsius?",
+      "b": "Differences: either. Radiation: kelvin only."
+    },
+    {
+      "f": "0.2 m concrete wall, 10 m², 15 K",
+      "b": "1050 W, with k = 1.4 W/(m·K)."
+    }
+  ]
+}

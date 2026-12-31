@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "מים זורמים ב־⁦2.0 m/s⁩ בצינור של ⁦100 mm⁩ המצטמצם ל־⁦50 mm⁩. המהירות בחלק הצר היא…",
+      "opts": [
+        "⁦8.0 m/s⁩",
+        "⁦0.50 m/s⁩",
+        "⁦1.0 m/s⁩",
+        "⁦4.0 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "השטח קטן פי 4, ולכן לפי הרציפות המהירות גדולה פי 4.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "אילו תנאים דרושים למשוואת ברנולי הבסיסית?",
+      "opts": [
+        "כל זרימה עם משאבה בין שתי הנקודות",
+        "זרימה טורבולנטית עם מעבר חום",
+        "זרימה יציבה, חסרת צמיגות ובלתי דחיסה לאורך קו זרם",
+        "זרימה לא יציבה וצמיגה לרוחב קווי זרם"
+      ],
+      "ok": 2,
+      "why": "כשיש חיכוך, משאבות או טורבינות צריך את משוואת האנרגיה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "כל איבר ב־⁦p/(ρg) + V²/(2g) + z⁩ נמדד ביחידות של…",
+      "opts": [
+        "מטרים",
+        "פסקל",
+        "ג׳אול",
+        "ואט"
+      ],
+      "ok": 0,
+      "why": "כל איבר הוא גובה (עומד), כלומר אנרגיה ליחידת משקל של זורם.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "בצינור אופקי הזרימה מואצת דרך היצרות. בזרימה אידאלית הלחץ הסטטי שלה…",
+      "opts": [
+        "נשאר ללא שינוי",
+        "יורד",
+        "עולה",
+        "מתאפס"
+      ],
+      "ok": 1,
+      "why": "בגובה קבוע, עלייה בגובה המהירות חייבת לבוא על חשבון גובה הלחץ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "סילון יוצא מחור הנמצא ⁦3.2 m⁩ מתחת לפני הנוזל במכל פתוח. מהי מהירות הסילון האידאלית?",
+      "opts": [
+        "⁦7.9 m/s⁩",
+        "⁦31 m/s⁩",
+        "⁦63 m/s⁩",
+        "⁦5.6 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "מים יוצאים ממכל דרך חור קטן. מגדילים פי ארבעה את עומק החור מתחת לפני הנוזל. מהירות הסילון האידאלית נעשית…",
+      "opts": [
+        "גדולה פי 2",
+        "גדולה פי 4",
+        "גדולה פי 16",
+        "זהה לקודם"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2gh)⁩, ולכן V פרופורציונית לשורש הריבועי של h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "הלחץ בנקודת סטגנציה גבוה מהלחץ הסטטי ב…",
+      "opts": [
+        "⁦2ρV²⁩",
+        "⁦½ρV²⁩",
+        "⁦ρV⁩",
+        "⁦ρgz⁩"
+      ],
+      "ok": 1,
+      "why": "הבאת הזרימה למנוחה הופכת ללחץ את כל האנרגיה הקינטית שלה ליחידת נפח.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "בזרימה יציבה יש משאבה בין נקודות 1 ו־2. במשוואת האנרגיה, עומד המשאבה…",
+      "opts": [
+        "אינו מופיע במשוואה",
+        "מתווסף לאנרגיה בנקודה 1",
+        "מוחסר מהאנרגיה בנקודה 1",
+        "מתווסף להפסד העומד"
+      ],
+      "ok": 1,
+      "why": "המשאבה נותנת אנרגיה לזורם לפני שהוא מגיע לנקודה 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "קו האנרגיה של זרימה אמיתית בצינור ללא משאבה…",
+      "opts": [
+        "עוקב אחרי גובה הצינור",
+        "תמיד עולה בכיוון הזרימה",
+        "תמיד אופקי",
+        "תמיד יורד בכיוון הזרימה"
+      ],
+      "ok": 3,
+      "why": "החיכוך מקטין בהתמדה את העומד הכולל. רק משאבה יכולה להעלות את הקו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "הקו ההידראולי נמצא מתחת לקו האנרגיה בהפרש של…",
+      "opts": [
+        "גובה המיקום",
+        "הפסד העומד",
+        "גובה הלחץ",
+        "גובה המהירות"
+      ],
+      "ok": 3,
+      "why": "הקו ההידראולי הוא ⁦p/(ρg) + z⁩, ולכן מה שחסר הוא ⁦V²/(2g)⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "לתחנה ⁦Q = 10 m³/s⁩, ‏⁦H = 20 m⁩ ו־⁦η = 0.90 (ρ = 1000 kg/m³)⁩. ההספק שלה הוא בערך…",
+      "opts": [
+        "⁦177 kW⁩",
+        "⁦2.18 MW⁩",
+        "⁦1.77 MW⁩",
+        "⁦17.7 MW⁩"
+      ],
+      "ok": 2,
+      "why": "⁦P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "הנצילות של משאבה יורדת בעוד Q והעומד נשארים ללא שינוי. הספק הכניסה…",
+      "opts": [
+        "נשאר ללא שינוי",
+        "יורד",
+        "יורד לאפס",
+        "עולה"
+      ],
+      "ok": 3,
+      "why": "⁦P = ρgQh/η⁩, ולכן η קטן יותר דורש הספק כניסה גדול יותר.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "למים ב־⁦4.0 m/s⁩ יש גובה מהירות של בערך…",
+      "opts": [
+        "⁦0.41 m⁩",
+        "⁦8.0 m⁩",
+        "⁦1.63 m⁩",
+        "⁦0.82 m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦V²/(2g) = 16/19.62 = 0.82 m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "בזרימה יציבה בלתי דחיסה בצינור, הספיקה הנפחית Q…",
+      "opts": [
+        "מרבית במקום שבו הצינור הצר ביותר",
+        "יורדת בהשפעת החיכוך",
+        "זהה בכל חתך",
+        "מרבית במקום שבו הצינור הרחב ביותר"
+      ],
+      "ok": 2,
+      "why": "המסה נשמרת והצפיפות קבועה, ולכן AV קבוע.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "קו זרם הוא קו שבכל מקום הוא…",
+      "opts": [
+        "במהירות קבועה",
+        "משיק למהירות",
+        "בלחץ קבוע",
+        "מאונך למהירות"
+      ],
+      "ok": 1,
+      "why": "לפי ההגדרה, שום זורם אינו חוצה קו זרם.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "באיזו זרימה מתלכדים קווי זרם, קווי מסלול וקווי עקבה?",
+      "opts": [
+        "זרימה טורבולנטית בלבד",
+        "זרימה יציבה",
+        "זרימה לא יציבה",
+        "זרימה דחיסה בלבד"
+      ],
+      "ok": 1,
+      "why": "כששום דבר אינו משתנה בזמן, כל חלקיק העובר בנקודה מסוימת הולך באותו מסלול.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "לחץ של ⁦150 kPa⁩ במים ⁦(ρ = 1000 kg/m³)⁩ הוא גובה לחץ של בערך…",
+      "opts": [
+        "⁦1.53 m⁩",
+        "⁦153 m⁩",
+        "⁦15.3 m⁩",
+        "⁦150 m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦150,000/(1000 × 9.81) = 15.3 m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "הפעלת ברנולי ישירות על פני טורבינה נותנת תשובה שגויה, כי…",
+      "opts": [
+        "ספיקת המסה משתנה על פניה",
+        "כוח הכובד אינו פועל בתוכה",
+        "מים נעשים דחיסים בטורבינה",
+        "הטורבינה מוציאה אנרגיה מהזרימה"
+      ],
+      "ok": 3,
+      "why": "משוואת האנרגיה מוסיפה את עומד הטורבינה כדי להביא בחשבון את האנרגיה שהוצאה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "הספיקה האמיתית במד ונטורי קטנה מעט ממה שנותנת הנוסחה האידאלית. לתיקון קוראים…",
+      "opts": [
+        "מקדם הספיקה",
+        "גבול בץ",
+        "מקדם הגרר",
+        "מהירות החיכוך"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> הוא הספיקה בפועל חלקי הספיקה האידאלית, והוא מעט מתחת ל־1 בוונטורי טוב.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "ברנולי, גבהים ומשוואת האנרגיה",
+      "q": "העומד הזמין באתר הידרואלקטרי מוכפל באותה ספיקה ובאותה נצילות. ההספק…",
+      "opts": [
+        "נשאר ללא שינוי",
+        "גדל פי 8",
+        "מוכפל",
+        "גדל פי 4"
+      ],
+      "ok": 2,
+      "why": "⁦P = ηρgQH⁩ פרופורציוני ישירות ל־H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "רציפות בזרימה בלתי דחיסה בצינור",
+      "b": "⁦Q = A₁V₁ = A₂V₂⁩"
+    },
+    {
+      "f": "משוואת ברנולי בגבהים",
+      "b": "⁦p/(ρg) + V²/(2g) + z =⁩ קבוע לאורך קו זרם."
+    },
+    {
+      "f": "ארבעה תנאים לברנולי",
+      "b": "יציב, חסר צמיגות, בלתי דחיס ולאורך קו זרם."
+    },
+    {
+      "f": "גובה המהירות",
+      "b": "⁦V²/(2g)⁩, במטרים."
+    },
+    {
+      "f": "גובה הלחץ",
+      "b": "⁦p/(ρg)⁩, במטרים."
+    },
+    {
+      "f": "חוק טוריצ׳לי",
+      "b": "⁦V = √(2gh)⁩ עבור סילון בעומק h מתחת למשטח פתוח."
+    },
+    {
+      "f": "לחץ סטגנציה",
+      "b": "⁦p + ½ρV²⁩: הלחץ במקום שבו הזרימה מובאת למנוחה."
+    },
+    {
+      "f": "מהירות מצינור פיטו־סטטי",
+      "b": "⁦V = √(2Δp/ρ)⁩"
+    },
+    {
+      "f": "משוואת האנרגיה עם מכונות והפסדים",
+      "b": "⁦p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>⁩"
+    },
+    {
+      "f": "קו האנרגיה",
+      "b": "גרף של העומד הכולל: גובה הלחץ, גובה המהירות וגובה המיקום יחד."
+    },
+    {
+      "f": "הקו ההידראולי",
+      "b": "גרף של ⁦p/(ρg) + z⁩. הוא נמצא מתחת לקו האנרגיה במרחק של גובה מהירות אחד."
+    },
+    {
+      "f": "ההספק ההידרואלקטרי המופק",
+      "b": "⁦P = ηρgQH⁩"
+    },
+    {
+      "f": "הספק הכניסה של משאבה לפי ספיקה ועומד",
+      "b": "⁦P = ρgQh/η⁩"
+    },
+    {
+      "f": "מה מודד מד ונטורי",
+      "b": "ספיקה, מתוך מפל הלחץ בין חתך רחב לצוואר צר."
+    },
+    {
+      "f": "מקדם הספיקה",
+      "b": "הספיקה בפועל חלקי הספיקה האידאלית."
+    },
+    {
+      "f": "קו זרם",
+      "b": "קו המשיק למהירות בכל מקום ברגע נתון."
+    },
+    {
+      "f": "קו מסלול",
+      "b": "המסלול שחלקיק זורם אחד עובר לאורך זמן."
+    },
+    {
+      "f": "קו עקבה",
+      "b": "הקו של כל החלקיקים שעברו בנקודה אחת, כמו צבע היוצא ממחט."
+    },
+    {
+      "f": "עומד נטו בטורבינה",
+      "b": "הפרש הגובה ברוטו פחות הפסדי העומד במוביל המים."
+    },
+    {
+      "f": "מדוע להשתמש במשוואת האנרגיה במקום בברנולי?",
+      "b": "כי היא מביאה בחשבון משאבות, טורבינות וחיכוך."
+    }
+  ]
+}

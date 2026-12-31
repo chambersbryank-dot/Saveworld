@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Il flusso di taglio q in una parete sottile è…",
+      "opts": [
+        "la tensione tangenziale per lo spessore della parete",
+        "la tensione normale per l’area",
+        "il momento torcente diviso per la lunghezza",
+        "la tensione tangenziale divisa per lo spessore"
+      ],
+      "ok": 0,
+      "why": "q = τt, in newton al metro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Una parete spessa 2 mm porta una tensione tangenziale di 40 MPa. Il suo flusso di taglio è…",
+      "opts": [
+        "8 kN/m",
+        "80 kN/m",
+        "20 kN/m",
+        "80 N/m"
+      ],
+      "ok": 1,
+      "why": "40 × 10⁶ × 0.002 = 80 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "In torsione pura di una sola cella chiusa, il flusso di taglio lungo la parete è…",
+      "opts": [
+        "nullo negli angoli",
+        "massimo dove la parete è spessa",
+        "costante",
+        "massimo in alto"
+      ],
+      "ok": 2,
+      "why": "Lo richiede l’equilibrio di qualsiasi tratto della parete.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "In torsione pura di una sola cella chiusa, la tensione tangenziale è massima dove la parete è…",
+      "opts": [
+        "più sottile",
+        "più lunga",
+        "più spessa",
+        "curva"
+      ],
+      "ok": 0,
+      "why": "τ = q/t, con lo stesso q ovunque.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Una sezione chiusa racchiude 0.10 m² e porta 30 kN·m. Il suo flusso di taglio è…",
+      "opts": [
+        "150 kN/m",
+        "600 kN/m",
+        "300 kN/m",
+        "3 kN/m"
+      ],
+      "ok": 0,
+      "why": "30 000/(2 × 0.10) = 150 000 N/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Nella formula di Bredt–Batho, A<sub>e</sub> è…",
+      "opts": [
+        "l’area di un solo rivestimento",
+        "l’area della sezione della parete stessa",
+        "l’area della superficie esterna",
+        "l’area racchiusa dalla linea media della parete"
+      ],
+      "ok": 3,
+      "why": "È l’area dentro l’anello chiuso, non l’area di metallo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "A parità di momento torcente e spessore, raddoppiare l’area racchiusa moltiplica la tensione tangenziale del rivestimento per…",
+      "opts": [
+        "2",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "ok": 1,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Se si taglia una fessura lungo un tubo sottile chiuso, la sua rigidezza torsionale finisce per…",
+      "opts": [
+        "aumentare leggermente",
+        "restare la stessa",
+        "calare di un fattore molto grande",
+        "calare esattamente della metà"
+      ],
+      "ok": 2,
+      "why": "Diventa una sezione aperta, senza flusso di taglio lungo un anello.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Perché le ali si costruiscono attorno a un cassone chiuso?",
+      "opts": [
+        "Non può instabilizzarsi",
+        "Non ha tensione tangenziale",
+        "Genera la massima portanza",
+        "Resiste alla torsione molto meglio di una sezione aperta"
+      ],
+      "ok": 3,
+      "why": "L’area racchiusa dà rigidezza torsionale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Un angolo di torsione unitario di 0.01 rad/m, costante su un tratto d’ala di 6 m, dà una torsione totale di…",
+      "opts": [
+        "0.6°",
+        "3.4°",
+        "6.0°",
+        "34°"
+      ],
+      "ok": 1,
+      "why": "0.06 rad = 3.44°.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "In un cassone a più celle, tutte le celle devono avere lo stesso…",
+      "opts": [
+        "flusso di taglio",
+        "spessore di parete",
+        "valore di area racchiusa",
+        "angolo di torsione unitario"
+      ],
+      "ok": 3,
+      "why": "La sezione ruota come un pezzo unico.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "In un’anima comune a due celle, il flusso di taglio è…",
+      "opts": [
+        "il doppio del flusso maggiore",
+        "la differenza tra i flussi delle due celle",
+        "sempre zero",
+        "la somma dei flussi delle due celle"
+      ],
+      "ok": 1,
+      "why": "Lì i flussi delle due celle hanno versi opposti.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Aumentare G a geometria invariata rende l’angolo di torsione unitario…",
+      "opts": [
+        "negativo",
+        "invariato",
+        "minore",
+        "maggiore"
+      ],
+      "ok": 2,
+      "why": "dθ/dz va come 1/G.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Un tubo sottile ha r = 50 mm, t = 2 mm e T = 1 kN·m. La sua tensione tangenziale è circa…",
+      "opts": [
+        "63.7 MPa",
+        "15.9 MPa",
+        "31.8 MPa",
+        "3.2 MPa"
+      ],
+      "ok": 2,
+      "why": "1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "La torsione dell’ala nasce quando la portanza agisce…",
+      "opts": [
+        "lontano dal centro di taglio",
+        "esattamente nel centro di taglio",
+        "solo all’estremità dell’ala",
+        "solo a fattore di carico zero"
+      ],
+      "ok": 0,
+      "why": "Forza per distanza dall’asse è un momento torcente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Il flutter è…",
+      "opts": [
+        "una vibrazione crescente alimentata dal flusso d’aria",
+        "la crescita lenta di una cricca di fatica",
+        "un’instabilità del carrello",
+        "un tipo di usura della vernice"
+      ],
+      "ok": 0,
+      "why": "Una rigidezza torsionale sufficiente aiuta a tenerlo fuori dall’inviluppo di volo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "L’inversione degli alettoni può avvenire quando…",
+      "opts": [
+        "l’ala ha troppe centine",
+        "il flusso di taglio è costante",
+        "l’ala si torce tanto che l’alettone perde il suo effetto",
+        "l’alettone è troppo rigido per muoversi"
+      ],
+      "ok": 2,
+      "why": "La torsione annulla la variazione di portanza dell’alettone.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "L’integrale ∮ds/t per un cassone quadrato di lato 0.5 m e parete 5 mm è…",
+      "opts": [
+        "4",
+        "400",
+        "200",
+        "100"
+      ],
+      "ok": 1,
+      "why": "4 × 0.5/0.005 = 400.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Il J di un tubo tondo sottile chiuso cresce con il raggio medio come…",
+      "opts": [
+        "r²",
+        "1/r",
+        "r",
+        "r³"
+      ],
+      "ok": 3,
+      "why": "J = 2πr³t.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Torsione e flusso di taglio nelle sezioni chiuse",
+      "q": "Due cassoni hanno stesso perimetro, stessa parete e stesso momento torcente. Quello con la tensione tangenziale minore è quello con…",
+      "opts": [
+        "l’anima più lunga",
+        "l’area racchiusa minore",
+        "gli angoli più vivi",
+        "l’area racchiusa maggiore"
+      ],
+      "ok": 3,
+      "why": "τ = T/(2A<sub>e</sub> t).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flusso di taglio",
+      "b": "q = τt, in N/m."
+    },
+    {
+      "f": "Formula di Bredt–Batho",
+      "b": "T = 2A<sub>e</sub> q per una cella chiusa."
+    },
+    {
+      "f": "Angolo di torsione unitario, una cella",
+      "b": "dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G)."
+    },
+    {
+      "f": "Tensione tangenziale in una parete chiusa",
+      "b": "τ = T/(2A<sub>e</sub> t)."
+    },
+    {
+      "f": "Significato di A<sub>e</sub>",
+      "b": "L’area racchiusa dalla linea media della parete."
+    },
+    {
+      "f": "Flusso di taglio in torsione pura, una cella",
+      "b": "Costante lungo tutta la parete."
+    },
+    {
+      "f": "Massima tensione tangenziale in una cella chiusa",
+      "b": "Dove la parete è più sottile."
+    },
+    {
+      "f": "J di un tubo tondo sottile",
+      "b": "2πr³t."
+    },
+    {
+      "f": "J di un tubo tondo tagliato",
+      "b": "2πrt³/3."
+    },
+    {
+      "f": "Rapporto delle rigidezze, chiuso su tagliato",
+      "b": "3(r/t)²."
+    },
+    {
+      "f": "Momento torcente di più celle",
+      "b": "T = 2 Σ A<sub>i</sub> q<sub>i</sub>."
+    },
+    {
+      "f": "Condizione per più celle",
+      "b": "Tutte le celle hanno lo stesso angolo di torsione unitario."
+    },
+    {
+      "f": "Anima comune a due celle",
+      "b": "Porta la differenza dei due flussi di taglio."
+    },
+    {
+      "f": "Cassone di torsione",
+      "b": "Longheroni e rivestimenti uniti in una sezione chiusa."
+    },
+    {
+      "f": "Origine della torsione dell’ala",
+      "b": "La portanza che agisce lontano dal centro di taglio."
+    },
+    {
+      "f": "Flutter",
+      "b": "Una vibrazione crescente alimentata dal flusso d’aria."
+    },
+    {
+      "f": "Inversione degli alettoni",
+      "b": "La torsione dell’ala annulla l’effetto dell’alettone."
+    },
+    {
+      "f": "Flusso di taglio del cassone alare di esempio",
+      "b": "208.3 kN/m a 500 kN·m."
+    },
+    {
+      "f": "Modulo di taglio dell’alluminio 7075",
+      "b": "27 GPa (valore da manuale)."
+    },
+    {
+      "f": "Unità di dθ/dz",
+      "b": "rad/m."
+    }
+  ]
+}

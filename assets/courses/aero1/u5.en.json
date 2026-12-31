@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "For a wing, the lift coefficient is defined as…",
+      "opts": [
+        "L/S",
+        "L/q",
+        "L/(qS)",
+        "qS/L"
+      ],
+      "ok": 2,
+      "why": "Lift is divided by dynamic pressure times reference area.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "A NACA 2412 section has a maximum camber of…",
+      "opts": [
+        "24% of chord",
+        "4% of chord",
+        "12% of chord",
+        "2% of chord"
+      ],
+      "ok": 3,
+      "why": "The first digit is the maximum camber in percent of chord.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "At low speed, a wing stalls because…",
+      "opts": [
+        "the flow separates from the upper surface",
+        "the engine stops",
+        "the air becomes too thin",
+        "a shock wave forms on it"
+      ],
+      "ok": 0,
+      "why": "Past the stall angle the boundary layer cannot stay attached.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "The Kutta condition sets…",
+      "opts": [
+        "the thickness of the airfoil",
+        "the speed of sound",
+        "the drag of the airfoil",
+        "the circulation around the airfoil"
+      ],
+      "ok": 3,
+      "why": "Smooth flow off the sharp trailing edge fixes one value of Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "The last two digits of NACA 0012 give…",
+      "opts": [
+        "a chord of 12 m",
+        "a lift slope of 12",
+        "a thickness of 12% of chord",
+        "a camber of 12% of chord"
+      ],
+      "ok": 2,
+      "why": "The two zeros mean that it has no camber.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "A section lift coefficient c<sub>l</sub> is based on lift per unit span and…",
+      "opts": [
+        "the wing area",
+        "the thickness",
+        "the chord",
+        "the span"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = L′/(qc).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "An airfoil with ordinary positive camber has a zero-lift angle that is…",
+      "opts": [
+        "positive",
+        "negative",
+        "90°",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "It already makes lift at α = 0, so α must drop below zero to remove it.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "At low speed, the aerodynamic center of an airfoil is near…",
+      "opts": [
+        "half chord",
+        "the trailing edge",
+        "quarter chord",
+        "the leading edge"
+      ],
+      "ok": 2,
+      "why": "About this point the moment does not change with α.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "q = 1000 Pa, S = 20 m² and C<sub>L</sub> = 0.4. The lift is…",
+      "opts": [
+        "8000 N",
+        "50,000 N",
+        "800 N",
+        "20,000 N"
+      ],
+      "ok": 0,
+      "why": "L = qSC<sub>L</sub> = 1000 × 20 × 0.4 = 8000 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "If weight grows by 21%, the stall speed grows by…",
+      "opts": [
+        "42%",
+        "21%",
+        "4.6%",
+        "10%"
+      ],
+      "ok": 3,
+      "why": "V<sub>stall</sub> goes as √W, and √1.21 = 1.10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "Raising C<sub>L,max</sub> with flaps makes the stall speed…",
+      "opts": [
+        "unchanged",
+        "lower",
+        "zero",
+        "higher"
+      ],
+      "ok": 1,
+      "why": "V<sub>stall</sub> goes as 1/√C<sub>L,max</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "For a wing, the length used in the moment coefficient is usually…",
+      "opts": [
+        "the fuselage length",
+        "the span",
+        "the mean aerodynamic chord",
+        "the thickness"
+      ],
+      "ok": 2,
+      "why": "C<sub>M</sub> = M/(qSc), with c the reference chord.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "At zero lift, the center of pressure of a cambered airfoil is…",
+      "opts": [
+        "undefined",
+        "at the leading edge",
+        "at quarter chord",
+        "at half chord"
+      ],
+      "ok": 0,
+      "why": "There is still a moment but no lift force, so no point on the chord works.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "In a steady 60° banked level turn the load factor is 2. Compared with 1 g flight, the stall speed is higher by a factor of…",
+      "opts": [
+        "2.00",
+        "1.10",
+        "4.00",
+        "1.41"
+      ],
+      "ok": 3,
+      "why": "Lift must be 2W, so V grows by √2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "Just past the stall angle, a wing usually has…",
+      "opts": [
+        "no drag at all",
+        "less lift and more drag",
+        "more lift and less drag",
+        "the same lift and drag"
+      ],
+      "ok": 1,
+      "why": "Separation cuts lift and leaves a wide wake.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "In a NACA 4-digit name, the second digit gives…",
+      "opts": [
+        "the zero-lift angle",
+        "the thickness in percent",
+        "the design speed",
+        "where the maximum camber is, in tenths of chord"
+      ],
+      "ok": 3,
+      "why": "In 2412, the 4 means 40% of chord.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "In this course, a positive pitching moment turns the nose…",
+      "opts": [
+        "down",
+        "up",
+        "right",
+        "left"
+      ],
+      "ok": 1,
+      "why": "Positive camber usually gives a negative, nose-down moment about quarter chord.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "The chord line runs from…",
+      "opts": [
+        "leading edge to trailing edge",
+        "wing tip to wing tip",
+        "nose to tail of the airplane",
+        "top surface to bottom surface"
+      ],
+      "ok": 0,
+      "why": "Angle of attack is measured from it.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "At the same C<sub>L</sub>, area and density, flying 10% faster gives…",
+      "opts": [
+        "10% more lift",
+        "21% more lift",
+        "5% more lift",
+        "100% more lift"
+      ],
+      "ok": 1,
+      "why": "1.1² = 1.21.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Airfoils, Lift, Drag and Moment Coefficients",
+      "q": "A symmetric airfoil at a small positive angle of attack makes…",
+      "opts": [
+        "positive lift",
+        "negative lift",
+        "lift only above M = 1",
+        "no lift"
+      ],
+      "ok": 0,
+      "why": "It makes no lift only at α = 0.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Wing lift force",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Wing drag force",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Wing moment coefficient",
+      "b": "C<sub>M</sub> = M/(qSc), about a stated point."
+    },
+    {
+      "f": "Section lift coefficient",
+      "b": "c<sub>l</sub> = L′/(qc)."
+    },
+    {
+      "f": "Section moment coefficient",
+      "b": "c<sub>m</sub> = M′/(qc²)."
+    },
+    {
+      "f": "Stall speed",
+      "b": "√(2W/(ρSC<sub>L</sub>,max)), in steady 1 g flight."
+    },
+    {
+      "f": "NACA 2412",
+      "b": "2% camber at 40% of chord, 12% thick."
+    },
+    {
+      "f": "NACA 0012",
+      "b": "Symmetric, 12% thick."
+    },
+    {
+      "f": "Kutta condition",
+      "b": "Flow leaves a sharp trailing edge smoothly."
+    },
+    {
+      "f": "Aerodynamic center",
+      "b": "The point where the moment does not change with α."
+    },
+    {
+      "f": "Center of pressure",
+      "b": "Where the total force acts; undefined at zero lift."
+    },
+    {
+      "f": "Zero-lift angle",
+      "b": "The α at which lift is zero; negative for ordinary positive camber."
+    },
+    {
+      "f": "Stall",
+      "b": "Flow separates, lift falls, drag rises."
+    },
+    {
+      "f": "Chord line",
+      "b": "Straight line from leading to trailing edge."
+    },
+    {
+      "f": "Mean camber line",
+      "b": "The line halfway between the upper and lower surfaces."
+    },
+    {
+      "f": "Flaps",
+      "b": "Raise C<sub>L,max</sub> and lower the stall speed."
+    },
+    {
+      "f": "Stall speed and weight",
+      "b": "Goes as √W."
+    },
+    {
+      "f": "Load factor",
+      "b": "Lift divided by weight."
+    },
+    {
+      "f": "Mean aerodynamic chord",
+      "b": "The usual reference chord for wing moments."
+    },
+    {
+      "f": "Lift curve",
+      "b": "Lift coefficient against α; nearly straight before stall."
+    }
+  ]
+}

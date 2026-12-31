@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Una arquitectura funcional describe…",
+      "opts": [
+        "por dónde van los cables",
+        "qué cajas se compran",
+        "quién trabaja en el proyecto",
+        "lo que hace el sistema"
+      ],
+      "ok": 3,
+      "why": "La arquitectura física dice qué cajas lo hacen.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Cuántas interfaces bidireccionales potenciales hay entre 5 cajas?",
+      "opts": [
+        "25",
+        "5",
+        "20",
+        "10"
+      ],
+      "ok": 3,
+      "why": "5 × 4/2 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Un sistema pasa de 10 cajas a 20. Sus interfaces potenciales se multiplican por unas…",
+      "opts": [
+        "1.5",
+        "10",
+        "4.2",
+        "2"
+      ],
+      "ok": 2,
+      "why": "190/45 = 4.2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "En un diagrama N², ¿qué va en la diagonal?",
+      "opts": [
+        "Las fechas de prueba",
+        "Los componentes",
+        "Los costes",
+        "Las tasas de fallo"
+      ],
+      "ok": 1,
+      "why": "Los datos y la energía que pasan entre ellos van fuera de la diagonal.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Cuántas celdas fuera de la diagonal tiene un diagrama N² de 6 componentes?",
+      "opts": [
+        "15",
+        "36",
+        "12",
+        "30"
+      ],
+      "ok": 3,
+      "why": "6 × 5 = 30.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Qué fija un documento de control de interfaces?",
+      "opts": [
+        "Conectores, señales, temporización y formatos de datos",
+        "El precio de cada pieza",
+        "Salarios y horarios de trabajo",
+        "El orden del equipo de lanzamiento"
+      ],
+      "ok": 0,
+      "why": "Una vez fijados, los equipos pueden trabajar en paralelo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Cuatro unidades envían 10, 25, 30 y 15 kbit/s por un bus de 100 kbit/s. El uso del bus es…",
+      "opts": [
+        "40 %",
+        "100 %",
+        "20 %",
+        "80 %"
+      ],
+      "ok": 3,
+      "why": "80/100 = 0.80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Por qué los ingenieros dejan espacio libre en un bus de datos?",
+      "opts": [
+        "Para crecimiento, reintentos y cambios de temporización",
+        "Para frenar los computadores",
+        "Porque la ley obliga a que los buses vayan medio vacíos",
+        "Para que el cable pese menos"
+      ],
+      "ok": 0,
+      "why": "Un bus lleno retrasa los mensajes urgentes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "La ingeniería de sistemas basada en modelos guarda el diseño sobre todo en…",
+      "opts": [
+        "un archivo de fotos",
+        "carpetas de papel separadas",
+        "un solo modelo conectado",
+        "la memoria del ingeniero jefe"
+      ],
+      "ok": 2,
+      "why": "Requisitos, arquitectura y análisis siguen vinculados.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Ocho cajas están cableadas par a par y luego pasan a un solo bus compartido. ¿Cuántas conexiones al bus hacen falta?",
+      "opts": [
+        "64",
+        "56",
+        "8",
+        "28"
+      ],
+      "ok": 2,
+      "why": "Una conexión por caja.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Un bus compartido reemplaza muchos cables directos. ¿Qué riesgo nuevo trae?",
+      "opts": [
+        "Las cajas se vuelven más pesadas",
+        "Un solo fallo del bus puede afectar a todas las cajas",
+        "Aumenta el número de cables",
+        "Los datos se vuelven analógicos"
+      ],
+      "ok": 1,
+      "why": "Por eso los buses críticos suelen duplicarse.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Un sensor envía mensajes de 64 bits 100 veces por segundo. Su tasa de datos es…",
+      "opts": [
+        "164 bit/s",
+        "6.4 kbit/s",
+        "0.64 kbit/s",
+        "64 kbit/s"
+      ],
+      "ok": 1,
+      "why": "64 × 100 = 6400 bit/s.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Dos equipos usaron unidades distintas para la misma señal. ¿Dónde debió detectarse?",
+      "opts": [
+        "En el presupuesto de masa",
+        "En el documento de control de interfaces",
+        "En el plan de personal",
+        "En la ventana de lanzamiento"
+      ],
+      "ok": 1,
+      "why": "Las unidades forman parte de la definición de una interfaz.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "De un módulo que necesita pocos enlaces con otros se dice que tiene…",
+      "opts": [
+        "bajo acoplamiento",
+        "bajo voltaje",
+        "mucha resistencia aerodinámica",
+        "alta latencia"
+      ],
+      "ok": 0,
+      "why": "Un acoplamiento bajo hace que los módulos sean más fáciles de cambiar y probar.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Un bus de 500 kbit/s puede usarse hasta el 60 %. ¿Cuánto tráfico se permite?",
+      "opts": [
+        "560 kbit/s",
+        "30 kbit/s",
+        "200 kbit/s",
+        "300 kbit/s"
+      ],
+      "ok": 3,
+      "why": "0.60 × 500 = 300.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Por qué los problemas de integración aparecen tan a menudo en las interfaces?",
+      "opts": [
+        "Cada lado lo construyó un equipo distinto con sus propias suposiciones",
+        "Los cables siempre son demasiado cortos",
+        "Las interfaces no tienen requisitos",
+        "Las interfaces se pintan al final"
+      ],
+      "ok": 0,
+      "why": "Cada caja puede funcionar sola y aun así no funcionar con su vecina.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "¿Cuál de estas es una interfaz física?",
+      "opts": [
+        "Una lista de partes interesadas",
+        "Un conector de 37 pines",
+        "Un calendario de pruebas",
+        "Una estimación de costes"
+      ],
+      "ok": 1,
+      "why": "Los enlaces mecánicos, eléctricos, de datos y térmicos son todos interfaces.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Un diagrama N² de 10 componentes tiene 18 celdas marcadas de 90. ¿Qué parte es?",
+      "opts": [
+        "18 %",
+        "5 %",
+        "20 %",
+        "80 %"
+      ],
+      "ok": 2,
+      "why": "18/90 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "Todas las marcas de un diagrama N² están en la fila o la columna de una sola caja. Esa caja es…",
+      "opts": [
+        "un punto único de fallo",
+        "totalmente redundante",
+        "la pieza más barata",
+        "innecesaria"
+      ],
+      "ok": 0,
+      "why": "Si se detiene, nada más puede intercambiar datos.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Arquitectura, interfaces e integración",
+      "q": "La NASA dice que su manual de ingeniería de sistemas se actualizó para incluir…",
+      "opts": [
+        "una lista de contratistas privados",
+        "un curso de pintura",
+        "la ingeniería de sistemas basada en modelos",
+        "un capítulo sobre billetes de avión"
+      ],
+      "ok": 2,
+      "why": "La NASA la nombra entre los cambios de la disciplina.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Interfaces potenciales para n cajas",
+      "b": "n(n − 1)/2."
+    },
+    {
+      "f": "Celdas fuera de la diagonal de un diagrama N²",
+      "b": "n(n − 1)."
+    },
+    {
+      "f": "Arquitectura funcional",
+      "b": "Lo que hace el sistema."
+    },
+    {
+      "f": "Arquitectura física",
+      "b": "Qué partes lo hacen."
+    },
+    {
+      "f": "ICD",
+      "b": "Documento de control de interfaces."
+    },
+    {
+      "f": "Carga del bus",
+      "b": "La suma de todas las tasas de datos."
+    },
+    {
+      "f": "Uso del bus",
+      "b": "Carga dividida entre capacidad."
+    },
+    {
+      "f": "Tasa de datos de un mensaje",
+      "b": "Bits × mensajes por segundo."
+    },
+    {
+      "f": "MBSE",
+      "b": "Ingeniería de sistemas basada en modelos: un solo modelo conectado."
+    },
+    {
+      "f": "Bus compartido frente a cables directos",
+      "b": "Menos cables, pero un solo fallo puede alcanzar a todas las cajas."
+    },
+    {
+      "f": "Acoplamiento",
+      "b": "Cuánto depende un módulo de los demás."
+    },
+    {
+      "f": "Cuatro clases de interfaz",
+      "b": "Mecánica, eléctrica, de datos y térmica."
+    },
+    {
+      "f": "Interfaces para 8 y 12 cajas",
+      "b": "28 y 66."
+    },
+    {
+      "f": "Dónde se esconden muchos problemas",
+      "b": "En las interfaces entre equipos."
+    },
+    {
+      "f": "Diagonal de un diagrama N²",
+      "b": "Los componentes."
+    },
+    {
+      "f": "Fila de un diagrama N² (regla habitual)",
+      "b": "Las salidas de la caja que está en la diagonal."
+    },
+    {
+      "f": "Razones para dejar capacidad libre en un bus",
+      "b": "Crecimiento, reintentos y cambios de temporización."
+    },
+    {
+      "f": "Integración",
+      "b": "Unir partes y comprobar que funcionan juntas."
+    },
+    {
+      "f": "Punto único de fallo",
+      "b": "Una pieza cuya pérdida detiene el sistema."
+    },
+    {
+      "f": "Diez cajas, cada par cableado",
+      "b": "45 cables; un bus compartido necesita 10 conexiones."
+    }
+  ]
+}

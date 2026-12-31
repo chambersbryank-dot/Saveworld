@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Un cambio di piano puro costa Δv = 2v sin(Δi/2). A v = 8 km/s, un cambio di 60° costa…",
+      "opts": [
+        "16 km/s",
+        "8 km/s",
+        "4 km/s",
+        "6.9 km/s"
+      ],
+      "ok": 1,
+      "why": "2 × 8 × sin 30° = 8.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "I cambi di piano costano meno dove il veicolo…",
+      "opts": [
+        "è più lento",
+        "è più basso",
+        "è sopra un polo",
+        "è più veloce"
+      ],
+      "ok": 0,
+      "why": "Il costo è proporzionale alla velocità.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Su un’orbita ellittica, il punto più lento è…",
+      "opts": [
+        "il nodo",
+        "ν = 90°",
+        "il periasse",
+        "l’apoasse"
+      ],
+      "ok": 3,
+      "why": "È il punto più lontano.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Per cambiare solo l’inclinazione, il punto in cui accendere è…",
+      "opts": [
+        "un nodo",
+        "solo il perigeo",
+        "la latitudine più alta",
+        "un punto qualsiasi"
+      ],
+      "ok": 0,
+      "why": "Lì il vecchio e il nuovo piano si incrociano all’equatore.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Quale legge dà il Δv di un’accensione combinata?",
+      "opts": [
+        "La legge dei seni",
+        "La legge di Ohm",
+        "La legge dei coseni",
+        "La terza legge di Keplero"
+      ],
+      "ok": 2,
+      "why": "Due velocità e l’angolo tra loro formano un triangolo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Con Δi = 0, la formula dell’accensione combinata dà…",
+      "opts": [
+        "0",
+        "√(v₁² + v₂²)",
+        "v₁ + v₂",
+        "v₂ − v₁"
+      ],
+      "ok": 3,
+      "why": "cos 0 = 1 lo rende un quadrato perfetto.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Perché combinare un cambio di piano con un cambio di velocità?",
+      "opts": [
+        "Evita il nodo",
+        "Non richiede guida",
+        "È la gravità a fare la virata",
+        "Un lato di un triangolo è più corto della somma degli altri due"
+      ],
+      "ok": 3,
+      "why": "Due accensioni separate percorrono entrambi gli altri lati.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Un lancio verso est esatto dalla latitudine 35° dà un’inclinazione di circa…",
+      "opts": [
+        "0°",
+        "35°",
+        "55°",
+        "90°"
+      ],
+      "ok": 1,
+      "why": "È l’inclinazione più bassa che un lancio diretto può raggiungere da lì.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Un lancio diretto dalla latitudine 28.5° non può raggiungere…",
+      "opts": [
+        "51.6°",
+        "98.2°",
+        "10°",
+        "28.5°"
+      ],
+      "ok": 2,
+      "why": "10° è sotto la latitudine di lancio.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Lanciare dall’equatore aiuta le missioni GEO perché…",
+      "opts": [
+        "l’aria è più rarefatta",
+        "la GEO è più vicina",
+        "lì la gravità è nulla",
+        "dopo serve un cambio di piano minore"
+      ],
+      "ok": 3,
+      "why": "Lì anche la rotazione della Terra dà la spinta maggiore.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "cos i = cos φ sin β. Un lancio verso nord esatto (β = 0) da qualsiasi latitudine dà i =…",
+      "opts": [
+        "0°",
+        "90°",
+        "45°",
+        "φ"
+      ],
+      "ok": 1,
+      "why": "cos i = 0 per β = 0.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Togliere 28.5° in GEO con un’accensione separata costa 1.51 km/s. Combinata con la circolarizzazione da 1.46 km/s, l’accensione costa…",
+      "opts": [
+        "1.82 km/s",
+        "1.46 km/s",
+        "0.05 km/s",
+        "2.97 km/s"
+      ],
+      "ok": 0,
+      "why": "√(1.618² + 3.075² − 2 × 1.618 × 3.075 × cos 28.5°) = 1.82.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Un cambio di piano di 10° in un’orbita a 400 km costa circa…",
+      "opts": [
+        "0.13 km/s",
+        "10 km/s",
+        "1.34 km/s",
+        "7.67 km/s"
+      ],
+      "ok": 2,
+      "why": "2 × 7.669 × sin 5° = 1.34.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Dimezzare la velocità a cui si cambia piano moltiplica il suo Δv per…",
+      "opts": [
+        "1/2",
+        "1",
+        "2",
+        "1/4"
+      ],
+      "ok": 0,
+      "why": "Δv è proporzionale a v.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Per angoli piccoli, Δv ≈ v × Δi con Δi in…",
+      "opts": [
+        "radianti",
+        "ore",
+        "giri",
+        "gradi"
+      ],
+      "ok": 0,
+      "why": "sin x ≈ x vale solo in radianti.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Perché due satelliti che condividono un piano orbitale risparmiano propellente?",
+      "opts": [
+        "Non hanno mai bisogno di accensioni",
+        "Condividono un serbatoio",
+        "Per spostarsi dall’uno all’altro basta il fasamento",
+        "Non hanno resistenza aerodinamica"
+      ],
+      "ok": 2,
+      "why": "Il fasamento costa metri al secondo. I cambi di piano ne costano centinaia.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Quale elemento cambia soprattutto un’accensione alla latitudine più alta, perpendicolare al piano?",
+      "opts": [
+        "L’eccentricità e",
+        "Il semiasse maggiore a",
+        "L’inclinazione i",
+        "Il nodo Ω"
+      ],
+      "ok": 3,
+      "why": "In un nodo, la stessa accensione cambierebbe l’inclinazione.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Che cosa può spostare il nodo di un’orbita senza propellente?",
+      "opts": [
+        "La resistenza, entro una sola orbita",
+        "Il rigonfiamento della Terra, aspettando",
+        "Un’eclissi di Sole",
+        "La fase della Luna"
+      ],
+      "ok": 1,
+      "why": "Orbite a quote diverse derivano a ritmi diversi, come mostra l’Unità 7.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "La NASA dice che Landsat 9 porta propellente per almeno…",
+      "opts": [
+        "5 anni",
+        "10 anni",
+        "1 anno",
+        "50 anni"
+      ],
+      "ok": 1,
+      "why": "La sua vita di progetto è di 5 anni.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Cambi di piano e manovre combinate",
+      "q": "Landsat 9 è stato lanciato nell’orbita di Landsat 7 così che, insieme a Landsat 8, ripassi ogni…",
+      "opts": [
+        "16 giorni",
+        "99 minuti",
+        "8 giorni",
+        "1 giorno"
+      ],
+      "ok": 2,
+      "why": "Ogni satellite da solo ripassa ogni 16 giorni.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Cambio di piano semplice",
+      "b": "Δv = 2v sin(Δi/2), senza variare la velocità."
+    },
+    {
+      "f": "Cambio combinato di piano e velocità",
+      "b": "√(v₁² + v₂² − 2v₁v₂ cos Δi)."
+    },
+    {
+      "f": "Punto migliore per un cambio di piano",
+      "b": "Dove la velocità è minima, come all’apoasse."
+    },
+    {
+      "f": "Dove accendere per cambiare solo l’inclinazione",
+      "b": "In un nodo."
+    },
+    {
+      "f": "Inclinazione minima con un lancio diretto",
+      "b": "La latitudine del sito di lancio."
+    },
+    {
+      "f": "Azimut di lancio β",
+      "b": "sin β = cos i/cos φ, trascurando la rotazione della Terra."
+    },
+    {
+      "f": "Azimut da 28.5° a un’orbita a 51.6°",
+      "b": "45.0° da nord."
+    },
+    {
+      "f": "Lancio verso est esatto",
+      "b": "Dà l’inclinazione minima e la spinta maggiore dalla rotazione della Terra."
+    },
+    {
+      "f": "Costo di 28.5° alla velocità GEO",
+      "b": "1.51 km/s."
+    },
+    {
+      "f": "Accensione GEO combinata da 28.5°",
+      "b": "1.82 km/s."
+    },
+    {
+      "f": "Totale da 400 km a 28.5° fino alla GEO",
+      "b": "4.22 km/s, o 4.20 con un piccolo cambio di piano nella prima accensione."
+    },
+    {
+      "f": "Un cambio di piano di 60°",
+      "b": "Costa quanto la velocità orbitale stessa."
+    },
+    {
+      "f": "Regola degli angoli piccoli",
+      "b": "Δv ≈ v × Δi, con Δi in radianti."
+    },
+    {
+      "f": "10° in un’orbita a 400 km",
+      "b": "1.34 km/s."
+    },
+    {
+      "f": "Triangolo delle velocità",
+      "b": "Vecchia velocità, nuova velocità e Δv disegnati come tre lati."
+    },
+    {
+      "f": "Cambio di nodo",
+      "b": "Una rotazione del piano orbitale intorno all’asse della Terra."
+    },
+    {
+      "f": "Perché i siti di lancio equatoriali sono adatti alla GEO",
+      "b": "Poca o nessuna inclinazione da togliere."
+    },
+    {
+      "f": "L’orbita di Landsat 9",
+      "b": "Ha preso il posto di Landsat 7, a otto giorni da Landsat 8."
+    },
+    {
+      "f": "Vita di progetto di Landsat 9",
+      "b": "5 anni, con propellente per almeno 10."
+    },
+    {
+      "f": "Δv risparmiato",
+      "b": "Diventa anni in più di mantenimento in posizione."
+    }
+  ]
+}

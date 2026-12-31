@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Comment trouve-t-on l’énergie d’une phase de vol ?",
+      "opts": [
+        "On additionne sa vitesse et sa hauteur",
+        "On multiplie sa masse par sa vitesse",
+        "On multiplie sa puissance par sa durée",
+        "On divise sa puissance par sa durée"
+      ],
+      "ok": 2,
+      "why": "Des watts multipliés par des heures donnent des wattheures.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un vol consomme 90 Wh, et il doit rester 25 % de la batterie. La batterie doit fournir au moins…",
+      "opts": [
+        "115 Wh",
+        "120 Wh",
+        "112.5 Wh",
+        "360 Wh"
+      ],
+      "ok": 1,
+      "why": "90/0.75 = 120.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "À quoi sert une règle de décision avant un vol ?",
+      "opts": [
+        "À décider avant le vol, la tête froide",
+        "À remplacer le bilan d’énergie",
+        "À allonger le vol",
+        "À choisir la couleur du drone"
+      ],
+      "ok": 0,
+      "why": "Une limite fixée d’avance se contourne moins facilement sous la pression.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Une batterie de 25 Wh fournit 5 Wh à chaque ombre. Sa profondeur de décharge est de…",
+      "opts": [
+        "80 %",
+        "20 %",
+        "125 %",
+        "5 %"
+      ],
+      "ok": 1,
+      "why": "5/25 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Pourquoi n’utilise-t-on qu’une petite part de la batterie d’un satellite à chaque ombre ?",
+      "opts": [
+        "Elle dure alors des milliers de cycles",
+        "Les panneaux ont besoin du reste",
+        "Les règles radio l’exigent",
+        "Elle pèse moins ainsi"
+      ],
+      "ok": 0,
+      "why": "Des décharges profondes usent vite une batterie.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Les photos couvrent 100 m le long de la ligne et se recouvrent à 80 %. La caméra se déclenche tous les…",
+      "opts": [
+        "100 m",
+        "8 m",
+        "80 m",
+        "20 m"
+      ],
+      "ok": 3,
+      "why": "100 × (1 − 0.80) = 20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un drone à 20 m/s prend une photo avec une pose de 1/2000 s. De combien se déplace-t-il pendant ce temps ?",
+      "opts": [
+        "4 cm",
+        "1 mm",
+        "1 cm",
+        "10 cm"
+      ],
+      "ok": 2,
+      "why": "20/2000 = 0.01 m.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un satellite transmet 400 000 bit/s lors de deux passages de 5 minutes. Combien cela fait-il par jour ?",
+      "opts": [
+        "400 Mbit",
+        "120 Mbit",
+        "240 Mbit",
+        "4 Mbit"
+      ],
+      "ok": 2,
+      "why": "400 000 × 600 s = 240 millions de bits.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "On double le débit binaire d’une liaison sans rien changer d’autre. La marge de liaison…",
+      "opts": [
+        "baisse d’environ 3 dB",
+        "tombe à zéro",
+        "augmente d’environ 3 dB",
+        "reste la même"
+      ],
+      "ok": 0,
+      "why": "Chaque bit reçoit moitié moins d’énergie, et un facteur 2 vaut 3 dB.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un signal perd 20 dB. Par quel facteur sa puissance est-elle divisée ?",
+      "opts": [
+        "20",
+        "10",
+        "100",
+        "2"
+      ],
+      "ok": 2,
+      "why": "10^(20/10) = 100.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Quand la liaison entre un satellite et sa station au sol est-elle la plus faible ?",
+      "opts": [
+        "Quand il est au Soleil",
+        "Quand le satellite est bas au-dessus de l’horizon",
+        "Quand il est à la verticale",
+        "À midi, heure locale"
+      ],
+      "ok": 1,
+      "why": "La distance est alors la plus longue.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Une carte de hauteurs a une erreur de 5 cm. L’erreur sur la différence entre deux cartes de ce type est d’environ…",
+      "opts": [
+        "2.5 cm",
+        "10 cm",
+        "7 cm",
+        "5 cm"
+      ],
+      "ok": 2,
+      "why": "√2 × 5 = 7.1, si les erreurs sont indépendantes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un satellite passe au-dessus d’un site tous les 6 jours, et la moitié des passages sont sans nuages. L’attente moyenne d’une image claire est de…",
+      "opts": [
+        "6 jours",
+        "12 jours",
+        "9 jours",
+        "3 jours"
+      ],
+      "ok": 1,
+      "why": "6/0.5 = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un site offre 3 occasions, chacune avec 50 % de probabilité de ciel clair. Quelle est la probabilité d’au moins une image claire ?",
+      "opts": [
+        "50 %",
+        "12.5 %",
+        "150 %",
+        "87.5 %"
+      ],
+      "ok": 3,
+      "why": "1 − 0.5³ = 0.875.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Un satellite produit chaque jour plus de données qu’il ne peut en transmettre. Que se passe-t-il avec le temps ?",
+      "opts": [
+        "Sa mémoire se remplit, et des données sont perdues",
+        "La marge de liaison augmente",
+        "Sa batterie se charge plus vite",
+        "Son orbite s’élève"
+      ],
+      "ok": 0,
+      "why": "Un petit écart quotidien s’accumule.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Quel changement améliore une liaison radio sans consommer de puissance à bord du satellite ?",
+      "opts": [
+        "Un débit binaire plus élevé",
+        "Un émetteur plus puissant à bord",
+        "Un passage plus long",
+        "Une antenne plus grande au sol"
+      ],
+      "ok": 3,
+      "why": "La station au sol a toute la puissance et toute la place nécessaires.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Pourquoi ajouter 30 % à la taille des images dans un bilan de données ?",
+      "opts": [
+        "Parce que la caméra est 30 % trop grande",
+        "Pour les adresses, les contrôles d’erreurs et les répétitions",
+        "Parce que les images grandissent dans l’espace",
+        "Pour vider la batterie"
+      ],
+      "ok": 1,
+      "why": "On appelle ce supplément la surcharge de données (overhead).",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "Une conception fonctionne par temps calme. Quel essai faire ensuite ?",
+      "opts": [
+        "Du vent et une batterie faible le même jour",
+        "Un vol sur la Lune",
+        "Un jour sans aucune image",
+        "Encore le même jour calme"
+      ],
+      "ok": 0,
+      "why": "Les petits problèmes arrivent souvent ensemble.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "L’attente d’une image claire se révèle plus longue que ne le promet la mission. Que doit faire l’équipe ?",
+      "opts": [
+        "Retirer les nuages du modèle",
+        "Changer la date des images",
+        "Ne pas en parler dans le rapport",
+        "Prévenir les utilisateurs maintenant et chercher ensemble des solutions"
+      ],
+      "ok": 3,
+      "why": "Des limites honnêtes permettent aux utilisateurs de s’organiser.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Énergie, données et couverture",
+      "q": "On répartit l’erreur admise pour la carte finale entre caméra, position et traitement. Comment cela s’appelle-t-il ?",
+      "opts": [
+        "Une marge de liaison",
+        "Une note pondérée",
+        "Un bilan de masse",
+        "Un bilan d’erreurs"
+      ],
+      "ok": 3,
+      "why": "Chaque étape reçoit sa propre part de l’erreur admise.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Énergie d’une phase",
+      "b": "Puissance × durée. En wattheures, divisez les minutes par 60."
+    },
+    {
+      "f": "Bilan qui se boucle",
+      "b": "Il en reste assez au pire moment."
+    },
+    {
+      "f": "Mauvaise journée",
+      "b": "Deux ou trois problèmes probables en même temps."
+    },
+    {
+      "f": "Règle de décision (go / no-go)",
+      "b": "Une limite fixée avant le jour, pas le jour même."
+    },
+    {
+      "f": "Taille de la batterie avec une réserve",
+      "b": "Énergie consommée/(1 − réserve)."
+    },
+    {
+      "f": "Profondeur de décharge",
+      "b": "Énergie consommée pendant une ombre/capacité de la batterie."
+    },
+    {
+      "f": "Ombres en 2 ans à 520 km",
+      "b": "Environ 11 000."
+    },
+    {
+      "f": "Distance entre les photos",
+      "b": "Longueur d’une photo × (1 − recouvrement)."
+    },
+    {
+      "f": "Flou de mouvement",
+      "b": "Vitesse × temps de pose. Gardez-le en dessous d’un pixel."
+    },
+    {
+      "f": "Erreur d’une différence",
+      "b": "√2 fois l’erreur d’une carte, si les erreurs sont indépendantes."
+    },
+    {
+      "f": "Confiance de 95 %",
+      "b": "Le changement doit valoir 1.96 fois son erreur."
+    },
+    {
+      "f": "10 dB et 3 dB",
+      "b": "Un facteur 10, et environ un facteur 2."
+    },
+    {
+      "f": "Distance double",
+      "b": "6 dB d’affaiblissement de propagation en plus."
+    },
+    {
+      "f": "Débit binaire double",
+      "b": "3 dB de marge de liaison en moins."
+    },
+    {
+      "f": "Une bonne marge de liaison",
+      "b": "Au moins 3 dB dans notre conception."
+    },
+    {
+      "f": "Attente d’une image claire",
+      "b": "Temps entre les occasions/part de ciel clair."
+    },
+    {
+      "f": "Au moins une réussite en n essais",
+      "b": "1 − (1 − p)ⁿ."
+    },
+    {
+      "f": "Surcharge de données",
+      "b": "Bits supplémentaires pour les adresses, les contrôles et les répétitions."
+    },
+    {
+      "f": "Compromis du satellite",
+      "b": "Plus de données demandent plus de puissance."
+    },
+    {
+      "f": "Une limite que vous ne pouvez pas respecter",
+      "b": "Prévenez tôt les utilisateurs, chiffre à l’appui."
+    }
+  ]
+}

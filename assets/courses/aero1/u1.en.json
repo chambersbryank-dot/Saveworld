@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Which law links the pressure, density and temperature of air?",
+      "opts": [
+        "p = ρRT",
+        "p = RT/ρ",
+        "p = ½ρV²",
+        "p = ρgh"
+      ],
+      "ok": 0,
+      "why": "This is the ideal-gas law, the equation of state for air.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "The speed of sound in dry air depends on…",
+      "opts": [
+        "density alone",
+        "pressure",
+        "temperature",
+        "flight speed"
+      ],
+      "ok": 2,
+      "why": "a = √(γRT), and γ and R are fixed for dry air.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "In NASA’s model, the temperature from 11 to 25 km is…",
+      "opts": [
+        "falling to 0 K",
+        "constant",
+        "rising quickly",
+        "falling 6.5 K/km"
+      ],
+      "ok": 1,
+      "why": "The model holds −56.46 °C through the lower stratosphere.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "At half the density, the same lift at the same C<sub>L</sub> and area needs a speed that is higher by a factor of…",
+      "opts": [
+        "1.25",
+        "4",
+        "√2",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Lift goes as ρV², so V must grow by √2 = 1.41.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Air is at 100 kPa and 300 K. Its density is about…",
+      "opts": [
+        "1.23 kg/m³",
+        "11.6 kg/m³",
+        "0.86 kg/m³",
+        "1.16 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 100,000/(287 × 300) = 1.16 kg/m³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "A jet flies at 240 m/s where a = 300 m/s. Its Mach number is…",
+      "opts": [
+        "0.72",
+        "1.25",
+        "0.60",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 240/300 = 0.80.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Why does pressure fall with altitude?",
+      "opts": [
+        "The air is colder there",
+        "There is less air above",
+        "The wind is stronger",
+        "Gravity soon disappears"
+      ],
+      "ok": 1,
+      "why": "Pressure carries the weight of the air above, so it falls as that weight falls.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "The hydrostatic equation for still air is…",
+      "opts": [
+        "dp/dh = ρg",
+        "dp/dh = −ρV",
+        "dp/dh = RT",
+        "dp/dh = −ρg"
+      ],
+      "ok": 3,
+      "why": "A layer of air is held up by a slightly higher pressure below than above.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "A lapse rate of 6.5 K/km means that over 2 km the temperature drops by…",
+      "opts": [
+        "6.5 K",
+        "26 K",
+        "3.25 K",
+        "13 K"
+      ],
+      "ok": 3,
+      "why": "6.5 × 2 = 13 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Kinematic viscosity is defined as…",
+      "opts": [
+        "ν = μV",
+        "ν = μ/ρ",
+        "ν = ρ/μ",
+        "ν = μρ"
+      ],
+      "ok": 1,
+      "why": "It is the viscosity divided by the density, in m²/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "If the absolute temperature of air is multiplied by 4, the speed of sound is multiplied by…",
+      "opts": [
+        "√2",
+        "4",
+        "2",
+        "16"
+      ],
+      "ok": 2,
+      "why": "a goes as the square root of T, and √4 = 2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "A temperature of 15 °C is closest to…",
+      "opts": [
+        "273 K",
+        "315 K",
+        "258 K",
+        "288 K"
+      ],
+      "ok": 3,
+      "why": "Add 273.15: 15 + 273.15 = 288.15 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Treating air as a continuum is reasonable when…",
+      "opts": [
+        "the air has no viscosity",
+        "the mean free path is far smaller than the body",
+        "the flow is faster than sound",
+        "the temperature is constant"
+      ],
+      "ok": 1,
+      "why": "The Knudsen number, mean free path over body size, is then much less than 1, and pressure and density are averages over many molecules.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "At constant pressure, air that warms up becomes…",
+      "opts": [
+        "less dense",
+        "incompressible",
+        "more viscous but equally dense",
+        "denser"
+      ],
+      "ok": 0,
+      "why": "ρ = p/(RT), so density falls as T rises.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "At 11 km, air density is roughly what share of its sea-level value?",
+      "opts": [
+        "3%",
+        "30%",
+        "50%",
+        "70%"
+      ],
+      "ok": 1,
+      "why": "NASA’s model gives 0.3652 kg/m³ against 1.225 kg/m³, or 29.8%.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "A speed of 100 knots is about…",
+      "opts": [
+        "100 m/s",
+        "44.7 m/s",
+        "51.4 m/s",
+        "194 m/s"
+      ],
+      "ok": 2,
+      "why": "100 × 0.514444 = 51.4 m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "At the same true airspeed, the Mach number of an airplane in colder air is…",
+      "opts": [
+        "higher",
+        "the same",
+        "zero",
+        "lower"
+      ],
+      "ok": 0,
+      "why": "Colder air has a lower speed of sound, so V/a is larger.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Which quantity measures internal friction in a fluid?",
+      "opts": [
+        "Viscosity",
+        "Pressure",
+        "Mach number",
+        "Density"
+      ],
+      "ok": 0,
+      "why": "Viscosity sets the shear stress between layers that move at different speeds.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "At a fixed speed and drag coefficient, parasite drag at 30% of sea-level density is…",
+      "opts": [
+        "30% of its sea-level value",
+        "unchanged",
+        "9% of its sea-level value",
+        "70% of its sea-level value"
+      ],
+      "ok": 0,
+      "why": "Drag is ½ρV²SC<sub>D</sub>, so it is proportional to ρ when the rest is fixed.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Fluid Properties and the Standard Atmosphere",
+      "q": "Why does cruising in thin air not cut every kind of drag?",
+      "opts": [
+        "Viscosity becomes zero in thin air",
+        "The speed of sound rises",
+        "Induced drag rises when the same lift needs a higher C<sub>L</sub>",
+        "The weight of the airplane rises"
+      ],
+      "ok": 2,
+      "why": "For the same wing at a given speed and lift, induced drag goes as 1/ρ, while parasite drag goes as ρ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ideal-gas law for air",
+      "b": "p = ρRT, with R = 287 J/(kg·K)."
+    },
+    {
+      "f": "Speed of sound",
+      "b": "a = √(γRT), with T in kelvin."
+    },
+    {
+      "f": "Mach number",
+      "b": "M = V/a."
+    },
+    {
+      "f": "Hydrostatic equation",
+      "b": "dp/dh = −ρg."
+    },
+    {
+      "f": "Lapse rate in the troposphere",
+      "b": "About 6.5 K for each kilometre."
+    },
+    {
+      "f": "Kinematic viscosity",
+      "b": "ν = μ/ρ, in m²/s."
+    },
+    {
+      "f": "γ for dry air",
+      "b": "1.4."
+    },
+    {
+      "f": "Sea-level density",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Sea-level pressure",
+      "b": "101,325 Pa."
+    },
+    {
+      "f": "Sea-level temperature",
+      "b": "288.15 K, or 15 °C."
+    },
+    {
+      "f": "Sea-level speed of sound",
+      "b": "340.3 m/s."
+    },
+    {
+      "f": "Density at 11 km",
+      "b": "0.3652 kg/m³ in NASA’s model, about 30% of sea level."
+    },
+    {
+      "f": "Celsius to kelvin",
+      "b": "Add 273.15."
+    },
+    {
+      "f": "1 knot",
+      "b": "0.514444 m/s."
+    },
+    {
+      "f": "Continuum",
+      "b": "Air treated as a smooth material. Valid when the mean free path is much smaller than the body."
+    },
+    {
+      "f": "Troposphere",
+      "b": "The layer from the ground to about 11 km."
+    },
+    {
+      "f": "Same lift, thinner air",
+      "b": "Fly faster by √(ρ₁/ρ₂) at the same C<sub>L</sub> and area."
+    },
+    {
+      "f": "Parasite drag and density",
+      "b": "Proportional to ρ at fixed speed and C<sub>D</sub>."
+    },
+    {
+      "f": "Induced drag and density",
+      "b": "Proportional to 1/ρ for the same wing at fixed speed and lift."
+    },
+    {
+      "f": "Why pressure falls with height",
+      "b": "There is less air above to hold up."
+    }
+  ]
+}

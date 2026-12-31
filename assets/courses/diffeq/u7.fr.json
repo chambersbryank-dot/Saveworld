@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Quel seuil obtient-on avec R₀ = β/γ = 4 ?",
+      "opts": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "ok": 2,
+      "why": "1 − 1/4.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Dans le modèle de Lotka–Volterra, quel est le niveau des proies à l’équilibre positif ?",
+      "opts": [
+        "a/b",
+        "c/d",
+        "b/a",
+        "d/c"
+      ],
+      "ok": 1,
+      "why": "Pour avoir y′ = 0 avec des prédateurs présents, il faut x = c/d.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Quelle matrice utilise-t-on pour la linéarisation ?",
+      "opts": [
+        "La matrice hessienne",
+        "La matrice jacobienne",
+        "Le laplacien",
+        "La trace"
+      ],
+      "ok": 1,
+      "why": "La matrice jacobienne contient les dérivées partielles du premier ordre.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "À quelle condition l’épidémie croît-elle au départ, en présence de personnes infectées ?",
+      "opts": [
+        "R₀S > 1",
+        "R₀ < 1",
+        "γ > β",
+        "I = 0"
+      ],
+      "ok": 0,
+      "why": "I′ = (βS − γ)I.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Dans un système plan autonome x′ = f(x,y), y′ = g(x,y), quelle condition doit vérifier un point d’équilibre ?",
+      "ok": 3,
+      "why": "À l’équilibre, les deux composantes de la vitesse s’annulent.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "f = g, éventuellement non nuls",
+        "f = 0 seulement",
+        "La matrice jacobienne doit être nulle",
+        "f = 0 et g = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pour x′ = x(3−x−y), quelle droite est une isocline de pente nulle pour x, définie par x′ = 0 ?",
+      "ok": 0,
+      "why": "On a soit x = 0, soit la parenthèse nulle, d’où x + y = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "x + y = 3",
+        "x + y = 1",
+        "x − y = 3",
+        "y = 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pour x′ = x²−3y et y′ = xy−y², quel est le coefficient en haut à droite de J ?",
+      "ok": 2,
+      "why": "Ce coefficient est la dérivée partielle de x²−3y par rapport à y.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "y",
+        "x−2y",
+        "−3",
+        "2x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pour x′ = 1−x² et y′ = −2y, quel couple énumère tous les équilibres ?",
+      "ok": 3,
+      "why": "La dérivée x′ s’annule en x = ±1, et l’annulation de y′ impose y = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "(0,−1) et (0,1)",
+        "(1,1) et (−1,−1)",
+        "(0,0) et (1,0)",
+        "(−1,0) et (1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Au point x = 1, y = 0 du système x′ = 1−x², y′ = 3y, quelle classification locale est justifiée ?",
+      "ok": 3,
+      "why": "Les valeurs propres sur la diagonale sont −2 et 3 : une direction est contractante et l’autre dilatante.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Nœud asymptotiquement stable",
+        "Centre",
+        "Point non hyperbolique",
+        "Point selle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pour x′ = 4x−x³ et y′ = −y, quelles sont les deux valeurs propres du système linéarisé en (2,0) ?",
+      "ok": 0,
+      "why": "Dérivez 4x−x³ pour obtenir 4−3x², qui vaut −8 en x = 2.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "−8 et −1",
+        "4 et −1",
+        "−4 et 1",
+        "8 et −1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Quelle conclusion locale peut-on tirer si les deux valeurs propres d’un système plan linéarisé ont une partie réelle positive ?",
+      "ok": 1,
+      "why": "Des parties réelles positives donnent des directions localement dilatantes au voisinage d’un équilibre hyperbolique.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "La linéarisation est nécessairement non concluante",
+        "L’équilibre est instable",
+        "L’équilibre est stable",
+        "Toutes les trajectoires voisines sont fermées"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Que dit la linéarisation scalaire de la stabilité de x′ = −x³ en x = 0 ?",
+      "ok": 2,
+      "why": "La dérivée de −x³ s’annule à l’origine. C’est le signe du terme non linéaire, et non la linéarisation, qui permet de conclure.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Elle prouve l’instabilité",
+        "Elle prouve l’existence d’un mouvement périodique",
+        "Elle ne permet pas de conclure",
+        "Elle prouve la stabilité exponentielle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Que fait le champ initial x′ = −x³ à un état initial non nul suffisamment proche de zéro ?",
+      "ok": 3,
+      "why": "Pour x > 0 la dérivée est négative ; pour x < 0 elle est positive.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Il l’éloigne de zéro des deux côtés",
+        "Il ne le rapproche de zéro que s’il part à gauche",
+        "Il le laisse fixe",
+        "Il le rapproche de zéro des deux côtés"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pourquoi une paire de valeurs propres imaginaires pures en un équilibre non linéaire ne suffit-elle pas à démontrer l’existence d’orbites fermées ?",
+      "ok": 0,
+      "why": "Des parties réelles nulles signifient qu’une analyse au premier ordre ne peut exclure une variation de la distance due aux termes d’ordre supérieur.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Les termes non linéaires peuvent provoquer une dérive lente vers l’intérieur ou l’extérieur",
+        "Les valeurs propres imaginaires impliquent un point selle",
+        "La paire de valeurs propres impose une explosion en temps fini",
+        "Une paire de valeurs propres ne peut apparaître en dimension deux"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Dans x′ = x(2−y), y′ = y(x−3), quel est l’équilibre strictement positif ?",
+      "ok": 1,
+      "why": "En un équilibre positif, les parenthèses s’annulent : y = 2 et x = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "(3,3)",
+        "(3,2)",
+        "(2,3)",
+        "(2,2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Dans x′ = x(2−y), y′ = y(x−3), que se passe-t-il en un point où x > 3 et y > 2 ?",
+      "ok": 2,
+      "why": "Le facteur 2−y est négatif et x−3 est positif.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "x augmente tandis que y diminue",
+        "Les deux variables diminuent",
+        "x diminue tandis que y augmente",
+        "Les deux variables augmentent"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Dans x′ = x(2−y), y′ = y(x−3), que garantit l’unicité si y vaut exactement zéro au départ ?",
+      "ok": 3,
+      "why": "En y = 0, la composante verticale du champ s’annule ; l’unique trajectoire issue du point initial reste donc sur l’axe.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "y devient immédiatement positif",
+        "y devient immédiatement négatif",
+        "x doit rester égal à trois",
+        "y reste nul tant que la solution existe"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "En un point de l’isocline y′ = 0 où x′ ≠ 0, quelle est la direction de la vitesse dans le plan ?",
+      "ok": 0,
+      "why": "Sur l’isocline y′ = 0, seule la composante horizontale peut être non nulle.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "Horizontale",
+        "Verticale",
+        "Vitesse nulle",
+        "Toujours vers le nord-est"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Pour x′ = x(1−x²), dans quel sens se déplacent au départ les solutions proches de x = 1, de part et d’autre ?",
+      "ok": 1,
+      "why": "Juste en dessous de 1, la dérivée est positive ; juste au-dessus de 1, elle est négative.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Vers la gauche des deux côtés",
+        "Vers x = 1",
+        "En s’éloignant de x = 1",
+        "Vers la droite des deux côtés"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes non linéaires et stabilité",
+      "q": "Qu’est-ce qui distingue la stabilité asymptotique locale de la simple stabilité locale ?",
+      "ok": 2,
+      "why": "La stabilité impose que les petites perturbations restent proches de l’équilibre ; la stabilité asymptotique exige en plus la convergence.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "La solution atteint l’équilibre en temps fini",
+        "La jacobienne a une valeur propre nulle",
+        "Les trajectoires suffisamment proches convergent également vers l’équilibre",
+        "Toutes les trajectoires de l’espace des états convergent"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matrice jacobienne",
+      "b": "Matrice des dérivées partielles du premier ordre."
+    },
+    {
+      "f": "Linéarisation",
+      "b": "x′ ≈ J x au voisinage d’un équilibre."
+    },
+    {
+      "f": "Modèle de Lotka–Volterra",
+      "b": "Cycles proies-prédateurs autour de (c/d, a/b)."
+    },
+    {
+      "f": "Modèle SIR",
+      "b": "Compartiments : susceptibles, infectés et retirés (dont les guéris immunisés)."
+    },
+    {
+      "f": "Nombre de reproduction de base R₀",
+      "b": "β/γ, nombre de nouvelles infections par cas dans une population entièrement susceptible."
+    },
+    {
+      "f": "Seuil d’immunité collective",
+      "b": "1 − 1/R₀."
+    },
+    {
+      "f": "Isocline x′ = 0 et axe horizontal",
+      "b": "L’isocline de la composante x se définit par x′ = 0, quelle que soit sa forme. L’axe horizontal se définit par y = 0."
+    },
+    {
+      "f": "Mouvement sur l’isocline y′ = 0",
+      "b": "Si seule la dérivée y′ est nulle au point considéré, la vitesse y est horizontale."
+    },
+    {
+      "f": "Intersection des isoclines d’équilibre",
+      "b": "Point de rencontre des courbes x′ = 0 et y′ = 0."
+    },
+    {
+      "f": "Invariance d’un axe de coordonnées",
+      "b": "Le champ est tangent à l’axe en chacun de ses points ; par unicité, une trajectoire qui y part y reste."
+    },
+    {
+      "f": "Évaluation de la matrice locale",
+      "b": "Calculer d’abord les dérivées, puis substituer les coordonnées de l’équilibre."
+    },
+    {
+      "f": "Origine après translation des coordonnées",
+      "b": "L’équilibre devient z = 0 lorsque z mesure l’écart à cet équilibre."
+    },
+    {
+      "f": "Équilibre hyperbolique",
+      "b": "Équilibre dont la jacobienne n’a aucune valeur propre de partie réelle nulle."
+    },
+    {
+      "f": "Stabilité asymptotique et proximité de l’équilibre",
+      "b": "Les trajectoires voisines doivent rester proches et converger quand le temps augmente."
+    },
+    {
+      "f": "Critère non linéaire si la dérivée scalaire s’annule",
+      "b": "Comparer le signe du second membre de l’équation initiale de part et d’autre de l’équilibre."
+    },
+    {
+      "f": "Limites de l’analyse locale",
+      "b": "Une jacobienne décrit les petits écarts ; elle ne détermine pas à elle seule le comportement loin de l’équilibre."
+    },
+    {
+      "f": "Signe de la croissance dans l’équation simple des proies",
+      "b": "Dans x′ = x(a−by) avec x > 0, le signe dépend de la comparaison entre y et a/b."
+    },
+    {
+      "f": "Bassin d’attraction",
+      "b": "Ensemble des états initiaux dont les trajectoires se rapprochent de l’attracteur considéré."
+    },
+    {
+      "f": "Espace des états physiquement admissibles",
+      "b": "Ensemble des états autorisés par le problème de modélisation, par exemple les populations positives ou nulles."
+    },
+    {
+      "f": "Simplification structurelle des modèles proies-prédateurs",
+      "b": "Le modèle de base à deux variables idéalise les interactions et néglige notamment les variations saisonnières, les migrations et les autres espèces."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "חיפוש חתך הזהב צריך פונקציה שיש לה, בתוך הקטע התוחם…",
+      "opts": [
+        "אפס עקמומיות",
+        "ערכים חיוביים בלבד",
+        "נגזרת ידועה",
+        "מינימום יחיד"
+      ],
+      "ok": 3,
+      "why": "עם כמה נקודות מינימום הוא עלול להתכנס לשגויה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "איזה חלק מהקטע התוחם נשמר בכל צעד של חתך הזהב?",
+      "opts": [
+        "כ־⁦50%⁩",
+        "כ־⁦38.2%⁩",
+        "כ־⁦61.8%⁩",
+        "כ־⁦10%⁩"
+      ],
+      "ok": 2,
+      "why": "הגורם הוא ⁦(√5 − 1)/2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "ירידה במורד הגרדיאנט נעה בכיוון…",
+      "opts": [
+        "הגרדיאנט החיובי",
+        "הקואורדינטה הגדולה ביותר",
+        "הגרדיאנט השלילי",
+        "נקודת ההתחלה"
+      ],
+      "ok": 2,
+      "why": "הגרדיאנט מצביע במעלה המדרון.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "⁦f(x) = x²⁩, ‏⁦x = 4⁩ ו־⁦α = 0.25⁩. צעד אחד של ירידה במורד הגרדיאנט נותן…",
+      "opts": [
+        "⁦2⁩",
+        "⁦−4⁩",
+        "⁦3⁩",
+        "⁦0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦4 − 0.25 × 8 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "⁦f(x) = x²⁩ ו־⁦α = 1.5⁩. מה עושה ירידה במורד הגרדיאנט?",
+      "opts": [
+        "היא מתכנסת בצעד אחד",
+        "היא מתכנסת לאט",
+        "היא מתבדרת",
+        "היא נשארת במקום"
+      ],
+      "ok": 2,
+      "why": "כל צעד כופל את x ב־⁦1 − 2 × 1.5 = −2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "למציאת מינימום, שיטת ניוטון פותרת…",
+      "opts": [
+        "⁦f = 0⁩",
+        "⁦f = 1⁩",
+        "⁦∇f = 0⁩",
+        "ההסיאן = ⁦0⁩"
+      ],
+      "ok": 2,
+      "why": "בנקודת מינימום חלקה הגרדיאנט הוא אפס.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "לנקודה ⁦f′ = 0⁩ ו־⁦f″ > 0⁩. היא…",
+      "opts": [
+        "מקסימום מקומי",
+        "מינימום מקומי",
+        "לעולם לא פתרון",
+        "תמיד הנקודה הנמוכה מכולן"
+      ],
+      "ok": 1,
+      "why": "העקומה מתעקלת שם כלפי מעלה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "הערך העצמי ששיטת החזקה מוצאת הוא…",
+      "opts": [
+        "הקרוב ביותר לאפס",
+        "הגדול ביותר בגודלו",
+        "הקרוב ביותר ל־1",
+        "הממוצע של כולם"
+      ],
+      "ok": 1,
+      "why": "כפל חוזר גורם לחלק הזה של הווקטור לנצח.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "למטריצה ערכים עצמיים 5 ו־1. בשיטת החזקה, החלק הלא רצוי מוכפל בכל צעד בערך ב…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦1/5⁩",
+        "⁦1/25⁩",
+        "⁦5⁩"
+      ],
+      "ok": 1,
+      "why": "היחס הוא |λ₂/λ₁|.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "עבור ⁦A = [[2, 0], [0, 7]]⁩, שיטת החזקה מ־(1, 1) מתקרבת לערך העצמי…",
+      "opts": [
+        "⁦7⁩",
+        "⁦2⁩",
+        "⁦9⁩",
+        "⁦14⁩"
+      ],
+      "ok": 0,
+      "why": "הוא הגדול ביותר בגודלו.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "⁦v = (1, 1)⁩ ו־⁦A = [[2, 1], [1, 2]]⁩. מנת ריילי היא…",
+      "opts": [
+        "⁦6⁩",
+        "⁦1.5⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ],
+      "ok": 3,
+      "why": "⁦vᵀAv = 6⁩ ו־⁦vᵀv = 2⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "משימה צריכה ⁦6 × 10¹⁵ flops⁩ ורצה בקצב מתמשך של ⁦2 × 10¹⁵ flops⁩ לשנייה. היא נמשכת…",
+      "opts": [
+        "⁦30 s⁩",
+        "⁦12 s⁩",
+        "⁦3 s⁩",
+        "⁦0.33 s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦6/2 = 3.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "מה מתאר חוק אמדל?",
+      "opts": [
+        "איך עבודה סדרתית מגבילה האצה מקבילית",
+        "כמה ספרות מחזיק מספר בנקודה צפה",
+        "איך שגיאת העיגול גדלה עם n",
+        "איך מחירי הזיכרון יורדים"
+      ],
+      "ok": 0,
+      "why": "החלק שאי אפשר לפצל קובע תקרה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "תוכנית היא ⁦10%⁩ סדרתית. לא משנה כמה מעבדים מוסיפים, ההאצה שלה נשארת מתחת ל…",
+      "opts": [
+        "⁦10⁩",
+        "⁦100⁩",
+        "⁦1.1⁩",
+        "⁦90⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/0.10 = 10.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "חצי מתוכנית הוא סדרתי. על 2 מעבדים ההאצה הטובה ביותר שלה היא בערך…",
+      "opts": [
+        "⁦4.00⁩",
+        "⁦2.00⁩",
+        "⁦1.50⁩",
+        "⁦1.33⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/(0.5 + 0.25) = 1.33.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "בדיקת קוד מול בעיה שתשובתה המדויקת ידועה היא…",
+      "opts": [
+        "אקסטרפולציה",
+        "אופטימיזציה",
+        "תיקוף",
+        "אימות"
+      ],
+      "ok": 3,
+      "why": "הוא שואל אם המשוואות נפתרות נכון.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "השוואת מודל אקלים לטמפרטורות מדודות היא…",
+      "opts": [
+        "הידור",
+        "נרמול",
+        "אימות",
+        "תיקוף"
+      ],
+      "ok": 3,
+      "why": "הוא שואל אם המשוואות מתארות היטב מספיק את העולם האמיתי.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "פטהפלופ אחד הוא…",
+      "opts": [
+        "⁦10¹⁸⁩ פעולות בשנייה",
+        "⁦10¹⁵⁩ פעולות בשנייה",
+        "⁦10¹²⁩ פעולות בשנייה",
+        "⁦10⁹⁩ פעולות בשנייה"
+      ],
+      "ok": 1,
+      "why": "המחשבים התאומים של NOAA מדורגים ב־14.5 פטהפלופ כל אחד.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "מדוע תוכניות אמיתיות רצות הרבה מתחת למהירות המדורגת של מחשב?",
+      "opts": [
+        "תוכניות רצות בדיוק יחיד",
+        "גם העברת נתונים לוקחת זמן",
+        "הדירוג סופר רק חיבורים",
+        "השעון נעצר בין הצעדים"
+      ],
+      "ok": 1,
+      "why": "מעבדים ממתינים לעתים קרובות לזיכרון וזה לזה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "אופטימיזציה, ערכים עצמיים וחישוב בקנה מידה גדול",
+      "q": "ירידה במורד הגרדיאנט ושיטת ניוטון יכולות שתיהן להיעצר ב…",
+      "opts": [
+        "מינימום מקומי שאינו הנמוך ביותר",
+        "קצה הזיכרון של המחשב",
+        "נקודה שבה f אינה מוגדרת",
+        "כל נקודה עם גרדיאנט גדול"
+      ],
+      "ok": 0,
+      "why": "נסו כמה נקודות התחלה.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "גורם חתך הזהב",
+      "b": "⁦(√5 − 1)/2 ≈ 0.618.⁩"
+    },
+    {
+      "f": "הצטמצמות של חתך הזהב ב־10 צעדים",
+      "b": "לכ־0.0081 מהרוחב."
+    },
+    {
+      "f": "צעד של ירידה במורד הגרדיאנט",
+      "b": "⁦x − α∇f(x).⁩"
+    },
+    {
+      "f": "צעד α גדול מדי",
+      "b": "האיטרציה חורגת מהיעד ועלולה להתבדר."
+    },
+    {
+      "f": "שיטת ניוטון למציאת מינימום",
+      "b": "לפתור ∇⁦f = 0⁩ עם ההסיאן כנגזרת."
+    },
+    {
+      "f": "הסיאן",
+      "b": "מטריצת הנגזרות השניות."
+    },
+    {
+      "f": "מבחן למינימום מקומי במשתנה אחד",
+      "b": "⁦f′ = 0⁩ ו־⁦f″ > 0⁩."
+    },
+    {
+      "f": "שיטת החזקה",
+      "b": "לכפול ב־A שוב ושוב; הווקטור מתיישר עם הווקטור העצמי הדומיננטי."
+    },
+    {
+      "f": "המהירות של שיטת החזקה",
+      "b": "השגיאה מוכפלת בערך ב־|λ₂/λ₁| בכל צעד."
+    },
+    {
+      "f": "מנת ריילי",
+      "b": "⁦vᵀAv/(vᵀv)⁩, אומדן של הערך העצמי."
+    },
+    {
+      "f": "אומדן זמן הריצה",
+      "b": "מספר ה־flops חלקי קצב ה־flops המתמשך."
+    },
+    {
+      "f": "חוק אמדל",
+      "b": "⁦S = 1/(s + (1 − s)/N).⁩"
+    },
+    {
+      "f": "ההאצה הגדולה ביותר האפשרית",
+      "b": "⁦1/s⁩, עבור חלק סדרתי s."
+    },
+    {
+      "f": "אימות",
+      "b": "האם המשוואות נפתרות נכון?"
+    },
+    {
+      "f": "תיקוף",
+      "b": "האם אלה המשוואות הנכונות לעולם האמיתי?"
+    },
+    {
+      "f": "פטהפלופ",
+      "b": "⁦10¹⁵⁩ פעולות נקודה צפה בשנייה."
+    },
+    {
+      "f": "המהירות המדורגת של Dogwood ו־Cactus",
+      "b": "14.5 פטהפלופ כל אחד, 29 יחד."
+    },
+    {
+      "f": "הקיבולת הכוללת של NOAA באוגוסט 2023",
+      "b": "49 פטהפלופ."
+    },
+    {
+      "f": "מינימום מקומי",
+      "b": "נמוך מכל מה שקרוב אליו, אבל אולי לא הנמוך מכולם."
+    },
+    {
+      "f": "עדכוני GISTEMP",
+      "b": "בערך ב־10 בכל חודש."
+    }
+  ]
+}

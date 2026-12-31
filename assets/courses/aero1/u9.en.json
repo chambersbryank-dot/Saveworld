@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "For air (γ = 1.4), T₀/T at M = 1 is…",
+      "opts": [
+        "1.4",
+        "1.2",
+        "2.0",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 + 0.2 × 1² = 1.2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Supersonic flow without losses speeds up in a duct that is…",
+      "opts": [
+        "converging",
+        "diverging",
+        "closed",
+        "constant in area"
+      ],
+      "ok": 1,
+      "why": "dA/A = (M² − 1)dV/V, and M² − 1 is positive.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Across a normal shock at M₁ = 2 in air, p₂/p₁ is…",
+      "opts": [
+        "1.7",
+        "4.5",
+        "2.0",
+        "7.8"
+      ],
+      "ok": 1,
+      "why": "1 + (2.8/2.4) × (4 − 1) = 4.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Supercritical airfoils help jets cruise by…",
+      "opts": [
+        "weakening the shock over the wing",
+        "removing all lift",
+        "stopping air from compressing",
+        "raising the speed of sound"
+      ],
+      "ok": 0,
+      "why": "A weaker shock delays the sharp rise in drag.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Across a normal shock, total temperature…",
+      "opts": [
+        "becomes zero",
+        "stays the same",
+        "falls",
+        "rises"
+      ],
+      "ok": 1,
+      "why": "No heat or work is added, so c<sub>p</sub>T + V²/2 is unchanged.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Across a normal shock, total pressure…",
+      "opts": [
+        "falls",
+        "doubles",
+        "rises",
+        "stays the same"
+      ],
+      "ok": 0,
+      "why": "Entropy rises, and that lowers total pressure.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "An oblique shock with M₁ = 2.4 and β = 30° has a normal Mach number of…",
+      "opts": [
+        "2.08",
+        "0.60",
+        "1.20",
+        "2.40"
+      ],
+      "ok": 2,
+      "why": "M<sub>n1</sub> = 2.4 × sin 30° = 1.20.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Behind a weak oblique shock the flow is usually…",
+      "opts": [
+        "always subsonic",
+        "at rest",
+        "moving backward",
+        "still supersonic"
+      ],
+      "ok": 3,
+      "why": "Only the component square to the shock becomes subsonic.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "A Prandtl–Meyer expansion happens when supersonic flow…",
+      "opts": [
+        "turns into itself",
+        "slows below M = 1",
+        "turns away from itself",
+        "meets a blunt body"
+      ],
+      "ok": 2,
+      "why": "Turning into itself makes a shock instead.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Through a Prandtl–Meyer expansion, total pressure…",
+      "opts": [
+        "rises sharply",
+        "falls sharply",
+        "falls to zero",
+        "stays the same"
+      ],
+      "ok": 3,
+      "why": "The expansion is isentropic.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Through a Prandtl–Meyer expansion, the Mach number…",
+      "opts": [
+        "rises",
+        "stays the same",
+        "drops to 1",
+        "falls"
+      ],
+      "ok": 0,
+      "why": "Static pressure, temperature and density fall as the flow speeds up.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "The throat of a nozzle reaches M = 1 only when…",
+      "opts": [
+        "the back pressure is low enough to choke it",
+        "the inlet is supersonic",
+        "the nozzle is very long",
+        "the gas is heated"
+      ],
+      "ok": 0,
+      "why": "With a higher back pressure the whole nozzle stays subsonic.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "An area ratio A/A* = 1.5 in isentropic flow matches…",
+      "opts": [
+        "one Mach number only",
+        "one subsonic and one supersonic Mach number",
+        "only M = 1.5",
+        "no Mach number"
+      ],
+      "ok": 1,
+      "why": "Every A/A* above 1 has two solutions.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "The rule that air is incompressible below about M = 0.3 is based on density changes below about…",
+      "opts": [
+        "0.05%",
+        "30%",
+        "50%",
+        "5%"
+      ],
+      "ok": 3,
+      "why": "1.018^2.5 = 1.046, a change of about 4.6%.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "The critical Mach number is the free-stream Mach number at which…",
+      "opts": [
+        "the wing stalls",
+        "the whole flow is supersonic",
+        "drag becomes zero",
+        "some point on the body first reaches M = 1"
+      ],
+      "ok": 3,
+      "why": "Shocks and the sharp drag rise come at somewhat higher values.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Compared with the critical Mach number, the drag-divergence Mach number is usually…",
+      "opts": [
+        "a little higher",
+        "exactly 1",
+        "zero",
+        "much lower"
+      ],
+      "ok": 0,
+      "why": "Weak local supersonic flow adds little drag at first.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "For air at M = 2, p₀/p is about…",
+      "opts": [
+        "4.5",
+        "1.7",
+        "7.8",
+        "1.8"
+      ],
+      "ok": 2,
+      "why": "1.8^3.5 = 7.82.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "For M₁ = 2 in air, the Mach number behind a normal shock is…",
+      "opts": [
+        "0.50",
+        "1.41",
+        "1.00",
+        "0.58"
+      ],
+      "ok": 3,
+      "why": "M₂ = √(1.8/5.4) = 0.577.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "If a wedge turns supersonic flow more than the largest attached angle, the shock…",
+      "opts": [
+        "becomes an expansion",
+        "disappears",
+        "detaches and stands ahead of the wedge",
+        "moves into the wedge"
+      ],
+      "ok": 2,
+      "why": "A curved bow shock then forms in front.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Compressible Flow: Isentropic Relations and Shock Waves",
+      "q": "Air flows at M = 1.5 with ν = 11.9°. After turning 10° away from itself, ν is…",
+      "opts": [
+        "1.9°",
+        "119°",
+        "21.9°",
+        "10.0°"
+      ],
+      "ok": 2,
+      "why": "θ = ν(M₂) − ν(M₁), so ν(M₂) = 11.9 + 10 = 21.9°.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Total temperature ratio",
+      "b": "T₀/T = 1 + 0.2M², for air."
+    },
+    {
+      "f": "Total pressure ratio",
+      "b": "p₀/p = (1 + 0.2M²)^3.5, isentropic air."
+    },
+    {
+      "f": "Area–velocity relation",
+      "b": "dA/A = (M² − 1)dV/V."
+    },
+    {
+      "f": "Choked nozzle",
+      "b": "M = 1 at the throat; needs a low enough back pressure."
+    },
+    {
+      "f": "A/A* above 1",
+      "b": "Two Mach numbers: one subsonic, one supersonic."
+    },
+    {
+      "f": "A/A* at M = 2",
+      "b": "1.6875, for air."
+    },
+    {
+      "f": "Normal shock at M₁ = 2",
+      "b": "M₂ = 0.577, p₂/p₁ = 4.5."
+    },
+    {
+      "f": "Normal shock: what stays the same",
+      "b": "Total temperature."
+    },
+    {
+      "f": "Normal shock: what falls",
+      "b": "Mach number and total pressure."
+    },
+    {
+      "f": "Oblique shock",
+      "b": "Use M₁ sin β in the normal-shock relations."
+    },
+    {
+      "f": "M₂ behind an oblique shock",
+      "b": "M<sub>n2</sub>/sin(β − θ)."
+    },
+    {
+      "f": "Detached shock",
+      "b": "Forms when the turn is too large for an attached one."
+    },
+    {
+      "f": "Prandtl–Meyer expansion",
+      "b": "Isentropic turn away from the flow; M rises, p falls."
+    },
+    {
+      "f": "Turn angle in an expansion",
+      "b": "θ = ν(M₂) − ν(M₁)."
+    },
+    {
+      "f": "ν at M = 1",
+      "b": "Zero."
+    },
+    {
+      "f": "ν at M = 2",
+      "b": "26.38°, for air."
+    },
+    {
+      "f": "Incompressible rule of thumb",
+      "b": "M below about 0.3."
+    },
+    {
+      "f": "Critical Mach number, in words",
+      "b": "First local M = 1 on the body."
+    },
+    {
+      "f": "Drag-divergence Mach number",
+      "b": "Where drag starts to rise sharply; a little above critical."
+    },
+    {
+      "f": "Ways to delay the drag rise",
+      "b": "Wing sweep and supercritical airfoils."
+    }
+  ]
+}

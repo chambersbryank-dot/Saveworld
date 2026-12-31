@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "La regola dei trapezi sostituisce la curva tra due punti con…",
+      "opts": [
+        "una costante",
+        "una parabola",
+        "un segmento di retta",
+        "una spline cubica"
+      ],
+      "ok": 2,
+      "why": "L’area sotto ogni pezzo è un trapezio.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Per una funzione regolare, raddoppiare n nella regola di Simpson divide l’errore per circa…",
+      "opts": [
+        "16",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 0,
+      "why": "L’errore è proporzionale a h⁴.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Per una funzione regolare, triplicare n nella regola dei trapezi divide l’errore per circa…",
+      "opts": [
+        "81",
+        "3",
+        "9",
+        "27"
+      ],
+      "ok": 2,
+      "why": "L’errore è proporzionale a h².",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "La regola di Simpson richiede un numero di intervalli…",
+      "opts": [
+        "primo",
+        "pari",
+        "multiplo di 3",
+        "dispari"
+      ],
+      "ok": 1,
+      "why": "Ogni parabola copre due intervalli.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Stima ∫₀² x² dx con la regola di Simpson e n = 2.",
+      "opts": [
+        "8/3",
+        "4",
+        "3",
+        "2"
+      ],
+      "ok": 0,
+      "why": "(1/3)(0 + 4 × 1 + 4) = 8/3, che è esatto.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Stima ∫₀⁴ f dx con la regola dei trapezi da f(0) = 1, f(2) = 3 e f(4) = 5.",
+      "opts": [
+        "9",
+        "12",
+        "6",
+        "18"
+      ],
+      "ok": 1,
+      "why": "2 × (0.5 + 3 + 2.5) = 12.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "T₂ = 5.0 e T₄ = 4.4. Un passo di Romberg dà…",
+      "opts": [
+        "4.2",
+        "4.6",
+        "3.8",
+        "4.7"
+      ],
+      "ok": 0,
+      "why": "4.4 + (4.4 − 5.0)/3 = 4.2.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Il primo passo di Romberg sui risultati dei trapezi dà lo stesso numero di…",
+      "opts": [
+        "la quadratura di Gauss a 2 punti",
+        "l’integrale esatto",
+        "la regola del punto medio",
+        "la regola di Simpson"
+      ],
+      "ok": 3,
+      "why": "S₂ₙ = T₂ₙ + (T₂ₙ − Tₙ)/3.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Su [−1, 1], i punti di Gauss a 2 punti sono in…",
+      "opts": [
+        "±1/√3",
+        "0 e 1",
+        "±1/2",
+        "±1"
+      ],
+      "ok": 0,
+      "why": "Sono le radici di un polinomio di Legendre.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Fino a quale grado la quadratura di Gauss a 3 punti integra esattamente?",
+      "opts": [
+        "6",
+        "2",
+        "3",
+        "5"
+      ],
+      "ok": 3,
+      "why": "2 × 3 − 1 = 5.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Hai letture di velocità a tempi irregolari. Quale regola funziona direttamente?",
+      "opts": [
+        "La quadratura di Gauss",
+        "La regola dei trapezi",
+        "L’estrapolazione di Romberg",
+        "la regola di Simpson"
+      ],
+      "ok": 1,
+      "why": "Ogni trapezio può avere la sua larghezza.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "La regola dei trapezi applicata a una curva che piega verso l’alto dà un risultato…",
+      "opts": [
+        "troppo piccolo",
+        "esatto",
+        "negativo",
+        "troppo grande"
+      ],
+      "ok": 3,
+      "why": "I segmenti di retta stanno sopra la curva.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Si assorbe una potenza di 2 kW all’1 del pomeriggio, 4 kW alle 2 e 2 kW alle 3. Con la regola dei trapezi, l’energia usata è…",
+      "opts": [
+        "12 kWh",
+        "6 kWh",
+        "8 kWh",
+        "4 kWh"
+      ],
+      "ok": 1,
+      "why": "1 × (1 + 4 + 1) = 6 kWh.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "La regola di Simpson integra esattamente ogni polinomio fino al grado…",
+      "opts": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "ok": 2,
+      "why": "È un grado meglio di quanto suggeriscano le sue parabole.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Perché la quadratura di Gauss richiede meno punti?",
+      "opts": [
+        "Usa solo gli estremi",
+        "Ignora i pesi",
+        "Aggiunge un nuovo punto a ogni passo",
+        "Sceglie i punti oltre ai pesi"
+      ],
+      "ok": 3,
+      "why": "Due scelte libere per punto danno un grado di esattezza più alto.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Che legame c’è tra la media di f su [a, b] e il suo integrale?",
+      "opts": [
+        "L’integrale meno (b − a)",
+        "L’integrale moltiplicato per (b − a)",
+        "L’integrale diviso per (b − a)",
+        "L’integrale al quadrato"
+      ],
+      "ok": 2,
+      "why": "È la definizione di media su un intervallo.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Nella regola di Simpson composta, i primi punti interni hanno il peso…",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Lo schema è 1, 4, 2, 4, …, 4, 1.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "T₄ ha un errore di 0.012 su un integrale regolare. Qual è all’incirca l’errore di T₈?",
+      "opts": [
+        "0.00075",
+        "0.003",
+        "0.012",
+        "0.006"
+      ],
+      "ok": 1,
+      "why": "0.012/4 = 0.003.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "La NOAA costruisce ogni media mensile di Mauna Loa a partire…",
+      "opts": [
+        "da medie giornaliere basate su medie orarie",
+        "da una media annuale divisa per 12",
+        "da una retta adattata",
+        "da una sola lettura al mese"
+      ],
+      "ok": 0,
+      "why": "Si usano solo le ore con condizioni «di fondo».",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione numerica",
+      "q": "Una funzione ha un salto brusco dentro l’intervallo. Qual è un buon piano?",
+      "opts": [
+        "Ignorare i punti vicini",
+        "Applicare la regola di Simpson attraverso il salto",
+        "Dividere l’integrale nel punto del salto",
+        "Usare meno punti"
+      ],
+      "ok": 2,
+      "why": "Gli ordini d’errore valgono solo dove la funzione è regolare.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula della regola dei trapezi",
+      "b": "h[½f₀ + f₁ + … + f<sub>n−1</sub> + ½f<sub>n</sub>]."
+    },
+    {
+      "f": "Formula della regola di Simpson",
+      "b": "(h/3)[f₀ + 4f₁ + 2f₂ + … + 4f<sub>n−1</sub> + f<sub>n</sub>]."
+    },
+    {
+      "f": "Ordine dell’errore dei trapezi",
+      "b": "h², per f regolare."
+    },
+    {
+      "f": "Ordine dell’errore di Simpson",
+      "b": "h⁴, per f regolare."
+    },
+    {
+      "f": "Primo passo di Romberg",
+      "b": "T₂ₙ + (T₂ₙ − Tₙ)/3."
+    },
+    {
+      "f": "Punti di Gauss a 2 punti su [−1, 1]",
+      "b": "±1/√3, ciascuno con peso 1."
+    },
+    {
+      "f": "Esattezza di Gauss a n punti",
+      "b": "Grado 2n − 1."
+    },
+    {
+      "f": "Esattezza della regola di Simpson",
+      "b": "Grado 3."
+    },
+    {
+      "f": "Che cosa richiede la regola di Simpson",
+      "b": "Spaziatura uguale e un numero pari di intervalli."
+    },
+    {
+      "f": "Regola migliore per dati irregolari",
+      "b": "La regola dei trapezi, un intervallo alla volta."
+    },
+    {
+      "f": "Media di f su [a, b]",
+      "b": "L’integrale diviso per (b − a)."
+    },
+    {
+      "f": "T₄ per ∫₀¹ eˣ dx",
+      "b": "1.72722."
+    },
+    {
+      "f": "S₄ per ∫₀¹ eˣ dx",
+      "b": "1.718319."
+    },
+    {
+      "f": "Valore esatto di ∫₀¹ eˣ dx",
+      "b": "e − 1 = 1.71828."
+    },
+    {
+      "f": "Regola composta",
+      "b": "Una regola semplice usata su molti piccoli intervalli."
+    },
+    {
+      "f": "Quadratura",
+      "b": "Un altro nome dell’integrazione numerica."
+    },
+    {
+      "f": "Regola dei trapezi su una curva che piega verso l’alto",
+      "b": "Dà un valore troppo grande."
+    },
+    {
+      "f": "Pesi nella regola di Simpson",
+      "b": "1, 4, 2, 4, …, 4, 1."
+    },
+    {
+      "f": "Area sotto un grafico velocità–tempo",
+      "b": "La distanza percorsa."
+    },
+    {
+      "f": "Integrare attraverso un salto",
+      "b": "Dividere l’intervallo nel punto del salto."
+    }
+  ]
+}

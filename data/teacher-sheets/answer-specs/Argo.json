@@ -1,0 +1,36 @@
+{
+ "sheet": "Argo",
+ "source": "data/teacher-sheets/en/Argo.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "ARGO-CYCLE",
+   "ledger_id": "AMD-ARGO-001",
+   "inputs": {
+    "cycle_days": 10
+   },
+   "formula": "cycle_days",
+   "units": "days",
+   "expected": 10,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 10,
+   "wrong_patterns": [
+    "10 days at depth"
+   ],
+   "correct_patterns": [
+    "10-day (total )?cycle|approximately 10-day"
+   ],
+   "require_correct_in_english": true
+  }
+ ],
+ "citations": [
+  {
+   "id": "argo-faq",
+   "patterns": [
+    "argo\\.ucsd\\.edu"
+   ]
+  }
+ ]
+}

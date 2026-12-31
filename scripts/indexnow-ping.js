@@ -25,6 +25,8 @@ const args = process.argv.slice(2), send = args.includes('--send');
 const i = args.indexOf('--since');
 const sh = c => execSync(c, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
 const NOINDEX = new Set(['Project-R.html', '404.html', 'Community.html']);
+// Dec 19: verification files and the offline page are not content; never submit them to IndexNow.
+const SKIP = name => NOINDEX.has(name) || name === 'offline.html' || /^(?:google|yandex_)[0-9a-f]+\.html$/.test(name);
 const locs = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
 const sitemap = () => {
   if (!fs.existsSync('sitemap.xml')) return [];
@@ -35,7 +37,7 @@ const sitemap = () => {
       return fs.existsSync(rel) ? locs(fs.readFileSync(rel, 'utf8')) : [];
     }))];
   }
-  return [...new Set(locs(xml))];
+  return [...new Set(locs(xml))].filter(u => !SKIP(u.split('/').pop()));
 };
 let since = i >= 0 ? args[i + 1] : (fs.existsSync(STATE) ? fs.readFileSync(STATE, 'utf8').trim() : 'HEAD~1');
 let urls;
@@ -43,7 +45,7 @@ if (args.includes('--all')) urls = sitemap();
 else {
   try {
     const files = sh('git diff --name-only --diff-filter=AM ' + since + ' HEAD').split('\n')
-      .filter(f => (/^((fr|es|ar|it|he)\/)?[^/]+\.html$/.test(f) || /^assets\/teacher-sheets\/[^/]+\.pdf$/.test(f)) && !NOINDEX.has(f.split('/').pop()) && fs.existsSync(f));
+      .filter(f => (/^((fr|es|ar|it|he)\/)?[^/]+\.html$/.test(f) || /^assets\/teacher-sheets\/[^/]+\.pdf$/.test(f)) && !SKIP(f.split('/').pop()) && fs.existsSync(f));
     urls = files.map(f => SITE + (f.replace(/(^|\/)index\.html$/, '$1')));
     if (files.length && fs.existsSync('sitemap.xml')) urls.push(SITE + 'sitemap.xml');
     if (files.some(f => f.endsWith('.pdf')) && fs.existsSync('sitemap-teacher-sheets.xml')) urls.push(SITE + 'sitemap-teacher-sheets.xml');

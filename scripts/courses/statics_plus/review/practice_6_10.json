@@ -1,0 +1,153 @@
+{
+  "6": {
+    "tryits": [
+      [
+        "A pin-jointed roof model has a pin at A = (0, 0), a roller on a horizontal surface at B = (6, 0), and an apex at C = (3, 4), with coordinates in meters. Bars AB, AC, and BC are weightless. At C, apply 12 kN downward and 3 kN to the right. Find the support reactions and classify each bar force as tension or compression.",
+        "Find the reactions on the whole truss first. In the moment sum about A, the horizontal load has a 4 m lever arm. At each end joint, assume the bar forces pull away from the joint.",
+        "Take right, up, and counterclockwise as positive. About A, 6Bᵧ − 12(3) − 3(4) = 0, so Bᵧ = 8 kN. Force balance gives Aᵧ = 4 kN and Aₓ = −3 kN. Both inclines are 3–4–5 triangles. At A, 4 + (4/5)F(AC) = 0, so AC carries 5 kN in compression. The horizontal equation is −3 + F(AB) + (3/5)(−5) = 0, so AB carries 6 kN in tension. At B, 8 + (4/5)F(BC) = 0, so BC carries 10 kN in compression. Check at C: the compressed bars push a net 4 + 8 = 12 kN up and 3 − 6 = −3 kN horizontally, balancing both applied loads."
+      ],
+      [
+        "At joint J of a planar truss, the only connected bars point west, east, and north. The signed west-bar force is +9 kN (tension). With no load at J, find the east- and north-bar forces. Now add a 2 kN upward load at J. Find the new north-bar force without assuming the west-bar force is unchanged.",
+        "Write just the vertical balance first. Can either horizontal bar contribute to it? Then use the horizontal balance for the unloaded case.",
+        "Assume every unknown bar force is tensile. With no joint load, the vertical equation is F(north) = 0, since the other bars have no vertical components. The horizontal balance is F(east) − 9 = 0, so the east bar carries 9 kN in tension. With the upward load, F(north) + 2 = 0, giving 2 kN compression in the north bar independently of the horizontal forces. The unloaded result describes a load case, not permission to remove the bar."
+      ],
+      [
+        "A model truss has bottom joints A = (0, 0), B = (3, 0), C = (6, 0) and upper joints D = (3, 4), E = (6, 4), in meters. The weightless bars are AB, BC, AD, BD, BE, DE, and CE. A is a pin and C a roller on a horizontal surface. Downward joint loads are 8 kN at D and 4 kN at E. Use a section through BC, BE, and DE to find the three cut-bar forces.",
+        "Find the support reactions on the whole truss. Keep the right piece. Since the lines of BC and BE intersect at B, take moments about B first.",
+        "For the whole truss, 6Cᵧ − 8(3) − 4(6) = 0 gives Cᵧ = 8 kN; Aᵧ = 4 kN and Aₓ = 0. On the right piece, a tensile DE pulls left at height 4 m, a tensile BE pulls down-left with component ratios 3/5 and 4/5, and a tensile BC pulls left. About B, 8(3) − 4(3) + 4F(DE) = 0, so DE carries 3 kN in compression. Vertically, 8 − 4 − (4/5)F(BE) = 0, so BE carries 5 kN in tension. Horizontally, −F(BC) − (3/5)(5) − (−3) = 0; BC has zero force in this load case."
+      ]
+    ],
+    "glossary": [
+      ["Ideal pin-jointed truss", "An assembly of straight members whose ideal joints transfer forces; in the standard model, loads and reactions act only at the joints."],
+      ["Joint equilibrium", "Balancing the horizontal and vertical force components at an isolated planar truss joint."],
+      ["Tension sign convention", "Draw unknown bar forces pulling away from the joint or cut face; a negative result then indicates compression."],
+      ["Top chord", "The chain of members along the upper edge of a truss; a chord member’s force sign depends on the load and support arrangement."],
+      ["Web member", "A bar between the chords, commonly a vertical or diagonal that transfers load within the truss."],
+      ["Joint load", "An external load applied at a truss node rather than along the span of one member."],
+      ["Zero-force test", "An unloaded joint with two collinear bars and just one noncollinear bar has zero axial force in that third bar."],
+      ["Section cut", "An imaginary cut exposing internal bar forces; apply rigid-body equilibrium to one side of the cut."],
+      ["Truss count check", "For a stable, statically determinate planar truss, m + r = 2j, where m counts members, r reaction components, and j joints; the equality alone does not establish stability."]
+    ]
+  },
+  "7": {
+    "tryits": [
+      [
+        "A weightless horizontal display bracket runs from a wall pin A = (0, 0) to C = (4, 0), in meters. A weightless brace connects C to a second wall pin at (0, −3), with no intermediate bracing loads. A 600 N display hangs 3 m to the right of A. Find whether the brace is in tension or compression and find the horizontal and vertical wall reactions on the bracket at A.",
+        "Isolate the bracket rather than the entire assembly. The brace force at C must point along the brace, and its horizontal component has zero moment about A.",
+        "Taking moments about A gives 4Cᵧ − 600(3) = 0, so Cᵧ = 450 N upward. The brace must push C up and right, so it is in compression. Its axial force is 450/(3/5) = 750 N; its horizontal force on the bracket is (4/5)(750) = 600 N rightward. Balance the horizontal forces to get a 600 N leftward reaction at A. Balance the vertical forces to get 600 − 450 = 150 N upward at A. The bracket exerts the opposite force on the brace at C."
+      ],
+      [
+        "An ideal benchtop lever pivots at O. The effort is applied 0.36 m to the left of O, at 30° below the horizontal, pointing down and right. The workpiece pushes vertically down on the lever 0.09 m to the right of O. Neglect the lever’s weight. For an input force of 80 N, find the force the lever exerts on the workpiece and its direction, the force mechanical advantage, and the pin reaction on the lever.",
+        "Only the vertical component of the input contributes moment because both contact points lie on the horizontal line through O. The workpiece feels the opposite of the force it exerts on the lever.",
+        "The vertical input component is 80 sin 30° = 40 N down and the horizontal component is 80 cos 30° = 69.3 N right. About O, the effort gives 0.36(40) = 14.4 N·m counterclockwise. The required downward force from the workpiece is 14.4/0.09 = 160 N, so the lever exerts 160 N upward on the workpiece. The force mechanical advantage is 160/80 = 2; the distance ratio of 4 alone would omit the input angle. Force balance gives pin reactions of 69.3 N to the left and 200 N upward."
+      ],
+      [
+        "A tabletop pulley model uses a single ideal rope. Three vertical segments of that rope pull upward on the moving assembly: one dead end is fastened to it, and two segments pass around its moving pulley. The assembly weighs 12 N and its sample load weighs 60 N. Find the force needed to raise the assembly very slowly, the free-end rope travel for a 0.15 m lift, and the input work.",
+        "Count the rope pulls on the assembly, not the pulleys. When the assembly rises, how much shorter does each of its three supporting segments get?",
+        "The tension T is the same through the ideal rope. Vertical equilibrium gives 3T = 12 + 60 = 72 N, so the input force is 24 N. Each supporting segment shortens by 0.15 m; the free end must take up 3(0.15) = 0.45 m. Input work is 24(0.45) = 10.8 J. This equals the gain in gravitational potential energy of the assembly and sample, 72(0.15) = 10.8 J."
+      ]
+    ],
+    "glossary": [
+      ["Frame", "A connected structure designed primarily to support loads; at least one member has more than two force actions or an applied couple."],
+      ["Machine", "An arrangement of connected parts designed to transmit or change forces and motion."],
+      ["Multiforce member", "A part with force actions at more than two points, or with a force system that includes an applied couple; the axial two-force shortcut does not apply."],
+      ["Shared-pin force pair", "The equal and opposite forces that adjoining bodies exert on one another at the pin, shown on separate free-body diagrams."],
+      ["Brace line of action", "The line joining the two end joints of an ideal unloaded two-force brace, along which its end forces act."],
+      ["Effort arm", "The perpendicular distance from the effort’s line of action to the lever’s pivot."],
+      ["Force mechanical advantage", "The magnitude ratio of useful output force to applied input force for the arrangement and loading considered."],
+      ["Moving pulley", "A pulley that moves with the load assembly; count the rope forces on that assembly to determine ideal effort."],
+      ["Ideal rope", "A rope modeled as massless and inextensible; its tension is uniform when it moves over frictionless, negligible-inertia pulleys in the quasistatic model."]
+    ]
+  },
+  "8": {
+    "tryits": [
+      [
+        "A uniform rectangular panel is 80 mm wide and 60 mm high. Its lower-left corner is the datum. A 20 mm × 20 mm square hole is centered at (60, 40) mm. Find the centroid of the remaining panel.",
+        "Treat the removed area as a negative rectangle. Compute first moments about the datum before dividing by the remaining area.",
+        "The full rectangle has area 4,800 mm² and center (40, 30) mm. The hole contributes −400 mm² at (60, 40) mm. The net area is 4,400 mm²; the area-weighted x and y sums are 4,800(40) − 400(60) = 168,000 mm³ and 4,800(30) − 400(40) = 128,000 mm³. Divide by 4,400 mm² to get coordinates (38.18, 29.09) mm. The centroid moves away from the upper-right hole."
+      ],
+      [
+        "One face of a vertical rectangular test gate is exposed to freshwater and the other to air at the same atmospheric pressure as the free surface. The gate is 1.5 m wide, with top and bottom edges 1.0 m and 3.0 m below the water surface. For density 1,000 kg/m³ and g = 9.81 m/s², find the net force and its depth below the surface.",
+        "At depth h, a thin horizontal strip carries force dF = ρgh(1.5) dh. The depth of the resultant is the first moment of these strip forces divided by their sum.",
+        "Using gauge pressure, F = ρg(1.5)∫₁³ h dh = 1,000(9.81)(1.5)(4) = 58,860 N, normal to the gate toward the air. The moment about the horizontal line at the surface is ρg(1.5)∫₁³ h² dh. Therefore the depth is [(27 − 1)/3]/4 = 13/6 ≈ 2.167 m. The force acts lower than the area centroid (2.0 m) because pressure increases with depth. It is centered across the gate’s width."
+      ],
+      [
+        "A section 60 mm high has two horizontal flanges, each 60 mm wide by 10 mm thick, and a centered rectangular web 10 mm wide by 40 mm high between them. Find the area moment of inertia about the horizontal centroidal axis. Do not count any overlap.",
+        "Symmetry locates the axis at midheight. Only the flange centroids are offset from this horizontal axis.",
+        "The centroidal axis is 30 mm above the bottom. For each flange, its own horizontal centroidal moment is bh³/12 = 60(10³)/12 = 5,000 mm⁴. Its centroid is 25 mm from the section axis, so its total contribution is 5,000 + (60 × 10)(25²) = 380,000 mm⁴. The web is centered on the axis and contributes 10(40³)/12 = 53,333.3 mm⁴. The total is 813,333.3 mm⁴ (approximately 8.13 × 10⁵ mm⁴). The distance-squared terms explain why the flanges dominate."
+      ]
+    ],
+    "glossary": [
+      ["Composite-area centroid", "The average of the component centroid coordinates weighted by signed area, all measured from one datum."],
+      ["Datum", "A common reference point or axis from which every coordinate or distance in a calculation is measured."],
+      ["Negative-area method", "Subtract the area and area moments of a hole as though it were a component with negative area."],
+      ["First moment of area", "The integral of signed distance from an axis over the area; dividing by area locates the centroid relative to that axis."],
+      ["Pressure distribution", "Pressure as a function of position; hydrostatic gauge pressure grows linearly with depth in a liquid of uniform density."],
+      ["Center of pressure", "The point where a single resultant pressure force produces the same net force and moment as the distributed pressure on the plane."],
+      ["Centroidal axis", "An axis that passes through the centroid of the section; its orientation still matters."],
+      ["Second moment of area", "The integral of squared perpendicular distance from an axis over an area; its units are length to the fourth power."],
+      ["Parallel-axis theorem", "For parallel axes with one through the centroid, the second moment about the other is I = I(centroid) + Ad²."]
+    ]
+  },
+  "9": {
+    "tryits": [
+      [
+        "A simply supported beam spans 8 m from pin A to roller B. A uniform downward load of 3 kN/m acts only from x = 2 m to x = 6 m, with x measured from A toward B. Sketch or list shear V and bending moment M on the three open intervals and find the maximum sagging moment. Neglect self-weight.",
+        "The total strip load is centered on the beam. Before x = 2 m, shear is just the left reaction; inside the strip, each additional meter adds 3 kN of downward force.",
+        "The 12 kN total load acts at x = 4 m, so each reaction is 6 kN upward. Using x in meters and the unit’s sign convention: for 0 < x < 2, V = 6 kN and M = 6x kN·m; for 2 < x < 6, V = 6 − 3(x − 2) kN and M = 6x − 1.5(x − 2)² kN·m; for 6 < x < 8, V = −6 kN and M = 6(8 − x) kN·m. The shear changes from positive to negative at x = 4 m, where M = 24 − 6 = 18 kN·m. Moment is continuous at x = 2 and x = 6 and zero at both simple ends."
+      ],
+      [
+        "A 5 m cantilever is fixed at x = 0. A downward point load of 8 kN acts at x = 3 m and a counterclockwise couple of 4 kN·m acts at the free end. Using positive shear that would turn a segment clockwise and positive sagging moment, find V and M at x = 1 m and x = 4 m.",
+        "Use the right-hand piece at each cut. A positive sagging moment on that piece acts clockwise at the cut. The end couple contributes to moment even if no vertical force lies on that piece.",
+        "At x = 1 m the right-hand piece has the 8 kN downward load, so vertical balance requires 8 kN upward on its left cut face (V = +8 kN). Taking moments about the cut gives −M − 8(3 − 1) + 4 = 0, so M = −12 kN·m. At x = 4 m, no vertical load lies to the right, so V = 0. The end couple gives −M + 4 = 0, so M = +4 kN·m. The usual zero free-end moment applies only when no end couple is applied."
+      ],
+      [
+        "An ideal flexible cable spans 30 m between equal-height supports. It carries 0.8 kN per horizontal meter and has 3 m of midspan sag. Find the horizontal tension component, the tension 7.5 horizontal meters from midspan, and the greatest tension. Neglect cable weight separately from the specified load.",
+        "Start at the low point where the tangent is horizontal. The vertical component increases by the weight of the horizontal strip between that point and the section.",
+        "Symmetry places the lowest point at midspan. Taking moments for half the span, the 12 kN half-load acts 7.5 m from the support. The horizontal force at the midpoint has the 3 m sag as its lever arm, giving H = 12(7.5)/3 = 30 kN. At 7.5 m from the low point, the vertical component has magnitude 0.8(7.5) = 6 kN and T = √(30² + 6²) ≈ 30.59 kN. At each support the vertical component reaches 0.8(15) = 12 kN, so T is largest there, √(30² + 12²) ≈ 32.31 kN."
+      ]
+    ],
+    "glossary": [
+      ["Internal normal force", "The component of the cut-face force perpendicular to the cut; a positive tensile normal force pulls on the face."],
+      ["Internal shear force", "The force component parallel to the cut face; use the course’s sign convention when comparing opposite faces."],
+      ["Internal bending moment", "The couple exposed by a beam cut that balances moments on the isolated piece."],
+      ["Sagging moment", "The positive bending convention used in this unit, associated with a beam curving into a smile."],
+      ["Shear jump", "The abrupt shear change at a concentrated transverse force; its signed size follows the load sign convention."],
+      ["Moment jump", "The discontinuity in the bending-moment diagram caused by an applied concentrated couple."],
+      ["Piecewise load", "A load that changes expression along a beam; draw the diagrams interval by interval and match appropriate boundary values."],
+      ["Horizontal load intensity", "For the parabolic cable model, load measured per unit horizontal distance rather than along the cable itself."],
+      ["Cable sag", "The vertical drop from the support level to the cable’s low point for equal-height supports."],
+      ["Parabolic cable", "The ideal cable profile for a uniform vertical load per horizontal length; its tension’s horizontal component is constant when there is no distributed horizontal load."]
+    ]
+  },
+  "10": {
+    "tryits": [
+      [
+        "A rigid display crate weighs 500 N with its center of gravity over the middle of its 0.50 m base. It sits on a level surface with coefficient of static friction 0.40. The horizontal push is applied 0.90 m above the floor and increases slowly. Assuming a rigid crate and floor, does sliding or tipping occur first, and at what force?",
+        "Check two competing thresholds: the friction limit, and torque balance about the leading bottom edge when the normal resultant reaches that edge.",
+        "Before motion the normal force is 500 N, so the sliding threshold is 0.40(500) = 200 N. At incipient tipping, a push P creates moment 0.90P about the leading edge, and the weight supplies an opposing moment 500(0.25) = 125 N·m. Thus P = 125/0.90 ≈ 138.9 N. At that force the required friction still lies below 200 N. The crate begins tipping first, around 139 N, under this ideal model."
+      ],
+      [
+        "A 300 N test block sits on a ramp that rises 3 units per 4 horizontal units. The static friction coefficient is 0.80. A pull P points uphill at an angle above the ramp with sine 3/5 and cosine 4/5. Find P for impending uphill sliding, and verify that the block is still in contact. Ignore tipping.",
+        "Resolve the pull both along and perpendicular to the ramp. For impending uphill motion, friction acts downhill and its limit depends on the reduced normal force.",
+        "Weight components are 180 N downhill and 240 N into the ramp. The pull contributes 0.8P uphill and 0.6P away from the ramp, so N = 240 − 0.6P. At impending uphill motion, 0.8P − 180 − 0.80(240 − 0.6P) = 0, hence 1.28P = 372 and P ≈ 290.6 N. Then N ≈ 65.6 N is positive and the limiting friction is 52.5 N. The resulting uphill component 232.5 N balances 180 + 52.5 = 232.5 N downhill. At P = 0 the block can be at rest because 180 N is below the initial 192 N friction limit."
+      ],
+      [
+        "In a horizontal benchtop belt-friction model, a strap wraps a fixed round post with coefficient of static friction 0.25. The low-tension side is held at 80 N and the other side is pulled to 400 N. Find the minimum contact angle to prevent slip, in radians and turns. Is one full turn enough?",
+        "At the threshold, divide the tight-side tension by the slack-side tension and take the natural logarithm. Convert to turns only after finding the angle in radians.",
+        "At impending slip, the maximum ratio is exp(μβ). The required ratio is 400/80 = 5, so β ≥ ln(5)/0.25 ≈ 6.438 rad. This is 6.438/(2π) ≈ 1.025 turns. One turn gives a ratio exp(0.25 × 2π) ≈ 4.81, below 5, so a full turn alone is not enough in this ideal model."
+      ]
+    ],
+    "glossary": [
+      ["Static friction", "A tangential contact force that adjusts to balance equilibrium up to its available limit."],
+      ["Kinetic friction", "A contact force opposing relative sliding, often modeled as μₖN while the surfaces slide."],
+      ["Impending motion", "The limiting equilibrium just before a specified kind of movement starts; use equality in the relevant friction limit only at this threshold."],
+      ["Coefficient of static friction", "The dimensionless ratio of the greatest available static friction to the normal contact force in the Coulomb model."],
+      ["Angle of repose", "The slope angle at which a resting object would begin sliding in the simple slope model with no other applied loads and no tipping."],
+      ["Incipient tipping", "The condition when the contact resultant reaches the edge about which the body would rotate if loading increased."],
+      ["Tipping edge", "The boundary of the support footprint about which the body begins to rotate during tipping."],
+      ["Wrap angle", "The total angle subtended by rope or belt contact around a post; use radians in the capstan equation."],
+      ["Tight side", "The side with higher tension at impending rope or belt slip; the lower-tension side is the slack side."]
+    ]
+  }
+}

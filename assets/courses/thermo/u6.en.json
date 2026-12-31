@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A cyclic engine absorbs 800 J from a warm reservoir and rejects 520 J to a cooler one. What net work does it deliver per cycle?",
+      "opts": [
+        "800 J",
+        "280 J",
+        "520 J",
+        "1,320 J"
+      ],
+      "ok": 1,
+      "why": "The working fluid returns to its initial state, so its net energy change is zero. Net work output is 800 − 520 = 280 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A small engine delivers 90 J of work per cycle at 30% thermal efficiency. How much heat enters per cycle from its hot source?",
+      "opts": [
+        "300 J",
+        "63 J",
+        "390 J",
+        "27 J"
+      ],
+      "ok": 0,
+      "why": "The efficiency is output work divided by hot-source heat input. Solving for input gives 90/0.30 = 300 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "An engine rejects 60% of the heat that enters from its hot source. What is its thermal efficiency?",
+      "opts": [
+        "40%",
+        "67%",
+        "60%",
+        "160%"
+      ],
+      "ok": 0,
+      "why": "The remaining fraction leaves as net work: 1 − 0.60 = 0.40.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "What is the reversible engine efficiency between reservoirs at 540 K and 300 K?",
+      "opts": [
+        "24.0%",
+        "80.0%",
+        "55.6%",
+        "44.4%"
+      ],
+      "ok": 3,
+      "why": "Use 1 − 300/540 = 0.4444. Temperatures in the ratio must be absolute.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "What is the Carnot efficiency for reservoirs at 75 °C and 25 °C?",
+      "opts": [
+        "66.7%",
+        "6.7%",
+        "83.9%",
+        "14.4%"
+      ],
+      "ok": 3,
+      "why": "The hot reservoir is 348.15 K and the cold reservoir is 298.15 K. Their difference is 50 K, so the bound is 50/348.15, about 14.4%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A design claims to take in 100 W of heat at 500 K, reject 45 W at 300 K, and deliver 55 W of shaft work in steady cyclic operation. What is the correct verdict?",
+      "opts": [
+        "The first law fails because 100 W enters and only 55 W leaves.",
+        "The first and second laws both permit the design because it rejects some heat.",
+        "Energy balances, but the claimed efficiency exceeds the Carnot limit.",
+        "The design is possible because 55% is below 100%."
+      ],
+      "ok": 2,
+      "why": "The outputs add to 100 W, but the claimed 55% exceeds 1 − 300/500 = 40%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "Which proposed cyclic device is directly forbidden by the Kelvin–Planck statement?",
+      "opts": [
+        "A device that uses electrical work to deliver heat to a warmer room.",
+        "A paddle that dissipates shaft work into heat in a single reservoir.",
+        "A device with no net effect except receiving heat from a single reservoir and delivering an equal amount of work.",
+        "A device that absorbs heat at one temperature, rejects some at a lower temperature, and produces work."
+      ],
+      "ok": 2,
+      "why": "Kelvin–Planck rules out complete conversion of single-source heat to work as the sole effect of a cycle. Work can dissipate into heat in the opposite direction.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "Which proposed cyclic outcome directly violates the Clausius statement?",
+      "opts": [
+        "Heat moves from warm water into a cooler room without a motor.",
+        "A heater converts electrical work into heat in a room.",
+        "Heat moves from a colder tank to a warmer tank with no work input or other net change.",
+        "A refrigerator removes heat from a cool cabinet using electrical work."
+      ],
+      "ok": 2,
+      "why": "Moving heat uphill in temperature is permitted only if some other effect supplies the needed driving input; the proposed sole effect is forbidden.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A refrigerator has COP 3.0 and draws 1.20 kW. What cooling rate does it supply?",
+      "opts": [
+        "4.80 kW",
+        "3.60 kW",
+        "1.20 kW",
+        "0.40 kW"
+      ],
+      "ok": 1,
+      "why": "Cooling is COP multiplied by work-input rate: 3.0 × 1.20 = 3.60 kW. The 4.80 kW value would be heat rejection.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A heat pump delivers 7.5 kWh of heat indoors while removing 5.0 kWh outdoors. What is its heating COP?",
+      "opts": [
+        "2.0",
+        "1.5",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 3,
+      "why": "The required work is 7.5 − 5.0 = 2.5 kWh; heating COP is 7.5/2.5 = 3.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "The same reverse cycle has a refrigeration COP of 2.3 when its cooling is counted as the product. What is the COP when its heating is counted as the product?",
+      "opts": [
+        "2.3",
+        "3.3",
+        "5.3",
+        "1.3"
+      ],
+      "ok": 1,
+      "why": "Heat delivered on the warm side equals heat removed on the cool side plus input work. Dividing by that work adds one to the COP.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "An ideal reversible refrigerator removes 6.0 kW at 270 K and rejects heat at 300 K. What is the minimum work-input rate?",
+      "opts": [
+        "0.667 kW",
+        "6.00 kW",
+        "0.600 kW",
+        "54.0 kW"
+      ],
+      "ok": 0,
+      "why": "The Carnot cooling COP is 270/(300 − 270) = 9.0; the work input is 6.0/9.0 = 0.667 kW.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "What is the greatest possible heating COP for a heat pump operating only between 280 K outdoors and 315 K indoors?",
+      "opts": [
+        "8.0",
+        "9.0",
+        "0.111",
+        "1.125"
+      ],
+      "ok": 1,
+      "why": "Heating credits the hot-side heat transfer, so the reversible bound is 315/(315 − 280) = 9.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "An ideal heat pump still delivers heat at 310 K, but its cold-source temperature rises from 260 K to 280 K. What happens to its reversible heating COP?",
+      "opts": [
+        "It rises because the temperature lift shrinks.",
+        "It stays fixed because the hot-side temperature stays fixed.",
+        "It becomes exactly one because the two temperatures are closer.",
+        "It falls because the heat source is warmer."
+      ],
+      "ok": 0,
+      "why": "In T(H)/[T(H) − T(L)], the numerator stays fixed and the denominator decreases from 50 K to 30 K.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "Two reversible heat engines run between the same two reservoirs using different working fluids. How do their thermal efficiencies compare?",
+      "opts": [
+        "The engine with larger work output has higher efficiency regardless of heat input.",
+        "The fluid with greater heat capacity guarantees higher efficiency.",
+        "Their efficiencies are equal.",
+        "The engine with smaller mass flow always has higher efficiency."
+      ],
+      "ok": 2,
+      "why": "All reversible two-reservoir engines have the same efficiency at those reservoir temperatures. Power or work per cycle can still differ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "Which process is necessarily irreversible even if its surroundings are otherwise idealized?",
+      "opts": [
+        "An ideal frictionless, quasi-static adiabatic compression.",
+        "A reversible isothermal expansion with an infinitesimal thermal driving difference.",
+        "A quasi-static compression of an ideal gas without friction or gradients.",
+        "Direct heat transfer across a finite temperature difference."
+      ],
+      "ok": 3,
+      "why": "Heat transfer across a finite temperature difference cannot reverse without a compensating effect and generates entropy.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "What is the net change in the working fluid’s internal energy after one complete thermodynamic cycle?",
+      "opts": [
+        "Zero",
+        "Equal to heat input from the hot source",
+        "Equal to heat rejected to the cold sink",
+        "Equal to work output"
+      ],
+      "ok": 0,
+      "why": "Internal energy is a state property; the working fluid returns to its starting state even while heat and work cross its boundary.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "For an ideal heat engine with hot reservoir held at 600 K, what happens when its sink temperature rises from 300 K to 360 K?",
+      "opts": [
+        "The reversible efficiency remains 50%.",
+        "The reversible efficiency falls to 10%.",
+        "The reversible efficiency decreases from 50% to 40%.",
+        "The reversible efficiency increases from 50% to 60%."
+      ],
+      "ok": 2,
+      "why": "With the same hot temperature, 1 − T(L)/T(H) changes from 1 − 0.50 to 1 − 0.60.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "Which sequence of process types makes up a Carnot cycle?",
+      "opts": [
+        "Four constant-pressure processes.",
+        "Two constant-volume processes and two irreversible adiabatic processes.",
+        "One isothermal process and three throttling processes.",
+        "Two reversible isothermal processes and two reversible adiabatic processes."
+      ],
+      "ok": 3,
+      "why": "Heat is exchanged reversibly on two isotherms, and reversible adiabatic legs connect their endpoint temperatures without heat transfer.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "The Second Law: Heat Engines, Refrigerators and Carnot Limits",
+      "q": "A cyclic engine takes in 1,000 J and delivers 400 J of net work. All of that work drives a refrigerator with cooling COP 2.0. How much heat does the refrigerator remove from its cold space per engine cycle?",
+      "opts": [
+        "600 J",
+        "800 J",
+        "1,400 J",
+        "200 J"
+      ],
+      "ok": 1,
+      "why": "Only the engine’s 400 J of work powers the refrigerator. Its cold-side heat removal is 2.0 × 400 = 800 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Kelvin–Planck statement",
+      "b": "A cycle cannot have as its sole net effect converting heat from one reservoir entirely into work."
+    },
+    {
+      "f": "Clausius statement of the second law",
+      "b": "A cyclic device cannot have as its sole net effect transferring heat from cold to hot."
+    },
+    {
+      "f": "Hot-source heat in an engine",
+      "b": "It is the input energy that supplies both useful cycle work and the heat sent to the colder reservoir."
+    },
+    {
+      "f": "Role of the cold sink in an engine",
+      "b": "It accepts the rejected heat required for the two-reservoir cycle to repeat while producing work."
+    },
+    {
+      "f": "Meaning of net engine work",
+      "b": "Subtract all work inputs from all work outputs over one complete cycle; for the two-heat-transfer model this is hot input minus cold rejection."
+    },
+    {
+      "f": "Thermal-efficiency denominator",
+      "b": "Use energy absorbed as heat from the hot source rather than the heat rejected or net heat exchanged."
+    },
+    {
+      "f": "Cooling duty of a refrigerator",
+      "b": "The useful effect for refrigeration is heat removed from the cold compartment."
+    },
+    {
+      "f": "Heating duty of a heat pump",
+      "b": "The useful effect for heating is heat delivered at the warm side, which includes transferred heat and the work input."
+    },
+    {
+      "f": "Why a COP can exceed one",
+      "b": "The work moves existing energy; the counted heat transfer can exceed the work without creating energy."
+    },
+    {
+      "f": "Difference between heating and cooling COP",
+      "b": "For the same reverse cycle and work input, heating COP is exactly one greater than cooling COP."
+    },
+    {
+      "f": "Meaning of temperature lift",
+      "b": "The warm-side absolute temperature minus the cold-side temperature. Greater lift lowers the reversible COP when the hot-side temperature is fixed."
+    },
+    {
+      "f": "Temperature scale in the Carnot ratio",
+      "b": "Use kelvin for absolute temperatures; a Celsius ratio is shifted by 273.15 and is not meaningful here."
+    },
+    {
+      "f": "Three uses of a reversible benchmark",
+      "b": "It supplies the upper efficiency bound for an engine, upper cooling COP for a refrigerator, and upper heating COP for a heat pump."
+    },
+    {
+      "f": "Reversibility criterion",
+      "b": "It would be possible to restore both system and surroundings to their original conditions without other changes."
+    },
+    {
+      "f": "A common mechanical irreversibility",
+      "b": "Friction converts organized mechanical energy into dispersed internal energy, limiting recovery as useful work."
+    },
+    {
+      "f": "What a cycle does not accumulate",
+      "b": "The working fluid’s state properties return to their original values; heat and work can still have nonzero cyclic totals."
+    },
+    {
+      "f": "Carnot heat-transfer legs",
+      "b": "The two reversible isotherms exchange heat while the working fluid is at the corresponding reservoir temperature in the reversible limit."
+    },
+    {
+      "f": "Carnot connecting legs",
+      "b": "The reversible adiabatic stages link the two isothermal temperatures without transferring heat."
+    },
+    {
+      "f": "Rejecting heat is not proof of second-law compliance",
+      "b": "An engine can reject some heat yet still claim too much work; compare its efficiency with the reversible bound."
+    },
+    {
+      "f": "What power does not tell you about an engine",
+      "b": "Power is work delivered per unit time; without heat-input rate it does not determine thermal efficiency."
+    }
+  ]
+}

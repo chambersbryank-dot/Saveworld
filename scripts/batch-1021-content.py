@@ -24,7 +24,8 @@ LOGS = 'https://island.is/en/o/land-and-forest-iceland'
 EMA = ('https://www.space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mission-to-the-asteroid-belt', 'UAE Space Agency, Emirates Mission to the Asteroid Belt')
 EMAH3 = ('https://space.gov.ae/en/media-center/news/10/10/2024/uae-to-partner-with-mitsubishi-heavy-industries-again-for-next-emirati-national-mission', 'UAE Space Agency, UAE to partner with Mitsubishi Heavy Industries for the next Emirati national mission (Oct. 2024)')
 ORX = ('https://www.iucn.org/content/a-grain-hope-desert', 'IUCN, A grain of hope in the desert (June 2011)')
-AZR = ('https://www.worldwetlandsday.org/web/wwd2021/story/-/detail/restoration-of-the-azraq-wetland-jordan', 'World Wetlands Day (Ramsar), Restoration of the Azraq Wetland, Jordan (May 2021)')
+AZR = ('https://www.iwra.org/wp-content/uploads/2021/07/Kilani-Restoration-of-Azraq-Oasis-short-v1.pdf', 'IWRA Groundwater Task Force, Azraq Oasis Restoration (Kilani, 30 June 2021)')
+AZR04 = ('https://www.greendestinations.org/azraq-wetland-reserve-azraq-oasis-restoration-and-socioeconomic-development/', 'Green Destinations, Azraq Wetland Reserve – Jordan')
 RSCN = 'https://www.rscn.org.jo/'
 OKA = ('https://whc.unesco.org/en/list/1432/', 'UNESCO World Heritage Centre, Okavango Delta')
 GOR18 = ('https://iucn.org/news/species/201811/fin-whale-mountain-gorilla-recovering-thanks-conservation-action-iucn-red-list', 'IUCN, Fin Whale, Mountain Gorilla recovering thanks to conservation action (Nov. 2018)')
@@ -169,7 +170,7 @@ PAGES = [
   img=('Azraq_Wetland_Reserve_48.jpg', 1920, 1440, 'Still water and reeds in the Azraq Wetland Reserve, Jordan'),
   credit='Mohammad hajeer via Wikimedia Commons (Azraq Wetland Reserve, CC BY-SA 4.0)',
   hook="A desert oasis that nearly vanished is getting its water, fish and birds back.",
-  wow=("Over-pumping shrank the Azraq oasis to just 0.04% of the area it once covered (RSCN, via Ramsar World Wetlands Day).", AZR),
+  wow=("Over-pumping shrank the Azraq oasis to just 0.04% of the area it once covered (Green Destinations).", AZR04),
   lead='Since 1994, Jordan\'s Royal Society for the Conservation of Nature has been restoring the Azraq wetland in the eastern desert (RSCN).',
   eli=['Azraq is an oasis, a wet place in the middle of a desert in Jordan.',
        'People pumped out so much water that it almost dried up.',
@@ -179,7 +180,7 @@ PAGES = [
       ('When', 'Restoration began in 1994; about 650 killifish were reintroduced in December 2020.', AZR),
       ('Where', 'The Azraq Oasis, between limestone and basalt deserts in eastern Jordan.', AZR),
       ('Why', 'By 1992 the main springs had dried and the water table had fallen 12 metres below ground.', AZR)],
-  impact=('An oasis cut to 0.04% of its size is alive again. Restored pools now hold the endemic Azraq killifish, and migratory birds have come back (RSCN).', AZR),
+  impact=('An oasis cut to 0.04% of its size is alive again. Restored pools now hold the endemic Azraq killifish, and migratory birds have come back (RSCN).', AZR04),
   fact=('Fish Found Nowhere Else', 'The Azraq killifish (Aphanius sirhani) lives only in this oasis (RSCN).', AZR),
   people=('The reserve is now a source of income for around 60 local families (RSCN).', AZR),
   nature=('Kingfishers now visit the restored pools to feed on the killifish (RSCN).', AZR),

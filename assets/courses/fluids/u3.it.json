@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Acqua scorre a 2.0 m/s in un tubo da 100 mm che si restringe a 50 mm. La velocità nella parte stretta è…",
+      "opts": [
+        "8.0 m/s",
+        "0.50 m/s",
+        "1.0 m/s",
+        "4.0 m/s"
+      ],
+      "ok": 0,
+      "why": "L’area si riduce di un fattore 4, quindi per continuità la velocità è 4 volte più grande.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Quali condizioni richiede l’equazione di Bernoulli di base?",
+      "opts": [
+        "Qualsiasi flusso con una pompa tra i due punti",
+        "Moto turbolento con scambio di calore",
+        "Flusso stazionario, non viscoso e incomprimibile lungo una linea di corrente",
+        "Flusso non stazionario e viscoso attraverso le linee di corrente"
+      ],
+      "ok": 2,
+      "why": "Con attrito, pompe e turbine serve invece l’equazione dell’energia.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Ogni termine di p/(ρg) + V²/(2g) + z si misura in…",
+      "opts": [
+        "metri",
+        "pascal",
+        "joule",
+        "watt"
+      ],
+      "ok": 0,
+      "why": "Ogni termine è un carico, cioè energia per unità di peso di fluido.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "In un condotto orizzontale il flusso accelera in un restringimento. Per flusso ideale la sua pressione statica…",
+      "opts": [
+        "resta la stessa",
+        "diminuisce",
+        "aumenta",
+        "si annulla"
+      ],
+      "ok": 1,
+      "why": "A quota costante, un aumento del carico cinetico deve venire dal carico di pressione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Un getto esce da un foro 3.2 m sotto la superficie di un serbatoio aperto. Velocità ideale del getto?",
+      "opts": [
+        "7.9 m/s",
+        "31 m/s",
+        "63 m/s",
+        "5.6 m/s"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "L’acqua esce da un serbatoio attraverso un piccolo foro. La profondità del foro sotto la superficie diventa quattro volte più grande. La velocità ideale del getto diventa…",
+      "opts": [
+        "2 volte più grande",
+        "4 volte più grande",
+        "16 volte più grande",
+        "uguale a prima"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh), quindi V è proporzionale alla radice quadrata di h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "La pressione in un punto di ristagno supera quella statica di…",
+      "opts": [
+        "2ρV²",
+        "½ρV²",
+        "ρV",
+        "ρgz"
+      ],
+      "ok": 1,
+      "why": "Portare il flusso in quiete trasforma in pressione tutta la sua energia cinetica per unità di volume.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Un flusso stazionario ha una pompa tra i punti 1 e 2. Nell’equazione dell’energia la prevalenza della pompa…",
+      "opts": [
+        "resta fuori dall’equazione",
+        "si aggiunge all’energia nel punto 1",
+        "si sottrae dall’energia nel punto 1",
+        "si aggiunge alla perdita di carico"
+      ],
+      "ok": 1,
+      "why": "La pompa fornisce energia al fluido prima che raggiunga il punto 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "La linea dei carichi totali di un flusso reale in condotta senza pompa…",
+      "opts": [
+        "segue la quota del condotto",
+        "sale sempre nel verso del flusso",
+        "è sempre orizzontale",
+        "scende sempre nel verso del flusso"
+      ],
+      "ok": 3,
+      "why": "L’attrito riduce continuamente il carico totale. Solo una pompa può alzare la linea.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "La linea piezometrica si trova sotto la linea dei carichi totali di una quantità pari…",
+      "opts": [
+        "al carico geodetico",
+        "alla perdita di carico",
+        "al carico di pressione",
+        "al carico cinetico"
+      ],
+      "ok": 3,
+      "why": "La linea piezometrica è p/(ρg) + z, quindi manca V²/(2g).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Un impianto ha Q = 10 m³/s, H = 20 m e η = 0.90 (ρ = 1000 kg/m³). La sua potenza è circa…",
+      "opts": [
+        "177 kW",
+        "2.18 MW",
+        "1.77 MW",
+        "17.7 MW"
+      ],
+      "ok": 2,
+      "why": "P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Il rendimento di una pompa cala mentre Q e la prevalenza restano uguali. La potenza assorbita…",
+      "opts": [
+        "resta la stessa",
+        "cala",
+        "scende a zero",
+        "cresce"
+      ],
+      "ok": 3,
+      "why": "P = ρgQh/η, quindi una η minore richiede più potenza in ingresso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Acqua a 4.0 m/s ha un carico cinetico di circa…",
+      "opts": [
+        "0.41 m",
+        "8.0 m",
+        "1.63 m",
+        "0.82 m"
+      ],
+      "ok": 3,
+      "why": "V²/(2g) = 16/19.62 = 0.82 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "In un flusso stazionario incomprimibile in condotta, la portata volumetrica Q…",
+      "opts": [
+        "è massima dove il condotto è più stretto",
+        "cala per effetto dell’attrito",
+        "è la stessa in ogni sezione",
+        "è massima dove il condotto è più largo"
+      ],
+      "ok": 2,
+      "why": "La massa si conserva e la densità è costante, quindi AV è costante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Una linea di corrente è una linea ovunque…",
+      "opts": [
+        "a velocità costante",
+        "tangente alla velocità",
+        "a pressione costante",
+        "perpendicolare alla velocità"
+      ],
+      "ok": 1,
+      "why": "Per definizione, nessun fluido attraversa una linea di corrente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "In quale flusso linee di corrente, traiettorie e linee di fumo coincidono?",
+      "opts": [
+        "Solo moto turbolento",
+        "Flusso stazionario",
+        "Flusso non stazionario",
+        "Solo flusso comprimibile"
+      ],
+      "ok": 1,
+      "why": "Quando nulla cambia nel tempo, ogni particella che passa per un punto segue lo stesso percorso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Una pressione di 150 kPa in acqua (ρ = 1000 kg/m³) è un carico di pressione di circa…",
+      "opts": [
+        "1.53 m",
+        "153 m",
+        "15.3 m",
+        "150 m"
+      ],
+      "ok": 2,
+      "why": "150 000/(1000 × 9.81) = 15.3 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Applicare Bernoulli direttamente attraverso una turbina dà un risultato sbagliato perché…",
+      "opts": [
+        "la portata in massa cambia attraversandola",
+        "la gravità non agisce al suo interno",
+        "l’acqua diventa comprimibile in una turbina",
+        "la turbina toglie energia al flusso"
+      ],
+      "ok": 3,
+      "why": "L’equazione dell’energia aggiunge il salto della turbina per tener conto dell’energia sottratta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "La portata reale in un tubo di Venturi è un po’ minore di quella della formula ideale. La correzione si chiama…",
+      "opts": [
+        "coefficiente di efflusso",
+        "limite di Betz",
+        "coefficiente di resistenza",
+        "velocità d’attrito"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> è la portata reale divisa per quella ideale ed è di poco inferiore a 1 per un buon Venturi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, carichi e l’equazione dell’energia",
+      "q": "Il salto disponibile in un sito idroelettrico raddoppia a parità di portata e rendimento. La potenza…",
+      "opts": [
+        "resta la stessa",
+        "diventa 8 volte più grande",
+        "raddoppia",
+        "diventa 4 volte più grande"
+      ],
+      "ok": 2,
+      "why": "P = ηρgQH è direttamente proporzionale a H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Continuità per flusso incomprimibile in condotta",
+      "b": "Q = A₁V₁ = A₂V₂"
+    },
+    {
+      "f": "Equazione di Bernoulli in termini di carichi",
+      "b": "p/(ρg) + V²/(2g) + z = costante lungo una linea di corrente."
+    },
+    {
+      "f": "Quattro condizioni per Bernoulli",
+      "b": "Stazionario, non viscoso, incomprimibile e lungo una linea di corrente."
+    },
+    {
+      "f": "Carico cinetico",
+      "b": "V²/(2g), in metri."
+    },
+    {
+      "f": "Carico di pressione",
+      "b": "p/(ρg), in metri."
+    },
+    {
+      "f": "Legge di Torricelli",
+      "b": "V = √(2gh) per un getto a una profondità h sotto una superficie aperta."
+    },
+    {
+      "f": "Pressione di ristagno",
+      "b": "p + ½ρV²: la pressione dove il flusso viene portato in quiete."
+    },
+    {
+      "f": "Velocità da un tubo di Pitot statico",
+      "b": "V = √(2Δp/ρ)"
+    },
+    {
+      "f": "Equazione dell’energia con macchine e perdite",
+      "b": "p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>"
+    },
+    {
+      "f": "Linea dei carichi totali",
+      "b": "Grafico del carico totale: carichi di pressione, cinetico e geodetico insieme."
+    },
+    {
+      "f": "Linea piezometrica",
+      "b": "Grafico di p/(ρg) + z. Sta sotto la linea dei carichi totali di un carico cinetico."
+    },
+    {
+      "f": "Potenza idroelettrica prodotta",
+      "b": "P = ηρgQH"
+    },
+    {
+      "f": "Potenza assorbita da una pompa da portata e prevalenza",
+      "b": "P = ρgQh/η"
+    },
+    {
+      "f": "Che cosa misura un tubo di Venturi",
+      "b": "La portata, dalla caduta di pressione tra una sezione larga e una gola stretta."
+    },
+    {
+      "f": "Coefficiente di efflusso",
+      "b": "Portata reale divisa per portata ideale."
+    },
+    {
+      "f": "Linea di corrente",
+      "b": "Una linea ovunque tangente alla velocità in un dato istante."
+    },
+    {
+      "f": "Traiettoria",
+      "b": "Il percorso seguito nel tempo da una particella di fluido."
+    },
+    {
+      "f": "Linea di fumo",
+      "b": "La linea di tutte le particelle passate per uno stesso punto, come il colorante che esce da un ago."
+    },
+    {
+      "f": "Salto netto a una turbina",
+      "b": "Dislivello lordo meno le perdite di carico nella condotta."
+    },
+    {
+      "f": "Perché usare l’equazione dell’energia al posto di Bernoulli?",
+      "b": "Perché tiene conto di pompe, turbine e attrito."
+    }
+  ]
+}

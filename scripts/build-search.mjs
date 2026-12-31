@@ -14,7 +14,7 @@ import * as pagefind from 'pagefind';
 const SITE = path.resolve(process.argv[2] || '.');
 const OUT = path.resolve(process.argv[3] || SITE);
 const SKIP = new Set(['Search.html', '404.html', 'Project-R.html', 'Community.html', 'Find_a_Cleanup.html', 'SI_Helper.html', 'Cadets.html', 'Careers.html', 'Rawanes_Mission_Log.html']);  // Rawanes_Mission_Log.html: redirect page since Dec 14 2026 (archived). SI Helper retired. JROTC and Careers archived (noindex, off Teachers).
-const isPage = f => f.endsWith('.html') && !SKIP.has(path.basename(f)) && !/^google[0-9a-f]+\.html$/.test(path.basename(f));
+const isPage = f => f.endsWith('.html') && !SKIP.has(path.basename(f)) && !/^(?:google|yandex_)[0-9a-f]+\.html$/.test(path.basename(f));
 
 const files = [];
 for (const dir of ['', 'fr', 'es', 'ar', 'it', 'he']) {

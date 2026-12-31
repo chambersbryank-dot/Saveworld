@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "La moyenne de 3, 5 et 10 est…",
+      "opts": [
+        "5",
+        "6",
+        "18",
+        "9"
+      ],
+      "ok": 1,
+      "why": "(3 + 5 + 10)/3 = 6.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "La médiane de 7, 1, 4, 9 et 3 est…",
+      "opts": [
+        "4.8",
+        "7",
+        "4",
+        "3"
+      ],
+      "ok": 2,
+      "why": "Dans l’ordre : 1, 3, 4, 7, 9. La valeur du milieu est 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Dans une série, un relevé est saisi dix fois trop grand. Quel résumé change le moins ?",
+      "opts": [
+        "L’étendue",
+        "La médiane",
+        "La moyenne",
+        "La variance"
+      ],
+      "ok": 1,
+      "why": "La médiane dépend de l’ordre, pas de la distance de la valeur extrême.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "La variance d’échantillon divise la somme des carrés des écarts par…",
+      "opts": [
+        "n − 1",
+        "la moyenne",
+        "n + 1",
+        "2n"
+      ],
+      "ok": 0,
+      "why": "Cela corrige le fait de mesurer les écarts à x̄ et non à la vraie moyenne.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Les données sont en mètres. Unité de la variance :",
+      "opts": [
+        "sans unité",
+        "mètres par seconde",
+        "mètres carrés",
+        "mètres"
+      ],
+      "ok": 2,
+      "why": "Elle se construit avec les carrés des écarts. L’écart-type revient aux mètres.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Quelle part des données contient à peu près l’écart interquartile ?",
+      "opts": [
+        "Toutes",
+        "Un quart",
+        "La moitié",
+        "95 %"
+      ],
+      "ok": 2,
+      "why": "Il va du 25e au 75e centile.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Q1 = 12 et Q3 = 20. La borne supérieure de la règle de 1.5 IQR est…",
+      "opts": [
+        "20",
+        "32",
+        "24",
+        "28"
+      ],
+      "ok": 1,
+      "why": "20 + 1.5 × 8 = 32.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Une valeur a z = −2. Elle se trouve…",
+      "opts": [
+        "deux unités sous la moyenne",
+        "exactement au deuxième centile",
+        "deux quartiles sous la médiane",
+        "deux écarts-types sous la moyenne"
+      ],
+      "ok": 3,
+      "why": "z compte les écarts-types à partir de la moyenne, avec un signe.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Un histogramme a une longue queue à droite. En général…",
+      "opts": [
+        "la médiane est nulle",
+        "la moyenne est inférieure à la médiane",
+        "la moyenne égale la médiane",
+        "la moyenne est supérieure à la médiane"
+      ],
+      "ok": 3,
+      "why": "Les grandes valeurs de la queue tirent la moyenne vers le haut.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Que montre la boîte dans une boîte à moustaches ?",
+      "opts": [
+        "La moitié centrale des données",
+        "Toute l’étendue des données",
+        "La moyenne et un écart-type",
+        "Les valeurs aberrantes"
+      ],
+      "ok": 0,
+      "why": "La boîte va de Q1 à Q3, avec un trait à la médiane.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Toutes les valeurs d’une série augmentent de 5. L’écart-type…",
+      "opts": [
+        "augmente de 25",
+        "reste le même",
+        "est multiplié par 5",
+        "augmente de 5"
+      ],
+      "ok": 1,
+      "why": "Un décalage déplace la moyenne et laisse la dispersion inchangée.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Toutes les valeurs d’une série sont doublées. L’écart-type…",
+      "opts": [
+        "est multiplié par 4",
+        "reste le même",
+        "est divisé par deux",
+        "double"
+      ],
+      "ok": 3,
+      "why": "Les écarts doublent, donc s double. La variance est multipliée par 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Une valeur aberrante signalée doit être…",
+      "opts": [
+        "supprimée aussitôt",
+        "comptée deux fois",
+        "vérifiée avant toute décision",
+        "remplacée par la moyenne"
+      ],
+      "ok": 2,
+      "why": "C’est peut-être une erreur, ou peut-être le relevé le plus important de la série.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "La moyenne annuelle de la NOAA à Mauna Loa est passée de 414.21 ppm en 2020 à 427.35 ppm en 2025. La hausse est de…",
+      "opts": [
+        "13.14 ppm",
+        "3.53 ppm",
+        "12.14 ppm",
+        "2.63 ppm"
+      ],
+      "ok": 0,
+      "why": "427.35 − 414.21 = 13.14 ppm en cinq ans.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Laquelle est une variable qualitative ?",
+      "opts": [
+        "La profondeur d’un lac",
+        "La vitesse du vent",
+        "Le type de couverture du sol",
+        "Le nombre de tempêtes"
+      ],
+      "ok": 2,
+      "why": "Elle range les éléments en groupes et n’a pas de valeur numérique.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Une série a un écart-type de 0. Alors…",
+      "opts": [
+        "il n’y a que du bruit",
+        "la moyenne est nulle",
+        "la médiane est nulle",
+        "toutes les valeurs sont égales"
+      ],
+      "ok": 3,
+      "why": "Tous les écarts à la moyenne doivent être nuls.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Le 90e centile est la valeur…",
+      "opts": [
+        "qu’environ 90 % des données ne dépassent pas",
+        "qui égale 90 % de la moyenne",
+        "qu’environ 10 % des données ne dépassent pas",
+        "qui égale 90 % du maximum"
+      ],
+      "ok": 0,
+      "why": "Les centiles sont des positions dans les données triées.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Pourquoi tracer les données avant de calculer des résumés ?",
+      "opts": [
+        "Les graphiques donnent plus de décimales",
+        "Des formes différentes peuvent avoir la même moyenne et le même s",
+        "Les graphiques suppriment les valeurs aberrantes",
+        "Les résumés n’existent pas sans graphique"
+      ],
+      "ok": 1,
+      "why": "Les trous, l’asymétrie et les groupes disparaissent dans un seul nombre.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Un capteur indique toujours 2 °C de trop. Prendre plus de relevés…",
+      "opts": [
+        "laisse ce biais en place",
+        "change le biais en dispersion",
+        "divise le biais par deux",
+        "fait disparaître le biais en moyenne"
+      ],
+      "ok": 0,
+      "why": "La moyenne réduit la dispersion aléatoire, pas un décalage fixe.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Décrire les données : tendance centrale, dispersion et graphiques",
+      "q": "Pour 4, 4, 4, 4 et 9, la moyenne et la médiane sont, dans cet ordre…",
+      "opts": [
+        "5 et 5",
+        "4 et 4",
+        "4 et 5",
+        "5 et 4"
+      ],
+      "ok": 3,
+      "why": "La somme est 25, donc la moyenne est 5. La valeur du milieu est 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Moyenne d’échantillon",
+      "b": "x̄ = Σx/n, le point d’équilibre des données."
+    },
+    {
+      "f": "Comment trouver une médiane",
+      "b": "Trier les valeurs et prendre celle du milieu, ou la moyenne des deux du milieu."
+    },
+    {
+      "f": "Écart-type d’échantillon",
+      "b": "√(Σ(x − x̄)²/(n − 1)), dans l’unité des données."
+    },
+    {
+      "f": "Pourquoi n − 1",
+      "b": "Les écarts à x̄ sont un peu trop petits, et n − 1 corrige la variance en moyenne."
+    },
+    {
+      "f": "Étendue",
+      "b": "Plus grande valeur moins plus petite valeur."
+    },
+    {
+      "f": "Écart interquartile",
+      "b": "Q3 − Q1, la largeur de la moitié centrale."
+    },
+    {
+      "f": "Bornes pour les valeurs aberrantes",
+      "b": "Q1 − 1.5 IQR et Q3 + 1.5 IQR."
+    },
+    {
+      "f": "Ce que dit z",
+      "b": "À combien d’écarts-types de la moyenne se trouve une valeur."
+    },
+    {
+      "f": "Asymétrique à droite",
+      "b": "Une longue queue de grandes valeurs. La moyenne est en général au-dessus de la médiane."
+    },
+    {
+      "f": "Asymétrique à gauche",
+      "b": "Une longue queue de petites valeurs. La moyenne est en général au-dessous de la médiane."
+    },
+    {
+      "f": "Histogramme",
+      "b": "Des barres qui montrent combien de valeurs tombent dans chaque intervalle."
+    },
+    {
+      "f": "Boîte à moustaches",
+      "b": "Une boîte de Q1 à Q3, un trait à la médiane et des moustaches pour le reste."
+    },
+    {
+      "f": "Statistique robuste",
+      "b": "Que quelques valeurs extrêmes changent à peine, comme la médiane."
+    },
+    {
+      "f": "Effet d’une constante ajoutée",
+      "b": "La moyenne se décale et la dispersion reste la même."
+    },
+    {
+      "f": "Effet d’une multiplication par une constante",
+      "b": "La moyenne et s sont toutes deux multipliées (constante positive). La variance est multipliée par le carré."
+    },
+    {
+      "f": "Biais d’une mesure",
+      "b": "Une erreur fixe que davantage de relevés ne supprime pas."
+    },
+    {
+      "f": "Moyenne de 2, 4, 9",
+      "b": "5."
+    },
+    {
+      "f": "Médiane de 2, 4, 9, 11",
+      "b": "6.5."
+    },
+    {
+      "f": "Hausse moyenne du CO₂, 2021–2025",
+      "b": "2.628 ppm par an à Mauna Loa, d’après les moyennes annuelles de la NOAA."
+    },
+    {
+      "f": "Première étape avec toute nouvelle série de données",
+      "b": "Les tracer."
+    }
+  ]
+}

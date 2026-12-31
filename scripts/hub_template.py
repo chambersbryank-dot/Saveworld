@@ -181,10 +181,10 @@ HAND = {
         "בכל דף פתרון מופיעים הנתונים שלו עם מקורות.",
     ],
     ("", "Space.html"): [
-        "Space is part of Earth's environment.",
-        "This hub collects work that keeps orbit usable and moves some of Earth's load off the ground.",
-        "That work is debris-removal companies Astroscale and ClearSpace, orbital data centers, and Jupiter, the natural debris shield.",
-        "Each solution page carries its own sourced figures, with company figures labeled.",
+        "From orbit to ocean and ocean to orbit, space ties our world together.",
+        "Satellites watch our oceans, rivers, lakes, forests and ice.",
+        "Missions set out to explore oceans on distant moons.",
+        "Jupiter can shield Earth from some comets and can also send other objects inward.",
     ],
     ("fr", "Space.html"): [
         "L'espace fait partie de l'environnement de la Terre.",

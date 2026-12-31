@@ -1,304 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Clima",
-   "q": "Quemar 1 kg de combustible de aviación produce aproximadamente…",
-   "why": "El carbono del combustible se combina con oxígeno del aire.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "opts": [
-    "1 kg CO₂",
-    "3.16 kg CO₂",
-    "0.3 kg CO₂",
-    "10 kg CO₂"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Clima",
-   "q": "Las tres vías de la NASA hacia una aviación sostenible son…",
-   "why": "Según la lista de la NASA.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "opts": [
-    "tanques de combustible más grandes",
-    "aviones eficientes, SAF, operaciones e infraestructura",
-    "solo volar más bajo",
-    "solo ascensos más lentos"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Clima",
-   "q": "Si L/D sube un 10%, el combustible para el mismo viaje baja aproximadamente…",
-   "why": "Combustible ∝ 1/(L/D).",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "opts": [
-    "1%",
-    "9–10%",
-    "50%",
-    "0%"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Clima",
-   "q": "¿Qué proporción del total de gases de efecto invernadero de EE. UU. emiten los aviones cubiertos por la norma de la EPA?",
-   "why": "EPA: el 3% del total nacional.",
-   "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-greenhouse-gas-emissions-aircraft",
-   "srcName": "EPA",
-   "opts": [
-    "0.3%",
-    "3%",
-    "30%",
-    "50%"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "El combustible de aviación sostenible no emite CO₂ al quemarse.",
-   "why": "Emite CO₂ como el combustible convencional; la ventaja es que su carbono salió recientemente del aire, así que las emisiones de ciclo de vida son menores.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Los aviones eléctricos pronto reemplazarán a todos los reactores.",
-   "why": "La densidad energética de las baterías los limita, por ahora, a vuelos cortos y pequeños.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "El espacio es demasiado grande para contaminarse.",
-   "why": "Los desechos en las órbitas más usadas son un peligro real.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Clima",
-   "q": "¿De dónde sale 3.16? Modela el combustible de aviación como C₁₂H₂₃ y halla los kg de CO₂ por kg de combustible.",
-   "why": "≈ 3.16 kg de CO₂ por kg de combustible.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": 3.16,
-   "tol": 0.03,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Clima",
-   "q": "La NASA estima 620 millones de toneladas de combustible en 2050 con la eficiencia actual. ¿Cuánto CO₂ es eso? Da la respuesta en millón t.",
-   "why": "≈ 1959 millones de toneladas, en línea con las «cerca de 2000 megatoneladas» de la NASA.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": 1959,
-   "tol": 30,
-   "unit": "millón t"
-  },
-  {
-   "type": "num",
-   "topic": "Clima",
-   "q": "Un vuelo quema 5000 kg de combustible. ¿Cuánto CO₂ produce?",
-   "why": "≈ 15,800 kg.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": 15800,
-   "tol": 150,
-   "unit": "kg"
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Cerca de un 15%, ya que el CO₂ es proporcional al combustible quemado.",
-   "why": "Esto está escrito en la unidad. Si los motores se vuelven un 15% más eficientes en combustible, ¿en cuánto bajan aproximadamente las emisiones de CO₂ por viaje?",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Su energía por kilogramo está muy por debajo de la del combustible de aviación, y el compromiso de Breguet hace muy costoso el peso extra.",
-   "why": "Esto está escrito en la unidad. ¿Por qué las baterías actuales no pueden impulsar aviones de largo recorrido?",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "≈ 2.1 t de combustible y ≈ 6.7 t de CO₂ por vuelo (estimación simplificada).",
-   "why": "Esto está escrito en la unidad. Un vuelo quema 20 t de combustible. Una nueva ala eleva L/D de 17 a 19. Estima el combustible y el CO₂ ahorrados.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Esta unidad es el vínculo completo del curso con el planeta: cada ecuación de las unidades 3–7 es una palanca sobre el consumo de combustible, y el consumo de combustible es CO₂. Los ingenieros que saben hacer estos cálculos diseñan los aviones más limpios hacia los que trabajan la NASA y la industria.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "La EPA informa que los aviones cubiertos por su norma producen el 10% de las emisiones de gases de efecto invernadero del transporte en EE. UU., y la NASA señala que EE. UU. se comprometió en 2021 a lograr emisiones netas cero de gases de efecto invernadero en la aviación para 2050.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Quemar un kilogramo de combustible de aviación tipo queroseno produce unos 3.16 kg de CO₂, una cifra fijada por la química. Las únicas formas de reducirlo son quemar menos combustible o usar combustible cuyo carbono haya salido recientemente del aire.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "La EPA informa que los aviones cubiertos por su norma de gases de efecto invernadero representan el 10% de las emisiones de gases de efecto invernadero del transporte en EE. UU. y el 3% del total del país.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Las tres vías de la NASA: tecnología aeronáutica eficiente, combustible de aviación sostenible y mejores operaciones e infraestructura.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "Las baterías actuales almacenan mucha menos energía por kilogramo que el combustible de aviación, así que los aviones eléctricos sirven para vuelos cortos y pequeños; el hidrógeno almacena mucha energía por kilogramo pero necesita tanques grandes.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Clima",
-   "q": "La sostenibilidad espacial consiste en planificar el retiro para que las órbitas útiles sigan disponibles para los satélites que vigilan la Tierra.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
-   "srcName": "NASA",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "CO₂ por kg de combustible",
-   "b": "≈ 3.16 kg."
-  },
-  {
-   "f": "SAF",
-   "b": "Combustible de aviación sostenible hecho con residuos y biomasa."
-  },
-  {
-   "f": "Tres vías",
-   "b": "Aviones eficientes, SAF, operaciones."
-  },
-  {
-   "f": "Densidad energética",
-   "b": "Energía por kg; baterías ≪ combustible de aviación."
-  },
-  {
-   "f": "Desechos espaciales",
-   "b": "Objetos inservibles que amenazan las órbitas útiles."
-  },
-  {
-   "f": "Emisiones de ciclo de vida",
-   "b": "Todas las emisiones, desde la producción del combustible hasta su uso."
-  },
-  {
-   "f": "El combustible de aviación sostenible no emite CO₂ al quemarse.",
-   "b": "Emite CO₂ como el combustible convencional; la ventaja es que su carbono salió recientemente del aire, así que las emisiones de ciclo de vida son menores."
-  },
-  {
-   "f": "Los aviones eléctricos pronto reemplazarán a todos los reactores.",
-   "b": "La densidad energética de las baterías los limita, por ahora, a vuelos cortos y pequeños."
-  },
-  {
-   "f": "El espacio es demasiado grande para contaminarse.",
-   "b": "Los desechos en las órbitas más usadas son un peligro real."
-  },
-  {
-   "f": "¿De dónde sale 3.16? Modela el combustible de aviación como C₁₂H₂₃ y halla los kg de CO₂ por kg de combustible.",
-   "b": "≈ 3.16 kg de CO₂ por kg de combustible."
-  },
-  {
-   "f": "La NASA estima 620 millones de toneladas de combustible en 2050 con la eficiencia actual. ¿Cuánto CO₂ es eso?",
-   "b": "≈ 1959 millones de toneladas, en línea con las «cerca de 2000 megatoneladas» de la NASA."
-  },
-  {
-   "f": "Un vuelo quema 20 t de combustible. Una nueva ala eleva L/D de 17 a 19. Estima el combustible y el CO₂ ahorrados.",
-   "b": "≈ 2.1 t de combustible y ≈ 6.7 t de CO₂ por vuelo (estimación simplificada)."
-  },
-  {
-   "f": "Un vuelo quema 5000 kg de combustible. ¿Cuánto CO₂ produce?",
-   "b": "≈ 15,800 kg."
-  },
-  {
-   "f": "Si los motores se vuelven un 15% más eficientes en combustible, ¿en cuánto bajan aproximadamente las emisiones de CO₂ por viaje?",
-   "b": "Cerca de un 15%, ya que el CO₂ es proporcional al combustible quemado."
-  },
-  {
-   "f": "¿Por qué las baterías actuales no pueden impulsar aviones de largo recorrido?",
-   "b": "Su energía por kilogramo está muy por debajo de la del combustible de aviación, y el compromiso de Breguet hace muy costoso el peso extra."
-  },
-  {
-   "f": "Quemar un kilogramo de combustible de aviación tipo queroseno produce unos ____kg de CO₂, una cifra fijada por la química. Las únicas formas de reducirlo son quemar menos combustible o usar combustible cuyo carbono haya salido recientemente del aire.",
-   "b": "Quemar un kilogramo de combustible de aviación tipo queroseno produce unos 3.16 kg de CO₂, una cifra fijada por la química. Las únicas formas de reducirlo son quemar menos combustible o usar combustible cuyo carbono haya salido recientemente del aire."
-  },
-  {
-   "f": "La EPA informa que los aviones cubiertos por su norma de gases de efecto invernadero representan el ____% de las emisiones de gases de efecto invernadero del transporte en EE. UU. y el 3% del total del país.",
-   "b": "La EPA informa que los aviones cubiertos por su norma de gases de efecto invernadero representan el 10% de las emisiones de gases de efecto invernadero del transporte en EE. UU. y el 3% del total del país."
-  },
-  {
-   "f": "Las tres vías de la NASA",
-   "b": "tecnología aeronáutica eficiente, combustible de aviación sostenible y mejores operaciones e infraestructura."
-  },
-  {
-   "f": "Las baterías actuales almacenan mucha menos energía por kilogramo que el combustible de aviación, así que los aviones eléctricos sirven para vuelos cortos y pequeños; el hidrógeno almacena mucha energía por kilogramo pero necesita tanques grandes.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La sostenibilidad espacial consiste en planificar el retiro para que las órbitas útiles sigan disponibles para los satélites que vigilan la Tierra.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Esta unidad es el vínculo completo del curso con el planeta",
-   "b": "cada ecuación de las unidades 3–7 es una palanca sobre el consumo de combustible, y el consumo de combustible es CO₂. Los ingenieros que saben hacer estos cálculos diseñan los aviones más limpios hacia los que trabajan la NASA y la industria."
-  },
-  {
-   "f": "La EPA informa que los aviones cubiertos por su norma producen el ____% de las emisiones de gases de efecto invernadero del transporte en EE. UU., y la NASA señala que EE. UU. se comprometió en 2021 a lograr emisiones netas cero de gases de efecto invernadero en la aviación para 2050.",
-   "b": "La EPA informa que los aviones cubiertos por su norma producen el 10% de las emisiones de gases de efecto invernadero del transporte en EE. UU., y la NASA señala que EE. UU. se comprometió en 2021 a lograr emisiones netas cero de gases de efecto invernadero en la aviación para 2050."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Combustible y CO₂",
+      "q": "¿Por qué quemar 1 kg de combustible de aviación produce más de 3 kg de CO₂?",
+      "why": "La mayor parte de la masa del CO₂ es oxígeno.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "El combustible contiene gas CO₂ oculto",
+        "La combustión crea nuevos átomos de carbono",
+        "Su carbono se une con oxígeno del aire",
+        "El motor añade agua al combustible"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Vías",
+      "q": "Las tres vías de la NASA hacia la aviación sostenible son aviones eficientes, mejores operaciones e infraestructura, y…",
+      "why": "Hacen falta las tres juntas.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "depósitos de combustible más grandes",
+        "solo ascensos más lentos",
+        "menos satélites meteorológicos",
+        "combustible sostenible de aviación"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Combustible y CO₂",
+      "q": "El L/D de un avión sube un 10 %. El combustible quemado por kilómetro en crucero baja cerca de…",
+      "why": "El combustible es más o menos proporcional a 1/(L/D), y 1/1.1 = 0.91.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "1 %",
+        "50 %",
+        "90 %",
+        "9 %"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Políticas",
+      "q": "Según la EPA, los aviones cubiertos por su norma de gases de efecto invernadero emiten, más o menos, ¿qué parte del total de esos gases en EE. UU.?",
+      "why": "Representan cerca del 10 % de las emisiones del transporte en EE. UU.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-greenhouse-gas-emissions-aircraft",
+      "srcName": "EPA",
+      "opts": [
+        "0.03 %",
+        "30 %",
+        "3 %",
+        "60 %"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Vías",
+      "q": "El combustible sostenible de aviación también emite CO₂ al quemarse. ¿Por qué sus emisiones de ciclo de vida pueden ser menores?",
+      "why": "El combustible fósil añade carbono que llevaba millones de años bajo tierra.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Su humo se convierte en oxígeno",
+        "Su carbono se tomó del aire hace poco",
+        "Su CO₂ es más ligero que el aire",
+        "Se quema sin carbono"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía",
+      "q": "¿Qué frena a los aviones de línea con baterías en vuelos largos?",
+      "why": "El peso extra resta alcance, como muestra la ecuación de Breguet.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Las baterías almacenan mucha menos energía por kilogramo que el combustible de aviación",
+        "Los motores eléctricos no pueden mover hélices",
+        "Las baterías no funcionan por encima del suelo",
+        "Los aviones eléctricos no generan sustentación"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Espacio",
+      "q": "¿Es el espacio demasiado grande para contaminarlo?",
+      "why": "Incluso los fragmentos pequeños chocan a muy alta velocidad.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Sí: los objetos se alejan de la Tierra enseguida",
+        "No: la basura se acumula en las órbitas que más usamos",
+        "Sí: los satélites nunca chocan",
+        "No: el aire del espacio retiene el humo"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Políticas",
+      "q": "Según la EPA, los aviones cubiertos por su norma de gases de efecto invernadero emiten, más o menos, ¿qué parte de esos gases del transporte en EE. UU.?",
+      "why": "Eso es cerca del 3 % del total de EE. UU.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-greenhouse-gas-emissions-aircraft",
+      "srcName": "EPA",
+      "opts": [
+        "1 %",
+        "45 %",
+        "90 %",
+        "10 %"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Combustible y CO₂",
+      "q": "Un motor nuevo quema un 15 % menos de combustible en el mismo viaje. El CO₂ de ese viaje baja cerca de…",
+      "why": "El CO₂ es proporcional al combustible quemado.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "15 %",
+        "1.5 %",
+        "30 %",
+        "85 %"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Combustible y CO₂",
+      "q": "Una ruta mejor ahorra 2 t de combustible de aviación. Con 3.16 kg de CO₂ por kg de combustible, ¿cuánto CO₂ se evita?",
+      "why": "2 × 3.16 = 6.32 t.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "2 t",
+        "0.63 t",
+        "6.3 t",
+        "31.6 t"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía",
+      "q": "El hidrógeno contiene mucha energía por kilogramo. ¿Qué lo hace difícil de usar en aviones?",
+      "why": "Incluso líquido ocupa mucho más espacio que el combustible de aviación.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "No puede arder",
+        "Pesa más que el combustible de aviación para la misma energía",
+        "Necesita depósitos grandes",
+        "Libera más CO₂ que el combustible de aviación"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Políticas",
+      "q": "En 2021, Estados Unidos fijó la meta de cero emisiones netas de gases de efecto invernadero en la aviación para…",
+      "why": "La NASA cita esta meta en su trabajo sobre aviación sostenible.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-greenhouse-gas-emissions-aircraft",
+      "srcName": "EPA",
+      "opts": [
+        "2050",
+        "2025",
+        "2100",
+        "2200"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Almacenamiento de energía",
+      "q": "¿Qué vuelos convienen más hoy a los aviones eléctricos de batería?",
+      "why": "El peso de la batería limita el alcance y el tamaño.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Vuelos largos con aviones grandes",
+        "Vuelos a la órbita",
+        "Vuelos que cruzan un océano",
+        "Vuelos cortos con aviones pequeños"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Espacio",
+      "q": "¿Qué protege planear la retirada de un satélite?",
+      "why": "Muchos de esos satélites vigilan el clima de la Tierra.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "El color del cielo",
+        "Órbitas útiles para satélites posteriores",
+        "La duración del día",
+        "La pintura del propio satélite"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vías",
+      "q": "¿Qué cambio pertenece a mejores operaciones y no a mejores aviones?",
+      "why": "Los otros tres cambian el avión en sí.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Volar rutas más directas",
+        "Construir un ala más larga y delgada",
+        "Usar un material más ligero en el fuselaje",
+        "Montar un motor con mayor índice de derivación"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vías",
+      "q": "Una estructura más ligera reduce el CO₂ sobre todo porque el avión…",
+      "why": "Menos peso, menos resistencia inducida, menos empuje, menos combustible.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "vuela en aire más denso y así tiene más resistencia",
+        "necesita menos sustentación, así que tiene menos resistencia y quema menos",
+        "fabrica su propio combustible en vuelo",
+        "cambia la química del combustible"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Combustible y CO₂",
+      "q": "Representa el combustible de aviación como C₁₂H₂₃. ¿Cuántos kilogramos de CO₂ produce quemar 1 kg? Usa masas molares de 12.011 (C), 1.008 (H) y 15.999 (O) g/mol.",
+      "why": "12 × 44.009/(12 × 12.011 + 23 × 1.008) = 528.1/167.3 = 3.16 kg.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "ok": 3.16,
+      "tol": 0.03,
+      "unit": "kg"
+    },
+    {
+      "type": "num",
+      "topic": "Combustible y CO₂",
+      "q": "La NASA estima que el tráfico aéreo de 2050 necesitaría 620 millones de toneladas de combustible con la flota de hoy. Con 3.16 t de CO₂ por tonelada de combustible, ¿cuánto CO₂ es? Da tu respuesta en millones de toneladas.",
+      "why": "620 × 3.16 = 1 959 millones de toneladas.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "ok": 1959,
+      "tol": 15,
+      "unit": "millones de t"
+    },
+    {
+      "type": "num",
+      "topic": "Combustible y CO₂",
+      "q": "Un vuelo quema 5 000 kg de combustible de aviación. Con 3.16 kg de CO₂ por kg de combustible, ¿cuánto CO₂ produce? Da tu respuesta en kg.",
+      "why": "5 000 × 3.16 = 15 800 kg.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "ok": 15800,
+      "tol": 100,
+      "unit": "kg"
+    },
+    {
+      "type": "num",
+      "topic": "Combustible y CO₂",
+      "q": "Un vuelo quema 20 t de combustible. Un ala nueva sube L/D de 17 a 19. Si el combustible es proporcional a 1/(L/D), ¿cuánto se ahorra? Da tu respuesta en t.",
+      "why": "20 × (1 − 17/19) = 2.1 t. Es una estimación simplificada.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "ok": 2.1,
+      "tol": 0.05,
+      "unit": "t"
+    }
+  ],
+  "cards": [
+    {
+      "f": "CO₂ de 1 kg de combustible de aviación",
+      "b": "Unos 3.16 kg."
+    },
+    {
+      "f": "Por qué el CO₂ pesa más que el combustible",
+      "b": "El carbono toma oxígeno del aire."
+    },
+    {
+      "f": "Combustible sostenible de aviación",
+      "b": "Combustible hecho, por ejemplo, de residuos y biomasa, que puede mezclarse con el combustible de aviación."
+    },
+    {
+      "f": "Emisiones de ciclo de vida",
+      "b": "Todas las emisiones, desde fabricar un combustible hasta quemarlo."
+    },
+    {
+      "f": "Tres vías hacia la aviación sostenible",
+      "b": "Aviones eficientes, combustible sostenible, y mejores operaciones e infraestructura."
+    },
+    {
+      "f": "Densidad de energía",
+      "b": "Energía almacenada por kilogramo. Las baterías almacenan mucha menos que el combustible de aviación."
+    },
+    {
+      "f": "El hidrógeno como combustible",
+      "b": "Mucha energía por kilogramo, pero necesita depósitos grandes."
+    },
+    {
+      "f": "Cero emisiones netas",
+      "b": "Todo gas de efecto invernadero que aún se emite se compensa retirando la misma cantidad."
+    },
+    {
+      "f": "La aviación en las emisiones de EE. UU., según la EPA",
+      "b": "Aviones cubiertos: cerca del 10 % del transporte y el 3 % del total."
+    },
+    {
+      "f": "Meta de aviación de EE. UU. fijada en 2021",
+      "b": "Cero emisiones netas de gases de efecto invernadero para 2050."
+    },
+    {
+      "f": "L/D subido un 10 %",
+      "b": "Cerca de un 9 % menos de combustible por kilómetro en crucero."
+    },
+    {
+      "f": "5 000 kg de combustible de aviación",
+      "b": "Producen unos 15 800 kg de CO₂."
+    },
+    {
+      "f": "Estimación de la NASA del combustible de 2050 con la flota de hoy",
+      "b": "Más de 620 millones de toneladas, cerca de 2 000 millones de toneladas de CO₂."
+    },
+    {
+      "f": "Mejor uso actual de los aviones de batería",
+      "b": "Vuelos cortos con aviones pequeños."
+    },
+    {
+      "f": "Basura espacial",
+      "b": "Satélites muertos y fragmentos en órbitas que otros necesitan."
+    },
+    {
+      "f": "Retirada de un satélite",
+      "b": "Bajar un satélite, o apartarlo, al final de su vida."
+    },
+    {
+      "f": "Mejores operaciones",
+      "b": "Rutas más directas y menos espera, con los mismos aviones."
+    },
+    {
+      "f": "Cómo reducen el CO₂ las alas",
+      "b": "Un L/D mayor significa menos resistencia, menos empuje y menos combustible."
+    },
+    {
+      "f": "Cómo reducen el CO₂ los motores",
+      "b": "Un mayor rendimiento significa menos combustible para el mismo empuje."
+    },
+    {
+      "f": "Cómo reducen el CO₂ las estructuras",
+      "b": "Menos peso necesita menos sustentación y crea menos resistencia."
+    }
+  ]
 }

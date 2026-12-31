@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Trois couches en série ont des résistances de 0.5, 2.0 et 0.5 K/W. Le total est de…",
+      "opts": [
+        "0.5 K/W",
+        "0.22 K/W",
+        "1.0 K/W",
+        "3.0 K/W"
+      ],
+      "ok": 3,
+      "why": "Les résistances en série s’additionnent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un mur a une résistance totale de 4 m²·K/W et un écart de 20 K. Sa densité de flux est de…",
+      "opts": [
+        "5 W/m²",
+        "80 W/m²",
+        "0.2 W/m²",
+        "24 W/m²"
+      ],
+      "ok": 0,
+      "why": "20/4 = 5.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Dans l’analogie électrique du flux de chaleur, l’écart de température joue le rôle de…",
+      "opts": [
+        "la puissance",
+        "la tension",
+        "le courant",
+        "la charge"
+      ],
+      "ok": 1,
+      "why": "Le flux de chaleur est comme un courant : q = ΔT/R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Quelle couche d’une paroi composite a la plus grande chute de température en régime stationnaire ?",
+      "opts": [
+        "Celle qui a la plus grande résistance",
+        "La plus épaisse",
+        "Elles ont toutes la même chute",
+        "Celle qui est la plus proche du côté chaud"
+      ],
+      "ok": 0,
+      "why": "Le même flux traverse chaque couche : ΔT suit donc R.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Une couche de 0.05 m a k = 0.025 W/(m·K). Sa résistance par m² est de…",
+      "opts": [
+        "0.5 m²·K/W",
+        "20 m²·K/W",
+        "0.00125 m²·K/W",
+        "2.0 m²·K/W"
+      ],
+      "ok": 3,
+      "why": "0.05/0.025 = 2.0.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Une fenêtre a U = 2.5 W/(m²·K). Sa résistance par m² est de…",
+      "opts": [
+        "4 m²·K/W",
+        "0.4 m²·K/W",
+        "0.25 m²·K/W",
+        "2.5 m²·K/W"
+      ],
+      "ok": 1,
+      "why": "1/2.5 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Pourquoi un isolant duveteux est-il efficace ?",
+      "opts": [
+        "Il conduit bien",
+        "Il emprisonne de petites poches d’air immobile",
+        "Il produit sa propre chaleur",
+        "Il est lourd"
+      ],
+      "ok": 1,
+      "why": "L’air immobile conduit très peu, et de petites poches l’empêchent de circuler.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "En régime stationnaire, dans une paroi plane à k constant et sans source de chaleur, le profil de température est…",
+      "opts": [
+        "une parabole",
+        "une droite",
+        "un logarithme",
+        "une exponentielle"
+      ],
+      "ok": 1,
+      "why": "La densité de flux est la même partout, donc la pente aussi.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Deux résistances égales de 2 K/W agissent en parallèle. Ensemble elles font…",
+      "opts": [
+        "2 K/W",
+        "4 K/W",
+        "1 K/W",
+        "0.5 K/W"
+      ],
+      "ok": 2,
+      "why": "1/R = 1/2 + 1/2 = 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Quelle est la cause de la résistance de contact entre deux plaques boulonnées ?",
+      "opts": [
+        "Le magnétisme",
+        "Le poids des boulons",
+        "Le rayonnement des boulons",
+        "De minuscules vides là où les surfaces rugueuses ne se touchent pas"
+      ],
+      "ok": 3,
+      "why": "L’air emprisonné dans les vides conduit mal.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un film d’air a h = 10 W/(m²·K). Sa résistance par m² est de…",
+      "opts": [
+        "10 m²·K/W",
+        "0.01 m²·K/W",
+        "0.1 m²·K/W",
+        "1 m²·K/W"
+      ],
+      "ok": 2,
+      "why": "1/h = 1/10.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un mur a déjà 20 cm d’isolant. En ajouter 10 cm économise…",
+      "opts": [
+        "autant de chaleur que les 10 premiers cm",
+        "aucune chaleur",
+        "plus de chaleur que les 10 premiers cm",
+        "moins de chaleur que les 10 premiers cm"
+      ],
+      "ok": 3,
+      "why": "Le flux varie en 1/R : chaque couche ajoutée aide donc moins.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un boulon en acier traverse un mur en mousse de part en part. On appelle ce boulon…",
+      "opts": [
+        "écran de rayonnement",
+        "couche limite",
+        "pont thermique",
+        "pompe à chaleur"
+      ],
+      "ok": 2,
+      "why": "Il offre à la chaleur un chemin parallèle facile.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un mur perd 200 W avec R = 0.1 K/W. L’écart de température est de…",
+      "opts": [
+        "2 K",
+        "20 K",
+        "2000 K",
+        "200 K"
+      ],
+      "ok": 1,
+      "why": "200 × 0.1 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Un mur de maison a U = 0.30 W/(m²·K) et une surface de 100 m². Pour un écart de 20 K, il perd…",
+      "opts": [
+        "1500 W",
+        "6000 W",
+        "60 W",
+        "600 W"
+      ],
+      "ok": 3,
+      "why": "0.30 × 100 × 20 = 600.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Doubler la surface d’un mur change sa résistance thermique R = L/(kA) en…",
+      "opts": [
+        "la moitié",
+        "la même valeur",
+        "le double",
+        "quatre fois plus"
+      ],
+      "ok": 0,
+      "why": "Un chemin plus large transporte plus de chaleur.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Quel terme de l’équation de la chaleur représente la chaleur produite dans le matériau ?",
+      "opts": [
+        "q̇",
+        "k",
+        "ρ",
+        "∇T"
+      ],
+      "ok": 0,
+      "why": "Un courant électrique ou une réaction chimique peut produire de la chaleur dans un solide.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Quelle grandeur reste la même à travers chaque couche d’une paroi plane en régime stationnaire ?",
+      "opts": [
+        "La conductivité",
+        "La température",
+        "La densité de flux thermique",
+        "Le gradient de température"
+      ],
+      "ok": 2,
+      "why": "La chaleur ne peut s’accumuler nulle part en régime stationnaire.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "Selon ENERGY STAR, quelle part environ de la facture d’énergie d’un logement américain type le chauffage et la climatisation représentent-ils ?",
+      "opts": [
+        "Environ 5 %",
+        "Environ un dixième",
+        "Presque la moitié",
+        "Presque tout"
+      ],
+      "ok": 2,
+      "why": "L’isolation est donc souvent la première chose à améliorer.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    },
+    {
+      "type": "mc",
+      "topic": "Conduction stationnaire et résistance thermique",
+      "q": "On ajoute un isolant de R″ = 2.0 à un mur de R″ = 0.5 m²·K/W. La perte de chaleur tombe à quelle part de son ancienne valeur ?",
+      "opts": [
+        "20 %",
+        "25 %",
+        "50 %",
+        "80 %"
+      ],
+      "ok": 0,
+      "why": "0.5/2.5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Résistance de conduction",
+      "b": "R = L/(kA)."
+    },
+    {
+      "f": "Résistance de convection",
+      "b": "R = 1/(hA)."
+    },
+    {
+      "f": "Résistances en série",
+      "b": "Additionnez-les."
+    },
+    {
+      "f": "Résistances en parallèle",
+      "b": "Additionnez leurs inverses : 1/R = 1/R₁ + 1/R₂."
+    },
+    {
+      "f": "Flux de chaleur dans un réseau",
+      "b": "Le ΔT total divisé par le R total."
+    },
+    {
+      "f": "Valeur U",
+      "b": "U = 1/R″, en W/(m²·K)."
+    },
+    {
+      "f": "Profil dans une paroi plane",
+      "b": "Une droite, si k est constant et si aucune chaleur n’est produite à l’intérieur."
+    },
+    {
+      "f": "La résistance de contact en une phrase",
+      "b": "Une résistance de plus là où deux solides se rencontrent."
+    },
+    {
+      "f": "Pâte thermique",
+      "b": "Elle remplit les petits vides : la résistance de contact baisse."
+    },
+    {
+      "f": "Pont thermique",
+      "b": "Un chemin facile pour la chaleur à travers un mur isolé."
+    },
+    {
+      "f": "Pourquoi l’isolation fonctionne",
+      "b": "De petites poches d’air immobile conduisent très peu."
+    },
+    {
+      "f": "La plus grande résistance d’un mur",
+      "b": "Elle a la plus grande chute de température et commande le flux de chaleur."
+    },
+    {
+      "f": "L’équation de la chaleur en mots",
+      "b": "Conduction entrante + chaleur produite = chaleur stockée."
+    },
+    {
+      "f": "Rendements décroissants",
+      "b": "Chaque couche d’isolant ajoutée économise moins que la précédente."
+    },
+    {
+      "f": "Film d’air, h = 8",
+      "b": "R″ = 0.125 m²·K/W."
+    },
+    {
+      "f": "0.1 m d’isolant, k = 0.04",
+      "b": "R″ = 2.5 m²·K/W."
+    },
+    {
+      "f": "Mur d’exemple avec isolant",
+      "b": "R″ = 2.808 m²·K/W ; 7.12 W/m² pour 20 K."
+    },
+    {
+      "f": "Mur d’exemple sans isolant",
+      "b": "R″ = 0.308 m²·K/W ; 65.0 W/m² pour 20 K."
+    },
+    {
+      "f": "Température de la surface intérieure",
+      "b": "T<sub>room</sub> − q″/h."
+    },
+    {
+      "f": "Analogie électrique",
+      "b": "ΔT est comme une tension, q comme un courant."
+    }
+  ]
+}

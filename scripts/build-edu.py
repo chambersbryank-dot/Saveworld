@@ -265,7 +265,7 @@ def sat_explorer():
             + src('https://science.nasa.gov/learn/basics-of-space-flight/chapter11-1/', 'NASA, Basics of Space Flight: Typical Onboard Systems')
             + src('https://www.nasa.gov/smallsat-institute/sst-soa/', 'NASA, State-of-the-Art of Small Spacecraft Technology')
             + src('https://www.nasa.gov/centers-and-facilities/goddard/nasa-partners-achieve-fastest-space-to-ground-laser-comms-link/', 'NASA, NASA and partners achieve fastest space-to-ground laser comms link (TBIRD)')
-            + src('https://www.esa.int/Applications/Observing_the_Earth/Ph-sat', 'ESA, Φ-sat')
+            + src('https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/fsat/phsat', 'ESA, Φ-sat')
             + src('https://indico.esa.int/event/338/contributions/5692/', 'ESA ADCSS 2020, PhiSat-1 applies AI to Earth observation imagery in flight')
             + src('https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf', 'Lawrence Berkeley National Laboratory, 2024 United States Data Center Energy Usage Report')
             + src('https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-reveals-results-ascend-feasibility-study-space-data-centers-0', 'Thales Alenia Space, Results of the ASCEND feasibility study on space data centers (2024)')

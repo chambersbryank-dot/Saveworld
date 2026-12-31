@@ -93,8 +93,10 @@ def main():
         man[mk] = {'url': PUBLIC + key, 'key': key, 'bytes': len(data), 'sha256': sha, 'type': 'application/pdf'}
         p = page if lang == 'en' else f'{lang}/{page}'
         s = open(p, encoding='utf8').read()
-        assert old and s.count(old) >= 1, f'{p}: old link {old} not found'
-        open(p, 'w', encoding='utf8').write(s.replace(old, PUBLIC + key))
+        if old and s.count(old) >= 1:
+            open(p, 'w', encoding='utf8').write(s.replace(old, PUBLIC + key))
+        else:  # Dec 15 2026: courses without guide PDFs on the page; the PDF is made on request, the address goes to the requester
+            print(f'{p}: no Download PDF link on the page (on-request PDF): {PUBLIC + key}')
     if not dry:
         raw = open(MANIFEST, encoding='utf8').read()
         keys = list(json.loads(raw))

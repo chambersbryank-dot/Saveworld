@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "מה מודד ג׳ירוסקופ ביחידת מדידה אינרציאלית?",
+      "opts": [
+        "קצב הסיבוב",
+        "הטמפרטורה",
+        "הגובה",
+        "מהירות האוויר"
+      ],
+      "ok": 0,
+      "why": "מדי התאוצה מודדים כוח סגולי.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "מד תאוצה מונח ללא תנועה על שולחן. הוא מראה בערך…",
+      "opts": [
+        "⁦2 g⁩",
+        "⁦1 g⁩",
+        "⁦−9.8 g⁩",
+        "⁦0 g⁩"
+      ],
+      "ok": 1,
+      "why": "הוא חש את דחיפת השולחן, לא את הכבידה עצמה.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "הטיה קבועה של מד תאוצה נשארת בלי תיקון. אחרי פי שלושה זמן, שגיאת המיקום היא…",
+      "opts": [
+        "גדולה פי 3",
+        "גדולה פי 9",
+        "זהה",
+        "גדולה פי 6"
+      ],
+      "ok": 1,
+      "why": "⁦e = ½bt²⁩, ולכן ⁦3² = 9⁩.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "הטיית מד תאוצה של ⁦0.02 m/s²⁩ נמשכת ⁦100 s⁩. שגיאת המיקום היא…",
+      "opts": [
+        "⁦2 m⁩",
+        "⁦200 m⁩",
+        "⁦100 m⁩",
+        "⁦1 m⁩"
+      ],
+      "ok": 2,
+      "why": "⁦½ × 0.02 × 100² = 100.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "הטיית ג׳ירוסקופ של ⁦0.2°⁩ לשעה נמשכת ⁦5 h⁩. שגיאת הכיוון היא…",
+      "opts": [
+        "⁦5.2°⁩",
+        "⁦25°⁩",
+        "⁦0.04°⁩",
+        "⁦1.0°⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.2 × 5 = 1.0.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "שגיאת שעון של ⁦10 ns⁩ נותנת שגיאת טווח של בערך…",
+      "opts": [
+        "⁦3 m⁩",
+        "⁦0.3 m⁩",
+        "⁦30 m⁩",
+        "⁦300 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦299,792,458 × 10 × 10⁻⁹ = 3.0.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "כמה לוויינים צריך מקלט לפחות כדי למצוא את מיקומו בשלושה ממדים ואת שגיאת השעון שלו?",
+      "opts": [
+        "⁦2⁩",
+        "⁦6⁩",
+        "⁦4⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "יש ארבעה נעלמים: x, y, z והזמן.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "פסאודו־טווח נקרא ”פסאודו“ כי הוא עדיין מכיל את…",
+      "opts": [
+        "שם הטייס",
+        "שגיאת השעון של המקלט",
+        "מהירות הרוח",
+        "לוויין מזויף"
+      ],
+      "ok": 1,
+      "why": "אותה שגיאת שעון נמצאת בכל טווח, ולכן אפשר לחלץ אותה.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "פולס לידאר חוזר אחרי ⁦1.0 µs⁩. באיזה מרחק בערך נמצאת המטרה?",
+      "opts": [
+        "⁦300 m⁩",
+        "⁦1500 m⁩",
+        "⁦15 m⁩",
+        "⁦150 m⁩"
+      ],
+      "ok": 3,
+      "why": "האור הולך וחוזר: ⁦300/2⁩.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "איזה חיישן עובד בטיטאן בלי לוויינים מסביב?",
+      "opts": [
+        "טלפון נייד",
+        "מקלט ADS-B",
+        "יחידת מדידה אינרציאלית",
+        "מקלט GPS"
+      ],
+      "ok": 2,
+      "why": "היא אינה צריכה אות חיצוני, אבל השגיאות שלה גדלות.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "למה משתמשים יחד בניווט אינרציאלי ובניווט לווייני?",
+      "opts": [
+        "אחת מחליפה את הכנפיים",
+        "שתיהן צריכות אור",
+        "שתיהן נסחפות באותה דרך",
+        "אחת חלקה ומהירה, האחרת אינה נסחפת"
+      ],
+      "ok": 3,
+      "why": "כל אחת מכסה על החולשה של האחרת.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "היכן ניווט לווייני הכי פחות מועיל?",
+      "opts": [
+        "בגובה ⁦10 km⁩",
+        "בתוך מנהרה",
+        "מעל מדבר",
+        "מעל אוקיינוס"
+      ],
+      "ok": 1,
+      "why": "האותות חלשים ואינם יכולים לעבור דרך סלע.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "במה משתמש לידאר כדי למדוד מרחק?",
+      "opts": [
+        "זמן המעבר של אור לייזר",
+        "העוצמה של מגנט",
+        "לחץ האוויר",
+        "הקול של המנוע"
+      ],
+      "ok": 0,
+      "why": "טווח הוא מחצית c כפול זמן המעבר.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "מציאת המיקום רק ממהירות, כיוון וזמן נקראת…",
+      "opts": [
+        "ניווט משוער",
+        "דגימה",
+        "כיול",
+        "טריאנגולציה"
+      ],
+      "ok": 0,
+      "why": "כל שגיאה מצטברת לאורך הדרך.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "NASA אומרת שהלידאר של Dragonfly מודד את גובה פני השטח ואת שיפועם וגם…",
+      "opts": [
+        "שולח נתונים להאבל",
+        "מודד את הדלק שלו עצמו",
+        "מזהה סכנות",
+        "סופר עננים"
+      ],
+      "ok": 2,
+      "why": "זה עוזר לכלי הטיס הרוטורי לבחור אתר נחיתה בטוח.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "מצלמה אינה רואה דבר בערפל סמיך. לצורך ניווט, מה כדאי לעשות?",
+      "opts": [
+        "להעלות את קצב הפריימים",
+        "להשתמש בשתי מצלמות זהות",
+        "לטוס מהר יותר",
+        "לשלב אותה עם סוגים אחרים של חיישנים"
+      ],
+      "ok": 3,
+      "why": "חיישנים שונים נכשלים בתנאים שונים.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "לפני הטיסה מודדים מד תאוצה במצבים ידועים כדי למצוא את ההטיה שלו. זהו…",
+      "opts": [
+        "כיול",
+        "תיקוף המשימה",
+        "אינטגרציה של האפיק",
+        "הצפנה"
+      ],
+      "ok": 0,
+      "why": "אחר כך התוכנה מחסירה את ההטיה הידועה.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "כיוון שגוי ב־⁦1.0°⁩. אחרי ⁦100 km⁩, המטוס סוטה מהמסלול שלו בערך ב…",
+      "opts": [
+        "⁦0.17 km⁩",
+        "⁦17 km⁩",
+        "⁦10 km⁩",
+        "⁦1.7 km⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × sin 1.0° = 1.75.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "מדרון עולה ⁦1.5 m⁩ לאורך ⁦10 m⁩. הזווית שלו היא בערך…",
+      "opts": [
+        "⁦45°⁩",
+        "⁦1.5°⁩",
+        "⁦8.5°⁩",
+        "⁦15°⁩"
+      ],
+      "ok": 2,
+      "why": "⁦arctan 0.15 = 8.5°.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "חיישני ניווט: יחידות מדידה אינרציאליות, GNSS, מצלמות ולידאר",
+      "q": "איזה מרחק בערך עובר האור בננו־שנייה אחת?",
+      "opts": [
+        "⁦3 mm⁩",
+        "⁦30 cm⁩",
+        "⁦300 m⁩",
+        "⁦3 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦3 × 10⁸ × 10⁻⁹ = 0.30 m.⁩",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מה מודדת IMU",
+      "b": "קצב סיבוב וכוח סגולי."
+    },
+    {
+      "f": "שגיאת מיקום מהטיית מד תאוצה",
+      "b": "⁦½bt².⁩"
+    },
+    {
+      "f": "שגיאת כיוון מהטיית ג׳ירוסקופ",
+      "b": "הטיה × זמן."
+    },
+    {
+      "f": "טווח מזמן המעבר, כיוון אחד",
+      "b": "⁦c × Δt.⁩"
+    },
+    {
+      "f": "טווח לידאר",
+      "b": "⁦c × Δt/2⁩, כי האור הולך וחוזר."
+    },
+    {
+      "f": "⁦1 µs⁩ של שגיאת שעון",
+      "b": "כ־⁦300 m⁩ של טווח."
+    },
+    {
+      "f": "לוויינים הדרושים לקביעת מיקום מלאה",
+      "b": "לפחות ארבעה."
+    },
+    {
+      "f": "היתרון של IMU",
+      "b": "מהירה, חלקה ואינה צריכה אות חיצוני."
+    },
+    {
+      "f": "החיסרון של IMU",
+      "b": "השגיאות שלה גדלות עם הזמן."
+    },
+    {
+      "f": "היתרון של ניווט לווייני",
+      "b": "השגיאה שלו אינה גדלה עם הזמן."
+    },
+    {
+      "f": "החיסרון של ניווט לווייני",
+      "b": "אותות חלשים שאפשר לחסום או לשבש."
+    },
+    {
+      "f": "הקריאה של מד תאוצה במנוחה",
+      "b": "⁦1 g⁩ כלפי מעלה."
+    },
+    {
+      "f": "ניווט משוער",
+      "b": "מיקום ממהירות, כיוון וזמן."
+    },
+    {
+      "f": "כיול",
+      "b": "השוואת חיישן לייחוס ידוע."
+    },
+    {
+      "f": "1 מילי־g במשך ⁦60 s⁩",
+      "b": "⁦17.7 m⁩ של שגיאת מיקום."
+    },
+    {
+      "f": "1 מילי־g במשך ⁦600 s⁩",
+      "b": "כ־⁦1.8 km⁩ של שגיאת מיקום."
+    },
+    {
+      "f": "חיישני הניווט של Dragonfly",
+      "b": "מצלמות, יחידות מדידה אינרציאליות ולידאר."
+    },
+    {
+      "f": "שיפוע משני גבהים",
+      "b": "arctan(עלייה/מרחק אופקי)."
+    },
+    {
+      "f": "84 דקות",
+      "b": "זמן המחזור של התנודה האיטית של שגיאות אינרציאליות ליד כדור הארץ."
+    },
+    {
+      "f": "הטיה או רעש?",
+      "b": "הטיה נשארת זהה; רעש משתנה מדגימה לדגימה."
+    }
+  ]
+}

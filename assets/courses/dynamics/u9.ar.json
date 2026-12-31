@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "الطاقة الحركية لجسم متدحرج تشمل…",
+      "opts": [
+        "الحدين كليهما",
+        "mgh",
+        "⁦½mv²⁩ فقط",
+        "⁦½Iω²⁩ فقط"
+      ],
+      "ok": 0,
+      "why": "الانتقال مع الدوران.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "قدرة عمود دوار:",
+      "opts": [
+        "mv",
+        "Iω",
+        "⁦M/ω⁩",
+        "Mω"
+      ],
+      "ok": 3,
+      "why": "⁦P = Mω⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "تنصيف I دون عزم خارجي يجعل ω…",
+      "opts": [
+        "النصف",
+        "كما هي",
+        "الضعف",
+        "أربعة أضعاف"
+      ],
+      "ok": 2,
+      "why": "Iω ثابت.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "مضاعفة سرعة الحذافة تضرب طاقتها في…",
+      "opts": [
+        "2",
+        "4",
+        "8",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "ω².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "حدّافة لها ⁦I = 10 kg·m²⁩ تدور بسرعة ⁦100 rad/s⁩. إنها تخزّن…",
+      "ok": 0,
+      "why": "⁦T = ½Iω² = ½ × 10 × 100² = 50,000 J⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "⁦50 kJ⁩",
+        "⁦1 kJ⁩",
+        "⁦100 kJ⁩",
+        "⁦5 kJ⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "أسطوانة مصمتة كتلتها ⁦2.0 kg⁩ تتدحرج بسرعة ⁦3.0 m/s⁩. طاقتها الحركية الكلية…",
+      "ok": 2,
+      "why": "⁦T = ¾mv² = 0.75 × 2.0 × 9.0 = 13.5 J⁩ (⁦9.0 J⁩ انتقالية، ⁦4.5 J⁩ دورانية)",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "⁦9.0 J⁩",
+        "⁦4.5 J⁩",
+        "⁦13.5 J⁩",
+        "⁦18 J⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "حلقة تتدحرج من السكون دون انزلاق على انحدار ⁦1.0 m⁩. سرعتها في الأسفل…",
+      "ok": 3,
+      "why": "للحلقة ⁦T = mv²⁩، إذن ⁦mgh = mv²⁩ و⁦v = √(gh) = 3.13 m/s⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "⁦4.43 m/s⁩",
+        "⁦3.62 m/s⁩",
+        "⁦2.21 m/s⁩",
+        "⁦3.13 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "تتدحرج عجلة جاسئة دون انزلاق على أرضية جاسئة ثابتة. بإهمال مقاومة التدحرج، ما الشغل الذي يبذله الاحتكاك السكوني عند التماس؟",
+      "ok": 0,
+      "why": "نقطة التماس الساكنة لحظيًا تجعل قدرة الاحتكاك صفرًا: ⁦F·v = 0⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "صفر",
+        "موجبة",
+        "يساوي شغل الجاذبية",
+        "سالبة"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "مزدوجة ثابتة قدرها ⁦20 N·m⁩ تدير عجلة 10 دورات. الشغل المبذول نحو…",
+      "ok": 3,
+      "why": "⁦U = Mθ = 20 × 10 × 2π = 1,257 J⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "⁦2,000 J⁩",
+        "⁦200 J⁩",
+        "⁦63 J⁩",
+        "⁦1,257 J⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "تدور متزلجة بسرعة ⁦2.0 rev/s⁩ مع ⁦I = 4.0 kg·m²⁩ ثم تضم ذراعيها حتى يصبح ⁦I = 1.6 kg·m²⁩. أهمل العزم المحوري الخارجي. ما سرعة دورانها الجديدة؟",
+      "ok": 1,
+      "why": "⁦I₁ω₁ = I₂ω₂: ω₂ = 4.0 × 2.0/1.6 = 5.0⁩ دورة/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "2.0 دورة/s",
+        "5.0 دورة/s",
+        "3.2 دورة/s",
+        "0.8 دورة/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "تغيّر متزلجة قصورها الذاتي من 4.0 إلى ⁦1.6 kg·m²⁩ دون عزم محوري خارجي. ما نسبة الطاقة الحركية الدورانية النهائية إلى الابتدائية؟",
+      "ok": 2,
+      "why": "⁦T = H²/(2I)⁩ مع ثبات H، إذن T ∝ ⁦1/I: 4.0/1.6 = 2.5⁩. ذراعاها هما اللتان بذلتا الشغل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "⁦×1⁩",
+        "⁦×0.4⁩",
+        "⁦×2.5⁩",
+        "⁦×6.25⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "محرّك يعطي ⁦5.0 kW⁩ لعمود يدور بسرعة ⁦1,500 rpm⁩. العزم نحو…",
+      "ok": 2,
+      "why": "⁦ω = 1,500 × 2π/60 = 157.1 rad/s; M = P/ω = 5,000/157.1 = 31.8 N·m⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "⁦3.33 N·m⁩",
+        "⁦200 N·m⁩",
+        "⁦31.8 N·m⁩",
+        "⁦7,500 N·m⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "إذا كانت مركّبة العزم الخارجي المحصل حول محور قصوري ثابت صفرًا، فما الذي يُحفظ حول ذلك المحور؟",
+      "ok": 1,
+      "why": "تتحكم مركّبة العزم الخارجي في معدل تغير مركّبة الزخم الزاوي.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "عزم القصور الذاتي",
+        "المركّبة المناظرة للزخم الزاوي",
+        "الطاقة الحركية في كل الأحوال",
+        "السرعة الزاوية، حتى لو تغير القصور الذاتي"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "الزخم الزاوي لعجلة لها ⁦0.20 kg·m²⁩ تدور بسرعة ⁦30 rad/s⁩…",
+      "ok": 1,
+      "why": "⁦H = Iω = 0.20 × 30 = 6.0 kg·m²/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.2",
+      "opts": [
+        "⁦0.0067 kg·m²/s⁩",
+        "⁦6.0 kg·m²/s⁩",
+        "⁦90 kg·m²/s⁩",
+        "⁦150 kg·m²/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "مكبح يطبّق عزمًا ثابتًا قدره ⁦50 N·m⁩ على عجلة لها ⁦I = 2.0 kg·m²⁩ تدور بسرعة ⁦100 rad/s⁩. تتوقف خلال…",
+      "ok": 1,
+      "why": "الدفع الزاوي: ⁦Iω = Mt⁩، إذن ⁦t = 2.0 × 100/50 = 4.0 s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "⁦10 s⁩",
+        "⁦4.0 s⁩",
+        "⁦0.25 s⁩",
+        "⁦25 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "قرص ساكن ⁦(I = 0.5 kg·m²)⁩ يقترن على المحور نفسه بقرص يدور بسرعة ⁦40 rad/s⁩ ‏⁦(I = 1.5 kg·m²)⁩. أهمل الدفع الزاوي الخارجي. ما سرعتهما الزاوية المشتركة؟",
+      "ok": 3,
+      "why": "⁦1.5 × 40 = 2.0ω⁩، إذن ⁦ω = 30 rad/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "⁦20 rad/s⁩",
+        "⁦10 rad/s⁩",
+        "⁦40 rad/s⁩",
+        "⁦30 rad/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "قرص قصوره الذاتي ⁦0.5 kg·m²⁩ ساكن يقترن بقرص قصوره الذاتي ⁦1.5 kg·m²⁩ يدور بسرعة ⁦40 rad/s⁩ على المحور نفسه. أهمل الدفع الزاوي الخارجي. ما الجزء المفقود من الطاقة الحركية الدورانية؟",
+      "ok": 3,
+      "why": "⁦T₁ = ½ × 1.5 × 1,600 = 1,200 J; T₂ = ½ × 2.0 × 900 = 900 J; 300/1,200 = 25%⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "⁦75%⁩",
+        "⁦0%⁩",
+        "⁦50%⁩",
+        "⁦25%⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "بأي معامل تتغير الطاقة الحركية لحدّافة ثابتة القصور الذاتي إذا تضاعفت سرعتها الزاوية؟",
+      "ok": 2,
+      "why": "الطاقة الحركية الدورانية هي ⁦½Iω²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "نصف",
+        "اثنان",
+        "أربعة",
+        "واحد"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "لجسم مفصلي على محور ثابت O، يمكن كتابة الطاقة الحركية على صورة…",
+      "ok": 0,
+      "why": "حول مفصل ثابت، يتضمن ⁦½I<sub>O</sub>ω²⁩ حركة مركز الكتلة أصلًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "⁦½I<sub>O</sub>ω²⁩",
+        "⁦I<sub>O</sub>ω⁩",
+        "⁦½mv<sub>G</sub>²⁩ فقط",
+        "⁦½I<sub>G</sub>ω²⁩ فقط"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "الأجسام الجاسئة: طرق الطاقة والزخم",
+      "q": "من الطاقة الحركية لكرة مصمتة متدحرجة، حصة الدوران…",
+      "ok": 0,
+      "why": "T_دوران ⁦=⁩ ⅕⁦mv²⁩، وT_كلية ⁦= (7/10)mv²⁩، و⁦(1/5)/(7/10) = 2/7⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "⁦2/7⁩",
+        "⁦1/3⁩",
+        "⁦2/5⁩",
+        "⁦1/2⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "طاقة الانتقال الخالص",
+      "b": "عندما ⁦ω = 0⁩، تكون الطاقة الحركية للجسم الجاسئ ⁦½mv²⁩."
+    },
+    {
+      "f": "شغل المزدوجة الثابتة",
+      "b": "اضرب المزدوجة ذات الإشارة في الدوران ذي الإشارة بالراديان."
+    },
+    {
+      "f": "إشارة قدرة العمود الدوار",
+      "b": "العزم المتوافق مع السرعة الزاوية ينقل قدرة موجبة إلى العمود."
+    },
+    {
+      "f": "الزخم الزاوي حول محور ثابت",
+      "b": "للدوران المستوي حول محور ثابت، تساوي المركّبة المحورية للزخم الزاوي Iω."
+    },
+    {
+      "f": "لماذا يزداد الدوران عندما ينخفض القصور الذاتي",
+      "b": "إذا انعدم العزم المحوري الخارجي، فإن I الأصغر تتطلب ω أكبر ليبقى Iω ثابتًا."
+    },
+    {
+      "f": "الحذافة",
+      "b": "تخزن ⁦½Iω²⁩."
+    },
+    {
+      "f": "توزيع الطاقة في الحركة المستوية العامة",
+      "b": "اجمع انتقال مركز الكتلة والدوران حول مركز الكتلة."
+    },
+    {
+      "f": "الطاقة الحركية حول محور ثابت",
+      "b": "⁦T = ½I<sub>O</sub>ω²⁩"
+    },
+    {
+      "f": "أسطوانة مصمتة متدحرجة",
+      "b": "⁦T = ¾mv²⁩"
+    },
+    {
+      "f": "كرة مصمتة متدحرجة",
+      "b": "⁦T = (7/10)mv²⁩"
+    },
+    {
+      "f": "حلقة متدحرجة",
+      "b": "⁦T = mv²⁩"
+    },
+    {
+      "f": "شغل عزم يعتمد على الزاوية",
+      "b": "كامِل مركّبة العزم حول محور الدوران على الزاوية."
+    },
+    {
+      "f": "العزم من القدرة وrpm",
+      "b": "⁦M = P/ω⁩، حيث ⁦ω = rpm × 2π/60⁩"
+    },
+    {
+      "f": "معدل الدوران عندما تتغيّر I",
+      "b": "⁦ω₂ = ω₁ I₁/I₂⁩"
+    },
+    {
+      "f": "أثر الدفع الزاوي",
+      "b": "العزم الخارجي مُكامَلًا على الزمن يغيّر الزخم الزاوي؛ لا تكامله على الزاوية في هذا الحساب."
+    },
+    {
+      "f": "الطاقة الحركية من الزخم الزاوي",
+      "b": "⁦T = H²/(2I)⁩"
+    },
+    {
+      "f": "متزلجة تدور",
+      "b": "ضمّ الجسم يقلل I فتزداد ω؛ وتزداد الطاقة الحركية أيضًا"
+    },
+    {
+      "f": "الزخم الزاوي والطاقة مختلفان",
+      "b": "يمكن لمتزلجة أن تزيد طاقة دورانها مع بقاء زخمها الزاوي ثابتًا ببذل شغل داخلي."
+    },
+    {
+      "f": "طاقة التدحرج الخالص عند تماس ساكن",
+      "b": "لا يبذل الاحتكاك السكوني شغلًا عند التماس عندما تكون تلك النقطة ساكنة لحظيًا."
+    },
+    {
+      "f": "اقتران قرصين دوّارين",
+      "b": "يُحفظ الزخم الزاوي؛ وتُفقد طاقة حركية"
+    }
+  ]
+}

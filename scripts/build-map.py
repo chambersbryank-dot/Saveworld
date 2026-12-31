@@ -8,7 +8,7 @@ Idempotent. Run after i18n-build/post-processors and before build-ux.py (weekly-
 import re, os, json, html, sys, glob, datetime, urllib.request
 import langs as L10N
 SITE = 'https://www.savingplanets.com/'
-ASSETV = '20261112sv'  # Nov 12: more legend hubs, title video, satellite view link
+ASSETV = '20261219rw'  # Dec 19: drop the unused Project Rawane map filter
 rd = lambda f: open(f, encoding='utf8').read()
 def wr(p, s):
     if os.path.exists(p) and rd(p) == s: return 0
@@ -30,7 +30,7 @@ U = {
    basis_hq='headquarters', basis_launch='launch site', pins='{t} solutions: {g} active · {b} coming soon · {r} launch sites', label='Interactive world map of solutions and launch sites',
    h1="Earth & Space Map", spaceJump='Space, Earth-Protecting Satellites', key='Map key', csv='Download the map data (CSV)', listmore='Every solution as a list, including the ones in orbit and worldwide', live='Live Launch Tracker',
    allcat='All', rivers='Rivers', lakes='Lakes', oceans='Oceans', land='Land',
-   polar='Polar', defense='Planetary Defense', observe='Earth Observation', weather='Space Weather', disposal='Space Disposal', rawane='Project Rawane', space='Space',
+   polar='Polar', defense='Planetary Defense', observe='Earth Observation', weather='Space Weather', disposal='Space Disposal', space='Space',
    byline='Created by the Founder and SI.', phoneNote="We're building a better phone view of this map. For now, it's best viewed on an iPad or computer.", phoneClose='Close', earthAlt='Photorealistic flat map of Earth, NASA Blue Marble Next Generation',
    zoomIn='Zoom in', zoomOut='Zoom out', zoomFit='Fit the planet', smallerMap='Smaller map', largerMap='Larger map', mapControls='Map size'),
  'fr': dict(title='Carte de la Terre et de l’espace', desc='Des solutions dans le monde et dans l’espace qui améliorent la santé de notre planète chaque jour',
@@ -44,7 +44,7 @@ U = {
    basis_hq='siège', basis_launch='site de lancement', pins='{t} solutions : {g} actives · {b} bientôt · {r} sites de lancement', label='Carte mondiale interactive des solutions et des sites de lancement',
    h1='Carte de la Terre et de l’espace', spaceJump='Espace, Satellites qui protègent la Terre', key='Légende', csv='Télécharger les données de la carte (CSV)', listmore="Toutes les solutions sous forme de liste, y compris celles en orbite et partout dans le monde", live='Suivi des lancements en direct',
    allcat='Tout', rivers='Rivières', lakes='Lacs', oceans='Océans', land='Terres',
-   polar='Pôles', defense='Défense planétaire', observe='Observation de la Terre', weather='Météo spatiale', disposal='Élimination spatiale', rawane='Projet Rawane', space='Espace',
+   polar='Pôles', defense='Défense planétaire', observe='Observation de la Terre', weather='Météo spatiale', disposal='Élimination spatiale', space='Espace',
    byline='Créé par le fondateur et SI.', phoneNote="Nous préparons une meilleure vue de cette carte sur téléphone. Pour l'instant, elle se consulte mieux sur un iPad ou un ordinateur.", phoneClose='Fermer', earthAlt='Carte plate et photoréaliste de la Terre, NASA Blue Marble Next Generation',
    zoomIn='Agrandir', zoomOut='Réduire', zoomFit='Ajuster la planète', smallerMap='Carte plus petite', largerMap='Carte plus grande', mapControls='Taille de la carte'),
  'es': dict(title='Mapa de la Tierra y el espacio', desc='Soluciones en todo el mundo y en el espacio que mejoran la salud de nuestro planeta cada día',
@@ -58,7 +58,7 @@ U = {
    basis_hq='sede', basis_launch='sitio de lanzamiento', pins='{t} soluciones: {g} activas · {b} próximamente · {r} sitios de lanzamiento', label='Mapa mundial interactivo de soluciones y sitios de lanzamiento',
    h1='Mapa de la Tierra y el espacio', spaceJump='Espacio, Satélites que protegen la Tierra', key='Leyenda', csv='Descargar los datos del mapa (CSV)', listmore='Todas las soluciones en una lista, incluidas las que están en órbita y en todo el mundo', live='Rastreador de lanzamientos en vivo',
    allcat='Todo', rivers='Ríos', lakes='Lagos', oceans='Océanos', land='Tierra',
-   polar='Polos', defense='Defensa planetaria', observe='Observación de la Tierra', weather='Clima espacial', disposal='Eliminación espacial', rawane='Proyecto Rawane', space='Espacio',
+   polar='Polos', defense='Defensa planetaria', observe='Observación de la Tierra', weather='Clima espacial', disposal='Eliminación espacial', space='Espacio',
    byline='Creado por el fundador y SI.', phoneNote='Estamos preparando una mejor vista de este mapa en el teléfono. Por ahora, se ve mejor en un iPad o en una computadora.', phoneClose='Cerrar', earthAlt='Mapa plano y fotorrealista de la Tierra, NASA Blue Marble Next Generation',
    zoomIn='Acercar', zoomOut='Alejar', zoomFit='Ajustar el planeta', smallerMap='Mapa más pequeño', largerMap='Mapa más grande', mapControls='Tamaño del mapa'),
  'ar': dict(title='خريطة الأرض والفضاء', desc='حلول حول العالم وفي الفضاء تعزز صحة كوكبنا كل يوم',
@@ -72,7 +72,7 @@ U = {
    basis_hq='المقر', basis_launch='موقع الإطلاق', pins='{t} حلًا: {g} يعمل الآن · {b} قريبًا · {r} مواقع إطلاق', label='خريطة عالمية تفاعلية للحلول ومواقع الإطلاق',
    h1='خريطة الأرض والفضاء', spaceJump='الفضاء، أقمار تحمي الأرض', key='مفتاح الخريطة', csv='تنزيل بيانات الخريطة (CSV)', listmore='كل الحلول على شكل قائمة، بما فيها الحلول في المدار وحول العالم', live='متتبع الإطلاقات المباشر',
    allcat='الكل', rivers='الأنهار', lakes='البحيرات', oceans='المحيطات', land='اليابسة',
-   polar='القطبان', defense='الدفاع الكوكبي', observe='رصد الأرض', weather='طقس الفضاء', disposal='التخلص من الحطام الفضائي', rawane='مشروع Rawane', space='الفضاء',
+   polar='القطبان', defense='الدفاع الكوكبي', observe='رصد الأرض', weather='طقس الفضاء', disposal='التخلص من الحطام الفضائي', space='الفضاء',
    byline='من إعداد المؤسس وSI.', phoneNote='نعمل على عرض أفضل لهذه الخريطة على الهاتف. إلى ذلك الحين، الأفضل مشاهدتها على iPad أو حاسوب.', phoneClose='إغلاق', earthAlt='خريطة مسطحة واقعية للأرض، NASA Blue Marble Next Generation',
    zoomIn='تكبير', zoomOut='تصغير', zoomFit='ملاءمة الكوكب', smallerMap='خريطة أصغر', largerMap='خريطة أكبر', mapControls='حجم الخريطة'),
  'it': dict(title='Mappa della Terra e dello spazio', desc='Soluzioni in tutto il mondo e nello spazio che migliorano ogni giorno la salute del nostro pianeta',
@@ -86,7 +86,7 @@ U = {
    basis_hq='sede', basis_launch='sito di lancio', pins='{t} soluzioni: {g} attive · {b} in arrivo · {r} siti di lancio', label='Mappa mondiale interattiva di soluzioni e siti di lancio',
    h1='Mappa della Terra e dello spazio', spaceJump='Spazio, Satelliti che proteggono la Terra', key='Legenda', csv='Scarica i dati della mappa (CSV)', listmore="Tutte le soluzioni in un elenco, comprese quelle in orbita e in tutto il mondo", live='Tracker dei lanci in diretta',
    allcat='Tutte', rivers='Fiumi', lakes='Laghi', oceans='Oceani', land='Terre',
-   polar='Poli', defense='Difesa planetaria', observe='Osservazione della Terra', weather='Meteo spaziale', disposal='Smaltimento dei detriti spaziali', rawane='Progetto Rawane', space='Spazio',
+   polar='Poli', defense='Difesa planetaria', observe='Osservazione della Terra', weather='Meteo spaziale', disposal='Smaltimento dei detriti spaziali', space='Spazio',
    byline='Creato dal fondatore e da SI.', phoneNote='Stiamo preparando una vista migliore di questa mappa sul telefono. Per ora si consulta meglio su un iPad o un computer.', phoneClose='Chiudi', earthAlt='Mappa piatta e fotorealistica della Terra, NASA Blue Marble Next Generation',
    zoomIn='Ingrandisci', zoomOut='Riduci', zoomFit='Adatta il pianeta', smallerMap='Mappa più piccola', largerMap='Mappa più grande', mapControls='Dimensione della mappa'),
 }
@@ -309,7 +309,7 @@ def page_html(l, data, n_by):
     cat_btns = ''.join(cat_btn(k, n) for k, n in (
         ('all', 'allcat'), ('river', 'rivers'), ('lake', 'lakes'), ('ocean', 'oceans'), ('land', 'land'),
         ('polar', 'polar'), ('observe', 'observe'), ('weather', 'weather'), ('defense', 'defense'),
-        ('disposal', 'disposal'), ('rawane', 'rawane'))) + f'<a class="wm-cat wm-cat-link" href="Space.html#satmap"><span class="wm-swatch wm-space" aria-hidden="true"></span>{esc(u["space"])}</a>'
+        ('disposal', 'disposal'))) + f'<a class="wm-cat wm-cat-link" href="Space.html#satmap"><span class="wm-swatch wm-space" aria-hidden="true"></span>{esc(u["space"])}</a>'
     def li(s):
         places = '; '.join(p['label'] for p in s['p'])
         badge = u['active'] if s['st'] == 'active' else u['upcoming']

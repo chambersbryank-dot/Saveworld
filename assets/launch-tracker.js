@@ -10,7 +10,8 @@
   if (!nextEl || !listEl || !FEED) return;
   var timer = null;
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
-  var prefix = (location.pathname.indexOf('/' + lang + '/') >= 0) ? '../' : '';
+  /* Solution pages live in each language folder, so stay on the current page's language. */
+  var prefix = '';
 
   if (!document.getElementById('lw-blurb-style')) {
     var st = document.createElement('style'); st.id = 'lw-blurb-style';
@@ -908,7 +909,13 @@
   }
   function armEmbeds(root) {
     var frames = root.querySelectorAll('iframe[data-src]');
-    function start(f) { if (!f.getAttribute('src')) f.src = f.getAttribute('data-src'); }
+    function start(f) {
+      if (f.getAttribute('src')) return;
+      var u = f.getAttribute('data-src') || '';
+      var m = /^https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{6,})\?rel=0&autoplay=1&mute=1&playsinline=1$/.exec(u);
+      if (!m) return;
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m[1]) + '?rel=0&autoplay=1&mute=1&playsinline=1';
+    }
     if (!window.IntersectionObserver) { for (var i = 0; i < frames.length; i++) start(frames[i]); return; }
     var io = new IntersectionObserver(function (ents) {
       ents.forEach(function (en) {

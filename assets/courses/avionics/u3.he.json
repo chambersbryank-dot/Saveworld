@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "ליחידה יש שיעור כשל של ⁦2 × 10⁻⁴⁩ לשעה. ה־MTBF שלה הוא…",
+      "opts": [
+        "⁦50,000 h⁩",
+        "⁦5000 h⁩",
+        "⁦2000 h⁩",
+        "⁦500 h⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/(2 × 10⁻⁴) = 5000.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "עם שיעור כשל קבוע, האמינות יורדת עם הזמן כמו…",
+      "opts": [
+        "אקספוננט",
+        "קו ישר",
+        "גל סינוס",
+        "פרבולה"
+      ],
+      "ok": 0,
+      "why": "⁦R = e^(−λt).⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "ליחידה יש MTBF של ⁦1000 h⁩. האמינות שלה לאורך ⁦1000 h⁩ היא בערך…",
+      "opts": [
+        "⁦1.00⁩",
+        "⁦0.90⁩",
+        "⁦0.50⁩",
+        "⁦0.37⁩"
+      ],
+      "ok": 3,
+      "why": "⁦e⁻¹ = 0.368.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "לשני רכיבים בטור יש ⁦R = 0.9⁩ ו־⁦R = 0.8⁩. יחד יש להם…",
+      "opts": [
+        "⁦1.70⁩",
+        "⁦0.98⁩",
+        "⁦0.72⁩",
+        "⁦0.85⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.9 × 0.8 = 0.72.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "לשתי יחידות בלתי תלויות במקביל יש ⁦R = 0.8⁩ כל אחת. יחד יש להן…",
+      "opts": [
+        "⁦0.80⁩",
+        "⁦0.64⁩",
+        "⁦0.96⁩",
+        "⁦1.60⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1 − 0.2² = 0.96.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "מערכת בטור כושלת כאשר…",
+      "opts": [
+        "מחצית מהרכיבים כושלים",
+        "כל הרכיבים כושלים",
+        "רכיב אחד כלשהו כושל",
+        "המצביע כושל"
+      ],
+      "ok": 2,
+      "why": "כל רכיב נחוץ.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "שלוש יחידות מצביעות 2 מתוך 3 עם מצביע מושלם, ולכל אחת ⁦R = 0.90⁩. לקבוצה יש…",
+      "opts": [
+        "⁦0.972⁩",
+        "⁦0.999⁩",
+        "⁦0.900⁩",
+        "⁦0.729⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3 × 0.81 − 2 × 0.729 = 0.972.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "באיזו אמינות של יחידה הצבעת 2 מתוך 3 שווה ליחידה בודדת?",
+      "opts": [
+        "⁦0.1⁩",
+        "⁦0.67⁩",
+        "⁦0.9⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3(0.25) − 2(0.125) = 0.5.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "למכונה יש MTBF של ⁦95 h⁩ וזמן תיקון של ⁦5 h⁩. הזמינות שלה היא…",
+      "opts": [
+        "⁦0.99⁩",
+        "⁦0.90⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 2,
+      "why": "⁦95/(95 + 5) = 0.95.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "למה MTBF של ⁦100,000 h⁩ אינו הבטחה לחיים של 11 שנים?",
+      "opts": [
+        "שעות קצרות יותר בחלל",
+        "הוא סופר רק תיקונים",
+        "הוא נכון רק לסוללות",
+        "זהו שיעור ממוצע, ויחידות רבות כושלות מוקדם יותר"
+      ],
+      "ok": 3,
+      "why": "עם שיעור כשל קבוע, רק ⁦37%⁩ עדיין פועלות ב־⁦t = MTBF⁩.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "איזה שינוי מעלה את הזמינות של מערכת הניתנת לתיקון?",
+      "opts": [
+        "זמן תיקון קצר יותר",
+        "פחות חלקי חילוף",
+        "שיעור כשל גבוה יותר",
+        "יותר רכיבים בטור"
+      ],
+      "ok": 0,
+      "why": "⁦A = MTBF/(MTBF + MTTR).⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "לעשרה רכיבים בטור יש ⁦R = 0.99⁩ כל אחד. למערכת יש בערך…",
+      "opts": [
+        "⁦0.95⁩",
+        "⁦0.90⁩",
+        "⁦0.99⁩",
+        "⁦0.10⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.99¹⁰ = 0.904.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "יחידה רזרבית שמופעלת רק כשהראשית כושלת נקראת…",
+      "opts": [
+        "תחזוקה מונעת",
+        "יתירות בהמתנה",
+        "יתירות בטור",
+        "הצבעת רוב"
+      ],
+      "ok": 1,
+      "why": "יחידות שכולן פועלות בו־זמנית הן יתירות פעילה.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "מה הכפלת λt ב־⁦R = e^(−λt)⁩ עושה לאמינות?",
+      "opts": [
+        "מעלה אותה בריבוע",
+        "מכפיל אותה",
+        "מקטין אותה למחצית",
+        "משאיר אותה ללא שינוי"
+      ],
+      "ok": 0,
+      "why": "⁦e^(−2λt) = (e^(−λt))².⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "כמה ג׳ירוסקופים חדשים התקינה NASA בהאבל ב־2009?",
+      "opts": [
+        "שניים",
+        "אחד",
+        "שישה",
+        "שנים־עשר"
+      ],
+      "ok": 2,
+      "why": "ביוני 2024 שלושה עדיין פעלו.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "מכשיר צריך 1 כלשהו מתוך 3 ג׳ירוסקופים פועלים. מבחינת אמינות, הג׳ירוסקופים פועלים…",
+      "opts": [
+        "במקביל",
+        "בלולאה",
+        "בטור",
+        "בתור"
+      ],
+      "ok": 0,
+      "why": "שלושתם חייבים לכשול לפני שהמכשיר כושל.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "שלוש יחידות במקביל כושלות כל אחת בהסתברות 0.1. שלושתן כושלות בהסתברות…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦0.001⁩",
+        "⁦0.03⁩",
+        "⁦0.1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.1³ = 0.001⁩, אם הכשלים בלתי תלויים.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "מה עושה מצביע ביתירות מודולרית משולשת?",
+      "opts": [
+        "מתקן את היחידה שכשלה",
+        "בוחר את היחידה החדשה ביותר",
+        "מאט את שלוש היחידות",
+        "מעביר את התשובה שנותנות לפחות שתי יחידות"
+      ],
+      "ok": 3,
+      "why": "תשובה שגויה אחת מפסידה בהצבעה.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "איזה רכיב בשרשרת בטור צריך לשפר קודם?",
+      "opts": [
+        "החדש ביותר",
+        "הפחות אמין",
+        "האמין ביותר",
+        "הזול ביותר"
+      ],
+      "ok": 1,
+      "why": "השרשרת לעולם אינה טובה יותר מהחוליה החלשה שלה.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "אמינות ויתירות",
+      "q": "למשאבה יש שיעור כשל של ⁦10⁻⁴⁩ לשעה. לאורך ⁦100 h⁩, הסיכוי שלה לכשול הוא בערך…",
+      "opts": [
+        "⁦0.01%⁩",
+        "⁦37%⁩",
+        "⁦10%⁩",
+        "⁦1%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1 − e^(−0.01) = 0.00995.⁩",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "אמינות בשיעור כשל קבוע",
+      "b": "⁦R = e^(−λt).⁩"
+    },
+    {
+      "f": "MTBF ושיעור כשל",
+      "b": "⁦MTBF = 1/λ.⁩"
+    },
+    {
+      "f": "מערכת בטור",
+      "b": "כפלו את האמינויות."
+    },
+    {
+      "f": "מערכת במקביל",
+      "b": "⁦1⁩ − מכפלת ⁦(1 − R)⁩."
+    },
+    {
+      "f": "הצבעת 2 מתוך 3",
+      "b": "⁦3R² − 2R³⁩, עם מצביע מושלם."
+    },
+    {
+      "f": "זמינות",
+      "b": "⁦MTBF/(MTBF + MTTR).⁩"
+    },
+    {
+      "f": "⁦MTTR⁩",
+      "b": "זמן תיקון ממוצע."
+    },
+    {
+      "f": "מתי הצבעה מפסיקה לעזור",
+      "b": "כשכל יחידה יורדת מתחת ל־⁦R = 0.5⁩."
+    },
+    {
+      "f": "אמינות ב־⁦t = MTBF⁩",
+      "b": "כ־0.37."
+    },
+    {
+      "f": "יתירות פעילה",
+      "b": "כל היחידות פועלות באותו זמן."
+    },
+    {
+      "f": "יתירות בהמתנה",
+      "b": "הרזרבית מתחילה כשהיחידה הראשית כושלת."
+    },
+    {
+      "f": "מערכת k מתוך n",
+      "b": "פועלת אם לפחות k מתוך n היחידות שלה פועלות."
+    },
+    {
+      "f": "החוליה החלשה",
+      "b": "הרכיב הפחות אמין קובע את הגבול של שרשרת בטור."
+    },
+    {
+      "f": "ההנחה הסמויה בנוסחת המקביל",
+      "b": "הכשלים בלתי תלויים."
+    },
+    {
+      "f": "⁦λ = 10⁻⁵⁩ לשעה במשך ⁦10,000 h⁩",
+      "b": "⁦R = 0.905.⁩"
+    },
+    {
+      "f": "שתי יחידות בלתי תלויות במקביל, כל אחת עם ⁦λ = 10⁻⁵⁩ לשעה, במשך ⁦10,000 h⁩",
+      "b": "⁦R = 0.991.⁩"
+    },
+    {
+      "f": "מצב ג׳ירוסקופ אחד של האבל",
+      "b": "מדע עם ג׳ירוסקופ אחד, ועוד אחד ברזרבה."
+    },
+    {
+      "f": "λt קטן",
+      "b": "הסיכוי לכשל הוא בערך λt."
+    },
+    {
+      "f": "עקומת האמבטיה",
+      "b": "הרבה כשלים בהתחלה, אמצע שטוח, ואז בלאי."
+    },
+    {
+      "f": "איך למצוא את λ מתוך R ו־t",
+      "b": "⁦λ = −ln(R)/t.⁩"
+    }
+  ]
+}

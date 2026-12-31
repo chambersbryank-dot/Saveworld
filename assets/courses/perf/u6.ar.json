@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "الاستهلاك النوعي للوقود بالنسبة إلى الدفع c في هذا المقرر هو…",
+      "opts": [
+        "وزن الوقود المحروق لكل وحدة دفع لكل وحدة زمن",
+        "وزن الوقود لكل وحدة رفع",
+        "الدفع لكل وحدة حجم من الوقود",
+        "كتلة الوقود المحروقة لكل وحدة مسافة"
+      ],
+      "ok": 0,
+      "why": "عندما يكون الوزن والدفع بالنيوتن تكون وحدته ⁦1/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "مدى بريغيه لنفاثة مع ثبات V وc و⁦L/D⁩ هو…",
+      "opts": [
+        "⁦(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)⁩",
+        "⁦(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩",
+        "⁦(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)⁩",
+        "⁦(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩"
+      ],
+      "ok": 1,
+      "why": "ينتج من تكامل ⁦dW/dt = −cT⁩ مع ⁦T = W/(L/D)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "نفاثة لها ⁦V/c = 1500 km⁩ و⁦L/D = 16⁩ و⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25⁩. مداها…",
+      "opts": [
+        "⁦24,000 km⁩",
+        "⁦6000 km⁩",
+        "⁦9600 km⁩",
+        "⁦375 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1500 × 16 × 0.25 = 6000 km.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "لماذا يظهر لوغاريتم في معادلة بريغيه؟",
+      "opts": [
+        "ينخفض الدفع كلما احترق الوقود",
+        "تقل كثافة الهواء مع الارتفاع",
+        "يجب أن تزداد السرعة أثناء الطيران الطوافي",
+        "تفقد المحركات القدرة كلما تقادمت"
+      ],
+      "ok": 0,
+      "why": "الطائرة الأخف تحتاج إلى دفع أقل، فيأخذها كل كيلوغرام وقود أبعد قليلًا.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "خفض c بنسبة 5% مع ثبات كل ما عداه يغيّر المدى بنحو…",
+      "opts": [
+        "⁦+5.3%⁩",
+        "⁦+2.5%⁩",
+        "⁦−5.0%⁩",
+        "⁦+10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/0.95 = 1.0526.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "في القطبية المكافئية مع c ثابت، سرعة أفضل مدى للنفاثة عند ارتفاع معين هي نحو…",
+      "opts": [
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦1.00V<sub>md</sub>⁩",
+        "⁦0.76V<sub>md</sub>⁩",
+        "⁦2.00V<sub>md</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "تجعل ⁦√C<sub>L</sub>/C<sub>D</sub>⁩ في أقصاه، عند ⁦C<sub>L</sub> = √(C<sub>D0</sub>/(3K))⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "عند نقطة أفضل مدى للنفاثة، كم تبلغ ⁦L/D⁩ من ⁦(L/D)max⁩؟",
+      "opts": [
+        "⁦0.500⁩",
+        "⁦1.000⁩",
+        "⁦0.760⁩",
+        "⁦0.866⁩"
+      ],
+      "ok": 3,
+      "why": "الطيران أسرع من V<sub>md</sub> يتخلى عن شيء من ⁦L/D⁩ مقابل السرعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "طائرة مروحية مع ثبات η وc<sub>p</sub> يكون أفضل مدى لها عند…",
+      "opts": [
+        "⁦V<sub>md</sub>⁩",
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦V<sub>mp</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "مداها لا يحتوي على V، فتكون ⁦(L/D)max⁩ هي الأفضل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "طائرة مروحية مع ثبات η وc<sub>p</sub> يكون أفضل تحمل لها عند…",
+      "opts": [
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>mp</sub>⁩",
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦V<sub>md</sub>⁩"
+      ],
+      "ok": 1,
+      "why": "يتبع تدفق الوقود القدرةَ، وهي في أدناها عند V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "الطائرة المروحية التي تريد أطول تحمل ينبغي أن تطير…",
+      "opts": [
+        "بأقصى سرعتها",
+        "على أعلى ارتفاع تستطيعه",
+        "عند سقفها العملي",
+        "على ارتفاع منخفض في هواء كثيف"
+      ],
+      "ok": 3,
+      "why": "تتناسب E مع ⁦√ρ⁩ عند ثبات η وc<sub>p</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "نفاثة لها ⁦c = 2.0 × 10⁻⁴ s⁻¹⁩ و⁦L/D = 18⁩ و⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20⁩. تحملها…",
+      "opts": [
+        "⁦18 h⁩",
+        "⁦2.5 h⁩",
+        "⁦9.0 h⁩",
+        "⁦5.0 h⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.20 × 18/(2.0 × 10⁻⁴) = 18,000 s = 5.0 h.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "⁦SFC = 0.30 kg/kWh⁩ تقابل ⁦c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹⁩. وعند ⁦SFC = 0.24 kg/kWh⁩ تكون c<sub>p</sub>…",
+      "opts": [
+        "⁦8.175 × 10⁻⁷ m⁻¹⁩",
+        "⁦1.02 × 10⁻⁶ m⁻¹⁩",
+        "⁦6.54 × 10⁻⁶ m⁻¹⁩",
+        "⁦6.54 × 10⁻⁷ m⁻¹⁩"
+      ],
+      "ok": 3,
+      "why": "⁦8.175 × 0.24/0.30 = 6.54.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "تحرق نفاثة ⁦20%⁩ من وزنها الابتدائي وقودًا. قيمة ⁦ln(W<sub>i</sub>/W<sub>f</sub>)⁩ هي…",
+      "opts": [
+        "⁦0.200⁩",
+        "⁦0.223⁩",
+        "⁦1.609⁩",
+        "⁦0.250⁩"
+      ],
+      "ok": 1,
+      "why": "⁦ln(1/0.80) = 0.2231.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "ما الذي لا يشمله مدى بريغيه؟",
+      "opts": [
+        "تأثير كفاءة المحرك",
+        "تأثير نسبة الوزن",
+        "وقود الإقلاع والصعود والاحتياطي",
+        "تأثير ⁦L/D⁩ في الطيران الطوافي"
+      ],
+      "ok": 2,
+      "why": "إنه يصف الطيران الطوافي المستقر فقط.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "ثبات V و⁦L/D⁩ في الطيران الطوافي يعني أن الطائرة كلما احترق الوقود…",
+      "opts": [
+        "يجب أن تبطئ",
+        "تنزل ببطء",
+        "تصعد ببطء",
+        "تحافظ على الارتفاع نفسه"
+      ],
+      "ok": 2,
+      "why": "لا يبقى C<sub>L</sub> ثابتًا إلا إذا انخفضت الكثافة مع الوزن.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "توفير وزن الهيكل يطيل المدى لأنه…",
+      "opts": [
+        "يخفض سرعة الطيران الطوافي",
+        "يرفع c عند الدفع نفسه",
+        "يرفع ⁦W<sub>i</sub>/W<sub>f</sub>⁩ عند الوقود نفسه",
+        "يخفض كثافة الهواء"
+      ],
+      "ok": 2,
+      "why": "فيصبح الوقود جزءًا أكبر من المجموع.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "رياح خلفية ⁦20 m/s⁩ في طيران طوافي بسرعة ⁦200 m/s⁩ تغيّر المسافة الأرضية بنحو…",
+      "opts": [
+        "⁦+20%⁩",
+        "⁦−10%⁩",
+        "⁦+10%⁩",
+        "⁦0%⁩"
+      ],
+      "ok": 2,
+      "why": "زمن الطيران هو نفسه والسرعة الأرضية ⁦220 m/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "استبدال الحمولة بالوقود عند وزن الإقلاع نفسه يجعل الطائرة…",
+      "opts": [
+        "تطير مسافة أقصر",
+        "تصعد أسرع بكثير",
+        "تطير مسافة أطول",
+        "تنهار عند سرعة أقل"
+      ],
+      "ok": 2,
+      "why": "هذا التبادل هو ما يبينه مخطط الحمولة والمدى.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "يستهدف مشروع HyTEC التابع لـNASA محركًا يحرق وقودًا أقل بما يصل إلى ⁦10%⁩ من أفضل محركات اليوم. وهذا يحسّن من حدود بريغيه…",
+      "opts": [
+        "⁦W<sub>i</sub>/W<sub>f</sub>⁩ فقط",
+        "⁦c⁩",
+        "⁦L/D⁩",
+        "V فقط"
+      ],
+      "ok": 1,
+      "why": "وقود أقل لكل وحدة دفع يعني c أصغر.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "المدى والتحمل: معادلات بريغيه",
+      "q": "نفاثتان لا تختلفان إلا في ⁦L/D⁩: ‏15 و18. مدى الثانية أكبر بنسبة…",
+      "opts": [
+        "⁦3%⁩",
+        "⁦10%⁩",
+        "⁦44%⁩",
+        "⁦20%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦18/15 = 1.20.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الاستهلاك النوعي بالنسبة إلى الدفع c",
+      "b": "وزن الوقود لكل وحدة دفع لكل وحدة زمن، بوحدة ⁦1/s⁩."
+    },
+    {
+      "f": "الاستهلاك النوعي بالنسبة إلى القدرة SFC",
+      "b": "كتلة الوقود لكل وحدة طاقة على العمود، بوحدة ⁦kg/kWh⁩."
+    },
+    {
+      "f": "من SFC إلى c<sub>p</sub>",
+      "b": "⁦c<sub>p</sub> = SFC × g/(3.6 × 10⁶)⁩، بوحدة ⁦1/m⁩."
+    },
+    {
+      "f": "مدى بريغيه، نفاثة",
+      "b": "⁦(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "مدى بريغيه، مروحية",
+      "b": "⁦(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "التحمل، نفاثة",
+      "b": "⁦(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "التحمل، مروحية",
+      "b": "⁦(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>).⁩"
+    },
+    {
+      "f": "ما تفترضه معادلة بريغيه",
+      "b": "طيران طوافي في هواء ساكن مع ثبات V أو η، وثبات c أو c<sub>p</sub>، وثبات ⁦L/D⁩."
+    },
+    {
+      "f": "المجموعات الثلاث في معادلة بريغيه",
+      "b": "المحرك والديناميكا الهوائية والهيكل."
+    },
+    {
+      "f": "سرعة أفضل مدى للنفاثة",
+      "b": "⁦3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "⁦L/D⁩ عند أفضل مدى للنفاثة",
+      "b": "⁦0.866(L/D)max.⁩"
+    },
+    {
+      "f": "سرعة أفضل تحمل للنفاثة",
+      "b": "⁦V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "سرعة أفضل مدى للطائرة المروحية",
+      "b": "⁦V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "سرعة أفضل تحمل للطائرة المروحية",
+      "b": "⁦V<sub>mp</sub>.⁩"
+    },
+    {
+      "f": "نسبة الوقود من المدى",
+      "b": "⁦W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D))).⁩"
+    },
+    {
+      "f": "الصعود الطوافي",
+      "b": "صعود بطيء يبقي V وC<sub>L</sub> ثابتين كلما انخفض الوزن."
+    },
+    {
+      "f": "مخطط الحمولة والمدى",
+      "b": "يبين كيف تُستبدل الحمولة بالوقود والمسافة."
+    },
+    {
+      "f": "c أقل بنسبة ⁦10%⁩",
+      "b": "يصبح المدى ⁦1/0.9 = 1.11⁩ مرة قدر ما كان."
+    },
+    {
+      "f": "وقود الاحتياطي",
+      "b": "وقود يُحتفظ به للتأخير والانتظار وتحويل المسار."
+    },
+    {
+      "f": "التحليق للانتظار",
+      "b": "الطيران للبقاء طويلًا في الجو لا لقطع مسافة."
+    }
+  ]
+}

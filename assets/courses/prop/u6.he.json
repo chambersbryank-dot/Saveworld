@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "TSFC = …",
-   "opts": [
-    "ṁ_f/F",
-    "F/ṁ_f",
-    "FV₀",
-    "LHV/F"
-   ],
-   "ok": 0,
-   "why": "הגדרה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "CO₂ לכל kg דלק סילוני (ספר לימוד)…",
-   "opts": [
-    "1 kg",
-    "0.3 kg",
-    "10 kg",
-    "≈3.16 kg"
-   ],
-   "ok": 3,
-   "why": "כימיה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "הטווח גדל עם…",
-   "opts": [
-    "משקל",
-    "גרר",
-    "η₀ × LHV",
-    "TSFC"
-   ],
-   "ok": 2,
-   "why": "ברגה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "דוגמת η₀…",
-   "opts": [
-    "1.2",
-    "0.339",
-    "0.9",
-    "0.05"
-   ],
-   "ok": 1,
-   "why": "פתור.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "הדלק שוקל יותר מה־CO₂ שלו.",
-   "ok": false,
-   "why": "ה־CO₂ הוא כ־3.16 פעמים מסת הדלק.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "TSFC גבוה יותר עדיף.",
-   "ok": false,
-   "why": "נמוך יותר עדיף.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "נצילות משפיעה רק על העלות.",
-   "ok": false,
-   "why": "היא מפחיתה גם פליטות.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "הספק הדלק הוא ṁ_f × LHV; ערך החימום התחתון של דלק סילוני הוא כ־43 MJ/kg (ערך ספר לימוד).",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "נצילות כוללת η₀ = F·V₀/(ṁ_f·LHV).",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "צריכת דלק סגולית לדחף TSFC = ṁ_f/F; נמוך יותר עדיף.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "שריפת 1 kg דלק סילוני מפיקה כ־3.16 kg CO₂ (ערך ספר לימוד), כי הפחמן קולט חמצן מהאוויר.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "tf",
-   "q": "במשוואת הטווח של ברגה, הטווח גדל עם η₀ × LHV, כך שמנוע טוב יותר טס רחוק יותר או שורף פחות דלק.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„LHV”?",
-   "opts": [
-    "אנרגיית דלק לכל kg.",
-    "FV₀/(ṁ_f LHV).",
-    "דלק ליחידת דחף.",
-    "≈3.16 (ספר לימוד)."
-   ],
-   "ok": 0,
-   "why": "LHV: אנרגיית דלק לכל kg.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„η₀”?",
-   "opts": [
-    "דלק ליחידת דחף.",
-    "≈3.16 (ספר לימוד).",
-    "משוואת הטווח.",
-    "FV₀/(ṁ_f LHV)."
-   ],
-   "ok": 3,
-   "why": "η₀: FV₀/(ṁ_f LHV).",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„TSFC”?",
-   "opts": [
-    "≈3.16 (ספר לימוד).",
-    "משוואת הטווח.",
-    "דלק ליחידת דחף.",
-    "ṁ_f × LHV."
-   ],
-   "ok": 2,
-   "why": "TSFC: דלק ליחידת דחף.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„מקדם CO₂”?",
-   "opts": [
-    "משוואת הטווח.",
-    "≈3.16 (ספר לימוד).",
-    "ṁ_f × LHV.",
-    "אנרגיית דלק לכל kg."
-   ],
-   "ok": 1,
-   "why": "מקדם CO₂: ≈3.16 (ספר לימוד).",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„ברגה”?",
-   "opts": [
-    "משוואת הטווח.",
-    "ṁ_f × LHV.",
-    "אנרגיית דלק לכל kg.",
-    "FV₀/(ṁ_f LHV)."
-   ],
-   "ok": 0,
-   "why": "ברגה: משוואת הטווח.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„הספק דלק”?",
-   "opts": [
-    "אנרגיית דלק לכל kg.",
-    "FV₀/(ṁ_f LHV).",
-    "דלק ליחידת דחף.",
-    "ṁ_f × LHV."
-   ],
-   "ok": 3,
-   "why": "הספק דלק: ṁ_f × LHV.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„אנרגיית דלק לכל kg.”?",
-   "opts": [
-    "η₀",
-    "LHV",
-    "TSFC",
-    "מקדם CO₂"
-   ],
-   "ok": 1,
-   "why": "LHV: אנרגיית דלק לכל kg.",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„FV₀/(ṁ_f LHV).”?",
-   "opts": [
-    "η₀",
-    "TSFC",
-    "מקדם CO₂",
-    "ברגה"
-   ],
-   "ok": 0,
-   "why": "η₀: FV₀/(ṁ_f LHV).",
-   "topic": "צריכת דלק, TSFC ופליטות",
-   "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
-   "srcName": "NASA Aeronautics: Hybrid Thermally Efficient Core (HyTEC) project"
-  }
- ],
- "cards": [
-  {
-   "f": "LHV",
-   "b": "אנרגיית דלק לכל kg."
-  },
-  {
-   "f": "η₀",
-   "b": "FV₀/(ṁ_f LHV)."
-  },
-  {
-   "f": "TSFC",
-   "b": "דלק ליחידת דחף."
-  },
-  {
-   "f": "מקדם CO₂",
-   "b": "≈3.16 (ספר לימוד)."
-  },
-  {
-   "f": "ברגה",
-   "b": "משוואת הטווח."
-  },
-  {
-   "f": "הספק דלק",
-   "b": "ṁ_f × LHV."
-  },
-  {
-   "f": "הדלק שוקל יותר מה־CO₂ שלו.",
-   "b": "ה־CO₂ הוא כ־3.16 פעמים מסת הדלק."
-  },
-  {
-   "f": "TSFC גבוה יותר עדיף.",
-   "b": "נמוך יותר עדיף."
-  },
-  {
-   "f": "נצילות משפיעה רק על העלות.",
-   "b": "היא מפחיתה גם פליטות."
-  },
-  {
-   "f": "TSFC = …",
-   "b": "ṁ_f/F"
-  },
-  {
-   "f": "CO₂ לכל kg דלק סילוני (ספר לימוד)…",
-   "b": "≈3.16 kg"
-  },
-  {
-   "f": "הטווח גדל עם…",
-   "b": "η₀ × LHV"
-  },
-  {
-   "f": "דוגמת η₀…",
-   "b": "0.339"
-  },
-  {
-   "f": "הטורבו־מניפה מיחידה 5 (70 kN ב־250 m/s) שורף 1.2 kg/s דלק עם LHV של 43 MJ/kg (ערכי דוגמה). מצאו η₀.",
-   "b": "η₀ = 0.339."
-  },
-  {
-   "f": "נצילות תרמית אם η₀ = 0.339 ו־η_p = 0.8?",
-   "b": "0.424."
-  },
-  {
-   "f": "האם הפחתת דלק מפחיתה CO₂ באופן יחסי?",
-   "b": "כן, לאותו דלק."
-  },
-  {
-   "f": "הטורבו־מניפה מיחידה 5 (70 kN ב־250 m/s) שורף 1.2 kg/s דלק עם LHV של 43 MJ/kg (ערכי דוגמה). מצאו η₀. מצאו את ה־TSFC שלו.",
-   "b": "TSFC = 17.14 mg/(N·s)."
-  },
-  {
-   "f": "הטורבו־מניפה מיחידה 5 (70 kN ב־250 m/s) שורף 1.2 kg/s דלק עם LHV של 43 MJ/kg (ערכי דוגמה). מצאו η₀. מצאו את ה־CO₂ לשעה.",
-   "b": "13651 kg CO₂ לשעה."
-  },
-  {
-   "f": "אנרגיית דלק לכל kg.",
-   "b": "LHV"
-  },
-  {
-   "f": "FV₀/(ṁ_f LHV).",
-   "b": "η₀"
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "TSFC הוא ספיקת הדלק חלקי…",
+      "opts": [
+        "הדחף",
+        "מהירות הטיסה",
+        "המשקל",
+        "ספיקת האוויר"
+      ],
+      "ok": 0,
+      "why": "⁦TSFC = ṁ<sub>f</sub>/F⁩. נמוך יותר הוא טוב יותר.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "ספיקת הדלק היא ⁦1.0 kg/s⁩ ו־LHV הוא ⁦43 MJ/kg⁩. הספק הדלק הוא…",
+      "opts": [
+        "⁦430 MW⁩",
+        "⁦43 kW⁩",
+        "⁦43 MW⁩",
+        "⁦4.3 MW⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1.0 × 43 = 43 MJ⁩ בכל שנייה.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "עם ⁦η₀ = 0.33⁩ והספק דלק של ⁦60 MW⁩, הספק הדחף הוא בערך…",
+      "opts": [
+        "⁦20 MW⁩",
+        "⁦40 MW⁩",
+        "⁦180 MW⁩",
+        "⁦2 MW⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.33 × 60 = 19.8.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "שרפת ⁦1000 kg⁩ של דלק סילוני מייצרת בערך כמה ⁦CO₂⁩?",
+      "opts": [
+        "⁦316 kg⁩",
+        "⁦860 kg⁩",
+        "⁦1000 kg⁩",
+        "⁦3160 kg⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1000 × 3.16.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "⁦CO₂⁩ שוקל יותר מהדלק שממנו נוצר כי…",
+      "opts": [
+        "אדי המים נספרים יחד איתו",
+        "המנוע מוסיף מסה",
+        "הדלק מתפשט כשהוא נשרף",
+        "חמצן מהאוויר מתחבר לפחמן"
+      ],
+      "ok": 3,
+      "why": "שני אטומי חמצן מתחברים לכל אטום פחמן.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "למנוע חדש יש TSFC נמוך ב־⁦10%⁩ באותו דחף. ספיקת הדלק שלו…",
+      "opts": [
+        "עולה ב־⁦10%⁩",
+        "נשארת אותו דבר",
+        "יורדת ב־1%",
+        "יורדת ב־⁦10%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦ṁ<sub>f</sub> = TSFC × F.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "במשוואת הטווח של ברגה, הטווח משתנה כמו…",
+      "opts": [
+        "⁦η₀ × L/D⁩",
+        "הדחף",
+        "מסת הדלק לבדה",
+        "משקל המנוע"
+      ],
+      "ok": 0,
+      "why": "גם המנוע וגם הכנף חשובים.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "הכפלת כמות הדלק…",
+      "opts": [
+        "מגדילה את הטווח ליותר מכפליים",
+        "משאירה את הטווח אותו דבר",
+        "מגדילה את הטווח לפחות מכפליים",
+        "מכפילה את הטווח"
+      ],
+      "ok": 2,
+      "why": "הטווח תלוי בלוגריתם, ואת הדלק הנוסף צריך לשאת.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "ה־TSFC של אותו מנוע באותה מהירות טיסה ו־⁦η₀ = F V₀/(ṁ<sub>f</sub> LHV)⁩ קשורים על ידי…",
+      "opts": [
+        "⁦η₀ = TSFC/V₀⁩",
+        "⁦η₀ = V₀/(TSFC × LHV)⁩",
+        "⁦η₀ = LHV/V₀⁩",
+        "⁦η₀ = TSFC × LHV⁩"
+      ],
+      "ok": 1,
+      "why": "הציבו ⁦ṁ<sub>f</sub> = TSFC × F⁩ בהגדרה.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "למה TSFC לבדו אינו משווה מנועים באופן הוגן במהירויות שונות?",
+      "opts": [
+        "הדחף נמדד ביחידות שונות בכל מהירות",
+        "הוא מתעלם מצבע המנוע",
+        "ההספק המועיל תלוי גם במהירות הטיסה",
+        "הדלק משתנה עם המהירות"
+      ],
+      "ok": 2,
+      "why": "במהירות גבוהה יותר אותו דחף עושה יותר עבודה בכל שנייה.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "אדי המים מהמנוע מגיעים…",
+      "opts": [
+        "מהמימן שבדלק",
+        "ממכל הדלק",
+        "מהגשם",
+        "מהמדחס"
+      ],
+      "ok": 0,
+      "why": "המימן מתחבר לחמצן מהאוויר.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "NOx נוצרים בעיקר כאשר…",
+      "opts": [
+        "האוויר חם מאוד בתא השריפה",
+        "המטוס נוחת",
+        "המנוע כבוי",
+        "הדלק קר"
+      ],
+      "ok": 0,
+      "why": "חנקן וחמצן מהאוויר מגיבים בטמפרטורה גבוהה.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "טיסה פולטת ⁦6000 kg⁩ של ⁦CO₂⁩ עם 120 אנשים לאורך ⁦1000 km⁩. לכל נוסע־km זה…",
+      "opts": [
+        "⁦500 g⁩",
+        "⁦20 g⁩",
+        "⁦5 g⁩",
+        "⁦50 g⁩"
+      ],
+      "ok": 3,
+      "why": "⁦6,000,000 g/(120 × 1000) = 50.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "NASA דיווחה ב־2017 שתערובות של דלק ביולוגי מפחיתות את פליטות החלקיקים בפליטת הסילון בשיעור של…",
+      "opts": [
+        "5 עד 7 אחוזים",
+        "50 עד 70 אחוזים",
+        "1 עד 2 אחוזים",
+        "100 אחוזים"
+      ],
+      "ok": 1,
+      "why": "התוצאה הגיעה מניסויי טיסה ליד NASA Armstrong.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "ערך החימום התחתון אינו כולל את החום שמגיע…",
+      "opts": [
+        "משרפת הפחמן",
+        "מעיבוי אדי המים",
+        "מהמדחס",
+        "משרפת המימן"
+      ],
+      "ok": 1,
+      "why": "המים יוצאים ממנוע סילון כאדים.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "מנוע שורף ⁦1.2 kg/s⁩ במשך שעה אחת. זה…",
+      "opts": [
+        "⁦72 kg⁩",
+        "⁦4320 kg⁩",
+        "⁦432 kg⁩",
+        "⁦1200 kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.2 × 3600.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "⁦η₀ = 0.36⁩ ו־⁦η<sub>p</sub> = 0.80⁩ פירושם ש־η<sub>th</sub> הוא…",
+      "opts": [
+        "⁦1.16⁩",
+        "⁦0.29⁩",
+        "⁦0.44⁩",
+        "⁦0.45⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.36/0.80 = 0.45.⁩",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "באותו ⁦L/D⁩ ואותו η₀, גוף מטוס קל יותר…",
+      "opts": [
+        "צריך אותו דלק",
+        "צריך יותר דלק, כי הוא מטפס מהר יותר",
+        "צריך פחות דלק לאותה טיסה",
+        "אינו יכול לטוס רחוק כל כך"
+      ],
+      "ok": 2,
+      "why": "פחות משקל פירושו פחות גרר להתגבר עליו.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "דלק ללא גופרית מפחית בעיקר…",
+      "opts": [
+        "את אדי המים",
+        "את חלקיקי הסולפט",
+        "⁦CO₂⁩",
+        "את הרעש"
+      ],
+      "ok": 1,
+      "why": "⁦CO₂⁩ תלוי בפחמן שנשרף.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    },
+    {
+      "type": "mc",
+      "topic": "צריכת דלק, TSFC ופליטות",
+      "q": "איזה שינוי מפחית ⁦CO₂⁩ ביחס ישר?",
+      "opts": [
+        "מכל גדול יותר",
+        "מנוע רועש יותר",
+        "שרפת פחות מאותו דלק",
+        "טיסה בלילה"
+      ],
+      "ok": 2,
+      "why": "⁦CO₂⁩ יחסי לדלק שנשרף.",
+      "src": "https://www.nasa.gov/directorates/armd/aavp/hytec/",
+      "srcName": "NASA: Hybrid Thermally Efficient Core project"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת TSFC",
+      "b": "⁦ṁ<sub>f</sub>/F.⁩"
+    },
+    {
+      "f": "הספק הדלק",
+      "b": "⁦ṁ<sub>f</sub> × LHV.⁩"
+    },
+    {
+      "f": "η₀ מתוך TSFC",
+      "b": "⁦V₀/(TSFC × LHV).⁩"
+    },
+    {
+      "f": "LHV של דלק סילוני (ערך מספר הלימוד)",
+      "b": "בערך ⁦43 MJ/kg⁩."
+    },
+    {
+      "f": "מקדם ⁦CO₂⁩ של דלק סילוני (ערך מספר הלימוד)",
+      "b": "⁦3.16 kg⁩ של ⁦CO₂⁩ לכל kg דלק."
+    },
+    {
+      "f": "מאיפה מגיע ה־3.16",
+      "b": "מפחמן הדלק שהתחבר לחמצן מהאוויר."
+    },
+    {
+      "f": "מים שנוצרים לכל kg של דלק סילוני",
+      "b": "בערך ⁦1.24 kg⁩."
+    },
+    {
+      "f": "טווח ברגה למטוס סילון",
+      "b": "⁦(η₀ LHV/g)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "שלושה מנופים במשוואת ברגה",
+      "b": "נצילות המנוע, ⁦L/D⁩ ויחס המסות."
+    },
+    {
+      "f": "⁦70 kN⁩ ב־⁦250 m/s⁩ עם ⁦1.2 kg/s⁩ של דלק",
+      "b": "⁦η₀ = 0.339⁩ ו־⁦TSFC = 17.14 mg/(N·s)⁩."
+    },
+    {
+      "f": "⁦CO₂⁩ לשעה ב־⁦1.2 kg/s⁩",
+      "b": "⁦13,651 kg.⁩"
+    },
+    {
+      "f": "נוסע־קילומטר",
+      "b": "נוסע אחד שהוסע קילומטר אחד."
+    },
+    {
+      "f": "מקדם תפוסה",
+      "b": "החלק מהמושבים שתפוסים."
+    },
+    {
+      "f": "⁦NOx⁩",
+      "b": "תחמוצות חנקן, שנוצרות כשהאוויר מתחמם מאוד."
+    },
+    {
+      "f": "חלקיקי פיח",
+      "b": "חלקיקי פחמן זעירים שמשפיעים על איכות האוויר ועל שובלי העיבוי."
+    },
+    {
+      "f": "ערך חימום תחתון ועליון",
+      "b": "התחתון אינו כולל את חום העיבוי של המים."
+    },
+    {
+      "f": "דלק לטיסה ארוכה יותר",
+      "b": "גדל מהר יותר מהמרחק, כי צריך לשאת את הדלק."
+    },
+    {
+      "f": "היחידה של TSFC ב־SI",
+      "b": "⁦kg/(N·s)⁩, ולעיתים קרובות נכתבת ⁦mg/(N·s)⁩ או ⁦g/(kN·s)⁩."
+    },
+    {
+      "f": "⁦CO₂⁩ אחרי ⁦10%⁩ פחות דלק",
+      "b": "פחות ב־⁦10%⁩."
+    },
+    {
+      "f": "η<sub>th</sub> מתוך η₀",
+      "b": "⁦η₀/η<sub>p</sub>.⁩"
+    }
+  ]
 }

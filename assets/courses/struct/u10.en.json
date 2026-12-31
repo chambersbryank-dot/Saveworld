@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "At a fixed range, speed, L/D and fuel consumption, cruise fuel is proportional to…",
+      "opts": [
+        "the square of the range",
+        "landing mass",
+        "the number of ribs",
+        "cabin width"
+      ],
+      "ok": 1,
+      "why": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), and x is fixed.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "A fuel factor e^x − 1 of 0.40 means that each kilogram removed saves…",
+      "opts": [
+        "1.40 kg of fuel per flight",
+        "0.60 kg of fuel per flight",
+        "4.0 kg of fuel per flight",
+        "0.40 kg of fuel per flight"
+      ],
+      "ok": 3,
+      "why": "The fuel saved is the mass removed times the factor.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "The weight snowball effect means that…",
+      "opts": [
+        "heavy aircraft fly farther",
+        "weight can never be reduced",
+        "one weight change leads to others in the same direction",
+        "ice always forms on the wings"
+      ],
+      "ok": 2,
+      "why": "Lighter structure allows smaller wings, engines and fuel loads.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "When is the snowball effect strongest?",
+      "opts": [
+        "After the aircraft has entered service",
+        "Only during landing",
+        "Only for steel aircraft",
+        "Early in a design, while parts can be resized"
+      ],
+      "ok": 3,
+      "why": "On a finished aircraft the other parts stay as they are.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "The material index for the lightest tie of a given stiffness is…",
+      "opts": [
+        "E/ρ",
+        "ρ/E",
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ"
+      ],
+      "ok": 0,
+      "why": "Its mass goes as ρ/E.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "The material index for the lightest solid square beam of a given bending stiffness is…",
+      "opts": [
+        "E/ρ",
+        "E²/ρ",
+        "E^(1/2)/ρ",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 2,
+      "why": "I goes as A², so A goes as E^(−1/2).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "The material index for the lightest flat panel of a given bending stiffness, with length and width fixed, is…",
+      "opts": [
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ",
+        "E/ρ",
+        "E³/ρ"
+      ],
+      "ok": 0,
+      "why": "Stiffness goes as Et³.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "A spar has a fixed depth, and only its flange area can change. For stiffness, the index to use is…",
+      "opts": [
+        "E/ρ",
+        "E^(1/2)/ρ",
+        "1/ρ only",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 0,
+      "why": "I then goes as A, so the flanges act like ties and struts.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Compared with E/ρ, the panel index rewards materials that have…",
+      "opts": [
+        "high cost",
+        "low stiffness",
+        "low density",
+        "high density"
+      ],
+      "ok": 2,
+      "why": "The cube root makes stiffness count for less.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Saving 150 kg per flight on 1200 flights a year saves how much fuel a year?",
+      "opts": [
+        "180 tonnes",
+        "1800 tonnes",
+        "125 tonnes",
+        "18 tonnes"
+      ],
+      "ok": 0,
+      "why": "150 × 1200 = 180,000 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Burning 100 tonnes of jet fuel makes about how much carbon dioxide, at 3.16 kg per kg?",
+      "opts": [
+        "32 tonnes",
+        "100 tonnes",
+        "316 tonnes",
+        "3160 tonnes"
+      ],
+      "ok": 2,
+      "why": "3.16 × 100 = 316 tonnes.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Why can burned fuel make more than its own mass of carbon dioxide?",
+      "opts": [
+        "Water turns into carbon dioxide",
+        "Oxygen from the air joins the carbon",
+        "The engine adds metal to the gas",
+        "Fuel expands when it is heated"
+      ],
+      "ok": 1,
+      "why": "Each carbon atom takes up two heavier oxygen atoms.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "A life-cycle view of a material includes…",
+      "opts": [
+        "only its price today",
+        "making, using, repairing and recycling it",
+        "only its use in flight",
+        "only its strength"
+      ],
+      "ok": 1,
+      "why": "Each stage has its own energy use and emissions.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Carbon/epoxy parts are harder to recycle than aluminum mainly because…",
+      "opts": [
+        "the parts are too light",
+        "aluminum never wears out",
+        "carbon fiber has no value",
+        "the cured epoxy cannot simply be melted"
+      ],
+      "ok": 3,
+      "why": "The fibers must first be freed from the matrix.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Joining stringers and skin in one piece can save weight because it…",
+      "opts": [
+        "raises the load factor",
+        "makes the skin buckle earlier",
+        "removes the need for inspection",
+        "removes many fasteners and overlaps"
+      ],
+      "ok": 3,
+      "why": "Overlaps and rivets add mass.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "A structure saves 2% of landing mass at the same range and flight conditions. Cruise fuel falls by about…",
+      "opts": [
+        "20%",
+        "2%",
+        "4%",
+        "1%"
+      ],
+      "ok": 1,
+      "why": "Fuel is proportional to landing mass.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Raising L/D by 10% at fixed range changes the Breguet exponent by a factor of…",
+      "opts": [
+        "1/1.21",
+        "1.21",
+        "1.1",
+        "1/1.1"
+      ],
+      "ok": 3,
+      "why": "x = Rc/(V × L/D).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "An aircraft part is best replaced by a lighter one when…",
+      "opts": [
+        "it costs the most",
+        "it is lighter, whatever its strength",
+        "it still meets strength, stiffness, fatigue and inspection needs",
+        "it is made of the newest material"
+      ],
+      "ok": 2,
+      "why": "Weight is only one of the requirements.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "A growth factor of 1.5 means that 200 kg saved early in a design can become…",
+      "opts": [
+        "200 kg",
+        "300 kg",
+        "133 kg",
+        "450 kg"
+      ],
+      "ok": 1,
+      "why": "200 × 1.5 = 300 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Lightweight Design and Sustainable Structures",
+      "q": "Using different materials in different places of one airframe is useful because…",
+      "opts": [
+        "each part can use the best index for its job",
+        "it removes the need for analysis",
+        "joints then carry no load",
+        "all materials have the same E/ρ"
+      ],
+      "ok": 0,
+      "why": "Joints between unlike materials still need care, for example against corrosion.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Cruise fuel at fixed range",
+      "b": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), with x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Fuel saved by lighter structure",
+      "b": "Δm × (e^x − 1) per flight."
+    },
+    {
+      "f": "Breguet exponent",
+      "b": "x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Weight snowball",
+      "b": "One weight change leads to others in the same direction."
+    },
+    {
+      "f": "Growth factor",
+      "b": "Total weight change divided by the first weight change."
+    },
+    {
+      "f": "Index for a stiff, light tie",
+      "b": "E/ρ."
+    },
+    {
+      "f": "Index for a stiff, light solid beam",
+      "b": "E^(1/2)/ρ."
+    },
+    {
+      "f": "Index for a stiff, light panel",
+      "b": "E^(1/3)/ρ."
+    },
+    {
+      "f": "Index for flanges at fixed depth",
+      "b": "E/ρ."
+    },
+    {
+      "f": "CO₂ from jet fuel",
+      "b": "About 3.16 kg per kg of fuel (textbook value)."
+    },
+    {
+      "f": "Life cycle",
+      "b": "Making, using, repairing and recycling."
+    },
+    {
+      "f": "Integrated structure",
+      "b": "Several parts made as one piece, with fewer fasteners."
+    },
+    {
+      "f": "Multi-material design",
+      "b": "Each part uses the material that suits its job."
+    },
+    {
+      "f": "Best panel material in this course",
+      "b": "The sample carbon laminate, by E^(1/3)/ρ."
+    },
+    {
+      "f": "Recycling aluminum",
+      "b": "It can be melted and used again."
+    },
+    {
+      "f": "Recycling carbon/epoxy",
+      "b": "Harder, because cured epoxy does not melt."
+    },
+    {
+      "f": "10% better L/D",
+      "b": "Lowers the Breguet exponent by a factor of 1/1.1."
+    },
+    {
+      "f": "Structure as a share of takeoff weight",
+      "b": "About a quarter to a third for many airliners (textbook range)."
+    },
+    {
+      "f": "When resizing helps most",
+      "b": "Early in the design."
+    },
+    {
+      "f": "Lighter is not enough",
+      "b": "Strength, stiffness, fatigue and inspection needs must still be met."
+    }
+  ]
+}

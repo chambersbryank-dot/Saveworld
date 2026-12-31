@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "פרמטר מתאר…",
+      "opts": [
+        "גרף",
+        "מדידה אחת",
+        "מדגם",
+        "אוכלוסייה"
+      ],
+      "ok": 3,
+      "why": "סטטיסטי הוא המספר המקביל שמחושב ממדגם.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "סקר שואל רק אנשים שמבקרים בפארק. עבור העיר כולה, התוצאה תהיה כנראה…",
+      "opts": [
+        "נורמלית",
+        "אקראית",
+        "מדויקת יותר",
+        "מוטה"
+      ],
+      "ok": 3,
+      "why": "המבקרים בפארק עשויים להיות שונים מכל השאר, ומדגם גדול יותר לא יתקן זאת.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "⁦σ = 20⁩ ו־⁦n = 100⁩ ערכים בלתי תלויים. שגיאת התקן של הממוצע היא…",
+      "opts": [
+        "⁦0.2⁩",
+        "⁦20⁩",
+        "⁦0.02⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦20/√100 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "כדי להקטין שגיאת תקן לשליש, כפלו את הנתונים ב…",
+      "opts": [
+        "⁦9⁩",
+        "⁦3⁩",
+        "⁦6⁩",
+        "⁦27⁩"
+      ],
+      "ok": 0,
+      "why": "SE יורדת כמו ⁦1/√n⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "התפלגות הדגימה של x̄ היא…",
+      "opts": [
+        "האוכלוסייה עצמה",
+        "הנתונים במדגם אחד",
+        "האופן שבו x̄ משתנה ממדגם למדגם",
+        "רשימה של מספרים אקראיים"
+      ],
+      "ok": 2,
+      "why": "דמיינו לקיחת מדגם באותו גודל פעמים רבות.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "משפט הגבול המרכזי עוסק בצורה של…",
+      "opts": [
+        "האוכלוסייה",
+        "ממוצעים של ערכים רבים בלתי תלויים",
+        "מדגמים קטנים ומוטים",
+        "כל ערך נתונים בנפרד"
+      ],
+      "ok": 1,
+      "why": "הנתונים הגולמיים שומרים על הצורה שלהם.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "נתונים גולמיים אסימטריים מאוד. ממוצעים של 100 ערכים בלתי תלויים יהיו…",
+      "opts": [
+        "אסימטריים באותה מידה",
+        "שווים כולם",
+        "אחידים",
+        "קרובים להתפלגות נורמלית"
+      ],
+      "ok": 3,
+      "why": "ככל שהנתונים אסימטריים יותר, n צריך להיות גדול יותר, אבל 100 בדרך כלל מספיק.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "חוק המספרים הגדולים אומר שככל ש־n גדל…",
+      "opts": [
+        "הממוצע מתייצב ליד הממוצע האמיתי",
+        "הנתונים נעשים נורמליים",
+        "אחרי רצף הפסדים חייבים לבוא ניצחונות",
+        "כל ערך מתקרב לממוצע"
+      ],
+      "ok": 0,
+      "why": "הוא מתאר את הממוצע בטווח הארוך, לא את התוצאה הבאה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "לאומדן מונטה קרלו מ־100 הרצות SE של 0.04. איזה SE בערך נותנות 10,000 הרצות?",
+      "opts": [
+        "⁦0.04⁩",
+        "⁦0.0004⁩",
+        "⁦0.004⁩",
+        "⁦0.02⁩"
+      ],
+      "ok": 2,
+      "why": "פי 100 הרצות נותנות עשירית מה־SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "SE ו־σ שונים כי SE מודד…",
+      "opts": [
+        "את ההטיה של המדגם",
+        "את הפיזור של אומדן",
+        "את הפיזור של ערכים בודדים",
+        "את גודל האוכלוסייה"
+      ],
+      "ok": 1,
+      "why": "σ נשאר קבוע כש־n גדל, ו־SE קטן.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "תוצאת מונטה קרלו מדויקת אבל שגויה. הסיבה הסבירה ביותר היא…",
+      "opts": [
+        "מודל או קלט שגויים",
+        "יותר מדי הרצות",
+        "שגיאת תקן קטנה",
+        "שימוש במחשב"
+      ],
+      "ok": 0,
+      "why": "הרצות נוספות מקטינות רק שגיאה אקראית.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "לקובייה ⁦σ = 1.708⁩. לממוצע של 4 הטלות בלתי תלויות יש SE של…",
+      "opts": [
+        "⁦6.83⁩",
+        "⁦0.427⁩",
+        "⁦1.708⁩",
+        "⁦0.854⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1.708/√4 = 0.854.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "הכפלת גודל המדגם מקטינה את שגיאת התקן בערך ב…",
+      "opts": [
+        "⁦29%⁩",
+        "⁦50%⁩",
+        "⁦75%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/√2 = 0.707⁩, ירידה של כ־⁦29%⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "⁦σ/√n⁩ אינו תקף כאשר הערכים…",
+      "opts": [
+        "נמדדים ביחידות SI",
+        "גדולים מ־100",
+        "תלויים מאוד זה בזה",
+        "מאוכלוסייה אסימטרית"
+      ],
+      "ok": 2,
+      "why": "ימים או מקומות סמוכים יכולים לחזור על אותו מידע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "מדגם אקראי פשוט נותן…",
+      "opts": [
+        "מתנדבים בלבד",
+        "לכל קבוצה של n אותו סיכוי להיבחר",
+        "את n הפריטים הראשונים ברשימה",
+        "מספר שווה מכל רחוב"
+      ],
+      "ok": 1,
+      "why": "בחירה אקראית מסירה את שיקול הדעת של הבוחר.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "סימולציה נותנת 30 פגיעות ב־1000 הרצות. p̂ הוא…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦33.3⁩",
+        "⁦0.03⁩",
+        "⁦0.003⁩"
+      ],
+      "ok": 2,
+      "why": "⁦30/1000 = 0.03.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "כמה הרצות נותנות שגיאת תקן של 0.01 כאשר ⁦p = 0.5⁩?",
+      "opts": [
+        "⁦250⁩",
+        "⁦2500⁩",
+        "⁦10,000⁩",
+        "⁦100⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.25/0.01² = 2500.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "NASA מפרסמת אנסמבל אי־ודאות עם GISTEMP. אנסמבל הוא…",
+      "opts": [
+        "גרסאות סבירות רבות של הרישום",
+        "רשימה של שמות תחנות",
+        "תחזית לשנה הבאה",
+        "רישום מתוקן אחד"
+      ],
+      "ok": 0,
+      "why": "הפיזור בין הגרסאות מראה עד כמה הרישום בטוח.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "מיצוע 25 קריאות בלתי תלויות הופך ⁦σ = 5⁩ לשגיאת תקן של…",
+      "opts": [
+        "⁦5⁩",
+        "⁦1⁩",
+        "⁦0.2⁩",
+        "⁦25⁩"
+      ],
+      "ok": 1,
+      "why": "⁦5/√25 = 1.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "דגימה, סימולציה ומשפט הגבול המרכזי",
+      "q": "מה מדגם גדול יותר אינו מתקן?",
+      "opts": [
+        "השגיאה של סימולציה",
+        "הרוחב של רווח סמך",
+        "הטיה באופן בחירת המדגם",
+        "פיזור אקראי בממוצע"
+      ],
+      "ok": 2,
+      "why": "רק שיטת דגימה טובה יותר מתקנת הטיה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "אוכלוסייה",
+      "b": "כל הקבוצה שרוצים ללמוד עליה."
+    },
+    {
+      "f": "מדגם",
+      "b": "החלק מהאוכלוסייה שמודדים."
+    },
+    {
+      "f": "פרמטר וסטטיסטי",
+      "b": "פרמטר מתאר את האוכלוסייה. סטטיסטי מחושב ממדגם."
+    },
+    {
+      "f": "שגיאת התקן של הממוצע",
+      "b": "⁦σ/√n⁩ לערכים בלתי תלויים."
+    },
+    {
+      "f": "הקטנת שגיאת התקן לחצי",
+      "b": "דורשת פי ארבעה נתונים."
+    },
+    {
+      "f": "משפט הגבול המרכזי בשורה אחת",
+      "b": "ממוצעים של ערכים רבים בלתי תלויים קרובים להתפלגות נורמלית."
+    },
+    {
+      "f": "מה דורש משפט הגבול המרכזי",
+      "b": "ערכים בלתי תלויים, סטיית תקן סופית ו־n גדול מספיק."
+    },
+    {
+      "f": "חוק המספרים הגדולים",
+      "b": "ממוצעים בטווח הארוך מתייצבים ליד הממוצע האמיתי."
+    },
+    {
+      "f": "התפלגות דגימה",
+      "b": "ההתפלגות של סטטיסטי על פני מדגמים חוזרים."
+    },
+    {
+      "f": "מדגם אקראי פשוט",
+      "b": "לכל קבוצה של n פריטים אותו סיכוי להיבחר."
+    },
+    {
+      "f": "הטיית דגימה",
+      "b": "בחירת מדגם שמעדיפה חלק מהאוכלוסייה."
+    },
+    {
+      "f": "שיטת מונטה קרלו",
+      "b": "לחזור על ניסוי אקראי במחשב ולספור."
+    },
+    {
+      "f": "שגיאת התקן של הסתברות מסימולציה",
+      "b": "⁦√(p(1 − p)/N).⁩"
+    },
+    {
+      "f": "מספר ההרצות ל־⁦SE = 0.05⁩ ב־⁦p = 0.5⁩",
+      "b": "⁦100.⁩"
+    },
+    {
+      "f": "שני סוגי שגיאה בסימולציה",
+      "b": "שגיאה אקראית, שהרצות נוספות מקטינות, ושגיאת מודל, שהן אינן מקטינות."
+    },
+    {
+      "f": "σ של קובייה הוגנת אחת",
+      "b": "⁦√(35/12) = 1.708.⁩"
+    },
+    {
+      "f": "תיקון רציפות",
+      "b": "להזיז ב־0.5 כשעקומה נורמלית מחליפה ספירות שלמות."
+    },
+    {
+      "f": "הממוצע של x̄",
+      "b": "ממוצע האוכלוסייה μ."
+    },
+    {
+      "f": "ממוצעים של 100 קוביות: שגיאת התקן",
+      "b": "⁦0.171.⁩"
+    },
+    {
+      "f": "פונקציית גיליון אלקטרוני למספר אקראי",
+      "b": "⁦RAND()⁩, אחידה בין 0 ל־1."
+    }
+  ]
+}

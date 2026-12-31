@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Una cámara sellada de gas gana 150 kJ de calor y entrega 45 kJ de trabajo neto. Su velocidad y su altura no cambian. ¿Cuánto vale ΔU?",
+      "opts": [
+        "−195 kJ",
+        "105 kJ",
+        "195 kJ",
+        "−105 kJ"
+      ],
+      "ok": 1,
+      "why": "Con calor entrante y trabajo saliente positivos, ΔU = 150 − 45 = 105 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Una cámara sellada en reposo cede 30 kJ de calor mientras una rueda de paletas hace 95 kJ de trabajo sobre su contenido. ¿Cuánto vale ΔU?",
+      "opts": [
+        "65 kJ",
+        "−125 kJ",
+        "125 kJ",
+        "−65 kJ"
+      ],
+      "ok": 0,
+      "why": "El calor es Q = −30 kJ y el trabajo es W = −95 kJ, así que Q − W = 65 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un recipiente rígido en reposo recibe 12 kJ de calor y 28 kJ de trabajo eléctrico. ¿Cuánto vale ΔU?",
+      "opts": [
+        "12 kJ",
+        "40 kJ",
+        "−16 kJ",
+        "16 kJ"
+      ],
+      "ok": 1,
+      "why": "La rigidez elimina el trabajo de frontera móvil, no el eléctrico. Ambas transferencias aportan energía.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado y aislado contiene un volante de inercia que gira y se frena por fricción interna. ¿Qué puede ocurrir?",
+      "opts": [
+        "Aumentan tanto la energía interna como la total.",
+        "La energía interna debe permanecer constante porque Q = 0.",
+        "La energía interna aumenta y la energía total permanece constante.",
+        "La energía total baja en la cantidad que pierde el volante."
+      ],
+      "ok": 2,
+      "why": "La fricción convierte energía mecánica en interna dentro de la frontera; ninguna energía la cruza.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "¿Qué magnitud puede diferir en dos procesos de un sistema cerrado con los mismos estados inicial y final?",
+      "opts": [
+        "El cambio de energía total",
+        "El cambio de energía potencial gravitatoria",
+        "El cambio de energía interna",
+        "La transferencia neta de calor"
+      ],
+      "ok": 3,
+      "why": "El calor y el trabajo dependen de la trayectoria; los cambios de energía almacenada dependen de los extremos.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado en reposo vuelve a su estado inicial tras entregar 90 kJ de trabajo neto. ¿Cuál es su transferencia neta de calor?",
+      "opts": [
+        "180 kJ hacia el sistema",
+        "90 kJ hacia el sistema",
+        "90 kJ desde el sistema hacia fuera",
+        "Cero"
+      ],
+      "ok": 1,
+      "why": "La energía almacenada no cambia en un ciclo, así que Qnet = Wnet.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un gas ideal se comprime isotérmicamente en un cilindro–pistón cerrado. ¿Qué debe ocurrir si KE y PE globales no cambian?",
+      "opts": [
+        "El gas cede un calor igual en magnitud al trabajo recibido.",
+        "El gas almacena el trabajo como aumento de U.",
+        "No puede haber transferencia de trabajo.",
+        "El gas absorbe un calor igual al trabajo recibido."
+      ],
+      "ok": 0,
+      "why": "Para un gas ideal, ΔT = 0 da ΔU = 0, y la compresión tiene W < 0, así que Q = W < 0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un gas ideal en reposo de masa 2.0 kg se calienta de 290 a 340 K. Si cᵥ = 0.72 kJ/(kg·K), ¿cuánto vale ΔU?",
+      "opts": [
+        "680 kJ",
+        "72 kJ",
+        "36 kJ",
+        "−72 kJ"
+      ],
+      "ok": 1,
+      "why": "Con cᵥ constante, ΔU = m cᵥ ΔT = 2.0 × 0.72 × 50 = 72 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "¿Qué expresión da ΔU para una masa fija de gas ideal cuando el calor específico varía de forma apreciable en el intervalo de temperatura?",
+      "opts": [
+        "m R (T₂ − T₁) para todo gas ideal",
+        "m por la integral de cₚ(T) de T₁ a T₂",
+        "m por la integral de cᵥ(T) de T₁ a T₂",
+        "m cᵥ(T₂) T₂ sin término inicial"
+      ],
+      "ok": 2,
+      "why": "Para un gas ideal, du = cᵥ(T) dT, sea cual sea la trayectoria mecánica.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado de gas ideal se calienta a presión constante. ¿Qué cambio de propiedad es m cₚ ΔT, con cₚ constante?",
+      "opts": [
+        "El cambio de entalpía",
+        "El cambio de energía interna",
+        "El cambio de energía cinética",
+        "El cambio de energía potencial gravitatoria"
+      ],
+      "ok": 0,
+      "why": "Para un gas ideal, cₚ relaciona la temperatura con la entalpía, y cᵥ con la energía interna.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Una expansión cuasiestática a presión constante va de 0.08 a 0.13 m³ a 200 kPa. ¿Qué trabajo realiza el gas?",
+      "opts": [
+        "1 kJ",
+        "26 kJ",
+        "−10 kJ",
+        "10 kJ"
+      ],
+      "ok": 3,
+      "why": "W = pΔV = 200 × 0.05 = 10 kPa·m³ = 10 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "¿Por qué dos expansiones cuasiestáticas entre los mismos estados de equilibrio pueden dar trabajos de frontera distintos?",
+      "opts": [
+        "La energía interna pasa a depender de la trayectoria durante la expansión.",
+        "Sus trayectorias presión–volumen pueden tener áreas distintas bajo la curva.",
+        "El trabajo lo fija solo la presión inicial.",
+        "El trabajo lo fija solo el volumen final."
+      ],
+      "ok": 1,
+      "why": "El trabajo de frontera en un proceso cuasiestático simple es la integral de la presión respecto al volumen.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un gas ideal se expande adiabáticamente y realiza 32 kJ de trabajo sin cambio de KE ni PE globales. ¿Cuánto vale ΔU?",
+      "opts": [
+        "32 kJ",
+        "64 kJ",
+        "0 kJ",
+        "−32 kJ"
+      ],
+      "ok": 3,
+      "why": "Adiabático significa Q = 0, no W = 0. ΔU = 0 − 32 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un cilindro–pistón calentado lentamente contiene 3.0 kg de agua que sigue líquida. Usa c = 4.18 kJ/(kg·K), cambio de volumen despreciable y ningún otro trabajo. ¿Cuánto calor eleva su temperatura 10 K?",
+      "opts": [
+        "41.8 kJ",
+        "−125.4 kJ",
+        "125.4 kJ",
+        "12.54 kJ"
+      ],
+      "ok": 2,
+      "why": "Con trabajo despreciable, Q ≈ m c ΔT = 3.0 × 4.18 × 10.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "En un cilindro–pistón sellado se funden 0.50 kg de hielo a presión constante en su punto de fusión. Con solo trabajo de frontera y cambios despreciables de KE y PE globales, usa un calor latente de fusión de 334 kJ/kg. ¿Cuánto calor entra?",
+      "opts": [
+        "0 kJ",
+        "334 kJ",
+        "167 kJ",
+        "668 kJ"
+      ],
+      "ok": 2,
+      "why": "A presión constante con solo trabajo de frontera, Q = ΔH = m por el calor latente de fusión; la temperatura no sube durante la fusión.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado de 10 kg acelera de 2 a 6 m/s sin cambiar de altura. ¿Cuánto vale ΔKE?",
+      "opts": [
+        "40 J",
+        "180 J",
+        "80 J",
+        "160 J"
+      ],
+      "ok": 3,
+      "why": "ΔKE = ½ × 10 × (6² − 2²) = 160 J; resta los cuadrados de las rapideces, no el cuadrado de su diferencia.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado de 50 kg se eleva 4.0 m. ¿Cuánto vale ΔPE con g = 9.81 m/s²?",
+      "opts": [
+        "1.962 kJ",
+        "19.62 kJ",
+        "0.1962 kJ",
+        "−1.962 kJ"
+      ],
+      "ok": 0,
+      "why": "ΔPE = 50 × 9.81 × 4.0 = 1 962 J, o 1.962 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un sistema cerrado recibe 8 kJ de calor y entrega 3 kJ de trabajo. Su energía cinética aumenta 1 kJ y su altura no cambia. ¿Cuánto vale ΔU?",
+      "opts": [
+        "5 kJ",
+        "10 kJ",
+        "4 kJ",
+        "6 kJ"
+      ],
+      "ok": 2,
+      "why": "La energía almacenada total sube 5 kJ. Resta el aumento de 1 kJ de energía cinética para hallar el de la energía interna.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Un ciclo absorbe 210 kJ de calor en un tramo y cede 160 kJ en otro. ¿Cuál es su trabajo neto de salida?",
+      "opts": [
+        "50 kJ",
+        "−50 kJ",
+        "370 kJ",
+        "0 kJ"
+      ],
+      "ok": 0,
+      "why": "El calor neto recibido es 210 − 160 = 50 kJ. El cambio neto de energía almacenada es cero en un ciclo.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "La primera ley para sistemas cerrados",
+      "q": "Parte del agua se evapora dentro de un tanque rígido sellado y se queda en él. ¿Qué afirmación clasifica correctamente el contenido del tanque?",
+      "opts": [
+        "Gana masa cuando crece la fase de vapor.",
+        "Es un volumen de control con entrada neta de masa porque se forma vapor.",
+        "Está aislado solo porque el recipiente es rígido.",
+        "Es un sistema cerrado aunque parte del agua cambie de fase."
+      ],
+      "ok": 3,
+      "why": "La masa de cada fase puede cambiar, pero ninguna masa cruza la frontera exterior.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flujo de masa cero no significa calor cero",
+      "b": "Un cilindro sellado puede intercambiar energía por su pared y conservar el mismo material."
+    },
+    {
+      "f": "Adiabático frente a aislado",
+      "b": "Un sistema con aislamiento térmico aún puede intercambiar trabajo; un sistema aislado no intercambia ni trabajo ni calor."
+    },
+    {
+      "f": "Primera ley en un sistema cerrado, con calor entrante y trabajo saliente positivos",
+      "b": "Q − W = ΔU + ΔKE + ΔPE."
+    },
+    {
+      "f": "Sentido de la energía según el balance final",
+      "b": "Un cambio de energía negativo significa que la energía almacenada bajó; cada transferencia con signo puede tener aun así un sentido distinto."
+    },
+    {
+      "f": "Trabajo de entrada en el balance de un ciclo",
+      "b": "El trabajo de compresión se resta del de expansión en la salida neta, aunque el ciclo ceda calor en conjunto."
+    },
+    {
+      "f": "¿Por qué dibujar la frontera antes de clasificar las transferencias de energía?",
+      "b": "La frontera indica qué procesos son internos y qué transferencias cruzan entre el sistema y su entorno."
+    },
+    {
+      "f": "Por qué la energía interna puede subir mientras sale calor",
+      "b": "El trabajo recibido puede superar el calor perdido, lo que da ΔU positivo cuando KE y PE no cambian."
+    },
+    {
+      "f": "¿Qué distingue la energía total E de la energía interna U en esta unidad?",
+      "b": "E también incluye la energía cinética global y la potencial gravitatoria."
+    },
+    {
+      "f": "¿Qué términos pueden anularse en el balance de un sistema cerrado en reposo?",
+      "b": "ΔKE y ΔPE se anulan si la velocidad global y la altura no cambian."
+    },
+    {
+      "f": "¿Qué elimina una frontera rígida?",
+      "b": "Elimina el trabajo de frontera móvil, pero aún puede haber otros tipos de trabajo o transferencia de calor."
+    },
+    {
+      "f": "¿Qué elimina una frontera adiabática?",
+      "b": "La transferencia de calor, pero no necesariamente el trabajo ni los cambios de energía almacenada."
+    },
+    {
+      "f": "¿Qué puede hacer que aumente la energía interna en un sistema aislado?",
+      "b": "Convertir en energía interna otra forma de energía almacenada, como la energía mecánica global."
+    },
+    {
+      "f": "Volúmenes de tablas y trabajo de presión",
+      "b": "Convierte o trata los kPa·m³ como kJ e incluye un signo negativo si el volumen disminuye."
+    },
+    {
+      "f": "Comparar balances de energía entre extremos",
+      "b": "Dos trayectorias de un sistema cerrado con los mismos extremos dan el mismo ΔE y, por tanto, el mismo Q − W, pero no necesariamente el mismo Q o W."
+    },
+    {
+      "f": "¿Qué calor específico se usa para Δu de un gas ideal?",
+      "b": "Usa cᵥ, aunque el proceso real no sea a volumen constante."
+    },
+    {
+      "f": "¿Qué calor específico se usa para Δh de un gas ideal?",
+      "b": "Usa cₚ, aunque el proceso real no sea a presión constante."
+    },
+    {
+      "f": "¿Qué aproximación habitual describe el calentamiento sensible de líquidos y sólidos?",
+      "b": "Para un intervalo moderado de temperatura sin cambio de fase, ΔU ≈ m c ΔT."
+    },
+    {
+      "f": "¿Qué es el calor latente en un cambio de fase?",
+      "b": "Energía transferida por unidad de masa durante el cambio de fase en las condiciones dadas; la temperatura puede permanecer constante."
+    },
+    {
+      "f": "¿Qué cierra el balance de la primera ley en un ciclo completo de un sistema cerrado?",
+      "b": "Los estados inicial y final coinciden, así que el calor neto es igual al trabajo neto."
+    },
+    {
+      "f": "Entrada neta en el ciclo en lugar de salida",
+      "b": "Cuando Wnet es negativo con el trabajo saliente positivo, el ciclo completo requiere una entrada neta de trabajo y tiene una cesión neta de calor."
+    }
+  ]
+}

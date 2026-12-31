@@ -1,0 +1,920 @@
+{
+  "6": {
+    "source": [
+      "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics",
+      "OpenStax",
+      "https://openstax.org/books/university-physics-volume-2/pages/4-introduction"
+    ],
+    "quiz": [
+      [
+        "A cyclic engine absorbs 800 J from a warm reservoir and rejects 520 J to a cooler one. What net work does it deliver per cycle?",
+        "280 J",
+        "520 J",
+        "800 J",
+        "1,320 J",
+        "The working fluid returns to its initial state, so its net energy change is zero. Net work output is 800 − 520 = 280 J."
+      ],
+      [
+        "A small engine delivers 90 J of work per cycle at 30% thermal efficiency. How much heat enters per cycle from its hot source?",
+        "300 J",
+        "27 J",
+        "63 J",
+        "390 J",
+        "The efficiency is output work divided by hot-source heat input. Solving for input gives 90/0.30 = 300 J."
+      ],
+      [
+        "An engine rejects 60% of the heat that enters from its hot source. What is its thermal efficiency?",
+        "40%",
+        "60%",
+        "67%",
+        "160%",
+        "The remaining fraction leaves as net work: 1 − 0.60 = 0.40."
+      ],
+      [
+        "What is the reversible engine efficiency between reservoirs at 540 K and 300 K?",
+        "44.4%",
+        "55.6%",
+        "80.0%",
+        "24.0%",
+        "Use 1 − 300/540 = 0.4444. Temperatures in the ratio must be absolute."
+      ],
+      [
+        "What is the Carnot efficiency for reservoirs at 75 °C and 25 °C?",
+        "14.4%",
+        "66.7%",
+        "83.9%",
+        "6.7%",
+        "The hot reservoir is 348.15 K and the cold reservoir is 298.15 K. Their difference is 50 K, so the bound is 50/348.15, about 14.4%."
+      ],
+      [
+        "A design claims to take in 100 W of heat at 500 K, reject 45 W at 300 K, and deliver 55 W of shaft work in steady cyclic operation. What is the correct verdict?",
+        "Energy balances, but the claimed efficiency exceeds the Carnot limit.",
+        "The first law fails because 100 W enters and only 55 W leaves.",
+        "The design is possible because 55% is below 100%.",
+        "The first and second laws both permit the design because it rejects some heat.",
+        "The outputs add to 100 W, but the claimed 55% exceeds 1 − 300/500 = 40%."
+      ],
+      [
+        "Which proposed cyclic device is directly forbidden by the Kelvin–Planck statement?",
+        "A device with no net effect except receiving heat from a single reservoir and delivering an equal amount of work.",
+        "A device that absorbs heat at one temperature, rejects some at a lower temperature, and produces work.",
+        "A device that uses electrical work to deliver heat to a warmer room.",
+        "A paddle that dissipates shaft work into heat in a single reservoir.",
+        "Kelvin–Planck rules out complete conversion of single-source heat to work as the sole effect of a cycle. Work can dissipate into heat in the opposite direction."
+      ],
+      [
+        "Which proposed cyclic outcome directly violates the Clausius statement?",
+        "Heat moves from a colder tank to a warmer tank with no work input or other net change.",
+        "Heat moves from warm water into a cooler room without a motor.",
+        "A refrigerator removes heat from a cool cabinet using electrical work.",
+        "A heater converts electrical work into heat in a room.",
+        "Moving heat uphill in temperature is permitted only if some other effect supplies the needed driving input; the proposed sole effect is forbidden."
+      ],
+      [
+        "A refrigerator has COP 3.0 and draws 1.20 kW. What cooling rate does it supply?",
+        "3.60 kW",
+        "0.40 kW",
+        "1.20 kW",
+        "4.80 kW",
+        "Cooling is COP multiplied by work-input rate: 3.0 × 1.20 = 3.60 kW. The 4.80 kW value would be heat rejection."
+      ],
+      [
+        "A heat pump delivers 7.5 kWh of heat indoors while removing 5.0 kWh outdoors. What is its heating COP?",
+        "3.0",
+        "2.0",
+        "1.5",
+        "0.5",
+        "The required work is 7.5 − 5.0 = 2.5 kWh; heating COP is 7.5/2.5 = 3.0."
+      ],
+      [
+        "The same reverse cycle has a refrigeration COP of 2.3 when its cooling is counted as the product. What is the COP when its heating is counted as the product?",
+        "3.3",
+        "2.3",
+        "1.3",
+        "5.3",
+        "Heat delivered on the warm side equals heat removed on the cool side plus input work. Dividing by that work adds one to the COP."
+      ],
+      [
+        "An ideal reversible refrigerator removes 6.0 kW at 270 K and rejects heat at 300 K. What is the minimum work-input rate?",
+        "0.667 kW",
+        "0.600 kW",
+        "6.00 kW",
+        "54.0 kW",
+        "The Carnot cooling COP is 270/(300 − 270) = 9.0; the work input is 6.0/9.0 = 0.667 kW."
+      ],
+      [
+        "What is the greatest possible heating COP for a heat pump operating only between 280 K outdoors and 315 K indoors?",
+        "9.0",
+        "8.0",
+        "1.125",
+        "0.111",
+        "Heating credits the hot-side heat transfer, so the reversible bound is 315/(315 − 280) = 9.0."
+      ],
+      [
+        "An ideal heat pump still delivers heat at 310 K, but its cold-source temperature rises from 260 K to 280 K. What happens to its reversible heating COP?",
+        "It rises because the temperature lift shrinks.",
+        "It falls because the heat source is warmer.",
+        "It stays fixed because the hot-side temperature stays fixed.",
+        "It becomes exactly one because the two temperatures are closer.",
+        "In T(H)/[T(H) − T(L)], the numerator stays fixed and the denominator decreases from 50 K to 30 K."
+      ],
+      [
+        "Two reversible heat engines run between the same two reservoirs using different working fluids. How do their thermal efficiencies compare?",
+        "Their efficiencies are equal.",
+        "The fluid with greater heat capacity guarantees higher efficiency.",
+        "The engine with larger work output has higher efficiency regardless of heat input.",
+        "The engine with smaller mass flow always has higher efficiency.",
+        "All reversible two-reservoir engines have the same efficiency at those reservoir temperatures. Power or work per cycle can still differ."
+      ],
+      [
+        "Which process is necessarily irreversible even if its surroundings are otherwise idealized?",
+        "Direct heat transfer across a finite temperature difference.",
+        "An ideal frictionless, quasi-static adiabatic compression.",
+        "A reversible isothermal expansion with an infinitesimal thermal driving difference.",
+        "A quasi-static compression of an ideal gas without friction or gradients.",
+        "Heat transfer across a finite temperature difference cannot reverse without a compensating effect and generates entropy."
+      ],
+      [
+        "What is the net change in the working fluid’s internal energy after one complete thermodynamic cycle?",
+        "Zero",
+        "Equal to work output",
+        "Equal to heat input from the hot source",
+        "Equal to heat rejected to the cold sink",
+        "Internal energy is a state property; the working fluid returns to its starting state even while heat and work cross its boundary."
+      ],
+      [
+        "For an ideal heat engine with hot reservoir held at 600 K, what happens when its sink temperature rises from 300 K to 360 K?",
+        "The reversible efficiency decreases from 50% to 40%.",
+        "The reversible efficiency increases from 50% to 60%.",
+        "The reversible efficiency remains 50%.",
+        "The reversible efficiency falls to 10%.",
+        "With the same hot temperature, 1 − T(L)/T(H) changes from 1 − 0.50 to 1 − 0.60."
+      ],
+      [
+        "Which sequence of process types makes up a Carnot cycle?",
+        "Two reversible isothermal processes and two reversible adiabatic processes.",
+        "Four constant-pressure processes.",
+        "Two constant-volume processes and two irreversible adiabatic processes.",
+        "One isothermal process and three throttling processes.",
+        "Heat is exchanged reversibly on two isotherms, and reversible adiabatic legs connect their endpoint temperatures without heat transfer."
+      ],
+      [
+        "A cyclic engine takes in 1,000 J and delivers 400 J of net work. All of that work drives a refrigerator with cooling COP 2.0. How much heat does the refrigerator remove from its cold space per engine cycle?",
+        "800 J",
+        "200 J",
+        "600 J",
+        "1,400 J",
+        "Only the engine’s 400 J of work powers the refrigerator. Its cold-side heat removal is 2.0 × 400 = 800 J."
+      ]
+    ],
+    "cards": [
+      [
+        "Kelvin–Planck statement",
+        "A cycle cannot have as its sole net effect converting heat from one reservoir entirely into work."
+      ],
+      [
+        "Clausius statement of the second law",
+        "A cyclic device cannot have as its sole net effect transferring heat from cold to hot."
+      ],
+      [
+        "Hot-source heat in an engine",
+        "It is the input energy that supplies both useful cycle work and the heat sent to the colder reservoir."
+      ],
+      [
+        "Role of the cold sink in an engine",
+        "It accepts the rejected heat required for the two-reservoir cycle to repeat while producing work."
+      ],
+      [
+        "Meaning of net engine work",
+        "Subtract all work inputs from all work outputs over one complete cycle; for the two-heat-transfer model this is hot input minus cold rejection."
+      ],
+      [
+        "Thermal-efficiency denominator",
+        "Use energy absorbed as heat from the hot source rather than the heat rejected or net heat exchanged."
+      ],
+      [
+        "Cooling duty of a refrigerator",
+        "The useful effect for refrigeration is heat removed from the cold compartment."
+      ],
+      [
+        "Heating duty of a heat pump",
+        "The useful effect for heating is heat delivered at the warm side, which includes transferred heat and the work input."
+      ],
+      [
+        "Why a COP can exceed one",
+        "The work moves existing energy; the counted heat transfer can exceed the work without creating energy."
+      ],
+      [
+        "Difference between heating and cooling COP",
+        "For the same reverse cycle and work input, heating COP is exactly one greater than cooling COP."
+      ],
+      [
+        "Meaning of temperature lift",
+        "The warm-side absolute temperature minus the cold-side temperature. Greater lift lowers the reversible COP when the hot-side temperature is fixed."
+      ],
+      [
+        "Temperature scale in the Carnot ratio",
+        "Use kelvin for absolute temperatures; a Celsius ratio is shifted by 273.15 and is not meaningful here."
+      ],
+      [
+        "Three uses of a reversible benchmark",
+        "It supplies the upper efficiency bound for an engine, upper cooling COP for a refrigerator, and upper heating COP for a heat pump."
+      ],
+      [
+        "Reversibility criterion",
+        "It would be possible to restore both system and surroundings to their original conditions without other changes."
+      ],
+      [
+        "A common mechanical irreversibility",
+        "Friction converts organized mechanical energy into dispersed internal energy, limiting recovery as useful work."
+      ],
+      [
+        "What a cycle does not accumulate",
+        "The working fluid’s state properties return to their original values; heat and work can still have nonzero cyclic totals."
+      ],
+      [
+        "Carnot heat-transfer legs",
+        "The two reversible isotherms exchange heat while the working fluid is at the corresponding reservoir temperature in the reversible limit."
+      ],
+      [
+        "Carnot connecting legs",
+        "The reversible adiabatic stages link the two isothermal temperatures without transferring heat."
+      ],
+      [
+        "Rejecting heat is not proof of second-law compliance",
+        "An engine can reject some heat yet still claim too much work; compare its efficiency with the reversible bound."
+      ],
+      [
+        "What power does not tell you about an engine",
+        "Power is work delivered per unit time; without heat-input rate it does not determine thermal efficiency."
+      ]
+    ],
+    "tryits": [
+      [
+        "A two-reservoir museum simulation runs at 700 K and 350 K. Per cycle, one proposed engine takes in 1.20 kJ and claims 0.70 kJ of work while rejecting 0.50 kJ. Does the first law balance? Does the second law permit it? Give the greatest ideal work and least heat rejection for that fixed heat input.",
+        "Check the energy totals first. Then compare the claimed efficiency to 1 − T(L)/T(H).",
+        "The first law balances: 1.20 = 0.70 + 0.50 kJ. But the claimed efficiency is 0.70/1.20 = 58.3%, greater than the reversible bound 1 − 350/700 = 50.0%. The second law therefore rules out the claim. At the limit, work is 1.20 × 0.50 = 0.60 kJ, and the least cold-side heat rejection is 1.20 − 0.60 = 0.60 kJ per cycle."
+      ],
+      [
+        "A greenhouse heat-pump model delivers 14.0 kWh of heat with actual heating COP 3.50. Its warm and cool reservoirs are at 315 K and 275 K. Calculate work input, heat removed from the cool source, and the minimum reversible work for the same heating duty.",
+        "Heating COP counts indoor heat, not the heat removed from outdoors. Compare your input to one computed using the Carnot heating COP.",
+        "Actual work is 14.0/3.50 = 4.00 kWh. The cool source gives up 14.0 − 4.00 = 10.0 kWh. Reversible heating COP is 315/(315 − 275) = 7.875, giving minimum input 14.0/7.875 ≈ 1.78 kWh. The actual model needs about 2.22 kWh more input for the specified heat delivery, with no change in the credited heating output."
+      ],
+      [
+        "An ideal heat engine between 600 K and a 300 K room receives 1.20 MJ. Its work entirely drives a reversible refrigerator operating between a 250 K compartment and the same room at 300 K. Find the refrigerator’s cooling and the combined heat delivered to the room.",
+        "Treat them as separate cycles joined by work. Both devices deliver heat to the same room; add those two heat transfers.",
+        "Engine efficiency is 1 − 300/600 = 0.50. It produces 0.60 MJ of work and sends 0.60 MJ of heat to the room. The refrigerator has cooling COP 250/(300 − 250) = 5.0, so it removes 5.0 × 0.60 = 3.00 MJ from the cold space and releases 3.00 + 0.60 = 3.60 MJ to the room. The combined room heat is 0.60 + 3.60 = 4.20 MJ, which equals the two external heat inputs 1.20 + 3.00 MJ."
+      ]
+    ],
+    "glossary": [
+      [
+        "Thermal reservoir",
+        "An ideal source or sink that exchanges heat without changing its own temperature appreciably."
+      ],
+      [
+        "Heat engine",
+        "A cyclic device that converts part of its hot-source heat input into net work and rejects the rest."
+      ],
+      [
+        "Thermal efficiency",
+        "The ratio of useful net work output to heat absorbed from the hot reservoir."
+      ],
+      [
+        "Refrigeration coefficient of performance",
+        "Heat removed from the cold space divided by the required work input."
+      ],
+      [
+        "Heating coefficient of performance",
+        "Heat delivered to the warm space divided by the required work input."
+      ],
+      [
+        "Two-reservoir Carnot limit",
+        "The best efficiency or COP obtainable by a reversible cycle exchanging heat only at the specified two reservoir temperatures."
+      ],
+      [
+        "Finite-temperature heat transfer",
+        "Energy transfer across an actual temperature difference, an inherently irreversible process."
+      ],
+      [
+        "Equivalent second-law formulations",
+        "Kelvin–Planck and Clausius restrict different proposed sole effects; violating either would permit a violation of the other."
+      ],
+      [
+        "Temperature lift",
+        "The temperature difference a reverse cycle must bridge between its cool source and warm sink."
+      ]
+    ]
+  },
+  "7": {
+    "source": [
+      "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law",
+      "MIT OpenCourseWare",
+      "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm"
+    ],
+    "quiz": [
+      [
+        "A gas moves from the same initial equilibrium state to the same final one by two different paths. What must be identical for both paths?",
+        "The gas’s entropy change",
+        "The heat exchanged",
+        "The work exchanged",
+        "The entropy generated in the gas",
+        "Entropy is a state property. Heat, work, and entropy generation can depend on the path and on how the boundary is drawn."
+      ],
+      [
+        "A closed system takes in 60 kJ of heat across a boundary at constant 400 K. Its entropy increases by 0.200 kJ/K. What is the entropy generated inside the chosen boundary?",
+        "0.050 kJ/K",
+        "0.150 kJ/K",
+        "0.200 kJ/K",
+        "0.350 kJ/K",
+        "The heat transfers 60/400 = 0.150 kJ/K of entropy inward. Generation is the measured change minus that transfer, 0.200 − 0.150 = 0.050 kJ/K."
+      ],
+      [
+        "A claimed adiabatic process for a closed body decreases its entropy by 0.030 kJ/K. What follows?",
+        "The process is impossible as described.",
+        "The process is reversible because it is adiabatic.",
+        "Entropy generated must be +0.030 kJ/K.",
+        "The result is possible if work flows out.",
+        "No entropy crosses the closed adiabatic boundary. The claim would require negative entropy generation, which work transfer cannot supply."
+      ],
+      [
+        "Two reservoirs at 400 K and 300 K exchange 200 kJ directly from hot to cold; they are isolated together from everything else. What is their total entropy generation?",
+        "0.167 kJ/K",
+        "−0.167 kJ/K",
+        "0.500 kJ/K",
+        "1.167 kJ/K",
+        "The hot reservoir loses 200/400 = 0.500 kJ/K and the cold reservoir gains 200/300 = 0.667 kJ/K. Their isolated total increases by 0.167 kJ/K."
+      ],
+      [
+        "A well-insulated closed composite includes a warm block and a cool block touching each other. What can happen to the warm block’s entropy while the blocks equilibrate?",
+        "It can decrease while the composite’s entropy increases.",
+        "It cannot decrease because the composite is isolated.",
+        "It must stay constant even though it loses heat.",
+        "It must increase by exactly the amount the cooler block loses.",
+        "Isolation applies to the outer boundary, not to each block. The warm block can lose entropy to the cool block while the total grows."
+      ],
+      [
+        "A 2.00 kg solid warms from 300 K to 360 K at approximately constant specific heat 1.20 kJ/(kg·K). What is its entropy change?",
+        "0.438 kJ/K",
+        "0.219 kJ/K",
+        "144 kJ/K",
+        "−0.438 kJ/K",
+        "For this simple constant-specific-heat model, ΔS = mc ln(T₂/T₁) = 2.00(1.20) ln(360/300) ≈ 0.438 kJ/K."
+      ],
+      [
+        "An ideal gas is compressed isothermally to double its absolute pressure, with R = 0.287 kJ/(kg·K). What is its specific entropy change?",
+        "−0.199 kJ/(kg·K)",
+        "+0.199 kJ/(kg·K)",
+        "0 kJ/(kg·K)",
+        "−0.574 kJ/(kg·K)",
+        "The temperature term vanishes, leaving −R ln(p₂/p₁) = −0.287 ln 2 ≈ −0.199 kJ/(kg·K)."
+      ],
+      [
+        "An ideal gas with constant cₚ = 1.00 kJ/(kg·K) is heated at constant pressure from 300 K to 450 K. What is its specific entropy increase?",
+        "0.405 kJ/(kg·K)",
+        "0.667 kJ/(kg·K)",
+        "0.150 kJ/(kg·K)",
+        "−0.405 kJ/(kg·K)",
+        "The pressure term is zero. Integrating cₚ dT/T gives 1.00 ln(1.50) = 0.405 kJ/(kg·K)."
+      ],
+      [
+        "What does the ideal-gas relation T ds = dh − v dp reduce to along a constant-pressure path?",
+        "T ds = dh",
+        "T ds = −dh",
+        "T ds = v dp",
+        "ds = 0 for any temperature change",
+        "Because dp = 0, the pressure term disappears. Entropy can still change as enthalpy changes."
+      ],
+      [
+        "For a constant-specific-heat ideal gas with k = 1.25, a reversible adiabatic model starts at 300 K and raises the absolute pressure by a factor of 32. What is the final temperature?",
+        "600 K",
+        "1,500 K",
+        "300 K",
+        "9,600 K",
+        "The exponent is (k − 1)/k = 0.20, and 32 raised to 0.20 is 2. The isentropic model gives 600 K."
+      ],
+      [
+        "Which closed-system process is sufficient to guarantee constant entropy?",
+        "An internally reversible adiabatic process.",
+        "Any adiabatic process.",
+        "Any constant-temperature process.",
+        "Any constant-pressure process.",
+        "Adiabatic means no entropy transfer by heat; internal reversibility means no entropy generation. Those two conditions together guarantee zero change."
+      ],
+      [
+        "On a T–s diagram, an internally reversible path runs at constant 300 K while s increases by 0.200 kJ/(kg·K). How much heat per kilogram enters?",
+        "60.0 kJ/kg",
+        "0.667 kJ/kg",
+        "1,500 kJ/kg",
+        "0 kJ/kg",
+        "For this internally reversible path, q = ∫T ds. Its rectangular T–s area is 300(0.200) = 60.0 kJ/kg."
+      ],
+      [
+        "An adiabatic turbine’s inlet enthalpy is 700 kJ/kg. Its outlet enthalpy is 500 kJ/kg in reality and 450 kJ/kg for isentropic expansion to the same pressure. Neglect speed and height changes. What is its isentropic efficiency?",
+        "80.0%",
+        "125.0%",
+        "71.4%",
+        "20.0%",
+        "The actual work per kilogram is 700 − 500 = 200 kJ/kg and the isentropic benchmark is 700 − 450 = 250. Their ratio is 0.800."
+      ],
+      [
+        "An adiabatic compressor begins at 280 kJ/kg. To the same discharge pressure, its isentropic outlet enthalpy would be 330 kJ/kg and its actual one is 345 kJ/kg. Neglect changes in speed and height. What is its isentropic efficiency?",
+        "76.9%",
+        "130.0%",
+        "95.7%",
+        "23.1%",
+        "The minimum benchmark work is 330 − 280 = 50 kJ/kg; actual input is 345 − 280 = 65 kJ/kg. The efficiency is 50/65 ≈ 0.769."
+      ],
+      [
+        "An adiabatic demonstration nozzle has negligible incoming speed. At a fixed outlet pressure its ideal isentropic exit speed is 200 m/s and its actual exit speed is 180 m/s. What is its isentropic efficiency?",
+        "81%",
+        "90%",
+        "111%",
+        "19%",
+        "With negligible inlet speed, the comparison is exit kinetic energy. The ratio is (180/200)² = 0.81, not the speed ratio."
+      ],
+      [
+        "A gas freely expands into a vacuum within an insulated rigid system. It remains ideal and ends at its initial temperature. What happens to its entropy?",
+        "It increases because more volume is accessible despite no heat input.",
+        "It remains fixed because the temperature is unchanged.",
+        "It decreases because the pressure falls.",
+        "It increases only if the surroundings transfer heat to it.",
+        "For the fixed mass, entropy increases by R ln(v₂/v₁) per unit mass, with a volume ratio greater than one. The increase is generated internally rather than transferred."
+      ],
+      [
+        "Which sign is allowed for entropy generation within a system by the second law?",
+        "Nonnegative, including zero for an internally reversible process.",
+        "Positive or negative, depending on whether heat enters.",
+        "Always zero when conditions are steady.",
+        "Always strictly positive even in the reversible limit.",
+        "Entropy can be transferred in or out, but it is not destroyed by a physical process. Generation is zero only when there is no internal irreversibility in the modeled boundary."
+      ],
+      [
+        "For a cycle, what does the Clausius inequality say about the integral of heat transfer into the system divided by the local absolute boundary temperature?",
+        "The cyclic integral is at most zero.",
+        "The cyclic integral is always positive.",
+        "The cyclic integral always equals the maximum work output.",
+        "The cyclic integral must be exactly zero for any cycle.",
+        "The entropy change over a cycle vanishes. Subtracting nonnegative entropy generation leaves the cyclic heat-transfer integral no greater than zero."
+      ],
+      [
+        "An adiabatic steady device carries 0.50 kg/s through one inlet and one outlet. The outlet specific entropy is 0.120 kJ/(kg·K) higher than the inlet. What is the entropy generation rate?",
+        "0.060 kW/K",
+        "0 kW/K",
+        "0.120 kW/K",
+        "0.240 kW/K",
+        "There is no internal accumulation and no heat entropy flux, so generation is the increase in stream entropy rate: 0.50(0.120) = 0.060 kW/K."
+      ],
+      [
+        "An insulated compressor runs at steady state. Compared with a reversible adiabatic outlet at the same pressure and inlet state, what distinguishes its actual outlet if it has internal friction?",
+        "Its specific entropy is higher.",
+        "Its specific entropy is lower.",
+        "Its specific entropy is the same because it is insulated.",
+        "Its specific entropy is zero because it is at steady state.",
+        "With no heat entropy transfer or accumulation, internal generation raises outlet entropy above inlet entropy. The isentropic reference outlet equals the inlet entropy."
+      ]
+    ],
+    "cards": [
+      [
+        "What fixes an entropy change",
+        "The system’s two equilibrium states fix its entropy change; the actual mechanism or path need not be reversible."
+      ],
+      [
+        "Mass-specific versus total entropy",
+        "Specific entropy is per kilogram. Multiply by the fixed mass when converting a specific change to a total in kJ/K."
+      ],
+      [
+        "Entropy transfer at a heat boundary",
+        "Divide the signed heat element by the local absolute boundary temperature; do not automatically use the average system temperature."
+      ],
+      [
+        "Entropy carried by a stream",
+        "A mass stream contributes mass flow rate multiplied by the specific entropy at the inlet or outlet section."
+      ],
+      [
+        "Entropy generation",
+        "It accounts for irreversible processes inside the selected boundary and cannot be negative."
+      ],
+      [
+        "Entropy accumulation at steady state",
+        "The control volume’s stored entropy is constant, even if entropy continually crosses its boundary or is generated inside."
+      ],
+      [
+        "Adiabatic is not automatically isentropic",
+        "Insulation stops heat-mediated entropy transfer, but friction or mixing can generate entropy internally."
+      ],
+      [
+        "An isolated system’s entropy",
+        "With no mass exchange or heat transfer, it cannot decrease. It can remain constant in the reversible limit."
+      ],
+      [
+        "Entropy in a cooled subsystem",
+        "The subsystem can lose entropy through heat while the combined system plus surroundings still has nonnegative entropy change."
+      ],
+      [
+        "Entropy change of a constant-c solid or liquid",
+        "Use c ln(T₂/T₁) per kilogram when the constant-specific-heat approximation applies and phase is unchanged."
+      ],
+      [
+        "Ideal-gas pressure contribution to entropy change",
+        "In the temperature–pressure form with constant cₚ, the pressure term is −R ln(p₂/p₁)."
+      ],
+      [
+        "Use of the T ds relations",
+        "They link equilibrium property changes even when the actual overall path is irreversible; they are not statements that actual heat equals T ds."
+      ],
+      [
+        "Why only an internally reversible T–s area gives heat",
+        "At each point of such a path, δq = T ds. An irreversible process also creates entropy and generally has no such equality."
+      ],
+      [
+        "Appearance of an isentropic path on T–s axes",
+        "Entropy is the horizontal coordinate, so a constant-entropy path is vertical."
+      ],
+      [
+        "Reference outlet for isentropic device efficiency",
+        "Use the same inlet state and outlet pressure, but impose no change in specific entropy along the ideal reference process."
+      ],
+      [
+        "Actual and reference work for an adiabatic turbine",
+        "Irreversibility reduces work below the isentropic expansion benchmark, all else equal."
+      ],
+      [
+        "Actual and reference work for an adiabatic compressor",
+        "Actual work input exceeds the isentropic reference work at the same pressure rise and inlet state."
+      ],
+      [
+        "Nozzle efficiency’s useful quantity",
+        "Compare actual and ideal increases in specific kinetic energy, not exit speeds themselves."
+      ],
+      [
+        "What free expansion demonstrates",
+        "An isolated ideal gas can gain entropy as it spreads into a vacuum without a change in internal energy or a heat input."
+      ],
+      [
+        "Cycle-integral sign check",
+        "The Clausius integral of δQ/T over a cycle is nonpositive; equality requires no entropy generation inside the chosen boundary."
+      ]
+    ],
+    "tryits": [
+      [
+        "A 2.00 kg liquid sample with constant specific heat 4.00 kJ/(kg·K) cools from 340 K to 300 K by delivering heat to a very large bath held at 290 K. The experiment then stops. Find the entropy changes of the sample and bath and the total entropy generated in the isolated sample-plus-bath combination.",
+        "The sample temperature changes, so its entropy change uses a logarithm. The bath temperature stays fixed so its change is Q/T.",
+        "The sample loses 2.00(4.00)(40) = 320 kJ of heat. Its entropy change is 8.00 ln(300/340) ≈ −1.0013 kJ/K. The bath receives 320 kJ and gains 320/290 ≈ 1.1034 kJ/K of entropy. Their outer boundary is isolated, so total entropy generation is −1.0013 + 1.1034 ≈ 0.1021 kJ/K. The warm sample can lose entropy while the isolated combination gains it."
+      ],
+      [
+        "A benign air-cycle compressor model is adiabatic and starts at 300 K. Outlet absolute pressure is four times inlet pressure; the actual outlet temperature is 480 K. Use constant k = 1.40, cₚ = 1.005 and R = 0.287 kJ/(kg·K), and neglect speed and elevation changes. Find the isentropic outlet temperature, isentropic efficiency, and specific entropy generated.",
+        "Start with the isentropic temperature-pressure relation for the reference outlet. Use the same pressure ratio in the actual ideal-gas entropy difference.",
+        "The reference temperature is 300 × 4^[(1.40 − 1)/1.40] ≈ 445.8 K. The efficiency is ideal over actual enthalpy rise, cₚ(445.8 − 300)/[cₚ(480 − 300)] ≈ 0.810 or 81.0%. In steady adiabatic one-stream operation, generation per kilogram equals the stream’s entropy rise, 1.005 ln(480/300) − 0.287 ln 4 ≈ 0.0745 kJ/(kg·K)."
+      ],
+      [
+        "An adiabatic flow demonstration starts with inlet speed 100 m/s and negligible elevation change. At its outlet pressure the ideal enthalpy drop is 40.0 kJ/kg but the actual drop is 32.0 kJ/kg. There is no shaft work. Find the two outlet speeds and the device’s isentropic efficiency.",
+        "The enthalpy drop supplies the change in kinetic energy, which includes the nonzero inlet kinetic energy. Convert kJ/kg to J/kg before adding velocity-squared terms.",
+        "The steady-flow balance gives V₂² = V₁² + 2(1,000) times the enthalpy drop in kJ/kg. Ideal V₂ = √[100² + 2(40,000)] = 300 m/s. Actual V₂ = √[100² + 2(32,000)] ≈ 272 m/s. The efficiency compares kinetic-energy gains, (272.03² − 100²)/(300² − 100²) ≈ 0.800, equivalently 32.0/40.0 = 80.0%."
+      ]
+    ],
+    "glossary": [
+      [
+        "Specific entropy",
+        "Entropy per unit mass, typically given in kJ/(kg·K) in engineering calculations."
+      ],
+      [
+        "Internally reversible process",
+        "An ideal process with no entropy generation within the selected system boundary."
+      ],
+      [
+        "Entropy balance",
+        "An accounting equation for entropy change from heat transfer, mass transport, and internal generation."
+      ],
+      [
+        "Isentropic process",
+        "A process with no change in thermodynamic entropy; reversible adiabatic motion is an important sufficient case."
+      ],
+      [
+        "Clausius cyclic inequality",
+        "For a cycle with heat positive into the system, the cyclic integral of boundary heat divided by absolute boundary temperature is at most zero."
+      ],
+      [
+        "T–s diagram",
+        "A property plot with absolute temperature on the vertical axis and specific entropy on the horizontal axis."
+      ],
+      [
+        "Thermodynamic k ratio",
+        "The ratio cₚ/cᵥ for the gas; it determines the exponent in the constant-specific-heat ideal-gas isentropic relations."
+      ],
+      [
+        "Isentropic efficiency",
+        "A device-specific ratio of the actual and reversible work or kinetic-energy changes between a specified inlet and outlet pressure."
+      ],
+      [
+        "Entropy flux with mass",
+        "The product of a stream’s mass flow rate and its specific entropy at a control-volume crossing."
+      ]
+    ]
+  },
+  "8": {
+    "source": [
+      "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability",
+      "MIT OpenCourseWare",
+      "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168"
+    ],
+    "quiz": [
+      [
+        "A stationary sample has equilibrated with a specified environment in temperature, pressure, and composition. What is zero by the dead-state convention?",
+        "Its exergy relative to that environment",
+        "Its absolute internal energy",
+        "Its mass",
+        "Its absolute entropy",
+        "The sample has no remaining potential to deliver useful work relative to the specified environment. This does not imply zero energy or entropy."
+      ],
+      [
+        "A 500 K reservoir supplies 250 kJ of heat. The reference environment is 300 K. What exergy accompanies that heat?",
+        "100 kJ",
+        "150 kJ",
+        "250 kJ",
+        "400 kJ",
+        "Heat exergy equals 250(1 − 300/500) = 100 kJ. The full 250 kJ is energy, not all available work."
+      ],
+      [
+        "Two constant-temperature sources each supply 100 kJ, one at 400 K and the other at 600 K. For a 300 K environment, what is the ratio of the hotter source’s heat exergy to the cooler source’s?",
+        "2.0",
+        "1.5",
+        "1.0",
+        "0.5",
+        "Their exergies are 100(1 − 300/600) = 50 kJ and 100(1 − 300/400) = 25 kJ. The ratio is 2.0."
+      ],
+      [
+        "What exergy is transferred with 150 kJ of heat exchanged reversibly at the environment temperature, 300 K?",
+        "0 kJ",
+        "75 kJ",
+        "150 kJ",
+        "300 kJ",
+        "The heat-transfer multiplier is 1 − 300/300 = 0. Heat at the reference temperature cannot yield work by operating across a temperature difference to that same environment."
+      ],
+      [
+        "A motor delivers 12 kJ of shaft work out of an analysis boundary. How much exergy is transferred out via that work?",
+        "12 kJ",
+        "0 kJ",
+        "Less than 12 kJ because heat is always discarded downstream.",
+        "More than 12 kJ because the work can be amplified by machinery.",
+        "Shaft work is already useful work, so it carries an equal amount of exergy as it crosses the boundary. Any later degradation lies downstream."
+      ],
+      [
+        "A process generates 0.080 kJ/K of entropy at a site whose reference environment is 310 K. What exergy does it destroy?",
+        "24.8 kJ",
+        "0.000258 kJ",
+        "310 kJ",
+        "3,875 kJ",
+        "Gouy–Stodola gives destroyed exergy as T₀ times entropy generation: 310(0.080) = 24.8 kJ."
+      ],
+      [
+        "Entropy is being generated inside a steady device at 0.040 kW/K. The reference environment is 295 K. What is the rate of exergy destruction?",
+        "11.8 kW",
+        "0.040 kW",
+        "7,375 kW",
+        "0.000136 kW",
+        "Multiply reference temperature by entropy generation rate: 295(0.040) = 11.8 kW. The rate is power, not an amount of energy."
+      ],
+      [
+        "An insulated box contains a small hot block and a cooler block. They exchange heat internally. Relative to a fixed external environment, what happens overall?",
+        "Energy is conserved, while exergy falls because the irreversible exchange generates entropy.",
+        "Energy and exergy both fall by the energy that leaves the hot block.",
+        "Exergy is conserved because no heat crosses the outer box wall.",
+        "Energy falls, while exergy rises because the cool block warms.",
+        "The isolated outer boundary transfers no energy or exergy. Internal heat flow across a finite temperature difference generates entropy and destroys exergy."
+      ],
+      [
+        "A stream has h = 175 kJ/kg and s = 0.600 kJ/(kg·K). Its reference values at the environment state are h₀ = 80 kJ/kg and s₀ = 0.400 kJ/(kg·K), with T₀ = 300 K. Ignore motion and height. What is its specific physical flow exergy?",
+        "35 kJ/kg",
+        "95 kJ/kg",
+        "155 kJ/kg",
+        "−35 kJ/kg",
+        "Subtract the entropy penalty from the enthalpy difference: (175 − 80) − 300(0.600 − 0.400) = 95 − 60 = 35 kJ/kg."
+      ],
+      [
+        "A stream at the environment state for temperature, pressure, and composition still moves at 40 m/s relative to the environment. At the reference elevation, what specific kinetic exergy does its motion contribute?",
+        "0.80 kJ/kg",
+        "800 kJ/kg",
+        "1.60 kJ/kg",
+        "0 kJ/kg",
+        "The directed kinetic term is V²/2 = 800 J/kg = 0.80 kJ/kg. The thermodynamic state does not erase motion relative to the surroundings."
+      ],
+      [
+        "A parcel of water is held motionless 20.0 m above the reference elevation. With g = 9.81 m/s², what is the positive specific gravitational contribution to its exergy?",
+        "0.196 kJ/kg",
+        "196 kJ/kg",
+        "0.981 kJ/kg",
+        "20.0 kJ/kg",
+        "The direct potential-energy term is gΔz = 196.2 J/kg, or 0.1962 kJ/kg relative to the chosen level."
+      ],
+      [
+        "A steady ideal device admits a stream of 2.0 kg/s at 34 kJ/kg of flow exergy and discharges it at 14 kJ/kg. Assume no exergy enters or leaves with heat. What is the maximum shaft power that can be extracted between those stream states?",
+        "40 kW",
+        "20 kW",
+        "68 kW",
+        "96 kW",
+        "With zero destruction, all of the stream exergy drop can appear as shaft work: 2.0(34 − 14) = 40 kW."
+      ],
+      [
+        "In a steady adiabatic device, stream exergy drops at 45 kW and shaft work is delivered at 34 kW. There are no other exergy transfers. What is the rate of exergy destruction?",
+        "11 kW",
+        "34 kW",
+        "45 kW",
+        "79 kW",
+        "The stream loses 45 kW of recoverable work potential. The product is 34 kW, leaving 45 − 34 = 11 kW destroyed."
+      ],
+      [
+        "If the environment warms but remains below a fixed hot-source temperature, what happens to the work potential of a fixed amount of heat supplied at that source temperature?",
+        "It decreases.",
+        "It increases.",
+        "It stays the same because the heat amount is unchanged.",
+        "It becomes larger than the heat input.",
+        "With larger T₀ and fixed source temperature, the factor 1 − T₀/T gets smaller, though the transferred energy stays the same."
+      ],
+      [
+        "An engine has actual thermal efficiency 22%. The reversible efficiency for the specified reservoirs and purpose is 40%. What is the engine’s second-law efficiency relative to that benchmark?",
+        "55%",
+        "18%",
+        "62%",
+        "182%",
+        "The actual-to-reversible performance ratio is 0.22/0.40 = 0.55. The 18 percentage-point difference is not this ratio."
+      ],
+      [
+        "A heat pump has actual heating COP 2.8, compared with a reversible heating COP of 7.0 for the same duty and reservoirs. What is its second-law efficiency?",
+        "40%",
+        "28%",
+        "42%",
+        "250%",
+        "The ratio of actual to reversible COP is 2.8/7.0 = 0.40; this uses heating COP for both devices."
+      ],
+      [
+        "Why can a heat pump use less high-grade electrical work than resistance heating for the same room-heating load?",
+        "It moves part of the energy from a cooler source and needs work only to drive the transfer.",
+        "It converts each joule of electrical work into more than one joule of energy without another input.",
+        "It increases outdoor entropy only by making electrical work negative.",
+        "Its useful product is electrical work rather than indoor heat.",
+        "The heat delivered is supplied by both the electrical work and the heat obtained from the cooler source. Energy conservation still holds."
+      ],
+      [
+        "When does using rejected heat from electricity generation as a heating supply count as a useful additional product?",
+        "When a nearby heat demand can use that temperature level and the system actually supplies it.",
+        "Whenever any heat is released to ambient air.",
+        "Only when the rejected heat can be converted entirely back into shaft work.",
+        "Only when heat is supplied at exactly the outdoor temperature.",
+        "Cogeneration credits useful heat delivery, not uncontrolled waste release. A matched demand can benefit from heat too low in temperature to make much work."
+      ],
+      [
+        "A signed heat input of +100 kJ crosses a boundary maintained at 250 K. The reference environment is 300 K. According to the signed transfer term Q(1 − T₀/T), what is the accompanying exergy transfer into the system?",
+        "−20 kJ",
+        "+20 kJ",
+        "+100 kJ",
+        "−120 kJ",
+        "The transfer factor is 1 − 300/250 = −0.20. The sign describes the exergy transfer under this convention; it is not negative exergy generation or a claim about the sign of the energy transfer."
+      ],
+      [
+        "A gas enters a device at negligible speed and at reference elevation. Its temperature matches the environment, but its pressure is higher. Which conclusion follows for its physical flow exergy?",
+        "It can still provide useful work through its pressure difference.",
+        "Temperature equality always makes flow exergy vanish.",
+        "Its exergy is negative because its pressure is higher.",
+        "Only chemical reactions can provide useful work at environment temperature.",
+        "Thermal equality removes the temperature mismatch but not the mechanical mismatch. A controlled reversible relaxation to the environment pressure can yield work."
+      ]
+    ],
+    "cards": [
+      [
+        "Reference environment",
+        "The fixed surroundings used to judge what work a system could deliver, usually specified by its temperature, pressure, composition, and motion reference."
+      ],
+      [
+        "Dead-state work potential",
+        "A system in full equilibrium with its reference surroundings has no remaining useful-work potential, even though it retains energy."
+      ],
+      [
+        "Energy quality",
+        "Equal energy amounts can have different work potential; for heat above ambient, its temperature relative to the environment affects that potential."
+      ],
+      [
+        "Heat exergy transfer factor",
+        "At a constant boundary temperature T, a heat transfer carries exergy in the signed proportion 1 − T₀/T."
+      ],
+      [
+        "Ambient-temperature heat transfer",
+        "Heat exchanged at the reference temperature carries no exergy, although it still carries energy."
+      ],
+      [
+        "Subambient signed heat factor",
+        "For T below T₀ the heat-transfer multiplier is negative; its sign is not the sign of entropy generation."
+      ],
+      [
+        "Shaft and electrical work exergy",
+        "Useful work already has work quality, so its exergy transfer equals the work transfer in the same direction."
+      ],
+      [
+        "Exergy destroyed versus exergy discharged",
+        "Destruction comes from irreversibility. Exergy that leaves a boundary in a stream or work output is a transfer, not automatically destroyed inside."
+      ],
+      [
+        "Gouy–Stodola relationship",
+        "Destroyed exergy equals the reference environment temperature multiplied by entropy generated within the stated boundary."
+      ],
+      [
+        "Mechanical flow-exergy terms",
+        "Directed kinetic and gravitational energy contribute directly as V²/2 and gΔz relative to their reference conditions."
+      ],
+      [
+        "Nonmechanical physical flow-exergy difference",
+        "The term (h − h₀) − T₀(s − s₀) represents the thermal and pressure mismatch of a stream of the same composition."
+      ],
+      [
+        "Pressure-only mismatch",
+        "A system at ambient temperature but not ambient pressure can retain work potential; matching one environmental property is not full equilibrium."
+      ],
+      [
+        "Reversible work benchmark",
+        "The largest useful work output, or smallest required useful work input, for specified states, conditions, and task when irreversibilities vanish."
+      ],
+      [
+        "Product-to-fuel exergy accounting",
+        "Classify the desired useful-output exergy as product, and the exergy supplied to produce it as fuel. Boundaries and the intended product must be stated."
+      ],
+      [
+        "Engine second-law efficiency",
+        "Compare actual and reversible thermal efficiencies for matched heat-input and reservoir conditions to quantify performance relative to the limit."
+      ],
+      [
+        "Heat-pump second-law efficiency",
+        "Compare actual and reversible heating COP for the same task and temperatures; both COP values must credit the same product."
+      ],
+      [
+        "Recovering useful low-temperature heat",
+        "Heat with modest work potential can still serve a real demand at a lower temperature, reducing the need for higher-grade input."
+      ],
+      [
+        "Cogeneration benefit",
+        "An installation can deliver both work and useful heat from one input if a nearby user can actually accept the heat at its delivery temperature."
+      ],
+      [
+        "Why cooling a finite source needs an integral",
+        "The exergy per unit heat falls as the source cools, so a single factor at its starting temperature overstates the work available."
+      ],
+      [
+        "Change of exergy reference",
+        "The same physical stream can have a different calculated work potential when the reference environment changes; comparisons need consistent references."
+      ]
+    ],
+    "tryits": [
+      [
+        "A solar-heated demonstration supplies 600 kJ of heat from each of two constant-temperature sources, one at 450 K and one at 330 K, with a 300 K reference environment. Compare their maximum work potentials and explain how the cooler source could still be useful for a 320 K heating demand.",
+        "Multiply each heat input by its own temperature factor. For direct heating, a source can be useful if its temperature exceeds the demand temperature.",
+        "For 450 K, the heat exergy is 600(1 − 300/450) = 200 kJ. For 330 K, it is 600(1 − 300/330) ≈ 54.5 kJ. The hotter heat carries about 3.67 times the work potential even though the two energy inputs match. A 330 K source is still warmer than the 320 K heating demand and can transfer useful heat to it; a low work potential does not mean a lack of useful energy for that task."
+      ],
+      [
+        "A steady, adiabatic classroom turbine model has 2.0 kg/s of flow and negligible changes in speed or elevation. Relative to the same reference at 300 K, inlet h − h₀ = 240 kJ/kg and s − s₀ = 0.400 kJ/(kg·K); outlet h − h₀ = 190 kJ/kg and s − s₀ = 0.450 kJ/(kg·K). Find the shaft power, decrease of flow-exergy rate, and exergy-destruction rate. Check destruction independently using entropy generation.",
+        "The ordinary energy balance uses the enthalpy drop. The exergy balance also accounts for the change in stream entropy. Use both balances with the same boundary.",
+        "Shaft power is 2.0(240 − 190) = 100 kW. The physical flow-exergy values are 240 − 300(0.400) = 120 kJ/kg and 190 − 300(0.450) = 55 kJ/kg. The stream exergy decreases at 2.0(120 − 55) = 130 kW, so destruction within the adiabatic device is 130 − 100 = 30 kW. Independently, entropy generation is 2.0(0.450 − 0.400) = 0.100 kW/K; multiplying by 300 K confirms 30 kW."
+      ],
+      [
+        "An ideal thermal-storage model contains 100 kg of liquid at 350 K. It cools reversibly to an environment at 300 K. Take c = 4.18 kJ/(kg·K), neglect pressure and phase changes, and allow only thermal recovery. Find the heat content released by direct cooling and the maximum useful work from an ideal engine that follows the falling source temperature.",
+        "The heat released by a small temperature interval has magnitude mc dT. Its work potential is smaller by the local factor 1 − T₀/T. Integrate from the environment temperature to the initial temperature.",
+        "Direct cooling releases mc(350 − 300) = 100(4.18)(50) = 20,900 kJ of heat. The maximum work is mc∫₃₀₀³⁵⁰(1 − 300/T) dT = mc[(350 − 300) − 300 ln(350/300)] ≈ 1,570 kJ, or 1.57 MJ. Applying the initial 350 K Carnot factor to all 20.9 MJ would give about 2.99 MJ and overstate the available work because the liquid does not stay at 350 K."
+      ]
+    ],
+    "glossary": [
+      [
+        "Physical exergy",
+        "The useful work potential associated with departures from a specified environment in physical state, speed, or elevation, excluding chemical reactivity."
+      ],
+      [
+        "Dead state",
+        "The reference condition at full equilibrium with the environment, giving zero work potential relative to it."
+      ],
+      [
+        "Availability",
+        "Another name for exergy, emphasizing potential useful work under stated environmental conditions."
+      ],
+      [
+        "Specific flow exergy",
+        "Exergy associated with one unit of mass crossing a flow boundary."
+      ],
+      [
+        "Exergy transfer with heat",
+        "The signed heat transfer weighted by 1 − T₀/T, or integrated with the local boundary factor if the temperature varies."
+      ],
+      [
+        "Entropy-generation work penalty",
+        "The lost work potential within the chosen boundary, quantified by T₀ times entropy generated."
+      ],
+      [
+        "Exergy balance",
+        "A bookkeeping relation that includes exergy supplied, transferred out, stored, and destroyed by irreversibility."
+      ],
+      [
+        "Second-law efficiency",
+        "The credited useful performance compared with its reversible benchmark for the specified duty and conditions."
+      ],
+      [
+        "Useful-heat recovery",
+        "Delivery of heat that would otherwise be rejected to satisfy an actual demand appropriate to that heat’s temperature."
+      ]
+    ]
+  }
+}

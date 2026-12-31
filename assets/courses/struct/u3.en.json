@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "In elastic bending, the direct stress in a beam varies through its depth…",
+      "opts": [
+        "as the square of the depth",
+        "only near the supports",
+        "not at all",
+        "linearly with distance from the neutral axis"
+      ],
+      "ok": 3,
+      "why": "σ = My/I, with M and I fixed at a section.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "At the neutral axis of a beam in pure bending, the direct stress is…",
+      "opts": [
+        "at its largest",
+        "equal to the yield stress",
+        "equal to M/A",
+        "zero"
+      ],
+      "ok": 3,
+      "why": "There y = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "A moment of 30 kN·m acts on two flanges 0.25 m apart. The force in each flange is…",
+      "opts": [
+        "120 kN",
+        "60 kN",
+        "7.5 kN",
+        "240 kN"
+      ],
+      "ok": 0,
+      "why": "F = 30/0.25 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "A flange carries 90 kN on an area of 300 mm². Its stress is…",
+      "opts": [
+        "3.3 MPa",
+        "300 MPa",
+        "270 MPa",
+        "30 MPa"
+      ],
+      "ok": 1,
+      "why": "90,000/300 = 300 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "A wing box is made twice as deep. For the same moment and allowable stress, the flange area needed is…",
+      "opts": [
+        "twice as large",
+        "four times as large",
+        "the same",
+        "half as large"
+      ],
+      "ok": 3,
+      "why": "A = M/(σh).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "In the boom-and-skin idealization, the skins and webs carry…",
+      "opts": [
+        "all of the bending stress",
+        "no load at all",
+        "shear flow only",
+        "only the fuel pressure"
+      ],
+      "ok": 2,
+      "why": "Direct stress is given to the booms.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "Two booms of 800 mm² sit at y = ±50 mm. Their second moment of area is…",
+      "opts": [
+        "1.6 × 10⁷ mm⁴",
+        "4.0 × 10⁶ mm⁴",
+        "2.0 × 10⁶ mm⁴",
+        "8.0 × 10⁴ mm⁴"
+      ],
+      "ok": 1,
+      "why": "2 × 800 × 50² = 4.0 × 10⁶ mm⁴.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "In positive wing bending (tip up), the upper wing cover is in…",
+      "opts": [
+        "no stress",
+        "pure shear only",
+        "compression",
+        "tension"
+      ],
+      "ok": 2,
+      "why": "The upper side shortens and the lower side lengthens.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "Why are spar caps placed as far apart as the airfoil allows?",
+      "opts": [
+        "It raises the density of the caps",
+        "It makes the web unnecessary",
+        "Area far from the neutral axis adds most to I",
+        "It lowers the lift on the wing"
+      ],
+      "ok": 2,
+      "why": "Each area counts as Ay².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "For a solid rectangle, doubling the depth with the width unchanged multiplies I by…",
+      "opts": [
+        "4",
+        "16",
+        "8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "I = bh³/12.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "For a solid rectangle, doubling the depth with the width unchanged changes the largest bending stress by a factor of…",
+      "opts": [
+        "4",
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "σ = 6M/(bh²).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "Unsymmetric bending happens when…",
+      "opts": [
+        "the beam is made of one material",
+        "the moment is zero",
+        "the beam has two equal flanges",
+        "the moment is not about a principal axis"
+      ],
+      "ok": 3,
+      "why": "The beam then also bends about the other principal axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "Why is a thin wing usually heavier for the same load?",
+      "opts": [
+        "It flies at a higher load factor",
+        "Its skins carry no shear at all",
+        "It always has more ribs",
+        "Its shallow box needs larger flange forces"
+      ],
+      "ok": 3,
+      "why": "F = M/h rises as h falls.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "The product σ × A for a flange gives its…",
+      "opts": [
+        "force",
+        "moment",
+        "shear flow",
+        "stiffness"
+      ],
+      "ok": 0,
+      "why": "Stress times area is force.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "The flexure formula σ = My/I assumes that…",
+      "opts": [
+        "plane sections stay plane and the material is elastic",
+        "the beam has already yielded",
+        "the load acts along the beam",
+        "the stress is the same everywhere"
+      ],
+      "ok": 0,
+      "why": "It also assumes bending about a principal axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "A flange sized for 400 MPa is remade in a material with an allowable stress of 500 MPa. Its area can fall to what fraction of the old one?",
+      "opts": [
+        "1.25",
+        "0.64",
+        "0.80",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "400/500 = 0.80.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "A box has M = 2.4 MN·m and h = 0.4 m. With σ = 300 MPa, the area of each flange is…",
+      "opts": [
+        "0.200 m²",
+        "0.020 m²",
+        "0.0032 m²",
+        "0.012 m²"
+      ],
+      "ok": 1,
+      "why": "2.4 × 10⁶/(300 × 10⁶ × 0.4) = 0.020 m².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "At limit load the lower spar cap is at 240 MPa. At ultimate load, if it stays elastic, it is at…",
+      "opts": [
+        "360 MPa",
+        "480 MPa",
+        "240 MPa",
+        "160 MPa"
+      ],
+      "ok": 0,
+      "why": "1.5 × 240 = 360 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "Stringers help a wing cover in bending by…",
+      "opts": [
+        "adding area far from the neutral axis and stiffening the skin",
+        "making the wing box shallower",
+        "moving the neutral axis to the lower skin",
+        "removing the shear from the webs"
+      ],
+      "ok": 0,
+      "why": "They carry direct stress and also delay skin buckling.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Bending of Thin-Walled Beams",
+      "q": "The neutral axis of a symmetric elastic section in pure bending passes through…",
+      "opts": [
+        "its upper face",
+        "its centroid",
+        "its lower face",
+        "its shear center only"
+      ],
+      "ok": 1,
+      "why": "The direct forces on the section must add to zero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flexure formula",
+      "b": "σ = My/I."
+    },
+    {
+      "f": "Neutral axis",
+      "b": "The line where the bending stress is zero."
+    },
+    {
+      "f": "Second moment of booms",
+      "b": "I = Σ A y²."
+    },
+    {
+      "f": "Two-flange I",
+      "b": "Ah²/2, for two flanges of area A with centroids h apart."
+    },
+    {
+      "f": "Flange force",
+      "b": "F = M/h."
+    },
+    {
+      "f": "Flange area needed",
+      "b": "A = M/(σ<sub>allow</sub> h)."
+    },
+    {
+      "f": "Boom idealization",
+      "b": "Booms carry direct stress and skins carry shear flow."
+    },
+    {
+      "f": "Upper wing cover in flight",
+      "b": "Mostly in compression."
+    },
+    {
+      "f": "Lower wing cover in flight",
+      "b": "Mostly in tension."
+    },
+    {
+      "f": "I of a solid rectangle",
+      "b": "bh³/12."
+    },
+    {
+      "f": "Largest stress in a solid rectangle",
+      "b": "6M/(bh²)."
+    },
+    {
+      "f": "Deeper box",
+      "b": "Smaller flange force for the same moment."
+    },
+    {
+      "f": "Unsymmetric bending",
+      "b": "Bending about one axis also causes deflection about the other."
+    },
+    {
+      "f": "Principal axes",
+      "b": "The two axes about which bending does not couple."
+    },
+    {
+      "f": "Spar cap",
+      "b": "The flange of a spar."
+    },
+    {
+      "f": "Spar web",
+      "b": "The thin plate between the caps that carries shear."
+    },
+    {
+      "f": "Sample wing box flange force",
+      "b": "15.6 MN at ultimate load."
+    },
+    {
+      "f": "Sample wing box flange area",
+      "b": "0.0391 m² for 400 MPa."
+    },
+    {
+      "f": "Limits of σ = My/I",
+      "b": "Elastic material, plane sections, bending about a principal axis."
+    },
+    {
+      "f": "Bending stress and allowable load",
+      "b": "In the elastic range, stress is proportional to moment."
+    }
+  ]
+}

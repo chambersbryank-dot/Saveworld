@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Fluye agua a 2.0 m/s en una tubería de 100 mm que se estrecha a 50 mm. La velocidad en la parte estrecha es de…",
+      "opts": [
+        "8.0 m/s",
+        "0.50 m/s",
+        "1.0 m/s",
+        "4.0 m/s"
+      ],
+      "ok": 0,
+      "why": "El área se divide por 4, así que por continuidad la velocidad es 4 veces mayor.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "¿Qué conjunto de condiciones necesita la ecuación básica de Bernoulli?",
+      "opts": [
+        "Cualquier flujo con una bomba entre los dos puntos",
+        "Flujo turbulento con transferencia de calor",
+        "Flujo estacionario, no viscoso e incompresible a lo largo de una línea de corriente",
+        "Flujo no estacionario y viscoso a través de las líneas de corriente"
+      ],
+      "ok": 2,
+      "why": "Con fricción, bombas o turbinas hay que usar la ecuación de la energía.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Cada término de p/(ρg) + V²/(2g) + z tiene unidades de…",
+      "opts": [
+        "metros",
+        "pascales",
+        "julios",
+        "vatios"
+      ],
+      "ok": 0,
+      "why": "Cada término es una altura, es decir, energía por unidad de peso de fluido.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "En una tubería horizontal el flujo se acelera en un estrechamiento. Para flujo ideal, su presión estática…",
+      "opts": [
+        "no cambia",
+        "baja",
+        "sube",
+        "se anula"
+      ],
+      "ok": 1,
+      "why": "A altura constante, un aumento de la altura de velocidad debe salir de la altura de presión.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Un chorro sale por un orificio 3.2 m por debajo de la superficie de un tanque abierto. ¿Velocidad ideal del chorro?",
+      "opts": [
+        "7.9 m/s",
+        "31 m/s",
+        "63 m/s",
+        "5.6 m/s"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Sale agua de un depósito por un orificio pequeño. La profundidad del orificio bajo la superficie se hace cuatro veces mayor. La velocidad ideal del chorro se hace…",
+      "opts": [
+        "2 veces mayor",
+        "4 veces mayor",
+        "16 veces mayor",
+        "igual"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh), así que V es proporcional a la raíz cuadrada de h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "La presión en un punto de estancamiento supera a la presión estática en…",
+      "opts": [
+        "2ρV²",
+        "½ρV²",
+        "ρV",
+        "ρgz"
+      ],
+      "ok": 1,
+      "why": "Al llevar el flujo al reposo, toda su energía cinética por unidad de volumen se convierte en presión.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Un flujo estacionario tiene una bomba entre los puntos 1 y 2. En la ecuación de la energía, la altura de la bomba…",
+      "opts": [
+        "se deja fuera de la ecuación",
+        "se suma a la energía en el punto 1",
+        "se resta de la energía en el punto 1",
+        "se suma a la pérdida de carga"
+      ],
+      "ok": 1,
+      "why": "La bomba da energía al fluido antes de que llegue al punto 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "La línea de energía de un flujo real en tubería sin bomba…",
+      "opts": [
+        "sigue la elevación de la tubería",
+        "siempre sube en el sentido del flujo",
+        "siempre es horizontal",
+        "siempre baja en el sentido del flujo"
+      ],
+      "ok": 3,
+      "why": "La fricción reduce continuamente la altura total. Solo una bomba puede elevar la línea.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "La línea piezométrica queda por debajo de la línea de energía en una cantidad igual a la…",
+      "opts": [
+        "altura de elevación",
+        "pérdida de carga",
+        "altura de presión",
+        "altura de velocidad"
+      ],
+      "ok": 3,
+      "why": "La línea piezométrica es p/(ρg) + z, así que lo que falta es V²/(2g).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Una central tiene Q = 10 m³/s, H = 20 m y η = 0.90 (ρ = 1000 kg/m³). Su potencia es de unos…",
+      "opts": [
+        "177 kW",
+        "2.18 MW",
+        "1.77 MW",
+        "17.7 MW"
+      ],
+      "ok": 2,
+      "why": "P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "La eficiencia de una bomba baja mientras Q y la altura no cambian. La potencia de entrada…",
+      "opts": [
+        "no cambia",
+        "disminuye",
+        "cae a cero",
+        "aumenta"
+      ],
+      "ok": 3,
+      "why": "P = ρgQh/η, así que una η menor exige más potencia de entrada.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "El agua a 4.0 m/s tiene una altura de velocidad de unos…",
+      "opts": [
+        "0.41 m",
+        "8.0 m",
+        "1.63 m",
+        "0.82 m"
+      ],
+      "ok": 3,
+      "why": "V²/(2g) = 16/19.62 = 0.82 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "En flujo estacionario incompresible en tubería, el caudal Q…",
+      "opts": [
+        "es máximo donde la tubería es más estrecha",
+        "baja por efecto de la fricción",
+        "es el mismo en todas las secciones",
+        "es máximo donde la tubería es más ancha"
+      ],
+      "ok": 2,
+      "why": "La masa se conserva y la densidad es constante, así que AV es constante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Una línea de corriente es una línea que en todas partes es…",
+      "opts": [
+        "de velocidad constante",
+        "tangente a la velocidad",
+        "de presión constante",
+        "perpendicular a la velocidad"
+      ],
+      "ok": 1,
+      "why": "Por definición, ningún fluido cruza una línea de corriente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "¿En qué flujo coinciden las líneas de corriente, las trayectorias y las líneas de traza?",
+      "opts": [
+        "Solo flujo turbulento",
+        "Flujo estacionario",
+        "Flujo no estacionario",
+        "Solo flujo compresible"
+      ],
+      "ok": 1,
+      "why": "Cuando nada cambia con el tiempo, todas las partículas que pasan por un punto siguen el mismo camino.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Una presión de 150 kPa en agua (ρ = 1000 kg/m³) es una altura de presión de unos…",
+      "opts": [
+        "1.53 m",
+        "153 m",
+        "15.3 m",
+        "150 m"
+      ],
+      "ok": 2,
+      "why": "150 000/(1000 × 9.81) = 15.3 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "Aplicar Bernoulli directamente a través de una turbina da un resultado incorrecto porque…",
+      "opts": [
+        "el flujo másico cambia al atravesarla",
+        "la gravedad no actúa en su interior",
+        "el agua se vuelve compresible en una turbina",
+        "la turbina extrae energía del flujo"
+      ],
+      "ok": 3,
+      "why": "La ecuación de la energía añade la altura de la turbina para tener en cuenta la energía extraída.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "El caudal real en un medidor Venturi es algo menor que el de la fórmula ideal. La corrección se llama…",
+      "opts": [
+        "coeficiente de descarga",
+        "límite de Betz",
+        "coeficiente de arrastre",
+        "velocidad de fricción"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> es el caudal real dividido por el ideal, y está apenas por debajo de 1 en un buen Venturi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, alturas y la ecuación de la energía",
+      "q": "La altura disponible en un sitio hidroeléctrico se duplica con el mismo caudal y la misma eficiencia. La potencia…",
+      "opts": [
+        "no cambia",
+        "se hace 8 veces mayor",
+        "se duplica",
+        "se hace 4 veces mayor"
+      ],
+      "ok": 2,
+      "why": "P = ηρgQH es directamente proporcional a H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Continuidad para flujo incompresible en tubería",
+      "b": "Q = A₁V₁ = A₂V₂"
+    },
+    {
+      "f": "Ecuación de Bernoulli en alturas",
+      "b": "p/(ρg) + V²/(2g) + z = constante a lo largo de una línea de corriente."
+    },
+    {
+      "f": "Cuatro condiciones para Bernoulli",
+      "b": "Estacionario, no viscoso, incompresible y a lo largo de una línea de corriente."
+    },
+    {
+      "f": "Altura de velocidad",
+      "b": "V²/(2g), en metros."
+    },
+    {
+      "f": "Altura de presión",
+      "b": "p/(ρg), en metros."
+    },
+    {
+      "f": "Ley de Torricelli",
+      "b": "V = √(2gh) para un chorro a una profundidad h bajo una superficie abierta."
+    },
+    {
+      "f": "Presión de estancamiento",
+      "b": "p + ½ρV²: la presión donde el flujo se lleva al reposo."
+    },
+    {
+      "f": "Velocidad con un tubo de Pitot estático",
+      "b": "V = √(2Δp/ρ)"
+    },
+    {
+      "f": "Ecuación de la energía con máquinas y pérdidas",
+      "b": "p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>"
+    },
+    {
+      "f": "Línea de energía",
+      "b": "Gráfica de la altura total: alturas de presión, velocidad y elevación juntas."
+    },
+    {
+      "f": "Línea piezométrica",
+      "b": "Gráfica de p/(ρg) + z. Queda una altura de velocidad por debajo de la línea de energía."
+    },
+    {
+      "f": "Potencia hidroeléctrica entregada",
+      "b": "P = ηρgQH"
+    },
+    {
+      "f": "Potencia de entrada de una bomba a partir del caudal y la altura",
+      "b": "P = ρgQh/η"
+    },
+    {
+      "f": "Qué mide un medidor Venturi",
+      "b": "El caudal, a partir de la caída de presión entre una sección ancha y una garganta estrecha."
+    },
+    {
+      "f": "Coeficiente de descarga",
+      "b": "Caudal real dividido por el caudal ideal."
+    },
+    {
+      "f": "Línea de corriente",
+      "b": "Una línea tangente a la velocidad en todos sus puntos en un instante."
+    },
+    {
+      "f": "Trayectoria",
+      "b": "El camino que sigue una partícula de fluido con el tiempo."
+    },
+    {
+      "f": "Línea de traza",
+      "b": "La línea de todas las partículas que pasaron por un mismo punto, como el tinte que sale de una aguja."
+    },
+    {
+      "f": "Altura neta en una turbina",
+      "b": "Desnivel bruto menos las pérdidas de carga en la conducción."
+    },
+    {
+      "f": "¿Por qué usar la ecuación de la energía en vez de Bernoulli?",
+      "b": "Porque tiene en cuenta bombas, turbinas y fricción."
+    }
+  ]
+}

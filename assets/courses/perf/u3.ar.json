@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "في الطيران الأفقي، يساوي الدفع المطلوب…",
+      "opts": [
+        "الوزن",
+        "القدرة",
+        "الرفع",
+        "السحب"
+      ],
+      "ok": 3,
+      "why": "تتوازن القوى الأفقية.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "على امتداد منحنى الدفع المطلوب، يزداد السحب الطفيلي بحسب…",
+      "opts": [
+        "⁦1/V²⁩",
+        "⁦V²⁩",
+        "⁦√V⁩",
+        "⁦V³⁩"
+      ],
+      "ok": 1,
+      "why": "قيمته ⁦½ρV²SC<sub>D0</sub>⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "عند وزن ثابت، يتغير السحب المستحث في الطيران الأفقي مع السرعة بحسب…",
+      "opts": [
+        "قيمة ثابتة",
+        "⁦V⁩",
+        "⁦V²⁩",
+        "⁦1/V²⁩"
+      ],
+      "ok": 3,
+      "why": "قيمته ⁦2KW²/(ρV²S)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "عند سرعة أدنى سحب، يكون السحبان المستحث والطفيلي…",
+      "opts": [
+        "بنسبة 1 إلى 3",
+        "متساويان",
+        "بنسبة 3 إلى 1",
+        "صفر كلاهما"
+      ],
+      "ok": 1,
+      "why": "وهذا أيضًا شرط ⁦(L/D)max⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "عند سرعة أدنى قدرة، يكون السحب المستحث…",
+      "opts": [
+        "صفرًا",
+        "مساويًا للسحب الطفيلي",
+        "ثلاثة أضعاف السحب الطفيلي",
+        "ثلث السحب الطفيلي"
+      ],
+      "ok": 2,
+      "why": "تقليل حاصل ضرب السحب في السرعة ينقل التوازن نحو سرعة أقل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "كم يبلغ V<sub>mp</sub> تقريبًا من V<sub>md</sub>؟",
+      "opts": [
+        "⁦0.87⁩",
+        "⁦0.50⁩",
+        "⁦0.76⁩",
+        "⁦1.32⁩"
+      ],
+      "ok": 2,
+      "why": "⁦3^(−¼) = 0.760.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "عند V<sub>mp</sub>، كم تبلغ ⁦L/D⁩ من ⁦(L/D)max⁩؟",
+      "opts": [
+        "⁦0.866⁩",
+        "⁦0.500⁩",
+        "⁦0.760⁩",
+        "⁦1.000⁩"
+      ],
+      "ok": 0,
+      "why": "وهي ⁦√3/2⁩ في القطبية المكافئية.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "سحب طائرة ⁦40 kN⁩ عند ⁦100 m/s⁩. القدرة المطلوبة هي…",
+      "opts": [
+        "⁦40 MW⁩",
+        "⁦4.0 MW⁩",
+        "⁦2.5 MW⁩",
+        "⁦0.4 MW⁩"
+      ],
+      "ok": 1,
+      "why": "⁦P = DV = 40,000 × 100 = 4,000,000 W.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "إذا انخفض الوزن إلى ⁦81%⁩ عند الارتفاع نفسه، تصبح V<sub>md</sub>…",
+      "opts": [
+        "⁦66%⁩ من قيمتها السابقة",
+        "⁦81%⁩ من قيمتها السابقة",
+        "⁦110%⁩ من قيمتها السابقة",
+        "⁦90%⁩ من قيمتها السابقة"
+      ],
+      "ok": 3,
+      "why": "تتناسب V<sub>md</sub> مع ⁦√W⁩، و⁦√0.81 = 0.90⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "الصعود إلى حيث ⁦σ = 0.25⁩ يضرب V<sub>md</sub> الحقيقية في…",
+      "opts": [
+        "⁦4⁩",
+        "⁦1/2⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "السرعة الحقيقية عند C<sub>L</sub> نفسه تتناسب مع ⁦1/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "مع تأثيرات ماخ صغيرة، يكون أقل سحب عند ⁦10 km⁩ مقارنةً بمستوى سطح البحر عند الوزن نفسه…",
+      "opts": [
+        "نفسه",
+        "صفرًا",
+        "أكبر بكثير",
+        "أصغر بكثير"
+      ],
+      "ok": 0,
+      "why": "⁦D<sub>min</sub> = W/(L/D)max⁩ لا يحتوي على الكثافة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "أقل قدرة مطلوبة في الارتفاعات، مقارنةً بمستوى سطح البحر عند الوزن نفسه، تكون…",
+      "opts": [
+        "نفسه",
+        "أقل",
+        "أعلى",
+        "صفرًا"
+      ],
+      "ok": 2,
+      "why": "السحب هو نفسه لكن السرعة الحقيقية أعلى.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "توجد أكبر سرعة أفقية حيث…",
+      "opts": [
+        "ينهار الجناح",
+        "يساوي الدفع المتاح الدفعَ المطلوب",
+        "يكون السحب في أدناه",
+        "يساوي الرفع السحب"
+      ],
+      "ok": 1,
+      "why": "فوق تلك السرعة يكون السحب أكبر من الدفع المتاح.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "أي كمية يعدّها النموذج الأول للطائرة المروحية ثابتة مع السرعة؟",
+      "opts": [
+        "معامل الرفع",
+        "السحب",
+        "القدرة المتاحة",
+        "الدفع المتاح"
+      ],
+      "ok": 2,
+      "why": "فيكون الدفع ⁦P/V⁩ ويقل كلما زادت السرعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "تعطي مروحة قدرة دفع ⁦90 kW⁩ عند ⁦45 m/s⁩. دفعها هو…",
+      "opts": [
+        "⁦20,000 N⁩",
+        "⁦4050 N⁩",
+        "⁦500 N⁩",
+        "⁦2000 N⁩"
+      ],
+      "ok": 3,
+      "why": "⁦T = P/V = 90,000/45 = 2000 N.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "في الجهة الخلفية من منحنى السحب، يجعل التباطؤُ عند دفع ثابت الطائرةَ…",
+      "opts": [
+        "تفقد كل السحب المستحث",
+        "تتباطأ أكثر",
+        "تصعد صعودًا مستقرًا",
+        "تعود إلى سرعتها السابقة"
+      ],
+      "ok": 1,
+      "why": "يزداد السحب كلما انخفضت السرعة، فيكبر الخطأ في السرعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "مضاعفة معامل السحب عند رفع صفري تنقل V<sub>md</sub>…",
+      "opts": [
+        "إلى سرعة أعلى",
+        "لا إلى أي مكان",
+        "إلى سرعة أقل",
+        "فوق V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "تتناسب V<sub>md</sub> مع ⁦(K/C<sub>D0</sub>)^¼⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "تخفض التصاميم ذات التدفق الصفائحي الدفعَ المطلوب أساسًا بتقليل…",
+      "opts": [
+        "⁦C<sub>D0</sub>⁩",
+        "⁦C<sub>Lmax</sub>⁩",
+        "الوزن",
+        "سرعة الصوت"
+      ],
+      "ok": 0,
+      "why": "الطبقات الحدية الصفائحية أقل احتكاكًا.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "تطير نفاثة عند V<sub>md</sub>. معدل تدفق وقودها عند c ثابت هو…",
+      "opts": [
+        "الأقل في الطيران الأفقي",
+        "صفرًا",
+        "مستقلًا عن السحب",
+        "الأكبر في الطيران الأفقي"
+      ],
+      "ok": 0,
+      "why": "معدل تدفق الوقود cT، و⁦T = D⁩ في أدناه عند V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع والقدرة المطلوبان",
+      "q": "أي سرعة هي الأهم لطائرة مروحية يجب أن تبقى في الجو أطول مدة؟",
+      "opts": [
+        "⁦V<sub>mp</sub>⁩",
+        "سرعة الانهيار",
+        "⁦V<sub>md</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "يتبع تدفق الوقود في الطائرة المروحية القدرةَ، وهي في أدناها عند V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الدفع المطلوب",
+      "b": "يساوي السحب في الطيران الأفقي."
+    },
+    {
+      "f": "الجزء الطفيلي من السحب",
+      "b": "⁦½ρV²SC<sub>D0</sub>⁩، ويزداد مع V²."
+    },
+    {
+      "f": "الجزء المستحث من السحب",
+      "b": "⁦2KW²/(ρV²S)⁩، ويتناقص مع ⁦1/V²⁩."
+    },
+    {
+      "f": "سرعة أدنى سحب",
+      "b": "⁦V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼.⁩"
+    },
+    {
+      "f": "سرعة أدنى قدرة",
+      "b": "⁦V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "⁦L/D⁩ عند V<sub>mp</sub>",
+      "b": "0.866 من ⁦(L/D)max⁩."
+    },
+    {
+      "f": "توزّع السحب عند V<sub>mp</sub>",
+      "b": "السحب المستحث ثلاثة أضعاف السحب الطفيلي."
+    },
+    {
+      "f": "القدرة المطلوبة",
+      "b": "⁦P<sub>R</sub> = T<sub>R</sub> V.⁩"
+    },
+    {
+      "f": "V<sub>md</sub> والوزن",
+      "b": "تتناسب V<sub>md</sub> مع ⁦√W⁩."
+    },
+    {
+      "f": "V<sub>md</sub> والارتفاع",
+      "b": "تتناسب V<sub>md</sub> الحقيقية مع ⁦1/√σ⁩."
+    },
+    {
+      "f": "أقل سحب والارتفاع",
+      "b": "لا يتغير عند الوزن نفسه إذا كانت تأثيرات ماخ صغيرة."
+    },
+    {
+      "f": "أقل قدرة والارتفاع",
+      "b": "تتناسب مع ⁦1/√σ⁩، فتزداد."
+    },
+    {
+      "f": "نموذج بسيط للنفاثة",
+      "b": "دفع ثابت مع السرعة، يقل مع الكثافة."
+    },
+    {
+      "f": "نموذج بسيط للمروحة",
+      "b": "قدرة ثابتة مع السرعة، إذن ⁦T = P/V⁩."
+    },
+    {
+      "f": "أكبر سرعة أفقية",
+      "b": "حيث يساوي الدفع المتاح الدفعَ المطلوب."
+    },
+    {
+      "f": "الجهة الخلفية من منحنى السحب",
+      "b": "السرعات دون V<sub>md</sub>، حيث يزيد التباطؤُ السحبَ."
+    },
+    {
+      "f": "استقرار السرعة",
+      "b": "فوق V<sub>md</sub>، وعند دفع ثابت، يميل التغير الصغير في السرعة إلى تصحيح نفسه."
+    },
+    {
+      "f": "V<sub>md</sub> لطائرة الركاب المثال عند مستوى سطح البحر",
+      "b": "⁦109.6 m/s.⁩"
+    },
+    {
+      "f": "V<sub>mp</sub> لطائرة الركاب المثال عند مستوى سطح البحر",
+      "b": "⁦83.3 m/s.⁩"
+    },
+    {
+      "f": "التدفق الصفائحي في هذه الوحدة",
+      "b": "يخفض C<sub>D0</sub> فيخفض الدفع المطلوب."
+    }
+  ]
+}

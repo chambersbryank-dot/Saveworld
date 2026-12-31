@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Quali sono le equazioni normali?",
+      "opts": [
+        "Ax = b",
+        "AᵀAx̂ = Aᵀb",
+        "AAᵀx = b",
+        "Aᵀx = b"
+      ],
+      "ok": 1,
+      "why": "Errore ortogonale a C(A).",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "A che cosa è ortogonale il vettore dei residui dei minimi quadrati?",
+      "opts": [
+        "b",
+        "allo spazio delle colonne",
+        "al nucleo",
+        "x̂"
+      ],
+      "ok": 1,
+      "why": "È questo che lo rende il più corto.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Per Q a colonne ortonormali, quanto vale QᵀQ?",
+      "opts": [
+        "0",
+        "Q",
+        "I",
+        "QQᵀ"
+      ],
+      "ok": 2,
+      "why": "Prodotti scalari 0 o 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Che cosa produce il procedimento di Gram–Schmidt?",
+      "opts": [
+        "A = LU",
+        "A = QR",
+        "A = PDP⁻¹",
+        "A = UΣVᵀ"
+      ],
+      "ok": 1,
+      "why": "Q ortonormale, R triangolare.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Trova la proiezione di (4, 2) sulla retta generata da (1, 0).",
+      "ok": 3,
+      "why": "Solo la componente orizzontale appartiene alla retta.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(0, 2)",
+        "(4, 2)",
+        "(2, 0)",
+        "(4, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Trova la proiezione di (4, 0) sulla retta generata da (1, 1).",
+      "ok": 0,
+      "why": "Il fattore scalare è 4/2 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, 2)",
+        "(4, 4)",
+        "(1, 1)",
+        "(0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Per p = (2, 2) e b = (4, 0), qual è il residuo b − p?",
+      "ok": 0,
+      "why": "Sottrai le componenti stimate da quelle osservate.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, −2)",
+        "(−2, 2)",
+        "(4, 2)",
+        "(0, −2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Qual è il prodotto scalare del residuo (1, −1) con il vettore direttore del modello (1, 1)?",
+      "ok": 2,
+      "why": "I due prodotti con segno si annullano, dimostrando l’ortogonalità.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "−1",
+        "2",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Che cosa minimizza il metodo dei minimi quadrati?",
+      "ok": 3,
+      "why": "È il quadrato della norma euclidea del residuo.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "La somma dei valori stimati",
+        "Il determinante di A",
+        "Il numero di colonne di A",
+        "La somma dei quadrati delle componenti del residuo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Qual è la costante che meglio approssima ai minimi quadrati 6, 8 e 10?",
+      "ok": 3,
+      "why": "La media aritmetica è la costante che minimizza la somma degli scarti al quadrato.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "6",
+        "10",
+        "24",
+        "8"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Per adattare una retta si usa y = c + mt. Quali sono le due colonne della matrice del modello?",
+      "ok": 0,
+      "why": "Le due colonne moltiplicano l’intercetta e il coefficiente angolare, entrambi incogniti.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Una colonna di valori unitari e una con i valori del tempo",
+        "I valori del tempo e quelli di y",
+        "Una colonna di valori unitari e una con i valori di y",
+        "Il coefficiente angolare e i valori dei residui"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Per adattare una retta passante per l’origine si usa y = mt. Qual è l’unica colonna della matrice del modello?",
+      "ok": 2,
+      "why": "Ciascun valore stimato è il valore corrispondente di t moltiplicato per l’unico coefficiente m.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "I valori di y",
+        "Tutti zeri",
+        "I valori di t",
+        "Tutti valori unitari"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Quale affermazione è vera per un insieme ortonormale?",
+      "ok": 2,
+      "why": "Per definizione, il prodotto scalare tra vettori distinti è nullo e quello di ciascun vettore con se stesso è unitario.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "I vettori non devono necessariamente essere linearmente indipendenti",
+        "Ogni elemento è il vettore nullo",
+        "I vettori distinti sono ortogonali e ogni vettore ha norma 1",
+        "Ogni coppia ha prodotto scalare 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Perché si sottrae la prima proiezione quando si ortogonalizzano due direzioni indipendenti?",
+      "ok": 3,
+      "why": "La componente rimanente è perpendicolare al primo vettore.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Per raddoppiare la prima direzione",
+        "Per rendere parallele entrambe le direzioni",
+        "Per eliminare la necessità di normalizzare",
+        "Per eliminare la componente parallela al primo vettore"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Se i versori canonici e₁ ed e₂ generano un piano in ℝ³, che cosa si ottiene proiettando (1, 4, 7) su quel piano?",
+      "ok": 0,
+      "why": "Soltanto le prime due direzioni coordinate appartengono al piano.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(1, 4, 0)",
+        "(0, 0, 7)",
+        "(1, 0, 7)",
+        "(0, 4, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Quale proprietà soddisfa una matrice di proiezione ortogonale P?",
+      "ok": 1,
+      "why": "Proiettando un vettore che appartiene già al sottospazio, esso resta invariato.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "P² = I per ogni sottospazio",
+        "P² = P",
+        "P² = −P",
+        "P = 0 per ogni sottospazio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Che cosa accade a un vettore del complemento ortogonale dello spazio del modello se lo si proietta su quello spazio?",
+      "ok": 2,
+      "why": "Il vettore non ha componenti lungo le direzioni del modello.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Raddoppia",
+        "Diventa un versore",
+        "Viene mandato nel vettore nullo",
+        "Rimane invariato"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Se le colonne di A sono dipendenti, quale affermazione sui minimi quadrati è corretta?",
+      "ok": 3,
+      "why": "La proiezione ortogonale sullo spazio delle colonne è unica, ma vettori x diversi possono produrla.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Non esiste alcun vettore del modello di minima distanza",
+        "Ogni vettore b è riprodotto esattamente dal modello",
+        "AᵀA è sempre invertibile",
+        "I coefficienti possono non essere unici anche se il vettore stimato è unico"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Se A = QR ha rango pieno per colonne, qual è l’equazione triangolare per il vettore dei coefficienti dei minimi quadrati?",
+      "ok": 0,
+      "why": "Si ottiene il risultato moltiplicando l’equazione di ortogonalità del residuo per la base ortonormale.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Rx̂ = Qᵀb",
+        "Qx̂ = Rᵀb",
+        "Rb = Qᵀx̂",
+        "Rx̂ = b per ogni matrice rettangolare A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalità, proiezioni, minimi quadrati e Gram–Schmidt",
+      "q": "Se i residui si misurano in mm, qual è l’unità di misura della somma dei quadrati dei residui?",
+      "ok": 1,
+      "why": "Nella somma le misure sono al quadrato, quindi anche l’unità di misura è al quadrato.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Adimensionale",
+        "mm²",
+        "mm",
+        "1/mm"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Proiezione su una retta",
+      "b": "p = (a·b/a·a)a."
+    },
+    {
+      "f": "Equazioni normali",
+      "b": "AᵀAx̂ = Aᵀb."
+    },
+    {
+      "f": "Matrice di proiezione",
+      "b": "P = A(AᵀA)⁻¹Aᵀ."
+    },
+    {
+      "f": "Ortonormale",
+      "b": "qᵢ·qⱼ = 0, ‖qᵢ‖ = 1."
+    },
+    {
+      "f": "Procedimento di Gram–Schmidt",
+      "b": "Sottrarre le proiezioni, normalizzare."
+    },
+    {
+      "f": "Fattorizzazione QR",
+      "b": "A = QR."
+    },
+    {
+      "f": "Vettore dei residui",
+      "b": "Vettore osservato meno vettore stimato, e = b − p."
+    },
+    {
+      "f": "Verifica dell’ortogonalità dei residui",
+      "b": "Per un adattamento ortogonale in C(A), verifica che Aᵀe = 0."
+    },
+    {
+      "f": "Matrice del modello",
+      "b": "Matrice le cui righe rappresentano le osservazioni e le cui colonne contengono i valori delle variabili esplicative che moltiplicano i coefficienti incogniti."
+    },
+    {
+      "f": "Stima dell’intercetta",
+      "b": "Includi una colonna di valori unitari quando il modello ha un termine costante incognito."
+    },
+    {
+      "f": "Adattamento senza intercetta",
+      "b": "Ometti la colonna di valori unitari quando il modello deve passare per l’origine."
+    },
+    {
+      "f": "Somma dei quadrati dei residui",
+      "b": "Somma dei quadrati delle differenze tra valori osservati e stimati, uguale a ‖e‖²."
+    },
+    {
+      "f": "Idempotenza della proiezione",
+      "b": "Dopo aver proiettato un vettore, una nuova proiezione del risultato non lo cambia: P² = P."
+    },
+    {
+      "f": "Vettori invarianti per proiezione",
+      "b": "La proiezione lascia invariati esattamente i vettori che appartengono già al sottospazio su cui si proietta."
+    },
+    {
+      "f": "Decomposizione ortogonale",
+      "b": "Scrivi un vettore come somma della sua proiezione e di un residuo perpendicolare."
+    },
+    {
+      "f": "Matrice ortogonale",
+      "b": "Matrice quadrata Q per cui QᵀQ = I e quindi Q⁻¹ = Qᵀ."
+    },
+    {
+      "f": "Colonne indipendenti della matrice del modello",
+      "b": "Garantiscono che il vettore dei coefficienti dei minimi quadrati sia unico, non che i residui si annullino."
+    },
+    {
+      "f": "Adattamento con matrice a rango non pieno",
+      "b": "Esiste comunque un vettore del modello di minima distanza, ma i coefficienti possono non essere unici."
+    },
+    {
+      "f": "Fattorizzazione QR ridotta",
+      "b": "Per una matrice con più righe che colonne e rango pieno per colonne, mantieni solo le colonne ortonormali necessarie e una matrice quadrata R."
+    },
+    {
+      "f": "Media come proiezione",
+      "b": "Per adattare una sola costante a un vettore di osservazioni, proietta sulla direzione del vettore con tutte le componenti unitarie."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Che cosa deve esserci perché il calore fluisca tra due luoghi?",
+      "opts": [
+        "Un ventilatore",
+        "Un percorso metallico",
+        "Una differenza di temperatura",
+        "Un fluido"
+      ],
+      "ok": 2,
+      "why": "Il calore va dal caldo al freddo, con qualunque modo disponibile.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Una parete ha k = 0.5 W/(m·K), è spessa 0.25 m e ha una differenza di 10 K. Il suo flusso termico è…",
+      "opts": [
+        "20 W/m²",
+        "200 W/m²",
+        "50 W/m²",
+        "1.25 W/m²"
+      ],
+      "ok": 0,
+      "why": "0.5 × 10/0.25 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Una superficie a 60 °C perde calore verso aria a 20 °C con h = 10 W/(m²·K). Il flusso termico è…",
+      "opts": [
+        "4 W/m²",
+        "40 W/m²",
+        "400 W/m²",
+        "600 W/m²"
+      ],
+      "ok": 2,
+      "why": "10 × (60 − 20) = 400.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Quale modo di trasmissione del calore funziona nello spazio vuoto?",
+      "opts": [
+        "Convezione naturale",
+        "Irraggiamento",
+        "Conduzione",
+        "Convezione forzata"
+      ],
+      "ok": 1,
+      "why": "Le onde elettromagnetiche non hanno bisogno di un materiale che le trasporti.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "La legge q = kA ΔT/L prende il nome da…",
+      "opts": [
+        "Stefan",
+        "Fourier",
+        "Newton",
+        "Nusselt"
+      ],
+      "ok": 1,
+      "why": "Il nome di Newton va con la convezione, quello di Stefan con l’irraggiamento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "La temperatura assoluta di un corpo nero sale da 300 K a 600 K. La sua emissione aumenta di un fattore…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "2⁴ = 16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Quale materiale ha la conduttività termica più alta?",
+      "opts": [
+        "L’aria ferma",
+        "Il rame",
+        "Il legno",
+        "Il vetro"
+      ],
+      "ok": 1,
+      "why": "Gli elettroni liberi trasportano bene il calore nei metalli.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "L’unità di un coefficiente di convezione h è…",
+      "opts": [
+        "W/(m²·K)",
+        "J/(kg·K)",
+        "W/m²",
+        "W/(m·K)"
+      ],
+      "ok": 0,
+      "why": "Moltiplicare h per un’area e una differenza di temperatura deve dare watt.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Raddoppia lo spessore di una parete piana senza cambiare altro. Il calore trasmesso…",
+      "opts": [
+        "si dimezza",
+        "scende a un quarto",
+        "raddoppia",
+        "resta uguale"
+      ],
+      "ok": 0,
+      "why": "q è proporzionale a 1/L.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Una lastra riceve 500 W/m² ed è in regime stazionario. Quanto deve lasciarla per m²?",
+      "opts": [
+        "0 W/m²",
+        "250 W/m²",
+        "500 W/m²",
+        "1000 W/m²"
+      ],
+      "ok": 2,
+      "why": "Una superficie stazionaria non immagazzina nulla, quindi ciò che esce è uguale a ciò che entra.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "In che cosa il calore è diverso dalla temperatura?",
+      "opts": [
+        "La temperatura si misura in joule",
+        "Sono due parole per la stessa cosa",
+        "Il calore si misura in kelvin",
+        "Il calore è energia in movimento; la temperatura è uno stato"
+      ],
+      "ok": 3,
+      "why": "Una scintilla è caldissima ma porta poca energia.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Dell’acqua scorre a 0.20 kg/s e si scalda di 10 K. Con c = 4180 J/(kg·K), la potenza di riscaldamento è…",
+      "opts": [
+        "83.6 kW",
+        "20.9 kW",
+        "4.18 kW",
+        "8.36 kW"
+      ],
+      "ok": 3,
+      "why": "0.20 × 4180 × 10 = 8360 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "La NASA dice che il Sole invia alla Terra una media globale di circa…",
+      "opts": [
+        "340 W/m²",
+        "1360 W/m²",
+        "34 W/m²",
+        "29 W/m²"
+      ],
+      "ok": 0,
+      "why": "Sono 1360 W/m² distribuiti su un’intera sfera che ruota.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Secondo la NASA, quale quota circa della luce solare in arrivo riflette la Terra?",
+      "opts": [
+        "5%",
+        "71%",
+        "48%",
+        "29%"
+      ],
+      "ok": 3,
+      "why": "Le nuvole fanno la maggior parte della riflessione.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Perché un cucchiaio di metallo sembra più freddo di uno di legno alla stessa temperatura ambiente?",
+      "opts": [
+        "Il metallo è davvero più freddo",
+        "Il metallo porta via più in fretta il calore dalla mano",
+        "Il legno produce calore da sé",
+        "Il metallo riflette il freddo"
+      ],
+      "ok": 1,
+      "why": "La pelle sente quanto in fretta se ne va il calore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Un riscaldatore immette 1000 W in un serbatoio e ne sfuggono 300 W. L’energia si accumula nel serbatoio al ritmo di…",
+      "opts": [
+        "1300 W",
+        "1000 W",
+        "700 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "1000 − 300 = 700.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Soffiare sulla zuppa calda la raffredda più in fretta soprattutto perché…",
+      "opts": [
+        "elimina la gravità",
+        "abbassa il k della zuppa",
+        "aumenta h",
+        "aumenta l’emissività della zuppa"
+      ],
+      "ok": 2,
+      "why": "L’aria in movimento assottiglia lo strato caldo sopra la zuppa e porta via il vapore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "In q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), le temperature devono essere in…",
+      "opts": [
+        "gradi Celsius",
+        "gradi Fahrenheit",
+        "qualsiasi unità",
+        "kelvin"
+      ],
+      "ok": 3,
+      "why": "La quarta potenza dipende dalla temperatura assoluta.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Un pannello di 2 m² ha un flusso termico di 150 W/m². La potenza termica totale è…",
+      "opts": [
+        "300 W",
+        "75 W",
+        "152 W",
+        "150 W"
+      ],
+      "ok": 0,
+      "why": "2 × 150 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modi di trasmissione del calore e bilanci energetici",
+      "q": "Per un clima stabile, l’energia che la Terra irraggia nello spazio deve essere uguale a quella che…",
+      "opts": [
+        "riflette",
+        "immagazzina nell’oceano",
+        "riceve dai vulcani",
+        "assorbe dal Sole"
+      ],
+      "ok": 3,
+      "why": "È un bilancio termico per un intero pianeta.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Legge di Fourier, parete piana",
+      "b": "q = kA ΔT/L."
+    },
+    {
+      "f": "Legge di raffreddamento di Newton",
+      "b": "q = hA(T<sub>s</sub> − T<sub>∞</sub>)."
+    },
+    {
+      "f": "Irraggiamento netto verso un ambiente ampio",
+      "b": "q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), in kelvin."
+    },
+    {
+      "f": "Il bilancio energetico a parole",
+      "b": "Entra − esce + generato = accumulato."
+    },
+    {
+      "f": "Flusso termico",
+      "b": "Potenza termica per unità di area, W/m²."
+    },
+    {
+      "f": "La conduzione in una riga",
+      "b": "Energia che le particelle vicine si passano."
+    },
+    {
+      "f": "La convezione in una riga",
+      "b": "Una superficie scambia calore con un fluido in moto."
+    },
+    {
+      "f": "L’irraggiamento in una riga",
+      "b": "Le onde elettromagnetiche trasportano energia, anche nel vuoto."
+    },
+    {
+      "f": "Unità di k",
+      "b": "W/(m·K)."
+    },
+    {
+      "f": "Unità di h",
+      "b": "W/(m²·K)."
+    },
+    {
+      "f": "h è una proprietà del fluido?",
+      "b": "No. Dipende anche da velocità, forma e dimensione."
+    },
+    {
+      "f": "Buoni conduttori",
+      "b": "Metalli come rame e alluminio."
+    },
+    {
+      "f": "Cattivi conduttori",
+      "b": "Aria ferma, schiuma e lana."
+    },
+    {
+      "f": "Regime stazionario",
+      "b": "Le temperature non cambiano nel tempo."
+    },
+    {
+      "f": "Bilancio energetico di superficie",
+      "b": "Una superficie non ha massa, quindi ciò che entra è uguale a ciò che esce."
+    },
+    {
+      "f": "Riscaldare un fluido in moto",
+      "b": "q = ṁcΔT."
+    },
+    {
+      "f": "Luce solare media sulla Terra",
+      "b": "Circa 340 W/m², un quarto di 1360."
+    },
+    {
+      "f": "Luce solare assorbita dalla Terra",
+      "b": "Circa 240 W/m²."
+    },
+    {
+      "f": "Kelvin o Celsius?",
+      "b": "Differenze: entrambi. Irraggiamento: solo kelvin."
+    },
+    {
+      "f": "Parete di calcestruzzo di 0.2 m, 10 m², 15 K",
+      "b": "1050 W, con k = 1.4 W/(m·K)."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "מה חייב להתקיים כדי להתחיל חציה על [a, b]?",
+      "opts": [
+        "f היא פולינום",
+        "ל־f יש נגזרת ידועה",
+        "f רציפה ומחליפה סימן",
+        "a ו־b שניהם חיוביים"
+      ],
+      "ok": 2,
+      "why": "החלפת סימן של פונקציה רציפה פירושה שיש שורש בפנים.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "כל צעד חציה כופל את רוחב הקטע ב…",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦1/2⁩",
+        "⁦1/10⁩",
+        "⁦0.618⁩"
+      ],
+      "ok": 1,
+      "why": "היא שומרת את החצי שבו הסימן מתחלף.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "כמה צעדי חציה דרושים לקטע ברוחב 1 כדי לרדת מתחת ל־⁦10⁻³⁩?",
+      "opts": [
+        "⁦3⁩",
+        "⁦30⁩",
+        "⁦10⁩",
+        "⁦7⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2¹⁰ = 1024⁩ היא החזקה הראשונה של 2 שמעל 1000.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "שיטת ניוטון מוצאת את הניחוש הבא היכן ש…",
+      "opts": [
+        "העקומה בשיאה",
+        "המשיק חוצה את האפס",
+        "הקטע נחצה לשניים",
+        "הנגזרת השנייה היא אפס"
+      ],
+      "ok": 1,
+      "why": "זה נותן ⁦x − f(x)/f′(x)⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "צעד ניוטון אחד על ⁦x² − 9⁩ החל מ־⁦x₀ = 4⁩ נותן…",
+      "opts": [
+        "⁦3.000⁩",
+        "⁦2.875⁩",
+        "⁦3.5⁩",
+        "⁦3.125⁩"
+      ],
+      "ok": 3,
+      "why": "⁦4 − 7/8 = 3.125.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "ליד שורש פשוט, השגיאה של ניוטון עוברת מ־⁦10⁻³⁩ לכ־⁦10⁻⁶⁩ ואז לערך של בערך…",
+      "opts": [
+        "⁦10⁻⁸⁩",
+        "⁦10⁻⁷⁩",
+        "⁦10⁻⁹⁩",
+        "⁦10⁻¹²⁩"
+      ],
+      "ok": 3,
+      "why": "התכנסות ריבועית מעלה בערך את השגיאה בריבוע בכל צעד.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "מה היתרון העיקרי של שיטת המיתר על פני שיטת ניוטון?",
+      "opts": [
+        "היא משתמשת בערך התחלתי אחד בלבד",
+        "היא תמיד מתכנסת",
+        "היא אינה צריכה את הנגזרת",
+        "יש לה סדר גבוה יותר"
+      ],
+      "ok": 2,
+      "why": "היא משתמשת בשיפוע דרך שתי הנקודות האחרונות.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "ליד שורש פשוט, סדר ההתכנסות של שיטת המיתר הוא בערך…",
+      "opts": [
+        "⁦1.618⁩",
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ],
+      "ok": 0,
+      "why": "הוא בין ליניארי לריבועי.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "שיטת ניוטון נכשלת בנקודה שבה…",
+      "opts": [
+        "⁦x = 1⁩",
+        "⁦f″(x) = 0⁩",
+        "⁦f(x) = 1⁩",
+        "⁦f′(x) = 0⁩"
+      ],
+      "ok": 3,
+      "why": "הצעד מחלק ב־⁦f′(x)⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "איטרציית נקודת שבת ⁦x = g(x)⁩ מתכנסת ליד השורש כאשר…",
+      "opts": [
+        "⁦|g′| > 1⁩ שם",
+        "⁦|g′| < 1⁩ שם",
+        "⁦g(0) = 0⁩",
+        "g היא קו ישר"
+      ],
+      "ok": 1,
+      "why": "השגיאה מוכפלת בערך ב־⁦|g′|⁩ בכל צעד.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "לאיטרציית נקודת שבת ⁦|g′| = 0.5⁩ בשורש. אחרי עוד 3 צעדים, השגיאה היא בערך איזה חלק מגודלה הנוכחי?",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦1/16⁩",
+        "⁦1/8⁩",
+        "⁦1/2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.5³ = 1/8.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "איזה כלל עצירה הוא הבטוח ביותר?",
+      "opts": [
+        "לעצור בהחלפת הסימן הראשונה",
+        "צעד קטן, |f| קטן ומגבלה על מספר הצעדים",
+        "מספר קבוע של 5 צעדים",
+        "רק |f| קטן"
+      ],
+      "ok": 1,
+      "why": "כל מבחן לבדו יכול להטעות, והמגבלה עוצרת הרצה שלעולם אינה מתייצבת.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "⁦|f(x)|⁩ זעיר, אבל x רחוק מהשורש. מה הסיבה הסבירה?",
+      "opts": [
+        "f שטוחה מאוד שם",
+        "f תלולה מאוד שם",
+        "המחשב פועל בדיוק יחיד",
+        "הקטע רחב מדי"
+      ],
+      "ok": 0,
+      "why": "בשיפוע קטן, ערך קטן של f יכול להסתיר שגיאה גדולה ב־x.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "פותר בטוח שמשמש בפועל משלב לעתים קרובות…",
+      "opts": [
+        "כלל סימפסון עם צעדי אוילר",
+        "צעדי ניוטון עם חציה כגיבוי",
+        "שני גיליונות אלקטרוניים שונים",
+        "ניחושים אקראיים עם עיגול"
+      ],
+      "ok": 1,
+      "why": "הוא עושה צעדים מהירים ושומר קטע למקרה שהם נכשלים.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "צעד מיתר אחד על ⁦f(x) = x² − 4⁩ החל מ־⁦x₀ = 1⁩ ו־⁦x₁ = 3⁩ נותן…",
+      "opts": [
+        "⁦1.75⁩",
+        "⁦1.50⁩",
+        "⁦2.00⁩",
+        "⁦2.50⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3 − 5 × (3 − 1)/(5 + 3) = 1.75.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "לפונקציה רציפה ⁦f(2) = −1⁩ ו־⁦f(5) = 6⁩. מה ידוע עליה?",
+      "opts": [
+        "אין לה שורש מתחת ל־2",
+        "השורש שלה הוא ב־3.5",
+        "יש לה בדיוק שורש אחד",
+        "יש לה שורש בין 2 ל־5"
+      ],
+      "ok": 3,
+      "why": "החלפת הסימן מוכיחה שיש לפחות שורש אחד ביניהם.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "כמה צעדי ניוטון החל מ־⁦x₀ = 1⁩ מביאים את השגיאה ב־⁦√2⁩ אל מתחת ל־⁦10⁻⁵⁩?",
+      "opts": [
+        "⁦3⁩",
+        "⁦1⁩",
+        "⁦10⁩",
+        "⁦20⁩"
+      ],
+      "ok": 0,
+      "why": "הצעדים הם 1.5, ‏1.41667 ו־1.414216.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "MODFLOW-NWT משתמש בניסוח Newton-Raphson בעיקר עבור…",
+      "opts": [
+        "מסלולי לוויינים",
+        "רישומי טמפרטורת אוויר",
+        "זרימת מי תהום חופשית",
+        "גלי אוקיינוס"
+      ],
+      "ok": 2,
+      "why": "העובי הרווי תלוי במפלס המים, ולכן המשוואות אינן ליניאריות.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "עבור ⁦cos x = x⁩, מהו תיקון ניוטון הראשון החל מ־⁦x₀ = 1⁩?",
+      "opts": [
+        "בערך ⁦−1.00⁩",
+        "בדיוק 0",
+        "בערך ⁦+0.25⁩",
+        "בערך ⁦−0.25⁩"
+      ],
+      "ok": 3,
+      "why": "⁦x₁ = 0.750364⁩, ולכן הצעד הוא ⁦−0.249636⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "שורשי משוואות: חציה, ניוטון ומיתר",
+      "q": "קטע ברוחב 8 נחצה 4 פעמים. רוחבו עכשיו הוא…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦0.25⁩"
+      ],
+      "ok": 0,
+      "why": "⁦8/2⁴ = 0.5.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת צעדי החציה",
+      "b": "⁦n ≥ log₂((b − a)/tol).⁩"
+    },
+    {
+      "f": "מה צריכה שיטת החציה",
+      "b": "פונקציה רציפה f עם החלפת סימן על [a, b]."
+    },
+    {
+      "f": "נוסחת שיטת ניוטון",
+      "b": "⁦x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>).⁩"
+    },
+    {
+      "f": "התכנסות ריבועית",
+      "b": "השגיאה בערך מועלית בריבוע בכל צעד."
+    },
+    {
+      "f": "סדר שיטת המיתר",
+      "b": "כ־1.618, ליד שורש פשוט."
+    },
+    {
+      "f": "הרעיון של שיטת המיתר",
+      "b": "שיטת ניוטון עם השיפוע דרך שתי הנקודות האחרונות."
+    },
+    {
+      "f": "איטרציית נקודת שבת",
+      "b": "חזרה על ⁦x<sub>n+1</sub> = g(x<sub>n</sub>)⁩."
+    },
+    {
+      "f": "מתי איטרציית נקודת שבת מתכנסת",
+      "b": "כאשר ⁦|g′| < 1⁩ ליד השורש."
+    },
+    {
+      "f": "מתי שיטת ניוטון עלולה להיכשל",
+      "b": "כאשר f′ קרובה ל־0 או שנקודת ההתחלה רחוקה מהשורש."
+    },
+    {
+      "f": "פותר ניוטון בטוח",
+      "b": "צעדי ניוטון, עם חציה כגיבוי."
+    },
+    {
+      "f": "כלל עצירה טוב",
+      "b": "צעד קטן, ⁦|f(x)|⁩ קטן ומגבלה על מספר הצעדים."
+    },
+    {
+      "f": "צעדי חציה מרוחב 1 ל־⁦10⁻⁶⁩",
+      "b": "⁦20.⁩"
+    },
+    {
+      "f": "קטע תוחם",
+      "b": "קטע שבו f מחליפה סימן."
+    },
+    {
+      "f": "השורש של ⁦x³ − x − 2⁩",
+      "b": "⁦1.5214.⁩"
+    },
+    {
+      "f": "השורש של ⁦cos x = x⁩",
+      "b": "0.7391 (רדיאנים)."
+    },
+    {
+      "f": "ניוטון עבור ⁦√2⁩ החל מ־1",
+      "b": "⁦1.5, 1.41667, 1.414216.⁩"
+    },
+    {
+      "f": "התכנסות ליניארית",
+      "b": "השגיאה קטנה בערך באותו מקדם בכל צעד."
+    },
+    {
+      "f": "שורש פשוט",
+      "b": "שורש שבו f′ אינה 0."
+    },
+    {
+      "f": "הרווח בכל צעד חציה",
+      "b": "ספרה בינארית אחת."
+    },
+    {
+      "f": "⁦MODFLOW-NWT⁩",
+      "b": "קוד מי תהום של USGS עם ניסוח Newton-Raphson."
+    }
+  ]
+}

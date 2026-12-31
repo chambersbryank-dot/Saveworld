@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "In a level coordinated turn, load factor equals…",
+      "opts": [
+        "tan φ",
+        "1/cos φ",
+        "cos φ",
+        "1/sin φ"
+      ],
+      "ok": 1,
+      "why": "The vertical part of lift must still equal the weight.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "A level turn at 45° bank has a load factor of about…",
+      "opts": [
+        "2.00",
+        "1.41",
+        "1.15",
+        "0.71"
+      ],
+      "ok": 1,
+      "why": "1/cos 45° = 1.414.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "What force makes an aircraft turn?",
+      "opts": [
+        "The weight of the outer wing",
+        "The force on the rudder",
+        "The thrust of one engine",
+        "The horizontal part of lift"
+      ],
+      "ok": 3,
+      "why": "L sin φ points toward the center of the turn.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "The radius of a level coordinated turn is…",
+      "opts": [
+        "V²/(g tan φ)",
+        "V² g tan φ",
+        "g tan φ/V²",
+        "V/(g tan φ)"
+      ],
+      "ok": 0,
+      "why": "It follows from L sin φ = mV²/R and L cos φ = mg.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "At the same bank angle, doubling the speed changes the turn radius by a factor of…",
+      "opts": [
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "R goes as V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "At the same bank angle, doubling the speed changes the turn rate by a factor of…",
+      "opts": [
+        "1",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "ω = g tan φ/V.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "Turn radius at 100 m/s and 45° bank is about…",
+      "opts": [
+        "1020 m",
+        "510 m",
+        "2040 m",
+        "102 m"
+      ],
+      "ok": 0,
+      "why": "100²/(9.81 × 1) = 1019 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "Two aircraft turn at the same speed and bank angle. The heavier one has…",
+      "opts": [
+        "a much smaller radius",
+        "no load factor",
+        "the same turn radius",
+        "twice the turn radius"
+      ],
+      "ok": 2,
+      "why": "Mass cancels in R = V²/(g tan φ).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "At n = 2.25, stall speed is higher than in level flight by…",
+      "opts": [
+        "125%",
+        "0%",
+        "22.5%",
+        "50%"
+      ],
+      "ok": 3,
+      "why": "√2.25 = 1.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "Extra lift in a level turn also raises…",
+      "opts": [
+        "induced drag",
+        "the speed of sound",
+        "the weight of the aircraft",
+        "the wing area"
+      ],
+      "ok": 0,
+      "why": "Induced drag goes as n² at a given speed, so the turn needs more thrust.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "Maneuvering speed is given by…",
+      "opts": [
+        "V<sub>s</sub> n<sub>limit</sub>",
+        "1.3V<sub>s</sub>",
+        "V<sub>s</sub>√n<sub>limit</sub>",
+        "V<sub>s</sub>/√n<sub>limit</sub>"
+      ],
+      "ok": 2,
+      "why": "It is where the stall curve meets the limit load factor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "With V<sub>s</sub> = 40 m/s and n<sub>limit</sub> = 3.8, V<sub>A</sub> is about…",
+      "opts": [
+        "152 m/s",
+        "21 m/s",
+        "52 m/s",
+        "78 m/s"
+      ],
+      "ok": 3,
+      "why": "40 × √3.8 = 78.0 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "When an aircraft is lighter, its maneuvering speed is…",
+      "opts": [
+        "higher",
+        "the same",
+        "lower",
+        "equal to its dive speed"
+      ],
+      "ok": 2,
+      "why": "V<sub>s</sub> goes as √W, and V<sub>A</sub> follows it.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "Below V<sub>A</sub>, one full pull-up in smooth air makes the wing…",
+      "opts": [
+        "stall before the limit load is reached",
+        "break at the root",
+        "lose its induced drag",
+        "reach the dive speed"
+      ],
+      "ok": 0,
+      "why": "Repeated or combined full inputs are not covered by V<sub>A</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "On a V-n diagram, the curved left boundary is…",
+      "opts": [
+        "the limit load factor",
+        "the dive speed",
+        "the gust line",
+        "the stall limit"
+      ],
+      "ok": 3,
+      "why": "It is n = (V/V<sub>s</sub>)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "On a V-n diagram, the straight top boundary is…",
+      "opts": [
+        "the greatest speed",
+        "the least speed",
+        "the ultimate ceiling",
+        "the positive limit load factor"
+      ],
+      "ok": 3,
+      "why": "It is set by the strength of the structure.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "An aircraft flies at twice its level stall speed. The largest load factor the wing can make is…",
+      "opts": [
+        "2",
+        "4",
+        "1.41",
+        "8"
+      ],
+      "ok": 1,
+      "why": "n = (V/V<sub>s</sub>)² = 4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "A gust that suddenly moves air upward at the wing first…",
+      "opts": [
+        "lowers the angle of attack and the load",
+        "raises the angle of attack and the load",
+        "raises the weight",
+        "stops the engines"
+      ],
+      "ok": 1,
+      "why": "Gust lines add this load to the V-n diagram.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "For a level turn at 60 m/s with tan φ = 0.50, the turn rate is about…",
+      "opts": [
+        "4.7°/s",
+        "9.4°/s",
+        "0.08°/s",
+        "3.0°/s"
+      ],
+      "ok": 0,
+      "why": "ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Turning Flight and the V-n Diagram",
+      "q": "At the bottom of a circular pull-up with V²/(gR) = 1.5, the load factor is…",
+      "opts": [
+        "1.5",
+        "2.5",
+        "3.0",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "n = 1 + V²/(gR).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Load factor definition",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Load factor in a level turn",
+      "b": "n = 1/cos φ."
+    },
+    {
+      "f": "Turn radius formula",
+      "b": "R = V²/(g tan φ)."
+    },
+    {
+      "f": "Turn radius from n",
+      "b": "R = V²/(g√(n² − 1))."
+    },
+    {
+      "f": "Turn rate formula",
+      "b": "ω = V/R = g tan φ/V, in rad/s."
+    },
+    {
+      "f": "Stall speed under load",
+      "b": "V<sub>s</sub>√n."
+    },
+    {
+      "f": "Load factor at 60° bank",
+      "b": "2."
+    },
+    {
+      "f": "Load factor at 30° bank",
+      "b": "1.155."
+    },
+    {
+      "f": "Maneuvering speed formula",
+      "b": "V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>."
+    },
+    {
+      "f": "V<sub>A</sub> and weight",
+      "b": "Falls as √W."
+    },
+    {
+      "f": "What V<sub>A</sub> does not cover",
+      "b": "Repeated or combined full control inputs."
+    },
+    {
+      "f": "Stall curve on a V-n diagram",
+      "b": "n = (V/V<sub>s</sub>)²."
+    },
+    {
+      "f": "Right edge of a V-n diagram",
+      "b": "Dive speed."
+    },
+    {
+      "f": "Gust lines",
+      "b": "Extra load factor from sudden vertical air movement."
+    },
+    {
+      "f": "Load factor at the bottom of a pull-up",
+      "b": "n = 1 + V²/(gR)."
+    },
+    {
+      "f": "Standard-rate turn",
+      "b": "3° each second: a full circle in 2 minutes."
+    },
+    {
+      "f": "Mass and turn radius",
+      "b": "No effect at the same speed and bank."
+    },
+    {
+      "f": "Drag in a turn",
+      "b": "Induced drag grows as n² at a given speed."
+    },
+    {
+      "f": "Coordinated turn",
+      "b": "No sideslip: the force people feel points straight down through the seat."
+    },
+    {
+      "f": "Limit load factor",
+      "b": "The largest load factor expected in service."
+    }
+  ]
+}

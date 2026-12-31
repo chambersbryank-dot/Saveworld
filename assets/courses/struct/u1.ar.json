@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "أي مسار يسلكه الرفع عادةً من كسوة الجناح إلى جسم الطائرة؟",
+      "opts": [
+        "الكسوة، ثم المقويات الطولية والأضلاع، ثم العوارض، ثم صندوق الجناح",
+        "الأضلاع، ثم النوافذ، ثم الأبواب، ثم الإطارات",
+        "العوارض، ثم المروحة، ثم الذيل، ثم الإطارات",
+        "الكسوة، ثم المحرك، ثم عجلات الهبوط، ثم الأرضية"
+      ],
+      "ok": 0,
+      "why": "ينقل كل جزء الحمل إلى جزء أشد جساءة حتى يصل إلى جذر الجناح.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "طائرة وزنها ⁦200 kN⁩ ويولد جناحاها رفعًا قدره ⁦500 kN⁩. معامل حملها…",
+      "opts": [
+        "⁦300⁩",
+        "⁦0.4⁩",
+        "⁦1.5⁩",
+        "⁦2.5⁩"
+      ],
+      "ok": 3,
+      "why": "⁦n = L/W = 500/200 = 2.5.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "الحمل الحدي هو…",
+      "opts": [
+        "1.5 مرة من الحمل الأقصى",
+        "الحمل في الطيران الأفقي المستقر",
+        "أكبر حمل متوقع في الخدمة",
+        "الحمل الذي ينكسر عنده الجزء"
+      ],
+      "ok": 2,
+      "why": "يجب أن يتحمله الهيكل دون تشوه دائم ضار.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "بمعامل الأمان المعتاد في الطيران، حمل حدي قدره ⁦80 kN⁩ يعطي حملًا أقصى قدره…",
+      "opts": [
+        "⁦53 kN⁩",
+        "⁦160 kN⁩",
+        "⁦120 kN⁩",
+        "⁦80 kN⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1.5 × 80 = 120 kN.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "جزء إجهاده المسموح ⁦450 MPa⁩ ويحمل ⁦360 MPa⁩. هامش أمانه…",
+      "opts": [
+        "⁦0.80⁩",
+        "⁦1.25⁩",
+        "⁦0.25⁩",
+        "⁦−0.20⁩"
+      ],
+      "ok": 2,
+      "why": "⁦MS = 450/360 − 1 = 0.25.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "هامش أمان يساوي صفرًا بالضبط يعني أن الجزء…",
+      "opts": [
+        "يحقق المتطلب بالضبط",
+        "لا يحقق المتطلب",
+        "لا يحمل أي حمل",
+        "متانته ضعف ما يحتاج إليه"
+      ],
+      "ok": 0,
+      "why": "الإجهاد الفعلي يساوي الإجهاد المسموح.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "الجساءة النوعية هي…",
+      "opts": [
+        "⁦E × ρ⁩",
+        "⁦ρ/E⁩",
+        "⁦E/ρ⁩",
+        "⁦σ/E⁩"
+      ],
+      "ok": 2,
+      "why": "تقيس الجساءة لكل وحدة كثافة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "مادة لها ⁦E = 110 GPa⁩ و⁦ρ = 4400 kg/m³⁩. جساءتها النوعية…",
+      "opts": [
+        "⁦484 MJ/kg⁩",
+        "⁦25 MJ/kg⁩",
+        "⁦2.5 MJ/kg⁩",
+        "⁦40 MJ/kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦110 × 10⁹/4400 = 25 × 10⁶ J/kg.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "أي عبارة صحيحة عن ألومنيوم 7075 و⁦Ti-6Al-4V⁩ وفولاذ 4130؟",
+      "opts": [
+        "للتيتانيوم أقل متانة",
+        "للفولاذ أعلى ⁦E/ρ⁩ بفارق كبير",
+        "للألومنيوم أعلى كثافة",
+        "قيم ⁦E/ρ⁩ لها متساوية تقريبًا"
+      ],
+      "ok": 3,
+      "why": "الثلاثة كلها قريبة من ⁦26 MJ/kg⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "لماذا يتجنب المصممون هامش أمان كبيرًا جدًا؟",
+      "opts": [
+        "يجعل الجزء يخضع أسرع",
+        "يجعل الفحص مستحيلًا",
+        "يخفض معامل الحمل الحدي",
+        "يضيف وزنًا يُحمل في كل رحلة"
+      ],
+      "ok": 3,
+      "why": "المتانة الزائدة التي لا تُستخدم أبدًا تكلف وقودًا مع ذلك.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "في الطيران الأفقي المستقر، معامل الحمل…",
+      "opts": [
+        "⁦1.5⁩",
+        "⁦1⁩",
+        "⁦0⁩",
+        "⁦2.5⁩"
+      ],
+      "ok": 1,
+      "why": "الرفع يساوي الوزن، إذن ⁦n = L/W = 1⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "الأضلاع في الجناح أساسًا…",
+      "opts": [
+        "تحفظ شكل المقطع الانسيابي وتسند المقويات الطولية",
+        "تولد الرفع وحدها",
+        "تحمل عزم الانحناء كله",
+        "تخزن الوقود تحت ضغط"
+      ],
+      "ok": 0,
+      "why": "وهي تنقل أيضًا الأحمال الهوائية والأحمال المركزة إلى العوارض.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "إجهاد ⁦300 MPa⁩ عند الحمل الحدي يصبح كم عند الحمل الأقصى إذا بقي الجزء مرنًا؟",
+      "opts": [
+        "⁦600 MPa⁩",
+        "⁦200 MPa⁩",
+        "⁦300 MPa⁩",
+        "⁦450 MPa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1.5 × 300 = 450 MPa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "أي خاصية هي الأهم لأقل كتلة لقضيب شد يجب ألا يخضع؟",
+      "opts": [
+        "التوصيل الحراري",
+        "الكثافة وحدها",
+        "الجساءة النوعية ⁦E/ρ⁩",
+        "المتانة النوعية σ/ρ"
+      ],
+      "ok": 3,
+      "why": "كتلته ⁦FLρ/σ⁩ لقوة F وطول L.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "كثيرًا ما يُختار التيتانيوم بدل الألومنيوم قرب أجزاء المحرك الساخنة لأنه…",
+      "opts": [
+        "يحتفظ بمتانته عند حرارة أعلى",
+        "له ⁦E/ρ⁩ أعلى بكثير",
+        "كثافته أقل",
+        "أرخص تشغيلًا دائمًا"
+      ],
+      "ok": 0,
+      "why": "تفقد سبائك الألومنيوم متانتها عند درجات حرارة أدنى من سبائك التيتانيوم.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "ماذا يجب أن يفعل الهيكل عند الحمل الأقصى في اختبار ساكن؟",
+      "opts": [
+        "أن يتحمله بلا أي انفعال",
+        "أن يتحمله لوقت قصير دون أن يفشل",
+        "أن يتحمله طوال عمر الطائرة",
+        "أن يعود تمامًا إلى شكله الأول"
+      ],
+      "ok": 1,
+      "why": "يُسمح هناك بالتشوه الدائم لا بالفشل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "جزء له ⁦MS = −0.10⁩. إجهاده الفعلي…",
+      "opts": [
+        "أكبر من الإجهاد المسموح",
+        "⁦10%⁩ من الإجهاد المسموح",
+        "صفر",
+        "يساوي الإجهاد المسموح"
+      ],
+      "ok": 0,
+      "why": "الهامش السالب يعني أن المتطلب غير محقق.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "للصفيحة المركبة المثال ⁦E = 70 GPa⁩ و⁦ρ = 1600 kg/m³⁩. قيمة ⁦E/ρ⁩ لها نحو…",
+      "opts": [
+        "⁦87.5 MJ/kg⁩",
+        "⁦43.8 MJ/kg⁩",
+        "⁦11.2 MJ/kg⁩",
+        "⁦25.5 MJ/kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦70 × 10⁹/1600 = 43.75 × 10⁶ J/kg.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "جزء من الألومنيوم كتلته ⁦4 kg⁩ يُعاد تحديد أبعاده من مادة متانتها النوعية 1.25 مرة. إذا حُدد بمتانة الشد، تكون كتلة الجزء الجديد…",
+      "opts": [
+        "⁦4.0 kg⁩",
+        "⁦3.2 kg⁩",
+        "⁦2.5 kg⁩",
+        "⁦5.0 kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦4/1.25 = 3.2 kg.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال الطيران ومعاملات الأمان والمواد",
+      "q": "أي جزء هو العتبة الرئيسية الممتدة على باع الجناح؟",
+      "opts": [
+        "الضلع",
+        "الجنيح",
+        "العارضة",
+        "الإطار"
+      ],
+      "ok": 2,
+      "why": "تحمل العوارض معظم الانحناء والقص على امتداد الباع.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة معامل الحمل",
+      "b": "⁦n = L/W.⁩"
+    },
+    {
+      "f": "الحمل الحدي",
+      "b": "أكبر حمل متوقع في الخدمة."
+    },
+    {
+      "f": "الحمل الأقصى",
+      "b": "⁦1.5⁩ × الحمل الحدي، بمعامل الأمان المعتاد في الطيران."
+    },
+    {
+      "f": "هامش الأمان",
+      "b": "⁦MS⁩ = المسموح/الفعلي − ⁦1⁩."
+    },
+    {
+      "f": "هامش أمان سالب",
+      "b": "الجزء لا يحقق المتطلب."
+    },
+    {
+      "f": "الجساءة النوعية",
+      "b": "⁦E/ρ.⁩"
+    },
+    {
+      "f": "المتانة النوعية",
+      "b": "⁦σ/ρ.⁩"
+    },
+    {
+      "f": "⁦E/ρ⁩ لمعادن هياكل الطائرات الشائعة",
+      "b": "نحو ⁦26 MJ/kg⁩ للألومنيوم والتيتانيوم والفولاذ."
+    },
+    {
+      "f": "⁦E/ρ⁩ للصفيحة الكربونية المثال",
+      "b": "⁦43.75 MJ/kg.⁩"
+    },
+    {
+      "f": "العارضة",
+      "b": "العتبة الرئيسية الممتدة على باع الجناح."
+    },
+    {
+      "f": "الضلع",
+      "b": "عنصر على امتداد الوتر يحفظ شكل المقطع الانسيابي ويسند المقويات الطولية."
+    },
+    {
+      "f": "المقوي الطولي",
+      "b": "مقوٍّ على امتداد الباع مثبت بالكسوة."
+    },
+    {
+      "f": "الإطار",
+      "b": "عنصر حلقي يحفظ مقطع جسم الطائرة."
+    },
+    {
+      "f": "مسار الحمل",
+      "b": "الطريق الذي يسلكه الحمل إلى مساندِه."
+    },
+    {
+      "f": "كثافة ألومنيوم 7075",
+      "b": "⁦2810 kg/m³.⁩"
+    },
+    {
+      "f": "كثافة ⁦Ti-6Al-4V⁩",
+      "b": "⁦4430 kg/m³.⁩"
+    },
+    {
+      "f": "إجهاد الخضوع لسبيكة 7075-T6",
+      "b": "⁦503 MPa⁩ (قيمة من الكتب المقررة)."
+    },
+    {
+      "f": "ما يجب ألا يسببه الحمل الحدي",
+      "b": "تشوه دائم ضار."
+    },
+    {
+      "f": "ما يجب ألا يسببه الحمل الأقصى",
+      "b": "الفشل، أثناء اختبار ساكن قصير."
+    },
+    {
+      "f": "لماذا يهم الوزن",
+      "b": "الهيكل الزائد يُحمل في كل رحلة."
+    }
+  ]
+}

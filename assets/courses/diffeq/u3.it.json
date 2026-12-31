@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quali soluzioni si ottengono dalle radici 2 ± 3i?",
+      "opts": [
+        "e^(2t), e^(3t)",
+        "e^(2t)cos 3t, e^(2t)sin 3t",
+        "cos 2t",
+        "te^(2t)"
+      ],
+      "ok": 1,
+      "why": "α = 2, β = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Qual è la pulsazione naturale di mx″ + kx = 0?",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "m/k",
+        "√(mk)"
+      ],
+      "ok": 1,
+      "why": "r² = −k/m.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quanto vale il coefficiente di smorzamento critico c?",
+      "opts": [
+        "√(mk)",
+        "2√(mk)",
+        "mk",
+        "k/m"
+      ],
+      "ok": 1,
+      "why": "Il discriminante si annulla.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Che tipo di smorzamento descrive y″ + 2y′ + y = 0?",
+      "opts": [
+        "Sottosmorzamento",
+        "Smorzamento critico",
+        "Sovrasmorzamento",
+        "Nessuno smorzamento"
+      ],
+      "ok": 1,
+      "why": "L’equazione caratteristica ha una radice doppia.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quale polinomio caratteristico corrisponde a 2x″ + 3x′ + x = 0?",
+      "ok": 3,
+      "why": "Ponendo x = eʳᵗ si ottiene x′ = reʳᵗ e x″ = r²eʳᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "2r + 3 + r²",
+        "r² + 3r + 2",
+        "2r³ + 3r² + r",
+        "2r² + 3r + 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quali sono le radici di r² + 5r + 6 = 0?",
+      "ok": 0,
+      "why": "Scomponi il polinomio in (r + 2)(r + 3).",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−2 e −3",
+        "2 e 3",
+        "−1 e −6",
+        "−5 e −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quale coppia fornisce soluzioni indipendenti di y″−4y=0?",
+      "ok": 2,
+      "why": "Le radici sono 2 e −2: si usa un’esponenziale per ciascuna radice distinta.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ e 3e²ᵗ",
+        "1 e 2t",
+        "e²ᵗ ed e⁻²ᵗ",
+        "cos 2t e sin 2t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quale coppia è adatta a una radice doppia r = 3?",
+      "ok": 2,
+      "why": "Per una radice doppia, moltiplicare per t fornisce una seconda soluzione indipendente.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "cos 3t e sin 3t",
+        "3t e t³",
+        "e³ᵗ e te³ᵗ",
+        "e³ᵗ e 2e³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Qual è la forma reale della soluzione associata alle radici −3 ± 2i?",
+      "ok": 3,
+      "why": "La parte reale compare nell’esponente; il valore assoluto della parte immaginaria compare negli argomenti di seno e coseno.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ(A cos 3t + B sin 3t)",
+        "e⁻²ᵗ(A cos 3t + B sin 3t)",
+        "A e⁻³ᵗ + B e²ᵗ",
+        "e⁻³ᵗ(A cos 2t + B sin 2t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Se x=e⁻ᵗ(A cos 2t+B sin 2t), quanto vale x′(0)?",
+      "ok": 0,
+      "why": "La derivata del fattore esponenziale contribuisce con −A; quella del seno contribuisce con 2B.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−A + 2B",
+        "2A − B",
+        "−A − 2B",
+        "A + 2B"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Perché in un tipico problema di Cauchy del secondo ordine servono due dati iniziali?",
+      "ok": 2,
+      "why": "Una soluzione dell’omogenea del secondo ordine ha due costanti libere nell’intervallo considerato.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "Indicano se l’equazione è a variabili separabili.",
+        "Eliminano sempre il transitorio.",
+        "Determinano due costanti indipendenti.",
+        "Uno determina l’ordine, l’altro la forza."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Per x″+16x=0, con il tempo misurato in secondi, qual è l’intervallo fra due massimi consecutivi di un’oscillazione libera non nulla?",
+      "ok": 3,
+      "why": "La pulsazione vale 4 rad/s, quindi il periodo è 2π/4.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4 s",
+        "2π s",
+        "π/8 s",
+        "π/2 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Classifica x″+2x′+5x=0 come modello di una molla con smorzamento.",
+      "ok": 0,
+      "why": "Il discriminante vale 4−20 < 0 e il coefficiente di smorzamento è positivo.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Sottosmorzamento",
+        "Smorzamento critico",
+        "Sovrasmorzamento",
+        "Nessuno smorzamento"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Con m=2 e k=8 in unità SI coerenti, quanto vale c per lo smorzamento critico?",
+      "ok": 0,
+      "why": "Usa c=2√(mk)=2√16=8.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "8 N·s/m",
+        "4 N·s/m",
+        "16 N·s/m",
+        "2 N·s/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Quali parametri descrivono il moto libero senza perdita di energia nel modello ideale massa–molla?",
+      "ok": 2,
+      "why": "Uno smorzatore con coefficiente positivo dissipa energia meccanica; per c=0 quel termine è assente.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "m=0, c>0, k>0",
+        "m>0, c>0, k>0",
+        "m>0, c=0, k>0",
+        "m>0, c>0, k=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Per x″+6x′+13x=0, qual è il fattore esponenziale dell’inviluppo?",
+      "ok": 3,
+      "why": "La parte reale di −3 ± 2i è −3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "e⁻²ᵗ",
+        "e⁻⁶ᵗ",
+        "e³ᵗ",
+        "e⁻³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "Per y″+y=0 con y(0)=0 e y′(0)=0, che cosa implica l’unicità?",
+      "ok": 3,
+      "why": "La soluzione nulla soddisfa entrambe le condizioni; l’unicità del problema lineare esclude altre soluzioni.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "y=sin t.",
+        "y=cos t.",
+        "Esistono infinite soluzioni non nulle.",
+        "y è identicamente nulla."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "La pulsazione di un oscillatore non smorzato con massa m e rigidezza k è √(k/m). Se k quadruplica a massa invariata, che cosa accade alla pulsazione?",
+      "ok": 0,
+      "why": "Per effetto della radice quadrata, una rigidezza quattro volte maggiore raddoppia la pulsazione.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Raddoppia",
+        "Quadruplica",
+        "Si dimezza",
+        "Resta invariata"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "In una risposta libera smorzata con radici −1±4i, quale valore esprime la pulsazione in rad/s?",
+      "ok": 1,
+      "why": "Il modulo della parte immaginaria, 4, è la pulsazione; 4/(2π) indica invece il numero di cicli al secondo.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4/(2π)",
+        "4",
+        "1",
+        "√17"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Equazioni lineari del secondo ordine e oscillazioni",
+      "q": "La soluzione numerica di un oscillatore omogeneo con m,c,k>0 sembra crescere senza limite. Che cosa conviene controllare?",
+      "ok": 2,
+      "why": "Con smorzamento e rigidezza positivi la risposta libera fisica decade; una crescita suggerisce un errore nel modello o nel calcolo numerico.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Se lo spostamento debba essere sempre positivo.",
+        "Se la posizione iniziale sia irrilevante.",
+        "Il segno dello smorzamento e la stabilità del metodo numerico.",
+        "Se il periodo della soluzione analitica possa essere negativo."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equazione caratteristica",
+      "b": "ar² + br + c = 0."
+    },
+    {
+      "f": "Principio di sovrapposizione",
+      "b": "Per un’equazione lineare omogenea, la somma di soluzioni è ancora una soluzione."
+    },
+    {
+      "f": "Radice doppia",
+      "b": "(c₁ + c₂t)e^(rt)."
+    },
+    {
+      "f": "Pulsazione naturale",
+      "b": "ω₀ = √(k/m)."
+    },
+    {
+      "f": "Regime sottosmorzato",
+      "b": "Il sistema oscilla con ampiezza decrescente."
+    },
+    {
+      "f": "Smorzamento critico",
+      "b": "c = 2√(mk)."
+    },
+    {
+      "f": "Risposta libera",
+      "b": "Moto dovuto allo spostamento o alla velocità iniziale in assenza di forze esterne."
+    },
+    {
+      "f": "Stato dell’oscillatore del secondo ordine",
+      "b": "Nel modello lineare, lo spostamento e la velocità determinano insieme il moto libero successivo."
+    },
+    {
+      "f": "Inviluppo dell’oscillazione",
+      "b": "Fattore esponenziale che moltiplica seno e coseno quando le radici sono complesse."
+    },
+    {
+      "f": "Discriminante del polinomio massa–molla",
+      "b": "c²−4mk; il suo segno distingue i tipi di risposta libera smorzata."
+    },
+    {
+      "f": "Smorzamento positivo in un sistema sottosmorzato",
+      "b": "Nel modello ideale l’inviluppo dell’ampiezza decade, pur continuando il moto a oscillare."
+    },
+    {
+      "f": "Risposta libera sovrasmorzata",
+      "b": "Somma di due esponenziali decrescenti associate a radici negative distinte; non si hanno oscillazioni."
+    },
+    {
+      "f": "Pulsazione in assenza di smorzamento",
+      "b": "√(k/m) per una molla ideale lineare senza resistenza."
+    },
+    {
+      "f": "Pulsazione delle oscillazioni smorzate",
+      "b": "Valore assoluto della parte immaginaria di una radice caratteristica complessa."
+    },
+    {
+      "f": "Periodo e pulsazione",
+      "b": "Per una sinusoide il prodotto tra periodo e pulsazione vale 2π."
+    },
+    {
+      "f": "Condizione sulla velocità nella risposta libera",
+      "b": "Si ottiene derivando la soluzione completa dello spostamento, senza trascurare la derivata dell’inviluppo."
+    },
+    {
+      "f": "Verifica dell’indipendenza di una coppia di soluzioni",
+      "b": "Controlla che nessuna candidata sia un multiplo costante dell’altra."
+    },
+    {
+      "f": "Unità del coefficiente elastico",
+      "b": "Forza divisa per spostamento, generalmente N/m."
+    },
+    {
+      "f": "Unità del coefficiente di smorzamento viscoso",
+      "b": "Forza divisa per velocità, generalmente N·s/m."
+    },
+    {
+      "f": "Stabilità con radici caratteristiche distinte",
+      "b": "Se entrambe le radici hanno parte reale strettamente negativa, ogni risposta libera tende a zero."
+    }
+  ]
+}

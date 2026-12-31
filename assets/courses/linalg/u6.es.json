@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Las ecuaciones normales son…",
+      "opts": [
+        "Ax = b",
+        "AᵀAx̂ = Aᵀb",
+        "AAᵀx = b",
+        "Aᵀx = b"
+      ],
+      "ok": 1,
+      "why": "El error es ortogonal a C(A).",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "El vector de error del ajuste por mínimos cuadrados es ortogonal a…",
+      "opts": [
+        "b",
+        "espacio columna",
+        "espacio nulo",
+        "x̂"
+      ],
+      "ok": 1,
+      "why": "Esa condición garantiza que el error tenga la menor longitud.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Si Q tiene columnas ortonormales, QᵀQ =…",
+      "opts": [
+        "0",
+        "Q",
+        "I",
+        "QQᵀ"
+      ],
+      "ok": 2,
+      "why": "Los productos escalares valen 0 o 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "El proceso de Gram–Schmidt produce…",
+      "opts": [
+        "A = LU",
+        "A = QR",
+        "A = PDP⁻¹",
+        "A = UΣVᵀ"
+      ],
+      "ok": 1,
+      "why": "Q tiene columnas ortonormales y R es triangular.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Halla la proyección de (4, 2) sobre la recta que pasa por (1, 0).",
+      "ok": 3,
+      "why": "Solo la componente horizontal pertenece a la recta.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(0, 2)",
+        "(4, 2)",
+        "(2, 0)",
+        "(4, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Halla la proyección de (4, 0) sobre la recta que pasa por (1, 1).",
+      "ok": 0,
+      "why": "El factor escalar es 4/2 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, 2)",
+        "(4, 4)",
+        "(1, 1)",
+        "(0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Dados p = (2, 2) y b = (4, 0), ¿cuál es el residuo b − p?",
+      "ok": 0,
+      "why": "Resta las componentes ajustadas de las componentes observadas.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(2, −2)",
+        "(−2, 2)",
+        "(4, 2)",
+        "(0, −2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Cuál es el producto escalar del residuo (1, −1) por la dirección de ajuste (1, 1)?",
+      "ok": 2,
+      "why": "Los dos productos con signo se cancelan, lo que muestra la ortogonalidad.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "−1",
+        "2",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Qué minimiza el método de mínimos cuadrados?",
+      "ok": 3,
+      "why": "Es el cuadrado de la norma euclídea del residuo.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "La suma de las entradas ajustadas",
+        "El determinante de A",
+        "El número de columnas de A",
+        "La suma de los cuadrados de las componentes del residuo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Qué constante ajusta mejor por mínimos cuadrados las mediciones 6, 8 y 10?",
+      "ok": 3,
+      "why": "La suma de las desviaciones cuadráticas de una constante es mínima en la media aritmética.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "6",
+        "10",
+        "24",
+        "8"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "En un ajuste lineal con y = c + mt, ¿cuáles son las dos columnas de la matriz de diseño?",
+      "ok": 0,
+      "why": "Las dos columnas multiplican al término independiente y a la pendiente, que son las incógnitas.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Los unos y los valores de tiempo",
+        "Los valores de tiempo y los valores de y",
+        "Los unos y los valores de y",
+        "La pendiente y los residuos"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "En un ajuste lineal por el origen se usa y = mt. ¿Cuál es la primera y única columna de la matriz de diseño?",
+      "ok": 2,
+      "why": "Cada valor estimado es el t correspondiente multiplicado por el único coeficiente m.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Los valores de y",
+        "Todo ceros",
+        "Los valores de t",
+        "Todo unos"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Qué afirmación es verdadera para un conjunto ortonormal?",
+      "ok": 2,
+      "why": "Los productos escalares entre vectores distintos valen cero; el de cada vector consigo mismo vale uno.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Los vectores no tienen por qué ser linealmente independientes",
+        "Cada elemento es el vector cero",
+        "Los vectores distintos son ortogonales y todos tienen norma 1",
+        "El producto escalar de cada par vale 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Por qué se resta la primera proyección al ortogonalizar dos direcciones independientes?",
+      "ok": 3,
+      "why": "La componente que queda es perpendicular al primer vector.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Para duplicar la primera dirección",
+        "Para hacer paralelas ambas direcciones",
+        "Para evitar tener que normalizar",
+        "Para eliminar la componente paralela a la primera dirección"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Si los vectores de la base canónica e₁ y e₂ generan un plano en ℝ³, ¿cuál es la proyección de (1, 4, 7) sobre ese plano?",
+      "ok": 0,
+      "why": "Solo las dos primeras direcciones coordenadas están en el plano.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "(1, 4, 0)",
+        "(0, 0, 7)",
+        "(1, 0, 7)",
+        "(0, 4, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Qué propiedad cumple una matriz de proyección ortogonal P?",
+      "ok": 1,
+      "why": "Al proyectar un vector que ya pertenece al subespacio se obtiene el mismo vector.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "P² = I para todo subespacio",
+        "P² = P",
+        "P² = −P",
+        "P = 0 para todo subespacio"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "¿Qué le ocurre a un vector del complemento ortogonal del espacio de ajuste cuando se proyecta sobre dicho espacio?",
+      "ok": 2,
+      "why": "No hay ninguna componente en una dirección del espacio de ajuste.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Su módulo se duplica",
+        "Se transforma en un vector unitario",
+        "Se transforma en el vector cero",
+        "Permanece igual"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Si las columnas de A son dependientes, ¿qué afirmación sobre mínimos cuadrados es correcta?",
+      "ok": 3,
+      "why": "La proyección ortogonal sobre el espacio columna es única, pero distintos x pueden dar la misma proyección.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "No existe un vector ajustado más próximo",
+        "Todo vector b se ajusta exactamente",
+        "AᵀA siempre es invertible",
+        "Los coeficientes pueden no ser únicos, aunque el vector ajustado sí lo sea"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Si A = QR tiene rango columna completo, ¿qué ecuación triangular determina un vector de coeficientes de mínimos cuadrados?",
+      "ok": 0,
+      "why": "La condición de ortogonalidad del residuo, expresada en la base ortonormal, da la ecuación buscada.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Rx̂ = Qᵀb",
+        "Qx̂ = Rᵀb",
+        "Rb = Qᵀx̂",
+        "Rx̂ = b para toda matriz rectangular A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Ortogonalidad, proyecciones, mínimos cuadrados y Gram–Schmidt",
+      "q": "Si los residuos se miden en mm, ¿en qué unidades se expresa su suma de cuadrados?",
+      "ok": 1,
+      "why": "La suma contiene mediciones al cuadrado, por lo que la unidad también se eleva al cuadrado.",
+      "src": "https://textbooks.math.gatech.edu/ila/least-squares.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.5",
+      "opts": [
+        "Sin unidades",
+        "mm²",
+        "mm",
+        "1/mm"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Proyección sobre una recta",
+      "b": "p = (a·b/a·a)a."
+    },
+    {
+      "f": "Ecuaciones normales",
+      "b": "AᵀAx̂ = Aᵀb."
+    },
+    {
+      "f": "Matriz de proyección",
+      "b": "P = A(AᵀA)⁻¹Aᵀ."
+    },
+    {
+      "f": "Ortonormal",
+      "b": "qᵢ·qⱼ = 0, ‖qᵢ‖ = 1."
+    },
+    {
+      "f": "Proceso de Gram–Schmidt",
+      "b": "Restar proyecciones, normalizar."
+    },
+    {
+      "f": "Factorización QR",
+      "b": "A = QR."
+    },
+    {
+      "f": "Vector residual",
+      "b": "Vector observado menos vector ajustado, e = b − p."
+    },
+    {
+      "f": "Comprobación de la ortogonalidad del residuo",
+      "b": "Si el ajuste en C(A) es ortogonal, verifica que Aᵀe = 0."
+    },
+    {
+      "f": "Matriz de diseño",
+      "b": "Matriz cuyas filas representan las observaciones y cuyas columnas contienen los valores de los predictores que multiplican a los coeficientes desconocidos."
+    },
+    {
+      "f": "Ajuste con término independiente",
+      "b": "Incluye una columna de unos cuando el modelo que se ajusta tiene un término independiente desconocido."
+    },
+    {
+      "f": "Ajuste sin término independiente",
+      "b": "Omite la columna de unos si el modelo debe pasar por el origen."
+    },
+    {
+      "f": "Suma de cuadrados de los residuos",
+      "b": "Suma de los cuadrados de las diferencias entre los valores observados y los ajustados, igual a ‖e‖²."
+    },
+    {
+      "f": "Idempotencia de una proyección",
+      "b": "Una vez proyectado un vector, volver a proyectarlo no cambia el resultado: P² = P."
+    },
+    {
+      "f": "Vectores fijos de una proyección",
+      "b": "Los vectores que una proyección deja inalterados son exactamente los que ya pertenecen al subespacio de llegada."
+    },
+    {
+      "f": "Descomposición ortogonal",
+      "b": "Escribe un vector como la suma de su proyección y un residuo perpendicular."
+    },
+    {
+      "f": "Matriz ortogonal",
+      "b": "Matriz cuadrada Q que satisface QᵀQ = I y, en consecuencia, Q⁻¹ = Qᵀ."
+    },
+    {
+      "f": "Columnas independientes de la matriz del modelo",
+      "b": "Garantizan un vector de coeficientes único en mínimos cuadrados, pero no que los residuos se anulen."
+    },
+    {
+      "f": "Ajuste con deficiencia de rango",
+      "b": "Sigue existiendo un vector ajustado más próximo, aunque los coeficientes del modelo pueden no ser únicos."
+    },
+    {
+      "f": "Factorización QR reducida",
+      "b": "Para una matriz con más filas que columnas y con rango columna completo, conserva solo las columnas ortonormales necesarias y una matriz R cuadrada."
+    },
+    {
+      "f": "La media como proyección",
+      "b": "Para ajustar una constante a un vector de observaciones, proyecta sobre la dirección del vector cuyas componentes son todas iguales a uno."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Qu’est-ce qui entraîne la convection naturelle ?",
+      "opts": [
+        "La tension superficielle seule",
+        "Des différences de masse volumique dans un champ de gravité",
+        "La pression de radiation",
+        "Un ventilateur"
+      ],
+      "ok": 1,
+      "why": "Un fluide chaud est plus léger et monte.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "En orbite, la convection naturelle disparaît presque parce que…",
+      "opts": [
+        "le Soleil est trop lumineux",
+        "l’air n’a pas de masse volumique",
+        "il n’y a pas de gravité effective pour faire monter l’air chaud",
+        "les métaux ne conduisent pas"
+      ],
+      "ok": 2,
+      "why": "Les cabines d’engins spatiaux ont besoin de ventilateurs pour brasser l’air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Doublez la hauteur L d’une plaque verticale chaude. Par combien son nombre de Rayleigh est-il multiplié ?",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Ra ∝ L³, et 2³ = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Pour un gaz parfait à 250 K, le coefficient de dilatation β est de…",
+      "opts": [
+        "0.004 K⁻¹",
+        "0.04 K⁻¹",
+        "0.4 K⁻¹",
+        "250 K⁻¹"
+      ],
+      "ok": 0,
+      "why": "1/250 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Comparée à la convection forcée dans l’air, la convection naturelle a en général un h…",
+      "opts": [
+        "plus faible",
+        "le même",
+        "nul",
+        "plus élevé"
+      ],
+      "ok": 0,
+      "why": "Les valeurs typiques ne sont que de quelques W/(m²·K).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Une plaque verticale chaude a Nu = 60, L = 0.5 m et k = 0.026 W/(m·K). Son h est de…",
+      "opts": [
+        "6.2 W/(m²·K)",
+        "1.6 W/(m²·K)",
+        "31 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 3,
+      "why": "60 × 0.026/0.5 = 3.12.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "La chaleur latente est l’énergie nécessaire pour…",
+      "opts": [
+        "réchauffer un liquide de 1 K",
+        "changer de phase sans changer de température",
+        "chauffer un métal",
+        "déplacer un fluide"
+      ],
+      "ok": 1,
+      "why": "Au niveau de la mer, l’eau bouillante reste à 100 °C pendant qu’elle devient vapeur.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Quel stade de l’ébullition transporte le plus de chaleur pour un petit écart de température ?",
+      "opts": [
+        "Condensation",
+        "Ébullition nucléée",
+        "Convection naturelle",
+        "Ébullition en film"
+      ],
+      "ok": 1,
+      "why": "Des chapelets de bulles agitent le liquide à la paroi.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Une goutte d’eau glisse sur une poêle très chaude parce que…",
+      "opts": [
+        "une couche de vapeur la porte",
+        "la poêle est glissante",
+        "l’eau repousse le métal",
+        "la goutte est gelée"
+      ],
+      "ok": 0,
+      "why": "C’est l’effet Leidenfrost, une forme d’ébullition en film.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Que se passe-t-il juste au-dessus du flux de chaleur critique ?",
+      "opts": [
+        "L’ébullition devient plus calme et plus sûre",
+        "Le liquide gèle",
+        "La vapeur couvre la surface, dont la température peut bondir",
+        "Le flux de chaleur devient infini"
+      ],
+      "ok": 2,
+      "why": "Les réacteurs et les chaudières sont conçus pour rester bien en dessous.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Quelle chaleur transforme en vapeur 0.10 kg d’eau à 100 °C, si h<sub>fg</sub> = 2.257 × 10⁶ J/kg ?",
+      "opts": [
+        "22.6 kJ",
+        "2257 kJ",
+        "226 kJ",
+        "42 kJ"
+      ],
+      "ok": 2,
+      "why": "0.10 × 2.257 × 10⁶ = 2.257 × 10⁵ J.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Les brûlures par la vapeur sont pires que celles de l’eau à 100 °C surtout parce que la vapeur…",
+      "opts": [
+        "conduit mieux que le métal",
+        "est toujours plus chaude",
+        "pèse plus",
+        "libère de la chaleur latente en se condensant sur la peau"
+      ],
+      "ok": 3,
+      "why": "La chaleur latente s’ajoute à la chaleur sensible.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Un gaz a un nombre de Grashof de 1 × 10⁸ et Pr = 0.7. Son nombre de Rayleigh est de…",
+      "opts": [
+        "7 × 10⁷",
+        "7 × 10⁸",
+        "1 × 10⁸",
+        "1.4 × 10⁸"
+      ],
+      "ok": 0,
+      "why": "Ra = Gr × Pr.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Sur une plaque verticale dans l’air, la convection naturelle devient en général turbulente vers un nombre de Rayleigh de…",
+      "opts": [
+        "2300",
+        "10⁴",
+        "5 × 10⁵",
+        "10⁹"
+      ],
+      "ok": 3,
+      "why": "Ces autres limites concernent les tuyaux et l’écoulement forcé sur des plaques.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Pourquoi garde-t-on étroite la lame d’air d’un double vitrage ?",
+      "opts": [
+        "Pour que l’air à l’intérieur ne circule presque pas",
+        "Pour laisser entrer plus de lumière",
+        "Pour faciliter le nettoyage",
+        "Pour économiser du verre"
+      ],
+      "ok": 0,
+      "why": "Dans une lame large, l’air tourne en boucle et transporte la chaleur.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Selon la NASA, quelle part environ de l’énergie solaire incidente l’évaporation emporte-t-elle de la surface terrestre ?",
+      "opts": [
+        "48 %",
+        "1 %",
+        "5 %",
+        "25 %"
+      ],
+      "ok": 3,
+      "why": "L’énergie est libérée quand la vapeur se condense dans les nuages.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Avec un écart de température de 20 K et h = 5 W/(m²·K), une surface de 2 m² perd par convection naturelle…",
+      "opts": [
+        "400 W",
+        "100 W",
+        "50 W",
+        "200 W"
+      ],
+      "ok": 3,
+      "why": "5 × 2 × 20 = 200.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "La condensation en gouttes transporte plus de chaleur que la condensation en film parce que…",
+      "opts": [
+        "les gouttes sont plus lourdes",
+        "les gouttes sont plus froides",
+        "du métal nu est exposé entre les gouttes",
+        "les films sont transparents"
+      ],
+      "ok": 2,
+      "why": "Un film continu de liquide ajoute de la résistance.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Dans la plage laminaire, le Nu moyen d’une plaque verticale croît comme Ra à la puissance…",
+      "opts": [
+        "3",
+        "1/4",
+        "1",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "Nu = 0.59 Ra^(1/4).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection naturelle et ébullition",
+      "q": "Une casserole évapore 0.001 kg d’eau par seconde, avec h<sub>fg</sub> = 2.257 × 10⁶ J/kg. La chaleur qui atteint l’eau est d’environ…",
+      "opts": [
+        "23 kW",
+        "1.0 kW",
+        "2.3 kW",
+        "0.23 kW"
+      ],
+      "ok": 2,
+      "why": "0.001 × 2.257 × 10⁶ = 2257 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule du nombre de Rayleigh",
+      "b": "Ra = gβΔTL³/(να)."
+    },
+    {
+      "f": "Grashof et Rayleigh",
+      "b": "Ra = Gr × Pr."
+    },
+    {
+      "f": "β d’un gaz parfait",
+      "b": "1/T, avec T en kelvins."
+    },
+    {
+      "f": "Plaque verticale laminaire",
+      "b": "Nu = 0.59 Ra^(1/4), pour Ra d’environ 10⁴ à 10⁹."
+    },
+    {
+      "f": "Limite laminaire de la convection naturelle",
+      "b": "Ra d’environ 10⁹."
+    },
+    {
+      "f": "h typique de la convection naturelle dans l’air",
+      "b": "Quelques W/(m²·K)."
+    },
+    {
+      "f": "Convection naturelle et rayonnement",
+      "b": "De taille comparable près de la température ambiante. Comptez les deux."
+    },
+    {
+      "f": "Sans gravité",
+      "b": "Pas de convection naturelle : les engins spatiaux utilisent des ventilateurs."
+    },
+    {
+      "f": "Chaleur latente de l’eau à 100 °C",
+      "b": "2.257 × 10⁶ J/kg."
+    },
+    {
+      "f": "Ébullition nucléée",
+      "b": "Des bulles quittent la paroi et agitent le liquide. h très élevé."
+    },
+    {
+      "f": "Ébullition en film",
+      "b": "Une couche de vapeur isole la paroi."
+    },
+    {
+      "f": "Le flux de chaleur critique en une phrase",
+      "b": "Le maximum juste avant que la vapeur ne couvre la paroi."
+    },
+    {
+      "f": "Effet Leidenfrost",
+      "b": "Une goutte flotte sur sa propre vapeur au-dessus d’une surface très chaude."
+    },
+    {
+      "f": "Estimation de Zuber pour l’eau à 100 °C",
+      "b": "Environ 1.1 MW/m²."
+    },
+    {
+      "f": "La condensation en une phrase",
+      "b": "La vapeur devient liquide sur une paroi froide et cède sa chaleur latente."
+    },
+    {
+      "f": "Film ou gouttes ?",
+      "b": "Les gouttes transportent plus de chaleur, car elles laissent du métal nu."
+    },
+    {
+      "f": "Plaque de 0.3 m, 30 K au-dessus de l’air",
+      "b": "Ra = 7.52 × 10⁷ et h = 4.76 W/(m²·K)."
+    },
+    {
+      "f": "Évaporation à la surface de la Terre",
+      "b": "Environ 25 % de l’énergie solaire incidente, selon la NASA."
+    },
+    {
+      "f": "Pourquoi les doubles vitrages ont une lame d’air étroite",
+      "b": "L’air ne peut pas y circuler librement."
+    },
+    {
+      "f": "Flottabilité",
+      "b": "La poussée vers le haut sur un fluide plus léger que ce qui l’entoure."
+    }
+  ]
+}

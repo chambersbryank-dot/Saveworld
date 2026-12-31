@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Une unité a un taux de défaillance de 2 × 10⁻⁴ par heure. Son MTBF est de…",
+      "opts": [
+        "50 000 h",
+        "5000 h",
+        "2000 h",
+        "500 h"
+      ],
+      "ok": 1,
+      "why": "1/(2 × 10⁻⁴) = 5000.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Avec un taux de défaillance constant, la fiabilité diminue avec le temps selon…",
+      "opts": [
+        "une exponentielle",
+        "une droite",
+        "une sinusoïde",
+        "une parabole"
+      ],
+      "ok": 0,
+      "why": "R = e^(−λt).",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Une unité a un MTBF de 1000 h. Sa fiabilité sur 1000 h est d’environ…",
+      "opts": [
+        "1.00",
+        "0.90",
+        "0.50",
+        "0.37"
+      ],
+      "ok": 3,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Deux pièces en série ont R = 0.9 et R = 0.8. Ensemble, elles ont…",
+      "opts": [
+        "1.70",
+        "0.98",
+        "0.72",
+        "0.85"
+      ],
+      "ok": 2,
+      "why": "0.9 × 0.8 = 0.72.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Deux unités indépendantes en parallèle ont chacune R = 0.8. Ensemble, elles ont…",
+      "opts": [
+        "0.80",
+        "0.64",
+        "0.96",
+        "1.60"
+      ],
+      "ok": 2,
+      "why": "1 − 0.2² = 0.96.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Un système en série tombe en panne quand…",
+      "opts": [
+        "la moitié des pièces tombe en panne",
+        "toutes les pièces tombent en panne",
+        "n’importe quelle pièce tombe en panne",
+        "le voteur tombe en panne"
+      ],
+      "ok": 2,
+      "why": "Chaque pièce est nécessaire.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Trois unités votent 2 parmi 3 avec un voteur parfait, et chacune a R = 0.90. L’ensemble a…",
+      "opts": [
+        "0.972",
+        "0.999",
+        "0.900",
+        "0.729"
+      ],
+      "ok": 0,
+      "why": "3 × 0.81 − 2 × 0.729 = 0.972.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Pour quelle fiabilité d’unité un vote 2 parmi 3 égale-t-il une unité seule ?",
+      "opts": [
+        "0.1",
+        "0.67",
+        "0.9",
+        "0.5"
+      ],
+      "ok": 3,
+      "why": "3(0.25) − 2(0.125) = 0.5.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Une machine a un MTBF de 95 h et un temps de réparation de 5 h. Sa disponibilité est de…",
+      "opts": [
+        "0.99",
+        "0.90",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 2,
+      "why": "95/(95 + 5) = 0.95.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Pourquoi un MTBF de 100 000 h n’est-il pas la promesse d’une vie de 11 ans ?",
+      "opts": [
+        "Les heures sont plus courtes dans l’espace",
+        "Il ne compte que les réparations",
+        "Il ne vaut que pour les batteries",
+        "C’est un taux moyen, et beaucoup d’unités tombent en panne plus tôt"
+      ],
+      "ok": 3,
+      "why": "Avec un taux de défaillance constant, seuls 37 % fonctionnent encore à t = MTBF.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Quel changement augmente la disponibilité d’un système réparable ?",
+      "opts": [
+        "Un temps de réparation plus court",
+        "Moins de pièces de rechange",
+        "Un taux de défaillance plus élevé",
+        "Plus de pièces en série"
+      ],
+      "ok": 0,
+      "why": "A = MTBF/(MTBF + MTTR).",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Dix pièces en série ont chacune R = 0.99. Le système a environ…",
+      "opts": [
+        "0.95",
+        "0.90",
+        "0.99",
+        "0.10"
+      ],
+      "ok": 1,
+      "why": "0.99¹⁰ = 0.904.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Une unité de secours mise en marche seulement quand la principale tombe en panne s’appelle…",
+      "opts": [
+        "maintenance préventive",
+        "redondance passive",
+        "redondance en série",
+        "vote majoritaire"
+      ],
+      "ok": 1,
+      "why": "Des unités qui fonctionnent toutes en même temps forment une redondance active.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Que devient la fiabilité quand on double λt dans R = e^(−λt) ?",
+      "opts": [
+        "Elle est élevée au carré",
+        "Elle est doublée",
+        "Elle est divisée par deux",
+        "Elle ne change pas"
+      ],
+      "ok": 0,
+      "why": "e^(−2λt) = (e^(−λt))².",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Combien de nouveaux gyroscopes la NASA a-t-elle installés sur Hubble en 2009 ?",
+      "opts": [
+        "Deux",
+        "Un",
+        "Six",
+        "Douze"
+      ],
+      "ok": 2,
+      "why": "En juin 2024, trois fonctionnaient encore.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Un instrument a besoin de 1 quelconque de ses 3 gyroscopes en état de marche. Pour la fiabilité, les gyroscopes agissent…",
+      "opts": [
+        "en parallèle",
+        "en boucle",
+        "en série",
+        "en file d’attente"
+      ],
+      "ok": 0,
+      "why": "Les trois doivent tomber en panne avant que l’instrument ne s’arrête.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Trois unités en parallèle tombent chacune en panne avec une probabilité de 0.1. Les trois tombent en panne avec une probabilité de…",
+      "opts": [
+        "0.3",
+        "0.001",
+        "0.03",
+        "0.1"
+      ],
+      "ok": 1,
+      "why": "0.1³ = 0.001, si les défaillances sont indépendantes.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Que fait un voteur dans une triple redondance modulaire ?",
+      "opts": [
+        "Il répare l’unité en panne",
+        "Il choisit l’unité la plus récente",
+        "Il ralentit les trois unités",
+        "Il transmet la réponse donnée par au moins deux unités"
+      ],
+      "ok": 3,
+      "why": "Une réponse fausse est mise en minorité.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Quelle pièce d’une chaîne en série faut-il améliorer d’abord ?",
+      "opts": [
+        "La plus récente",
+        "La moins fiable",
+        "La plus fiable",
+        "La moins chère"
+      ],
+      "ok": 1,
+      "why": "La chaîne ne peut jamais valoir mieux que son maillon le plus faible.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Fiabilité et redondance",
+      "q": "Une pompe a un taux de défaillance de 10⁻⁴ par heure. Sur 100 h, son risque de panne est d’environ…",
+      "opts": [
+        "0.01 %",
+        "37 %",
+        "10 %",
+        "1 %"
+      ],
+      "ok": 3,
+      "why": "1 − e^(−0.01) = 0.00995.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fiabilité à taux de défaillance constant",
+      "b": "R = e^(−λt)."
+    },
+    {
+      "f": "MTBF et taux de défaillance",
+      "b": "MTBF = 1/λ."
+    },
+    {
+      "f": "Système en série",
+      "b": "Multipliez les fiabilités."
+    },
+    {
+      "f": "Système en parallèle",
+      "b": "1 − produit des (1 − R)."
+    },
+    {
+      "f": "Vote 2 parmi 3",
+      "b": "3R² − 2R³, avec un voteur parfait."
+    },
+    {
+      "f": "Disponibilité",
+      "b": "MTBF/(MTBF + MTTR)."
+    },
+    {
+      "f": "MTTR",
+      "b": "Temps moyen de réparation."
+    },
+    {
+      "f": "Quand le vote cesse d’aider",
+      "b": "Quand chaque unité passe sous R = 0.5."
+    },
+    {
+      "f": "Fiabilité à t = MTBF",
+      "b": "Environ 0.37."
+    },
+    {
+      "f": "Redondance active",
+      "b": "Toutes les unités fonctionnent en même temps."
+    },
+    {
+      "f": "Redondance passive",
+      "b": "L’unité de secours démarre quand la principale tombe en panne."
+    },
+    {
+      "f": "Système k parmi n",
+      "b": "Fonctionne si au moins k de ses n unités fonctionnent."
+    },
+    {
+      "f": "Maillon le plus faible",
+      "b": "La pièce la moins fiable fixe la limite d’une chaîne en série."
+    },
+    {
+      "f": "Hypothèse cachée de la formule parallèle",
+      "b": "Les défaillances sont indépendantes."
+    },
+    {
+      "f": "λ = 10⁻⁵ par heure pendant 10 000 h",
+      "b": "R = 0.905."
+    },
+    {
+      "f": "Deux unités indépendantes en parallèle, chacune avec λ = 10⁻⁵ par heure, pendant 10 000 h",
+      "b": "R = 0.991."
+    },
+    {
+      "f": "Le mode à un gyroscope de Hubble",
+      "b": "La science avec un gyroscope, un autre gardé en réserve."
+    },
+    {
+      "f": "λt petit",
+      "b": "La probabilité de défaillance vaut environ λt."
+    },
+    {
+      "f": "Courbe en baignoire",
+      "b": "Beaucoup de défaillances au début, un milieu plat, puis l’usure."
+    },
+    {
+      "f": "Comment trouver λ à partir de R et t",
+      "b": "λ = −ln(R)/t."
+    }
+  ]
+}

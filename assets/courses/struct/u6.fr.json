@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Pour le flambement d’Euler d’une colonne élancée, ce qui compte, c’est…",
+      "opts": [
+        "la couleur de la finition de surface",
+        "E, I et la longueur efficace",
+        "la seule limite d’élasticité",
+        "la masse volumique et la longueur"
+      ],
+      "ok": 1,
+      "why": "P<sub>cr</sub> = π²EI/(KL)².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "On double la longueur d’une colonne articulée. Sa charge de flambement devient…",
+      "opts": [
+        "quatre fois plus petite",
+        "huit fois plus petite",
+        "deux fois plus petite",
+        "deux fois plus grande"
+      ],
+      "ok": 0,
+      "why": "P<sub>cr</sub> varie comme 1/L².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Pour des extrémités idéales bloquées en rotation et en déplacement latéral, le facteur de longueur efficace K vaut…",
+      "opts": [
+        "1",
+        "0.5",
+        "0",
+        "2"
+      ],
+      "ok": 1,
+      "why": "La colonne flambe alors comme une colonne articulée deux fois plus courte.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Une colonne encastrée à la base et libre au sommet a K =…",
+      "opts": [
+        "4",
+        "1",
+        "0.5",
+        "2"
+      ],
+      "ok": 3,
+      "why": "Elle se comporte comme la moitié d’une colonne articulée deux fois plus longue.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Passer d’extrémités articulées à des extrémités encastrées idéales multiplie la charge de flambement d’une colonne par…",
+      "opts": [
+        "2",
+        "0.25",
+        "4",
+        "16"
+      ],
+      "ok": 2,
+      "why": "1/0.5² = 4.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Remplacer un alliage d’aluminium par un alliage plus résistant de même E change la charge de flambement élastique d’une colonne élancée de…",
+      "opts": [
+        "un facteur de deux",
+        "le rapport des masses volumiques",
+        "le rapport des résistances",
+        "rien du tout"
+      ],
+      "ok": 3,
+      "why": "Le flambement élastique dépend de la rigidité, pas de la résistance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "La contrainte de flambement élastique d’un panneau plan mince varie comme…",
+      "opts": [
+        "b/t",
+        "(b/t)²",
+        "(t/b)²",
+        "t/b"
+      ],
+      "ok": 2,
+      "why": "σ<sub>cr</sub> = kπ²E(t/b)²/(12(1 − ν²)).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Pour un long panneau comprimé à bords simplement appuyés, le coefficient de flambement k vaut environ…",
+      "opts": [
+        "0.5",
+        "4",
+        "12",
+        "1"
+      ],
+      "ok": 1,
+      "why": "C’est la plus petite valeur pour un long panneau.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Un panneau flambe à 40 MPa. Si son épaisseur augmente de 50 %, il flambe à…",
+      "opts": [
+        "135 MPa",
+        "40 MPa",
+        "60 MPa",
+        "90 MPa"
+      ],
+      "ok": 3,
+      "why": "40 × 1.5² = 90 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Diviser par deux la distance entre lisses multiplie la contrainte de flambement du revêtement par…",
+      "opts": [
+        "4",
+        "8",
+        "2",
+        "1/2"
+      ],
+      "ok": 0,
+      "why": "Elle varie comme 1/b².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Après le flambement élastique du revêtement entre les lisses, un panneau raidi peut souvent…",
+      "opts": [
+        "devenir plus résistant qu’avant à tous égards",
+        "ne porter que de la traction",
+        "ne plus porter aucune charge",
+        "porter davantage de charge par les lisses et le revêtement voisin"
+      ],
+      "ok": 3,
+      "why": "C’est la résistance post-flambement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Le rayon de giration d’une section est…",
+      "opts": [
+        "I/A",
+        "√(I/A)",
+        "A/I",
+        "√(A/I)"
+      ],
+      "ok": 1,
+      "why": "Il mesure à quelle distance de l’axe se trouve l’aire.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Une section a I = 9000 mm⁴ et A = 100 mm². Son rayon de giration est d’environ…",
+      "opts": [
+        "3.0 mm",
+        "95 mm",
+        "90 mm",
+        "9.5 mm"
+      ],
+      "ok": 3,
+      "why": "√(9000/100) = 9.49 mm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Une colonne a KL = 0.6 m et r = 6 mm. Son élancement est…",
+      "opts": [
+        "1000",
+        "10",
+        "100",
+        "3.6"
+      ],
+      "ok": 2,
+      "why": "600/6 = 100.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "La formule d’Euler prédit une résistance trop grande quand la colonne est…",
+      "opts": [
+        "courte et trapue",
+        "chargée lentement",
+        "faite d’un métal rigide",
+        "longue et élancée"
+      ],
+      "ok": 0,
+      "why": "La plastification ou le flambement local survient alors en premier.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Le flambement se décrit le mieux comme…",
+      "opts": [
+        "une perte de stabilité",
+        "la croissance lente d’une fissure",
+        "une fusion en surface",
+        "un changement chimique"
+      ],
+      "ok": 0,
+      "why": "La forme droite cesse d’être stable sous la charge.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Une colonne flambe autour de l’axe qui a…",
+      "opts": [
+        "le plus grand E",
+        "le plus petit I, si les extrémités tiennent les deux axes de la même façon",
+        "le plus grand I",
+        "le nom le plus long"
+      ],
+      "ok": 1,
+      "why": "La plus faible charge critique est atteinte en premier.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Une colonne articulée flambe à 12 kN. À la moitié de la longueur, elle flambe à…",
+      "opts": [
+        "24 kN",
+        "96 kN",
+        "48 kN",
+        "6 kN"
+      ],
+      "ok": 2,
+      "why": "12 × 2² = 48 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "De petites courbures initiales dans une colonne réelle, en général, …",
+      "opts": [
+        "augmentent la charge qu’elle peut porter",
+        "n’ont aucun effet",
+        "réduisent la charge qu’elle peut porter",
+        "changent sa masse volumique"
+      ],
+      "ok": 2,
+      "why": "La courbure croît sous la charge et ajoute une contrainte de flexion.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flambement des colonnes, des lisses et des plaques",
+      "q": "Pourquoi les panneaux supérieurs d’aile demandent-ils d’ordinaire des lisses rapprochées ?",
+      "opts": [
+        "Ils sont en compression en vol normal",
+        "Ils doivent retenir la peinture",
+        "Ils sont en traction en vol normal",
+        "Ils ne portent aucune charge"
+      ],
+      "ok": 0,
+      "why": "La compression peut faire flamber un revêtement mince.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Charge de flambement d’Euler",
+      "b": "P<sub>cr</sub> = π²EI/(KL)²."
+    },
+    {
+      "f": "K pour des extrémités articulées",
+      "b": "1."
+    },
+    {
+      "f": "K pour des extrémités encastrées idéales",
+      "b": "0.5."
+    },
+    {
+      "f": "K pour une colonne en console",
+      "b": "2."
+    },
+    {
+      "f": "Longueur efficace",
+      "b": "KL."
+    },
+    {
+      "f": "Élancement",
+      "b": "KL/r."
+    },
+    {
+      "f": "Rayon de giration",
+      "b": "r = √(I/A)."
+    },
+    {
+      "f": "Contrainte d’Euler",
+      "b": "π²E/(KL/r)²."
+    },
+    {
+      "f": "Contrainte de flambement d’un panneau",
+      "b": "kπ²E(t/b)²/(12(1 − ν²))."
+    },
+    {
+      "f": "k d’un long panneau simplement appuyé",
+      "b": "Environ 4 en compression."
+    },
+    {
+      "f": "Ce dont le flambement élastique ne dépend pas",
+      "b": "La résistance."
+    },
+    {
+      "f": "Colonne deux fois plus courte",
+      "b": "Quatre fois la charge de flambement."
+    },
+    {
+      "f": "Revêtement deux fois plus épais",
+      "b": "Quatre fois la contrainte de flambement du panneau."
+    },
+    {
+      "f": "Résistance post-flambement",
+      "b": "Charge portée après le flambement du revêtement."
+    },
+    {
+      "f": "Champ de tension",
+      "b": "Traction diagonale grâce à laquelle une âme flambée porte encore du cisaillement."
+    },
+    {
+      "f": "Quand la formule d’Euler échoue",
+      "b": "Pour les colonnes trapues, où la plastification survient d’abord."
+    },
+    {
+      "f": "Imperfection initiale",
+      "b": "Petite courbure ou petit décalage qui réduit la résistance réelle d’une colonne."
+    },
+    {
+      "f": "Pourquoi les nervures aident les lisses",
+      "b": "Elles raccourcissent la longueur efficace des lisses."
+    },
+    {
+      "f": "Axe de flambement",
+      "b": "Celui qui a la plus faible charge critique."
+    },
+    {
+      "f": "Charge de flambement de la lisse d’exemple",
+      "b": "56.6 kN à 0.5 m, articulée."
+    }
+  ]
+}

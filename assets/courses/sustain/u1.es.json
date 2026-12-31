@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Quemar 1 kg de combustible de aviación produce unos 3.16 kg de CO₂. ¿Por qué más de 1 kg?",
+      "opts": [
+        "La combustión crea carbono nuevo",
+        "El carbono toma oxígeno del aire",
+        "El agua del combustible se convierte en CO₂",
+        "El combustible contiene CO₂ oculto"
+      ],
+      "ok": 1,
+      "why": "Dos átomos de oxígeno se unen a cada átomo de carbono.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "La EIA da 9.75 kg de CO₂ por galón de queroseno. ¿Cuánto producen 800 galones?",
+      "opts": [
+        "82 kg",
+        "780 kg",
+        "78 000 kg",
+        "7800 kg"
+      ],
+      "ok": 3,
+      "why": "800 × 9.75 = 7800.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Un factor de emisión indica…",
+      "opts": [
+        "lo rápido que un motor quema combustible",
+        "cuánto CO₂ produce cada unidad de combustible",
+        "cuántos vuelos hace una aerolínea",
+        "cuánto se calienta el aire"
+      ],
+      "ok": 1,
+      "why": "Multiplícalo por la cantidad de combustible.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Un vuelo emite 39 000 kg de CO₂. A 9.75 kg por galón, ¿cuánto combustible quemó?",
+      "opts": [
+        "39 000 gal",
+        "400 gal",
+        "4000 gal",
+        "380 000 gal"
+      ],
+      "ok": 2,
+      "why": "39 000/9.75 = 4000.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Según el Alternative Fuels Data Center del DOE, ¿qué parte aproximada de todo el CO₂ mundial corresponde a la aviación?",
+      "opts": [
+        "12 %",
+        "30 %",
+        "2 %",
+        "0.02 %"
+      ],
+      "ok": 2,
+      "why": "Su parte del CO₂ del transporte es mayor: el 12 %.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "¿Cuál es la masa del CO₂ dividida entre la masa del carbono que contiene?",
+      "opts": [
+        "32/12",
+        "44/12",
+        "12/44",
+        "16/12"
+      ],
+      "ok": 1,
+      "why": "El CO₂ tiene una masa molar de 44 g/mol, y el carbono de 12 g/mol.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "El CO₂ de ciclo de vida de un combustible incluye…",
+      "opts": [
+        "solo la quema del combustible",
+        "fabricar, transportar y quemar el combustible",
+        "solo lo que el motor no quema",
+        "solo la construcción del aeropuerto"
+      ],
+      "ok": 1,
+      "why": "También se llama CO₂ del pozo a la estela (well-to-wake).",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Un galón estadounidense equivale a unos…",
+      "opts": [
+        "3.785 L",
+        "1 L",
+        "0.264 L",
+        "4.55 L"
+      ],
+      "ok": 0,
+      "why": "El galón imperial, algo mayor, equivale a 4.55 L.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Una libra son 0.4536 kg. El queroseno produce 21.50 lb de CO₂ por galón. En kilogramos, eso es…",
+      "opts": [
+        "9.75 kg",
+        "47.4 kg",
+        "4.88 kg",
+        "21.0 kg"
+      ],
+      "ok": 0,
+      "why": "21.50 × 0.4536 = 9.75.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "¿Cuál de estos es un efecto climático no CO₂ de la aviación?",
+      "opts": [
+        "El CO₂ de quemar combustible",
+        "El peso de los pasajeros",
+        "El CO₂ de fabricar combustible",
+        "Estelas que se extienden en nubes finas de hielo"
+      ],
+      "ok": 3,
+      "why": "Atrapan el calor saliente durante horas, mientras que el CO₂ permanece siglos.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Dos informes dan totales de CO₂ distintos para el mismo vuelo: 40 t y 48 t. ¿Cuál es la razón honesta más probable?",
+      "opts": [
+        "Uno usó litros y el otro asientos",
+        "Uno cuenta solo la combustión y el otro todo el ciclo de vida",
+        "El CO₂ pesa menos en altitud",
+        "El vuelo se hizo dos veces"
+      ],
+      "ok": 1,
+      "why": "Comprueba siempre qué etapas abarca un número.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Un vuelo quema 12 000 kg de combustible. A 3.16 kg de CO₂ por kg de combustible, ¿cuánto CO₂ produce?",
+      "opts": [
+        "117 000 kg",
+        "3800 kg",
+        "37 900 kg",
+        "12 000 kg"
+      ],
+      "ok": 2,
+      "why": "12 000 × 3.16 = 37 920.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Un combustible produce 73 g de CO₂ por MJ al quemarse y 16 g por MJ al fabricarse. Su valor de ciclo de vida es…",
+      "opts": [
+        "73 g/MJ",
+        "57 g/MJ",
+        "1168 g/MJ",
+        "89 g/MJ"
+      ],
+      "ok": 3,
+      "why": "73 + 16 = 89.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "¿Por qué importa si un factor se da por galón, por litro o por kilogramo?",
+      "opts": [
+        "El mismo combustible da tres números distintos",
+        "Solo los galones son exactos",
+        "No importa",
+        "El CO₂ cambia con la unidad"
+      ],
+      "ok": 0,
+      "why": "Escribe la unidad junto a cada factor.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Los vuelos de un aeropuerto queman 500 000 galones al día. A 9.75 kg por galón, el CO₂ es de…",
+      "opts": [
+        "488 t al día",
+        "51 t al día",
+        "48 750 t al día",
+        "4875 t al día"
+      ],
+      "ok": 3,
+      "why": "500 000 × 9.75 = 4 875 000 kg.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "¿Qué es una tonelada de CO₂?",
+      "opts": [
+        "1000 L de CO₂",
+        "1000 lb de CO₂",
+        "1000 kg de CO₂",
+        "100 kg de CO₂"
+      ],
+      "ok": 2,
+      "why": "También se escribe t CO₂ o tonelada métrica.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "La EIA da 8.31 kg de CO₂ por galón de gasolina de aviación y 9.75 kg para el queroseno. Frente a la gasolina de aviación, un galón de queroseno produce…",
+      "opts": [
+        "el doble",
+        "cerca de un 17 % menos",
+        "cerca de un 17 % más",
+        "lo mismo"
+      ],
+      "ok": 2,
+      "why": "9.75/8.31 = 1.17.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "¿Qué paso va primero en una estimación honesta de CO₂?",
+      "opts": [
+        "Decidir qué se cuenta y por qué unidad",
+        "Elegir el factor más bajo",
+        "Redondear la respuesta",
+        "Compararlo con un coche"
+      ],
+      "ok": 0,
+      "why": "El límite y la unidad fijan lo que significa el número.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Dos aerolíneas queman el mismo volumen de queroseno. El CO₂ de quemarlo es…",
+      "opts": [
+        "más o menos el mismo",
+        "cero para el avión más nuevo",
+        "mayor para la aerolínea más grande",
+        "menor de noche"
+      ],
+      "ok": 0,
+      "why": "El CO₂ de combustión depende del combustible, no de la aerolínea.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviación y clima: contar el CO₂",
+      "q": "Para el CO₂ de quemar queroseno, lo mejor es medir…",
+      "opts": [
+        "el tiempo de vuelo",
+        "el número de motores",
+        "el precio del billete",
+        "el combustible usado"
+      ],
+      "ok": 3,
+      "why": "El combustible lleva todo el carbono.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    }
+  ],
+  "cards": [
+    {
+      "f": "CO₂ a partir del volumen de combustible",
+      "b": "m = EF × V."
+    },
+    {
+      "f": "Factor de la EIA para el queroseno",
+      "b": "9.75 kg de CO₂ por galón (21.50 lb)."
+    },
+    {
+      "f": "CO₂ por kg de queroseno",
+      "b": "Unos 3.16 kg (valor de libro)."
+    },
+    {
+      "f": "CO₂ entre carbono",
+      "b": "44/12 = 3.67."
+    },
+    {
+      "f": "CO₂ de combustión",
+      "b": "Lo que sale del motor."
+    },
+    {
+      "f": "CO₂ de ciclo de vida",
+      "b": "Fabricar, transportar y quemar el combustible."
+    },
+    {
+      "f": "Parte de la aviación en todo el CO₂",
+      "b": "El 2 % en el mundo (DOE)."
+    },
+    {
+      "f": "Parte de la aviación en el CO₂ del transporte",
+      "b": "El 12 % en el mundo (DOE)."
+    },
+    {
+      "f": "Galón estadounidense",
+      "b": "3.785 L."
+    },
+    {
+      "f": "Tonelada",
+      "b": "1000 kg."
+    },
+    {
+      "f": "5000 galones de queroseno",
+      "b": "48 750 kg de CO₂."
+    },
+    {
+      "f": "Efectos no CO₂",
+      "b": "Estelas, óxidos de nitrógeno, vapor de agua y partículas."
+    },
+    {
+      "f": "Factor de la gasolina de aviación (EIA)",
+      "b": "8.31 kg de CO₂ por galón."
+    },
+    {
+      "f": "De libras a kilogramos",
+      "b": "Multiplicar por 0.4536."
+    },
+    {
+      "f": "Por qué dos totales de CO₂ pueden ser correctos a la vez",
+      "b": "Pueden contar etapas distintas."
+    },
+    {
+      "f": "Mejor dato de partida para estimar el CO₂",
+      "b": "El combustible quemado."
+    },
+    {
+      "f": "Límite del sistema",
+      "b": "La lista de lo que cuenta un número."
+    },
+    {
+      "f": "g de CO₂ por MJ",
+      "b": "Compara combustibles con distinto contenido de energía."
+    },
+    {
+      "f": "Una comprobación rápida para cualquier afirmación sobre CO₂",
+      "b": "Pregunta: ¿por qué unidad y qué etapas?"
+    },
+    {
+      "f": "Contenido de carbono del queroseno",
+      "b": "Cerca de un 86 % en masa (valor de libro)."
+    }
+  ]
+}

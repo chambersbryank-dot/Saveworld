@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Dans ce cours, la consommation spécifique c est…",
+      "opts": [
+        "le poids de carburant brûlé par unité de poussée et par unité de temps",
+        "le poids de carburant par unité de portance",
+        "la poussée par unité de volume de carburant",
+        "la masse de carburant brûlée par unité de distance"
+      ],
+      "ok": 0,
+      "why": "Avec le poids et la poussée en newtons, son unité est 1/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "La distance de Breguet d’un réacteur à V, c et L/D constantes est…",
+      "opts": [
+        "(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)",
+        "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)"
+      ],
+      "ok": 1,
+      "why": "Elle vient de l’intégration de dW/dt = −cT avec T = W/(L/D).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un réacteur a V/c = 1500 km, L/D = 16 et ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25. Sa distance franchissable est…",
+      "opts": [
+        "24 000 km",
+        "6000 km",
+        "9600 km",
+        "375 km"
+      ],
+      "ok": 1,
+      "why": "1500 × 16 × 0.25 = 6000 km.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Pourquoi un logarithme apparaît-il dans l’équation de Breguet ?",
+      "opts": [
+        "La poussée baisse à mesure que le carburant brûle",
+        "La masse volumique de l’air baisse avec l’altitude",
+        "La vitesse doit augmenter pendant la croisière",
+        "Les moteurs perdent de la puissance en vieillissant"
+      ],
+      "ok": 0,
+      "why": "Un avion plus léger demande moins de poussée : chaque kilogramme de carburant l’emmène donc un peu plus loin.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Réduire c de 5 %, tout le reste étant fixe, change la distance d’environ…",
+      "opts": [
+        "+5.3 %",
+        "+2.5 %",
+        "−5.0 %",
+        "+10 %"
+      ],
+      "ok": 0,
+      "why": "1/0.95 = 1.0526.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Avec une polaire parabolique et c constante, la vitesse de meilleure distance d’un réacteur à une altitude donnée est d’environ…",
+      "opts": [
+        "1.32V<sub>md</sub>",
+        "1.00V<sub>md</sub>",
+        "0.76V<sub>md</sub>",
+        "2.00V<sub>md</sub>"
+      ],
+      "ok": 0,
+      "why": "Elle rend √C<sub>L</sub>/C<sub>D</sub> maximal, à C<sub>L</sub> = √(C<sub>D0</sub>/(3K)).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Au point de meilleure distance d’un réacteur, quelle part de (L/D)max vaut L/D ?",
+      "opts": [
+        "0.500",
+        "1.000",
+        "0.760",
+        "0.866"
+      ],
+      "ok": 3,
+      "why": "Voler plus vite que V<sub>md</sub> cède un peu de L/D contre de la vitesse.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un avion à hélice, à η et c<sub>p</sub> constants, a sa meilleure distance à…",
+      "opts": [
+        "V<sub>md</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "Sa distance ne contient pas V : (L/D)max est donc le meilleur point.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un avion à hélice, à η et c<sub>p</sub> constants, a sa meilleure autonomie à…",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>mp</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>md</sub>"
+      ],
+      "ok": 1,
+      "why": "Le débit de carburant suit la puissance, minimale à V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un avion à hélice qui cherche la plus longue autonomie doit voler…",
+      "opts": [
+        "à sa vitesse maximale",
+        "aussi haut que possible",
+        "à son plafond pratique",
+        "bas, dans un air dense"
+      ],
+      "ok": 3,
+      "why": "E varie comme √ρ, à η et c<sub>p</sub> constants.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un réacteur a c = 2.0 × 10⁻⁴ s⁻¹, L/D = 18 et ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20. Son autonomie est…",
+      "opts": [
+        "18 h",
+        "2.5 h",
+        "9.0 h",
+        "5.0 h"
+      ],
+      "ok": 3,
+      "why": "0.20 × 18/(2.0 × 10⁻⁴) = 18 000 s = 5.0 h.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "SFC = 0.30 kg/kWh correspond à c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹. Pour SFC = 0.24 kg/kWh, c<sub>p</sub> vaut…",
+      "opts": [
+        "8.175 × 10⁻⁷ m⁻¹",
+        "1.02 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁷ m⁻¹"
+      ],
+      "ok": 3,
+      "why": "8.175 × 0.24/0.30 = 6.54.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un réacteur brûle en carburant 20 % de son poids de départ. ln(W<sub>i</sub>/W<sub>f</sub>) vaut…",
+      "opts": [
+        "0.200",
+        "0.223",
+        "1.609",
+        "0.250"
+      ],
+      "ok": 1,
+      "why": "ln(1/0.80) = 0.2231.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Qu’est-ce qui n’est PAS pris en compte par la distance de Breguet ?",
+      "opts": [
+        "L’effet du rendement du moteur",
+        "L’effet du rapport des poids",
+        "Le carburant du décollage, de la montée et des réserves",
+        "L’effet de L/D en croisière"
+      ],
+      "ok": 2,
+      "why": "Elle ne décrit que la croisière stabilisée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "En croisière, V et L/D constantes signifient qu’à mesure que le carburant brûle, l’avion…",
+      "opts": [
+        "doit ralentir",
+        "descend lentement",
+        "monte lentement",
+        "garde la même altitude"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> ne reste fixe que si la masse volumique baisse avec le poids.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Alléger la structure augmente la distance franchissable parce que cela…",
+      "opts": [
+        "abaisse la vitesse de croisière",
+        "augmente c à poussée égale",
+        "augmente W<sub>i</sub>/W<sub>f</sub> à carburant égal",
+        "abaisse la masse volumique de l’air"
+      ],
+      "ok": 2,
+      "why": "Le carburant représente alors une plus grande part du total.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Un vent arrière de 20 m/s, en croisière à 200 m/s, change la distance sol d’environ…",
+      "opts": [
+        "+20 %",
+        "−10 %",
+        "+10 %",
+        "0 %"
+      ],
+      "ok": 2,
+      "why": "Le temps en l’air est le même et la vitesse sol est de 220 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Quand on échange de la charge utile contre du carburant à poids de décollage égal, l’avion…",
+      "opts": [
+        "vole moins loin",
+        "monte beaucoup plus vite",
+        "vole plus loin",
+        "décroche à une vitesse plus faible"
+      ],
+      "ok": 2,
+      "why": "C’est cet échange que montre un diagramme charge utile–distance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Le projet HyTEC de la NASA vise un moteur brûlant jusqu’à 10 % de carburant de moins que les meilleurs d’aujourd’hui. Cela améliore, dans l’équation de Breguet, le terme…",
+      "opts": [
+        "W<sub>i</sub>/W<sub>f</sub> seulement",
+        "c",
+        "L/D",
+        "V seulement"
+      ],
+      "ok": 1,
+      "why": "Moins de carburant par unité de poussée, c’est une c plus petite.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable et autonomie : les équations de Breguet",
+      "q": "Deux réacteurs ne diffèrent que par L/D : 15 et 18. La distance franchissable du second est plus grande de…",
+      "opts": [
+        "3 %",
+        "10 %",
+        "44 %",
+        "20 %"
+      ],
+      "ok": 3,
+      "why": "18/15 = 1.20.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Consommation spécifique c (réacteur)",
+      "b": "Poids de carburant par unité de poussée et de temps, en 1/s."
+    },
+    {
+      "f": "Consommation spécifique SFC (à l’arbre)",
+      "b": "Masse de carburant par unité d’énergie à l’arbre, en kg/kWh."
+    },
+    {
+      "f": "De SFC à c<sub>p</sub>",
+      "b": "c<sub>p</sub> = SFC × g/(3.6 × 10⁶), en 1/m."
+    },
+    {
+      "f": "Distance de Breguet, réacteur",
+      "b": "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Distance de Breguet, hélice",
+      "b": "(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomie, réacteur",
+      "b": "(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomie, hélice",
+      "b": "(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>)."
+    },
+    {
+      "f": "Ce que suppose Breguet",
+      "b": "Une croisière en air calme avec V ou η constant, c ou c<sub>p</sub> constante et L/D constante."
+    },
+    {
+      "f": "Les trois groupes de l’équation de Breguet",
+      "b": "Moteur, aérodynamique et structure."
+    },
+    {
+      "f": "Vitesse de meilleure distance d’un réacteur",
+      "b": "3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>."
+    },
+    {
+      "f": "L/D à la meilleure distance d’un réacteur",
+      "b": "0.866(L/D)max."
+    },
+    {
+      "f": "Vitesse de meilleure autonomie d’un réacteur",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Vitesse de meilleure distance d’un avion à hélice",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Vitesse de meilleure autonomie d’un avion à hélice",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Part de carburant d’après la distance",
+      "b": "W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D)))."
+    },
+    {
+      "f": "Croisière ascendante",
+      "b": "Une lente montée qui garde V et C<sub>L</sub> fixes à mesure que le poids baisse."
+    },
+    {
+      "f": "Diagramme charge utile–distance",
+      "b": "Montre comment on échange de la charge utile contre du carburant et de la distance."
+    },
+    {
+      "f": "c plus faible de 10 %",
+      "b": "La distance est 1/0.9 = 1.11 fois plus longue."
+    },
+    {
+      "f": "Carburant de réserve",
+      "b": "Carburant gardé pour les retards, les attentes et les déroutements."
+    },
+    {
+      "f": "Attente en vol",
+      "b": "Voler pour rester longtemps en l’air, et non pour parcourir une distance."
+    }
+  ]
+}

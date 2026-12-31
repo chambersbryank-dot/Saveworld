@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Una camera di miscelazione in regime stazionario riceve portate di 0.35 e 0.65 kg/s. Non ha perdite e ha una sola uscita. Qual è la portata in uscita?",
+      "opts": [
+        "0.35 kg/s",
+        "0.65 kg/s",
+        "1.00 kg/s",
+        "0.30 kg/s"
+      ],
+      "ok": 2,
+      "why": "In regime stazionario la portata massica in uscita è la somma di quelle in ingresso.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "L’ingresso di un tubo ha area 0.010 m², velocità normale media 2.0 m/s e densità uniforme 1 000 kg/m³. Quanta massa entra al secondo?",
+      "opts": [
+        "0.020 kg/s",
+        "200 kg/s",
+        "20 kg/s",
+        "2 kg/s"
+      ],
+      "ok": 2,
+      "why": "La portata massica è ρAV = 1 000 × 0.010 × 2.0 = 20 kg/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Le letture di portata e potenza di un dispositivo sono costanti nel tempo, ma il fluido entra più caldo di quanto esca. È compatibile con un regime stazionario?",
+      "opts": [
+        "Sì; le condizioni possono differire da un punto all’altro senza cambiare nel tempo.",
+        "No; il raffreddamento significa sempre che si accumula massa.",
+        "No; tutte le proprietà del fluido devono essere uniformi in un dispositivo stazionario.",
+        "Solo se il dispositivo non scambia né calore né lavoro."
+      ],
+      "ok": 0,
+      "why": "Regime stazionario significa nessuna dipendenza dal tempo in un punto fisso, non condizioni uniformi in tutto il dispositivo.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Una corrente attraversa una superficie di controllo. Quale proprietà unisce la sua energia interna e il suo lavoro di pulsione, per unità di massa?",
+      "opts": [
+        "L’energia cinetica specifica",
+        "Il calore specifico a pressione costante",
+        "Il volume specifico",
+        "L’entalpia specifica"
+      ],
+      "ok": 3,
+      "why": "La combinazione è h = u + pv, dove pv rappresenta il lavoro di pulsione alla bocca.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Nel bilancio in regime stazionario, quale unità corrisponde a un flusso di calore?",
+      "opts": [
+        "kg/s",
+        "kJ",
+        "kW",
+        "kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Il flusso di calore è energia per unità di tempo; 1 kW = 1 kJ/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Che errore si commette aggiungendo a parte il lavoro di pulsione a un bilancio che usa già le entalpie delle correnti?",
+      "opts": [
+        "Si toglie dal bilancio il contributo della pressione.",
+        "Si conta due volte il lavoro di pulsione.",
+        "Nessuno; lavoro d’albero e lavoro di pulsione sono lo stesso trasferimento.",
+        "Si omette l’energia interna della corrente."
+      ],
+      "ok": 1,
+      "why": "L’entalpia include già pv. Il lavoro d’albero, a differenza di quello di pulsione, si conta a parte.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Un ugello di ventilazione adiabatico accelera l’aria con variazione di quota trascurabile e senza lavoro d’albero. Che cosa accade all’entalpia statica dell’aria?",
+      "opts": [
+        "Aumenta mentre l’energia cinetica aumenta.",
+        "Resta costante perché lo scambio di calore è nullo.",
+        "Non può cambiare senza lavoro d’albero.",
+        "Diminuisce mentre l’energia cinetica aumenta."
+      ],
+      "ok": 3,
+      "why": "Poiché h + V²/2 si conserva, un aumento dell’energia cinetica richiede un calo dell’entalpia statica.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "L’aria entra a 20 m/s in un ugello adiabatico in regime stazionario. Senza lavoro d’albero né variazione di quota, un calo di entalpia statica di 4.8 kJ/kg porta la velocità a quale valore?",
+      "opts": [
+        "100 m/s",
+        "98 m/s",
+        "69 m/s",
+        "220 m/s"
+      ],
+      "ok": 0,
+      "why": "Usa V₂² = 20² + 2 × 4 800 = 10 000 m²/s², quindi V₂ = 100 m/s.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "L’aria rallenta in un diffusore adiabatico. Lavoro d’albero e variazioni di quota sono trascurabili. Quale variazione segue dal primo principio?",
+      "opts": [
+        "L’entalpia statica deve diminuire.",
+        "L’entalpia statica aumenta.",
+        "L’entalpia statica resta costante perché non c’è scambio di calore.",
+        "La portata massica in uscita scende sotto quella in ingresso."
+      ],
+      "ok": 1,
+      "why": "Il calo di energia cinetica per unità di massa è compensato da un aumento di entalpia statica.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "In una turbina adiabatica stazionaria passano 1.5 kg/s con un salto entalpico di 180 kJ/kg. Trascura le variazioni di velocità e quota. Quale potenza all’albero produce?",
+      "opts": [
+        "180 kW",
+        "270 kW",
+        "120 kW",
+        "−270 kW"
+      ],
+      "ok": 1,
+      "why": "Senza scambio di calore, moltiplica il salto entalpico per la portata massica: 1.5 × 180 = 270 kW in uscita.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "La corrente di una turbina perde entalpia a 50 kW e la cassa perde 6 kW di calore. Trascura le variazioni di energia cinetica e potenziale e assumi regime stazionario. Qual è la potenza all’albero?",
+      "opts": [
+        "50 kW",
+        "44 kW",
+        "56 kW",
+        "6 kW"
+      ],
+      "ok": 1,
+      "why": "Dei 50 kW ceduti dalla corrente, 6 kW escono come calore; restano 44 kW per il lavoro d’albero.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Un compressore d’aria adiabatico stazionario aumenta l’entalpia di 40 kJ/kg a 0.40 kg/s. Trascura le variazioni di KE e PE. Quale potenza all’albero serve?",
+      "opts": [
+        "16 kW in uscita",
+        "100 kW in ingresso",
+        "16 kW in ingresso",
+        "40 kW in ingresso"
+      ],
+      "ok": 2,
+      "why": "Senza scambio di calore, la potenza in ingresso è ṁ(h₂ − h₁) = 0.40 × 40 = 16 kW.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Una valvola di espansione isolata non ha lavoro d’albero e le variazioni di velocità e quota sono trascurabili. Che cosa resta circa costante?",
+      "opts": [
+        "L’entropia specifica",
+        "La pressione",
+        "La temperatura, per qualsiasi fluido",
+        "L’entalpia specifica"
+      ],
+      "ok": 3,
+      "why": "Con queste ipotesi la laminazione dà h₁ ≈ h₂, non p₁ ≈ p₂ né s₁ ≈ s₂.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Un gas ideale attraversa in regime stazionario una valvola di laminazione con velocità e quote praticamente uguali, senza lavoro d’albero e con scambio di calore trascurabile. Come si confrontano le temperature di ingresso e uscita?",
+      "opts": [
+        "Sono uguali con queste ipotesi.",
+        "Il rapporto delle temperature deve essere uguale a quello delle pressioni.",
+        "L’uscita è sempre più calda.",
+        "L’uscita è sempre più fredda."
+      ],
+      "ok": 0,
+      "why": "La laminazione è isoentalpica nelle ipotesi date. L’entalpia di un gas ideale dipende solo dalla temperatura.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "In uno scambiatore di calore isolato verso l’esterno, senza lavoro d’albero e con variazioni di KE e PE trascurabili, quale affermazione descrive le due correnti?",
+      "opts": [
+        "Il tasso di perdita di entalpia della corrente calda è uguale a quello di guadagno della fredda.",
+        "Le correnti devono mescolarsi all’uscita.",
+        "L’entalpia di ciascuna corrente resta costante.",
+        "Le due correnti devono avere la stessa portata massica."
+      ],
+      "ok": 0,
+      "why": "Un contorno che racchiude entrambe le correnti non scambia calore netto con l’esterno, ma l’energia passa internamente da una all’altra.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "La corrente calda di uno scambiatore isolato verso l’esterno perde 24 kW. Quella fredda scorre a 0.80 kg/s. Senza lavoro d’albero e con variazioni di KE e PE trascurabili, di quanto aumenta l’entalpia specifica della corrente fredda?",
+      "opts": [
+        "30 kJ/kg",
+        "0 kJ/kg",
+        "19.2 kJ/kg",
+        "24 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "La corrente fredda guadagna energia a 24 kJ/s; dividi per 0.80 kg/s per ottenere 30 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Due correnti d’acqua si mescolano in regime stazionario e adiabatico, senza lavoro né variazioni significative di KE o PE. Hanno lo stesso calore specifico costante: 0.25 kg/s a 20 °C e 0.75 kg/s a 40 °C. Qual è la temperatura di uscita?",
+      "opts": [
+        "60 °C",
+        "30 °C",
+        "25 °C",
+        "35 °C"
+      ],
+      "ok": 3,
+      "why": "Usa la media pesata sulle portate: (0.25 × 20 + 0.75 × 40)/1.0 = 35 °C.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "Quale termine va di solito mantenuto quando la velocità di una corrente stazionaria cambia molto, anche se la variazione di quota è trascurabile?",
+      "opts": [
+        "La variazione di energia potenziale gravitazionale specifica",
+        "La variazione di energia cinetica specifica",
+        "La variazione della massa molare del fluido",
+        "L’accumulo di energia nel volume di controllo"
+      ],
+      "ok": 1,
+      "why": "Il termine Δ(V²/2) può essere rilevante quando cambia la velocità, indipendentemente da variazioni di quota.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "L’acqua sale di 25 m in un dispositivo a flusso stazionario. Qual è la variazione di energia potenziale specifica con g = 9.81 m/s²?",
+      "opts": [
+        "245 kJ/kg",
+        "24.5 kJ/kg",
+        "2.45 kJ/kg",
+        "0.245 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "gΔz = 9.81 × 25 = 245.25 J/kg ≈ 0.245 kJ/kg.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i volumi di controllo: dispositivi in regime stazionario",
+      "q": "La massa in un serbatoio cresce perché il flusso entrante supera quello uscente. Quale semplificazione del regime stazionario non vale?",
+      "opts": [
+        "Usare la conservazione della massa",
+        "Esprimere le portate in kg/s",
+        "Porre a zero l’accumulo di massa nel volume di controllo",
+        "Includere l’entalpia di ingresso nell’energia portata dalla massa entrante"
+      ],
+      "ok": 2,
+      "why": "Il bilancio di massa generale resta valido; la differenza tra le portate è un tasso di accumulo non nullo.",
+      "src": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+      "srcName": "2.5 Control Volume Form of the Conservation Laws"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Superfici di controllo alle bocche",
+      "b": "Metti il contorno dove si possono specificare stati e portate di ingresso e uscita senza contare due volte la stessa corrente."
+    },
+    {
+      "f": "In che cosa le condizioni stazionarie differiscono da quelle uniformi nello spazio?",
+      "b": "In regime stazionario i valori locali non cambiano nel tempo, ma possono differire da una bocca all’altra."
+    },
+    {
+      "f": "Bilancio di massa stazionario di un volume di controllo",
+      "b": "La somma delle portate massiche in ingresso è uguale alla somma di quelle in uscita."
+    },
+    {
+      "f": "Portata massica per densità e velocità normale uniformi",
+      "b": "ṁ = ρAV, in kg/s."
+    },
+    {
+      "f": "Che cos’è il lavoro di pulsione per unità di massa a una bocca?",
+      "b": "pv, dove p è la pressione e v il volume specifico."
+    },
+    {
+      "f": "Che relazione c’è tra h e u?",
+      "b": "h = u + pv, che unisce l’energia interna e il lavoro di pulsione per unità di massa."
+    },
+    {
+      "f": "Quale energia specifica trasporta una corrente nel bilancio di un volume di controllo?",
+      "b": "h + V²/2 + gz, con tutti i termini in unità coerenti di energia per massa."
+    },
+    {
+      "f": "Quale termine registra il lavoro d’albero e non quello di pulsione?",
+      "b": "Il termine separato di potenza trasferita come lavoro; il lavoro di pulsione è già nell’h di ogni corrente."
+    },
+    {
+      "f": "Che cosa significa un lavoro d’albero positivo, con calore in ingresso e lavoro in uscita positivi?",
+      "b": "Il volume di controllo fornisce potenza all’albero all’ambiente esterno."
+    },
+    {
+      "f": "Come si converte una variazione di energia specifica in un termine di potenza stazionario?",
+      "b": "Moltiplicala per la portata massica della corrente. Per esempio, (kg/s)(kJ/kg) dà kW."
+    },
+    {
+      "f": "Che effetto ha un ugello sulla velocità di un fluido?",
+      "b": "Accelera la corrente; nel consueto modello adiabatico, senza lavoro d’albero né variazione di quota, l’entalpia statica cala."
+    },
+    {
+      "f": "Che effetto ha un diffusore sulla velocità di un fluido?",
+      "b": "Rallenta la corrente; nel modello adiabatico, senza lavoro d’albero né variazione di quota, l’entalpia statica sale."
+    },
+    {
+      "f": "Come si capisce se V²/2 è trascurabile?",
+      "b": "Confronta la sua variazione, in unità coerenti, con gli altri termini di energia invece di supporla nulla."
+    },
+    {
+      "f": "Quale trasferimento di energia distingue una turbina da un compressore?",
+      "b": "Una turbina fornisce lavoro d’albero; un compressore lo consuma."
+    },
+    {
+      "f": "Quale grandezza invariante caratterizza il modello usuale di laminazione stazionaria?",
+      "b": "Le entalpie specifiche di ingresso e uscita sono circa uguali quando calore, lavoro d’albero e variazioni di KE e PE sono trascurabili."
+    },
+    {
+      "f": "Perché la temperatura può cambiare in una laminazione anche a h costante?",
+      "b": "L’entalpia di un fluido reale non dipende necessariamente solo dalla temperatura; lo stato a valle riflette anche la variazione di pressione."
+    },
+    {
+      "f": "Che cosa accade al calore scambiato tra le correnti nel bilancio complessivo di uno scambiatore isolato?",
+      "b": "È interno e non entra nel bilancio come calore che attraversa la superficie di controllo esterna."
+    },
+    {
+      "f": "Come si trova l’entalpia di uscita di un miscelatore stazionario adiabatico con lavoro, KE e PE trascurabili?",
+      "b": "Usa la media delle entalpie specifiche in ingresso pesata sulle portate massiche."
+    },
+    {
+      "f": "Quale errore di contabilità del lavoro di pressione può capitare a una bocca?",
+      "b": "Aggiungere pv come contributo separato dopo aver incluso h conterebbe due volte il lavoro di pulsione."
+    },
+    {
+      "f": "Che cosa rende non stazionario un serbatoio che si riempie?",
+      "b": "Vi si accumula massa, quindi il bilancio di massa stazionario non si applica."
+    }
+  ]
+}

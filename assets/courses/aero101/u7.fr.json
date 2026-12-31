@@ -1,296 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Propulsion",
-   "q": "Poussée d’un moteur aérobie ≈",
-   "why": "Variation de quantité de mouvement par seconde.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "ṁv₀",
-    "ṁ(v_e − v₀)",
-    "ṁv_e²",
-    "ρV²"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsion",
-   "q": "Le rendement propulsif est maximal quand v_e/v₀ est…",
-   "why": "η_p = 2/(1 + v_e/v₀).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "grand",
-    "proche de 1",
-    "zéro",
-    "négatif"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsion",
-   "q": "Dans une turbosoufflante à grand taux de dilution, la majeure partie de l’air…",
-   "why": "Le flux de la soufflante.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "traverse la chambre de combustion",
-    "contourne le cœur",
-    "est stockée",
-    "est chauffée à 2000 K"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Propulsion",
-   "q": "I_sp se mesure en…",
-   "why": "Poussée par débit de poids d’ergol.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "m/s",
-    "secondes",
-    "newtons",
-    "kg"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Les réacteurs poussent sur l’air derrière eux.",
-   "why": "Ils accélèrent l’air à travers le moteur ; la réaction à cette accélération est la poussée.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Une éjection plus rapide signifie toujours un meilleur moteur.",
-   "why": "Pour le rendement, la vitesse d’éjection doit être proche de la vitesse de vol.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "L’impulsion spécifique est une vitesse.",
-   "why": "Elle se mesure en secondes ; I_sp × g₀ est une vitesse d’éjection effective.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Propulsion",
-   "q": "Une turbosoufflante accélère 500 kg/s d’air de 250 m/s à 320 m/s. Trouvez la poussée et le rendement propulsif. Donnez la réponse en kN.",
-   "why": "F = 35 kN, η_p ≈ 0.88.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 35,
-   "tol": 0.5,
-   "unit": "kN"
-  },
-  {
-   "type": "num",
-   "topic": "Propulsion",
-   "q": "Un moteur produit 100 kN en brûlant 2.5 kg/s de carburant. Trouvez son I_sp.",
-   "why": "≈ 4079 s. Les moteurs aérobies battent les fusées sur ce critère car ils n’emportent pas leur comburant.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 4079,
-   "tol": 40,
-   "unit": "s"
-  },
-  {
-   "type": "num",
-   "topic": "Propulsion",
-   "q": "Trouvez la poussée pour ṁ = 200 kg/s, v₀ = 200 m/s, v_e = 300 m/s. Donnez la réponse en kN.",
-   "why": "20 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": 20,
-   "tol": 0.3,
-   "unit": "kN"
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "1.0, mais la poussée est nulle : rendement et poussée s’opposent.",
-   "why": "C’est écrit dans l’unité. Trouvez η_p quand v_e = v₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Elles déplacent lentement une grande masse d’air, ce qui augmente le rendement propulsif et réduit la consommation et le bruit.",
-   "why": "C’est écrit dans l’unité. Pourquoi les avions de ligne utilisent-ils des turbosoufflantes à grand taux de dilution ?",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "v_e = 600 m/s, η_p ≈ 0.59 : bien moins efficace.",
-   "why": "C’est écrit dans l’unité. Un turboréacteur produit les mêmes 35 kN avec 100 kg/s d’air à v₀ = 250 m/s. Quelle vitesse d’éjection lui faut-il, et que vaut η_p ?",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Un meilleur rendement propulsif, c’est directement du carburant et du CO₂ économisés. Chaque kilogramme de kérosène brûlé produit environ 3.16 kg de CO₂ (le carbone du carburant combiné à l’oxygène de l’air ; voir l’unité 10), donc les gains de rendement s’additionnent sur les décennies de service d’un moteur.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Le carburant d’aviation durable, fabriqué à partir de déchets et de biomasse, est mélangé de façon à reproduire les propriétés du kérosène conventionnel pour une exploitation sûre. La NASA note que le SAF ne libère pas de nouveau CO₂ dans l’environnement.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Tout moteur produit de la poussée en accélérant un débit massique : F = ṁ(v_e − v₀) pour un moteur aérobie (en négligeant la masse du carburant et les termes de pression).",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Rendement propulsif η_p = 2/(1 + v_e/v₀) : déplacer beaucoup d’air un peu est plus efficace que déplacer peu d’air beaucoup. C’est pourquoi les turbosoufflantes ont d’énormes soufflantes.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Turboréacteur : tout l’air passe par le cœur. Turbosoufflante : la majeure partie de l’air contourne le cœur via la soufflante. Turbopropulseur : une hélice entraînée par une turbine à gaz.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "L’impulsion spécifique I_sp = F/(ṁ_fuel g₀) mesure la poussée par débit de poids de carburant, en secondes.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Propulsion",
-   "q": "Cette unité vous demande de : Utiliser l’équation de poussée par la quantité de mouvement.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Poussée par quantité de mouvement",
-   "b": "F = ṁ(v_e − v₀)."
-  },
-  {
-   "f": "Rendement propulsif",
-   "b": "2/(1 + v_e/v₀)."
-  },
-  {
-   "f": "Turbosoufflante",
-   "b": "Soufflante plus cœur ; la majeure partie de l’air contourne le cœur."
-  },
-  {
-   "f": "Taux de dilution",
-   "b": "Air secondaire ÷ air du cœur."
-  },
-  {
-   "f": "Impulsion spécifique",
-   "b": "F/(ṁ g₀), en secondes."
-  },
-  {
-   "f": "TSFC",
-   "b": "Débit de carburant par unité de poussée."
-  },
-  {
-   "f": "Les réacteurs poussent sur l’air derrière eux.",
-   "b": "Ils accélèrent l’air à travers le moteur ; la réaction à cette accélération est la poussée."
-  },
-  {
-   "f": "Une éjection plus rapide signifie toujours un meilleur moteur.",
-   "b": "Pour le rendement, la vitesse d’éjection doit être proche de la vitesse de vol."
-  },
-  {
-   "f": "L’impulsion spécifique est une vitesse.",
-   "b": "Elle se mesure en secondes ; I_sp × g₀ est une vitesse d’éjection effective."
-  },
-  {
-   "f": "Une turbosoufflante accélère 500 kg/s d’air de 250 m/s à 320 m/s. Trouvez la poussée et le rendement propulsif.",
-   "b": "F = 35 kN, η_p ≈ 0.88."
-  },
-  {
-   "f": "Un turboréacteur produit les mêmes 35 kN avec 100 kg/s d’air à v₀ = 250 m/s. Quelle vitesse d’éjection lui faut-il, et que vaut η_p ?",
-   "b": "v_e = 600 m/s, η_p ≈ 0.59 : bien moins efficace."
-  },
-  {
-   "f": "Un moteur produit 100 kN en brûlant 2.5 kg/s de carburant. Trouvez son I_sp.",
-   "b": "≈ 4079 s. Les moteurs aérobies battent les fusées sur ce critère car ils n’emportent pas leur comburant."
-  },
-  {
-   "f": "Trouvez la poussée pour ṁ = 200 kg/s, v₀ = 200 m/s, v_e = 300 m/s.",
-   "b": "20 kN."
-  },
-  {
-   "f": "Trouvez η_p quand v_e = v₀.",
-   "b": "1.0, mais la poussée est nulle : rendement et poussée s’opposent."
-  },
-  {
-   "f": "Pourquoi les avions de ligne utilisent-ils des turbosoufflantes à grand taux de dilution ?",
-   "b": "Elles déplacent lentement une grande masse d’air, ce qui augmente le rendement propulsif et réduit la consommation et le bruit."
-  },
-  {
-   "f": "Tout moteur produit de la poussée en accélérant un débit massique",
-   "b": "F = ṁ(v_e − v₀) pour un moteur aérobie (en négligeant la masse du carburant et les termes de pression)."
-  },
-  {
-   "f": "Rendement propulsif η_p = 2/(1 + v_e/v₀)",
-   "b": "déplacer beaucoup d’air un peu est plus efficace que déplacer peu d’air beaucoup. C’est pourquoi les turbosoufflantes ont d’énormes soufflantes."
-  },
-  {
-   "f": "Turboréacteur",
-   "b": "tout l’air passe par le cœur. Turbosoufflante : la majeure partie de l’air contourne le cœur via la soufflante. Turbopropulseur : une hélice entraînée par une turbine à gaz."
-  },
-  {
-   "f": "L’impulsion spécifique I_sp = F/(ṁ_fuel g₀) mesure la poussée par débit de poids de carburant, en secondes.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Un meilleur rendement propulsif, c’est directement du carburant et du CO₂ économisés. Chaque kilogramme de kérosène brûlé produit environ ____kg de CO₂ (le carbone du carburant combiné à l’oxygène de l’air ; voir l’unité 10), donc les gains de rendement s’additionnent sur les décennies de service d’un moteur.",
-   "b": "Un meilleur rendement propulsif, c’est directement du carburant et du CO₂ économisés. Chaque kilogramme de kérosène brûlé produit environ 3.16 kg de CO₂ (le carbone du carburant combiné à l’oxygène de l’air ; voir l’unité 10), donc les gains de rendement s’additionnent sur les décennies de service d’un moteur."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "En négligeant la masse de carburant et les termes de pression, la poussée d’un moteur à air vaut environ…",
+      "why": "C’est la quantité de mouvement ajoutée à l’air chaque seconde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ṁ/v<sub>e</sub>",
+        "ṁ(v<sub>e</sub> − v₀)",
+        "½ρV²",
+        "mgh"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Rendement",
+      "q": "Le rendement propulsif est maximal quand la vitesse d’éjection divisée par la vitesse de vol est…",
+      "why": "η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "proche de 1",
+        "proche de 10",
+        "proche de 0",
+        "la plus grande possible"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Moteurs",
+      "q": "Dans une turbosoufflante à fort taux de dilution, la plus grande partie de l’air…",
+      "why": "La grande soufflante la déplace, et elle produit la plus grande partie de la poussée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "brûle dans le cœur",
+        "passe autour du cœur",
+        "est stockée dans des réservoirs",
+        "ressort vers l’avant par l’entrée d’air"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Impulsion spécifique",
+      "q": "L’impulsion spécifique se mesure en…",
+      "why": "C’est la poussée divisée par le poids d’ergols ou de carburant consommé chaque seconde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "newtons",
+        "kilogrammes",
+        "secondes",
+        "watts"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "D’où vient la poussée d’un réacteur ?",
+      "why": "Le moteur pousse l’air vers l’arrière, donc l’air pousse le moteur vers l’avant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ses gaz poussent sur le sol",
+        "Ses gaz poussent sur l’air immobile derrière lui",
+        "Il allège l’avion",
+        "Il accélère l’air qui le traverse"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Rendement",
+      "q": "Deux moteurs donnent la même poussée à la même vitesse de vol. Celui dont l’éjection est la plus rapide a…",
+      "why": "Il laisse plus d’énergie derrière lui, dans son sillage.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "le rendement propulsif le plus élevé",
+        "le même rendement propulsif",
+        "un débit de carburant nul",
+        "le rendement propulsif le plus faible"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Impulsion spécifique",
+      "q": "Qu’obtient-on en multipliant l’impulsion spécifique par g₀ ?",
+      "why": "Par exemple, 300 s × 9.80665 m/s² = 2 942 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Une poussée en newtons",
+        "Une masse en kilogrammes",
+        "Une vitesse d’éjection effective",
+        "Une durée en heures"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Rendement",
+      "q": "Les gaz d’un moteur sortent exactement à la vitesse de vol. Sa poussée est…",
+      "why": "F = ṁ(v<sub>e</sub> − v₀) = 0. Un rendement propulsif parfait ne donnerait aucune poussée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "à son maximum",
+        "nulle",
+        "égale au poids de l’avion",
+        "la moitié de son maximum"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Moteurs",
+      "q": "Pourquoi les avions de ligne utilisent-ils des turbosoufflantes à fort taux de dilution ?",
+      "why": "Elles sont aussi plus silencieuses que les turboréacteurs simples.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Elles accélèrent un peu beaucoup d’air, ce qui économise du carburant",
+        "Elles accélèrent beaucoup très peu d’air, ce qui économise du carburant",
+        "Elles fonctionnent sans aucun carburant",
+        "Elles n’ont besoin d’aucune pièce mobile"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée",
+      "q": "Un turboréacteur vole à 250 m/s et traite 100 kg/s d’air. Quelle vitesse d’éjection donne 35 kN de poussée ?",
+      "why": "35 000/100 = 350 m/s de vitesse ajoutée, et 250 + 350 = 600 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "350 m/s",
+        "600 m/s",
+        "285 m/s",
+        "3 500 m/s"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Rendement",
+      "q": "Les gaz d’un moteur sortent à 600 m/s alors que l’avion vole à 250 m/s. Quel est son rendement propulsif, 2/(1 + v<sub>e</sub>/v₀) ?",
+      "why": "2/(1 + 600/250) = 2/3.4 = 0.59.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "0.42",
+        "0.83",
+        "2.4",
+        "0.59"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Moteurs",
+      "q": "Un turbopropulseur est…",
+      "why": "Son hélice déplace lentement une grande masse d’air, ce qui convient aux vitesses plus faibles.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "une turbine à gaz qui entraîne une hélice",
+        "une fusée avec une soufflante à l’avant",
+        "un moteur à pistons sans hélice",
+        "une batterie qui fait tourner une roue"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Moteurs",
+      "q": "Dans un turboréacteur, l’air…",
+      "why": "Une turbosoufflante ajoute un second flux autour du cœur.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "passe surtout autour du cœur",
+        "ne se mélange jamais au carburant",
+        "passe entièrement par le cœur",
+        "est transporté à bord dans des réservoirs"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Moteurs",
+      "q": "Une turbosoufflante a un taux de dilution de 9. Pour chaque 1 kg d’air passant par le cœur…",
+      "why": "Le taux de dilution est l’air contournant le cœur divisé par l’air du cœur.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "9 kg de carburant sont brûlés",
+        "0.9 kg passe autour",
+        "9 kg passent autour",
+        "8 kg passent autour"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Climat",
+      "q": "Le carburant d’aviation durable peut être produit à partir…",
+      "why": "On le mélange pour qu’il ait les mêmes propriétés que le kérosène classique.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "de déchets et de biomasse",
+        "de la seule eau de mer",
+        "d’uranium",
+        "du seul azote de l’air"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Climat",
+      "q": "Brûler 1 kg de kérosène produit environ 3.16 kg de CO₂. Un meilleur moteur économise 2 kg de carburant. Combien de CO₂ est évité ?",
+      "why": "2 × 3.16 = 6.32 kg.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Environ 2 kg",
+        "Environ 1.6 kg",
+        "Environ 0.63 kg",
+        "Environ 6.3 kg"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "num",
+      "topic": "Poussée",
+      "q": "Une turbosoufflante accélère 500 kg/s d’air de 250 m/s à 320 m/s. Trouvez sa poussée, en négligeant la masse de carburant et les termes de pression. Donnez votre réponse en kN.",
+      "why": "500 × (320 − 250) = 35 000 N = 35 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 35,
+      "tol": 0.3,
+      "unit": "kN"
+    },
+    {
+      "type": "num",
+      "topic": "Rendement",
+      "q": "Un avion vole à 250 m/s et ses gaz sortent à 320 m/s. Trouvez son rendement propulsif avec η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀), sous forme décimale.",
+      "why": "2/(1 + 320/250) = 0.88.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 0.88,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Impulsion spécifique",
+      "q": "Un moteur produit 100 kN de poussée en brûlant 2.5 kg/s de carburant. Trouvez son impulsion spécifique. Prenez g₀ = 9.80665 m/s² et donnez votre réponse en s.",
+      "why": "100 000/(2.5 × 9.80665) = 4 079 s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 4079,
+      "tol": 25,
+      "unit": "s"
+    },
+    {
+      "type": "num",
+      "topic": "Poussée",
+      "q": "Un moteur accélère 200 kg/s d’air de 200 m/s à 300 m/s. Trouvez sa poussée, en négligeant la masse de carburant et les termes de pression. Donnez votre réponse en kN.",
+      "why": "200 × (300 − 200) = 20 000 N = 20 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "srcName": "NASA Glenn",
+      "ok": 20,
+      "tol": 0.2,
+      "unit": "kN"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Poussée d’un moteur à air",
+      "b": "F = ṁ(v<sub>e</sub> − v₀), en négligeant la masse de carburant et les termes de pression."
+    },
+    {
+      "f": "Débit massique ṁ",
+      "b": "La masse d’air qui passe chaque seconde, en kg/s."
+    },
+    {
+      "f": "Rendement propulsif",
+      "b": "η<sub>p</sub> = 2/(1 + v<sub>e</sub>/v₀)."
+    },
+    {
+      "f": "Turboréacteur",
+      "b": "Tout l’air passe par le cœur."
+    },
+    {
+      "f": "Turbosoufflante",
+      "b": "Une soufflante envoie la plus grande partie de l’air autour du cœur."
+    },
+    {
+      "f": "Turbopropulseur",
+      "b": "Une turbine à gaz qui entraîne une hélice."
+    },
+    {
+      "f": "Taux de dilution",
+      "b": "L’air autour du cœur divisé par l’air qui passe dans le cœur."
+    },
+    {
+      "f": "Impulsion spécifique",
+      "b": "I<sub>sp</sub> = F/(ṁg₀), en secondes, où ṁ est le débit de carburant ou d’ergols."
+    },
+    {
+      "f": "I<sub>sp</sub> × g₀",
+      "b": "La vitesse d’éjection effective."
+    },
+    {
+      "f": "Vitesse d’éjection égale à la vitesse de vol",
+      "b": "Le rendement propulsif vaut 1, mais la poussée est nulle."
+    },
+    {
+      "f": "Deux façons de produire la même poussée",
+      "b": "Accélérer un peu beaucoup d’air, ou beaucoup un peu d’air. La première économise du carburant."
+    },
+    {
+      "f": "500 kg/s accélérés de 250 à 320 m/s",
+      "b": "La poussée est de 35 kN."
+    },
+    {
+      "f": "Rendement propulsif à 250 m/s avec une éjection à 320 m/s",
+      "b": "2/(1 + 1.28) = 0.88."
+    },
+    {
+      "f": "Rendement propulsif à 250 m/s avec une éjection à 600 m/s",
+      "b": "2/(1 + 2.4) = 0.59."
+    },
+    {
+      "f": "Pourquoi les réacteurs battent les fusées en impulsion spécifique",
+      "b": "Ils prennent leur oxygène dans l’air et ne l’emportent pas."
+    },
+    {
+      "f": "La troisième loi de Newton dans un moteur",
+      "b": "Le moteur pousse l’air vers l’arrière, et l’air pousse le moteur vers l’avant."
+    },
+    {
+      "f": "Compresseur",
+      "b": "La partie d’une turbine à gaz qui comprime l’air entrant."
+    },
+    {
+      "f": "Turbine",
+      "b": "La partie qui prélève l’énergie des gaz chauds pour entraîner le compresseur et la soufflante."
+    },
+    {
+      "f": "Chambre de combustion",
+      "b": "Là où le carburant brûle et chauffe l’air comprimé."
+    },
+    {
+      "f": "SAF",
+      "b": "Carburant d’aviation durable, produit par exemple à partir de déchets et de biomasse."
+    }
+  ]
 }

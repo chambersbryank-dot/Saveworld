@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "La velocidad de aproximación es normalmente de unos…",
+      "opts": [
+        "1.3V<sub>s</sub>",
+        "1.8V<sub>s</sub>",
+        "2.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>"
+      ],
+      "ok": 0,
+      "why": "Aquí V<sub>s</sub> es la velocidad de pérdida en configuración de aterrizaje.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "La carrera desde la velocidad V con deceleración constante a es…",
+      "opts": [
+        "V²/a",
+        "V²/(2a)",
+        "V/(2a)",
+        "2aV²"
+      ],
+      "ok": 1,
+      "why": "Se deduce de V² = 2as.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Un avión aterriza a 50 m/s y frena a 2.5 m/s². Su carrera es de…",
+      "opts": [
+        "1000 m",
+        "500 m",
+        "250 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "50²/(2 × 2.5) = 500 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Tomar tierra un 20 % demasiado rápido con la misma deceleración alarga la carrera en…",
+      "opts": [
+        "44 %",
+        "20 %",
+        "4 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1.2² = 1.44.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "¿Por qué los pilotos levantan los spoilers justo después de tomar tierra?",
+      "opts": [
+        "Para aumentar el empuje de los motores",
+        "Para aumentar la sustentación y aterrizar más suave",
+        "Para poner peso sobre las ruedas y añadir resistencia",
+        "Para enfriar los frenos con más aire"
+      ],
+      "ok": 2,
+      "why": "Los frenos necesitan carga sobre los neumáticos para funcionar.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Con todo el peso sobre las ruedas frenadas y sin resistencia, la deceleración es…",
+      "opts": [
+        "μ/g",
+        "μg",
+        "μmg",
+        "g/μ"
+      ],
+      "ok": 1,
+      "why": "La fuerza de fricción es μmg, y la masa se cancela.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Si μ baja de 0.4 a 0.1 sobre hielo, la distancia de frenado ideal pasa a ser…",
+      "opts": [
+        "2 veces mayor",
+        "1.5 veces mayor",
+        "4 veces mayor",
+        "16 veces mayor"
+      ],
+      "ok": 2,
+      "why": "s = V²/(2μg) va como 1/μ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Un avión de 70 000 kg toma tierra a 70 m/s. Su energía cinética es de unos…",
+      "opts": [
+        "4.9 MJ",
+        "172 MJ",
+        "343 MJ",
+        "17 MJ"
+      ],
+      "ok": 1,
+      "why": "½ × 70 000 × 70² = 171 500 000 J.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "En un aterrizaje sin empuje inverso, ¿adónde va la mayor parte de la energía cinética?",
+      "opts": [
+        "En calor en los frenos",
+        "En sustentación sobre el ala",
+        "De vuelta al combustible",
+        "En sonido de los neumáticos"
+      ],
+      "ok": 0,
+      "why": "La resistencia se lleva una parte, y los frenos la mayor parte del resto.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "En los datos de actuaciones, la distancia de aterrizaje suele empezar…",
+      "opts": [
+        "donde las ruedas tocan primero",
+        "donde se aplican los frenos",
+        "a 15 m (50 ft) sobre el inicio de la pista",
+        "al comienzo del descenso"
+      ],
+      "ok": 2,
+      "why": "Abarca el tramo de aproximación, la recogida y la carrera.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Con la misma velocidad, una aproximación más empinada desplaza el punto de toma sin recogida…",
+      "opts": [
+        "más adelante en la pista",
+        "detrás del aeropuerto",
+        "a ninguna parte",
+        "más cerca del inicio de la pista"
+      ],
+      "ok": 3,
+      "why": "d = h/tan γ se reduce al aumentar γ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Aterrizar en un aeropuerto elevado con la misma velocidad indicada significa que la velocidad sobre el suelo es…",
+      "opts": [
+        "la misma",
+        "menor",
+        "mayor",
+        "nula"
+      ],
+      "ok": 2,
+      "why": "La velocidad verdadera con el mismo C<sub>L</sub> va como 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Con un viento de frente de 6 m/s en una aproximación a 66 m/s, la velocidad sobre el suelo en la toma es de…",
+      "opts": [
+        "6 m/s",
+        "66 m/s",
+        "72 m/s",
+        "60 m/s"
+      ],
+      "ok": 3,
+      "why": "66 − 6 = 60 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "El empuje inverso ayuda más…",
+      "opts": [
+        "cuando los spoilers están bajados",
+        "a paso de persona en una pista seca",
+        "antes de que las ruedas toquen",
+        "a gran velocidad y en pistas resbaladizas"
+      ],
+      "ok": 3,
+      "why": "No depende de la fricción de los neumáticos, así que sigue funcionando cuando los frenos no pueden.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Se usan todos los flaps al aterrizar porque…",
+      "opts": [
+        "bajan la velocidad de pérdida y añaden resistencia",
+        "aumentan la velocidad de pérdida y reducen la resistencia",
+        "reducen el peso",
+        "aumentan el empuje de los motores"
+      ],
+      "ok": 0,
+      "why": "Una aproximación más lenta y más empinada acorta el aterrizaje.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Con los mismos flaps, un avión más pesado aterriza…",
+      "opts": [
+        "más rápido",
+        "sin frenos",
+        "más despacio",
+        "a la misma velocidad"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> va como √W, y V<sub>app</sub> la sigue.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "El hidroplaneo significa que…",
+      "opts": [
+        "el avión aterriza en un lago",
+        "el agua levanta los neumáticos de la superficie de la pista",
+        "los frenos están bloqueados por el hielo",
+        "el ala genera demasiada sustentación"
+      ],
+      "ok": 1,
+      "why": "La fricción casi desaparece, así que el frenado y la dirección son malos.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "Con la misma deceleración, una carrera de 600 m desde 60 m/s pasa a ser, desde 54 m/s, de unos…",
+      "opts": [
+        "540 m",
+        "600 m",
+        "300 m",
+        "486 m"
+      ],
+      "ok": 3,
+      "why": "600 × (54/60)² = 486 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "En la recogida, el piloto…",
+      "opts": [
+        "baja el morro para ganar velocidad",
+        "alabea para alinearse con la pista",
+        "sube los flaps para reducir la resistencia",
+        "levanta el morro para frenar el descenso"
+      ],
+      "ok": 3,
+      "why": "Convierte el descenso en una toma suave.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones en el aterrizaje",
+      "q": "¿Cuánto se tarda en parar desde 60 m/s a 3 m/s²?",
+      "opts": [
+        "6 s",
+        "10 s",
+        "20 s",
+        "180 s"
+      ],
+      "ok": 2,
+      "why": "t = V/a = 60/3 = 20 s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Regla de la velocidad de aproximación",
+      "b": "V<sub>app</sub> ≈ 1.3V<sub>s</sub> en configuración de aterrizaje."
+    },
+    {
+      "f": "Carrera de aterrizaje",
+      "b": "s = V²/(2a)."
+    },
+    {
+      "f": "Deceleración de frenado ideal",
+      "b": "a = μg, con todo el peso sobre las ruedas frenadas."
+    },
+    {
+      "f": "Energía cinética en la toma de contacto",
+      "b": "½mV²."
+    },
+    {
+      "f": "Tres tramos del aterrizaje",
+      "b": "Aproximación desde 15 m, recogida y carrera."
+    },
+    {
+      "f": "Un 10 % demasiado rápido",
+      "b": "Carrera un 21 % más larga con la misma deceleración."
+    },
+    {
+      "f": "Función de los spoilers tras la toma",
+      "b": "Eliminar sustentación, cargar las ruedas y añadir resistencia."
+    },
+    {
+      "f": "Función del empuje inverso",
+      "b": "Frena el avión sin depender de la fricción de los neumáticos."
+    },
+    {
+      "f": "Pista mojada o helada",
+      "b": "μ menor, así que la carrera es más larga."
+    },
+    {
+      "f": "Altura de referencia para los datos de aterrizaje",
+      "b": "15 m (50 ft)."
+    },
+    {
+      "f": "Recogida",
+      "b": "Levantar el morro para frenar el descenso antes de la toma."
+    },
+    {
+      "f": "Viento de cola en el aterrizaje",
+      "b": "Mayor velocidad sobre el suelo y carrera más larga."
+    },
+    {
+      "f": "Aterrizaje con más peso",
+      "b": "Mayor velocidad de aproximación y más energía que absorber."
+    },
+    {
+      "f": "Hidroplaneo",
+      "b": "Los neumáticos van sobre el agua y pierden agarre."
+    },
+    {
+      "f": "Distancia de toma sin recogida desde la altura h",
+      "b": "h/tan γ."
+    },
+    {
+      "f": "Reducir la deceleración a la mitad",
+      "b": "Duplica la carrera."
+    },
+    {
+      "f": "Aterrizar con una altitud de densidad alta",
+      "b": "Misma velocidad indicada, mayor velocidad verdadera, carrera más larga."
+    },
+    {
+      "f": "Velocidad de aproximación del avión comercial de ejemplo",
+      "b": "69.5 m/s con C<sub>Lmax</sub> = 2.8."
+    },
+    {
+      "f": "Energía del avión comercial de ejemplo en la toma",
+      "b": "145 MJ a 69.5 m/s."
+    },
+    {
+      "f": "Tiempo para parar",
+      "b": "V/a."
+    }
+  ]
+}

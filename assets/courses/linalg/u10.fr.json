@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Les valeurs singulières sont…",
+      "opts": [
+        "des nombres réels quelconques",
+        "positives ou nulles",
+        "toujours entières",
+        "les valeurs propres de A"
+      ],
+      "ok": 1,
+      "why": "Ce sont les racines carrées des valeurs propres de AᵀA ≥ 0.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Que conserve la meilleure approximation de rang k ?",
+      "opts": [
+        "les k premières lignes",
+        "les k termes associés aux plus grandes valeurs singulières",
+        "k colonnes au hasard",
+        "les k plus petites valeurs σ"
+      ],
+      "ok": 1,
+      "why": "C’est le théorème d’Eckart–Young.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Que signifie un nombre de conditionnement élevé ?",
+      "opts": [
+        "un système bien conditionné",
+        "les erreurs peuvent être amplifiées",
+        "A est orthogonale",
+        "det A = 1"
+      ],
+      "ok": 1,
+      "why": "La matrice est proche d’une matrice singulière.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition"
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "En analyse en composantes principales, quelle est la première direction principale ?",
+      "opts": [
+        "la moyenne",
+        "le vecteur singulier droit associé à la plus grande valeur singulière des données centrées",
+        "le noyau",
+        "la première ligne"
+      ],
+      "ok": 1,
+      "why": "C’est la direction de plus grande variance.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science"
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Pour A = diag(−6, 2), quelles sont les valeurs singulières, par ordre décroissant ?",
+      "ok": 2,
+      "why": "Les valeurs singulières d’une matrice diagonale réelle sont les valeurs absolues de ses coefficients diagonaux, classées par ordre décroissant.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "36, 4",
+        "2, 6",
+        "6, 2",
+        "−6, 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Quel est le lien entre les vecteurs singuliers droits et AᵀA ?",
+      "ok": 3,
+      "why": "AᵀAvᵢ = σᵢ²vᵢ.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Ils appartiennent tous à N(A)",
+        "Ce sont les lignes de AᵀA",
+        "Ils sont nécessairement égaux aux colonnes de A",
+        "Ce sont des vecteurs propres de AᵀA"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Quel énoncé est vrai pour toute valeur singulière d’une matrice réelle ?",
+      "ok": 0,
+      "why": "Les valeurs singulières sont les racines carrées positives ou nulles des valeurs propres de AᵀA.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Elle est positive ou nulle",
+        "Elle est strictement positive",
+        "Elle est non nulle si et seulement si A est carrée",
+        "Elle est nécessairement entière"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Pour A de taille 5 × 3, quelle est la taille de AᵀA ?",
+      "ok": 2,
+      "why": "Aᵀ passe de cinq coordonnées à trois ; AᵀA agit sur les trois coordonnées de départ.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "3 × 5",
+        "5 × 3",
+        "3 × 3",
+        "5 × 5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Si les valeurs singulières de A sont 7, 5, 0 et 0, quel est son rang ?",
+      "ok": 3,
+      "why": "Le rang est égal au nombre de valeurs singulières positives.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "0",
+        "3",
+        "4",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Si les valeurs singulières d’une matrice carrée inversible sont 12, 3 et 2, quel est son conditionnement en norme 2 ?",
+      "ok": 0,
+      "why": "Divisez la plus grande valeur singulière par la plus petite : 12/2 = 6.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "6",
+        "4",
+        "9",
+        "24"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Que signifie une très petite valeur singulière non nulle pour la résolution d’un système ?",
+      "ok": 0,
+      "why": "La résolution dans cette direction singulière exige de diviser par un petit nombre.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Certaines perturbations peuvent être fortement amplifiées par l’inverse",
+        "L’inverse amortit toutes les perturbations",
+        "Le système est forcément facile à résoudre numériquement",
+        "Le déterminant est forcément plus grand"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Une matrice symétrique a pour valeurs propres 8 et 1. Est-elle définie positive ?",
+      "ok": 2,
+      "why": "Une matrice symétrique réelle est définie positive si et seulement si chacune de ses valeurs propres est strictement positive.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "Non, une valeur propre doit être nulle",
+        "Non, les deux doivent être égales à 1",
+        "Oui, les deux valeurs propres sont positives",
+        "Non, elles sont différentes"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Une matrice symétrique a pour valeurs propres 4 et 0. Que peut-on en conclure ?",
+      "ok": 3,
+      "why": "Aucune valeur propre n’est négative, mais la valeur propre nulle empêche une positivité stricte.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+      "srcName": "MIT OpenCourseWare, Lecture 25: Symmetric matrices and positive definiteness",
+      "opts": [
+        "Elle est définie positive",
+        "Elle est indéfinie",
+        "Elle est définie négative",
+        "Elle est semi-définie positive mais pas définie positive"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Si la matrice de covariance des données centrées a pour valeurs propres 8 et 2, quelle part de la variance la première composante explique-t-elle ?",
+      "ok": 3,
+      "why": "Divisez la valeur propre dominante par la variance totale : 8/(8 + 2).",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "20%",
+        "50%",
+        "100%",
+        "80%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Dans l’analyse usuelle en composantes principales par covariance, quelle constante soustrait-on à chaque variable avant de calculer les directions principales ?",
+      "ok": 0,
+      "why": "On centre chaque variable autour de sa moyenne pour calculer la covariance.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "La moyenne empirique de cette variable",
+        "Le maximum global",
+        "Sa variance empirique",
+        "La moyenne des valeurs propres"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Pourquoi une modification de l’échelle des variables peut-elle changer le résultat de l’analyse en composantes principales ?",
+      "ok": 2,
+      "why": "Un changement d’échelle modifie les variances relatives et peut donc faire tourner les directions ajustées.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "Le changement d’échelle conserve la covariance dans tous les cas",
+        "La PCA ne s’applique qu’aux données sans unité",
+        "La variance dépend des unités des variables de départ",
+        "Le signe d’un vecteur propre est fixé par ses unités"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Pour une matrice orthogonale 3 × 3, quelles sont ses valeurs singulières ?",
+      "ok": 2,
+      "why": "AᵀA = I a trois valeurs propres égales à 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/orthogonal-sets.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 6.4",
+      "opts": [
+        "1, 0, 0",
+        "3, 0, 0",
+        "1, 1, 1",
+        "3, 2, 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Pour σᵢ > 0, comment obtenir uᵢ à partir du vecteur singulier droit vᵢ ?",
+      "ok": 3,
+      "why": "Isolez le vecteur dans Avᵢ = σᵢuᵢ ; divisez seulement si σᵢ est non nul.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "uᵢ = Aᵀvᵢ × σᵢ",
+        "uᵢ = vᵢ/σᵢ²",
+        "uᵢ = σᵢvᵢ pour toute matrice",
+        "uᵢ = Avᵢ/σᵢ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Si une approximation de rang deux conserve les deux plus grandes valeurs singulières, quelles informations écarte-t-elle délibérément ?",
+      "ok": 0,
+      "why": "La SVD tronquée conserve les termes singuliers dominants et écarte les autres.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+      "srcName": "MIT OpenCourseWare, Lecture 29: Singular value decomposition",
+      "opts": [
+        "Les composantes associées à toutes les valeurs singulières plus petites",
+        "Automatiquement, la moyenne de chaque vecteur",
+        "Les deux principales directions singulières",
+        "Toutes les directions singulières non nulles"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Décomposition en valeurs singulières, analyse en composantes principales et matrices définies positives",
+      "q": "Quel énoncé décrit correctement le premier vecteur de charge de l’analyse en composantes principales ?",
+      "ok": 1,
+      "why": "Une droite reste la même lorsque l’on inverse son vecteur directeur.",
+      "src": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf#page=14",
+      "srcName": "MIT OpenCourseWare · Section 1.1: Dimension reduction and PCA, Ten lectures and forty-two open problems in the mathematics of data science",
+      "opts": [
+        "La plus grande composante prouve une cause",
+        "On peut en inverser le signe sans changer l’axe représenté",
+        "C’est toujours le vecteur formé de uns",
+        "Il pointe toujours vers l’est dans des données sur la Terre"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "SVD",
+      "b": "A = UΣVᵀ."
+    },
+    {
+      "f": "Valeur singulière",
+      "b": "σᵢ = √λᵢ(AᵀA)."
+    },
+    {
+      "f": "Définie positive",
+      "b": "xᵀAx > 0 pour x ≠ 0 ; toutes les valeurs propres λ > 0."
+    },
+    {
+      "f": "Théorème d’Eckart–Young",
+      "b": "La SVD tronquée donne la meilleure approximation de rang k."
+    },
+    {
+      "f": "Nombre de conditionnement",
+      "b": "σ₁/σₙ."
+    },
+    {
+      "f": "Analyse en composantes principales (PCA)",
+      "b": "SVD de données centrées."
+    },
+    {
+      "f": "Vecteur singulier gauche",
+      "b": "Direction uᵢ de l’espace d’arrivée, égale à Avᵢ/σᵢ lorsque σᵢ est strictement positive."
+    },
+    {
+      "f": "Vecteur singulier droit",
+      "b": "Direction vᵢ de l’espace de départ, qui est un vecteur propre de AᵀA."
+    },
+    {
+      "f": "Détermination du rang par les valeurs singulières",
+      "b": "Le rang de la matrice est le nombre de valeurs singulières strictement positives."
+    },
+    {
+      "f": "Énergie au sens de Frobenius",
+      "b": "La somme des carrés des coefficients de A, égale à la somme des carrés des valeurs singulières."
+    },
+    {
+      "f": "Erreur de Frobenius d’une SVD tronquée",
+      "b": "Racine carrée de la somme des carrés des valeurs singulières écartées."
+    },
+    {
+      "f": "Matrice semi-définie positive",
+      "b": "Dans cette unité, matrice symétrique réelle telle que xᵀAx ≥ 0 pour tout x."
+    },
+    {
+      "f": "Forme quadratique indéfinie",
+      "b": "Forme quadratique qui prend des valeurs positives et des valeurs négatives sur les vecteurs non nuls."
+    },
+    {
+      "f": "Matrice de covariance",
+      "b": "Matrice symétrique qui contient les variances sur la diagonale et les covariances de chaque paire de variables hors de la diagonale."
+    },
+    {
+      "f": "Centrage des données",
+      "b": "Soustraire de chaque observation d’une variable la moyenne de cette variable."
+    },
+    {
+      "f": "Part de variance expliquée",
+      "b": "Valeur propre de la covariance associée à la composante, divisée par la variance totale lorsque celle-ci n’est pas nulle."
+    },
+    {
+      "f": "Coordonnée principale",
+      "b": "Coordonnée d’une observation centrée après projection sur une direction principale."
+    },
+    {
+      "f": "Direction d’un axe principal",
+      "b": "Vecteur propre unitaire de la matrice de covariance, qui définit un axe dans l’espace des variables."
+    },
+    {
+      "f": "Sensibilité selon les directions singulières",
+      "b": "Inverser un petit étirement singulier non nul amplifie les erreurs dans cette direction."
+    },
+    {
+      "f": "Formule de la pseudo-inverse",
+      "b": "Inversez chaque valeur singulière strictement positive, laissez les valeurs singulières nulles à zéro, puis appliquez les facteurs orthogonaux dans l’ordre inverse."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Perché non c’è logaritmo nell’equazione dell’autonomia di un velivolo a batteria?",
+      "opts": [
+        "La sua velocità resta costante in volo",
+        "La sua ala non genera resistenza indotta",
+        "La sua batteria perde tutta la massa",
+        "La sua massa resta costante in volo"
+      ],
+      "ok": 3,
+      "why": "Non si brucia carburante, quindi la spinta necessaria non cala.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "L’autonomia di crociera a batteria è proporzionale a…",
+      "opts": [
+        "e<sub>b</sub> η (L/D)(m<sub>b</sub>/m)",
+        "V/c",
+        "ln(m/m<sub>b</sub>)",
+        "e<sub>b</sub>/(η(L/D))"
+      ],
+      "ok": 0,
+      "why": "L’energia della batteria per il rendimento, divisa per la resistenza.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Una batteria da 200 Wh/kg contiene quanti joule per chilogrammo?",
+      "opts": [
+        "200 000",
+        "720 000",
+        "3600",
+        "55.6"
+      ],
+      "ok": 1,
+      "why": "200 × 3600 = 720 000 J/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Portare l’energia specifica della batteria da 250 a 500 Wh/kg, a parità del resto, moltiplica l’autonomia per…",
+      "opts": [
+        "4",
+        "√2",
+        "1.25",
+        "2"
+      ],
+      "ok": 3,
+      "why": "R è proporzionale a e<sub>b</sub>.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Con e<sub>b</sub> η/g = 70 km, L/D = 15 e m<sub>b</sub>/m = 0.30, l’autonomia è…",
+      "opts": [
+        "3500 km",
+        "21 km",
+        "315 km",
+        "1050 km"
+      ],
+      "ok": 2,
+      "why": "70 × 15 × 0.30 = 315 km.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Il carburante per aerei contiene circa 43 MJ/kg. In Wh/kg sono circa…",
+      "opts": [
+        "154 800",
+        "1190",
+        "11 900",
+        "43 000"
+      ],
+      "ok": 2,
+      "why": "43 000 000/3600 = 11 944 Wh/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Per ogni chilogrammo, il carburante per aerei contiene circa quante volte l’energia di una batteria da 250 Wh/kg?",
+      "opts": [
+        "5",
+        "480",
+        "12",
+        "48"
+      ],
+      "ok": 3,
+      "why": "11 944/250 = 47.8.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Perché il divario di energia utile tra carburante e batterie è minore di 48 volte?",
+      "opts": [
+        "La propulsione elettrica ha un rendimento migliore di un motore a getto",
+        "I velivoli elettrici non hanno resistenza",
+        "Le batterie si alleggeriscono scaricandosi",
+        "Il carburante per aerei non può bruciare del tutto in volo"
+      ],
+      "ok": 0,
+      "why": "Una parte maggiore di ogni joule della batteria diventa potenza di spinta.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Bruciare 1 kg di carburante per aerei produce circa 3.16 kg di CO₂. Perché più di 1 kg?",
+      "opts": [
+        "L’ossigeno dell’aria si unisce al carbonio",
+        "Il carburante diventa più pesante quando si scalda",
+        "L’acqua viene contata come parte della CO₂",
+        "Il motore aggiunge azoto al carburante"
+      ],
+      "ok": 0,
+      "why": "Ogni atomo di carbonio prende due atomi di ossigeno dall’aria.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Un velivolo risparmia 800 kg di carburante in un volo. La CO₂ evitata al motore è circa…",
+      "opts": [
+        "250 kg",
+        "5100 kg",
+        "2500 kg",
+        "800 kg"
+      ],
+      "ok": 2,
+      "why": "3.16 × 800 = 2528 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "La ricerca sui motori ibrido-elettrici punta soprattutto a quale termine di Breguet?",
+      "opts": [
+        "Il peso del carico pagante",
+        "Il consumo specifico c",
+        "La quota di crociera",
+        "L’apertura dell’ala"
+      ],
+      "ok": 1,
+      "why": "Il progetto HyTEC della NASA punta a bruciare fino al 10% di carburante in meno.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Al motore, bruciare carburante sostenibile per l’aviazione produce…",
+      "opts": [
+        "dieci volte più CO₂",
+        "solo ossigeno",
+        "nessuna CO₂",
+        "circa la stessa CO₂ del carburante convenzionale"
+      ],
+      "ok": 3,
+      "why": "Il risparmio arriva lungo il ciclo di vita, a seconda dell’origine del carbonio.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Quanta CO₂ risparmia un carburante sostenibile lungo il ciclo di vita dipende soprattutto…",
+      "opts": [
+        "dalla materia prima e da come il carburante è prodotto",
+        "dal colore del carburante",
+        "dal numero di passeggeri",
+        "dall’angolo di rollio in virata"
+      ],
+      "ok": 0,
+      "why": "Coltivare, raccogliere e lavorare la materia prima: tutto conta.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Un velivolo a batteria atterra con…",
+      "opts": [
+        "metà della sua massa al decollo",
+        "la stessa massa del decollo",
+        "più della sua massa al decollo",
+        "la sua massa a vuoto"
+      ],
+      "ok": 1,
+      "why": "Quindi la velocità di atterraggio e il carrello devono andare bene per la massa piena.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Quale velivolo si adatta meglio alle batterie di oggi?",
+      "opts": [
+        "Un pesante cargo a lungo raggio",
+        "Un piccolo velivolo su tratte brevi",
+        "Un grande aereo di linea attraverso un oceano",
+        "Un trasporto supersonico"
+      ],
+      "ok": 1,
+      "why": "L’autonomia è limitata dalla massa della batteria.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Non si può aumentare senza limite la frazione di massa della batteria perché…",
+      "opts": [
+        "la polare di resistenza non ha un massimo",
+        "la gravità dipende dalla batteria",
+        "anche struttura, carico pagante e impianti richiedono massa",
+        "le batterie smettono di tenere la carica quando si impilano"
+      ],
+      "ok": 2,
+      "why": "m<sub>b</sub>/m deve lasciare spazio a tutto il resto.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Quali due modifiche migliorano entrambe il termine L/D?",
+      "opts": [
+        "Flusso laminare e apertura maggiore",
+        "Un sedile più leggero e un motore ibrido",
+        "Un rullaggio più breve e una discesa più ripida",
+        "Un carburante nuovo e un carico pagante minore"
+      ],
+      "ok": 0,
+      "why": "Il flusso laminare riduce C<sub>D0</sub>, e l’apertura riduce K.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "La NASA indica tre vie principali per rendere sostenibile l’aviazione: velivoli efficienti, carburante sostenibile e…",
+      "opts": [
+        "solo piste più lunghe",
+        "velivoli più pesanti",
+        "le operazioni e l’infrastruttura",
+        "aerei di linea più veloci"
+      ],
+      "ok": 2,
+      "why": "Comprende usare meno energia a terra e scegliere traiettorie di volo migliori.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Un velivolo elettrico richiede 300 MJ di energia di spinta e η = 0.75. La batteria deve fornire…",
+      "opts": [
+        "75 MJ",
+        "400 MJ",
+        "300 MJ",
+        "225 MJ"
+      ],
+      "ok": 1,
+      "why": "300/0.75 = 400 MJ.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni dei velivoli elettrici, ibridi e a carburante sostenibile",
+      "q": "Meno resistenza aiuta un velivolo a batteria come un getto, perché in entrambi l’autonomia è proporzionale…",
+      "opts": [
+        "al logaritmo della massa",
+        "alla velocità del suono",
+        "alla portata di carburante",
+        "L/D"
+      ],
+      "ok": 3,
+      "why": "Entrambe le equazioni contengono L/D alla prima potenza.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula dell’autonomia a batteria",
+      "b": "R = (e<sub>b</sub> η/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "Perché niente logaritmo per le batterie",
+      "b": "La massa del velivolo non cambia."
+    },
+    {
+      "f": "Da Wh a J",
+      "b": "1 Wh = 3600 J."
+    },
+    {
+      "f": "Energia specifica del carburante per aerei",
+      "b": "Circa 43 MJ/kg, cioè 11 900 Wh/kg."
+    },
+    {
+      "f": "Energia specifica della batteria di esempio",
+      "b": "250 Wh/kg, cioè 0.9 MJ/kg."
+    },
+    {
+      "f": "Divario di energia grezzo, carburante contro batteria",
+      "b": "Circa 48 volte a 250 Wh/kg."
+    },
+    {
+      "f": "Che cosa riduce il divario di energia",
+      "b": "Il rendimento più alto della propulsione elettrica."
+    },
+    {
+      "f": "CO₂ dal carburante per aerei",
+      "b": "Circa 3.16 kg per ogni chilogrammo bruciato."
+    },
+    {
+      "f": "Frazione di massa della batteria",
+      "b": "m<sub>b</sub>/m: massa della batteria divisa per la massa totale."
+    },
+    {
+      "f": "Massa all’atterraggio di un velivolo a batteria",
+      "b": "La stessa del decollo."
+    },
+    {
+      "f": "Che cosa mirano a migliorare i motori ibridi",
+      "b": "Il consumo specifico c."
+    },
+    {
+      "f": "Che cosa mirano a migliorare le ali a flusso laminare",
+      "b": "C<sub>D0</sub>, e quindi L/D."
+    },
+    {
+      "f": "Che cosa mirano a migliorare le ali controventate",
+      "b": "K, grazie a un’apertura maggiore, e quindi L/D."
+    },
+    {
+      "f": "Che cosa migliora una struttura più leggera",
+      "b": "Il rapporto dei pesi, o la frazione di massa della batteria."
+    },
+    {
+      "f": "Il SAF al motore",
+      "b": "Produce circa la stessa CO₂ del carburante convenzionale."
+    },
+    {
+      "f": "Dove il SAF risparmia CO₂",
+      "b": "Lungo il ciclo di vita del suo carbonio."
+    },
+    {
+      "f": "Materia prima",
+      "b": "Il materiale da cui si ricava un carburante."
+    },
+    {
+      "f": "Scia di condensazione",
+      "b": "Una nube di cristalli di ghiaccio dietro un velivolo; alcune intrappolano calore."
+    },
+    {
+      "f": "Le tre vie della NASA verso un’aviazione sostenibile",
+      "b": "Velivoli efficienti, carburante sostenibile, operazioni e infrastruttura."
+    },
+    {
+      "f": "Termine comune alle due equazioni dell’autonomia",
+      "b": "L/D."
+    }
+  ]
+}

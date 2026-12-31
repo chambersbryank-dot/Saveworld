@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un moteur cyclique absorbe 800 J d’un réservoir chaud et rejette 520 J vers un réservoir plus froid. Quel travail net fournit-il par cycle ?",
+      "opts": [
+        "800 J",
+        "280 J",
+        "520 J",
+        "1 320 J"
+      ],
+      "ok": 1,
+      "why": "Le fluide de travail revient à son état initial ; sa variation nette d’énergie est donc nulle. Le travail net fourni est 800 − 520 = 280 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un petit moteur fournit 90 J de travail par cycle avec un rendement thermique de 30%. Quelle chaleur reçoit-il par cycle de sa source chaude ?",
+      "opts": [
+        "300 J",
+        "63 J",
+        "390 J",
+        "27 J"
+      ],
+      "ok": 0,
+      "why": "Le rendement est le travail fourni divisé par la chaleur reçue de la source chaude. On en tire 90/0.30 = 300 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un moteur rejette 60% de la chaleur reçue de sa source chaude. Quel est son rendement thermique ?",
+      "opts": [
+        "40%",
+        "67%",
+        "60%",
+        "160%"
+      ],
+      "ok": 0,
+      "why": "La fraction restante sort sous forme de travail net : 1 − 0.60 = 0.40.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quel est le rendement d’un moteur réversible entre des réservoirs à 540 K et 300 K ?",
+      "opts": [
+        "24.0%",
+        "80.0%",
+        "55.6%",
+        "44.4%"
+      ],
+      "ok": 3,
+      "why": "Utilisez 1 − 300/540 = 0.4444. Les températures du rapport doivent être absolues.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quel est le rendement de Carnot pour des réservoirs à 75 °C et 25 °C ?",
+      "opts": [
+        "66.7%",
+        "6.7%",
+        "83.9%",
+        "14.4%"
+      ],
+      "ok": 3,
+      "why": "Le réservoir chaud est à 348.15 K et le froid à 298.15 K. Leur écart est de 50 K ; la limite est donc 50/348.15, soit environ 14.4%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un concepteur affirme que son appareil cyclique, en régime permanent, reçoit 100 W de chaleur à 500 K, en rejette 45 W à 300 K et fournit 55 W de travail d’arbre. Quel est le bon verdict ?",
+      "opts": [
+        "Le premier principe est violé, car 100 W entrent et seuls 55 W sortent.",
+        "Les deux principes autorisent l’appareil, car il rejette de la chaleur.",
+        "L’énergie s’équilibre, mais le rendement annoncé dépasse la limite de Carnot.",
+        "L’appareil est possible, car 55% est inférieur à 100%."
+      ],
+      "ok": 2,
+      "why": "Les sorties totalisent 100 W, mais les 55% annoncés dépassent 1 − 300/500 = 40%.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quel appareil cyclique proposé est directement interdit par l’énoncé de Kelvin–Planck ?",
+      "opts": [
+        "Un appareil qui utilise du travail électrique pour fournir de la chaleur à une pièce plus chaude.",
+        "Une palette qui dissipe du travail d’arbre en chaleur dans un seul réservoir.",
+        "Un appareil dont le seul effet net est de recevoir de la chaleur d’un seul réservoir et de fournir autant de travail.",
+        "Un appareil qui absorbe de la chaleur à une température, en rejette à une température plus basse et produit du travail."
+      ],
+      "ok": 2,
+      "why": "Kelvin–Planck exclut la conversion complète en travail de la chaleur d’une source unique comme seul effet d’un cycle. En sens inverse, le travail peut se dissiper en chaleur.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quel résultat cyclique proposé viole directement l’énoncé de Clausius ?",
+      "opts": [
+        "De la chaleur passe d’une eau chaude à une pièce plus froide sans moteur.",
+        "Un radiateur convertit du travail électrique en chaleur dans une pièce.",
+        "De la chaleur passe d’un réservoir plus froid à un réservoir plus chaud sans apport de travail ni autre effet net.",
+        "Un réfrigérateur extrait de la chaleur d’un compartiment froid grâce à du travail électrique."
+      ],
+      "ok": 2,
+      "why": "Faire remonter la chaleur vers une température plus élevée n’est possible que si un autre effet fournit l’apport nécessaire ; en faire le seul effet est interdit.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un réfrigérateur a un COP de 3.0 et consomme 1.20 kW. Quelle puissance frigorifique fournit-il ?",
+      "opts": [
+        "4.80 kW",
+        "3.60 kW",
+        "1.20 kW",
+        "0.40 kW"
+      ],
+      "ok": 1,
+      "why": "Le froid produit est le COP multiplié par la puissance reçue : 3.0 × 1.20 = 3.60 kW. La valeur 4.80 kW serait la chaleur rejetée.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Une pompe à chaleur fournit 7.5 kWh de chaleur à l’intérieur en prélevant 5.0 kWh à l’extérieur. Quel est son COP de chauffage ?",
+      "opts": [
+        "2.0",
+        "1.5",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 3,
+      "why": "Le travail nécessaire est 7.5 − 5.0 = 2.5 kWh ; le COP de chauffage est 7.5/2.5 = 3.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un même cycle inverse a un COP de réfrigération de 2.3 quand on compte le froid comme produit utile. Quel est le COP si l’on compte la chaleur fournie ?",
+      "opts": [
+        "2.3",
+        "3.3",
+        "5.3",
+        "1.3"
+      ],
+      "ok": 1,
+      "why": "La chaleur fournie côté chaud est égale à la chaleur extraite côté froid plus le travail reçu. En divisant par ce travail, on ajoute un au COP.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un réfrigérateur réversible idéal extrait 6.0 kW à 270 K et rejette de la chaleur à 300 K. Quelle est la puissance minimale à fournir ?",
+      "opts": [
+        "0.667 kW",
+        "6.00 kW",
+        "0.600 kW",
+        "54.0 kW"
+      ],
+      "ok": 0,
+      "why": "Le COP frigorifique de Carnot est 270/(300 − 270) = 9.0 ; la puissance reçue est 6.0/9.0 = 0.667 kW.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quel est le plus grand COP de chauffage possible pour une pompe à chaleur fonctionnant uniquement entre 280 K à l’extérieur et 315 K à l’intérieur ?",
+      "opts": [
+        "8.0",
+        "9.0",
+        "0.111",
+        "1.125"
+      ],
+      "ok": 1,
+      "why": "Pour le chauffage, on compte la chaleur côté chaud ; la limite réversible est donc 315/(315 − 280) = 9.0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Une pompe à chaleur idéale fournit toujours la chaleur à 310 K, mais la température de sa source froide passe de 260 K à 280 K. Que devient son COP de chauffage réversible ?",
+      "opts": [
+        "Il augmente, car l’écart de température à franchir diminue.",
+        "Il reste fixe, car la température côté chaud reste fixe.",
+        "Il devient exactement égal à un, car les deux températures sont plus proches.",
+        "Il baisse, car la source de chaleur est plus chaude."
+      ],
+      "ok": 0,
+      "why": "Dans T(H)/[T(H) − T(L)], le numérateur reste fixe et le dénominateur passe de 50 K à 30 K.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Deux moteurs thermiques réversibles fonctionnent entre les deux mêmes réservoirs avec des fluides de travail différents. Comment se comparent leurs rendements thermiques ?",
+      "opts": [
+        "Le moteur qui fournit le plus de travail a le meilleur rendement, quelle que soit la chaleur reçue.",
+        "Le fluide de plus grande capacité thermique garantit un meilleur rendement.",
+        "Leurs rendements sont égaux.",
+        "Le moteur au plus petit débit massique a toujours le meilleur rendement."
+      ],
+      "ok": 2,
+      "why": "Tous les moteurs réversibles à deux réservoirs ont le même rendement pour ces températures. La puissance ou le travail par cycle peuvent toutefois différer.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quelle transformation est forcément irréversible, même si son environnement est par ailleurs idéalisé ?",
+      "opts": [
+        "Une compression adiabatique idéale, sans frottement et quasi statique.",
+        "Une détente isotherme réversible avec un écart thermique infinitésimal.",
+        "Une compression quasi statique d’un gaz parfait sans frottement ni gradients.",
+        "Le transfert direct de chaleur sous un écart de température fini."
+      ],
+      "ok": 3,
+      "why": "Un transfert de chaleur sous un écart de température fini ne peut s’inverser sans effet compensateur et produit de l’entropie.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quelle est la variation nette d’énergie interne du fluide de travail après un cycle thermodynamique complet ?",
+      "opts": [
+        "Nulle",
+        "Égale à la chaleur reçue de la source chaude",
+        "Égale à la chaleur rejetée vers le réservoir froid",
+        "Égale au travail fourni"
+      ],
+      "ok": 0,
+      "why": "L’énergie interne est une fonction d’état ; le fluide de travail revient à son état de départ même si de la chaleur et du travail traversent sa frontière.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Pour un moteur thermique idéal dont le réservoir chaud reste à 600 K, que se passe-t-il quand la température du réservoir froid passe de 300 K à 360 K ?",
+      "opts": [
+        "Le rendement réversible reste à 50%.",
+        "Le rendement réversible tombe à 10%.",
+        "Le rendement réversible baisse de 50% à 40%.",
+        "Le rendement réversible monte de 50% à 60%."
+      ],
+      "ok": 2,
+      "why": "À température chaude égale, 1 − T(L)/T(H) passe de 1 − 0.50 à 1 − 0.60.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Quelle suite de transformations compose un cycle de Carnot ?",
+      "opts": [
+        "Quatre transformations à pression constante.",
+        "Deux transformations à volume constant et deux adiabatiques irréversibles.",
+        "Une isotherme et trois laminages.",
+        "Deux isothermes réversibles et deux adiabatiques réversibles."
+      ],
+      "ok": 3,
+      "why": "La chaleur s’échange de façon réversible sur deux isothermes ; des adiabatiques réversibles relient leurs températures sans transfert de chaleur.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Le second principe : moteurs thermiques, réfrigérateurs et limites de Carnot",
+      "q": "Un moteur cyclique reçoit 1 000 J et fournit 400 J de travail net. Tout ce travail entraîne un réfrigérateur de COP frigorifique 2.0. Quelle chaleur le réfrigérateur extrait-il de son espace froid par cycle du moteur ?",
+      "opts": [
+        "600 J",
+        "800 J",
+        "1 400 J",
+        "200 J"
+      ],
+      "ok": 1,
+      "why": "Seuls les 400 J de travail du moteur alimentent le réfrigérateur. Il extrait du côté froid 2.0 × 400 = 800 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/4-introduction",
+      "srcName": "University Physics Volume 2, Chapter 4: The Second Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Énoncé de Kelvin–Planck",
+      "b": "Un cycle ne peut avoir pour seul effet net de convertir entièrement en travail la chaleur d’un seul réservoir."
+    },
+    {
+      "f": "Énoncé de Clausius du second principe",
+      "b": "Un appareil cyclique ne peut avoir pour seul effet net de transférer de la chaleur du froid vers le chaud."
+    },
+    {
+      "f": "Chaleur de la source chaude dans un moteur",
+      "b": "C’est l’énergie reçue qui alimente à la fois le travail utile du cycle et la chaleur envoyée au réservoir plus froid."
+    },
+    {
+      "f": "Rôle du réservoir froid dans un moteur",
+      "b": "Il reçoit la chaleur rejetée, nécessaire pour que le cycle à deux réservoirs se répète en produisant du travail."
+    },
+    {
+      "f": "Sens du travail net d’un moteur",
+      "b": "Sur un cycle complet, retranchez tous les travaux reçus de tous les travaux fournis ; dans le modèle à deux échanges de chaleur, c’est la chaleur reçue moins la chaleur rejetée."
+    },
+    {
+      "f": "Dénominateur du rendement thermique",
+      "b": "Prenez l’énergie absorbée sous forme de chaleur depuis la source chaude, et non la chaleur rejetée ou la chaleur nette échangée."
+    },
+    {
+      "f": "Effet utile d’un réfrigérateur",
+      "b": "En réfrigération, l’effet utile est la chaleur extraite du compartiment froid."
+    },
+    {
+      "f": "Effet utile d’une pompe à chaleur",
+      "b": "En chauffage, l’effet utile est la chaleur fournie côté chaud, qui comprend la chaleur transférée et le travail reçu."
+    },
+    {
+      "f": "Pourquoi un COP peut dépasser un",
+      "b": "Le travail déplace une énergie déjà présente ; la chaleur comptée peut dépasser le travail sans création d’énergie."
+    },
+    {
+      "f": "Écart entre COP de chauffage et de réfrigération",
+      "b": "Pour un même cycle inverse et un même travail reçu, le COP de chauffage dépasse exactement de un le COP de réfrigération."
+    },
+    {
+      "f": "Sens de l’écart de température à franchir",
+      "b": "C’est la température absolue côté chaud moins celle du côté froid. À température chaude fixée, un écart plus grand abaisse le COP réversible."
+    },
+    {
+      "f": "Échelle de température dans le rapport de Carnot",
+      "b": "Utilisez les kelvins pour les températures absolues ; un rapport en degrés Celsius est décalé de 273.15 et n’a pas de sens ici."
+    },
+    {
+      "f": "Trois usages d’une référence réversible",
+      "b": "Elle donne le rendement maximal d’un moteur, le COP frigorifique maximal d’un réfrigérateur et le COP de chauffage maximal d’une pompe à chaleur."
+    },
+    {
+      "f": "Critère de réversibilité",
+      "b": "On pourrait ramener le système et le milieu extérieur à leurs conditions initiales sans autre changement."
+    },
+    {
+      "f": "Une irréversibilité mécanique courante",
+      "b": "Le frottement convertit une énergie mécanique ordonnée en énergie interne dispersée, ce qui limite sa récupération en travail utile."
+    },
+    {
+      "f": "Ce qu’un cycle n’accumule pas",
+      "b": "Les propriétés d’état du fluide de travail reviennent à leurs valeurs initiales ; la chaleur et le travail peuvent avoir des totaux non nuls sur le cycle."
+    },
+    {
+      "f": "Branches d’échange de chaleur du cycle de Carnot",
+      "b": "Sur les deux isothermes réversibles, le fluide échange de la chaleur en étant, à la limite réversible, à la température du réservoir correspondant."
+    },
+    {
+      "f": "Branches de liaison du cycle de Carnot",
+      "b": "Les étapes adiabatiques réversibles relient les températures des deux isothermes sans transférer de chaleur."
+    },
+    {
+      "f": "Rejeter de la chaleur ne prouve pas que le second principe est respecté",
+      "b": "Un moteur peut rejeter de la chaleur et annoncer malgré tout trop de travail ; comparez son rendement à la limite réversible."
+    },
+    {
+      "f": "Ce que la puissance ne dit pas d’un moteur",
+      "b": "La puissance est le travail fourni par unité de temps ; sans le flux de chaleur reçu, elle ne détermine pas le rendement thermique."
+    }
+  ]
+}

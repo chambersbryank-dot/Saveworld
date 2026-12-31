@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "يحدّث تكرار جاكوبي كل مجهول من…",
+      "opts": [
+        "أحدث القيم المتاحة",
+        "معكوس المصفوفة",
+        "قيم بداية عشوائية",
+        "قيم الخطوة السابقة"
+      ],
+      "ok": 3,
+      "why": "لهذا يمكن إجراء كل تحديثاته في الوقت نفسه.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "بماذا يختلف غاوس–زايدل عن جاكوبي؟",
+      "opts": [
+        "يستخدم القيم الجديدة فور توفرها",
+        "يحتاج إلى القيم الذاتية أولًا",
+        "لا يحتاج أبدًا إلى تخمين أولي",
+        "يعمل فقط مع الأنظمة ⁦2 × 2⁩"
+      ],
+      "ok": 0,
+      "why": "تستخدم المجاهيل اللاحقة في المسحة القيم المحسَّنة بالفعل.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "تتقارب طريقة تكرارية من كل بداية بالضبط عندما يكون لمصفوفة تكرارها…",
+      "opts": [
+        "محدد يساوي 1",
+        "عناصر موجبة فقط",
+        "نصف قطر طيفي أقل من 1",
+        "عدد زوجي من الصفوف"
+      ],
+      "ok": 2,
+      "why": "يُضرب الخطأ في تلك المصفوفة في كل خطوة.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "أي مصفوفة ذات هيمنة قطرية صارمة؟",
+      "opts": [
+        "⁦[[3, 4], [1, 6]]⁩",
+        "⁦[[1, 2], [3, 1]]⁩",
+        "⁦[[2, 2], [1, 4]]⁩",
+        "⁦[[5, 2], [1, 3]]⁩"
+      ],
+      "ok": 3,
+      "why": "⁦5 > 2⁩ و⁦3 > 1⁩. أما الأخرى فتفشل في صف واحد على الأقل.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "الهيمنة القطرية الصارمة، لتقارب جاكوبي…",
+      "opts": [
+        "لازمة، لكنها غير كافية",
+        "كافية، لكنها غير لازمة",
+        "بلا فائدة",
+        "هي نفسها التماثل"
+      ],
+      "ok": 1,
+      "why": "بعض المصفوفات التي تفتقر إليها تتقارب أيضًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "⁦ρ = 0.1⁩. بعد 4 خطوات تقلص الخطأ بمعامل نحو…",
+      "opts": [
+        "⁦40⁩",
+        "⁦4⁩",
+        "⁦1,000⁩",
+        "⁦10,000⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.1⁴ = 10⁻⁴.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "لنظام ⁦2 × 2⁩ القيمة ⁦ρ<sub>J</sub> = 0.3⁩. نصف قطره الطيفي لغاوس–زايدل…",
+      "opts": [
+        "⁦0.09⁩",
+        "⁦0.15⁩",
+        "⁦0.3⁩",
+        "⁦0.6⁩"
+      ],
+      "ok": 0,
+      "why": "للأنظمة ⁦2 × 2⁩، ⁦ρ<sub>GS</sub> = ρ<sub>J</sub>²⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "ما المصفوفة المتناثرة؟",
+      "opts": [
+        "مصفوفة صفوفها قليلة فقط",
+        "مصفوفة ليس لها معكوس",
+        "مصفوفة معظم عناصرها أصفار",
+        "مصفوفة عناصرها صغيرة جدًا"
+      ],
+      "ok": 2,
+      "why": "مسائل الشبكات تعطي عناصر غير صفرية قليلة فقط في كل صف.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "لماذا تستخدم مسائل الشبكات الكبيرة طرقًا تكرارية؟",
+      "opts": [
+        "تعطي الجواب الدقيق في خطوة واحدة",
+        "لا تحتاج إلى ذاكرة حاسوب",
+        "تحتفظ بالعناصر غير الصفرية فقط",
+        "تعمل مع أي مصفوفة"
+      ],
+      "ok": 2,
+      "why": "سيملأ الحذف كثيرًا من الأصفار.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "خطوة جاكوبي واحدة من (0, 0) على ⁦2x + y = 6⁩، ⁦x + 3y = 9⁩ تعطي…",
+      "opts": [
+        "⁦x = 3, y = 3⁩",
+        "⁦x = 6, y = 9⁩",
+        "⁦x = 2, y = 2⁩",
+        "⁦x = 3, y = 2⁩"
+      ],
+      "ok": 0,
+      "why": "⁦x = 6/2⁩ و⁦y = 9/3⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "خطوة غاوس–زايدل واحدة من (0, 0) على ⁦2x + y = 6⁩، ⁦x + 3y = 9⁩ تعطي…",
+      "opts": [
+        "⁦x = 1.5, y = 2.5⁩",
+        "⁦x = 3, y = 2⁩",
+        "⁦x = 2, y = 3⁩",
+        "⁦x = 3, y = 3⁩"
+      ],
+      "ok": 1,
+      "why": "⁦x = 6/2 = 3⁩، ثم ⁦y = (9 − 3)/3 = 2⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "الباقي صفر. ماذا يعني ذلك؟",
+      "opts": [
+        "تباعدت الطريقة",
+        "المعادلات محققة تمامًا",
+        "المصفوفة منفردة",
+        "نصف القطر الطيفي 1"
+      ],
+      "ok": 1,
+      "why": "⁦r = b − Ax = 0.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "لمصفوفة شبكة بمليون مجهول 5 عناصر غير صفرية في كل صف. كم عنصرًا غير صفري فيها؟",
+      "opts": [
+        "1 مليون",
+        "5 ملايين",
+        "⁦10¹²⁩",
+        "25 مليونًا"
+      ],
+      "ok": 1,
+      "why": "خمسة لكل صف من مليون صف.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "لماذا لا يثبت التغير الصغير بين خطوتين التقارب؟",
+      "opts": [
+        "الباقي لا يتقلص أبدًا",
+        "التغير صفر دائمًا",
+        "التقريب يجعل كل خطوة كبيرة",
+        "الطرق البطيئة تأخذ خطوات صغيرة أيضًا"
+      ],
+      "ok": 3,
+      "why": "عندما تقترب ρ من 1 تكون الخطوات صغيرة بينما لا يزال الخطأ كبيرًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "تكبر التكرارات على نظام خطي بلا حد. السبب الأرجح هو…",
+      "opts": [
+        "نصف قطر طيفي أكبر من 1",
+        "أرقام كثيرة جدًا في البيانات",
+        "باقٍ أصغر من اللازم",
+        "تخمين أولي مقداره صفر"
+      ],
+      "ok": 0,
+      "why": "جرّب إعادة ترتيب المعادلات أو طريقة أخرى.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "أي طريقة هي الأسهل تشغيلًا على معالجات كثيرة في وقت واحد؟",
+      "opts": [
+        "غاوس–زايدل",
+        "التعويض الخلفي",
+        "التنصيف",
+        "جاكوبي"
+      ],
+      "ok": 3,
+      "why": "يحتاج كل مجهول إلى القيم القديمة فقط، فيمكن تحديثها كلها معًا.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "⁦ρ = 0.5⁩. كم خطوة تقسم الخطأ على نحو 1000؟",
+      "opts": [
+        "⁦20⁩",
+        "⁦10⁩",
+        "⁦3⁩",
+        "⁦100⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.5¹⁰ = 1/1024.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "يقارن اختبار توقف جيد ‖⁦b − Ax⁩‖ مع…",
+      "opts": [
+        "التخمين الأول",
+        "⁦‖A‖²⁩",
+        "⁦‖b‖⁩",
+        "عدد المجاهيل"
+      ],
+      "ok": 2,
+      "why": "يجعل ذلك الاختبار مستقلًا عن وحدات b ومقداره.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "لشبكة توقع 3 ملايين عمود و100 طبقة. كم خلية فيها؟",
+      "opts": [
+        "3 مليارات",
+        "103 ملايين",
+        "300 مليون",
+        "30 مليونًا"
+      ],
+      "ok": 2,
+      "why": "⁦3 × 10⁶ × 100 = 3 × 10⁸.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "الحلول التكرارية: جاكوبي وغاوس–زايدل والتقارب",
+      "q": "ما الامتلاء؟",
+      "opts": [
+        "عناصر غير صفرية جديدة ينشئها الحذف",
+        "تقريب الرقم الأخير",
+        "أصفار تُضاف لحشو مصفوفة",
+        "صفوف إضافية لقيم الحدود"
+      ],
+      "ok": 0,
+      "why": "لهذا قد يحتاج الحذف إلى ذاكرة أكبر بكثير من المصفوفة المتناثرة الأصلية.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "تكرار جاكوبي",
+      "b": "تحديث كل مجهول من قيم الخطوة السابقة."
+    },
+    {
+      "f": "تكرار غاوس–زايدل",
+      "b": "التحديث فورًا بأحدث القيم."
+    },
+    {
+      "f": "اختبار تقارب طريقة تكرارية",
+      "b": "نصف القطر الطيفي ⁦ρ < 1⁩."
+    },
+    {
+      "f": "الهيمنة القطرية الصارمة",
+      "b": "|a<sub>ii</sub>| أكبر من مجموع المقادير الأخرى في صفه، لكل صف."
+    },
+    {
+      "f": "ما تضمنه الهيمنة الصارمة",
+      "b": "يتقارب جاكوبي وغاوس–زايدل من أي بداية."
+    },
+    {
+      "f": "نصف القطر الطيفي",
+      "b": "أكبر مقدار لأي قيمة ذاتية."
+    },
+    {
+      "f": "الخطأ بعد k خطوة",
+      "b": "نحو ρᵏ مضروبًا في الخطأ الابتدائي."
+    },
+    {
+      "f": "ρ<sub>GS</sub> لنظام ⁦2 × 2⁩",
+      "b": "⁦ρ<sub>J</sub>².⁩"
+    },
+    {
+      "f": "متجه الباقي",
+      "b": "⁦r = b − Ax.⁩"
+    },
+    {
+      "f": "مصفوفة متناثرة",
+      "b": "معظمها أصفار؛ خزّن العناصر غير الصفرية فقط."
+    },
+    {
+      "f": "الامتلاء",
+      "b": "عناصر غير صفرية جديدة تنشأ أثناء الحذف."
+    },
+    {
+      "f": "اختبار الباقي النسبي",
+      "b": "‖⁦b − Ax⁩‖/‖b‖ أقل من حد التسامح."
+    },
+    {
+      "f": "مسحة",
+      "b": "تحديث واحد لكل مجهول."
+    },
+    {
+      "f": "لماذا يناسب جاكوبي الحواسيب المتوازية",
+      "b": "يمكن تشغيل كل تحديثاته في الوقت نفسه."
+    },
+    {
+      "f": "الخطوات لتقليص الخطأ بمعامل ⁦10⁶⁩ عند ⁦ρ = 1/12⁩",
+      "b": "نحو 6."
+    },
+    {
+      "f": "إذا تباعد حساب جاكوبي",
+      "b": "جرّب إعادة ترتيب المعادلات ليهيمن القطر."
+    },
+    {
+      "f": "طبقات GFS الرأسية",
+      "b": "⁦127.⁩"
+    },
+    {
+      "f": "الأعمدة في شبكة عالمية بدقة ⁦13 km⁩",
+      "b": "نحو 3.0 مليون."
+    },
+    {
+      "f": "الخلايا مع 127 طبقة بدقة ⁦13 km⁩",
+      "b": "نحو 383 مليونًا."
+    },
+    {
+      "f": "العناصر في مصفوفة ممتلئة بـ383 مليون مجهول",
+      "b": "نحو ⁦1.5 × 10¹⁷⁩ عنصرًا، ولهذا تُستخدم الطرق المتناثرة."
+    }
+  ]
+}

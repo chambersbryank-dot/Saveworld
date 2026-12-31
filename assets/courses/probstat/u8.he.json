@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "השערת האפס אומרת בדרך כלל ש…",
+      "opts": [
+        "אין אפקט או אין שינוי",
+        "הנתונים שגויים",
+        "הרעיון החדש נכון",
+        "המדגם קטן מדי"
+      ],
+      "ok": 0,
+      "why": "המבחן שואל אם הנתונים היו מפתיעים אילו היא הייתה נכונה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "⁦p = 0.03⁩ פירושו ש…",
+      "opts": [
+        "גודל האפקט הוא 3%",
+        "לנתונים קיצוניים כאלה סיכוי של 3% אם H₀ נכונה",
+        "ל־H₀ סיכוי של 3% להיות נכונה",
+        "יש סיכוי של ⁦97%⁩ לחזרה על התוצאה"
+      ],
+      "ok": 1,
+      "why": "ערך p מחושב בהנחה ש־H₀ נכונה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "עם ⁦α = 0.05⁩, תוצאה של ⁦p = 0.08⁩ מובילה אתכם…",
+      "opts": [
+        "לדחות את H₀",
+        "לקבל את H₀ כמוכחת",
+        "לא לדחות את H₀",
+        "להעלות את α ל־0.10"
+      ],
+      "ok": 2,
+      "why": "ראיה חלשה נגד H₀ אינה הוכחה של H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "דחיית השערת אפס נכונה היא…",
+      "opts": [
+        "ההספק",
+        "טעות מסוג ראשון",
+        "טעות מסוג שני",
+        "הטיית דגימה"
+      ],
+      "ok": 1,
+      "why": "זו אזעקת שווא.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מערכת התרעה על שיטפונות שותקת לפני שיטפון אמיתי. עם H₀ ״אין שיטפון״, זו…",
+      "opts": [
+        "טעות מסוג ראשון",
+        "ערך p",
+        "טעות מסוג שני",
+        "חריג"
+      ],
+      "ok": 2,
+      "why": "היא אינה דוחה H₀ שגויה: החמצה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "למבחן ⁦β = 0.2⁩. ההספק שלו הוא…",
+      "opts": [
+        "⁦0.8⁩",
+        "⁦0.2⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 − β = 0.8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מה מגדיל את ההספק בלי להגדיל את שיעור אזעקות השווא?",
+      "opts": [
+        "מדגם גדול יותר",
+        "אפקט קטן יותר",
+        "α גדול יותר",
+        "להסתכל קודם בנתונים"
+      ],
+      "ok": 0,
+      "why": "זה מקטין את שגיאת התקן.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מחקר ענק מוצא ⁦p = 0.001⁩ לשינוי של ⁦0.01 °C⁩. התוצאה היא…",
+      "opts": [
+        "לא מובהקת",
+        "הוכחה לטעות",
+        "מובהקת סטטיסטית אבל זעירה",
+        "גדולה וחשובה"
+      ],
+      "ok": 2,
+      "why": "דווחו על גודל האפקט יחד עם ערך p שלו.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "x̄ ⁦= 52⁩, ‏⁦μ₀ = 50⁩, ‏⁦s = 4⁩ ו־⁦n = 16⁩. סטטיסטי t הוא…",
+      "opts": [
+        "⁦2.0⁩",
+        "⁦1.0⁩",
+        "⁦8.0⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(52 − 50)/(4/√16) = 2.0.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מבחן חד־צדדי צריך להיבחר…",
+      "opts": [
+        "רק לפרופורציות",
+        "אחרי שרואים את הכיוון",
+        "בכל פעם ש־p מעט מעל 0.05",
+        "לפני שמסתכלים בנתונים"
+      ],
+      "ok": 3,
+      "why": "בחירה בדיעבד מכפילה את שיעור אזעקות השווא האמיתי.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מבחן z דו־צדדי נותן ⁦z = 1.96⁩. ערך p הוא בערך…",
+      "opts": [
+        "⁦0.025⁩",
+        "⁦0.10⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 3,
+      "why": "בכל זנב נמצאים ⁦2.5%⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "בודקים 100 השערות אפס נכונות ב־⁦α = 0.05⁩. כמה בערך נדחות?",
+      "opts": [
+        "⁦50⁩",
+        "⁦0⁩",
+        "⁦5⁩",
+        "⁦95⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.05 × 100 = 5⁩ אזעקות שווא בממוצע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "רווח של ⁦95%⁩ לממוצע הוא 1.2 עד 3.4. מבחן דו־צדדי של ⁦μ = 0⁩ ברמה של 5% צפוי…",
+      "opts": [
+        "לא לדחות את H₀",
+        "לדרוש עוד נתונים",
+        "לתת ⁦p = 0.95⁩",
+        "לדחות את H₀"
+      ],
+      "ok": 3,
+      "why": "0 נמצא מחוץ לרווח.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "נבחר תאריך התחלה כי הנתונים נראים אחרת אחריו. ערך p יהיה…",
+      "opts": [
+        "שווה ל־α",
+        "קטן מדי",
+        "מדויק לגמרי",
+        "גדול מדי"
+      ],
+      "ok": 1,
+      "why": "המבחן אינו יודע שהתאריך נבחר כדי להתאים.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "אילו לכל אחת מ־31 עונות היה סיכוי של שליש להיות מעל הרגיל, המספר הצפוי היה…",
+      "opts": [
+        "⁦15.5⁩",
+        "⁦22⁩",
+        "⁦10.3⁩",
+        "⁦3.1⁩"
+      ],
+      "ok": 2,
+      "why": "⁦31/3 = 10.3. NOAA⁩ מדווחת על 22.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "מה קובע α?",
+      "opts": [
+        "את גודל המדגם",
+        "את גודל האפקט",
+        "את שיעור הטעויות מסוג שני",
+        "את שיעור הטעויות מסוג ראשון"
+      ],
+      "ok": 3,
+      "why": "זה שיעור אזעקות השווא שמקבלים כאשר H₀ נכונה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "״לא מובהק״ במחקר קטן פירושו לעתים קרובות ש…",
+      "opts": [
+        "האפקט שלילי",
+        "ייתכן שהמחקר החמיץ אפקט אמיתי",
+        "הנתונים נורמליים",
+        "בוודאות אין אפקט"
+      ],
+      "ok": 1,
+      "why": "למדגמים קטנים הספק נמוך.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "על איזו שאלה בדיקת השערות אינה יכולה לענות?",
+      "opts": [
+        "האם |t| גדול מהערך הקריטי?",
+        "האם ההבדל הזה גדול מספיק כדי להיות חשוב?",
+        "האם המקריות לבדה הייתה נותנת זאת לעתים קרובות?",
+        "האם קשה ליישב את H₀ עם הנתונים?"
+      ],
+      "ok": 1,
+      "why": "מה שחשוב הוא שיפוט לגבי גודל, עלות ובטיחות.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "לחמישה ערכים, הערך הקריטי t החד־צדדי ל־5% הוא 2.132. ערך t של 2.49 מוביל אתכם…",
+      "opts": [
+        "לא לאסוף נתונים",
+        "לקבל את H₀",
+        "לא לדחות את H₀",
+        "לדחות את H₀"
+      ],
+      "ok": 3,
+      "why": "2.49 גדול מ־2.132.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "בדיקת השערות וערכי p",
+      "q": "עם אותם נתונים, הקטנת α הופכת החמצות ל…",
+      "opts": [
+        "סבירות יותר",
+        "בלתי אפשריות",
+        "סבירות פחות",
+        "סבירות באותה מידה"
+      ],
+      "ok": 0,
+      "why": "מבחן מחמיר יותר מחמיץ יותר אפקטים אמיתיים.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "השערת אפס",
+      "b": "H₀, הטענה ״אין אפקט״ שמבחן מנסה לשלול."
+    },
+    {
+      "f": "השערה חלופית",
+      "b": "H₁, הטענה שעוברים אליה אם H₀ נדחית."
+    },
+    {
+      "f": "ערך p במילים",
+      "b": "הסיכוי, אם H₀ נכונה, לתוצאה קיצונית לפחות כמו שלכם."
+    },
+    {
+      "f": "מה ערך p איננו",
+      "b": "הסיכוי ש־H₀ נכונה."
+    },
+    {
+      "f": "רמת מובהקות α",
+      "b": "שיעור אזעקות השווא שמקבלים, שנבחר לפני המבחן."
+    },
+    {
+      "f": "טעות מסוג שני",
+      "b": "אי־דחייה של H₀ שגויה: החמצה."
+    },
+    {
+      "f": "הספק של מבחן",
+      "b": "⁦1 − β⁩, הסיכוי לגלות אפקט אמיתי בגודל נתון."
+    },
+    {
+      "f": "סטטיסטי t לממוצע אחד",
+      "b": "⁦(x̄ − μ₀)/(s/√n).⁩"
+    },
+    {
+      "f": "סטטיסטי z לפרופורציה אחת",
+      "b": "⁦(p̂ − p₀)/√(p₀(1 − p₀)/n).⁩"
+    },
+    {
+      "f": "כלל לדחיית H₀",
+      "b": "לדחות כאשר p קטן מ־α."
+    },
+    {
+      "f": "מבחן דו־צדדי",
+      "b": "סופר תוצאות קיצוניות בשני הכיוונים."
+    },
+    {
+      "f": "מבחן חד־צדדי",
+      "b": "סופר תוצאות קיצוניות בכיוון אחד, שנבחר מראש."
+    },
+    {
+      "f": "גודל אפקט",
+      "b": "עד כמה ההבדל גדול, בנפרד ממידת הביטחון שלנו."
+    },
+    {
+      "f": "מבחנים רבים, מנצח אחד",
+      "b": "אזעקות שווא מצטברות, ולכן דווחו על כל מבחן."
+    },
+    {
+      "f": "הסיכוי לאזעקת שווא ב־20 מבחנים ב־5%",
+      "b": "כ־⁦64%⁩, כאשר כל השערות האפס נכונות."
+    },
+    {
+      "f": "הקשר בין רווחים למבחנים",
+      "b": "רווח של ⁦95%⁩ מכיל את הערכים שמבחן דו־צדדי של 5% לא היה דוחה."
+    },
+    {
+      "f": "שלוש דרכים להגדיל הספק",
+      "b": "יותר נתונים, פחות רעש או α גדול יותר."
+    },
+    {
+      "f": "t של עליות ה־⁦CO₂⁩ מול ⁦2 ppm⁩",
+      "b": "2.49 עם 4 דרגות חופש."
+    },
+    {
+      "f": "עונות מעל הרגיל מאז 1995",
+      "b": "22 מתוך 31, או ⁦71%⁩, בתחזית של NOAA מאוגוסט 2026."
+    },
+    {
+      "f": "״לא לדחות״",
+      "b": "הנתונים אינם שוללים את H₀. זו אינה הוכחה של H₀."
+    }
+  ]
+}

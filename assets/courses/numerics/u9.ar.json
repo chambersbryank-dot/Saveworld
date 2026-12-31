@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "ما القالب في طريقة الفروق المنتهية؟",
+      "opts": [
+        "نمط النقاط المستخدم في تحديث واحد",
+        "قائمة الخطوات الزمنية",
+        "حافة الشبكة",
+        "الحل الدقيق على الورق"
+      ],
+      "ok": 0,
+      "why": "لمعادلة الحرارة، هو نقطة وجارتاها.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "في بُعد واحد، يكون مخطط الحرارة الصريح مستقرًا عندما…",
+      "opts": [
+        "⁦r ≤ 1⁩",
+        "⁦r ≥ ½⁩",
+        "⁦r ≤ 2⁩",
+        "⁦r ≤ ½⁩"
+      ],
+      "ok": 3,
+      "why": "⁦r = αΔt/Δx².⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "⁦α = 2 × 10⁻⁵ m²/s⁩ و⁦Δt = 1 s⁩ و⁦Δx = 0.01 m⁩. إذن r تساوي…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦0.5⁩",
+        "⁦2⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2 × 10⁻⁵ × 1/0.01² = 0.2.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "تجعل Δx أصغر ثلاث مرات في مخطط الحرارة الصريح. أكبر Δt مستقرة تصبح…",
+      "opts": [
+        "أكبر 9 مرات",
+        "⁦1/27⁩ من قيمتها",
+        "⁦1/9⁩ من قيمتها",
+        "⁦1/3⁩ من قيمتها"
+      ],
+      "ok": 2,
+      "why": "Δt متناسبة مع ⁦Δx²⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "جيران نقطة الأربعة عند 10 و20 و30 و⁦40 °C⁩. وفق قالب لابلاس بـ5 نقاط، درجة حرارة النقطة…",
+      "opts": [
+        "⁦20 °C⁩",
+        "⁦40 °C⁩",
+        "⁦100 °C⁩",
+        "⁦25 °C⁩"
+      ],
+      "ok": 3,
+      "why": "هي متوسط الأربعة.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "تصف معادلة لابلاس مثلًا…",
+      "opts": [
+        "صاروخًا يفقد كتلة",
+        "مجتمعًا أحيائيًا ينمو",
+        "مجال درجة حرارة ثابتًا مع الزمن بلا مصادر",
+        "موجة تتحرك على وتر"
+      ],
+      "ok": 2,
+      "why": "لا شيء فيها يتغير مع الزمن.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "يقول شرط CFL إن الموجة، في خطوة زمنية واحدة، ينبغي ألا تقطع أكثر من…",
+      "opts": [
+        "مسافة شبكية واحدة",
+        "الشبكة كلها",
+        "نصف الخطوة الزمنية",
+        "عشر مسافات شبكية"
+      ],
+      "ok": 0,
+      "why": "⁦c Δt ≤ Δx.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "تتحرك موجة بسرعة ⁦20 m/s⁩ على شبكة فيها ⁦Δx = 100 m⁩. أكبر خطوة تحقق ⁦cΔt/Δx ≤ 1⁩ هي…",
+      "opts": [
+        "⁦2000 s⁩",
+        "⁦5 s⁩",
+        "⁦20 s⁩",
+        "⁦0.2 s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦100/20 = 5 s.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "لماذا يُستخدم مخطط ضمني لمعادلة الحرارة؟",
+      "opts": [
+        "هو أدق دائمًا",
+        "يتجنب حل أي معادلات",
+        "يبقى مستقرًا مع خطوات زمنية كبيرة",
+        "لا يحتاج إلى شبكة"
+      ],
+      "ok": 2,
+      "why": "عندئذ لا يعود الاستقرار يقيّد Δt، لكن الدقة ما زالت تقيدها.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "لمعادلة الحرارة، طريقة كرانك–نيكلسون…",
+      "opts": [
+        "غير مستقرة لكل Δt",
+        "مستقرة فقط عندما ⁦r ≤ ½⁩",
+        "صريحة ومن الرتبة الأولى",
+        "مستقرة لأي Δt، لكنها قد تتذبذب"
+      ],
+      "ok": 3,
+      "why": "قد تترك الخطوات الكبيرة تموجات زائفة تتلاشى ببطء.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "تُنصَّف مسافة شبكة نموذج في الاتجاهين الأفقيين، مع خطوة يقيدها CFL. يتضاعف العمل بمعامل نحو…",
+      "opts": [
+        "⁦4⁩",
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦2⁩"
+      ],
+      "ok": 1,
+      "why": "2² أضعاف الأعمدة و2 ضعف الخطوات.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "تُنصَّف مسافة شبكة نموذج في الاتجاهين الأفقيين. يتضاعف عدد الأعمدة بمعامل…",
+      "opts": [
+        "⁦4⁩",
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦8⁩"
+      ],
+      "ok": 0,
+      "why": "الضعف في كل من الاتجاهين.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "يعطي حساب حرارة صريح قيمًا تتأرجح بين الموجب والسالب وتكبر. ما السبب؟",
+      "opts": [
+        "r أقل من ½",
+        "r أكبر من ½",
+        "α تساوي صفرًا",
+        "الطرفان مثبتان عند 0"
+      ],
+      "ok": 1,
+      "why": "قلّل Δt أو كبّر Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "يخبر الشرط الحدي برنامج الحل…",
+      "opts": [
+        "بما يحدث عند الحواف",
+        "بأي لغة تُستخدم",
+        "بالجواب الدقيق في الداخل",
+        "بسرعة الحاسوب"
+      ],
+      "ok": 0,
+      "why": "مثلًا، طرف قضيب مثبت عند ⁦0 °C⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "مع ⁦r = 0.25⁩ والقيم 0, 80, 0، القيمة الوسطى بعد خطوة صريحة واحدة هي…",
+      "opts": [
+        "⁦20⁩",
+        "⁦60⁩",
+        "⁦40⁩",
+        "⁦80⁩"
+      ],
+      "ok": 2,
+      "why": "⁦80 + 0.25 × (0 − 160 + 0) = 40.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "أي جزء من ⁦u<sub>t</sub> = αu<sub>xx</sub>⁩ يحل محله الفرق الثاني في المكان؟",
+      "opts": [
+        "⁦u<sub>t</sub>⁩",
+        "⁦u<sub>xx</sub>⁩",
+        "القيم الحدية",
+        "⁦α⁩"
+      ],
+      "ok": 1,
+      "why": "⁦u<sub>xx</sub>⁩ ≈ (اليسار − ⁦2⁩ × الوسط + اليمين)/⁦Δx²⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "يمكن حل النقاط الداخلية لشبكة لابلاس باستخدام…",
+      "opts": [
+        "بحث النسبة الذهبية",
+        "تكرار جاكوبي أو غاوس–زايدل",
+        "متسلسلة تايلور في الزمن",
+        "خطوة تنصيف واحدة"
+      ],
+      "ok": 1,
+      "why": "يعطي القالب معادلة خطية واحدة لكل نقطة.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "مع عدد الطبقات نفسه، الانتقال من مسافة ⁦12 km⁩ إلى ⁦4 km⁩ يضرب عدد الخلايا في…",
+      "opts": [
+        "⁦9⁩",
+        "⁦3⁩",
+        "⁦16⁩",
+        "⁦27⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(12/4)² = 9.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "لماذا ربطت NOAA شبكة GFS أدق بحاسوب أكبر؟",
+      "opts": [
+        "تتغير المعادلات مع الشبكة",
+        "تحتاج الشبكات الأدق إلى خطوات أقل",
+        "تشغل الخلايا الأصغر ذاكرة أقل إجمالًا",
+        "أعمدة أكثر وخطوات أقصر تعني عملًا أكثر"
+      ],
+      "ok": 3,
+      "why": "من ⁦13 km⁩ إلى ⁦9 km⁩ يزداد العمل نحو 3 أضعاف.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية الجزئية: الفروق المنتهية",
+      "q": "في مخطط الحرارة الصريح، ماذا تجمع r؟",
+      "opts": [
+        "درجة الحرارة والزمن والطول",
+        "الكثافة والسرعة والضغط",
+        "الانتشارية والخطوة الزمنية ومسافة الشبكة",
+        "سرعة الموجة وعدد الطبقات"
+      ],
+      "ok": 2,
+      "why": "⁦r = αΔt/Δx²⁩ بلا وحدات.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "مخطط الحرارة الصريح",
+      "b": "⁦u + r⁩(اليسار − ⁦2u⁩ + اليمين)."
+    },
+    {
+      "f": "r في مخطط الحرارة",
+      "b": "⁦αΔt/Δx².⁩"
+    },
+    {
+      "f": "حد استقرار مخطط الحرارة الصريح",
+      "b": "⁦r ≤ ½⁩، في بُعد مكاني واحد."
+    },
+    {
+      "f": "تنصيف Δx في مخطط الحرارة الصريح",
+      "b": "تنخفض أكبر Δt مستقرة إلى ⁦1/4⁩."
+    },
+    {
+      "f": "قالب 5 نقاط لمعادلة لابلاس",
+      "b": "كل نقطة داخلية هي متوسط جيرانها الأربعة، على شبكة مربعة."
+    },
+    {
+      "f": "صيغة شرط CFL",
+      "b": "⁦cΔt/Δx ≤ 1⁩ لكثير من مخططات الموجات الصريحة."
+    },
+    {
+      "f": "شرط CFL بالكلمات",
+      "b": "ينبغي ألا تعبر الموجة أكثر من خلية واحدة في الخطوة."
+    },
+    {
+      "f": "مخطط الحرارة الضمني",
+      "b": "مستقر لأي Δt، لكنه يحتاج إلى حل خطي في كل خطوة."
+    },
+    {
+      "f": "مخطط كرانك–نيكلسون",
+      "b": "من الرتبة الثانية في الزمن؛ مستقر لمعادلة الحرارة لكنه قد يتذبذب."
+    },
+    {
+      "f": "تكلفة التدقيق k مرة في الاتجاهين الأفقيين",
+      "b": "نحو k³، مع خطوة يقيدها CFL."
+    },
+    {
+      "f": "من ⁦13 km⁩ إلى ⁦9 km⁩: الأعمدة",
+      "b": "نحو 2.09 ضعف."
+    },
+    {
+      "f": "من ⁦13 km⁩ إلى ⁦9 km⁩: العمل",
+      "b": "نحو 3.01 أضعاف."
+    },
+    {
+      "f": "الشرط الحدي",
+      "b": "ما هو معلوم عند حواف المنطقة."
+    },
+    {
+      "f": "الشرط الابتدائي",
+      "b": "الحالة عند زمن البداية."
+    },
+    {
+      "f": "القالب",
+      "b": "نمط نقاط الشبكة المستخدم في تحديث واحد."
+    },
+    {
+      "f": "علامة الحساب غير المستقر",
+      "b": "قيم تتبدل إشارتها وتكبر."
+    },
+    {
+      "f": "معادلة الحرارة",
+      "b": "⁦u<sub>t</sub> = α u<sub>xx</sub>.⁩"
+    },
+    {
+      "f": "معادلة لابلاس",
+      "b": "⁦u<sub>xx</sub> + u<sub>yy</sub> = 0.⁩"
+    },
+    {
+      "f": "أعمدة GFS على شبكة بدقة ⁦9 km⁩",
+      "b": "نحو 6.3 مليون، لسطح مساحته ⁦5.1 × 10⁸ km²⁩."
+    },
+    {
+      "f": "المستقر ليس بالضرورة",
+      "b": "دقيقًا."
+    }
+  ]
+}

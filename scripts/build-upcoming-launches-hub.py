@@ -212,6 +212,10 @@ def next_html(lang):
     )
 
 def build_en():
+    current = ROOT / 'Upcoming_Launches.html'
+    if current.exists() and 'id="launch-story"' in current.read_text(encoding='utf-8'):
+        print('English Upcoming_Launches.html is the hand-maintained story page; skip rebuild')
+        return
     tpl = (ROOT / 'Lakes.html').read_text(encoding='utf-8')
     m = re.search(r'<main id="main">.*?</main>', tpl, re.S)
     if not m:

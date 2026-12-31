@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "שריפת ⁦1 kg⁩ של דלק סילוני יוצרת כ־⁦3.16 kg⁩ של ⁦CO₂⁩. מדוע יותר מ־⁦1 kg⁩?",
+      "opts": [
+        "הבעירה יוצרת פחמן חדש",
+        "הפחמן קולט חמצן מהאוויר",
+        "המים שבדלק הופכים ל־⁦CO₂⁩",
+        "הדלק מכיל ⁦CO₂⁩ חבוי"
+      ],
+      "ok": 1,
+      "why": "שני אטומי חמצן מצטרפים לכל אטום פחמן.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "לפי EIA, גלון דלק סילוני נותן ⁦9.75 kg⁩ של ⁦CO₂⁩. כמה נוצר מ־800 גלונים?",
+      "opts": [
+        "⁦82 kg⁩",
+        "⁦780 kg⁩",
+        "⁦78,000 kg⁩",
+        "⁦7800 kg⁩"
+      ],
+      "ok": 3,
+      "why": "⁦800 × 9.75 = 7800.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "מקדם פליטה אומר…",
+      "opts": [
+        "באיזו מהירות מנוע שורף דלק",
+        "כמה ⁦CO₂⁩ נוצר מכל יחידת דלק",
+        "כמה טיסות מבצעת חברת תעופה",
+        "עד כמה האוויר מתחמם"
+      ],
+      "ok": 1,
+      "why": "הכפילו אותו בכמות הדלק.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "טיסה פלטה ⁦39,000 kg⁩ של ⁦CO₂⁩. לפי ⁦9.75 kg⁩ לגלון, כמה דלק היא שרפה?",
+      "opts": [
+        "⁦39,000 gal⁩",
+        "⁦400 gal⁩",
+        "⁦4000 gal⁩",
+        "⁦380,000 gal⁩"
+      ],
+      "ok": 2,
+      "why": "⁦39,000/9.75 = 4000.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "לפי Alternative Fuels Data Center של DOE, מהו בערך חלקה של התעופה בכלל ה־⁦CO₂⁩ בעולם?",
+      "opts": [
+        "⁦12%⁩",
+        "⁦30%⁩",
+        "⁦2%⁩",
+        "⁦0.02%⁩"
+      ],
+      "ok": 2,
+      "why": "חלקה ב־⁦CO₂⁩ של התחבורה גדול יותר: ⁦12%⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "מהי מסת ה־⁦CO₂⁩ חלקי מסת הפחמן שבו?",
+      "opts": [
+        "⁦32/12⁩",
+        "⁦44/12⁩",
+        "⁦12/44⁩",
+        "⁦16/12⁩"
+      ],
+      "ok": 1,
+      "why": "המסה המולרית של ⁦CO₂⁩ היא ⁦44 g/mol⁩, ושל פחמן ⁦12 g/mol⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "⁦CO₂⁩ במחזור החיים של דלק כולל…",
+      "opts": [
+        "רק את שריפת הדלק",
+        "את ייצור הדלק, הובלתו ושריפתו",
+        "רק את מה שהמנוע אינו שורף",
+        "רק את בניית שדה התעופה"
+      ],
+      "ok": 1,
+      "why": "הוא נקרא גם ⁦CO₂⁩ מהבאר ועד השובל (well-to-wake).",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "גלון אמריקאי אחד הוא בערך…",
+      "opts": [
+        "⁦3.785 L⁩",
+        "⁦1 L⁩",
+        "⁦0.264 L⁩",
+        "⁦4.55 L⁩"
+      ],
+      "ok": 0,
+      "why": "הגלון האימפריאלי גדול מעט יותר, ⁦4.55 L⁩.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "ליברה אחת היא ⁦0.4536 kg⁩. דלק סילוני יוצר ⁦21.50 lb⁩ של ⁦CO₂⁩ לגלון. בקילוגרמים זה…",
+      "opts": [
+        "⁦9.75 kg⁩",
+        "⁦47.4 kg⁩",
+        "⁦4.88 kg⁩",
+        "⁦21.0 kg⁩"
+      ],
+      "ok": 0,
+      "why": "⁦21.50 × 0.4536 = 9.75.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "איזו מההשפעות האלה של התעופה על האקלים אינה ⁦CO₂⁩?",
+      "opts": [
+        "⁦CO₂⁩ משריפת דלק",
+        "משקל הנוסעים",
+        "⁦CO₂⁩ מייצור הדלק",
+        "שובלי עיבוי שמתפשטים לענני קרח דקים"
+      ],
+      "ok": 3,
+      "why": "הם לוכדים חום יוצא במשך שעות, ואילו ⁦CO₂⁩ נשאר מאות שנים.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "שני דוחות נותנים סכומי ⁦CO₂⁩ שונים לאותה טיסה: ⁦40 t⁩ ו־⁦48 t⁩. מהי הסיבה הכנה הסבירה ביותר?",
+      "opts": [
+        "אחד השתמש בליטרים והאחר במושבים",
+        "אחד סופר רק בעירה, והאחר את כל מחזור החיים",
+        "⁦CO₂⁩ שוקל פחות בגובה",
+        "הטיסה התקיימה פעמיים"
+      ],
+      "ok": 1,
+      "why": "בדקו תמיד אילו שלבים המספר מכסה.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "טיסה שורפת ⁦12,000 kg⁩ של דלק. לפי ⁦3.16 kg⁩ של ⁦CO₂⁩ לכל kg דלק, כמה ⁦CO₂⁩ היא יוצרת?",
+      "opts": [
+        "⁦117,000 kg⁩",
+        "⁦3800 kg⁩",
+        "⁦37,900 kg⁩",
+        "⁦12,000 kg⁩"
+      ],
+      "ok": 2,
+      "why": "⁦12,000 × 3.16 = 37,920.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "דלק יוצר ⁦73 g⁩ של ⁦CO₂⁩ לכל MJ כשהוא נשרף ו־⁦16 g⁩ לכל MJ כשמייצרים אותו. הערך שלו במחזור החיים הוא…",
+      "opts": [
+        "⁦73 g/MJ⁩",
+        "⁦57 g/MJ⁩",
+        "⁦1168 g/MJ⁩",
+        "⁦89 g/MJ⁩"
+      ],
+      "ok": 3,
+      "why": "⁦73 + 16 = 89.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "למה חשוב אם מקדם נתון לגלון, לליטר או לקילוגרם?",
+      "opts": [
+        "אותו דלק נותן שלושה מספרים שונים",
+        "רק גלונים מדויקים",
+        "זה לא משנה",
+        "ה־⁦CO₂⁩ משתנה עם היחידה"
+      ],
+      "ok": 0,
+      "why": "כתבו את היחידה ליד כל מקדם.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "הטיסות של שדה תעופה שורפות 500,000 גלונים ביום. לפי ⁦9.75 kg⁩ לגלון, ה־⁦CO₂⁩ הוא…",
+      "opts": [
+        "⁦488 t⁩ ביום",
+        "⁦51 t⁩ ביום",
+        "⁦48,750 t⁩ ביום",
+        "⁦4875 t⁩ ביום"
+      ],
+      "ok": 3,
+      "why": "⁦500,000 × 9.75 = 4,875,000 kg.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "מהי טונה של ⁦CO₂⁩?",
+      "opts": [
+        "⁦1000 L⁩ של ⁦CO₂⁩",
+        "⁦1000 lb⁩ של ⁦CO₂⁩",
+        "⁦1000 kg⁩ של ⁦CO₂⁩",
+        "⁦100 kg⁩ של ⁦CO₂⁩"
+      ],
+      "ok": 2,
+      "why": "כותבים גם ⁦t CO₂⁩ או טונה מטרית.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "לפי EIA, גלון בנזין תעופתי נותן ⁦8.31 kg⁩ של ⁦CO₂⁩ וגלון דלק סילוני ⁦9.75 kg⁩. בהשוואה לבנזין תעופתי, גלון דלק סילוני יוצר…",
+      "opts": [
+        "פי שניים",
+        "פחות בכ־⁦17%⁩",
+        "יותר בכ־⁦17%⁩",
+        "אותה כמות"
+      ],
+      "ok": 2,
+      "why": "⁦9.75/8.31 = 1.17.⁩",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "איזה צעד בא ראשון באומדן ⁦CO₂⁩ הגון?",
+      "opts": [
+        "להחליט מה סופרים, ולכל מה",
+        "לבחור את המקדם הנמוך ביותר",
+        "לעגל את התשובה",
+        "להשוות למכונית"
+      ],
+      "ok": 0,
+      "why": "הגבול והיחידה קובעים מה המספר אומר.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "שתי חברות תעופה שורפות אותו נפח של דלק סילוני. ה־⁦CO₂⁩ משריפתו הוא…",
+      "opts": [
+        "בערך זהה",
+        "אפס עבור המטוס החדש יותר",
+        "גבוה יותר בחברה הגדולה יותר",
+        "נמוך יותר בלילה"
+      ],
+      "ok": 0,
+      "why": "⁦CO₂⁩ מבעירה תלוי בדלק, לא בחברת התעופה.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    },
+    {
+      "type": "mc",
+      "topic": "תעופה ואקלים: ספירת CO₂",
+      "q": "עבור ⁦CO₂⁩ משריפת דלק סילוני, הכי טוב למדוד…",
+      "opts": [
+        "את זמן הטיסה",
+        "את מספר המנועים",
+        "את מחיר הכרטיס",
+        "את הדלק שנצרך"
+      ],
+      "ok": 3,
+      "why": "הדלק נושא את כל הפחמן.",
+      "src": "https://www.eia.gov/environment/emissions/co2_vol_mass.php",
+      "srcName": "EIA: Carbon dioxide emissions coefficients"
+    }
+  ],
+  "cards": [
+    {
+      "f": "⁦CO₂⁩ מנפח הדלק",
+      "b": "⁦m = EF × V.⁩"
+    },
+    {
+      "f": "מקדם EIA לדלק סילוני",
+      "b": "⁦9.75 kg⁩ של ⁦CO₂⁩ לגלון ⁦(21.50 lb)⁩."
+    },
+    {
+      "f": "⁦CO₂⁩ לכל kg דלק סילוני",
+      "b": "כ־⁦3.16 kg⁩ (ערך ספר לימוד)."
+    },
+    {
+      "f": "היחס בין ⁦CO₂⁩ לפחמן",
+      "b": "⁦44/12 = 3.67.⁩"
+    },
+    {
+      "f": "⁦CO₂⁩ מבעירה",
+      "b": "מה שיוצא מהמנוע."
+    },
+    {
+      "f": "⁦CO₂⁩ במחזור החיים",
+      "b": "ייצור הדלק, הובלתו ושריפתו."
+    },
+    {
+      "f": "חלקה של התעופה בכלל ה־⁦CO₂⁩",
+      "b": "2% בעולם (DOE)."
+    },
+    {
+      "f": "חלקה של התעופה ב־⁦CO₂⁩ של התחבורה",
+      "b": "⁦12%⁩ בעולם (DOE)."
+    },
+    {
+      "f": "גלון אמריקאי",
+      "b": "⁦3.785 L.⁩"
+    },
+    {
+      "f": "טונה",
+      "b": "⁦1000 kg.⁩"
+    },
+    {
+      "f": "5000 גלונים של דלק סילוני",
+      "b": "⁦48,750 kg⁩ של ⁦CO₂⁩."
+    },
+    {
+      "f": "השפעות שאינן ⁦CO₂⁩",
+      "b": "שובלי עיבוי, תחמוצות חנקן, אדי מים וחלקיקים."
+    },
+    {
+      "f": "מקדם בנזין תעופתי (EIA)",
+      "b": "⁦8.31 kg⁩ של ⁦CO₂⁩ לגלון."
+    },
+    {
+      "f": "מליברות לקילוגרמים",
+      "b": "להכפיל ב־0.4536."
+    },
+    {
+      "f": "למה שני סכומי ⁦CO₂⁩ יכולים להיות נכונים",
+      "b": "ייתכן שהם סופרים שלבים שונים."
+    },
+    {
+      "f": "הנתון הטוב ביותר לאומדן ⁦CO₂⁩",
+      "b": "הדלק שנשרף."
+    },
+    {
+      "f": "גבול המערכת",
+      "b": "הרשימה של מה שהמספר סופר."
+    },
+    {
+      "f": "g של ⁦CO₂⁩ לכל MJ",
+      "b": "משווה דלקים שתכולת האנרגיה שלהם שונה."
+    },
+    {
+      "f": "בדיקה מהירה לכל טענה על ⁦CO₂⁩",
+      "b": "שאלו: לכל מה, ואילו שלבים?"
+    },
+    {
+      "f": "תכולת הפחמן של דלק סילוני",
+      "b": "כ־⁦86%⁩ לפי מסה (ערך ספר לימוד)."
+    }
+  ]
+}

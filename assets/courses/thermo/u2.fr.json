@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "De l’eau liquide et de la vapeur d’eau ensemble peuvent-elles constituer une seule substance pure ?",
+      "opts": [
+        "Non, la vapeur est une espèce chimique différente",
+        "Seulement si les deux phases occupent des volumes égaux",
+        "Non, la pureté exige une seule phase",
+        "Oui, si les deux sont du H₂O sans autre constituant chimique"
+      ],
+      "ok": 3,
+      "why": "La pureté concerne la composition chimique, pas le nombre de phases.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "En dessous du point critique, que vous apprend la pression de saturation à une température donnée ?",
+      "opts": [
+        "La pression de tout échantillon à cette température",
+        "La pression maximale qu’un liquide peut atteindre",
+        "La pression à laquelle le liquide et la vapeur de la substance pure peuvent coexister à l’équilibre",
+        "La pression en dessous de laquelle la loi des gaz parfaits est exacte"
+      ],
+      "ok": 2,
+      "why": "À l’équilibre liquide–vapeur, pression et température de saturation sont liées.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "À une pression donnée, un fluide pur a une température de saturation de 120 °C. Un échantillon est à 105 °C, dans la région du liquide stable. Comment le classer ?",
+      "opts": [
+        "Vapeur saturée",
+        "Mélange liquide–vapeur saturé",
+        "Liquide comprimé",
+        "Vapeur surchauffée"
+      ],
+      "ok": 2,
+      "why": "Le liquide est plus froid que la température de saturation à cette pression.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "À une pression donnée, une substance pure bout à 85 °C. Comment appelle-t-on son état de vapeur stable à 110 °C ?",
+      "opts": [
+        "Vapeur surchauffée",
+        "Liquide saturé",
+        "Mélange saturé",
+        "Liquide comprimé"
+      ],
+      "ok": 0,
+      "why": "À cette pression, la température de la vapeur dépasse la température de saturation.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un récipient rigide contient un fluide pur dont la pression et la température correspondent à la table de saturation. Que disent ces deux seules mesures sur le titre ?",
+      "opts": [
+        "Le titre est forcément nul",
+        "Le titre est forcément de 0.50",
+        "Elles ne permettent pas de le déterminer",
+        "Le titre est forcément égal à un"
+      ],
+      "ok": 2,
+      "why": "Pression et température ne sont pas indépendantes sur la courbe de saturation. Une propriété comme le volume massique permet d’y distinguer les états.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un récipient contient 0.30 kg de vapeur et 0.90 kg de liquide à l’équilibre. Quel est le titre ?",
+      "opts": [
+        "0.33",
+        "0.30",
+        "0.25",
+        "0.75"
+      ],
+      "ok": 2,
+      "why": "Divisez la masse de vapeur par la masse totale, 0.30/(0.30 + 0.90).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un mélange saturé a une masse totale de 8.0 kg et un titre de 0.125. Quelle est sa masse de liquide ?",
+      "opts": [
+        "7.0 kg",
+        "1.0 kg",
+        "6.0 kg",
+        "0.875 kg"
+      ],
+      "ok": 0,
+      "why": "La fraction de liquide est 1 − 0.125 = 0.875, ce qui donne 7.0 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "À une pression de saturation fixée, h du liquide saturé vaut 300 kJ/kg et h de la vapeur saturée vaut 2300 kJ/kg. Trouvez h pour un titre de 0.20.",
+      "opts": [
+        "600 kJ/kg",
+        "700 kJ/kg",
+        "1900 kJ/kg",
+        "460 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "Pondérez les deux extrémités par leurs fractions massiques : 0.80(300) + 0.20(2300) = 700.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "À une même pression de saturation, les volumes massiques du liquide et de la vapeur sont 0.002 et 0.502 m³/kg. Celui du mélange est 0.102 m³/kg. Trouvez son titre.",
+      "opts": [
+        "0.10",
+        "0.20",
+        "0.80",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "La fraction de l’intervalle à partir du liquide saturé est (0.102 − 0.002)/(0.502 − 0.002).",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Quelle valeur du titre décrit la vapeur saturée à la limite de la région du mélange ?",
+      "opts": [
+        "0.50",
+        "Un nombre aussi grand que l’on veut",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "À l’extrémité vapeur saturée, toute la masse est de la vapeur.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Comment évolue la température d’équilibre quand un liquide pur bout à une pression fixée inférieure à sa pression critique, avant la disparition de tout le liquide ?",
+      "opts": [
+        "Elle est égale à la température critique à toute pression",
+        "Elle baisse proportionnellement à la fraction de liquide",
+        "Elle augmente régulièrement tandis que le titre diminue",
+        "Elle reste à la température de saturation"
+      ],
+      "ok": 3,
+      "why": "La pression fixe la température d’ébullition tant que les deux phases coexistent ; l’augmentation du titre suit la conversion en vapeur.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Sous la cloche d’un diagramme température–volume massique, qu’est-ce qui relie les deux extrémités de saturation à une température sous-critique fixée ?",
+      "opts": [
+        "Un segment d’équilibre horizontal",
+        "Un segment d’équilibre vertical",
+        "Une ligne ne représentant que du liquide comprimé",
+        "Une courbe à masse volumique constante"
+      ],
+      "ok": 0,
+      "why": "La température est en ordonnée ; tous les états de mélange à l’équilibre à cette température se trouvent donc sur un segment horizontal.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Que deviennent les états de liquide saturé et de vapeur saturée quand on approche du point critique le long de la courbe de saturation ?",
+      "opts": [
+        "Leurs volumes massiques tendent vers la même valeur",
+        "Le titre dépasse un",
+        "Leur écart de température augmente",
+        "La masse volumique de la vapeur saturée tend vers zéro"
+      ],
+      "ok": 0,
+      "why": "Les extrémités liquide et vapeur se rejoignent au point critique.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Une table de propriétés monophasées à pression fixée donne y = 320 à 40 °C et y = 380 à 70 °C. Que vaut y à 50 °C par interpolation linéaire ?",
+      "opts": [
+        "350",
+        "400",
+        "360",
+        "340"
+      ],
+      "ok": 3,
+      "why": "La valeur cherchée est au tiers de l’intervalle au-dessus de 40 °C. Ajoutez un tiers de 60 à 320.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Quelles sont les deux lignes adaptées pour interpoler une propriété de vapeur surchauffée à pression fixée ?",
+      "opts": [
+        "Deux lignes de liquide saturé à des pressions sans rapport",
+        "Des lignes de vapeur surchauffée à cette pression, encadrant la température cherchée",
+        "Les lignes de température les plus éloignées de toute la table",
+        "Une ligne de liquide sous-refroidi et une ligne de vapeur, de part et d’autre de la saturation"
+      ],
+      "ok": 1,
+      "why": "Interpolez entre des données voisines de la même phase, l’autre coordonnée demandée étant fixée.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un échantillon de gaz parfait a V = 0.24 m³, R = 0.300 kJ/(kg·K) et T = 320 K. Trouvez sa masse à 200 kPa absolus.",
+      "opts": [
+        "0.25 kg",
+        "2.00 kg",
+        "5.00 kg",
+        "0.50 kg"
+      ],
+      "ok": 3,
+      "why": "m = pV/(RT) = (200 × 0.24)/(0.300 × 320) = 0.50 kg.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un gaz a une masse molaire de 28.0 kg/kmol. Prenez une constante universelle de 8.314 kJ/(kmol·K). Quelle est la constante spécifique du gaz, à trois chiffres significatifs ?",
+      "opts": [
+        "3.37 kJ/(kg·K)",
+        "0.297 kJ/(kg·K)",
+        "8.31 kJ/(kg·K)",
+        "233 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "Divisez la constante molaire universelle par la masse molaire : 8.314/28.0 ≈ 0.297.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Un gaz parfait dans un réservoir rigide scellé se réchauffe de 300 K à 360 K. Que devient sa pression absolue ?",
+      "opts": [
+        "Elle diminue de 20%",
+        "Elle augmente de 20%",
+        "Elle reste constante",
+        "Elle augmente de 60%"
+      ],
+      "ok": 1,
+      "why": "À masse et volume fixés, p₂/p₁ = T₂/T₁ = 1.20.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "À température et pression fixées, l’estimation du gaz parfait donne v = 0.80 m³/kg. Une table donne une valeur réelle v = 0.72 m³/kg. Que vaut Z ?",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.11",
+        "0.08"
+      ],
+      "ok": 0,
+      "why": "Z = pv/(RT) est le volume massique réel divisé par l’estimation du gaz parfait à la même pression et à la même température.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Corps purs, changement de phase et tables de propriétés",
+      "q": "Quel cas impose le plus de consulter une table de fluide réel plutôt que de supposer Z ≈ 1 ?",
+      "opts": [
+        "Un gaz modélisé expressément comme parfait",
+        "Un gaz très dilué loin de la condensation",
+        "Un gaz peu dense aux effets intermoléculaires négligeables",
+        "Une vapeur dense proche de la saturation"
+      ],
+      "ok": 3,
+      "why": "Près de la saturation, les interactions moléculaires peuvent rendre l’approximation du gaz parfait peu fiable.",
+      "src": "https://webbook.nist.gov/chemistry/fluid/",
+      "srcName": "Thermophysical Properties of Fluid Systems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Substance pure",
+      "b": "Matière de composition chimique uniforme et fixe ; plusieurs phases peuvent être présentes."
+    },
+    {
+      "f": "Phase",
+      "b": "Forme physiquement homogène de la matière, comme le liquide ou la vapeur."
+    },
+    {
+      "f": "Température de saturation",
+      "b": "Température à laquelle liquide et vapeur coexistent à l’équilibre pour une pression sous-critique donnée."
+    },
+    {
+      "f": "Pression de saturation",
+      "b": "Pression à laquelle liquide et vapeur coexistent à l’équilibre pour une température sous-critique donnée."
+    },
+    {
+      "f": "Liquide sous-refroidi",
+      "b": "Liquide sous la température de saturation à sa pression actuelle ; on dit aussi liquide comprimé."
+    },
+    {
+      "f": "Liquide saturé",
+      "b": "Extrémité liquide de l’équilibre liquide–vapeur, juste avant que la vapeur se forme quand on chauffe à pression fixée."
+    },
+    {
+      "f": "Vapeur saturée",
+      "b": "Extrémité vapeur de l’équilibre liquide–vapeur, juste avant que le liquide se forme quand on refroidit à pression fixée."
+    },
+    {
+      "f": "Vapeur surchauffée",
+      "b": "Vapeur au-dessus de la température de saturation à sa pression actuelle, lorsque cette température de saturation existe."
+    },
+    {
+      "f": "Titre",
+      "b": "Fraction massique de vapeur d’un mélange liquide–vapeur saturé et de ses extrémités."
+    },
+    {
+      "f": "Règle des segments inverses (deux phases)",
+      "b": "Une propriété du mélange par unité de masse totale est la valeur à l’extrémité liquide plus le titre multiplié par l’écart entre les valeurs vapeur et liquide."
+    },
+    {
+      "f": "Enthalpie de vaporisation",
+      "b": "Pour un état de saturation donné, enthalpie massique de la vapeur saturée moins celle du liquide saturé."
+    },
+    {
+      "f": "Point critique",
+      "b": "Extrémité de la courbe de coexistence liquide–vapeur, où les deux phases cessent d’être distinctes."
+    },
+    {
+      "f": "Cloche de saturation",
+      "b": "Région délimitée par les courbes de liquide saturé et de vapeur saturée sur des diagrammes comme T–v."
+    },
+    {
+      "f": "Segment d’équilibre",
+      "b": "Segment reliant les extrémités liquide et vapeur à l’équilibre, à une même température et une même pression de coexistence."
+    },
+    {
+      "f": "Interpolation linéaire",
+      "b": "Estimation locale qui suppose que la grandeur tabulée varie linéairement entre deux points qui encadrent la valeur."
+    },
+    {
+      "f": "Équation d’état des gaz parfaits",
+      "b": "Relation pv = RT, avec p et T absolues et R rapportée à la masse."
+    },
+    {
+      "f": "Masse molaire",
+      "b": "Masse par quantité de matière, souvent en kg/kmol dans les calculs d’ingénierie."
+    },
+    {
+      "f": "Constante spécifique du gaz",
+      "b": "Constante universelle des gaz divisée par la masse molaire, en unités cohérentes."
+    },
+    {
+      "f": "Facteur de compressibilité",
+      "b": "Z = pv/(RT), indicateur sans dimension de l’écart d’un gaz réel à la relation des gaz parfaits."
+    },
+    {
+      "f": "Choix de la table de saturation",
+      "b": "Prenez la table indexée par la pression ou la température donnée ; les deux repèrent le même état de coexistence si les unités concordent."
+    }
+  ]
+}

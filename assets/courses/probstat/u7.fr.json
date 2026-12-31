@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un niveau de confiance de 95 % décrit…",
+      "opts": [
+        "la probabilité que l’échantillon soit aléatoire",
+        "la fréquence à laquelle la méthode capture la vraie valeur",
+        "la part des données dans l’intervalle",
+        "la probabilité que cet intervalle soit juste"
+      ],
+      "ok": 1,
+      "why": "La vraie valeur est fixe. Les intervalles varient d’un échantillon à l’autre.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un intervalle est 40 ± 3. Ses bornes sont…",
+      "opts": [
+        "40 à 43",
+        "37 à 43",
+        "34 à 46",
+        "38.5 à 41.5"
+      ],
+      "ok": 1,
+      "why": "Soustrayez puis ajoutez la marge.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Avec les mêmes données, un intervalle à 99 %, comparé à un intervalle à 95 %, est…",
+      "opts": [
+        "le même",
+        "plus étroit",
+        "centré ailleurs",
+        "plus large"
+      ],
+      "ok": 3,
+      "why": "Plus de confiance demande une valeur critique plus grande.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Pour une moyenne, on remplace z par t lorsque…",
+      "opts": [
+        "σ est connu exactement",
+        "n dépasse 1000",
+        "les données sont des proportions",
+        "σ est estimé par s"
+      ],
+      "ok": 3,
+      "why": "L’écart compte surtout pour n petit.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un échantillon a n = 15. Combien de degrés de liberté utilise l’intervalle t de sa moyenne ?",
+      "opts": [
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "ok": 3,
+      "why": "n − 1 = 14.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Quand n augmente, la valeur critique t à 95 %…",
+      "opts": [
+        "monte vers 2.776",
+        "descend vers 0",
+        "descend vers 1.96",
+        "reste la même"
+      ],
+      "ok": 2,
+      "why": "s devient une meilleure estimation de σ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "La valeur t à 95 % pour 4 degrés de liberté est 2.776. Si s = 2 et n = 5, la marge est d’environ…",
+      "opts": [
+        "5.55",
+        "1.11",
+        "2.48",
+        "1.75"
+      ],
+      "ok": 2,
+      "why": "2.776 × 2/√5 = 2.48.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Pour diviser une marge d’erreur par deux, prenez…",
+      "opts": [
+        "quatre fois plus de données",
+        "deux fois moins de données",
+        "dix fois plus de données",
+        "deux fois plus de données"
+      ],
+      "ok": 0,
+      "why": "La marge diminue comme 1/√n.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un sondage trouve 52 % ± 3 % (95 %). Quelle est la meilleure lecture ?",
+      "opts": [
+        "le sondage est biaisé de 3 %",
+        "une majorité est certaine",
+        "la vraie part pourrait être inférieure à 50 %",
+        "95 % des gens ont été interrogés"
+      ],
+      "ok": 2,
+      "why": "De 49 % à 55 %, il y a des valeurs sous la moitié.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Que ne couvre pas la marge d’erreur d’un sondage ?",
+      "opts": [
+        "un échantillon mal choisi",
+        "la taille de l’échantillon",
+        "l’erreur aléatoire d’échantillonnage",
+        "le niveau de confiance"
+      ],
+      "ok": 0,
+      "why": "Elle suppose un échantillon aléatoire et des réponses honnêtes.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Quel p demande le plus grand échantillon pour une marge donnée ?",
+      "opts": [
+        "0.5",
+        "0.01",
+        "0.1",
+        "0.9"
+      ],
+      "ok": 0,
+      "why": "p(1 − p) est maximal en 0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Une formule de taille d’échantillon donne n = 384.2. Il faut prendre…",
+      "opts": [
+        "384",
+        "384.2",
+        "385",
+        "380"
+      ],
+      "ok": 2,
+      "why": "Arrondir au-dessous laisserait une marge un peu trop large.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "L’intervalle simple pour une proportion, p̂ ± z√(p̂(1 − p̂)/n), n’est pas fiable lorsque…",
+      "opts": [
+        "n est grand",
+        "p̂ est proche de 0.5",
+        "l’échantillon est aléatoire",
+        "les succès ou les échecs sont très peu nombreux"
+      ],
+      "ok": 3,
+      "why": "Un repère courant est d’au moins 10 de chaque.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "La NOAA donne 70 % de chances que le nombre de la saison tombe dans une fourchette. Dans des saisons semblables, à quelle fréquence devrait-il tomber dehors ?",
+      "opts": [
+        "jamais",
+        "1 fois sur 20",
+        "7 fois sur 10",
+        "3 fois sur 10"
+      ],
+      "ok": 3,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "On construit un intervalle à 95 % à partir de chacun de 200 échantillons indépendants. Combien manquent à peu près la vraie valeur ?",
+      "opts": [
+        "190",
+        "10",
+        "5",
+        "95"
+      ],
+      "ok": 1,
+      "why": "5 % de 200 font 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un intervalle à 95 % pour la hausse moyenne du CO₂ va de 1.93 à 3.33 ppm par an. Son milieu est…",
+      "opts": [
+        "1.40",
+        "2.63",
+        "0.70",
+        "3.33"
+      ],
+      "ok": 1,
+      "why": "(1.93 + 3.33)/2 = 2.63, la moyenne d’échantillon.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Quel changement rend un intervalle plus étroit à confiance égale ?",
+      "opts": [
+        "Une valeur critique plus élevée",
+        "Des mesures moins variables",
+        "Moins de relevés",
+        "Un s plus grand"
+      ],
+      "ok": 1,
+      "why": "La marge est proportionnelle à s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Pour des données annuelles qui se suivent de près, σ/√n est…",
+      "opts": [
+        "trop petit",
+        "trop grand",
+        "tout à fait juste",
+        "négatif"
+      ],
+      "ok": 0,
+      "why": "Des valeurs dépendantes portent moins d’information que leur nombre ne le suggère.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "La valeur critique d’un intervalle z à 90 % est…",
+      "opts": [
+        "0.90",
+        "2.576",
+        "1.645",
+        "1.96"
+      ],
+      "ok": 2,
+      "why": "5 % se trouvent au-dessus de 1.645 et 5 % au-dessous de −1.645.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalles de confiance",
+      "q": "Un intervalle de confiance pour une moyenne ne vous dit pas…",
+      "opts": [
+        "où se trouvent la plupart des valeurs individuelles",
+        "la précision de l’estimation",
+        "l’effet de la taille de l’échantillon",
+        "une plage plausible pour la moyenne"
+      ],
+      "ok": 0,
+      "why": "La dispersion des valeurs individuelles demande s, pas l’erreur type.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forme d’un intervalle de confiance",
+      "b": "Estimation ± valeur critique × erreur type."
+    },
+    {
+      "f": "Sens d’une confiance de 95 %",
+      "b": "Environ 95 % des intervalles construits ainsi contiennent la vraie valeur."
+    },
+    {
+      "f": "Marge d’erreur",
+      "b": "Valeur critique × erreur type, soit la moitié de la largeur de l’intervalle."
+    },
+    {
+      "f": "Intervalle t pour une moyenne",
+      "b": "x̄ ± t s/√n avec n − 1 degrés de liberté."
+    },
+    {
+      "f": "z pour 95 %",
+      "b": "1.96."
+    },
+    {
+      "f": "z pour 90 %",
+      "b": "1.645."
+    },
+    {
+      "f": "z pour 99 %",
+      "b": "2.576."
+    },
+    {
+      "f": "t pour 95 % avec 4 degrés de liberté",
+      "b": "2.776."
+    },
+    {
+      "f": "t pour 95 % avec 9 degrés de liberté",
+      "b": "2.262."
+    },
+    {
+      "f": "Intervalle pour une proportion",
+      "b": "p̂ ± z√(p̂(1 − p̂)/n)."
+    },
+    {
+      "f": "Taille d’échantillon pour une moyenne",
+      "b": "(zσ/E)², arrondi au-dessus."
+    },
+    {
+      "f": "Taille d’échantillon pour une proportion",
+      "b": "z²p(1 − p)/E², arrondi au-dessus."
+    },
+    {
+      "f": "Valeur la plus sûre de p pour planifier",
+      "b": "0.5, qui donne le plus grand échantillon."
+    },
+    {
+      "f": "Hypothèses d’un intervalle t",
+      "b": "Des données indépendantes, et à peu près normales quand n est petit."
+    },
+    {
+      "f": "Plus de confiance, mêmes données",
+      "b": "Un intervalle plus large."
+    },
+    {
+      "f": "Ce qu’un intervalle de confiance ne couvre pas",
+      "b": "Un biais, de mauvaises mesures ou un mauvais échantillon."
+    },
+    {
+      "f": "Intervalle pour la hausse moyenne du CO₂",
+      "b": "2.63 ± 0.70 ppm par an à 95 %, sur cinq ans."
+    },
+    {
+      "f": "Degrés de liberté pour une moyenne",
+      "b": "n − 1."
+    },
+    {
+      "f": "Échantillon pour ±5 % à 95 %, sans idée de p",
+      "b": "385."
+    },
+    {
+      "f": "Lire une fourchette à 70 %",
+      "b": "Elle devrait tenir dans environ 7 cas semblables sur 10."
+    }
+  ]
+}

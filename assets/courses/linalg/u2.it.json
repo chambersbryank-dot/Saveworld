@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Che cosa significa la riga 0 0 0 | 5 in forma a scala?",
+      "opts": [
+        "una soluzione",
+        "nessuna soluzione",
+        "infinite",
+        "x = 5"
+      ],
+      "ok": 1,
+      "why": "0 = 5 è impossibile.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale NON è un’operazione elementare sulle righe?",
+      "opts": [
+        "scambiare due righe",
+        "sommare a una riga un multiplo di un’altra",
+        "moltiplicare una riga per 3",
+        "elevare una riga al quadrato"
+      ],
+      "ok": 3,
+      "why": "Elevare al quadrato non è lineare.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "In un sistema compatibile, che cosa corrisponde a una colonna dei coefficienti senza pivot?",
+      "opts": [
+        "una variabile libera",
+        "nessuna soluzione",
+        "solo un determinante nullo",
+        "una soluzione unica"
+      ],
+      "ok": 0,
+      "why": "La sua variabile si può scegliere liberamente.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Nell’interpretazione per colonne, Ax = b chiede se b sia…",
+      "opts": [
+        "ortogonale ad A",
+        "una combinazione delle colonne di A",
+        "una riga di A",
+        "un autovettore"
+      ],
+      "ok": 1,
+      "why": "Ax = x₁a₁ + x₂a₂ + …",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale coppia ordinata risolve 2x + y = 7 e x − y = 2?",
+      "ok": 2,
+      "why": "Sommando le equazioni si ottiene 3x = 9 e quindi y = 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(1, 5)",
+        "(4, −1)",
+        "(3, 1)",
+        "(2, 3)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "La seconda equazione è 4x − 2y = 8 e la prima è 2x − y = 4. Che cosa accade se si sottrae il doppio della prima dalla seconda?",
+      "ok": 3,
+      "why": "Le due equazioni rappresentano la stessa retta.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "0 = 4",
+        "x = 4",
+        "y = 2",
+        "0 = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Due equazioni hanno primi membri proporzionali e secondi membri non compatibili. Quante soluzioni hanno?",
+      "ok": 0,
+      "why": "Un passo dell’eliminazione produce una contraddizione.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Zero",
+        "Una",
+        "Due",
+        "Infinite"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale riga della matrice aumentata non impone alcun vincolo?",
+      "ok": 2,
+      "why": "Solo la riga nulla rappresenta l’identità 0 = 0 e non impone vincoli.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 1, 0 : 0]",
+        "[1, 0, 0 : 0]",
+        "[0, 0, 0 : 0]",
+        "[0, 0, 0 : 1]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "La matrice dei coefficienti ha 6 variabili, 4 colonne con pivot e nessuna contraddizione. Quanti parametri liberi occorrono?",
+      "ok": 2,
+      "why": "Occorre un parametro per ciascuna delle 6 − 4 colonne senza pivot.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "4",
+        "6",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Qual è il risultato di R₂ ← R₂ − 3R₁ per le righe [2, 1 : 4] e [6, 5 : 14]?",
+      "ok": 3,
+      "why": "Anche il secondo membro varia di −3 × 4.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 2 : 14]",
+        "[0, 8 : 2]",
+        "[0, 2 : −2]",
+        "[0, 2 : 2]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale operazione è consentita se il primo coefficiente della prima riga è nullo, ma nella riga seguente il coefficiente nella stessa colonna è non nullo?",
+      "ok": 0,
+      "why": "Gli scambi di righe sono invertibili e portano in quella posizione un pivot non nullo.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Scambiare le due righe",
+        "Dividere la prima riga per zero",
+        "Eliminare entrambe le righe",
+        "Elevare al quadrato la riga seguente"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale condizione distingue la forma a scala ridotta per righe dalla forma a scala non ridotta?",
+      "ok": 1,
+      "why": "La forma ridotta annulla gli elementi sia sopra sia sotto i pivot.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Ogni colonna libera è composta da zeri",
+        "Ogni pivot vale 1 ed è l’unico elemento non nullo della sua colonna",
+        "Ogni riga inizia con un elemento non nullo",
+        "Ogni sistema ottenuto alla fine è quadrato"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quale configurazione geometrica descrivono nel piano le equazioni x + y = 6 e x + y = 6?",
+      "ok": 2,
+      "why": "Le due equazioni coincidono, quindi le soluzioni comuni appartengono alla stessa retta.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Un punto isolato",
+        "Tutto il piano",
+        "Una retta",
+        "Due rette parallele distinte"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Che cosa conviene fare dopo aver trovato (x, y) in un modello esatto?",
+      "ok": 3,
+      "why": "Sostituire il risultato in tutte le equazioni iniziali permette di verificarlo direttamente.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Controllare solo la prima riga ridotta",
+        "Dividere le componenti per la loro somma",
+        "Supporre che sia una soluzione purché x e y siano positivi",
+        "Sostituirla in ciascuna equazione iniziale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Per x + 2y = 5, quale parametrizzazione descrive tutte le soluzioni?",
+      "ok": 0,
+      "why": "Poni y = t e ricava x dall’equazione iniziale.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(x, y) = (5 − 2t, t)",
+        "(x, y) = (5 + 2t, t)",
+        "(x, y) = (t, 5 − 2t)",
+        "(x, y) = (5, t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Un sistema lineare compatibile ha un pivot in ogni colonna delle variabili. Quante soluzioni ha?",
+      "ok": 1,
+      "why": "Nessuna variabile è libera; la compatibilità garantisce l’esistenza della soluzione.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Infinite",
+        "Una sola",
+        "Nessuna",
+        "Due"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Che cosa indica l’elemento della matrice dei coefficienti alla riga 3, colonna 2?",
+      "ok": 2,
+      "why": "La riga individua l’equazione; la colonna individua la variabile.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "La soluzione per l’incognita 2",
+        "Il secondo elemento della terza incognita",
+        "Il coefficiente dell’incognita 2 nell’equazione 3",
+        "Il secondo membro dell’equazione 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Perché applicare la sostituzione all’indietro dopo aver ottenuto una forma triangolare?",
+      "ok": 3,
+      "why": "Parti dal basso e sostituisci ogni valore noto nelle equazioni precedenti.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Scambia il significato dei dati in ingresso e dei risultati",
+        "Elimina la necessità di leggere il secondo membro",
+        "Rende compatibile un sistema incompatibile",
+        "L’ultima equazione con pivot isola un’incognita principale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Sommando x + y = 3 e x − y = 1, quale variabile si elimina?",
+      "ok": 0,
+      "why": "I termini in y hanno coefficienti +1 e −1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "y",
+        "x",
+        "Entrambe",
+        "Nessuna delle due"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi di equazioni lineari ed eliminazione di Gauss",
+      "q": "Quante equazioni rappresenta una matrice aumentata 4 × 6 la cui ultima colonna è il secondo membro?",
+      "ok": 1,
+      "why": "Ognuna delle 4 righe è un’equazione; 5 colonne contengono i coefficienti delle variabili.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "10",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matrice aumentata",
+      "b": "[A | b]."
+    },
+    {
+      "f": "Pivot nell’eliminazione di Gauss",
+      "b": "Primo elemento non nullo di una riga in forma a scala."
+    },
+    {
+      "f": "Variabile libera",
+      "b": "Variabile la cui colonna non ha pivot."
+    },
+    {
+      "f": "Forma a scala ridotta per righe (RREF)",
+      "b": "Pivot uguali a 1, zeri sopra e sotto."
+    },
+    {
+      "f": "Incompatibile",
+      "b": "Una riga 0 = c, c ≠ 0."
+    },
+    {
+      "f": "Sostituzione all’indietro",
+      "b": "Risolvere il sistema triangolare dal basso verso l’alto."
+    },
+    {
+      "f": "Forma a scala per righe",
+      "b": "Le righe non nulle stanno sopra quelle nulle; il primo elemento non nullo di ciascuna riga si trova a destra di quello della riga precedente."
+    },
+    {
+      "f": "Sostituzione di una riga",
+      "b": "Aggiungi a una riga un multiplo di un’altra; per annullare l’operazione, sottrai lo stesso multiplo."
+    },
+    {
+      "f": "Coefficiente di un’equazione",
+      "b": "Lo scalare che moltiplica una determinata incognita in un’equazione."
+    },
+    {
+      "f": "Secondo membro",
+      "b": "Il vettore assegnato b in Ax = b; ai suoi elementi si applicano le stesse operazioni di riga."
+    },
+    {
+      "f": "Sistema compatibile",
+      "b": "Un insieme di equazioni che ammette almeno una soluzione comune."
+    },
+    {
+      "f": "Sistemi equivalenti",
+      "b": "Sistemi con esattamente lo stesso insieme delle soluzioni."
+    },
+    {
+      "f": "Forma parametrica",
+      "b": "Rappresentazione di tutte le soluzioni tramite uno o più parametri liberi, se presenti."
+    },
+    {
+      "f": "Sistema lineare sottodeterminato",
+      "b": "Un sistema con meno equazioni che incognite; se è compatibile, non può avere una sola soluzione."
+    },
+    {
+      "f": "Sistema lineare sovradeterminato",
+      "b": "Un sistema con più equazioni che incognite; può comunque essere compatibile."
+    },
+    {
+      "f": "Ricerca del pivot",
+      "b": "Prima di dividere, cerca un elemento non nullo da usare come pivot; se necessario, scambia due righe."
+    },
+    {
+      "f": "Eliminazione progressiva",
+      "b": "Annulla gli elementi sotto i pivot per ottenere un sistema a scala o triangolare."
+    },
+    {
+      "f": "Interpretazione per colonne di Ax = b",
+      "b": "Trova i coefficienti x della combinazione lineare delle colonne di A che dà b."
+    },
+    {
+      "f": "Esistenza di soluzioni per un sistema omogeneo",
+      "b": "Un sistema Ax = 0 ammette sempre x = 0."
+    },
+    {
+      "f": "Numero di colonne della matrice dei coefficienti",
+      "b": "Il numero di incognite, senza contare la colonna aggiunta del secondo membro."
+    }
+  ]
+}

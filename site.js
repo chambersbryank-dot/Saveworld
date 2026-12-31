@@ -226,7 +226,7 @@
     });
   }
   function init() {
-    if (/google[0-9a-f]+\.html$/.test(location.pathname)) return;
+    if (/(?:google|yandex_)[0-9a-f]+\.html$/.test(location.pathname)) return;
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var hosts = document.querySelectorAll('[data-sp-newsletter]'), n = 0;
     if (hosts.length) { for (var i = 0; i < hosts.length; i++) build(hosts[i], false, ++n); return; }

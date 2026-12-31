@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Why is there no logarithm in the range equation of a battery aircraft?",
+      "opts": [
+        "Its speed stays constant in flight",
+        "Its wing makes no induced drag",
+        "Its battery loses all its mass",
+        "Its mass stays constant in flight"
+      ],
+      "ok": 3,
+      "why": "No fuel burns off, so the thrust required does not fall.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Battery-electric cruise range is proportional to…",
+      "opts": [
+        "e<sub>b</sub> η (L/D)(m<sub>b</sub>/m)",
+        "V/c",
+        "ln(m/m<sub>b</sub>)",
+        "e<sub>b</sub>/(η(L/D))"
+      ],
+      "ok": 0,
+      "why": "Energy in the battery times efficiency, divided by the drag.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "A battery of 200 Wh/kg holds how many joules for each kilogram?",
+      "opts": [
+        "200,000",
+        "720,000",
+        "3600",
+        "55.6"
+      ],
+      "ok": 1,
+      "why": "200 × 3600 = 720,000 J/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Raising the battery specific energy from 250 to 500 Wh/kg, with the rest fixed, changes range by a factor of…",
+      "opts": [
+        "4",
+        "√2",
+        "1.25",
+        "2"
+      ],
+      "ok": 3,
+      "why": "R is proportional to e<sub>b</sub>.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "With e<sub>b</sub> η/g = 70 km, L/D = 15 and m<sub>b</sub>/m = 0.30, the range is…",
+      "opts": [
+        "3500 km",
+        "21 km",
+        "315 km",
+        "1050 km"
+      ],
+      "ok": 2,
+      "why": "70 × 15 × 0.30 = 315 km.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Jet fuel holds about 43 MJ/kg. In Wh/kg that is about…",
+      "opts": [
+        "154,800",
+        "1190",
+        "11,900",
+        "43,000"
+      ],
+      "ok": 2,
+      "why": "43,000,000/3600 = 11,944 Wh/kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "For each kilogram, jet fuel holds about how many times the energy of a 250 Wh/kg battery?",
+      "opts": [
+        "5",
+        "480",
+        "12",
+        "48"
+      ],
+      "ok": 3,
+      "why": "11,944/250 = 47.8.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Why is the useful energy gap between fuel and batteries smaller than 48 times?",
+      "opts": [
+        "Electric drive is more efficient than a jet engine",
+        "Electric aircraft have no drag",
+        "Batteries get lighter as they discharge",
+        "Jet fuel cannot be burned completely in flight"
+      ],
+      "ok": 0,
+      "why": "More of each joule in the battery becomes thrust power.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Burning 1 kg of jet fuel makes about 3.16 kg of CO₂. Why more than 1 kg?",
+      "opts": [
+        "Oxygen from the air joins the carbon",
+        "The fuel grows heavier when heated",
+        "Water is counted as part of the CO₂",
+        "The engine adds nitrogen to the fuel"
+      ],
+      "ok": 0,
+      "why": "Each carbon atom takes two oxygen atoms from the air.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "An aircraft saves 800 kg of jet fuel on a flight. The CO₂ avoided at the engine is about…",
+      "opts": [
+        "250 kg",
+        "5100 kg",
+        "2500 kg",
+        "800 kg"
+      ],
+      "ok": 2,
+      "why": "3.16 × 800 = 2528 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Hybrid-electric engine research mainly targets which Breguet term?",
+      "opts": [
+        "The payload weight",
+        "The fuel consumption c",
+        "The cruise altitude",
+        "The span of the wing"
+      ],
+      "ok": 1,
+      "why": "NASA’s HyTEC project aims at up to 10% less fuel burn.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "At the engine, burning sustainable aviation fuel makes…",
+      "opts": [
+        "ten times as much CO₂",
+        "only oxygen",
+        "no CO₂ at all",
+        "about as much CO₂ as jet fuel"
+      ],
+      "ok": 3,
+      "why": "The saving comes over the life cycle, from where the carbon came from.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "How much life-cycle CO₂ a sustainable aviation fuel saves depends mostly on…",
+      "opts": [
+        "the feedstock and how the fuel is made",
+        "the color of the fuel",
+        "the number of passengers",
+        "the bank angle in turns"
+      ],
+      "ok": 0,
+      "why": "Growing, collecting and processing the feedstock all count.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "A battery aircraft lands at…",
+      "opts": [
+        "half its takeoff mass",
+        "the same mass as at takeoff",
+        "more than its takeoff mass",
+        "its empty mass"
+      ],
+      "ok": 1,
+      "why": "So its landing speed and landing gear must suit the full mass.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Which aircraft suits today’s batteries best?",
+      "opts": [
+        "A heavy long-range freighter",
+        "A small aircraft on short trips",
+        "A large airliner across an ocean",
+        "A supersonic transport"
+      ],
+      "ok": 1,
+      "why": "Range is limited by battery mass.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Raising the battery mass fraction without limit is not possible because…",
+      "opts": [
+        "the drag polar has no maximum",
+        "gravity depends on the battery",
+        "structure, payload and systems need mass too",
+        "batteries stop holding charge when stacked"
+      ],
+      "ok": 2,
+      "why": "m<sub>b</sub>/m has to leave room for everything else.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Which pair of changes both improve the L/D term?",
+      "opts": [
+        "Laminar flow and a longer span",
+        "A lighter seat and a hybrid engine",
+        "Shorter taxi and a steeper descent",
+        "A new fuel and a smaller payload"
+      ],
+      "ok": 0,
+      "why": "Laminar flow lowers C<sub>D0</sub>, and span lowers K.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "NASA names three main ways to make aviation sustainable: efficient aircraft, sustainable fuel and…",
+      "opts": [
+        "longer runways only",
+        "heavier aircraft",
+        "operations and infrastructure",
+        "faster airliners"
+      ],
+      "ok": 2,
+      "why": "It includes using less energy on the ground and choosing better flight paths.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "An electric aircraft needs 300 MJ of thrust energy and η = 0.75. The battery must supply…",
+      "opts": [
+        "75 MJ",
+        "400 MJ",
+        "300 MJ",
+        "225 MJ"
+      ],
+      "ok": 1,
+      "why": "300/0.75 = 400 MJ.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Performance of Electric, Hybrid and Sustainable-Fuel Aircraft",
+      "q": "Lower drag helps a battery aircraft in the same way as a jet because range in both is proportional to…",
+      "opts": [
+        "the logarithm of mass",
+        "the speed of sound",
+        "fuel flow",
+        "L/D"
+      ],
+      "ok": 3,
+      "why": "Both equations contain L/D to the first power.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Battery-electric range formula",
+      "b": "R = (e<sub>b</sub> η/g)(L/D)(m<sub>b</sub>/m)."
+    },
+    {
+      "f": "Why no logarithm for batteries",
+      "b": "The aircraft’s mass does not change."
+    },
+    {
+      "f": "Wh to J",
+      "b": "1 Wh = 3600 J."
+    },
+    {
+      "f": "Specific energy of jet fuel",
+      "b": "About 43 MJ/kg, or 11,900 Wh/kg."
+    },
+    {
+      "f": "Sample battery specific energy",
+      "b": "250 Wh/kg, or 0.9 MJ/kg."
+    },
+    {
+      "f": "Raw energy gap, fuel to battery",
+      "b": "About 48 times at 250 Wh/kg."
+    },
+    {
+      "f": "What narrows the energy gap",
+      "b": "The higher efficiency of electric drive."
+    },
+    {
+      "f": "CO₂ from jet fuel",
+      "b": "About 3.16 kg for each kilogram burned."
+    },
+    {
+      "f": "Battery mass fraction",
+      "b": "m<sub>b</sub>/m: battery mass divided by total mass."
+    },
+    {
+      "f": "Landing mass of a battery aircraft",
+      "b": "The same as its takeoff mass."
+    },
+    {
+      "f": "What hybrid engines aim to improve",
+      "b": "The fuel consumption c."
+    },
+    {
+      "f": "What laminar-flow wings aim to improve",
+      "b": "C<sub>D0</sub>, and so L/D."
+    },
+    {
+      "f": "What truss-braced wings aim to improve",
+      "b": "K, through a longer span, and so L/D."
+    },
+    {
+      "f": "What lighter structure improves",
+      "b": "The weight ratio, or the battery mass fraction."
+    },
+    {
+      "f": "SAF at the engine",
+      "b": "Makes about as much CO₂ as jet fuel."
+    },
+    {
+      "f": "Where SAF saves CO₂",
+      "b": "Over the life cycle of its carbon."
+    },
+    {
+      "f": "Feedstock",
+      "b": "The raw material a fuel is made from."
+    },
+    {
+      "f": "Contrail",
+      "b": "A cloud of ice crystals behind an aircraft; some trap heat."
+    },
+    {
+      "f": "NASA’s three routes to sustainable aviation",
+      "b": "Efficient aircraft, sustainable fuel, operations and infrastructure."
+    },
+    {
+      "f": "Shared term in both range equations",
+      "b": "L/D."
+    }
+  ]
+}

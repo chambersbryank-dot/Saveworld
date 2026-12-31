@@ -416,7 +416,7 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     # course scripts: films and the flashcard/quiz app
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
-    add = f'<script src="{pre}assets/courses/nasa-film.js?v=20261128a" defer></script><script src="{pre}assets/courses/check.js?v=20261204a" defer></script>'
+    add = f'<script src="{pre}assets/courses/nasa-film.js?v=20261128a" defer></script><script src="{pre}assets/courses/check.js?v=20261228a" defer></script>'
     s = re.sub(r'(assets/courses\.js\?v=)[0-9a-z]+', r'\g<1>20261207i', s)  # courses.js changed on Dec 7 (one layout read for Back to top)
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     if 'assets/courses/check.js' not in s:
@@ -425,7 +425,8 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
     import json, os
     man = json.load(open(os.path.join(os.path.dirname(__file__), '../../../assets/data/media-manifest.json')))
     key = 'courses/Calculus_I_Study_Guide%s.pdf' % ('' if lang == 'en' else '_' + lang)
-    s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
+    if key in man:  # guide PDFs deleted Dec 16 2026 (owner); only an on-request rebuild adds one back
+        s = re.sub(r'https://media\.savingplanets\.com/courses/Calculus_I_Study_Guide[^"]*\.pdf', man[key]['url'], s)
     # Readings: the companion Solving Guide PDF (scripts/calc1-solving-guide.py builds it from this page)
     sg = ('' if lang == 'en' else '../') + 'assets/courses/Calculus_I_Solving_Guide' + ('' if lang == 'en' else '_' + lang) + '.pdf'
     sgp = sg.replace('../', '')
@@ -448,6 +449,8 @@ def apply(s, lang, O, H, UNITS, EXMAP, bidi):
             'מפת הדרכים לפתרון, חזרה באלגברה, דוגמאות פתורות, „נסו בעצמכם”, סדרת תרגול וטעויות נפוצות של כל יחידה בקובץ אחד להדפסה, כל יחידה מקושרת לסעיפים המדויקים שלה ב־OpenStax Calculus Volume 1, עם מפתח תשובות בסוף. יצירה מקורית וחינמית של Saving Planets; אינה מאושרת על ידי OpenStax.')
     meta = ' (' + L(SGM, lang).replace('{n}', str(npages)) + ')' if npages else ''
     block = (f'<div class="crs-book" id="solving-guide"><h3>{L(SGH, lang)}</h3><p><a href="{sg}" type="application/pdf">{html.escape(L(SGT, lang))}</a>{meta}. {L(SGD, lang)}</p></div>')
-    s = re.sub(r'<div class="crs-book" id="solving-guide">.*?</div>', '', s)
-    s = re.sub(r'(<section id="readings"><div class="crs-book">.*?</div>)', lambda m: m.group(1) + block, s, count=1, flags=re.S)
-    return s
+    # Dec 15 2026 (owner): no guide PDFs on Calculus I; the strings above stay for an on-request rebuild
+    import sys as _sys
+    _sys.path.insert(0, os.path.join(os.path.dirname(__file__), '../..'))
+    from course_ux import drop_guide_pdfs
+    return drop_guide_pdfs(s)

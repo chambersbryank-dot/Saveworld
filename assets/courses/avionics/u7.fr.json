@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Deux capteurs indépendants ont la même variance. Comment faut-il les pondérer ?",
+      "opts": [
+        "De façon égale",
+        "Selon leur prix",
+        "L’un reçoit deux fois plus de poids",
+        "Le plus récent reçoit tout"
+      ],
+      "ok": 0,
+      "why": "Les poids en inverse de la variance sont alors les mêmes.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Le capteur A a une variance de 1 et le capteur B une variance de 4. Le meilleur poids pour A est de…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.2",
+        "0.8"
+      ],
+      "ok": 3,
+      "why": "4/(1 + 4) = 0.8.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Deux capteurs indépendants ont chacun σ = 10 m. Après fusion, σ vaut environ…",
+      "opts": [
+        "5 m",
+        "20 m",
+        "7.1 m",
+        "10 m"
+      ],
+      "ok": 2,
+      "why": "10/√2 = 7.07.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "La variance de prédiction est 4 et celle de mesure 12. Le gain de Kalman est de…",
+      "opts": [
+        "3.0",
+        "0.25",
+        "0.33",
+        "0.75"
+      ],
+      "ok": 1,
+      "why": "4/(4 + 12) = 0.25.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Un gain de Kalman de 1 signifie que le filtre…",
+      "opts": [
+        "fait la moyenne des deux",
+        "prend la mesure et abandonne la prédiction",
+        "ignore la mesure",
+        "est en panne"
+      ],
+      "ok": 1,
+      "why": "Cela arrive quand la mesure est parfaite, R = 0.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Un gain de Kalman proche de 0 signifie que le filtre…",
+      "opts": [
+        "ne fait confiance qu’au capteur",
+        "redémarre",
+        "double la variance",
+        "garde sa prédiction"
+      ],
+      "ok": 3,
+      "why": "Le capteur est bien plus bruité que la prédiction.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Un filtre prédit 50 m, un capteur indique 60 m et le gain est de 0.3. La nouvelle estimation est de…",
+      "opts": [
+        "63 m",
+        "57 m",
+        "53 m",
+        "55 m"
+      ],
+      "ok": 2,
+      "why": "50 + 0.3 × 10 = 53.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Une variance de 20 est mise à jour avec un gain de 0.4. La nouvelle variance est de…",
+      "opts": [
+        "12",
+        "8",
+        "20",
+        "28"
+      ],
+      "ok": 0,
+      "why": "(1 − 0.4) × 20 = 12.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Dans un filtre de Kalman, l’innovation est…",
+      "opts": [
+        "la somme de toutes les erreurs",
+        "le capteur le plus récent à bord",
+        "la mesure moins la prédiction",
+        "le temps entre les mises à jour"
+      ],
+      "ok": 2,
+      "why": "Elle contient l’information nouvelle.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Que devient la variance dans l’étape de prédiction ?",
+      "opts": [
+        "Elle augmente du bruit de processus",
+        "Elle tombe à zéro",
+        "Elle est divisée par deux",
+        "Elle reste la même"
+      ],
+      "ok": 0,
+      "why": "Le temps passe et le modèle n’est pas parfait.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Que devient la variance dans l’étape de mise à jour ?",
+      "opts": [
+        "Elle diminue",
+        "Elle devient toujours 1",
+        "Elle devient négative",
+        "Elle augmente"
+      ],
+      "ok": 0,
+      "why": "Une mesure apporte toujours de l’information.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Pourquoi un filtre de navigation prédit-il avec la centrale inertielle et corrige-t-il avec les satellites ?",
+      "opts": [
+        "Les points satellite n’ont pas de bruit",
+        "Les données inertielles sont rapides, et les points satellite ne dérivent pas",
+        "Les centrales inertielles n’ont pas besoin d’énergie",
+        "Les satellites sont plus rapides que les centrales inertielles"
+      ],
+      "ok": 1,
+      "why": "La source lente et stable corrige la source rapide qui dérive.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Deux altimètres partagent le même mauvais réglage de pression. En faire la moyenne…",
+      "opts": [
+        "divise par deux l’erreur commune",
+        "ne retire pas l’erreur commune",
+        "retire toute erreur",
+        "double l’erreur"
+      ],
+      "ok": 1,
+      "why": "La fusion n’aide que pour les erreurs indépendantes.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "On dit à un filtre qu’un capteur bruité est très précis. Son estimation va…",
+      "opts": [
+        "devenir parfaite",
+        "ignorer le capteur",
+        "sauter au gré du bruit",
+        "se figer"
+      ],
+      "ok": 2,
+      "why": "Un R trop petit donne un gain trop grand.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "On dit à un filtre que son modèle de mouvement est parfait, mais il ne l’est pas. Avec le temps, il va…",
+      "opts": [
+        "cesser de prédire",
+        "utiliser moins de mémoire",
+        "ignorer de bonnes mesures et dériver",
+        "trop se fier au capteur"
+      ],
+      "ok": 2,
+      "why": "Sans bruit de processus, P diminue et le gain aussi.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Une mesure est à 5σ de la prédiction. Un filtre raisonnable doit…",
+      "opts": [
+        "s’y aligner entièrement",
+        "la rejeter comme une panne probable",
+        "s’éteindre",
+        "doubler son poids"
+      ],
+      "ok": 1,
+      "why": "Ce test s’appelle le fenêtrage.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "On fusionne quatre capteurs indépendants avec σ = 8 m. Ensemble, ils ont…",
+      "opts": [
+        "8 m",
+        "2 m",
+        "32 m",
+        "4 m"
+      ],
+      "ok": 3,
+      "why": "8/√4 = 4.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Le filtre de Kalman donne la plus petite variance quand le système est linéaire et que son bruit est…",
+      "opts": [
+        "partagé par tous les capteurs",
+        "toujours positif",
+        "plus grand que le signal",
+        "indépendant, de moyenne nulle et de variance connue"
+      ],
+      "ok": 3,
+      "why": "Si le bruit n’est pas ainsi, le résultat n’est qu’approché.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "Combien d’anciennes mesures un filtre de Kalman doit-il garder ?",
+      "opts": [
+        "La moitié",
+        "Toutes",
+        "Les 100 dernières",
+        "Aucune : l’estimation et sa variance les résument toutes"
+      ],
+      "ok": 3,
+      "why": "Il travaille un pas à la fois.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusion de capteurs et filtre de Kalman",
+      "q": "La NASA rapporte que l’équipe de Dragonfly a essayé ses capteurs…",
+      "opts": [
+        "en les ajoutant un à un dans une simulation",
+        "en retirant les caméras",
+        "en volant sur la Lune",
+        "en les utilisant tous ensemble dès le début"
+      ],
+      "ok": 0,
+      "why": "Le lidar a été le dernier élément ajouté.",
+      "src": "https://nptel.ac.in/courses/108105059/lesson/44788",
+      "srcName": "NPTEL: Kalman Filter-Model and Derivation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Meilleurs poids pour des capteurs indépendants",
+      "b": "L’inverse de chaque variance."
+    },
+    {
+      "f": "Variance fusionnée de deux capteurs",
+      "b": "σ₁²σ₂²/(σ₁² + σ₂²)."
+    },
+    {
+      "f": "σ fusionné de n capteurs égaux",
+      "b": "σ/√n."
+    },
+    {
+      "f": "Gain de Kalman scalaire",
+      "b": "K = P/(P + R)."
+    },
+    {
+      "f": "Mise à jour de l’état",
+      "b": "Prédiction + K × innovation."
+    },
+    {
+      "f": "Mise à jour de la variance",
+      "b": "(1 − K)P."
+    },
+    {
+      "f": "Innovation",
+      "b": "La mesure moins la prédiction."
+    },
+    {
+      "f": "Bruit de processus",
+      "b": "L’incertitude ajoutée à chaque étape de prédiction."
+    },
+    {
+      "f": "Bruit de mesure",
+      "b": "L’incertitude du capteur, R."
+    },
+    {
+      "f": "Grand gain",
+      "b": "Se fier à la mesure."
+    },
+    {
+      "f": "Petit gain",
+      "b": "Se fier à la prédiction."
+    },
+    {
+      "f": "Fenêtrage (gating)",
+      "b": "Rejeter les mesures trop éloignées de la prédiction."
+    },
+    {
+      "f": "σ = 4 m et 3 m fusionnés",
+      "b": "2.4 m."
+    },
+    {
+      "f": "P = 16 et R = 9",
+      "b": "K = 0.64, nouveau P = 5.76."
+    },
+    {
+      "f": "Les deux étapes du filtre",
+      "b": "Prédire, puis mettre à jour."
+    },
+    {
+      "f": "Ce que la fusion ne peut pas retirer",
+      "b": "Les erreurs que tous les capteurs partagent."
+    },
+    {
+      "f": "Régime permanent d’un filtre",
+      "b": "Chaque mise à jour retire ce que le bruit de processus ajoute."
+    },
+    {
+      "f": "R réglé trop petit",
+      "b": "L’estimation suit le bruit."
+    },
+    {
+      "f": "Bruit de processus réglé trop petit",
+      "b": "Le filtre cesse d’écouter ses capteurs."
+    },
+    {
+      "f": "Fusion de capteurs en navigation",
+      "b": "Des données inertielles rapides corrigées par des points extérieurs plus lents."
+    }
+  ]
+}

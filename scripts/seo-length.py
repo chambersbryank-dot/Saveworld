@@ -88,7 +88,7 @@ def pages():
     out = []
     for l in LANGS:
         out += sorted(glob.glob('*.html' if l == 'en' else f'{l}/*.html'))
-    return [p for p in out if not re.match(r'(?:.*/)?google[0-9a-f]+\.html$', p)]
+    return [p for p in out if not re.match(r'(?:.*/)?(?:google|yandex_)[0-9a-f]+\.html$', p)]
 
 def indexable(head):
     if 'http-equiv="refresh"' in head: return False

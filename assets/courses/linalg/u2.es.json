@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "Una fila 0 0 0 | 5 en forma escalonada significa…",
+      "opts": [
+        "una solución",
+        "ninguna solución",
+        "infinitas",
+        "x = 5"
+      ],
+      "ok": 1,
+      "why": "0 = 5 es imposible.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Cuál NO es una operación por filas?",
+      "opts": [
+        "intercambiar dos filas",
+        "sumar a una fila un múltiplo de otra",
+        "multiplicar una fila por 3",
+        "elevar una fila al cuadrado"
+      ],
+      "ok": 3,
+      "why": "Elevar al cuadrado no es una operación lineal.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "En un sistema compatible, una columna de coeficientes sin pivote da lugar a…",
+      "opts": [
+        "una variable libre",
+        "ninguna solución",
+        "solo un determinante cero",
+        "una solución única"
+      ],
+      "ok": 0,
+      "why": "El valor de esa variable se puede elegir libremente.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "En la interpretación por columnas, Ax = b plantea si b es…",
+      "opts": [
+        "ortogonal a A",
+        "una combinación de las columnas de A",
+        "una fila de A",
+        "un vector propio"
+      ],
+      "ok": 1,
+      "why": "Ax = x₁a₁ + x₂a₂ + …",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué par ordenado resuelve 2x + y = 7 y x − y = 2?",
+      "ok": 2,
+      "why": "Al sumar las ecuaciones se obtiene 3x = 9 y luego y = 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(1, 5)",
+        "(4, −1)",
+        "(3, 1)",
+        "(2, 3)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "La segunda ecuación es 4x − 2y = 8 y la primera es 2x − y = 4. ¿Qué sucede si restas a la segunda el doble de la primera?",
+      "ok": 3,
+      "why": "Las dos ecuaciones representan la misma recta.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "0 = 4",
+        "x = 4",
+        "y = 2",
+        "0 = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "Dos ecuaciones tienen miembros izquierdos proporcionales y miembros derechos incompatibles. ¿Cuántas soluciones tiene el sistema?",
+      "ok": 0,
+      "why": "Un paso de eliminación lleva a una contradicción.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Cero",
+        "Uno",
+        "Dos",
+        "Infinitas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué fila ampliada no impone restricción alguna?",
+      "ok": 2,
+      "why": "Solo la fila nula expresa la identidad 0 = 0 y no impone ninguna restricción.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 1, 0 : 0]",
+        "[1, 0, 0 : 0]",
+        "[0, 0, 0 : 0]",
+        "[0, 0, 0 : 1]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "Hay 6 variables, 4 columnas con pivote en la matriz de coeficientes y ninguna contradicción. ¿Cuántos parámetros libres hacen falta?",
+      "ok": 2,
+      "why": "Hace falta un parámetro por cada una de las 6 − 4 columnas sin pivote.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "4",
+        "6",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Cuál es el resultado de R₂ ← R₂ − 3R₁ para las filas [2, 1 : 4] y [6, 5 : 14]?",
+      "ok": 3,
+      "why": "El miembro derecho también cambia en −3 × 4.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 2 : 14]",
+        "[0, 8 : 2]",
+        "[0, 2 : −2]",
+        "[0, 2 : 2]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué operación está permitida si el coeficiente principal de la primera fila es cero, pero el coeficiente de la fila siguiente no es nulo en esa misma columna?",
+      "ok": 0,
+      "why": "El intercambio de filas es reversible y coloca un pivote no nulo en la posición necesaria.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Intercambiar esas filas",
+        "Dividir la primera fila por cero",
+        "Eliminar las dos filas",
+        "Elevar al cuadrado la fila siguiente"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué condición distingue a la forma escalonada reducida por filas de la forma escalonada ordinaria?",
+      "ok": 1,
+      "why": "En la forma reducida, se obtienen ceros tanto por encima como por debajo de cada pivote.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Cada columna libre consta de ceros",
+        "Cada pivote vale 1 y es la única entrada no nula de su columna",
+        "Cada fila empieza por una entrada no nula",
+        "Todo sistema reducido es cuadrado"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué figuras describen en el plano las ecuaciones x + y = 6 y x + y = 6?",
+      "ok": 2,
+      "why": "Las dos ecuaciones son idénticas, así que sus soluciones comunes están en una misma recta.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Un punto aislado",
+        "El plano entero",
+        "Una recta",
+        "Dos rectas paralelas distintas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué debes hacer después de obtener (x, y) en un modelo exacto?",
+      "ok": 3,
+      "why": "Sustituir la solución en todas las ecuaciones originales permite comprobarla directamente.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Comprobar solo la primera fila reducida",
+        "Dividir sus componentes por la suma de ambas",
+        "Suponer que es válida si x e y son positivos",
+        "Sustituirlo en cada ecuación original"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "Para x + 2y = 5, ¿qué parametrización describe todas las soluciones?",
+      "ok": 0,
+      "why": "Toma y = t y despeja x en la ecuación original.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(x, y) = (5 − 2t, t)",
+        "(x, y) = (5 + 2t, t)",
+        "(x, y) = (t, 5 − 2t)",
+        "(x, y) = (5, t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "Un sistema lineal compatible tiene un pivote en cada columna de variables. ¿Cuántas soluciones tiene?",
+      "ok": 1,
+      "why": "No hay variables libres y la compatibilidad garantiza que existe una solución.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Infinitas",
+        "Exactamente una",
+        "Ninguna",
+        "Dos"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Qué representa el coeficiente de la fila 3 y la columna 2?",
+      "ok": 2,
+      "why": "La fila identifica la ecuación; la columna identifica la variable.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "La solución para la incógnita 2",
+        "La segunda entrada de la tercera incógnita",
+        "El multiplicador de la incógnita 2 en la ecuación 3",
+        "El miembro derecho de la ecuación 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Por qué se aplica sustitución hacia atrás tras obtener la forma triangular?",
+      "ok": 3,
+      "why": "Empieza por la última ecuación e introduce cada valor ya conocido en las ecuaciones de más arriba.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Intercambia el significado de entradas y salidas",
+        "Evita tener que leer el miembro derecho",
+        "Hace compatible un sistema incompatible",
+        "La última ecuación con pivote aísla una incógnita principal"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "En el sistema x + y = 3 y x − y = 1, ¿qué variable se elimina al sumar las ecuaciones?",
+      "ok": 0,
+      "why": "Los términos en y tienen coeficientes +1 y −1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "y",
+        "x",
+        "Ambas",
+        "Ninguna de las dos"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas de ecuaciones lineales y eliminación gaussiana",
+      "q": "¿Cuántas ecuaciones representa una matriz ampliada 4 × 6 cuya última columna contiene los miembros derechos?",
+      "ok": 1,
+      "why": "Cada una de las 4 filas es una ecuación; 5 columnas contienen los coeficientes de las variables.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "10",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matriz aumentada",
+      "b": "[A | b]."
+    },
+    {
+      "f": "Pivote",
+      "b": "Primera entrada no nula de una fila en forma escalonada."
+    },
+    {
+      "f": "Variable libre",
+      "b": "Variable cuya columna no tiene pivote."
+    },
+    {
+      "f": "Forma escalonada reducida por filas (RREF)",
+      "b": "Pivotes 1, ceros arriba y abajo."
+    },
+    {
+      "f": "Incompatible",
+      "b": "Una fila 0 = c, c ≠ 0."
+    },
+    {
+      "f": "Sustitución hacia atrás",
+      "b": "Resolver el sistema triangular de abajo arriba."
+    },
+    {
+      "f": "Forma escalonada",
+      "b": "Las filas no nulas quedan por encima de las nulas y la entrada principal de cada fila está a la derecha de la entrada principal de la fila anterior."
+    },
+    {
+      "f": "Sustitución de una fila",
+      "b": "Suma a una fila un múltiplo de otra. Para deshacer el paso, resta ese mismo múltiplo."
+    },
+    {
+      "f": "Coeficiente de una ecuación",
+      "b": "Escalar que multiplica una incógnita dada en una ecuación."
+    },
+    {
+      "f": "Miembro derecho",
+      "b": "Vector dado b en Ax = b. Sus entradas se someten a las mismas operaciones por filas."
+    },
+    {
+      "f": "Sistema compatible",
+      "b": "Conjunto de ecuaciones que tiene al menos una solución común."
+    },
+    {
+      "f": "Sistemas equivalentes",
+      "b": "Sistemas que tienen exactamente el mismo conjunto de soluciones."
+    },
+    {
+      "f": "Forma paramétrica",
+      "b": "Representación de cada solución mediante uno o varios parámetros libres, si los hay."
+    },
+    {
+      "f": "Sistema lineal subdeterminado",
+      "b": "Sistema con menos ecuaciones que incógnitas. Si es compatible, no tiene solución única."
+    },
+    {
+      "f": "Sistema lineal sobredeterminado",
+      "b": "Sistema con más ecuaciones que incógnitas. Aun así, puede ser compatible."
+    },
+    {
+      "f": "Búsqueda de un pivote",
+      "b": "Antes de dividir, busca un candidato no nulo. Si es necesario, intercambia las filas."
+    },
+    {
+      "f": "Eliminación hacia delante",
+      "b": "Anula las entradas que están por debajo de los pivotes para obtener un sistema escalonado o triangular."
+    },
+    {
+      "f": "Interpretación por columnas de Ax = b",
+      "b": "Halla los coeficientes x que permiten combinar las columnas de A para obtener b."
+    },
+    {
+      "f": "Existencia de soluciones de un sistema homogéneo",
+      "b": "Todo sistema Ax = 0 admite la solución x = 0."
+    },
+    {
+      "f": "Número de columnas de coeficientes",
+      "b": "Número de incógnitas, sin contar la columna añadida con el miembro derecho."
+    }
+  ]
+}

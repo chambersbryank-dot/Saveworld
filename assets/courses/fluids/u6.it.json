@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Ogni equazione fisicamente corretta deve essere…",
+      "opts": [
+        "lineare in ogni variabile",
+        "priva di costanti",
+        "dimensionalmente omogenea",
+        "scritta in unità SI"
+      ],
+      "ok": 2,
+      "why": "Tutti i termini sommati devono avere le stesse dimensioni, in qualsiasi sistema di unità.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Un problema ha 7 variabili e 3 dimensioni fondamentali. Quanti gruppi Pi indipendenti ha?",
+      "opts": [
+        "10",
+        "3",
+        "4",
+        "7"
+      ],
+      "ok": 2,
+      "why": "n − k = 7 − 3 = 4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Il numero di Reynolds confronta l’inerzia con…",
+      "opts": [
+        "le forze di gravità",
+        "la tensione superficiale",
+        "le forze elastiche",
+        "le forze viscose"
+      ],
+      "ok": 3,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Il numero di Weber conta soprattutto per…",
+      "opts": [
+        "goccioline e bolle",
+        "il flusso in una grande condotta idrica piena",
+        "il flusso d’aria attorno a un aereo",
+        "grandi navi in acque profonde"
+      ],
+      "ok": 0,
+      "why": "Confronta l’inerzia con la tensione superficiale, che conta alle piccole dimensioni.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Il numero di Mach è la velocità del flusso divisa per…",
+      "opts": [
+        "la velocità media nel condotto",
+        "la velocità del suono",
+        "la velocità di un’onda superficiale",
+        "la velocità della luce"
+      ],
+      "ok": 1,
+      "why": "Indica quanto conta la comprimibilità.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Le dimensioni della viscosità dinamica sono…",
+      "opts": [
+        "L² T⁻¹",
+        "M L⁻¹ T⁻¹",
+        "M L⁻³",
+        "M L T⁻²"
+      ],
+      "ok": 1,
+      "why": "kg/(m·s) in unità SI. L² T⁻¹ appartiene alla viscosità cinematica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Per un modello di sfioratore la similitudine migliore è quella…",
+      "opts": [
+        "del numero di Froude",
+        "del solo numero di Eulero",
+        "del numero di Weber",
+        "del numero di Mach"
+      ],
+      "ok": 0,
+      "why": "È la gravità a muovere una corrente a superficie libera.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Un modello di Froude in scala 1:16 funziona a quale frazione della velocità reale?",
+      "opts": [
+        "4",
+        "1/2",
+        "1/16",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "V<sub>m</sub>/V<sub>p</sub> = √(1/16) = 1/4.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Con la similitudine di Froude e lo stesso fluido, la potenza scala con il rapporto delle lunghezze elevato a…",
+      "opts": [
+        "3.5",
+        "2",
+        "2.5",
+        "3"
+      ],
+      "ok": 0,
+      "why": "La forza va come L³ e la velocità come L^0.5, quindi il loro prodotto va come L^3.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Un modello in scala 1:10 deve avere lo stesso Re del corpo reale nello stesso fluido. La sua velocità deve essere…",
+      "opts": [
+        "la stessa",
+        "√10 volte più bassa",
+        "10 volte più alta",
+        "10 volte più bassa"
+      ],
+      "ok": 2,
+      "why": "VL deve restare lo stesso, quindi una L minore richiede una V maggiore.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Similitudine geometrica significa che modello e prototipo hanno…",
+      "opts": [
+        "lo stesso numero di Reynolds",
+        "lo stesso materiale superficiale",
+        "la stessa velocità in ogni punto",
+        "la stessa forma, con un unico rapporto di lunghezze"
+      ],
+      "ok": 3,
+      "why": "Ogni lunghezza è scalata dello stesso fattore e tutti gli angoli si conservano.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "La similitudine dinamica richiede…",
+      "opts": [
+        "valori uguali dei gruppi determinanti",
+        "forze uguali sui due corpi",
+        "velocità uguali nei due flussi",
+        "dimensioni uguali dei due corpi"
+      ],
+      "ok": 0,
+      "why": "Se la forma e i gruppi determinanti coincidono, coincidono anche i coefficienti di forza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Perché è così difficile rispettare insieme Re e Fr su un modello piccolo?",
+      "opts": [
+        "Servirebbe una gravità maggiore sulla Terra.",
+        "I due gruppi sono lo stesso numero.",
+        "Servirebbe un modello fatto di ghiaccio.",
+        "Servirebbe un fluido con ν molto più bassa."
+      ],
+      "ok": 3,
+      "why": "Fr fissa la velocità come √L. Per rispettare Re serve allora che ν cali come L^1.5, e nessun liquido comune lo fa.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Un «effetto scala» è…",
+      "opts": [
+        "ruggine sulla superficie del modello",
+        "il peso del modello",
+        "un errore dovuto a un gruppo non rispettato",
+        "un errore di lettura del righello"
+      ],
+      "ok": 2,
+      "why": "I modelli in similitudine di Froude, per esempio, hanno un numero di Reynolds troppo basso.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Il coefficiente di resistenza è adimensionale perché la resistenza è divisa per…",
+      "opts": [
+        "ρgA",
+        "μVD²",
+        "ρVD",
+        "½ρV²A"
+      ],
+      "ok": 3,
+      "why": "La pressione dinamica per un’area è una forza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Un buon insieme di variabili ripetute per il flusso attorno a una sfera è…",
+      "opts": [
+        "V, V² e D",
+        "F, ρ e V²",
+        "ρ, V e D",
+        "μ, F e D"
+      ],
+      "ok": 2,
+      "why": "Insieme contengono M, L e T e non possono formare da sole un gruppo adimensionale.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Quale gruppo è una differenza di pressione divisa per ρV²?",
+      "opts": [
+        "del numero di Mach",
+        "Numero di Eulero",
+        "del numero di Froude",
+        "del numero di Weber"
+      ],
+      "ok": 1,
+      "why": "Eu = Δp/(ρV²). Il coefficiente di pressione è il doppio.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Una turbina mareomotrice reale gira più lentamente del suo modello in scala di Froude. Se il rapporto delle lunghezze è 25, i tempi sono moltiplicati per…",
+      "opts": [
+        "125",
+        "5",
+        "1/5",
+        "25"
+      ],
+      "ok": 1,
+      "why": "Tempo = lunghezza/velocità, quindi scala come L/√L = √L = 5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Rendere adimensionale un’equazione è utile perché…",
+      "opts": [
+        "mostra quali gruppi controllano il risultato",
+        "rende laminare ogni flusso",
+        "la trasforma in un’equazione lineare",
+        "elimina la necessità di condizioni al contorno"
+      ],
+      "ok": 0,
+      "why": "Si possono così individuare i termini con coefficienti molto piccoli, che spesso si trascurano.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    },
+    {
+      "type": "mc",
+      "topic": "Analisi dimensionale, similitudine e prove su modello",
+      "q": "Due sfere di dimensioni diverse in fluidi diversi hanno lo stesso Re (senza superficie libera, bassa velocità). I loro coefficienti di resistenza sono…",
+      "opts": [
+        "senza alcuna relazione",
+        "uguali",
+        "nel rapporto delle densità",
+        "nel rapporto dei loro diametri"
+      ],
+      "ok": 1,
+      "why": "Qui C<sub>D</sub> dipende solo da Re. Per questo una sola curva vale per tutte le sfere lisce.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/airsim.html",
+      "srcName": "NASA Glenn: Similarity parameters"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Omogeneità dimensionale",
+      "b": "Tutti i termini sommati in un’equazione corretta hanno le stesse dimensioni."
+    },
+    {
+      "f": "Teorema Pi di Buckingham",
+      "b": "n variabili con k dimensioni fondamentali danno n − k gruppi adimensionali indipendenti."
+    },
+    {
+      "f": "lo stesso numero di Reynolds",
+      "b": "Re = ρVL/μ = VL/ν: inerzia su forze viscose."
+    },
+    {
+      "f": "Numero di Froude per una nave",
+      "b": "Fr = V/√(gL): inerzia su gravità."
+    },
+    {
+      "f": "del numero di Mach",
+      "b": "Ma = V/a: velocità del flusso su velocità del suono."
+    },
+    {
+      "f": "del numero di Weber",
+      "b": "We = ρV²L/σ: inerzia su tensione superficiale."
+    },
+    {
+      "f": "Numero di Eulero",
+      "b": "Eu = Δp/(ρV²): pressione su inerzia."
+    },
+    {
+      "f": "Coefficiente di pressione",
+      "b": "C<sub>p</sub> = (p − p<sub>∞</sub>)/(½ρV²)"
+    },
+    {
+      "f": "Variabili ripetute",
+      "b": "Variabili che insieme contengono tutte le dimensioni fondamentali e servono a costruire ogni gruppo Pi."
+    },
+    {
+      "f": "Similitudine geometrica",
+      "b": "Stessa forma: ogni lunghezza ha lo stesso rapporto di scala."
+    },
+    {
+      "f": "Similitudine cinematica",
+      "b": "Le velocità nei punti corrispondenti stanno in un rapporto costante."
+    },
+    {
+      "f": "Similitudine dinamica",
+      "b": "Le forze nei punti corrispondenti stanno in un rapporto costante, quindi i gruppi determinanti sono uguali."
+    },
+    {
+      "f": "Similitudine di Froude: la velocità",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = √(L<sub>m</sub>/L<sub>p</sub>)"
+    },
+    {
+      "f": "Similitudine di Froude: la forza, stesso fluido",
+      "b": "Proporzionale al cubo della lunghezza."
+    },
+    {
+      "f": "Similitudine di Froude: la potenza, stesso fluido",
+      "b": "Proporzionale alla lunghezza elevata a 3.5."
+    },
+    {
+      "f": "Similitudine di Froude: il tempo",
+      "b": "Proporzionale alla radice quadrata della lunghezza."
+    },
+    {
+      "f": "Similitudine di Reynolds: la velocità, stesso fluido",
+      "b": "V<sub>m</sub>/V<sub>p</sub> = L<sub>p</sub>/L<sub>m</sub>: un modello più piccolo richiede una velocità maggiore."
+    },
+    {
+      "f": "Effetto scala",
+      "b": "Errore in un risultato su modello causato da un gruppo adimensionale non rispettato."
+    },
+    {
+      "f": "Dimensioni della forza in M, L, T",
+      "b": "M L T⁻²"
+    },
+    {
+      "f": "Quale gruppo per le onde di una nave, e quale per il suo attrito superficiale?",
+      "b": "Froude per le onde, Reynolds per l’attrito."
+    }
+  ]
+}

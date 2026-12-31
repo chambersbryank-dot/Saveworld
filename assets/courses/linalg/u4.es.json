@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "La solución de Leontief es…",
+      "opts": [
+        "x = Ad",
+        "x = (I − A)⁻¹d",
+        "x = A⁻¹d",
+        "x = d − A"
+      ],
+      "ok": 1,
+      "why": "Se obtiene a partir de x = Ax + d.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "La columna j de A describe…",
+      "opts": [
+        "lo que vende el sector j",
+        "lo que compra el sector j por dólar de producción",
+        "la demanda final",
+        "las emisiones"
+      ],
+      "ok": 1,
+      "why": "Son los insumos por unidad de producción.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "En un modelo ampliado, la huella es…",
+      "opts": [
+        "e·x",
+        "e + x",
+        "det A",
+        "x/e"
+      ],
+      "ok": 0,
+      "why": "Se suman los productos de cada intensidad por la producción correspondiente.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Ajustar una ecuación química es un…",
+      "opts": [
+        "problema no lineal",
+        "sistema lineal homogéneo",
+        "determinante",
+        "problema de valores propios"
+      ],
+      "ok": 1,
+      "why": "El recuento de átomos da Ax = 0.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "En un modelo de dos sectores, a₂₁ = 0.3. ¿Qué mide?",
+      "ok": 2,
+      "why": "La fila corresponde al sector proveedor y la columna, al sector productor.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "Insumo del sector 1 por unidad de producción del sector 2",
+        "Producción total del sector 1",
+        "Insumo del sector 2 por unidad de producción del sector 1",
+        "Demanda final del sector 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Qué vector representa la demanda ajena a los sectores modelados en x = Ax + d?",
+      "ok": 3,
+      "why": "d representa la demanda final; Ax representa el uso interno.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "x",
+        "Ax",
+        "x − d",
+        "d"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Si A = 0 en el modelo, ¿cuánto vale la producción bruta x?",
+      "ok": 2,
+      "why": "No hay demanda intermedia que sumar.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "2d",
+        "−d",
+        "d",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Un sector destina 1/5 de su producción al propio proceso productivo. Si la demanda final es de 40 unidades, ¿cuál es la producción bruta?",
+      "ok": 3,
+      "why": "Resuelve (1 − 1/5)x = 40.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "32 unidades",
+        "40 unidades",
+        "48 unidades",
+        "50 unidades"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Un sector produce 80 unidades y utiliza internamente el 25%. ¿Cuánto queda para la demanda final?",
+      "ok": 0,
+      "why": "El uso interno es de 20 unidades, así que quedan 60.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "60 unidades",
+        "20 unidades",
+        "80 unidades",
+        "100 unidades"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Si el vector de producción es (10, 30) toneladas y las intensidades de la huella correspondientes son (1, 2) kg por tonelada, ¿cuál es la huella?",
+      "ok": 2,
+      "why": "Pondera la producción de cada sector: 10 × 1 + 30 × 2 = 70.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "80 kg",
+        "50 kg",
+        "70 kg",
+        "40 kg"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Qué operación transforma un vector de producción en una huella escalar cuando hay dos intensidades sectoriales distintas?",
+      "ok": 3,
+      "why": "Multiplica la cantidad de cada sector por su propia intensidad.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "Sumar los dos vectores",
+        "Dividir por la suma de la producción",
+        "Calcular el determinante del vector de producción",
+        "Calcular su producto escalar con el vector de intensidades"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "A un nodo entran 12 y 8 L/s y salen 5 y 7 L/s por dos salidas conocidas. Si no hay acumulación, ¿qué caudal queda para una tercera salida?",
+      "ok": 0,
+      "why": "El caudal de entrada total es 20; las salidas conocidas suman 12.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "8 L/s",
+        "12 L/s",
+        "20 L/s",
+        "32 L/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "En una unión entran 10 L/s y salen 11 L/s. Si no hay pérdidas, ¿cuál es la tasa instantánea de acumulación?",
+      "ok": 0,
+      "why": "La acumulación varía al ritmo del caudal entrante menos el saliente.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "−1 L/s",
+        "+1 L/s",
+        "0 L/s",
+        "21 L/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Cuántos átomos de oxígeno hay en 3CO₂?",
+      "ok": 1,
+      "why": "Cada una de las tres moléculas contiene dos átomos de oxígeno.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "9",
+        "6",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Qué lista de coeficientes enteros ajusta N₂ + H₂ → NH₃ en el orden indicado?",
+      "ok": 2,
+      "why": "Dos átomos de nitrógeno requieren 2NH₃, que contiene seis átomos de hidrógeno.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "2, 1, 3",
+        "1, 1, 1",
+        "1, 3, 2",
+        "1, 2, 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Qué puedes cambiar al ajustar una reacción química?",
+      "ok": 3,
+      "why": "Los coeficientes cambian las cantidades, no la fórmula química de una especie.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "Los subíndices atómicos dentro de una especie",
+        "La identidad de los elementos",
+        "El número de átomos indicado por un subíndice",
+        "Los coeficientes anteriores a las especies"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "En una red cerrada con aristas internas orientadas, ¿por qué al sumar las ecuaciones de balance de los nodos se obtiene cero?",
+      "ok": 0,
+      "why": "Las transferencias internas se cancelan al considerar el sistema completo.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "Cada arista aparece una vez como entrada y una vez como salida",
+        "Todos los flujos valen cero por separado",
+        "Cada arista se cuenta dos veces como entrada",
+        "Una red no puede dar lugar a una ecuación"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Si la suma de cada columna de una matriz de consumo no negativa es menor que 1, ¿qué se puede concluir?",
+      "ok": 1,
+      "why": "La suma máxima de columna es una cota superior del radio espectral.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "A = I",
+        "Su radio espectral es menor que 1",
+        "Su determinante es negativo",
+        "Tiene que ser simétrica"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "Si los coeficientes directos no cambian y x resuelve (I − A)x = d, ¿qué producción bruta resuelve el modelo para la demanda 2d?",
+      "ok": 2,
+      "why": "Las ecuaciones de balance son lineales en la producción y en la demanda.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "x/2",
+        "x², componente a componente",
+        "2x",
+        "x + d"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelos lineales: economía de insumo–producto (Leontief), redes y balanceo",
+      "q": "¿Qué observación restaría credibilidad a un modelo de coeficientes fijos para niveles elevados de producción?",
+      "ok": 3,
+      "why": "El modelo supone los mismos insumos por unidad en todo el intervalo considerado.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "La producción y la demanda se expresan en las mismas unidades",
+        "Los cocientes medidos se mantienen estables",
+        "Las entradas y salidas totales cuadran",
+        "Las proporciones de los insumos cambian bruscamente al alcanzar el límite de capacidad"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matriz de consumo",
+      "b": "Insumos por dólar de producción."
+    },
+    {
+      "f": "Modelo de Leontief",
+      "b": "x = Ax + d"
+    },
+    {
+      "f": "Inversa de Leontief",
+      "b": "(I − A)⁻¹, requerimientos totales."
+    },
+    {
+      "f": "Modelo ampliado",
+      "b": "huella = e·x."
+    },
+    {
+      "f": "Balance de flujo",
+      "b": "Entrada = salida en cada nodo."
+    },
+    {
+      "f": "Sistema homogéneo",
+      "b": "Ax = 0"
+    },
+    {
+      "f": "Demanda final",
+      "b": "Demanda externa a los sectores productivos modelados, representada por d."
+    },
+    {
+      "f": "Producción bruta",
+      "b": "Producción necesaria para atender tanto la demanda final como el uso intermedio modelado."
+    },
+    {
+      "f": "Demanda intermedia",
+      "b": "Insumos que se consumen al producir dentro del sistema modelado, representados por Ax."
+    },
+    {
+      "f": "Lista de cantidades físicas de materiales",
+      "b": "Lista de las cantidades de insumos directos necesarias para obtener una cantidad dada de producción."
+    },
+    {
+      "f": "Índice del sector proveedor",
+      "b": "Índice de fila de un coeficiente aᵢⱼ."
+    },
+    {
+      "f": "Índice del sector productor",
+      "b": "Índice de columna de un coeficiente aᵢⱼ."
+    },
+    {
+      "f": "Intensidad de la huella ambiental",
+      "b": "Impacto previsto por el modelo por unidad de producción de un sector, por ejemplo en kg CO₂ por dólar."
+    },
+    {
+      "f": "Requerimientos directos frente a requerimientos totales",
+      "b": "Los requerimientos directos cuentan los insumos inmediatos; los totales incluyen los de etapas anteriores."
+    },
+    {
+      "f": "Conservación con acumulación",
+      "b": "El caudal de entrada menos el de salida es igual a la tasa de acumulación cuando no hay otros aportes ni pérdidas."
+    },
+    {
+      "f": "Matriz de incidencia",
+      "b": "Matriz con signo que indica qué arista orientada entra o sale de cada nodo."
+    },
+    {
+      "f": "Flujo a través del límite",
+      "b": "Transferencia que cruza el límite del sistema modelado, en vez de ir de un nodo del modelo a otro."
+    },
+    {
+      "f": "Coeficientes de ajuste",
+      "b": "Números que multiplican las fórmulas de las especies sin alterarlas, para conservar cada tipo de átomo."
+    },
+    {
+      "f": "Hipótesis de coeficientes fijos",
+      "b": "Se supone que las proporciones de los insumos son constantes en todo el intervalo de funcionamiento estudiado."
+    },
+    {
+      "f": "Producción bruta factible",
+      "b": "Solución compatible con restricciones como la producción no negativa y, si se modela, el límite de capacidad."
+    }
+  ]
+}

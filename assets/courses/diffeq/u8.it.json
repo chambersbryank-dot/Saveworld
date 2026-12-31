@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "A che cosa è proporzionale l’errore globale del metodo di Eulero?",
+      "opts": [
+        "h",
+        "h²",
+        "h⁴",
+        "1/h"
+      ],
+      "ok": 0,
+      "why": "Il metodo è del primo ordine.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Qual è l’ordine di RK4?",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 2,
+      "why": "L’errore è proporzionale a h⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Quale sarebbe circa la temperatura media della Terra senza effetto serra?",
+      "opts": [
+        "288 K",
+        "255 K",
+        "273 K",
+        "300 K"
+      ],
+      "ok": 1,
+      "why": "σT⁴ = 241 W/m².",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Di quale fattore si riduce all’incirca l’errore di RK4 dimezzando h?",
+      "opts": [
+        "2",
+        "4",
+        "16",
+        "32"
+      ],
+      "ok": 2,
+      "why": "2⁴.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems"
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Per y′ = t+y, y(0)=2 e h=0.25, qual è il primo valore calcolato con il metodo di Eulero esplicito?",
+      "ok": 3,
+      "why": "La pendenza iniziale è 2, quindi l’incremento è 0.25·2 = 0.5.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2.25",
+        "2.5625",
+        "3",
+        "2.5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Per y′ = −2y, y(0)=5 e h=0.2, che valore dà il metodo di Eulero esplicito in t=0.4?",
+      "ok": 1,
+      "why": "A ogni passo il valore corrente si moltiplica per 1−2(0.2)=0.6; dopo due passi si ottiene 5(0.6)²=1.8.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "3",
+        "1.8",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Da t=1 a t=2.5, su una griglia uniforme con h=0.25, quanti passi sono necessari?",
+      "ok": 3,
+      "why": "L’intervallo di tempo è 1.5 e ognuno dei sei passi aggiunge 0.25.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "5",
+        "7",
+        "10",
+        "6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Per y′ = 3, y(0)=−2, quali valori di Eulero sulla griglia sono esatti, trascurando l’arrotondamento?",
+      "ok": 0,
+      "why": "Una derivata costante produce una variazione lineare esatta in ciascun intervallo.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Tutti i valori sulla griglia",
+        "Solo il valore iniziale",
+        "Solo il valore dopo il primo passo",
+        "Solo i valori dei passi di indice pari"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Per y′ = t con t₀ = 2, quale pendenza usa Eulero esplicito al primo passo?",
+      "ok": 0,
+      "why": "Eulero esplicito valuta f all’inizio del passo.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "2",
+        "2+h",
+        "2+h/2",
+        "h"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Con il metodo di Eulero migliorato per y′ = y, y(0)=1, h=0.2, quanto vale y₁?",
+      "ok": 1,
+      "why": "Le due pendenze sono 1 e 1.2. Moltiplica la loro media, 1.1, per 0.2 e aggiungi 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "1.40",
+        "1.22",
+        "1.20",
+        "1.24"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Quale stato si usa per calcolare la seconda pendenza nel metodo di Eulero migliorato?",
+      "ok": 2,
+      "why": "Il predittore esplicito calcola lo stato al termine del passo prima dell’aggiornamento correttivo.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Di nuovo lo stato iniziale, ma al tempo finale del passo",
+        "La soluzione esatta al punto medio",
+        "Lo stato finale previsto",
+        "Lo stato finale corretto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Nell’RK4 classico, quali stadi hanno peso 2 quando il fattore complessivo è h/6?",
+      "ok": 3,
+      "why": "I quattro pesi delle pendenze sono 1, 2, 2 e 1.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Il primo e il secondo",
+        "Il terzo e il quarto",
+        "Il primo e il quarto",
+        "Il secondo e il terzo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Perché di solito le due pendenze al tempo intermedio dell’RK4 classico sono diverse?",
+      "ok": 0,
+      "why": "Il tempo intermedio è lo stesso, ma lo stato di prova è calcolato a partire da una diversa pendenza precedente.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Gli stati di prova sono diversi",
+        "Usano istanti diversi",
+        "Usano due equazioni indipendenti",
+        "Il secondo punto intermedio è sempre fuori dall’intervallo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Qual è il valore assoluto dell’errore globale in un dato istante della griglia?",
+      "ok": 1,
+      "why": "L’errore globale confronta l’effetto complessivo della sequenza di approssimazioni con la soluzione esatta.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "La variazione del secondo membro dell’equazione dall’ultimo passo",
+        "La distanza tra la soluzione esatta e l’approssimazione numerica accumulata",
+        "La differenza tra gli ultimi due valori numerici",
+        "Il solo errore del primo passo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Nel regime asintotico, per una soluzione sufficientemente regolare, come cambia un errore globale del secondo ordine se h viene ridotto di un fattore tre?",
+      "ok": 2,
+      "why": "Il termine principale dell’errore è proporzionale a h² e (1/3)²=1/9.",
+      "src": "https://digitalcommons.trinity.edu/mono/8/",
+      "srcName": ". Trinity University Digital Commons, Elementary differential equations with boundary value problems",
+      "opts": [
+        "Si riduce a circa un ventisettesimo",
+        "Diventa circa tre volte maggiore",
+        "Si riduce a circa un nono",
+        "Si riduce a circa un terzo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Quale passo dà un fattore di decadimento non negativo e strettamente minore di uno applicando il metodo di Eulero esplicito a y′ = −4y?",
+      "ok": 3,
+      "why": "Il fattore di aggiornamento è 1−4h. Solo h=0.2 dà un valore in [0,1).",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "h=0.3",
+        "h=0.5",
+        "h=1",
+        "h=0.2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Per y′ = −2y con h=0.75, che cosa produce Eulero esplicito a partire da un valore iniziale positivo?",
+      "ok": 0,
+      "why": "Il fattore di aggiornamento è 1−2(0.75)=−0.5: negativo e minore di uno in valore assoluto.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Valori di segno alterno e modulo decrescente",
+        "Valori positivi e modulo decrescente",
+        "Valori di segno alterno e modulo crescente",
+        "Una successione costante"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Quale confronto fra due temperature finali calcolate è utile per studiare l’effetto di ridurre il passo?",
+      "ok": 1,
+      "why": "Per isolare l’effetto del passo, tieni fissi il modello, i dati iniziali e l’istante finale.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Parametri del modello diversi e stesso passo",
+        "Stesso modello e stesso istante finale, con passi diversi",
+        "Stesso numero di passi, ma istanti finali diversi",
+        "Temperature iniziali diverse e stesso metodo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "In θ′ = −θ/(4 ore), quali unità devono avere le pendenze se θ è un’anomalia termica in °C?",
+      "ok": 2,
+      "why": "La derivata di un’anomalia di temperatura rispetto al tempo ha unità di temperatura divisa per tempo.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "°C² per ora",
+        "Adimensionale",
+        "°C per ora",
+        "Ore per °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Metodi numerici",
+      "q": "Due passi diversi danno valori quasi uguali per un modello termico semplificato. Che cosa basta a stabilire questo risultato?",
+      "ok": 3,
+      "why": "La concordanza numerica è una verifica della discretizzazione. Non dimostra che l’equazione differenziale o i suoi dati siano realistici.",
+      "src": "https://www.jirka.org/diffyqs/html/numer_section.html",
+      "srcName": "Notes on Diffy Qs, 1.7",
+      "opts": [
+        "Il modello riproduce esattamente il mondo fisico",
+        "Tutti i parametri in ingresso sono noti con precisione",
+        "L’errore numerico è nullo in ogni punto intermedio",
+        "Concordanza con quel raffinamento, non con le osservazioni"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Metodo di Eulero",
+      "b": "y + h f."
+    },
+    {
+      "f": "Metodo di Eulero migliorato",
+      "b": "Media di due pendenze; ordine 2."
+    },
+    {
+      "f": "RK4",
+      "b": "Quattro pendenze; ordine 4."
+    },
+    {
+      "f": "Passo di integrazione",
+      "b": "h; verifica la convergenza dimezzandolo."
+    },
+    {
+      "f": "Modello di bilancio energetico",
+      "b": "C T′ = S(1 − α) − εσT⁴."
+    },
+    {
+      "f": "Scala temporale climatica",
+      "b": "τ = C/λ."
+    },
+    {
+      "f": "Indice del punto della griglia",
+      "b": "L’intero n individua l’istante tₙ e il corrispondente stato approssimato yₙ."
+    },
+    {
+      "f": "Prodotto di pendenza e passo h",
+      "b": "Una derivata moltiplicata per un passo temporale ha le stesse unità della variazione di stato."
+    },
+    {
+      "f": "Predizione nel metodo di Eulero migliorato",
+      "b": "Stato finale di prova calcolato con Eulero esplicito per valutare la seconda pendenza."
+    },
+    {
+      "f": "Correzione nel metodo di Eulero migliorato",
+      "b": "Aggiorna lo stato di partenza usando la media delle pendenze nello stato iniziale e nello stato finale di prova."
+    },
+    {
+      "f": "Coppia di stadi intermedi di RK4",
+      "b": "Le due valutazioni interne della pendenza avvengono allo stesso istante, ma in genere in stati di prova diversi."
+    },
+    {
+      "f": "Confronto degli estremi al diminuire del passo",
+      "b": "Confronta le approssimazioni allo stesso istante fisico, con lo stesso modello e lo stesso stato iniziale."
+    },
+    {
+      "f": "Errore locale di troncamento",
+      "b": "Scarto dopo un singolo passo in aritmetica esatta, partendo dal valore esatto."
+    },
+    {
+      "f": "Errore numerico globale",
+      "b": "Scarto fra lo stato approssimato ottenuto dopo tutti i passi e la soluzione esatta in un istante assegnato della griglia."
+    },
+    {
+      "f": "Ordine asintotico",
+      "b": "Con passi abbastanza piccoli e sufficiente regolarità, il termine principale dell’errore globale è proporzionale a h elevato all’ordine indicato."
+    },
+    {
+      "f": "Fattore di decadimento di Eulero",
+      "b": "Per y′ = −ay con a costante, un passo di Eulero esplicito moltiplica lo stato per 1−ah."
+    },
+    {
+      "f": "Decadimento numerico con alternanza di segno",
+      "b": "Un fattore di passo negativo e di modulo inferiore a uno produce segni alterni e moduli decrescenti."
+    },
+    {
+      "f": "Errore di modello ed errore di discretizzazione",
+      "b": "Neppure un’integrazione esatta può correggere un modello che trascura processi fisici rilevanti."
+    },
+    {
+      "f": "Conservazione delle cifre durante il calcolo",
+      "b": "Mantieni cifre aggiuntive durante il calcolo, affinché l’errore di arrotondamento non nasconda la convergenza al diminuire del passo."
+    },
+    {
+      "f": "Verifica dell’equilibrio di un bilancio energetico",
+      "b": "Per mantenere una temperatura costante, i flussi energetici netti in entrata e in uscita devono bilanciarsi."
+    }
+  ]
+}

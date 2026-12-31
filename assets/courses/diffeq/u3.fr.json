@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quelles solutions correspondent aux racines 2 ± 3i ?",
+      "opts": [
+        "e^(2t), e^(3t)",
+        "e^(2t)cos 3t, e^(2t)sin 3t",
+        "cos 2t",
+        "te^(2t)"
+      ],
+      "ok": 1,
+      "why": "α = 2, β = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quelle est la pulsation propre de mx″ + kx = 0 ?",
+      "opts": [
+        "k/m",
+        "√(k/m)",
+        "m/k",
+        "√(mk)"
+      ],
+      "ok": 1,
+      "why": "r² = −k/m.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quelle valeur de c correspond à l’amortissement critique ?",
+      "opts": [
+        "√(mk)",
+        "2√(mk)",
+        "mk",
+        "k/m"
+      ],
+      "ok": 1,
+      "why": "Le discriminant est nul.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel est le régime de y″ + 2y′ + y = 0 ?",
+      "opts": [
+        "Sous-amorti",
+        "Critique",
+        "Suramorti",
+        "Non amorti"
+      ],
+      "ok": 1,
+      "why": "Le polynôme caractéristique a une racine double.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel est le polynôme caractéristique de 2x″ + 3x′ + x = 0 ?",
+      "ok": 3,
+      "why": "En posant x = eʳᵗ, on obtient x′ = reʳᵗ et x″ = r²eʳᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "2r + 3 + r²",
+        "r² + 3r + 2",
+        "2r³ + 3r² + r",
+        "2r² + 3r + 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quelles sont les racines de r² + 5r + 6 = 0 ?",
+      "ok": 0,
+      "why": "Factorisez le polynôme sous la forme (r + 2)(r + 3).",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−2 et −3",
+        "2 et 3",
+        "−1 et −6",
+        "−5 et −6"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel couple est formé de solutions indépendantes de y″−4y=0 ?",
+      "ok": 2,
+      "why": "Les racines sont 2 et −2 : prenez une exponentielle pour chacune des deux racines distinctes.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ et 3e²ᵗ",
+        "1 et 2t",
+        "e²ᵗ et e⁻²ᵗ",
+        "cos 2t et sin 2t"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel couple convient à une racine double r = 3 ?",
+      "ok": 2,
+      "why": "Pour une racine double, la multiplication par t fournit une deuxième solution indépendante.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "cos 3t et sin 3t",
+        "3t et t³",
+        "e³ᵗ et te³ᵗ",
+        "e³ᵗ et 2e³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quelle forme réelle de solution les racines −3 ± 2i donnent-elles ?",
+      "ok": 3,
+      "why": "La partie réelle détermine l’exponentielle, et la valeur absolue de la partie imaginaire détermine le sinus et le cosinus.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "e²ᵗ(A cos 3t + B sin 3t)",
+        "e⁻²ᵗ(A cos 3t + B sin 3t)",
+        "A e⁻³ᵗ + B e²ᵗ",
+        "e⁻³ᵗ(A cos 2t + B sin 2t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Si x=e⁻ᵗ(A cos 2t+B sin 2t), alors combien vaut x′(0) ?",
+      "ok": 0,
+      "why": "La dérivée de l’exponentielle contribue −A, et celle du sinus contribue 2B.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_ccsol.html",
+      "srcName": "Notes on Diffy Qs, 2.2",
+      "opts": [
+        "−A + 2B",
+        "2A − B",
+        "−A − 2B",
+        "A + 2B"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Pourquoi faut-il deux valeurs initiales pour un problème de Cauchy typique du second ordre ?",
+      "ok": 2,
+      "why": "Une solution de l’équation homogène du second ordre possède deux constantes libres sur l’intervalle considéré.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "Elles indiquent si l’équation est séparable.",
+        "Elles annulent toujours le régime transitoire.",
+        "Elles déterminent deux constantes indépendantes.",
+        "L’une détermine l’ordre et l’autre la force."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Pour x″+16x=0 et un temps exprimé en secondes, combien de temps sépare deux maxima successifs d’une oscillation libre non nulle ?",
+      "ok": 3,
+      "why": "La pulsation vaut 4 rad/s ; la période vaut donc 2π/4.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4 s",
+        "2π s",
+        "π/8 s",
+        "π/2 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel est le régime de x″+2x′+5x=0 si cette équation modélise un ressort avec amortissement ?",
+      "ok": 0,
+      "why": "Le discriminant vaut 4−20 < 0 et le coefficient d’amortissement est positif.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Sous-amorti",
+        "Critique",
+        "Suramorti",
+        "Non amorti"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Pour m=2 et k=8 en unités SI cohérentes, quelle valeur de c correspond à l’amortissement critique ?",
+      "ok": 0,
+      "why": "Appliquez c=2√(mk)=2√16=8.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "8 N·s/m",
+        "4 N·s/m",
+        "16 N·s/m",
+        "2 N·s/m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Quel choix de paramètres décrit un mouvement libre sans perte d’énergie dans le modèle idéal masse-ressort ?",
+      "ok": 2,
+      "why": "Un coefficient d’amortissement visqueux positif dissipe l’énergie mécanique ; c=0 supprime ce terme.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "m=0, c>0, k>0",
+        "m>0, c>0, k>0",
+        "m>0, c=0, k>0",
+        "m>0, c>0, k=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Pour x″+6x′+13x=0, quel est le facteur exponentiel de l’enveloppe ?",
+      "ok": 3,
+      "why": "La partie réelle de −3 ± 2i vaut −3.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "e⁻²ᵗ",
+        "e⁻⁶ᵗ",
+        "e³ᵗ",
+        "e⁻³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Pour y″+y=0 avec y(0)=0 et y′(0)=0, que donne l’unicité ?",
+      "ok": 3,
+      "why": "La solution nulle vérifie les deux conditions et le théorème d’unicité exclut toute autre solution.",
+      "src": "https://www.jirka.org/diffyqs/html/solinear_section.html",
+      "srcName": "Notes on Diffy Qs, 2.1",
+      "opts": [
+        "y=sin t.",
+        "y=cos t.",
+        "Il existe une infinité de solutions non nulles.",
+        "y est identiquement nulle."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "La pulsation d’un oscillateur non amorti de masse fixe m et de raideur k est √(k/m). Si k quadruple, que devient la pulsation ?",
+      "ok": 0,
+      "why": "La racine carrée transforme une raideur multipliée par quatre en une pulsation multipliée par deux.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Elle double.",
+        "Elle quadruple.",
+        "Elle est divisée par deux.",
+        "Elle ne change pas."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Dans une réponse libre amortie dont les racines sont −1±4i, quelle valeur donne la pulsation en rad/s ?",
+      "ok": 1,
+      "why": "La valeur absolue de la partie imaginaire, 4, est la pulsation ; 4/(2π) donne la fréquence en cycles par seconde.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "4/(2π)",
+        "4",
+        "1",
+        "√17"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Équations linéaires du second ordre et oscillations",
+      "q": "Une solution numérique semble croître indéfiniment pour un oscillateur homogène avec m,c,k>0. Que faut-il vérifier ?",
+      "ok": 2,
+      "why": "Avec un amortissement et une raideur positifs, la réponse libre décroît ; une croissance suggère une erreur de modélisation ou de calcul numérique.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_mv.html",
+      "srcName": "Notes on Diffy Qs, 2.4",
+      "opts": [
+        "Si le déplacement est toujours positif.",
+        "Si la position initiale est sans effet.",
+        "Le signe du coefficient d’amortissement et la stabilité de la méthode numérique.",
+        "Si la période analytique peut être négative."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équation caractéristique",
+      "b": "ar² + br + c = 0."
+    },
+    {
+      "f": "Principe de superposition",
+      "b": "Une somme de solutions reste une solution dans le cas linéaire homogène."
+    },
+    {
+      "f": "Racine double",
+      "b": "(c₁ + c₂t)e^(rt)."
+    },
+    {
+      "f": "Pulsation propre",
+      "b": "ω₀ = √(k/m)."
+    },
+    {
+      "f": "Régime sous-amorti",
+      "b": "Les oscillations persistent mais leur amplitude décroît."
+    },
+    {
+      "f": "Amortissement critique",
+      "b": "c = 2√(mk)."
+    },
+    {
+      "f": "Réponse libre",
+      "b": "Mouvement dû au déplacement initial ou à la vitesse initiale, sans excitation extérieure."
+    },
+    {
+      "f": "État d’un oscillateur du second ordre",
+      "b": "Le déplacement et la vitesse déterminent ensemble le mouvement libre ultérieur dans le modèle linéaire."
+    },
+    {
+      "f": "Enveloppe d’oscillation",
+      "b": "Facteur exponentiel qui multiplie le sinus et le cosinus dans le cas de racines complexes."
+    },
+    {
+      "f": "Discriminant du polynôme masse-ressort",
+      "b": "c²−4mk ; son signe distingue les différents régimes de la réponse libre amortie."
+    },
+    {
+      "f": "Amortissement positif en régime sous-amorti",
+      "b": "L’enveloppe de l’amplitude décroît alors même que la trajectoire continue d’osciller dans le modèle idéal."
+    },
+    {
+      "f": "Réponse libre suramortie",
+      "b": "Somme de deux exponentielles décroissantes issues de racines négatives distinctes ; pas d’oscillation."
+    },
+    {
+      "f": "Pulsation non amortie",
+      "b": "√(k/m) pour un ressort linéaire idéal sans frottement."
+    },
+    {
+      "f": "Pulsation des oscillations amorties",
+      "b": "Valeur absolue de la partie imaginaire d’une racine caractéristique complexe."
+    },
+    {
+      "f": "Période et pulsation",
+      "b": "Pour une sinusoïde, le produit de la période par la pulsation vaut 2π."
+    },
+    {
+      "f": "Condition initiale sur la vitesse d’une réponse libre",
+      "b": "Dériver la solution complète du déplacement ; ne pas omettre la dérivée de l’enveloppe."
+    },
+    {
+      "f": "Indépendance de deux solutions",
+      "b": "Vérifier qu’aucune des deux solutions proposées n’est un multiple constant de l’autre."
+    },
+    {
+      "f": "Unité de la raideur du ressort",
+      "b": "Force par unité de déplacement, généralement en N/m."
+    },
+    {
+      "f": "Unité du coefficient d’amortissement visqueux",
+      "b": "Force par unité de vitesse, généralement en N·s/m."
+    },
+    {
+      "f": "Stabilité associée à deux racines caractéristiques distinctes",
+      "b": "Si les deux racines ont une partie réelle strictement négative, toute réponse libre tend vers zéro."
+    }
+  ]
+}

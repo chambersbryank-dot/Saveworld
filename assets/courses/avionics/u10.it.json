@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Quale elenco nomina i quattro metodi di verifica?",
+      "opts": [
+        "Progettare, verniciare, spedire, lanciare",
+        "Pianificare, comprare, costruire, vendere",
+        "Massa, potenza, dati, costo",
+        "Prova, analisi, ispezione, dimostrazione"
+      ],
+      "ok": 3,
+      "why": "Ogni requisito ne riceve almeno uno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Un requisito dice che l’involucro deve essere verniciato di bianco. Il modo più semplice per verificarlo è…",
+      "opts": [
+        "un albero dei guasti",
+        "una prova di vibrazione",
+        "l’ispezione",
+        "un volo"
+      ],
+      "ok": 2,
+      "why": "Basta guardare.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Un satellite deve sopravvivere 15 anni in orbita. Prima del lancio, qual è il mezzo principale per verificarlo?",
+      "opts": [
+        "l’ispezione",
+        "un sondaggio tra i clienti",
+        "un’attesa di 15 anni",
+        "l’analisi"
+      ],
+      "ok": 3,
+      "why": "I modelli sono sostenuti da prove più rapide sulle parti.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Perché integrare un sistema un passo alla volta?",
+      "opts": [
+        "Rende il sistema più leggero",
+        "Evita ogni prova",
+        "Un nuovo problema indica l’ultima cosa aggiunta",
+        "Usa meno parti"
+      ],
+      "ok": 2,
+      "why": "Unire tutto insieme nasconde la causa.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "In una prova hardware-in-the-loop, che cosa si simula?",
+      "opts": [
+        "Il computer di volo stesso",
+        "Il rapporto finale",
+        "Gli ingegneri di prova",
+        "Il mondo esterno e i suoi segnali dei sensori"
+      ],
+      "ok": 3,
+      "why": "Il computer reale esegue il software reale.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Un progetto ha 200 requisiti e ne ha verificati 170. La sua copertura è…",
+      "opts": [
+        "85%",
+        "117%",
+        "70%",
+        "30%"
+      ],
+      "ok": 0,
+      "why": "170/200 = 0.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Un piano di prova ha 4 guasti, 3 velocità e 6 quote. Quante prove richiedono tutte le combinazioni?",
+      "opts": [
+        "18",
+        "24",
+        "72",
+        "13"
+      ],
+      "ok": 2,
+      "why": "4 × 3 × 6 = 72.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Una prova trova un guasto e il team lo corregge. Che cosa deve succedere dopo?",
+      "opts": [
+        "Si chiude subito il rapporto",
+        "Si ripete la prova, e ogni altra che la correzione può toccare",
+        "Si cancella il requisito",
+        "Si spedisce l’unità"
+      ],
+      "ok": 1,
+      "why": "Una correzione può rompere qualcosa che funzionava.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "«Provare come si vola» significa…",
+      "opts": [
+        "provare in condizioni il più possibile vicine alla missione",
+        "lasciare che i piloti scrivano le prove",
+        "provare solo durante il volo",
+        "saltare le prove a terra"
+      ],
+      "ok": 0,
+      "why": "Piccole differenze tra prova e volo possono nascondere guasti.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "La NASA dice che Dragonfly sarà lanciato non prima del 2028 e arriverà su Titano nel 2034. Quanto dura il viaggio, arrotondato all’anno più vicino?",
+      "opts": [
+        "3 anni",
+        "6 anni",
+        "10 anni",
+        "16 anni"
+      ],
+      "ok": 1,
+      "why": "2034 − 2028 = 6.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Una missione progettata per 5 anni funziona per 12. La sua vita è stata estesa di un fattore…",
+      "opts": [
+        "0.42",
+        "2.4",
+        "7",
+        "1.7"
+      ],
+      "ok": 1,
+      "why": "12/5 = 2.4.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Che cos’è la messa in servizio?",
+      "opts": [
+        "Pagare il team di vendita",
+        "Togliere un satellite dall’orbita",
+        "Controllare e regolare un sistema dopo che inizia a operare",
+        "Scrivere il primo requisito"
+      ],
+      "ok": 2,
+      "why": "Per i satelliti sono le prime settimane o i primi mesi dopo il lancio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Dieci unità superano una prova senza guasti. Che cosa prova sull’affidabilità?",
+      "opts": [
+        "Solo che è improbabile che sia molto bassa",
+        "Che è esattamente 1",
+        "Che nessuna unità si guasterà mai",
+        "Proprio nulla"
+      ],
+      "ok": 0,
+      "why": "Con R = 0.80, tutte e dieci la supererebbero circa l’11% delle volte.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Quale documento collega ogni requisito alla sua prova documentale?",
+      "opts": [
+        "Una matrice di verifica",
+        "Un bilancio di massa",
+        "Un elenco del personale",
+        "Una finestra di lancio"
+      ],
+      "ok": 0,
+      "why": "Indica il metodo, il risultato e lo stato.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Un requisito non può essere rispettato, ma la missione può conviverci. Il permesso formale si chiama…",
+      "opts": [
+        "cancello di fase",
+        "margine",
+        "deroga",
+        "baseline"
+      ],
+      "ok": 2,
+      "why": "Registra chi ha accettato il rischio e perché.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Perché un cambiamento tardivo in un progetto è così costoso?",
+      "opts": [
+        "I requisiti spariscono",
+        "Gli ingegneri dimenticano il progetto",
+        "Le parti tardive sono più pesanti",
+        "Il lavoro finito va rifatto e provato di nuovo"
+      ],
+      "ok": 3,
+      "why": "Lo stesso cambiamento sulla carta sarebbe costato poco.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "La NASA dice che, nelle prime simulazioni, il team di Dragonfly ha fatto girare…",
+      "opts": [
+        "tutti e otto i rotori",
+        "l’intero veicolo spaziale",
+        "un giroscopio",
+        "un solo rotore"
+      ],
+      "ok": 3,
+      "why": "Poi le capacità sono state aggiunte una dopo l’altra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Due sistemi hanno lo stesso MTBF. Quello con il tempo di riparazione più breve ha…",
+      "opts": [
+        "la disponibilità più alta",
+        "la disponibilità più bassa",
+        "più guasti",
+        "l’affidabilità più bassa"
+      ],
+      "ok": 0,
+      "why": "A = MTBF/(MTBF + MTTR).",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Che cosa deve fare un team con le lezioni apprese?",
+      "opts": [
+        "Tenerle segrete",
+        "Scriverle e usarle nel progetto successivo",
+        "Cancellarle dopo il lancio",
+        "Aspettare che qualcuno chieda"
+      ],
+      "ok": 1,
+      "why": "Il manuale della NASA è nato da lezioni come queste.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Integrazione, verifica e operazioni",
+      "q": "Quale di queste riguarda la validazione e non la verifica?",
+      "opts": [
+        "Si misura il suo consumo di potenza",
+        "Alcuni piloti provano lo schermo e dicono se li aiuta",
+        "Si confronta il suo connettore con il disegno",
+        "Si pesa lo schermo rispetto al suo limite"
+      ],
+      "ok": 1,
+      "why": "La validazione chiede se gli utenti reali ottengono ciò che serve loro.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Verifica mediante prova",
+      "b": "Misurare in condizioni controllate."
+    },
+    {
+      "f": "Verifica mediante analisi",
+      "b": "Mostrarlo con calcoli o modelli."
+    },
+    {
+      "f": "Verifica mediante ispezione",
+      "b": "Guardarlo."
+    },
+    {
+      "f": "Verifica mediante dimostrazione",
+      "b": "Mostrarlo in funzione."
+    },
+    {
+      "f": "Integrazione incrementale",
+      "b": "Aggiungere un pezzo alla volta e provare."
+    },
+    {
+      "f": "Hardware-in-the-loop",
+      "b": "Computer e software reali, mondo simulato."
+    },
+    {
+      "f": "Iniezione di guasti",
+      "b": "Provocare apposta dei guasti in una prova."
+    },
+    {
+      "f": "Matrice di verifica",
+      "b": "Requisito, metodo, evidenza, stato."
+    },
+    {
+      "f": "Copertura",
+      "b": "Requisiti verificati divisi per tutti i requisiti."
+    },
+    {
+      "f": "Prova di regressione",
+      "b": "Ripetere vecchie prove dopo un cambiamento."
+    },
+    {
+      "f": "Messa in servizio",
+      "b": "I controlli dopo che un sistema inizia a operare."
+    },
+    {
+      "f": "Prova senza guasti, 90% di confidenza",
+      "b": "n = ln(0.10)/ln(R), arrotondato per eccesso."
+    },
+    {
+      "f": "Unità necessarie per mostrare 0.95 con il 90% di confidenza",
+      "b": "45, senza guasti."
+    },
+    {
+      "f": "Provare come si vola",
+      "b": "Provare in condizioni vicine alla missione."
+    },
+    {
+      "f": "Deroga",
+      "b": "Il permesso formale di non rispettare un requisito."
+    },
+    {
+      "f": "Rapporto di estensione della vita",
+      "b": "Vita effettiva divisa per vita di progetto."
+    },
+    {
+      "f": "Dragonfly: lancio e arrivo",
+      "b": "Non prima del 2028; Titano nel 2034."
+    },
+    {
+      "f": "Materiali di consumo di Landsat 9",
+      "b": "Almeno 10 anni, per una vita di progetto di 5 anni."
+    },
+    {
+      "f": "Costo di un cambiamento",
+      "b": "Cresce man mano che il progetto avanza."
+    },
+    {
+      "f": "Lezioni apprese",
+      "b": "Note che evitano al team successivo di ripetere un errore."
+    }
+  ]
+}

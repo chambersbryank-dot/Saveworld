@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Che cosa rende verificabile un requisito?",
+      "opts": [
+        "Un numero, un’unità e un modo per controllarlo",
+        "Un testo lungo e dettagliato",
+        "Un disegno del progetto",
+        "Il nome di un fornitore"
+      ],
+      "ok": 0,
+      "why": "Senza questi, nessuno può dire se è stato rispettato.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Una scatola è stimata in 8 kg e allocata con un margine del 25%. La sua allocazione è…",
+      "opts": [
+        "6 kg",
+        "8.25 kg",
+        "10 kg",
+        "33 kg"
+      ],
+      "ok": 2,
+      "why": "8 × 1.25 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Una radio deve inviare 200 Mbit/s e può inviarne 260 Mbit/s. Il suo margine sulla necessità è…",
+      "opts": [
+        "60%",
+        "130%",
+        "30%",
+        "23%"
+      ],
+      "ok": 2,
+      "why": "(260 − 200)/200 = 0.30.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Il lato sinistro del modello a V va…",
+      "opts": [
+        "dalle operazioni alla dismissione",
+        "dalle prove alle operazioni",
+        "dalle parti al sistema finito",
+        "dalle esigenze al progetto dettagliato"
+      ],
+      "ok": 3,
+      "why": "Scompone il problema; il lato destro lo ricompone.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "A quale domanda risponde la validazione?",
+      "opts": [
+        "Abbiamo costruito la cosa giusta?",
+        "Abbiamo scritto abbastanza documenti?",
+        "L’abbiamo costruita bene?",
+        "Siamo rimasti nel budget?"
+      ],
+      "ok": 0,
+      "why": "La verifica controlla i requisiti; la validazione controlla ciò che serve davvero agli utenti.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Quale affermazione è un requisito e non una scelta di progetto?",
+      "opts": [
+        "L’antenna deve essere fatta dal nostro fornitore",
+        "Il software deve essere scritto in C",
+        "Il sistema deve usare un circuito stampato blu",
+        "Il sistema deve misurare la quota entro 5 m"
+      ],
+      "ok": 3,
+      "why": "Dice che cosa serve e lascia aperto come farlo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Uno studio di compromesso dà al costo un peso di 0.4 e alla sicurezza un peso di 0.6. Un’opzione ottiene 5 sul costo e 10 sulla sicurezza. Il suo totale è…",
+      "opts": [
+        "8.0",
+        "15",
+        "6.0",
+        "7.5"
+      ],
+      "ok": 0,
+      "why": "0.4 × 5 + 0.6 × 10 = 8.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "In uno studio di compromesso con quattro criteri, tre pesi sono 0.3, 0.3 e 0.2. Il quarto deve essere…",
+      "opts": [
+        "1.0",
+        "0.2",
+        "0.3",
+        "0.8"
+      ],
+      "ok": 1,
+      "why": "I pesi devono sommare a 1.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Una misura di prestazione tecnica è…",
+      "opts": [
+        "un valore chiave seguito rispetto alla sua allocazione",
+        "lo stipendio del team di prova",
+        "un elenco di disegni finiti",
+        "la data del lancio"
+      ],
+      "ok": 0,
+      "why": "Massa, potenza e velocità dati sono quelle tipiche.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Tre errori casuali indipendenti sono 2, 3 e 6 m. Combinati come radice della somma dei quadrati danno…",
+      "opts": [
+        "11 m",
+        "3.7 m",
+        "7 m",
+        "49 m"
+      ],
+      "ok": 2,
+      "why": "√(4 + 9 + 36) = √49 = 7.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Perché il margine è massimo all’inizio di un progetto?",
+      "opts": [
+        "Le prime parti sono le più pesanti",
+        "Le revisioni vietano i margini piccoli",
+        "Le prime stime sono le meno certe",
+        "All’inizio mancano i soldi"
+      ],
+      "ok": 2,
+      "why": "Man mano che il progetto si consolida, la stima può sbagliare di meno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Quattro passi di una catena durano 10, 20, 5 e 15 ms, uno dopo l’altro. Il ritardo totale è…",
+      "opts": [
+        "20 ms",
+        "27 ms",
+        "50 ms",
+        "12.5 ms"
+      ],
+      "ok": 2,
+      "why": "10 + 20 + 5 + 15 = 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Chi è uno stakeholder di un satellite meteorologico?",
+      "opts": [
+        "Solo i suoi proprietari",
+        "Solo la squadra di lancio",
+        "Solo l’azienda che lo costruisce",
+        "Chiunque lo usi, lo paghi o ne sia toccato"
+      ],
+      "ok": 3,
+      "why": "Anche i previsori e il pubblico hanno esigenze.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "La NASA indica almeno 400 scene al giorno come requisito per Landsat 9. Ne raccoglie circa 740. Quante volte il requisito è circa?",
+      "opts": [
+        "0.54",
+        "1.35",
+        "3.4",
+        "1.85"
+      ],
+      "ok": 3,
+      "why": "740/400 = 1.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Un’allocazione di potenza è di 300 W e la stima sale da 200 W a 240 W. Il margine sulla stima scende dal 50% al…",
+      "opts": [
+        "40%",
+        "25%",
+        "20%",
+        "10%"
+      ],
+      "ok": 1,
+      "why": "(300 − 240)/240 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Quale revisione mostra che un progetto dettagliato è pronto per essere costruito?",
+      "opts": [
+        "La revisione del concetto",
+        "La revisione di progetto critico",
+        "La revisione di prontezza al lancio",
+        "La revisione annuale del bilancio"
+      ],
+      "ok": 1,
+      "why": "La revisione di progetto preliminare viene prima.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Un requisito dice «almeno 0.99». Quale affidabilità misurata non lo rispetta?",
+      "opts": [
+        "0.985",
+        "0.999",
+        "0.995",
+        "0.990"
+      ],
+      "ok": 0,
+      "why": "0.985 è sotto 0.99.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Perché ogni requisito deve risalire a un’esigenza?",
+      "opts": [
+        "Perché i documenti siano più lunghi",
+        "Per poter saltare le prove",
+        "Perché i costi restino segreti",
+        "Perché nulla sia costruito senza una ragione"
+      ],
+      "ok": 3,
+      "why": "Un requisito senza un’esigenza all’origine aggiunge costo e non aiuta nessuno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Un piccolo cambiamento dei pesi ribalta il vincitore di uno studio di compromesso. Che cosa deve fare il team?",
+      "opts": [
+        "Togliere i pesi",
+        "Cercare dati migliori e concordare i pesi",
+        "Ignorare il cambiamento",
+        "Scegliere subito l’opzione più economica"
+      ],
+      "ok": 1,
+      "why": "Le opzioni sono troppo vicine perché decidano solo i punteggi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Il ciclo di vita dell’ingegneria dei sistemi e i requisiti",
+      "q": "Un’allocazione di massa ha lo 0% di margine rimasto e l’hardware non è ancora costruito. Qual è il rischio principale?",
+      "opts": [
+        "Le prove diventano impossibili",
+        "Qualsiasi crescita viola il requisito",
+        "La revisione sarà troppo breve",
+        "L’hardware sarà troppo leggero"
+      ],
+      "ok": 1,
+      "why": "Di solito le stime crescono prima che l’hardware sia finito.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Margine sulla necessità",
+      "b": "(Capacità − necessità)/necessità."
+    },
+    {
+      "f": "Allocazione con margine",
+      "b": "Stima × (1 + margine)."
+    },
+    {
+      "f": "Modello a V, lato sinistro",
+      "b": "Esigenze, requisiti, architettura, progetto."
+    },
+    {
+      "f": "Modello a V, lato destro",
+      "b": "Integrazione, verifica, validazione."
+    },
+    {
+      "f": "Un buon requisito",
+      "b": "Necessario, chiaro, fattibile e verificabile."
+    },
+    {
+      "f": "La verifica in una riga",
+      "b": "È stato costruito bene?"
+    },
+    {
+      "f": "La validazione in una riga",
+      "b": "È stata costruita la cosa giusta?"
+    },
+    {
+      "f": "Misura di prestazione tecnica (TPM)",
+      "b": "Un valore chiave seguito rispetto alla sua allocazione."
+    },
+    {
+      "f": "Punteggio pesato",
+      "b": "Somma di peso × punteggio."
+    },
+    {
+      "f": "Pesi in uno studio di compromesso",
+      "b": "Devono sommare a 1."
+    },
+    {
+      "f": "PDR",
+      "b": "Revisione di progetto preliminare: il progetto può rispettare i requisiti."
+    },
+    {
+      "f": "CDR",
+      "b": "Revisione di progetto critico: il progetto è pronto per la costruzione."
+    },
+    {
+      "f": "Errori casuali indipendenti",
+      "b": "Si combinano come radice della somma dei quadrati."
+    },
+    {
+      "f": "Ritardi in una catena",
+      "b": "Sommali."
+    },
+    {
+      "f": "«Deve»",
+      "b": "La parola che segna un requisito vincolante."
+    },
+    {
+      "f": "Tracciabilità",
+      "b": "Ogni requisito è collegato a un’esigenza e al suo controllo."
+    },
+    {
+      "f": "Requisito e risultato di Landsat 9",
+      "b": "Almeno 400 scene al giorno; circa 740 raccolte."
+    },
+    {
+      "f": "Perché i margini si riducono",
+      "b": "Le stime crescono mentre l’allocazione resta fissa."
+    },
+    {
+      "f": "Stakeholder",
+      "b": "Chiunque abbia un’esigenza o voce in capitolo sul sistema."
+    },
+    {
+      "f": "Primo passo di uno studio di compromesso",
+      "b": "Concordare i criteri e i loro pesi."
+    }
+  ]
+}

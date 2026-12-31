@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "The error of the central difference for a smooth function is proportional to…",
+      "opts": [
+        "h²",
+        "√h",
+        "1/h",
+        "h"
+      ],
+      "ok": 0,
+      "why": "The first-order terms cancel by symmetry.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Halving h in a forward difference multiplies the truncation error by about…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "1/16"
+      ],
+      "ok": 2,
+      "why": "It is first order.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Cutting h by 10 in a central difference multiplies the truncation error by about…",
+      "opts": [
+        "1/1000",
+        "1/10",
+        "1/2",
+        "1/100"
+      ],
+      "ok": 3,
+      "why": "It is second order: (1/10)².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "f(1) = 4, f(2) = 7 and f(3) = 12. The central difference for f′(2) is…",
+      "opts": [
+        "3",
+        "8",
+        "4",
+        "5"
+      ],
+      "ok": 2,
+      "why": "(12 − 4)/2 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "A function has f(1) = 4, f(2) = 7 and f(3) = 12. The second difference for f″(2) is…",
+      "opts": [
+        "8",
+        "4",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "12 − 14 + 4 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Why does the error of a difference formula grow when h is very small?",
+      "opts": [
+        "Rounding error is divided by h",
+        "The function stops being smooth",
+        "The order of the formula drops to zero",
+        "The Taylor series stops converging"
+      ],
+      "ok": 0,
+      "why": "The top of the fraction is a small difference of rounded numbers.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "In double precision, the best step for a forward difference with f and x near 1 is about…",
+      "opts": [
+        "10⁻²",
+        "10⁻⁸",
+        "1",
+        "10⁻¹⁶"
+      ],
+      "ok": 1,
+      "why": "It is about √ε = 1.49 × 10⁻⁸.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "In double precision, the best step for a central first difference with f and x near 1 is about…",
+      "opts": [
+        "6 × 10⁻²",
+        "6 × 10⁻¹²",
+        "6 × 10⁻⁶",
+        "6 × 10⁻¹⁶"
+      ],
+      "ok": 2,
+      "why": "It is about the cube root of ε.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Which formula is exact for every quadratic, apart from rounding?",
+      "opts": [
+        "The central difference",
+        "None of the three",
+        "The forward difference",
+        "The backward difference"
+      ],
+      "ok": 0,
+      "why": "Its error depends on the third derivative, which is 0 for a quadratic.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "What does Richardson extrapolation do?",
+      "opts": [
+        "Predicts beyond the data",
+        "Removes all rounding error",
+        "Cancels the leading error term",
+        "Smooths noisy measurements"
+      ],
+      "ok": 2,
+      "why": "It combines results at two step sizes.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Central differences give D(h) = 2.04 and D(h/2) = 2.01. Richardson extrapolation gives…",
+      "opts": [
+        "2.02",
+        "2.00",
+        "2.03",
+        "1.98"
+      ],
+      "ok": 1,
+      "why": "(4 × 2.01 − 2.04)/3 = 2.00.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Position readings are noisy. What helps before you differentiate them?",
+      "opts": [
+        "Round the data to whole numbers",
+        "Fit or smooth the data first",
+        "Differentiate twice",
+        "Use the smallest step you can"
+      ],
+      "ok": 1,
+      "why": "Differencing amplifies noise, so reduce it first.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "The central difference needs values at…",
+      "opts": [
+        "x and x + h",
+        "x + h and x − h",
+        "x and x − h",
+        "x only"
+      ],
+      "ok": 1,
+      "why": "It uses the points on both sides.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "A tank’s level is 3.00 m at noon and 2.40 m at 2 p.m. The average rate of change is…",
+      "opts": [
+        "−0.60 m/h",
+        "−1.20 m/h",
+        "0.30 m/h",
+        "−0.30 m/h"
+      ],
+      "ok": 3,
+      "why": "(2.40 − 3.00)/2 = −0.30.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "A formula’s error drops from 0.08 to 0.005 when h is halved. What is its order?",
+      "opts": [
+        "2",
+        "1",
+        "4",
+        "16"
+      ],
+      "ok": 2,
+      "why": "0.08/0.005 = 16 = 2⁴.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "A formula’s error drops from 0.12 to 0.03 when h is halved. What is its order?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ok": 0,
+      "why": "0.12/0.03 = 4 = 2².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "At the end of a data record, you can still get second-order accuracy with…",
+      "opts": [
+        "the average of all the data",
+        "a plain backward difference",
+        "the plain central difference",
+        "a one-sided three-point formula"
+      ],
+      "ok": 3,
+      "why": "It uses three points on the side where data exist.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "GFS output is saved every 3 hours for days 5 to 16. The central difference then spans…",
+      "opts": [
+        "3 hours",
+        "6 hours",
+        "12 hours",
+        "1 hour"
+      ],
+      "ok": 1,
+      "why": "It uses values 3 hours before and 3 hours after.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "Pressure falls from 1012 to 1006 hPa in 3 hours. The estimated tendency is…",
+      "opts": [
+        "−2 hPa per hour",
+        "−6 hPa per hour",
+        "2 hPa per hour",
+        "−3 hPa per hour"
+      ],
+      "ok": 0,
+      "why": "(1006 − 1012)/3 = −2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Differentiation",
+      "q": "For sin x at x = 1 with h = 0.1, the central difference beats the forward difference by a factor of about…",
+      "opts": [
+        "2",
+        "10",
+        "4",
+        "48"
+      ],
+      "ok": 3,
+      "why": "The errors are −0.0429 and −0.00090.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forward difference formula",
+      "b": "(f(x + h) − f(x))/h."
+    },
+    {
+      "f": "Central difference formula",
+      "b": "(f(x + h) − f(x − h))/(2h)."
+    },
+    {
+      "f": "Second difference formula",
+      "b": "(f(x + h) − 2f(x) + f(x − h))/h²."
+    },
+    {
+      "f": "Order of the forward difference",
+      "b": "First: error ∝ h."
+    },
+    {
+      "f": "Order of the central difference",
+      "b": "Second: error ∝ h²."
+    },
+    {
+      "f": "Rounding error in a difference",
+      "b": "Grows like ε/h as h shrinks."
+    },
+    {
+      "f": "Best forward step in double precision",
+      "b": "About 1.49 × 10⁻⁸, for f and x near 1."
+    },
+    {
+      "f": "Best central step in double precision",
+      "b": "About 6.06 × 10⁻⁶, for f and x near 1."
+    },
+    {
+      "f": "Richardson formula for central differences",
+      "b": "(4D(h/2) − D(h))/3."
+    },
+    {
+      "f": "How to measure the order of a formula",
+      "b": "Halve h: an error ratio of 2ᵖ means order p."
+    },
+    {
+      "f": "Differencing noisy data",
+      "b": "Amplifies the noise, more so for second derivatives."
+    },
+    {
+      "f": "Before differentiating noisy data",
+      "b": "Smooth it or fit a curve."
+    },
+    {
+      "f": "Backward difference",
+      "b": "(f(x) − f(x − h))/h."
+    },
+    {
+      "f": "One-sided second-order formula",
+      "b": "(3f₀ − 4f₋₁ + f₋₂)/(2h)."
+    },
+    {
+      "f": "Halve h in a central difference",
+      "b": "Truncation error falls to about 1/4."
+    },
+    {
+      "f": "Halve h in a forward difference",
+      "b": "Truncation error falls to about 1/2."
+    },
+    {
+      "f": "Forward estimate of the slope of sin x at 1, h = 0.1",
+      "b": "0.4974, against cos 1 = 0.5403."
+    },
+    {
+      "f": "Central estimate of the slope of sin x at 1, h = 0.1",
+      "b": "0.5394, against cos 1 = 0.5403."
+    },
+    {
+      "f": "Why central beats one-sided",
+      "b": "The first-order error terms cancel."
+    },
+    {
+      "f": "GFS output spacing, days 5 to 16",
+      "b": "3 hours."
+    }
+  ]
+}

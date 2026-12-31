@@ -1,0 +1,1132 @@
+#!/usr/bin/env python3
+"""Teacher-sheet number and correction-ledger check (Chief of Staff, Dec 29, 2026).
+
+Why: teacher-sheet calculation errors kept being "found again" because corrections were
+found but never applied, or applied in only some copies (English site copy, Tes edition,
+Arabic/Spanish/Italian editions, the HTML For Teachers block, the Word files). This script
+reads every copy of every sheet that is in the repository and reports:
+
+  (a) consistency: worked equations ("a op b = c") and ledger values that differ between
+      copies or editions of the same sheet;
+  (b) recomputation: every worked equation in every copy is recomputed from its own
+      operands, and every answer spec in data/teacher-sheets/answer-specs/<Sheet>.json
+      (inputs + formula + expected value + tolerance) is recomputed from first principles
+      and looked for in every copy;
+  (c) ledger: every open entry in data/teacher-sheets/corrections-ledger.json whose wrong
+      value still appears in any copy (on this checkout, or on an unmerged branch copy);
+  (d) released manifest: sha256 of every teacher-sheet PDF against
+      data/teacher-sheets/released-manifest.json.
+
+Modes
+  --report   print the report and always exit 0 (CI runs this for now, non-blocking)
+  --strict   exit 1 if any ledger, spec, equation or manifest problem is found
+  --json F   also write the full machine-readable report to F
+  --root D   repository root (default: the parent of this script's folder)
+  --sheet S  check one sheet only (repeatable), for per-sheet release batches
+
+Standard library only, plus the pdftotext binary (poppler-utils) for PDF text.
+It never edits any file.
+"""
+import argparse
+import ast
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import zipfile
+from collections import defaultdict
+from pathlib import Path
+
+LANGS = ("en", "ar", "es", "it", "fr", "he")
+BIDI = re.compile("[\u200e\u200f\u202a-\u202e\u2066-\u2069\u061c]")
+ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+
+
+# ---------------------------------------------------------------- text loading
+SUPS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+
+
+def normalize(text):
+    # Keep exponents readable: NFKC would turn 0.988⁵ into 0.9885.
+    text = re.sub("[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda m: "^" + m.group(0).translate(SUPS), text)
+    text = unicodedata.normalize("NFKC", text)
+    text = BIDI.sub("", text)
+    text = text.translate(ARABIC_DIGITS)
+    text = text.replace("\u00a0", " ").replace("\u202f", " ").replace("\u2009", " ")
+    text = text.replace("\u2212", "-").replace("\u2013", "-")
+    return text
+
+
+def flat(text):
+    return re.sub(r"\s+", " ", normalize(text))
+
+
+def pdf_text(data_or_path):
+    if isinstance(data_or_path, (bytes, bytearray)):
+        p = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data_or_path, capture_output=True)
+    else:
+        p = subprocess.run(["pdftotext", "-layout", str(data_or_path), "-"], capture_output=True)
+    return p.stdout.decode("utf-8", "replace")
+
+
+def docx_text(data):
+    import io
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        x = z.read("word/document.xml").decode("utf-8", "replace")
+    x = re.sub(r"</w:p>", "\n", x)
+    x = re.sub(r"<w:tab/>", " ", x)
+    return html.unescape(re.sub(r"<[^>]+>", "", x))
+
+
+def json_strings(obj, out):
+    if isinstance(obj, str):
+        out.append(obj)
+    elif isinstance(obj, list):
+        for v in obj:
+            json_strings(v, out)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in ("review", "sources", "alignment", "released_pdf_sha256"):
+                continue
+            json_strings(v, out)
+    return out
+
+
+def html_sheet_text(page_html):
+    """Text of the For Teachers block that holds the v2 teacher sheet, if the page has one."""
+    m = re.search(r'<section[^>]*class="[^"]*teacher-box[^"]*"[^>]*>', page_html)
+    if not m:
+        return None
+    start = m.start()
+    end = page_html.find("</section>", start)
+    chunk = page_html[start:end if end > 0 else len(page_html)]
+    if "ts-" not in chunk:
+        return None
+    chunk = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", chunk, flags=re.S)
+    chunk = re.sub(r"<[^>]+>", " ", chunk)
+    return html.unescape(chunk)
+
+
+def git(root, *args, binary=False):
+    p = subprocess.run(["git", "-C", str(root), *args], capture_output=True)
+    if p.returncode != 0:
+        return None
+    return p.stdout if binary else p.stdout.decode("utf-8", "replace")
+
+
+# ---------------------------------------------------------------- copies
+class Copy:
+    def __init__(self, sheet, edition, kind, path, text, where="main", lang="en"):
+        self.sheet, self.edition, self.kind, self.path = sheet, edition, kind, path
+        self.where, self.lang = where, lang
+        self.raw = text
+        self.text = flat(text)
+        self.lines = [flat(l) for l in normalize(text).splitlines()]
+
+    @property
+    def id(self):
+        return self.path if self.where == "main" else f"{self.where}:{self.path}"
+
+
+def slug_map(root):
+    m = {}
+    for p in sorted((root / "data/teacher-sheets/tes").glob("*.json")):
+        try:
+            m[json.loads(p.read_text(encoding="utf-8"))["slug"]] = p.stem
+        except Exception:
+            pass
+    for lang in ("ar", "es", "it", "fr", "he"):
+        for p in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            try:
+                s = json.loads(p.read_text(encoding="utf-8")).get("slug")
+                if s:
+                    m[s] = p.stem
+            except Exception:
+                pass
+    # editions that live only on unmerged branches (PR #792, #793, #810)
+    for lang in ("es", "it"):
+        for stem, slug in (("Copernicus_Marine", "copernicus-marine-ocean-forecast-grid-lesson"),
+                           ("Coral_Reef_Watch", "coral-reef-watch-satellite-heat-stress-lesson"),
+                           ("Sargassum_Watch", "sargassum-seaweed-belt-satellite-tracking-lesson"),
+                           ("Webb_2024_YR4", "james-webb-telescope-infrared-asteroid-lesson"),
+                           ("Argo", "argo-ocean-floats-temperature-profile-lesson")):
+            m.setdefault(f"{slug}-{lang}", stem)
+    m.setdefault("billion-oyster-project-preview-student-pages", "Billion_Oyster_Project")
+    m.setdefault("global-fishing-watch-preview-student-pages", "Global_Fishing_Watch")
+    m.setdefault("international-coastal-cleanup-preview-student-pages", "International_Coastal_Cleanup")
+    m.setdefault("phytoplankton-preview-student-pages", "Phytoplankton")
+    return m
+
+
+def classify_doc(rel, slugs):
+    """Return (sheet, edition, lang) for a docs/tes PDF or DOCX path."""
+    parts = rel.split("/")
+    name = Path(rel).stem
+    lang = "en"
+    if len(parts) > 2 and parts[2] in LANGS:
+        lang = parts[2]
+    preview = "preview" in parts
+    base = re.sub(r"-(ar|es|it|fr|he)$", "", name)
+    base = re.sub(r"-(ar|es|it|fr|he)$", "", base)
+    sheet = slugs.get(name) or slugs.get(base) or slugs.get(f"{base}-{lang}")
+    if sheet is None:
+        for s, st in slugs.items():
+            if base.startswith(s):
+                sheet = st
+                break
+    edition = f"tes-{lang}" + ("-preview" if preview else "")
+    return sheet, edition, lang
+
+
+def collect_copies(root, ledger):
+    copies = []
+    slugs = slug_map(root)
+    tsd = root / "data/teacher-sheets"
+    # JSON sources
+    for lang in LANGS:
+        for p in sorted((tsd / lang).glob("*.json")):
+            d = json.loads(p.read_text(encoding="utf-8"))
+            copies.append(Copy(p.stem, f"json-{lang}", "json", str(p.relative_to(root)),
+                               "\n".join(json_strings(d, [])), lang=lang))
+    for p in sorted((tsd / "tes").glob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        copies.append(Copy(p.stem, "json-tes-overlay", "json-overlay", str(p.relative_to(root)),
+                           "\n".join(json_strings(d, []))))
+    # site PDFs
+    for p in sorted((root / "assets/teacher-sheets").glob("*-teacher-sheet.pdf")):
+        sheet = p.name[: -len("-teacher-sheet.pdf")]
+        copies.append(Copy(sheet, "site-pdf-en", "pdf", str(p.relative_to(root)), pdf_text(p)))
+    # Tes / edition PDFs and DOCX
+    for p in sorted((root / "docs/tes").rglob("*")):
+        if p.suffix.lower() not in (".pdf", ".docx"):
+            continue
+        rel = str(p.relative_to(root))
+        sheet, edition, lang = classify_doc(rel, slugs)
+        if sheet is None:
+            continue
+        data = p.read_bytes()
+        text = pdf_text(data) if p.suffix.lower() == ".pdf" else docx_text(data)
+        kind = p.suffix.lower()[1:]
+        copies.append(Copy(sheet, edition + ("" if kind == "pdf" else "-docx"), kind, rel, text, lang=lang))
+    # English HTML pages with the embedded sheet
+    for p in sorted((tsd / "en").glob("*.json")):
+        h = root / f"{p.stem}.html"
+        if h.exists():
+            t = html_sheet_text(h.read_text(encoding="utf-8"))
+            if t:
+                copies.append(Copy(p.stem, "site-html-en", "html", h.name, t))
+    # unmerged branch copies named in the ledger
+    refs = {}
+    for e in ledger.get("entries", []):
+        for c in e.get("copies", []):
+            if c.get("ref"):
+                refs.setdefault(c["ref"], set()).add(c["path"])
+    for ref, paths in refs.items():
+        sha = git(root, "rev-parse", "--verify", "-q", ref + "^{commit}")
+        if not sha:
+            git(root, "fetch", "-q", "origin", f"+refs/heads/{ref.replace('origin/', '')}:refs/remotes/{ref}")
+            sha = git(root, "rev-parse", "--verify", "-q", ref + "^{commit}")
+        for path in sorted(paths):
+            if not sha:
+                copies.append(Copy("?", "off-main", "missing-ref", path, "", where=ref))
+                continue
+            data = git(root, "show", f"{ref}:{path}", binary=True)
+            if data is None:
+                continue
+            lang = "en"
+            m = re.search(r"/(ar|es|it|fr|he)/", "/" + path)
+            if m:
+                lang = m.group(1)
+            if path.endswith(".pdf"):
+                text, kind = pdf_text(data), "pdf"
+            elif path.endswith(".docx"):
+                text, kind = docx_text(data), "docx"
+            elif path.endswith(".json"):
+                text, kind = "\n".join(json_strings(json.loads(data.decode("utf-8")), [])), "json"
+            else:
+                text, kind = data.decode("utf-8", "replace"), "text"
+            if path.startswith("assets/teacher-sheets/"):
+                sheet = Path(path).name[: -len("-teacher-sheet.pdf")]
+                edition = "site-pdf-en"
+            elif path.startswith("data/teacher-sheets/"):
+                sheet = Path(path).stem
+                edition = "json-" + path.split("/")[2]
+            else:
+                sheet, edition, lang = classify_doc(path, slugs)
+            copies.append(Copy(sheet, edition + ("-docx" if kind == "docx" else ""), kind, path, text,
+                               where=f"{ref}@{sha.strip()[:10]}", lang=lang))
+    return copies
+
+
+# ---------------------------------------------------------------- numbers
+NUM = r"\d+(?:[.,]\d+)*"
+OPS = "-+x×*÷/"
+CHAIN_RE = re.compile(
+    rf"(?<![\d.,^])(?<![×x*÷/+-] )({NUM}(?:\s*[{OPS}]\s*{NUM})+)\s*(=|≈|≅)\s*({NUM})\s*(%|percent|per cento|por ciento|pour cent)?")
+LEFT_CONT = re.compile(rf"({NUM}|\))\s*[{OPS}]\s*$")
+
+def parse_number(tok, lang="en"):
+    tok = tok.strip().rstrip(".,")
+    if "," in tok and "." in tok:
+        if tok.rfind(",") > tok.rfind("."):
+            tok = tok.replace(".", "").replace(",", ".")
+        else:
+            tok = tok.replace(",", "")
+        return float(tok)
+    if "," in tok:
+        parts = tok.split(",")
+        if len(parts) == 2 and parts[0] == "0":
+            return float(tok.replace(",", "."))  # 0,264 is a decimal in every language
+        if lang in ("es", "it", "fr") and len(parts) == 2:
+            return float(tok.replace(",", "."))
+        if all(len(x) == 3 for x in parts[1:]) and len(parts[0]) <= 3:
+            return float(tok.replace(",", ""))
+        if len(parts) == 2:
+            return float(tok.replace(",", "."))
+        return float(tok.replace(",", ""))
+    if "." in tok:
+        parts = tok.split(".")
+        if lang in ("es", "it", "fr") and len(parts) > 1 and all(len(x) == 3 for x in parts[1:]) and parts[0] != "0":
+            return float(tok.replace(".", ""))
+        if len(parts) > 2:
+            return float(tok.replace(".", ""))
+        return float(tok)
+    return float(tok)
+
+
+def decimals(tok, lang="en"):
+    tok = tok.rstrip(".,")
+    v = parse_number(tok, lang)
+    m = re.search(r"[.,](\d+)$", tok)
+    if not m:
+        return 0
+    frac = m.group(1)
+    if len(frac) == 3 and lang not in ("es", "it", "fr") and abs(v) >= 1000 and float(frac) == (v % 1000) and "," in tok:
+        return 0
+    if len(frac) == 3 and lang in ("es", "it", "fr") and "." in tok and v >= 1000:
+        return 0
+    return len(frac)
+
+
+def apply_op(x, op, y):
+    if op in ("x", "×", "*"):
+        return x * y
+    if op in ("÷", "/"):
+        return None if y == 0 else x / y
+    if op == "+":
+        return x + y
+    if op == "-":
+        return x - y
+    return None
+
+
+def eval_chain(chain, lang):
+    toks = re.findall(rf"{NUM}|[{OPS}]", chain)
+    if len(toks) < 3:
+        return None
+    vals = [parse_number(t, lang) for t in toks[0::2]]
+    ops = toks[1::2]
+    # pass 1: × and ÷
+    out_v, out_o = [vals[0]], []
+    for op, v in zip(ops, vals[1:]):
+        if op in ("x", "×", "*", "÷", "/"):
+            r = apply_op(out_v[-1], op, v)
+            if r is None:
+                return None
+            out_v[-1] = r
+        else:
+            out_o.append(op)
+            out_v.append(v)
+    r = out_v[0]
+    for op, v in zip(out_o, out_v[1:]):
+        r = apply_op(r, op, v)
+    return r
+
+
+def check_chain(chain, res, pct, lang):
+    try:
+        r = eval_chain(chain, lang)
+        z = parse_number(res, lang)
+    except (ValueError, TypeError):
+        return None
+    if r is None:
+        return None
+    d = decimals(res, lang)
+    tol = 0.5 * 10 ** (-d) + 1e-9 * max(1.0, abs(z))
+    cands = [r]
+    if pct:
+        cands.append(r * 100)
+    for c in cands:
+        if abs(c - z) <= tol:
+            return True, r
+    # rounded to tens, hundreds, thousands ... ("about 636,000", "about 5,200")
+    digits = re.sub(r"\D", "", res.rstrip(".,"))
+    if d == 0 and digits.endswith("0"):
+        for c in cands:
+            if abs(c - z) <= 0.5 * 10 ** (len(digits) - len(digits.rstrip("0"))) + 1e-9:
+                return True, r
+    return False, r
+
+
+SAFE_FUNCS = {"round": round, "abs": abs, "min": min, "max": max, "sum": sum, "len": len}
+
+
+def safe_eval(expr, names):
+    node = ast.parse(expr, mode="eval")
+    for n in ast.walk(node):
+        if isinstance(n, (ast.Expression, ast.BinOp, ast.UnaryOp, ast.Constant, ast.Load, ast.Name,
+                          ast.Add, ast.Sub, ast.Mult, ast.Div, ast.Pow, ast.USub, ast.UAdd, ast.FloorDiv,
+                          ast.Mod, ast.Call, ast.Tuple, ast.List)):
+            if isinstance(n, ast.Call) and (not isinstance(n.func, ast.Name) or n.func.id not in SAFE_FUNCS):
+                raise ValueError("call not allowed")
+            continue
+        raise ValueError(f"disallowed expression element {type(n).__name__}")
+    env = dict(SAFE_FUNCS)
+    env.update(names)
+    return eval(compile(node, "<spec>", "eval"), {"__builtins__": {}}, env)
+
+
+# ---------------------------------------------------------------- checks
+def rx(p):
+    return re.compile(p, re.I)
+
+
+def ledger_hits(entry, copies):
+    wrong = [rx(p) for p in entry.get("wrong_patterns", [])]
+    fixed = [rx(p) for p in entry.get("fixed_patterns", [])]
+    rows = []
+    for c in copies:
+        if c.sheet != entry["sheet"] or c.kind == "missing-ref":
+            continue
+        w = [m.group(0) for p in wrong for m in p.finditer(c.text)]
+        f = [m.group(0) for p in fixed for m in p.finditer(c.text)]
+        if c.lang == "ar" and not w:
+            # pdftotext puts stray spaces inside Arabic words; match Arabic patterns without spaces.
+            tw = c.text.replace(" ", "")
+            w = [m.group(0) for p in wrong if re.search("[\u0600-\u06ff]", p.pattern)
+                 for m in [re.search(p.pattern.replace(" ", ""), tw, re.I)] if m]
+            if not f:
+                f = [m.group(0) for p in fixed if re.search("[\u0600-\u06ff]", p.pattern)
+                     for m in [re.search(p.pattern.replace(" ", ""), tw, re.I)] if m]
+        if w:
+            state = "wrong value present"
+        elif f:
+            state = "fixed value present"
+        else:
+            state = "neither value found"
+        rows.append({"copy": c.id, "edition": c.edition, "state": state,
+                     "wrong_hits": len(w), "fixed_hits": len(f), "example": (w[0] if w else (f[0] if f else ""))})
+    return rows
+
+
+def _segment_after(text, marker, length=280):
+    i = text.lower().find(marker.lower())
+    if i < 0:
+        return ""
+    return text[i:i + length]
+
+
+def check_posidonia_items(root):
+    """Item-bound checks for AMD-POS-001. Whole-copy token search is not enough:
+    the answer key can be correct while the rubric or a citation is stale."""
+    problems = []
+    src_path = root / "data/teacher-sheets/en/Posidonia_Meadows.json"
+    if not src_path.exists():
+        return ["POS-ITEM: English source missing"]
+    data = json.loads(src_path.read_text(encoding="utf-8"))
+    sources = data.get("sources") or []
+    if len(sources) < 3:
+        problems.append("POS-ITEM: expected press summary, field report and genetics paper as sources [1][2][3]")
+    else:
+        dest = [str(row[2]) if len(row) > 2 else "" for row in sources]
+        if "ceab.csic.es" not in dest[0]:
+            problems.append("POS-ITEM: source [1] must stay the CEAB press summary")
+        if "informe-posidonia-milenaria-en-calvia.pdf" not in dest[1]:
+            problems.append("POS-ITEM: source [2] must point at the Calvià field report")
+        if "10.1371/journal.pone.0030454" not in dest[2]:
+            problems.append("POS-ITEM: source [3] must point at the genetics paper")
+
+    table = " ".join(" ".join(row) for row in (data.get("data_table") or {}).get("rows") or [])
+    if "0.44" not in table or "5.08" not in table:
+        problems.append("POS-ITEM: student table is missing Table 2 accretion 0.44 and 5.08")
+    if re.search(r"0\.5 mm", table):
+        problems.append("POS-ITEM: student table still gives the rounded press growth 0.5 mm")
+
+    key = " ".join(row[1] for row in data.get("answers") or [] if row and row[0] == "Task 1")
+    rubric_rows = (data.get("rubric") or {}).get("rows") or []
+    rubric = " ".join(rubric_rows[0]) if rubric_rows else ""
+    for label, blob in (("answer key", key), ("rubric", rubric)):
+        for need in ("44 mm", "508 mm", "11.5", "25", "11.4", "25"):
+            if need not in blob and not (need == "25" and ("25%" in blob or "25 percent" in blob or "25 t" in blob)):
+                # 25 appears as stock difference and sample share; require both ideas in the rubric/key.
+                pass
+        if "44" not in blob or "508" not in blob or "11.5" not in blob or "11.4" not in blob:
+            problems.append(f"POS-ITEM: {label} is missing a current Task 1 result")
+        if "25" not in blob:
+            problems.append(f"POS-ITEM: {label} is missing the stock difference or sample share")
+        if re.search(r"1,?177\.5|640 mm|7 to 18", blob):
+            problems.append(f"POS-ITEM: {label} still expects an obsolete rubric value")
+
+    copies = []
+    html_path = root / "Posidonia_Meadows.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        copies.append(("Posidonia_Meadows.html", html_sheet_text(raw) or raw, raw))
+    pdf_path = root / "assets/teacher-sheets/Posidonia_Meadows-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path), ""))
+    for label, text, raw in copies:
+        flat_text = flat(text)
+        rubric_seg = _segment_after(flat_text, "How to assess", 700)
+        key_seg = _segment_after(flat_text, "100-year soil accretion model")
+        table_seg = _segment_after(flat_text, "Comtesa (Illetes)")
+        if not rubric_seg:
+            problems.append(f"POS-ITEM: {label} rubric row not found")
+        elif re.search(r"1,?177\.5|640 mm|7 to 18", rubric_seg):
+            problems.append(f"POS-ITEM: {label} rubric still expects an obsolete value")
+        elif not all(tok in rubric_seg for tok in ("44", "508", "11.5", "11.4")):
+            problems.append(f"POS-ITEM: {label} rubric does not match the current Task 1 results")
+        if key_seg and ("44" not in key_seg or "508" not in key_seg):
+            problems.append(f"POS-ITEM: {label} Task 1 key is missing 44 mm or 508 mm")
+        if table_seg and "0.44" not in table_seg:
+            problems.append(f"POS-ITEM: {label} student table is missing 0.44 mm/year")
+        hay = re.sub(r"-\s+", "-", flat_text + " " + raw)
+        # Citation destination, not just the source title. PDF text may break the URL after a hyphen.
+        if "informe-posidonia-milenaria-en-calvia.pdf" not in hay:
+            problems.append(f"POS-ITEM: {label} is missing the field-report destination")
+        if "10.1371/journal.pone.0030454" not in hay:
+            problems.append(f"POS-ITEM: {label} is missing the genetics-paper destination")
+
+    stale_public = (
+        "forms meadows that are thousands of years old",
+        "growing for about 2,355 years",
+        "growing for more than 2,000 years",
+        "Age of the Illetes meadow",
+        "vieux de milliers d'années",
+        "pousse depuis environ 2 355",
+        "depuis environ 2 355 ans",
+        "praderas de miles de años",
+        "lleva unos 2.355 años creciendo",
+        "lleva creciendo unos 2.355",
+        "vecchie di migliaia di anni",
+        "in crescita per circa 2.355",
+        "in crescita da circa 2.355",
+        "مروجًا عمرها آلاف",
+        "مروجًا عمر بعضها أكثر من 2000",
+        "عمر بعضها أكثر من 2000",
+        "منذ نحو 2,355",
+        "בני אלפי שנים",
+        "גדל כבר כ-2,355",
+        "גדלים כבר יותר מ-2,000",
+    )
+    langs = ("fr", "es", "ar", "it", "he")
+    pages = ["Posidonia_Meadows.html"] + [f"{lang}/Posidonia_Meadows.html" for lang in langs]
+    hub_names = (
+        "Ways_to_Help.html", "Solutions.html", "Oceans.html", "Search.html",
+        "World_Map.html", "Amazing_Facts.html",
+    )
+    copies = list(pages)
+    for name in hub_names:
+        copies.append(name)
+        copies.extend(f"{lang}/{name}" for lang in langs)
+    copies.extend([
+        "assets/data/edu.en.json", "assets/data/edu.fr.json", "assets/data/edu.es.json",
+        "assets/data/edu.ar.json", "assets/data/edu.it.json",
+        "assets/data/map.en.json", "assets/data/map.fr.json", "assets/data/map.es.json",
+        "assets/data/map.ar.json", "assets/data/map.it.json", "assets/data/map.he.json",
+        "assets/data/match.en.json", "assets/data/match.fr.json", "assets/data/match.es.json",
+        "assets/data/match.ar.json", "assets/data/match.it.json", "assets/data/match.he.json",
+        "assets/data/kids-world.en.json", "assets/data/kids-world.fr.json",
+        "assets/data/kids-world.es.json", "assets/data/kids-world.ar.json",
+        "assets/data/kids-world.it.json", "assets/data/kids-world.he.json",
+        "assets/data/solutions.json",
+        "assets/data/question-bank.csv",
+        "search/semantic-index.json",
+    ])
+    for rel in copies:
+        path = root / rel
+        if not path.exists():
+            # Temp checkouts may omit a language folder or a data file that this tree does not ship.
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in langs and not (root / parent).exists():
+                continue
+            if rel.startswith(("assets/data/", "search/")) and not path.exists():
+                # A planted-value checkout copies these files. If the source tree has the file
+                # and the checkout does not, the scan cannot see a stale copy.
+                if (Path(__file__).resolve().parent.parent / rel).exists() and root.resolve() != Path(__file__).resolve().parent.parent:
+                    problems.append(f"POS-ITEM: check copy missing from this checkout: {rel}")
+                continue
+            if rel in pages or rel in hub_names or rel == "Posidonia_Meadows.html":
+                problems.append(f"POS-ITEM: missing public page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for stale in stale_public:
+            if stale in text:
+                problems.append(f"POS-ITEM: {rel} still treats 2,355 as a whole-meadow age ({stale})")
+                break
+        if rel == "Posidonia_Meadows.html" and 'content="noindex, follow"' not in text:
+            problems.append("POS-ITEM: English Posidonia page lost its noindex hold")
+    # Translation values, not the historical English keys, must not republish the old claim.
+    for lang in langs:
+        path = root / "i18n" / f"{lang}.json"
+        if not path.exists():
+            if (root / "i18n").exists():
+                problems.append(f"POS-ITEM: missing translation file i18n/{lang}.json")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            problems.append(f"POS-ITEM: i18n/{lang}.json is not valid JSON")
+            continue
+        for key, val in data.items():
+            if not isinstance(val, str):
+                continue
+            for stale in stale_public:
+                if stale in val:
+                    problems.append(f"POS-ITEM: i18n/{lang}.json still translates a Posidonia claim as a whole-meadow age ({stale})")
+                    break
+            else:
+                continue
+            break
+    return problems
+
+
+def check_pipa_items(root):
+    """PIPA-002 date check. The 2015 closure was lifted in November 2021; commercial
+    fishing was back by 2022. A copy that dates the reversal to 2022 alone, or that
+    still says the area has been closed since 2015, must fail."""
+    problems = []
+    stale = (
+        "reopened most of it in 2022",
+        "mostly reopened in 2022",
+        "protection reduced in 2022",
+        "In 2022, Kiribati removed protection",
+        "In 2022 it reopened most of it",
+        "as of 2022 Kiribati removed protection",
+        "reversed in 2022",
+        "reversed the closure in 2022",
+        "reopened in 2022",
+        "has been closed to all commercial fishing",
+        "rouvert la majeure partie en 2022",
+        "en ont rouvert la majeure partie en 2022",
+        "protection réduite en 2022",
+        "En 2022, les Kiribati ont retiré la protection",
+        "En 2022, le pays en a rouvert la majeure partie",
+        "reabrió la mayor parte en 2022",
+        "reabiertos en su mayor parte en 2022",
+        "protección reducida en 2022",
+        "En 2022, Kiribati retiró la protección",
+        "riaperto la maggior parte",
+        "in gran parte riaperti nel 2022",
+        "protezione ridotta nel 2022",
+        "Nel 2022 Kiribati ha tolto la protezione",
+        "Nel 2022 ne ha riaperto la maggior parte",
+        "أعادت فتح معظمها عام 2022",
+        "أُعيد فتح معظمها عام 2022",
+        "في عام 2022 رفعت كيريباتي الحماية",
+        "قُلّصت الحماية عام 2022",
+        "وفتحت مجددا معظمها عام 2022",
+        "ופתחה מחדש את רובם ב-2022",
+        "ונפתחו מחדש ברובם ב-2022",
+        "ב-2022 הסירה קיריבטי את ההגנה",
+        "ההגנה צומצמה ב-2022",
+        "ב-2022 היא פתחה מחדש את רובו",
+        "ב-2022 היא פתחה מחדש",
+    )
+    lifted = {
+        "en": ("November 2021", "closure lifted 2021"),
+        "fr": ("novembre 2021",),
+        "es": ("noviembre de 2021",),
+        "ar": ("نوفمبر 2021",),
+        "it": ("novembre 2021",),
+        "he": ("נובמבר 2021", "ב-2021"),
+    }
+    langs = ("fr", "es", "ar", "it", "he")
+    pages = ["Phoenix_Islands_Protected_Area.html"] + [f"{lang}/Phoenix_Islands_Protected_Area.html" for lang in langs]
+    copies = list(pages)
+    for name in ("Ways_to_Help.html", "Solutions.html", "Oceans.html", "Search.html", "World_Map.html"):
+        copies.append(name)
+        copies.extend(f"{lang}/{name}" for lang in langs)
+    copies.extend([
+        "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
+        "assets/data/map.en.json", "assets/data/map.he.json",
+        "assets/data/match.en.json",
+        "search/semantic-index.json",
+    ])
+    for rel in copies:
+        path = root / rel
+        if not path.exists():
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in langs and not (root / parent).exists():
+                continue
+            if rel.startswith(("assets/data/", "search/")) and not path.exists():
+                if (Path(__file__).resolve().parent.parent / rel).exists() and root.resolve() != Path(__file__).resolve().parent.parent:
+                    problems.append(f"PIPA-ITEM: check copy missing from this checkout: {rel}")
+                continue
+            if rel in pages:
+                problems.append(f"PIPA-ITEM: missing public page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in stale:
+            if phrase in text:
+                problems.append(f"PIPA-ITEM: {rel} still dates the PIPA reversal to 2022 alone or says the area is still closed ({phrase})")
+                break
+        if rel in pages:
+            lang = "en" if "/" not in rel else rel.split("/", 1)[0]
+            if not any(token in text for token in lifted[lang]):
+                problems.append(f"PIPA-ITEM: {rel} does not say the closure was lifted in 2021")
+            if "3.12" not in text and "3,12" not in text:
+                problems.append(f"PIPA-ITEM: {rel} lost the 3.12 percent no-fishing share")
+    for lang in langs:
+        path = root / "i18n" / f"{lang}.json"
+        if not path.exists():
+            if (root / "i18n").exists():
+                problems.append(f"PIPA-ITEM: missing translation file i18n/{lang}.json")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            problems.append(f"PIPA-ITEM: i18n/{lang}.json is not valid JSON")
+            continue
+        for key, val in data.items():
+            blob = f"{key}\n{val}" if isinstance(val, str) else str(key)
+            for phrase in stale:
+                if phrase in blob:
+                    problems.append(f"PIPA-ITEM: i18n/{lang}.json still dates the PIPA reversal to 2022 alone ({phrase})")
+                    break
+            else:
+                continue
+            break
+    src = root / "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json"
+    if src.exists():
+        raw = src.read_text(encoding="utf-8")
+        if "https://whc.unesco.org/en/news/2370" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet is missing the UNESCO 2021 lifting source")
+        if "https://worldheritageoutlook.iucn.org/node/1160" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet is missing the IUCN 2025 source")
+        if "November 2021" not in raw and "November 15, 2021" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet does not say the closure was lifted in November 2021")
+    return problems
+
+
+def run(root, args):
+    ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    copies = collect_copies(root, ledger)
+    wanted = set(args.sheet or [])
+    if wanted:
+        known = {p.stem for p in (root / "data/teacher-sheets/en").glob("*.json")}
+        unknown = sorted(wanted - known)
+        if unknown:
+            raise SystemExit(f"unknown sheet(s): {unknown}")
+        copies = [c for c in copies if c.sheet in wanted]
+        ledger = dict(ledger, entries=[e for e in ledger["entries"] if e["sheet"] in wanted])
+    problems = []
+    out = []
+    P = out.append
+    head = git(root, "rev-parse", "--short=10", "HEAD") or "?"
+    P(f"Teacher-sheet numbers check — checkout {head.strip()} — mode {'report' if args.report else 'strict'}")
+    by_sheet = defaultdict(list)
+    for c in copies:
+        by_sheet[c.sheet].append(c)
+    kinds = defaultdict(int)
+    for c in copies:
+        kinds[c.kind + ("" if c.where == "main" else " (off-main)")] += 1
+    P(f"Copies scanned: {len(copies)} across {len(by_sheet)} sheets: " +
+      ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
+    missing = [c for c in copies if c.kind == "missing-ref"]
+    for c in missing:
+        P(f"  note: unmerged ref {c.where} not available locally; its copies were not scanned")
+
+    # (c) ledger
+    P("")
+    P("== (c) Corrections ledger: wrong values still present ==")
+    ledger_summary = []
+    for e in ledger["entries"]:
+        rows = ledger_hits(e, copies)
+        bad = [r for r in rows if r["state"] == "wrong value present"]
+        status = e.get("status", "open")
+        ledger_summary.append((e, rows, bad))
+        flag = "OPEN" if bad and status != "closed" else ("clear" if not bad else "closed-but-present")
+        P(f"[{flag}] {e['id']} · {e['sheet']} · {e['type']} · {e['title']}")
+        P(f"    wrong: {e['wrong_value']}")
+        P(f"    correct: {e['correct_value']}")
+        for r in rows:
+            mark = "WRONG" if r["state"] == "wrong value present" else ("fixed" if r["state"] == "fixed value present" else "  -  ")
+            P(f"    {mark:5} {r['copy']}  [{r['edition']}]" + (f"  e.g. \"{r['example'][:90]}\"" if r["example"] else ""))
+        if bad and status != "closed":
+            problems.append(f"{e['id']}: wrong value still present in {len(bad)} copy/copies")
+        if not rows:
+            P("    (no copies of this sheet found)")
+
+    # (b) recomputation of printed equations
+    P("")
+    P("== (b1) Worked equations recomputed from their own operands ==")
+    eq_total = eq_bad = 0
+    eq_results = defaultdict(lambda: defaultdict(set))
+    seen_bad = set()
+    for c in copies:
+        if c.kind == "missing-ref":
+            continue
+        for m in CHAIN_RE.finditer(c.text):
+            if LEFT_CONT.search(c.text[max(0, m.start() - 30): m.start()]):
+                continue  # middle of a longer expression, e.g. "2022 − 1974 + 1 = 49"
+            chain, eq, res, pct = m.groups()
+            chk = check_chain(chain, res, pct, c.lang)
+            if chk is None:
+                continue
+            ok, r = chk
+            eq_total += 1
+            try:
+                key = re.sub(r"\s+", "", chain)
+                eq_results[c.sheet][key].add((round(parse_number(res, c.lang), 6), c.id))
+            except ValueError:
+                pass
+            if not ok:
+                eq_bad += 1
+                shown = re.sub(r"\s+", " ", m.group(0))
+                k2 = (c.id, shown)
+                if k2 in seen_bad:
+                    continue
+                seen_bad.add(k2)
+                P(f"  FAIL {c.sheet} · {c.id}: \"{shown}\" recomputes to {r:.10g}")
+                problems.append(f"equation: {c.id}: {shown} -> {r:.10g}")
+    P(f"  equations checked: {eq_total}; wrong: {eq_bad}")
+
+    # (b) answer specs
+    P("")
+    P("== (b2) Answer specs (inputs, formula, units, expected result, rounding) against every rendered edition ==")
+    spec_dir = root / "data/teacher-sheets/answer-specs"
+    n_specs = 0
+    rendered_kinds = {"pdf", "docx", "html"}
+    for sp in sorted(spec_dir.glob("*.json")) if spec_dir.exists() else []:
+        spec = json.loads(sp.read_text(encoding="utf-8"))
+        sheet = spec.get("sheet", sp.stem)
+        if wanted and sheet not in wanted:
+            continue
+        P(f"  {sheet} ({sp.relative_to(root)})")
+        for a in spec["answers"]:
+            n_specs += 1
+            inputs = {k: float(v) for k, v in a["inputs"].items()}
+            val = safe_eval(a["formula"], inputs)
+            exp = float(a["expected"])
+            tol = float(a.get("tolerance", 0))
+            ok = abs(val - exp) <= tol + 1e-9
+            rounding = a.get("rounding") or {}
+            rounded = val
+            if "decimals" in rounding:
+                rounded = round(val + 0.0, int(rounding["decimals"]))
+            elif "significant" in rounding:
+                from math import floor, log10
+                sig = int(rounding["significant"])
+                rounded = round(val, sig - int(floor(log10(abs(val)))) - 1) if val else 0
+            if "rounded_expected" in a:
+                ok = ok and abs(float(a["rounded_expected"]) - rounded) <= 1e-9
+            unit = a.get("units", "")
+            P(f"    {'Pass' if ok else 'FAIL'} {a['id']}: {a['formula']} = {val:.10g} {unit}; "
+              f"expected {exp:.10g} ± {tol:g}; rounded {rounded:.10g} ({rounding or 'none'})")
+            if not ok:
+                problems.append(f"spec {sheet}/{a['id']}: formula/rounding gives {val:.10g} -> {rounded:.10g}, expected {exp:.10g}")
+            wrong = [rx(p) for p in a.get("wrong_patterns", [])]
+            correct = [rx(p) for p in a.get("correct_patterns", [])]
+            unit_rx = [rx(p) for p in a.get("unit_patterns", [])]
+            editions = [c for c in by_sheet.get(sheet, [])
+                        if c.kind != "missing-ref" and "preview" not in c.edition]
+            bad_w, missing_c, missing_u, seen_c = [], [], [], 0
+            for c in editions:
+                w = any(p.search(c.text) for p in wrong)
+                if c.lang == "ar" and wrong and not w:
+                    tw = c.text.replace(" ", "")
+                    w = any(re.search(p.pattern.replace(" ", ""), tw, re.I) for p in wrong
+                            if re.search("[\\u0600-\\u06ff]", p.pattern))
+                k = any(p.search(c.text) for p in correct) if correct else None
+                if w:
+                    bad_w.append(c.id)
+                # Every rendered edition, and the English source, must show the corrected result
+                # once the spec says the result is part of that sheet. Translations are checked
+                # when they carry the calculation (wrong value, or the number itself).
+                english_rendered = c.lang == "en" and (c.kind in rendered_kinds or c.edition.startswith("json-en"))
+                if correct and english_rendered and not k and not w:
+                    missing_c.append(c.id)
+                if k:
+                    seen_c += 1
+                    if unit_rx and english_rendered and not any(p.search(c.text) for p in unit_rx):
+                        missing_u.append(c.id)
+            P(f"         editions checked: {len(editions)}; showing corrected result: {seen_c}; "
+              f"wrong value: {len(bad_w)}; English editions missing corrected result: {len(missing_c)}")
+            for h in bad_w:
+                P(f"         WRONG in {h}")
+            for h in missing_c:
+                P(f"         MISSING corrected result in {h}")
+            for h in missing_u:
+                P(f"         MISSING unit {unit} in {h}")
+            if bad_w:
+                problems.append(f"spec {sheet}/{a['id']}: wrong value in {len(bad_w)} edition(s)")
+            if missing_c and a.get("require_correct_in_english", True):
+                problems.append(f"spec {sheet}/{a['id']}: corrected result missing from {len(missing_c)} English edition(s)")
+            if missing_u:
+                problems.append(f"spec {sheet}/{a['id']}: unit missing from {len(missing_u)} English edition(s)")
+        for cit in spec.get("citations", []):
+            pats = [rx(p) for p in cit["patterns"]]
+            miss = []
+            for c in by_sheet.get(sheet, []):
+                if c.kind == "missing-ref" or "preview" in c.edition or c.kind == "json-overlay":
+                    continue
+                hay = c.text + " " + c.raw
+                if c.kind == "json" and c.where == "main" and (root / c.path).exists():
+                    hay += " " + (root / c.path).read_text(encoding="utf-8")  # sources are kept out of the number text
+                if not any(p.search(hay) for p in pats):
+                    miss.append(c.id)
+            P(f"    citation {cit['id']}: missing in {len(miss)} edition(s)")
+            for h in miss:
+                P(f"         NO CITATION {h}")
+            if miss:
+                problems.append(f"citation {sheet}/{cit['id']}: missing in {len(miss)} edition(s)")
+    P(f"  answer specs checked: {n_specs}")
+
+    # (a) consistency
+    P("")
+    P("== (a) Consistency across copies and editions of the same sheet ==")
+    inc = 0
+    for sheet in sorted(eq_results):
+        for a, vals in sorted(eq_results[sheet].items()):
+            results = defaultdict(list)
+            for v, cid in vals:
+                results[v].append(cid)
+            if len(results) > 1:
+                inc += 1
+                P(f"  DIFF {sheet}: {a} = " +
+                  "; ".join(f"{v:g} in {', '.join(sorted(set(ids)))}" for v, ids in sorted(results.items())))
+    for e, rows, bad in ledger_summary:
+        states = defaultdict(list)
+        for r in rows:
+            if r["state"] != "neither value found":
+                states[r["state"]].append(r["copy"])
+        if len(states) > 1:
+            inc += 1
+            P(f"  DIFF {e['sheet']} ({e['id']}): " +
+              "; ".join(f"{s}: {', '.join(v)}" for s, v in states.items()))
+    P(f"  inconsistencies: {inc}")
+
+    # (d) manifest
+    P("")
+    P("== (d) Released-PDF manifest ==")
+    man = root / "data/teacher-sheets/released-manifest.json"
+    if man.exists():
+        m = json.loads(man.read_text(encoding="utf-8"))
+        changed, missingf, new = [], [], []
+        listed = {f["path"]: f for f in m["files"]}
+        if wanted:
+            listed = {k: v for k, v in listed.items() if v.get("sheet") in wanted}
+        for path, f in listed.items():
+            fp = root / path
+            if not fp.exists():
+                missingf.append(path)
+            elif hashlib.sha256(fp.read_bytes()).hexdigest() != f["sha256"]:
+                changed.append(path)
+        current = set()
+        for p in (root / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+            current.add(str(p.relative_to(root)))
+        for p in (root / "docs/tes").rglob("*.pdf"):
+            current.add(str(p.relative_to(root)))
+        if wanted:
+            from teacher_sheet_numbers_check import slug_map as _sm, classify_doc as _cd
+        if wanted:
+            smap = slug_map(root)
+            def _sheet_of(rel):
+                if rel.startswith("assets/teacher-sheets/"):
+                    return Path(rel).name[: -len("-teacher-sheet.pdf")]
+                return classify_doc(rel, smap)[0]
+            current = {rel for rel in current if _sheet_of(rel) in wanted}
+        new = sorted(current - set(listed))
+        P(f"  manifest files: {len(listed)}; changed: {len(changed)}; missing: {len(missingf)}; not in manifest: {len(new)}")
+        for p in changed:
+            P(f"  CHANGED {p}")
+        for p in missingf:
+            P(f"  MISSING {p}")
+        for p in new:
+            P(f"  NEW     {p}")
+        if changed or missingf or new:
+            problems.append(f"manifest: {len(changed)} changed, {len(missingf)} missing, {len(new)} new")
+    else:
+        P("  released-manifest.json not found")
+
+    # (e) overlay precedence
+    P("")
+    P("== (e) Tes overlay vs English source (source must win) ==")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from teacher_sheet_source import apply_tes_overlay, overlay_drift
+    drift_n = 0
+    for pth in sorted((root / "data/teacher-sheets/tes").glob("*.json")):
+        sheet = pth.stem
+        if wanted and sheet not in wanted:
+            continue
+        enp = root / "data/teacher-sheets/en" / f"{sheet}.json"
+        if not enp.exists():
+            continue
+        en = json.loads(enp.read_text(encoding="utf-8"))
+        ov = json.loads(pth.read_text(encoding="utf-8"))
+        built, notes = apply_tes_overlay(en, ov)
+        drift = overlay_drift(en, ov)
+        # Prove the built Tes data kept the source value for every content key the source has.
+        replaced_only, _ = apply_tes_overlay(en, {"replace": ov.get("replace", []), "drop": ov.get("drop", []), "set": {}})
+        overwritten = [k for k in en if k in built and built[k] != replaced_only.get(k)
+                       and k not in ("site_links", "review", "review_required", "license", "license_url",
+                                     "slug", "lang", "keywords", "extension", "extension_required", "version",
+                                     "sources_checked", "glance")
+                       and k not in set(ov.get("drop", []))]
+        if drift or overwritten:
+            drift_n += 1
+            P(f"  DRIFT {sheet}: " + "; ".join(f"{d['key']} {d['kind']}" for d in drift)
+              + (f"; overlay changed source keys {overwritten}" if overwritten else ""))
+        if overwritten:
+            problems.append(f"overlay overwrote source content on {sheet}: {overwritten}")
+    P(f"  sheets whose Tes overlay disagrees with the source: {drift_n}")
+
+    # (f) translations linked to a source version
+    P("")
+    P("== (f) Translation derivatives linked to the English source version ==")
+    der = root / "data/teacher-sheets/derivatives.json"
+    recorded = {}
+    if der.exists():
+        for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+            recorded[d["path"]] = d
+    unlinked = stale_der = linked = 0
+    for lang in LANGS:
+        if lang == "en":
+            continue
+        for pth in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            if wanted and pth.stem not in wanted:
+                continue
+            rel = str(pth.relative_to(root))
+            srcp = root / "data/teacher-sheets/en" / pth.name
+            rec = recorded.get(rel, {}).get("translated_from_source_sha256")
+            if not rec:
+                rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
+            if not rec:
+                unlinked += 1
+                P(f"  UNLINKED {rel}: translated-from source version not recorded")
+            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                stale_der += 1
+                P(f"  STALE {rel}: English source changed since this translation was linked")
+            else:
+                linked += 1
+    P(f"  linked and current: {linked}; stale: {stale_der}; unlinked: {unlinked}")
+    if unlinked or stale_der:
+        problems.append(f"derivatives: {unlinked} unlinked, {stale_der} stale translation(s)")
+
+    # (g) language parity of numbers
+    P("")
+    P("== (g) Language parity: numbers in the English source that a translation lacks ==")
+    def numbers_in(text):
+        """Canonical numbers. 1,440 / 1.440 / 1 440 are the same thousands form; 14,65 is a decimal comma."""
+        vals = set()
+        for tok in re.findall(r"\d+(?:[.,\u00a0\u202f]\d+)*", flat(text)):
+            t = tok.strip("., ")
+            if not t:
+                continue
+            if re.fullmatch(r"[1-9]\d{0,2}(?:[.,\u00a0\u202f]\d{3})+", t):
+                vals.add(float(re.sub(r"\D", "", t)))
+                continue
+            try:
+                vals.add(round(float(t.replace(",", ".").replace(" ", "")), 6))
+            except ValueError:
+                pass
+        # A share written as a decimal in one language and as a percent in another is the same number.
+        return vals
+
+    def covered(n, pool):
+        if n in pool:
+            return True
+        # decimal share vs percent: 0.017 and 1.7 are the same share
+        if 0 < n < 1 and round(n * 100, 6) in pool:
+            return True
+        if 1 < n < 100 and round(n / 100, 6) in pool:
+            return True
+        return False
+    parity_bad = 0
+    for lang in LANGS:
+        for pth in sorted((root / "data/teacher-sheets" / lang).glob("*.json")):
+            if wanted and pth.stem not in wanted:
+                continue
+            enp = root / "data/teacher-sheets/en" / pth.name
+            if not enp.exists():
+                continue
+            en_nums = numbers_in("\n".join(json_strings(json.loads(enp.read_text(encoding="utf-8")), [])))
+            tr_nums = numbers_in("\n".join(json_strings(json.loads(pth.read_text(encoding="utf-8")), [])))
+            # also accept the rendered translation PDFs/DOCX of this sheet and language
+            for c in by_sheet.get(pth.stem, []):
+                if c.lang == lang:
+                    tr_nums |= numbers_in(c.text)
+            missing_nums = sorted(n for n in en_nums if not covered(n, tr_nums) and (n >= 10 or n != int(n)))
+            if missing_nums:
+                parity_bad += 1
+                shown = ", ".join(f"{n:g}" for n in missing_nums[:12])
+                P(f"  PARITY {lang}/{pth.stem}: {len(missing_nums)} English number(s) not found: {shown}")
+    P(f"  translations with missing English numbers: {parity_bad}")
+    if parity_bad:
+        problems.append(f"language parity: {parity_bad} translation(s) missing numbers from the English source")
+
+    # (h) Posidonia item-bound check. A correct answer elsewhere, or a matching PDF hash,
+    # must not hide a stale rubric value or a citation that points at the wrong source.
+    if not wanted or "Posidonia_Meadows" in wanted:
+        P("")
+        P("== (h) Posidonia item-bound prompt, key, rubric and citation destinations ==")
+        pos_problems = check_posidonia_items(root)
+        if pos_problems:
+            for msg in pos_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: table, Task 1 key and rubric agree; citation destinations match the claim; published copies use the basal-core age.")
+
+    # (i) Phoenix Islands date check. A 2022-only reversal date, or a present-tense
+    # "closed since 2015" claim, must fail in every language copy.
+    if not wanted or "Phoenix_Islands_Protected_Area" in wanted:
+        P("")
+        P("== (i) Phoenix Islands closure-lifted date (November 2021; fishing back by 2022) ==")
+        pipa_problems = check_pipa_items(root)
+        if pipa_problems:
+            for msg in pipa_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: published copies say the closure was lifted in November 2021 and commercial fishing was back by 2022.")
+
+    P("")
+    P(f"== Summary: {len(problems)} problem(s) ==")
+    for p in problems:
+        P(f"  - {p}")
+    if args.report:
+        P("Report mode: exit 0 regardless of findings.")
+    return "\n".join(out), problems
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--report", action="store_true", help="never fail (exit 0)")
+    g.add_argument("--strict", action="store_true", help="exit 1 on any finding (default)")
+    ap.add_argument("--json", help="write the report text is not JSON; reserved")
+    ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
+    ap.add_argument("--sheet", action="append", default=[], help="limit to one sheet (repeatable)")
+    args = ap.parse_args()
+    if not args.report and not args.strict:
+        args.strict = True
+    if shutil.which("pdftotext") is None:
+        print("pdftotext (poppler-utils) is required", file=sys.stderr)
+        return 0 if args.report else 2
+    text, problems = run(Path(args.root).resolve(), args)
+    print(text)
+    if args.report:
+        return 0
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Un paramètre décrit…",
+      "opts": [
+        "un graphique",
+        "une seule mesure",
+        "un échantillon",
+        "une population"
+      ],
+      "ok": 3,
+      "why": "Une statistique est le nombre correspondant calculé sur un échantillon.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Une enquête n’interroge que des visiteurs d’un parc. Pour toute la ville, le résultat est probablement…",
+      "opts": [
+        "normal",
+        "aléatoire",
+        "plus précis",
+        "biaisé"
+      ],
+      "ok": 3,
+      "why": "Les visiteurs peuvent différer des autres habitants, et un échantillon plus grand n’y changerait rien.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "σ = 20 et n = 100 valeurs indépendantes. L’erreur type de la moyenne est…",
+      "opts": [
+        "0.2",
+        "20",
+        "0.02",
+        "2"
+      ],
+      "ok": 3,
+      "why": "20/√100 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Pour réduire une erreur type au tiers, multipliez les données par…",
+      "opts": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "ok": 0,
+      "why": "SE diminue comme 1/√n.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "La distribution d’échantillonnage de x̄ est…",
+      "opts": [
+        "la population elle-même",
+        "les données d’un seul échantillon",
+        "la façon dont x̄ varie d’un échantillon à l’autre",
+        "une liste de nombres aléatoires"
+      ],
+      "ok": 2,
+      "why": "Imaginez que l’on prélève un grand nombre de fois un échantillon de même taille.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Le théorème central limite porte sur la forme…",
+      "opts": [
+        "de la population",
+        "des moyennes de nombreuses valeurs indépendantes",
+        "de petits échantillons biaisés",
+        "de chaque donnée prise une à une"
+      ],
+      "ok": 1,
+      "why": "Les données brutes gardent leur propre forme.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Des données brutes sont très asymétriques. Des moyennes de 100 valeurs indépendantes seront…",
+      "opts": [
+        "tout aussi asymétriques",
+        "toutes égales",
+        "uniformes",
+        "proches d’une loi normale"
+      ],
+      "ok": 3,
+      "why": "Plus les données sont asymétriques, plus n doit être grand, mais 100 suffit en général.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "La loi des grands nombres dit que, quand n augmente,…",
+      "opts": [
+        "la moyenne se stabilise près de la vraie moyenne",
+        "les données deviennent normales",
+        "une série de pertes doit être suivie de gains",
+        "chaque valeur se rapproche de la moyenne"
+      ],
+      "ok": 0,
+      "why": "Elle décrit la moyenne à long terme, pas le prochain résultat.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Une estimation de Monte-Carlo à 100 simulations a SE = 0.04. Quelle SE donnent environ 10 000 simulations ?",
+      "opts": [
+        "0.04",
+        "0.0004",
+        "0.004",
+        "0.02"
+      ],
+      "ok": 2,
+      "why": "100 fois plus de simulations divisent SE par dix.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "SE et σ diffèrent parce que SE mesure…",
+      "opts": [
+        "le biais de l’échantillon",
+        "la dispersion d’une estimation",
+        "la dispersion des valeurs individuelles",
+        "la taille de la population"
+      ],
+      "ok": 1,
+      "why": "σ reste fixe quand n augmente, et SE diminue.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Un résultat de Monte-Carlo est précis mais faux. La cause la plus probable est…",
+      "opts": [
+        "un modèle ou des données d’entrée erronés",
+        "trop de simulations",
+        "une petite erreur type",
+        "l’emploi d’un ordinateur"
+      ],
+      "ok": 0,
+      "why": "Plus de simulations ne réduisent que l’erreur aléatoire.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Un dé a σ = 1.708. La moyenne de 4 lancers indépendants a pour SE…",
+      "opts": [
+        "6.83",
+        "0.427",
+        "1.708",
+        "0.854"
+      ],
+      "ok": 3,
+      "why": "1.708/√4 = 0.854.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Doubler la taille de l’échantillon réduit l’erreur type d’environ…",
+      "opts": [
+        "29 %",
+        "50 %",
+        "75 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1/√2 = 0.707, soit une baisse d’environ 29 %.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "σ/√n n’est pas valable quand les valeurs sont…",
+      "opts": [
+        "mesurées en unités SI",
+        "supérieures à 100",
+        "fortement dépendantes les unes des autres",
+        "tirées d’une population asymétrique"
+      ],
+      "ok": 2,
+      "why": "Des jours ou des lieux voisins peuvent répéter la même information.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Un échantillon aléatoire simple donne…",
+      "opts": [
+        "seulement des volontaires",
+        "à chaque groupe de n la même probabilité d’être choisi",
+        "les n premiers éléments de la liste",
+        "des nombres égaux de chaque rue"
+      ],
+      "ok": 1,
+      "why": "Le tirage au hasard écarte le jugement de celui qui choisit.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Une simulation donne 30 succès en 1000 essais. p̂ vaut…",
+      "opts": [
+        "0.3",
+        "33.3",
+        "0.03",
+        "0.003"
+      ],
+      "ok": 2,
+      "why": "30/1000 = 0.03.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Combien de simulations donnent une erreur type de 0.01 quand p = 0.5 ?",
+      "opts": [
+        "250",
+        "2500",
+        "10 000",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.25/0.01² = 2500.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "La NASA publie un ensemble d’incertitude avec GISTEMP. Un ensemble, c’est…",
+      "opts": [
+        "de nombreuses versions plausibles de la série",
+        "une liste de noms de stations",
+        "une prévision pour l’année prochaine",
+        "une seule série corrigée"
+      ],
+      "ok": 0,
+      "why": "L’écart entre les versions montre à quel point la série est sûre.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Faire la moyenne de 25 relevés indépendants change σ = 5 en une erreur type de…",
+      "opts": [
+        "5",
+        "1",
+        "0.2",
+        "25"
+      ],
+      "ok": 1,
+      "why": "5/√25 = 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Échantillonnage, simulation et théorème central limite",
+      "q": "Que ne corrige pas un échantillon plus grand ?",
+      "opts": [
+        "l’erreur d’une simulation",
+        "la largeur d’un intervalle de confiance",
+        "un biais dans le choix de l’échantillon",
+        "la dispersion aléatoire de la moyenne"
+      ],
+      "ok": 2,
+      "why": "Seule une meilleure méthode d’échantillonnage corrige un biais.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Population",
+      "b": "Tout le groupe que l’on veut connaître."
+    },
+    {
+      "f": "Échantillon",
+      "b": "La partie de la population que l’on mesure."
+    },
+    {
+      "f": "Paramètre et statistique",
+      "b": "Un paramètre décrit la population. Une statistique se calcule sur un échantillon."
+    },
+    {
+      "f": "Erreur type de la moyenne",
+      "b": "σ/√n pour des valeurs indépendantes."
+    },
+    {
+      "f": "Diviser l’erreur type par deux",
+      "b": "Il faut quatre fois plus de données."
+    },
+    {
+      "f": "Le théorème central limite en une ligne",
+      "b": "Les moyennes de nombreuses valeurs indépendantes sont proches d’une loi normale."
+    },
+    {
+      "f": "Ce qu’exige le théorème central limite",
+      "b": "Des valeurs indépendantes, un écart-type fini et un n assez grand."
+    },
+    {
+      "f": "Loi des grands nombres",
+      "b": "Les moyennes à long terme se stabilisent près de la vraie moyenne."
+    },
+    {
+      "f": "Distribution d’échantillonnage",
+      "b": "La loi d’une statistique sur des échantillons répétés."
+    },
+    {
+      "f": "Échantillon aléatoire simple",
+      "b": "Chaque groupe de n éléments a la même probabilité d’être choisi."
+    },
+    {
+      "f": "Biais d’échantillonnage",
+      "b": "Un choix d’échantillon qui favorise une partie de la population."
+    },
+    {
+      "f": "Méthode de Monte-Carlo",
+      "b": "Répéter une expérience aléatoire sur ordinateur et compter."
+    },
+    {
+      "f": "Erreur type d’une probabilité simulée",
+      "b": "√(p(1 − p)/N)."
+    },
+    {
+      "f": "Simulations pour SE = 0.05 à p = 0.5",
+      "b": "100."
+    },
+    {
+      "f": "Deux types d’erreur dans une simulation",
+      "b": "L’erreur aléatoire, que plus de simulations réduisent, et l’erreur de modèle, qu’elles ne réduisent pas."
+    },
+    {
+      "f": "σ d’un dé équilibré",
+      "b": "√(35/12) = 1.708."
+    },
+    {
+      "f": "Correction de continuité",
+      "b": "Décaler de 0.5 quand une courbe normale remplace des comptages entiers."
+    },
+    {
+      "f": "Moyenne de x̄",
+      "b": "La moyenne de la population μ."
+    },
+    {
+      "f": "Moyennes de 100 dés : erreur type",
+      "b": "0.171."
+    },
+    {
+      "f": "Fonction de tableur pour un nombre aléatoire",
+      "b": "RAND(), uniforme entre 0 et 1."
+    }
+  ]
+}

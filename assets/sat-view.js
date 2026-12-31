@@ -725,7 +725,7 @@
       var whyInfo = bandCopy(s.regime);
       var why = whyInfo ? '<p class="sat-why"><strong>' + esc(whyInfo.t) + '.</strong> ' + esc(whyInfo.alt) + ' ' + esc(whyInfo.use) +
         ' <a href="' + esc(whyInfo.url) + '" target="_blank" rel="noopener">' + esc(whyInfo.src) + '</a></p>' : '';
-      var more = s.official ? '<p class="sat-more-row"><a class="sat-more" href="' + esc(s.official) + '" target="_blank" rel="noopener">' + esc(ui.more || 'Click here for more information') + '</a></p>' : '';
+      var more = s.official ? '<p class="sat-more-row"><a class="sat-more" href="' + esc(s.official) + '" target="_blank" rel="noopener">' + esc(ui.more || 'More about this mission') + '</a></p>' : '';
       var eyes = eyesUrl(s);
       if (eyes) more += '<p class="sat-more-row"><a class="sat-more" href="' + esc(eyes) + '" target="_blank" rel="noopener">' + esc(ui.eyes || 'NASA Eyes') + '</a></p>';
       var kind = s.regime === 'sso' ? (ui.ssoMark || 'SSO') : kindWord(s);

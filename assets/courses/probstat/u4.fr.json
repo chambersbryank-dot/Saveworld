@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "X vaut 1 avec une probabilité de 0.3 et 0 sinon. E[X] vaut…",
+      "opts": [
+        "0.3",
+        "1",
+        "0.7",
+        "0.21"
+      ],
+      "ok": 0,
+      "why": "1 × 0.3 + 0 × 0.7 = 0.3.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Les probabilités d’une fonction de masse doivent…",
+      "opts": [
+        "avoir pour somme 1",
+        "augmenter avec x",
+        "avoir pour somme la moyenne",
+        "être toutes égales"
+      ],
+      "ok": 0,
+      "why": "L’une des valeurs doit se produire.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "L’espérance d’un lancer d’un dé équilibré est…",
+      "opts": [
+        "3.5",
+        "4",
+        "6",
+        "3"
+      ],
+      "ok": 0,
+      "why": "(1 + 2 + 3 + 4 + 5 + 6)/6 = 3.5, qu’aucun lancer ne peut montrer.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Une loi binomiale a n = 20 et p = 0.3. Sa moyenne est…",
+      "opts": [
+        "4.2",
+        "0.3",
+        "6",
+        "14"
+      ],
+      "ok": 2,
+      "why": "np = 6.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Une loi binomiale a n = 20 et p = 0.3. Sa variance est…",
+      "opts": [
+        "1.8",
+        "4.2",
+        "6",
+        "2.05"
+      ],
+      "ok": 1,
+      "why": "np(1 − p) = 4.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Qu’exige un modèle binomial ?",
+      "opts": [
+        "Au moins 30 essais",
+        "Des valeurs qui peuvent être n’importe quel nombre réel",
+        "Un nombre fixé d’essais indépendants",
+        "Un taux constant dans le temps"
+      ],
+      "ok": 2,
+      "why": "Chaque essai doit aussi avoir la même probabilité de succès.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Une variable de Poisson a pour moyenne 9. Son écart-type est…",
+      "opts": [
+        "81",
+        "9",
+        "4.5",
+        "3"
+      ],
+      "ok": 3,
+      "why": "La variance égale la moyenne, donc σ = √9 = 3.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Une variable de Poisson a pour moyenne 2. P(X = 0) vaut…",
+      "opts": [
+        "0.135",
+        "0.5",
+        "0.271",
+        "0"
+      ],
+      "ok": 0,
+      "why": "e⁻² = 0.135.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Les glissements de terrain sont en moyenne 2 par an et suivent une loi de Poisson. Leur nombre moyen en 6 mois est…",
+      "opts": [
+        "2",
+        "0.5",
+        "4",
+        "1"
+      ],
+      "ok": 3,
+      "why": "La moyenne est le taux multiplié par la durée de l’intervalle.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Quel comptage est le plus susceptible de suivre à peu près une loi de Poisson ?",
+      "opts": [
+        "La hauteur des arbres d’une parcelle",
+        "Le nombre de faces en 10 lancers d’une pièce",
+        "Le nombre de défauts parmi exactement 5 pièces",
+        "Le nombre de météores vus par heure par nuit claire"
+      ],
+      "ok": 3,
+      "why": "Des événements indépendants à taux régulier dans un intervalle fixé.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Un modèle de Poisson échoue pour les répliques sismiques surtout parce que…",
+      "opts": [
+        "les événements se déclenchent les uns les autres",
+        "la moyenne n’est pas un nombre entier",
+        "les répliques sont trop faibles pour être comptées",
+        "le nombre d’essais n’est pas fixé"
+      ],
+      "ok": 0,
+      "why": "Le modèle demande des événements indépendants à taux constant.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Quand une loi de Poisson approche-t-elle bien une loi binomiale ?",
+      "opts": [
+        "Quand n est petit et p proche de 0.5",
+        "Seulement quand np dépasse 30",
+        "Quand n est grand et p petit",
+        "Quand n et p sont tous deux grands"
+      ],
+      "ok": 2,
+      "why": "Prenez λ = np.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Un événement à 5 % par an a, dans le modèle géométrique, une attente moyenne de…",
+      "opts": [
+        "95 ans",
+        "20 ans",
+        "5 ans",
+        "19 ans"
+      ],
+      "ok": 1,
+      "why": "1/0.05 = 20.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Dans le modèle géométrique, l’année la plus probable pour le premier événement est…",
+      "opts": [
+        "celle qui égale l’attente moyenne",
+        "la dernière",
+        "la première",
+        "chacune, à égalité"
+      ],
+      "ok": 2,
+      "why": "P(premier en année k) = (1 − p)^(k − 1) p, qui ne fait que baisser avec k.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Var(X) peut se calculer par…",
+      "opts": [
+        "E[X − μ]",
+        "E[X²] − (E[X])²",
+        "E[X]² − E[X²]",
+        "√E[X²]"
+      ],
+      "ok": 1,
+      "why": "La moyenne des carrés moins le carré de la moyenne.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "E[3X + 2] est égal à…",
+      "opts": [
+        "E[X] + 5",
+        "9E[X] + 2",
+        "3E[X]",
+        "3E[X] + 2"
+      ],
+      "ok": 3,
+      "why": "L’espérance est linéaire.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Var(3X + 2) est égale à…",
+      "opts": [
+        "3 Var(X)",
+        "9 Var(X)",
+        "9 Var(X) + 4",
+        "3 Var(X) + 2"
+      ],
+      "ok": 1,
+      "why": "Un décalage n’ajoute pas de dispersion, et un facteur 3 est élevé au carré.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "On lance 4 fois une pièce équilibrée. La probabilité d’obtenir exactement 2 faces est…",
+      "opts": [
+        "1/16",
+        "3/8",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 1,
+      "why": "C(4, 2)/2⁴ = 6/16 = 3/8.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Sur 9 prévisions indépendantes, la probabilité que les 9 tombent dans leurs cercles des deux tiers est d’environ…",
+      "opts": [
+        "67 %",
+        "27 %",
+        "6 %",
+        "2.6 %"
+      ],
+      "ok": 3,
+      "why": "(2/3)⁹ = 0.026.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Variables aléatoires discrètes : binomiale et Poisson",
+      "q": "Le cône de prévision d’un ouragan montre la trajectoire probable…",
+      "opts": [
+        "de la zone qui sera inondée",
+        "de la zone de vents destructeurs",
+        "du centre de la tempête",
+        "de toutes les tempêtes de la saison"
+      ],
+      "ok": 2,
+      "why": "Le vent, la pluie et l’onde de tempête débordent souvent largement du cône.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Variable aléatoire",
+      "b": "Une règle qui donne un nombre à chaque résultat."
+    },
+    {
+      "f": "Fonction de masse",
+      "b": "p(x) = P(X = x) pour chaque valeur possible. La somme des valeurs est 1."
+    },
+    {
+      "f": "Formule de l’espérance",
+      "b": "E[X] = Σ x p(x)."
+    },
+    {
+      "f": "Raccourci pour la variance",
+      "b": "E[X²] − (E[X])²."
+    },
+    {
+      "f": "Variable de Bernoulli",
+      "b": "1 avec probabilité p et 0 avec probabilité 1 − p."
+    },
+    {
+      "f": "Quatre conditions d’une loi binomiale",
+      "b": "n fixé, deux résultats, le même p et des essais indépendants."
+    },
+    {
+      "f": "Probabilité binomiale",
+      "b": "C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ."
+    },
+    {
+      "f": "Moyenne et variance binomiales",
+      "b": "np et np(1 − p)."
+    },
+    {
+      "f": "Probabilité de Poisson",
+      "b": "e^(−λ)λᵏ/k!."
+    },
+    {
+      "f": "Moyenne et variance de Poisson",
+      "b": "Toutes deux égales à λ."
+    },
+    {
+      "f": "P(aucun événement) dans un modèle de Poisson",
+      "b": "e^(−λ)."
+    },
+    {
+      "f": "Conditions d’un comptage de Poisson",
+      "b": "Des événements indépendants à taux moyen constant."
+    },
+    {
+      "f": "Variable géométrique",
+      "b": "Le nombre d’essais jusqu’au premier succès, celui-ci compris."
+    },
+    {
+      "f": "Moyenne de la loi géométrique",
+      "b": "1/p."
+    },
+    {
+      "f": "P(premier succès à l’essai k)",
+      "b": "(1 − p)^(k − 1) p."
+    },
+    {
+      "f": "Loi de Poisson à la place d’une binomiale",
+      "b": "n grand, p petit, λ = np."
+    },
+    {
+      "f": "E[aX + b]",
+      "b": "aE[X] + b."
+    },
+    {
+      "f": "Var(aX + b)",
+      "b": "a² Var(X)."
+    },
+    {
+      "f": "Espérance d’un dé équilibré",
+      "b": "3.5."
+    },
+    {
+      "f": "Règle des deux tiers du cône des ouragans",
+      "b": "Chaque cercle contient deux tiers des erreurs de prévision des 5 dernières années."
+    }
+  ]
+}

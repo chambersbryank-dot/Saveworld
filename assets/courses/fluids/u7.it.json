@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Acqua (ν = 1.0 × 10⁻⁶ m²/s) si muove a 0.10 m/s in un tubo da 10 mm. Il moto è…",
+      "opts": [
+        "turbolento, con Re = 100 000",
+        "turbolento, con Re = 10 000",
+        "di transizione, con Re = 3000",
+        "laminare, con Re = 1000"
+      ],
+      "ok": 3,
+      "why": "Re = VD/ν = 0.10 × 0.010/10⁻⁶ = 1000, sotto circa 2300.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Il fattore d’attrito di Darcy per moto laminare in condotta a Re = 800 è…",
+      "opts": [
+        "0.080",
+        "0.0080",
+        "0.020",
+        "0.125"
+      ],
+      "ok": 0,
+      "why": "f = 64/Re = 64/800 = 0.080.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Nel moto laminare in condotta il fattore d’attrito dipende…",
+      "opts": [
+        "dalla lunghezza del condotto",
+        "solo dalla scabrezza",
+        "solo da Re",
+        "sia da Re sia dalla scabrezza"
+      ],
+      "ok": 2,
+      "why": "La scabrezza della parete non ha quasi effetto finché il moto è laminare.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Nella zona completamente scabra del diagramma di Moody, f dipende…",
+      "opts": [
+        "solo dalla densità del fluido",
+        "solo da Re",
+        "solo dalla lunghezza del condotto",
+        "solo dalla scabrezza relativa"
+      ],
+      "ok": 3,
+      "why": "Le curve diventano piatte: aumentare Re non cambia più f.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "La scabrezza relativa è…",
+      "opts": [
+        "εD",
+        "ε/D",
+        "D/ε",
+        "ε/L"
+      ],
+      "ok": 1,
+      "why": "Confronta l’altezza delle asperità della parete con il diametro del condotto.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Il fattore d’attrito di Darcy è quante volte quello di Fanning?",
+      "opts": [
+        "1",
+        "64",
+        "2",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Alcuni libri usano quello di Fanning, quindi controlla quale dei due dà un diagramma prima di usarlo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "La portata di un condotto raddoppia a fattore d’attrito costante. La perdita di carico diventa…",
+      "opts": [
+        "2 volte più grande",
+        "4 volte più grande",
+        "8 volte più grande",
+        "16 volte più grande"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> è proporzionale a V², e V è proporzionale a Q.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "A portata e fattore d’attrito fissati, dimezzare il diametro del condotto rende la perdita di carico…",
+      "opts": [
+        "8 volte più grande",
+        "4 volte più grande",
+        "2 volte più grande",
+        "32 volte più grande"
+      ],
+      "ok": 3,
+      "why": "h<sub>L</sub> è proporzionale a Q²/D⁵, e 2⁵ = 32.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Il profilo turbolento in condotta, rispetto a quello laminare, è…",
+      "opts": [
+        "esattamente lo stesso",
+        "più appuntito al centro",
+        "nullo al centro",
+        "più piatto al centro e più ripido alla parete"
+      ],
+      "ok": 3,
+      "why": "Il mescolamento turbolento uniforma la velocità su quasi tutto il condotto.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Una valvola a globo con K = 10 è attraversata da acqua a 2.0 m/s. La sua perdita di carico è circa…",
+      "opts": [
+        "20 m",
+        "0.20 m",
+        "2.0 m",
+        "1.0 m"
+      ],
+      "ok": 2,
+      "why": "h<sub>m</sub> = KV²/(2g) = 10 × 4/19.62 = 2.0 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Acqua esce da un condotto in un grande serbatoio. Il coefficiente di perdita allo sbocco è circa…",
+      "opts": [
+        "0.5",
+        "1.0",
+        "10",
+        "0.0"
+      ],
+      "ok": 1,
+      "why": "Tutto il carico cinetico si perde nel mescolamento nel serbatoio.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Come si può ridurre la perdita all’imbocco di un condotto?",
+      "opts": [
+        "Arrotondare lo spigolo dell’imbocco",
+        "Rendere scabra la parete dell’imbocco",
+        "Spingere il condotto più dentro il serbatoio",
+        "Rendere più vivo lo spigolo dell’imbocco"
+      ],
+      "ok": 0,
+      "why": "Un imbocco ben arrotondato evita il distacco e ha un K di pochi centesimi.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "I condotti in serie hanno…",
+      "opts": [
+        "lo stesso numero di Reynolds",
+        "la stessa perdita di carico",
+        "la stessa portata",
+        "la stessa velocità"
+      ],
+      "ok": 2,
+      "why": "Tutta l’acqua attraversa i condotti uno dopo l’altro e le perdite si sommano.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Il diametro idraulico di un condotto quadrato di lato a è…",
+      "opts": [
+        "a",
+        "a/4",
+        "2a",
+        "4a"
+      ],
+      "ok": 0,
+      "why": "D<sub>h</sub> = 4a²/(4a) = a.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Un condotto lungo 1 km perde 20 m di carico. Se raddoppia solo la lunghezza, la perdita diventa…",
+      "opts": [
+        "80 m",
+        "40 m",
+        "10 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> è direttamente proporzionale a L.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Perché si usa spesso la formula di Haaland al posto di quella di Colebrook?",
+      "opts": [
+        "È esatta per ogni condotto.",
+        "Vale solo per il moto laminare.",
+        "Dà f direttamente, senza iterazioni.",
+        "Non ha bisogno della scabrezza."
+      ],
+      "ok": 2,
+      "why": "Quella di Colebrook ha f in entrambi i membri. Quella di Haaland concorda con essa entro circa il 2%.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Nella zona d’imbocco di un condotto, lo sforzo di taglio alla parete è…",
+      "opts": [
+        "più alto che più a valle",
+        "nullo",
+        "più basso che più a valle",
+        "uguale a quello più a valle"
+      ],
+      "ok": 0,
+      "why": "Lo strato limite è sottile vicino all’imbocco, quindi il gradiente di velocità alla parete è ripido.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Le tubazioni dell’acqua si incrostano negli anni. A parità di portata, la potenza di pompaggio necessaria…",
+      "opts": [
+        "resta la stessa",
+        "diminuisce",
+        "aumenta",
+        "scende a zero"
+      ],
+      "ok": 2,
+      "why": "Le incrostazioni rendono la parete più scabra e il foro più piccolo, ed entrambe le cose aumentano la perdita.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Nei nodi di una rete di condotte, la soluzione deve soddisfare…",
+      "opts": [
+        "portata entrante uguale a portata uscente",
+        "velocità uguale in tutti i condotti",
+        "diametro uguale in tutti i condotti",
+        "pressione nulla in ogni nodo"
+      ],
+      "ok": 0,
+      "why": "Deve anche dare una perdita di carico netta nulla lungo ogni maglia chiusa.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Moto nei condotti: attrito, diagramma di Moody e perdite concentrate",
+      "q": "Risparmiare un gallone d’acqua persa fa risparmiare anche energia, perché quell’acqua è stata…",
+      "opts": [
+        "trasformata in vapore",
+        "pompata contro il carico e l’attrito",
+        "compressa a densità maggiore",
+        "scaldata dalla perdita stessa"
+      ],
+      "ok": 1,
+      "why": "Ogni litro consegnato ha già consumato energia di pompaggio.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Moto laminare, di transizione e turbolento in condotta",
+      "b": "Re sotto circa 2300, tra circa 2300 e 4000, e sopra circa 4000."
+    },
+    {
+      "f": "Equazione di Darcy–Weisbach",
+      "b": "h<sub>L</sub> = f(L/D)V²/(2g)"
+    },
+    {
+      "f": "Fattore d’attrito di Darcy in moto laminare",
+      "b": "f = 64/Re"
+    },
+    {
+      "f": "Formula di Haaland",
+      "b": "1/√f = −1.8 log₁₀[(ε/D/3.7)^1.11 + 6.9/Re]"
+    },
+    {
+      "f": "Diagramma di Moody",
+      "b": "Fattore d’attrito in funzione del numero di Reynolds, con una curva per ogni scabrezza relativa."
+    },
+    {
+      "f": "Scabrezza relativa",
+      "b": "ε/D: altezza media delle asperità della parete su diametro del condotto."
+    },
+    {
+      "f": "Perdita concentrata",
+      "b": "h<sub>m</sub> = KV²/(2g)"
+    },
+    {
+      "f": "K di un imbocco a spigolo vivo",
+      "b": "Circa 0.5"
+    },
+    {
+      "f": "K di un condotto che sbocca in un serbatoio",
+      "b": "Circa 1.0"
+    },
+    {
+      "f": "Diametro idraulico",
+      "b": "D<sub>h</sub> = 4A/P, con P il perimetro bagnato."
+    },
+    {
+      "f": "Diametro idraulico di un condotto rettangolare a × b",
+      "b": "2ab/(a + b)"
+    },
+    {
+      "f": "Regola dei condotti in serie",
+      "b": "Stessa portata; le perdite di carico si sommano."
+    },
+    {
+      "f": "Regola dei condotti in parallelo",
+      "b": "Stessa perdita di carico; le portate si sommano."
+    },
+    {
+      "f": "Come varia la perdita di carico con il diametro a Q e f fissati",
+      "b": "Come 1/D⁵"
+    },
+    {
+      "f": "Lunghezza d’imbocco nel moto laminare in condotta",
+      "b": "Circa 0.06 Re D"
+    },
+    {
+      "f": "Dalla perdita di carico alla caduta di pressione in un condotto orizzontale di diametro costante",
+      "b": "Δp = ρg h<sub>L</sub>"
+    },
+    {
+      "f": "Moto completamente scabro",
+      "b": "Moto ad alto Re in cui f dipende solo da ε/D."
+    },
+    {
+      "f": "Fattore d’attrito di Darcy e di Fanning",
+      "b": "f<sub>Darcy</sub> = 4 f<sub>Fanning</sub>"
+    },
+    {
+      "f": "Lunghezza equivalente",
+      "b": "Lunghezza di condotto rettilineo che dà la stessa perdita di un raccordo: L<sub>eq</sub> = KD/f."
+    },
+    {
+      "f": "Due modi per ridurre la perdita per attrito a portata data",
+      "b": "Usare un condotto più largo, oppure uno più liscio e corto."
+    }
+  ]
+}

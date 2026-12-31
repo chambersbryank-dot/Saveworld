@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Il fattore di vista F₁₂ è…",
+      "opts": [
+        "il rapporto delle temperature",
+        "la quota della radiazione che lascia la superficie 1 e raggiunge la superficie 2",
+        "la distanza tra due superfici",
+        "l’emissività della superficie 2"
+      ],
+      "ok": 1,
+      "why": "Dipende solo dalla geometria.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "La superficie 1 ha 2 m² e F₁₂ = 0.6. La superficie 2 ha 4 m². F₂₁ è…",
+      "opts": [
+        "0.60",
+        "0.15",
+        "0.30",
+        "1.2"
+      ],
+      "ok": 2,
+      "why": "2 × 0.6/4 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "In una stanza chiusa, i fattori di vista da una parete a tutte le superfici sommano a…",
+      "opts": [
+        "l’area della parete",
+        "0",
+        "4",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Tutta la radiazione che parte deve arrivare da qualche parte.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Il fattore di vista di una lastra piana verso sé stessa è…",
+      "opts": [
+        "0",
+        "0.5",
+        "1",
+        "la sua emissività"
+      ],
+      "ok": 0,
+      "why": "I raggi rettilinei di una superficie piana non vi ritornano mai.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Un piccolo oggetto sta dentro una grande stanza chiusa. Il suo fattore di vista verso la stanza è…",
+      "opts": [
+        "0",
+        "molto piccolo",
+        "0.5",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Ogni raggio che lo lascia colpisce una parete.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Due grandi lastre hanno ciascuna ε = 0.5. Rispetto a lastre nere, il loro scambio è…",
+      "opts": [
+        "lo stesso",
+        "un terzo",
+        "un quarto",
+        "la metà"
+      ],
+      "ok": 1,
+      "why": "1/(2 + 2 − 1) = 1/3.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Un buon schermo di radiazione dovrebbe avere…",
+      "opts": [
+        "emissività alta",
+        "rivestimento spesso e scuro",
+        "emissività bassa",
+        "densità alta"
+      ],
+      "ok": 2,
+      "why": "Un ε basso dà una grande resistenza superficiale.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Che cosa usa l’isolamento multistrato per rallentare il calore nello spazio?",
+      "opts": [
+        "Aria intrappolata",
+        "Molti strati sottili riflettenti nel vuoto",
+        "Una sola lastra spessa di metallo",
+        "Acqua corrente"
+      ],
+      "ok": 1,
+      "why": "Ogni strato aggiunge resistenza all’irraggiamento, e il vuoto elimina la convezione.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "L’isolamento multistrato perde gran parte della sua efficacia in aria perché…",
+      "opts": [
+        "il gas tra gli strati conduce calore",
+        "la gravità lo piega",
+        "l’aria è nera",
+        "gli strati fondono"
+      ],
+      "ok": 0,
+      "why": "È fatto per il vuoto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Una superficie grigia ha ε = 0.2 e un’area di 2 m². La sua resistenza superficiale (1 − ε)/(εA) è…",
+      "opts": [
+        "2 m⁻²",
+        "0.5 m⁻²",
+        "5 m⁻²",
+        "0.4 m⁻²"
+      ],
+      "ok": 0,
+      "why": "0.8/(0.2 × 2) = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Una superficie nera ha una resistenza superficiale pari a…",
+      "opts": [
+        "0",
+        "infinito",
+        "1",
+        "σ"
+      ],
+      "ok": 0,
+      "why": "Con ε = 1, il numeratore è zero.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Tra le lastre si mettono schermi con lo stesso ε delle lastre. Quanti ne servono per ridurre lo scambio a un terzo?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "9"
+      ],
+      "ok": 0,
+      "why": "N schermi dividono il flusso per N + 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Secondo la NASA, quanto è spesso lo scudo di Parker Solar Probe?",
+      "opts": [
+        "4.5 metri",
+        "4.5 pollici (11.43 cm)",
+        "1 mm",
+        "45 pollici"
+      ],
+      "ok": 1,
+      "why": "È uno scudo in composito di carbonio.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Come restano freschi gli strumenti di Parker Solar Probe dietro il suo scudo termico?",
+      "opts": [
+        "Stanno in aria corrente",
+        "Vengono spenti vicino al Sole",
+        "Stanno all’ombra dello scudo",
+        "Sono imballati nel ghiaccio"
+      ],
+      "ok": 2,
+      "why": "Lo scudo riceve la luce solare e ne irraggia via il calore.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "La radiosità è la radiazione totale che…",
+      "opts": [
+        "viene assorbita",
+        "arriva su una superficie",
+        "attraversa una superficie",
+        "lascia una superficie, emessa più riflessa"
+      ],
+      "ok": 3,
+      "why": "È la «tensione» in una rete di irraggiamento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Due superfici alla stessa temperatura sono una di fronte all’altra. L’irraggiamento netto tra loro è…",
+      "opts": [
+        "metà di σT⁴",
+        "σT⁴",
+        "2σT⁴",
+        "nullo"
+      ],
+      "ok": 3,
+      "why": "Entrambe emettono, ma i flussi si compensano.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Perché una coperta di emergenza è lucida?",
+      "opts": [
+        "Produce calore",
+        "Conduce il calore al suolo",
+        "Riflette il calore del corpo ed emette poco",
+        "Assorbe la luce solare"
+      ],
+      "ok": 2,
+      "why": "Un ε basso riduce l’irraggiamento, e uno strato asciutto ferma il vento.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Una sfera di 1 m² sta dentro un guscio di 5 m². La quota della radiazione del guscio che colpisce la sfera è…",
+      "opts": [
+        "0.80",
+        "5",
+        "1",
+        "0.20"
+      ],
+      "ok": 3,
+      "why": "F₂₁ = 1 × 1/5 = 0.20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "Dimezza l’emissività di due lastre affacciate, da 0.10 a 0.05. Lo scambio…",
+      "opts": [
+        "scende a un sedicesimo",
+        "non cambia",
+        "scende a circa la metà",
+        "raddoppia"
+      ],
+      "ok": 2,
+      "why": "1/ε + 1/ε − 1 passa da 19 a 39.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Scambio radiativo e schermi",
+      "q": "In una rete di irraggiamento, la «corrente» è la grandezza chiamata…",
+      "opts": [
+        "lunghezza d’onda",
+        "potenza termica",
+        "fattore di vista",
+        "temperatura"
+      ],
+      "ok": 1,
+      "why": "È spinta dalle differenze di σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Regola di reciprocità",
+      "b": "A₁F₁₂ = A₂F₂₁."
+    },
+    {
+      "f": "Regola della somma",
+      "b": "I fattori di vista da una superficie a un’intera cavità sommano a 1."
+    },
+    {
+      "f": "F₁₁ di una superficie piana",
+      "b": "0."
+    },
+    {
+      "f": "Piccolo corpo in una grande stanza",
+      "b": "F₁₂ = 1."
+    },
+    {
+      "f": "Scambio tra due grandi lastre parallele",
+      "b": "σ(T₁⁴ − T₂⁴)/(1/ε₁ + 1/ε₂ − 1)."
+    },
+    {
+      "f": "Resistenza superficiale",
+      "b": "(1 − ε)/(εA)."
+    },
+    {
+      "f": "Resistenza spaziale",
+      "b": "1/(A₁F₁₂)."
+    },
+    {
+      "f": "La radiosità in una riga",
+      "b": "La radiazione emessa più riflessa che lascia una superficie."
+    },
+    {
+      "f": "Aggiungere N schermi uguali",
+      "b": "Divide il flusso per N + 1, se tutti gli ε sono uguali."
+    },
+    {
+      "f": "Lastre a 400 e 300 K, ε = 0.8",
+      "b": "662 W/m²."
+    },
+    {
+      "f": "Le stesse lastre con uno schermo di ε = 0.05",
+      "b": "24.5 W/m², 27 volte meno."
+    },
+    {
+      "f": "Isolamento multistrato",
+      "b": "Fogli sottili riflettenti sovrapposti, per l’uso nel vuoto."
+    },
+    {
+      "f": "Perché l’MLI ha bisogno del vuoto",
+      "b": "Il gas tra gli strati condurrebbe calore."
+    },
+    {
+      "f": "Scudo di Parker Solar Probe",
+      "b": "Composito di carbonio, spesso 4.5 pollici (11.43 cm)."
+    },
+    {
+      "f": "Massimo avvicinamento di Parker",
+      "b": "Circa 3.9 milioni di miglia (6.2 milioni di km), dice la NASA."
+    },
+    {
+      "f": "Superficie nera in una rete",
+      "b": "Resistenza superficiale nulla."
+    },
+    {
+      "f": "Thermos",
+      "b": "Il vuoto ferma conduzione e convezione; l’argentatura riduce l’irraggiamento."
+    },
+    {
+      "f": "Due superfici, stessa temperatura",
+      "b": "Nessuno scambio netto."
+    },
+    {
+      "f": "Differenza motrice in una rete di irraggiamento",
+      "b": "σT₁⁴ − σT₂⁴."
+    },
+    {
+      "f": "Superficie concava",
+      "b": "Può vedere sé stessa, quindi F₁₁ è maggiore di 0."
+    }
+  ]
+}

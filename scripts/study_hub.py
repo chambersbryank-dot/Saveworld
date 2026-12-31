@@ -294,6 +294,10 @@ def install(path, lang, main_inner, back, title, desc):
     if not os.path.exists(path):
         raise SystemExit(f'missing {path}')
     s = open(path, encoding='utf-8').read()
+    hub = ('<!-- SPFB-HUB:START --><div class="sp-fb-hub" data-sp-feedback="hub" data-unit="hub" '
+           'data-pagefind-ignore="all"></div><!-- SPFB-HUB:END -->')
+    if 'SPFB-HUB:START' not in main_inner:
+        main_inner = main_inner + hub
     new_main = '<main id="main">\n' + main_inner + '</main>'
     s, n = re.subn(r'<main id="main">.*?</main>', new_main, s, count=1, flags=re.S)
     if n != 1:
@@ -326,6 +330,11 @@ def install(path, lang, main_inner, back, title, desc):
         s = s.replace('</main>', '</main>' + btn, 1)
     for old in ('20261024h', '20261102a', '20261102b'):
         s = s.replace(f'courses.css?v={old}', 'courses.css?v=20261124a')
+    pre = '../' if os.path.basename(os.path.dirname(os.path.abspath(path))) in ('fr', 'es', 'ar', 'it', 'he') else ''
+    if 'assets/sp-feedback.css' not in s:
+        s = s.replace('</head>', f'<!-- SPFB:START --><link rel="stylesheet" href="{pre}assets/sp-feedback.css?v=20261219b"><!-- SPFB:END --></head>', 1)
+    if 'assets/sp-feedback.js' not in s:
+        s = s.replace('</body>', f'<!-- SPFB-JS:START --><script src="{pre}assets/sp-feedback.js?v=20261219b" defer></script><!-- SPFB-JS:END --></body>', 1)
     open(path, 'w', encoding='utf-8').write(s)
 
 PAGE = 'Undergraduate_Studies.html'

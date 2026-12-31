@@ -4,6 +4,7 @@ Everything here is written for the course it sits in. Titles, prerequisites, the
 paragraph, the textbook line and the formula sticks are not shared between courses.
 """
 import html
+import os
 import re
 from urllib.parse import quote
 
@@ -24,10 +25,42 @@ CREDIT_ORGS = {
     'bipm.org': 'Bureau International des Poids et Mesures (BIPM)',
     'nist.gov': 'National Institute of Standards and Technology (NIST)',
     'nssdc.gsfc.nasa.gov': 'NASA Space Science Data Coordinated Archive',
+    'webbook.nist.gov': 'NIST Chemistry WebBook',
+    'physics.nist.gov': 'NIST Physical Measurement Laboratory',
+    'nptel.ac.in': 'NPTEL',
+    'eia.gov': 'U.S. Energy Information Administration',
+    'energy.gov': 'U.S. Department of Energy',
+    'nfpa.org': 'National Fire Protection Association',
+    'web.mit.edu': 'Massachusetts Institute of Technology',
     'khanacademy.org': 'Khan Academy',
     'noaa.gov': 'NOAA',
     'ptable.com': 'Michael Dayah',
     'pubchem.ncbi.nlm.nih.gov': 'U.S. National Library of Medicine',
+    'www1.grc.nasa.gov': 'NASA Glenn Research Center',
+    'grc.nasa.gov': 'NASA Glenn Research Center',
+    'nasa.gov': 'NASA',
+    'engineeringstatics.org': 'Daniel W. Baker and William Haynes, Engineering Statics: Open and Interactive',
+    'jirka.org': 'Jiří Lebl, Notes on Diffy Qs',
+    'digitalcommons.trinity.edu': 'William F. Trench, Trinity University',
+    'hefferon.net': 'Jim Hefferon, Linear Algebra',
+    'math.mit.edu': 'MIT Department of Mathematics',
+    'gps.gov': 'U.S. Government (GPS.gov)',
+    'sealevel.nasa.gov': 'NASA',
+    'earth.jpl.nasa.gov': 'NASA Jet Propulsion Laboratory',
+    'textbooks.math.gatech.edu': 'Georgia Institute of Technology',
+    'oceanservice.noaa.gov': 'NOAA National Ocean Service',
+    'science.nasa.gov': 'NASA',
+    'eyes.nasa.gov': 'NASA Jet Propulsion Laboratory',
+    'nesdis.noaa.gov': 'NOAA NESDIS',
+    'orbitaldebris.jsc.nasa.gov': 'NASA Orbital Debris Program Office',
+    'fcc.gov': 'U.S. Federal Communications Commission',
+    'osha.gov': 'U.S. Occupational Safety and Health Administration',
+    'faa.gov': 'U.S. Federal Aviation Administration',
+    'emc.ncep.noaa.gov': 'NOAA National Centers for Environmental Prediction',
+    'giss.nasa.gov': 'NASA Goddard Institute for Space Studies',
+    'cpc.ncep.noaa.gov': 'NOAA Climate Prediction Center',
+    'itl.nist.gov': 'National Institute of Standards and Technology (NIST)',
+    'nhc.noaa.gov': 'NOAA National Hurricane Center',
 }
 
 
@@ -56,9 +89,9 @@ def sticks_html(cid, lang, page):
     out = []
     for i, f in enumerate(forms):
         x, y, a = STICK_POS[i]
-        href = f'Formula_Help.html?return={page}%23top#{f["id"]}'
+        href = f.get('href') or f'Formula_Help.html?return={page}%23top#{f["id"]}'
         # the visible equation must be part of the accessible name (axe: label-content-name-mismatch)
-        label = f['stick'] + ', ' + f['title'][lang] + ', ' + FH_SUFFIX[lang]
+        label = f['stick'] + ', ' + f['title'][lang] + ('' if f.get('href') else ', ' + FH_SUFFIX[lang])
         link = (f'<a class="sp-stick-link" href="{href}" aria-label="{label}" '
                 f'style="--x:{x}%;--y:{y}%;--a:{a}deg"><span aria-hidden="true" data-eq="{html.escape(f["stick"])}"></span></a>')
         out.append(link)
@@ -76,7 +109,20 @@ FH_SUFFIX = T('Formula Help', 'aide aux formules', 'ayuda con fórmulas', 'مس�
 AND = T('and', 'et', 'y', 'و', 'e', 'ו')
 
 
-def book_line(lang, lic_w, free_w, url, title, authors, published):
+# "Published 2016" / "Published 2016, revised 2020" in the page's language (Dec 20 2026: the English words were left on
+# fr/es/ar/it/he pages; Statics fr/es/it/ar/he were fixed by hand first, same wording as here).
+_PUB = T('Published {y}', 'Publié en {y}', 'Publicado en {y}', 'نُشر عام {y}', 'Pubblicato nel {y}', 'פורסם בשנת {y}')
+_REV = T(', revised {y}', ', révisé en {y}', ', revisado en {y}', '، ونُقّح عام {y}', ', rivisto nel {y}', ', עודכן בשנת {y}')
+
+
+def published_text(published, lang):
+    m = re.fullmatch(r'Published (\d{4})(?:, revised (\d{4}))?', published)
+    if not m or lang == 'en':
+        return f'<bdi dir="ltr">{published}</bdi>'
+    return _PUB[lang].format(y=m.group(1)) + (_REV[lang].format(y=m.group(2)) if m.group(2) else '')
+
+
+def book_line(lang, lic_w, free_w, url, title, authors, published, publisher='OpenStax, Rice University', lic=('by-nc-sa', 'CC BY-NC-SA 4.0'), lic_url=None):
     """One textbook line in the AERO 101 style: linked title, authors, publisher, date, licence, 'free open textbook'."""
     names = [f'<bdi dir="ltr">{a}</bdi>' for a in authors]
     if len(names) == 1:
@@ -86,8 +132,8 @@ def book_line(lang, lic_w, free_w, url, title, authors, published):
     else:
         who = ', '.join(names[:-1]) + f' {AND[lang]} {names[-1]}'
     return (f'<p><a href="{url}" rel="noopener" lang="en"><bdi dir="ltr">{title}</bdi></a>. '
-            f'{who}. <bdi dir="ltr">OpenStax, Rice University</bdi>. '
-            f'<bdi dir="ltr">{published}</bdi>. ' + lic_w + ' <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a>. ' + free_w + '</p>')
+            f'{who}. ' + (f'<bdi dir="ltr">{publisher}</bdi>. ' if publisher else '') +
+            published_text(published, lang) + '. ' + lic_w + f' <a href="{lic_url or f"https://creativecommons.org/licenses/{lic[0]}/4.0/"}" rel="noopener license">{lic[1]}</a>. ' + free_w + '</p>')
 
 
 def calc1_book(lang, lic_w, free_w):
@@ -769,3 +815,330 @@ COURSES['prog101'] = {
            [('https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'NOAA GML: Mauna Loa CO₂ annual means (CSV)')]),
     ],
 }
+
+
+# ---------------------------------------------------------------------------------------------
+# Sophomore Year, Phase 1 design pass (owner go Dec 16 2026). Built from each page's own text:
+# prerequisites = the page's "Before you start" list (each language); formula sticks = the first key equation of
+# several units, linked to that unit on the same page (Formula Help entries come with the content phase).
+# ---------------------------------------------------------------------------------------------
+_PAGES = {}
+
+
+# Year 2 pages already in the shell are read from the commit before their shell (so their data still builds)
+PRE_SHELL = {'Physics_II.html': '01acbf84', 'Dynamics.html': '01acbf84', 'Circuits.html': '01acbf84',
+             'Statics.html': 'f9695ec5', 'Mechanics_of_Materials.html': 'f9695ec5', 'Differential_Equations.html': 'f9695ec5',
+             'Linear_Algebra.html': '8319e880a0'}
+
+
+def _page(lang, page):
+    """the page before the shell: as committed at SRC_REF (default HEAD), so a converted working copy is never read"""
+    import subprocess
+    rel = page if lang == 'en' else f'{lang}/{page}'
+    if rel not in _PAGES:
+        ref = PRE_SHELL.get(page) or os.environ.get("SRC_REF", "HEAD")
+        _PAGES[rel] = subprocess.check_output(['git', 'show', f'{ref}:{rel}'],
+                                              cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')).decode('utf8')
+    return _PAGES[rel]
+
+
+def page_prereq(page):
+    out = {}
+    for l in LANGS:
+        s = _page(l, page)
+        i = s.find('id="start"')
+        chunk = s[i:i + 6000] if i >= 0 else s
+        m = re.search(r'<ul>(.*?)</ul>', chunk, re.S)
+        if not m:
+            m = re.search(r'(?:Prerequisites|Prérequis|Requisitos|المتطلبات|Prerequisiti|דרישות קדם)</h3>\s*<ul>(.*?)</ul>', s, re.S)
+        if m:
+            items = [re.sub(r'\s+', ' ', x).strip() for x in re.findall(r'<li>(.*?)</li>', m.group(1), re.S)]
+            out[l] = ' '.join(x if x.endswith(('.', '。')) else x + '.' for x in items)
+            continue
+        need = re.search(r'<p class="crs-need" id="glance"><b>.*?</b>\s*(.*?)</p>', s, re.S)
+        if not need:
+            raise SystemExit(f'{l}/{page}: prerequisites list not found')
+        text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', need.group(1))).strip()
+        out[l] = text if text.endswith(('.', '。')) else text + '.'
+    return out
+
+
+def _tidy(e):
+    """screen-reader equation text -> a short display form: (a)/(b) -> a/b for simple parts, x_(y) -> x_y, spaces around ="""
+    e = e.strip()
+    for _ in range(3):
+        e = re.sub(r'_\(([^()\s]+)\)', r'_\1', e)
+        e = re.sub(r'\(([^()\s]+)\)/\(([^()\s]+)\)', r'\1/\2', e)
+        e = re.sub(r'(?<![\w)])\(([^()\s]+)\)(?=/)', r'\1', e)
+        e = re.sub(r'(?<=/)\(([^()\s]+)\)', r'\1', e)
+    e = re.sub(r'\s*=\s*', ' = ', e)
+    return re.sub(r'\s+', ' ', e).strip()
+
+
+# formulas the rule below would cut at their own comma, or that lost their brackets in the plain-text line
+STICK_TEXT = {('Differential_Equations.html', 'u1'): 'y′ = f(x, y)', ('Differential_Equations.html', 'u5'): 'L{eᵃᵗ} = 1/(s − a)'}
+
+
+def page_sticks(page, n=6):
+    """first key equation of up to n units, spread over the course; title = that unit's title (each language)"""
+    en = _page('en', page)
+    picks = []
+    for u in re.findall(r'<section class="crs-unit" id="(u\d+)"', en):
+        a = en.find(f'<section class="crs-unit" id="{u}"')
+        b = en.find('<section class="crs-unit" id="', a + 10)
+        seg = en[a:b if b > 0 else len(en)]
+        eqs = [_tidy(html.unescape(re.sub(r'<[^>]+>', '', x)).split(',')[0]) for x in re.findall(r'<p class="crs-eqtext"[^>]*>(.*?)</p>', seg, re.S)]
+        eqs = [e for e in eqs if '=' in e and 3 <= len(e) <= 28]
+        if eqs:
+            picks.append((u, STICK_TEXT.get((page, u)) or min(eqs, key=len)))
+    if len(picks) > n:  # spread over the course
+        step = len(picks) / n
+        picks = [picks[int(i * step)] for i in range(n)]
+    out = []
+    for u, eq in picks:
+        title = {}
+        for l in LANGS:
+            m = re.search(rf'<h2 id="{u}-h">(.*?)</h2>', _page(l, page), re.S)
+            title[l] = html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
+        out.append({'id': f'{page[:-5].lower()}-{u}', 'stick': eq, 'title': title, 'href': f'#{u}'})
+    return out
+
+
+def page_title2(page, code):
+    """second title line: the page's own course name (each language) + the course code"""
+    out = {}
+    for l in LANGS:
+        h1 = html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<h1>(.*?)</h1>', _page(l, page), re.S).group(1))).strip()
+        nb = code.replace(' ', '&nbsp;')  # a course code never breaks over two lines (Arabic/Hebrew phones)
+        out[l] = (h1.upper() if l in ('en', 'fr', 'es', 'it') else h1) + (f' (<bdi dir="ltr">{nb}</bdi>)' if l in ('ar', 'he') else f' ({nb})')
+    return out
+
+
+def phys2_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://openstax.org/details/books/university-physics-volume-2', 'University Physics Volume 2',
+                     ['Samuel J. Ling', 'Jeff Sanny', 'William Moebs'], 'Published 2016')
+
+
+_N10 = T('10', '10', '10', 'العشر', '10', 'עשר')
+
+
+def _y2(page, code, line1, field, book):
+    t2 = page_title2(page, code)
+    return {'page': page, 'title': {l: (line1[l], t2[l]) for l in LANGS}, 'prereq': page_prereq(page),
+            'teachers': teachers_text(field, _N10), 'book': book, 'formulas': page_sticks(page)}
+
+
+COURSES['phys2'] = _y2('Physics_II.html', 'PHYS 210',
+    T('Electricity and Magnetism', 'Électricité et magnétisme', 'Electricidad y magnetismo', 'الكهرباء والمغناطيسية', 'Elettricità e magnetismo', 'חשמל ומגנטיות'),
+    T('calculus-based electricity and magnetism', 'en électricité et magnétisme avec calcul différentiel', 'por la electricidad y el magnetismo con cálculo',
+      'في الكهرباء والمغناطيسية القائمة على التفاضل والتكامل', 'nell’elettricità e nel magnetismo con l’analisi', 'בחשמל ובמגנטיות מבוססי חשבון אינפיניטסימלי'),
+    phys2_book)
+COURSES['dynamics'] = _y2('Dynamics.html', 'ENGR 212',
+    T('Engineering Mechanics', 'Mécanique de l’ingénieur', 'Mecánica para ingeniería', 'الميكانيكا الهندسية', 'Meccanica per l’ingegneria', 'מכניקה הנדסית'),
+    T('engineering dynamics', 'en dynamique pour l’ingénieur', 'por la dinámica para ingeniería', 'في الديناميكا الهندسية', 'nella dinamica per l’ingegneria', 'בדינמיקה הנדסית'),
+    phys1_book)
+COURSES['circuits'] = _y2('Circuits.html', 'ENGR 214',
+    T('Electrical Engineering', 'Génie électrique', 'Ingeniería eléctrica', 'الهندسة الكهربائية', 'Ingegneria elettrica', 'הנדסת חשמל'),
+    T('electric circuits', 'en circuits électriques', 'por los circuitos eléctricos', 'في الدوائر الكهربائية', 'nei circuiti elettrici', 'במעגלים חשמליים'),
+    phys2_book)
+
+
+def statics_book(lang, lic_w, free_w):
+    # Licence checked Dec 16 2026: CC BY-NC-SA 4.0; publisher Daniel Baker and William Haynes, 2020.
+    return book_line(lang, lic_w, free_w, 'https://engineeringstatics.org/', 'Engineering Statics: Open and Interactive',
+                     ['Daniel W. Baker', 'William Haynes'], 'Published 2020', publisher=None)
+
+
+def diffyqs_book(lang, lic_w, free_w):
+    # Checked Dec 16 2026: version 6.12 (Dec 11 2026), dual-licensed CC BY-NC-SA 4.0 and CC BY-SA 4.0; we name CC BY-SA 4.0.
+    return book_line(lang, lic_w, free_w, 'https://www.jirka.org/diffyqs/', 'Notes on Diffy Qs: Differential Equations for Engineers',
+                     ['Jiří Lebl'], 'Version 6.12, 2026', publisher=None, lic=('by-sa', 'CC BY-SA 4.0'))
+
+
+COURSES['statics'] = _y2('Statics.html', 'ENGR 211',
+    T('Engineering Mechanics', 'Mécanique de l’ingénieur', 'Mecánica para ingeniería', 'الميكانيكا الهندسية', 'Meccanica per l’ingegneria', 'מכניקה הנדסית'),
+    T('engineering statics', 'en statique pour l’ingénieur', 'por la estática para ingeniería', 'في الاستاتيكا الهندسية', 'nella statica per l’ingegneria', 'בסטטיקה הנדסית'),
+    statics_book)
+COURSES['mom'] = _y2('Mechanics_of_Materials.html', 'ENGR 213',
+    T('Solid Mechanics', 'Mécanique des solides', 'Mecánica de sólidos', 'ميكانيكا الأجسام الصلبة', 'Meccanica dei solidi', 'מכניקת מוצקים'),
+    T('mechanics of materials', 'en résistance des matériaux', 'por la resistencia de materiales', 'في ميكانيكا المواد', 'nella meccanica dei materiali', 'במכניקת חומרים'),
+    phys1_book)
+COURSES['diffeq'] = _y2('Differential_Equations.html', 'MATH 220',
+    T('Ordinary Differential Equations', 'Équations différentielles ordinaires', 'Ecuaciones diferenciales ordinarias', 'المعادلات التفاضلية العادية', 'Equazioni differenziali ordinarie', 'משוואות דיפרנציאליות רגילות'),
+    T('differential equations', 'en équations différentielles', 'por las ecuaciones diferenciales', 'في المعادلات التفاضلية', 'nelle equazioni differenziali', 'במשוואות דיפרנציאליות'),
+    diffyqs_book)
+
+
+def ila_book(lang, lic_w, free_w):
+    # Checked Dec 16 2026: Dan Margalit and Joseph Rabinoff, Georgia Tech School of Mathematics, 2019;
+    # GNU Free Documentation License (the book names no version, so none is given here).
+    return book_line(lang, lic_w, free_w, 'https://textbooks.math.gatech.edu/ila/', 'Interactive Linear Algebra',
+                     ['Dan Margalit', 'Joseph Rabinoff'], 'Published 2019', publisher='Georgia Institute of Technology',
+                     lic=(None, 'GNU Free Documentation License'), lic_url='https://www.gnu.org/licenses/fdl.html')
+
+
+COURSES['linalg'] = _y2('Linear_Algebra.html', 'MATH 230',
+    T('Linear Algebra', 'Algèbre linéaire', 'Álgebra lineal', 'الجبر الخطي', 'Algebra lineare', 'אלגברה לינארית'),
+    T('linear algebra', 'en algèbre linéaire', 'por el álgebra lineal', 'في الجبر الخطي', 'nell’algebra lineare', 'באלגברה לינארית'),
+    ila_book)
+COURSES['thermo'] = _y2('Thermodynamics.html', 'ENGR 320',
+    T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
+    T('thermodynamics', 'en thermodynamique', 'por la termodinámica', 'في الديناميكا الحرارية', 'nella termodinamica', 'בתרמודינמיקה'),
+    phys2_book)
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 1 (owner go Dec 20 2026 10:13 HST; Calculus I master; design only).
+# Same builder as the Sophomore pages: title lines, prerequisites and formula sticks from each page's own text.
+# Book: OpenStax University Physics Volume 1, which all three pages already cite (fluids ch. 14, gravitation ch. 13).
+# ---------------------------------------------------------------------------------------------
+COURSES['aero1'] = _y2('Aerodynamics_I.html', 'AERO 310',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aerodynamics', 'en aérodynamique', 'por la aerodinámica', 'في الديناميكا الهوائية', 'nell’aerodinamica', 'באווירודינמיקה'),
+    phys1_book)
+COURSES['fluids'] = _y2('Fluid_Mechanics.html', 'ENGR 330',
+    T('Thermal and Fluid Engineering', 'Génie thermique et des fluides', 'Ingeniería térmica y de fluidos', 'هندسة الحرارة والموائع', 'Ingegneria termica e dei fluidi', 'הנדסת חום וזורמים'),
+    T('fluid mechanics', 'en mécanique des fluides', 'por la mecánica de fluidos', 'في ميكانيكا الموائع', 'nella meccanica dei fluidi', 'במכניקת זורמים'),
+    phys1_book)
+COURSES['orbit'] = _y2('Orbital_Mechanics.html', 'AERO 340',
+    T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
+    T('orbital mechanics', 'en mécanique orbitale', 'por la mecánica orbital', 'في الميكانيكا المدارية', 'nella meccanica orbitale', 'במכניקה מסלולית'),
+    phys1_book)
+
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 2 (owner go Dec 20 2026 10:13 HST). Books: the one each page already leans on.
+# Aircraft Performance: FAA Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), cited throughout the page;
+# a U.S. government work (public domain). Numerical Methods: OpenStax Calculus Volume 2 (numerical integration, 3.6).
+# ---------------------------------------------------------------------------------------------
+_PD = T('Public domain (U.S. government work)', 'Domaine public (œuvre du gouvernement des États-Unis)',
+        'Dominio público (obra del Gobierno de EE. UU.)', 'ملكية عامة (عمل للحكومة الأمريكية)',
+        'Pubblico dominio (opera del governo degli Stati Uniti)', 'נחלת הכלל (יצירה של ממשלת ארה״ב)')
+
+
+def phak_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak',
+                     'Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25C)', ['Federal Aviation Administration'], 'Published 2023',
+                     publisher='U.S. Department of Transportation', lic=(None, _PD[lang]),
+                     lic_url='https://www.usa.gov/government-copyright')
+
+
+COURSES['perf'] = _y2('Aircraft_Performance.html', 'AERO 320',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aircraft performance', 'en performances des avions', 'por el rendimiento de las aeronaves', 'في أداء الطائرات', 'nelle prestazioni degli aeromobili', 'בביצועי מטוסים'),
+    phak_book)
+COURSES['struct'] = _y2('Aerospace_Structures.html', 'AERO 330',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aerospace structures', 'en structures aérospatiales', 'por las estructuras aeroespaciales', 'في هياكل الطيران والفضاء', 'nelle strutture aerospaziali', 'במבני תעופה וחלל'),
+    phys1_book)
+COURSES['numerics'] = _y2('Numerical_Methods.html', 'MATH 340',
+    T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
+    T('numerical methods', 'en méthodes numériques', 'por los métodos numéricos', 'في الطرق العددية', 'nei metodi numerici', 'בשיטות נומריות'),
+    _openstax_book('calculus-volume-2', 'Calculus Volume 2', ['Gilbert Strang', 'Edwin “Jed” Herman'], 'Published 2016'))
+
+
+# ---------------------------------------------------------------------------------------------
+# Junior Year, Phase 1 design pass, batch 3 (owner go Dec 20 2026 10:13 HST). Probability & Statistics cites
+# OpenStax Introductory Statistics 2e (Barbara Illowsky, Susan Dean; OpenStax, Dec 13 2023; CC BY 4.0, checked Dec 20 2026).
+# ---------------------------------------------------------------------------------------------
+def stats2e_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://openstax.org/details/books/introductory-statistics-2e', 'Introductory Statistics 2e',
+                     ['Barbara Illowsky', 'Susan Dean'], 'Published 2023', lic=('by', 'CC BY 4.0'))
+
+
+COURSES['probstat'] = _y2('Probability_Statistics.html', 'MATH 350',
+    T('Applied Mathematics', 'Mathématiques appliquées', 'Matemáticas aplicadas', 'الرياضيات التطبيقية', 'Matematica applicata', 'מתמטיקה שימושית'),
+    T('probability and statistics', 'en probabilités et statistique', 'por la probabilidad y la estadística', 'في الاحتمالات والإحصاء', 'nella probabilità e nella statistica', 'בהסתברות ובסטטיסטיקה'),
+    stats2e_book)
+
+
+# ---------------------------------------------------------------------------------------------
+# Senior Year, Phase 1 design pass, batch 1 (approved by Bryan Dec 27 2026 10:19 PM HST, board #871 item 5; Calculus I master; design only).
+# Same builder as the Junior pages. Books: the free source each page already leans on, checked Dec 28 2026:
+#   A Heat Transfer Textbook, 6th ed. (Lienhard & Lienhard, Phlogiston Press, version 6.00, Apr 2024): copyrighted, free for personal
+#   and nonprofit teaching use (ahtt.mit.edu), so it is not called an open textbook here;
+#   NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2 (NTRS 20170001761, Feb 2017); State-of-the-Art Small Spacecraft
+#   Technology, NASA/TP-20260003140 (May 2026): U.S. government works. Sustainable Aviation has no single textbook, so it names its free sources.
+# Banner formulas are written here with their brackets: the plain-text equation lines on these pages drop some of them.
+# ---------------------------------------------------------------------------------------------
+CREDIT_ORGS.update({'landsat.gsfc.nasa.gov': 'NASA Goddard Space Flight Center', 'ahtt.mit.edu': 'John H. Lienhard V and John H. Lienhard IV', 'ceres.larc.nasa.gov': 'NASA Langley Research Center', 'energystar.gov': 'ENERGY STAR (U.S. EPA)',
+                    'afdc.energy.gov': 'U.S. Department of Energy', 'earthobservatory.nasa.gov': 'NASA Earth Observatory'})
+
+
+def sehb_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.nasa.gov/reference/systems-engineering-handbook/', 'NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2)',
+                     ['National Aeronautics and Space Administration'], 'Published 2017', publisher=None, lic=(None, _PD[lang]), lic_url='https://www.usa.gov/government-copyright')
+
+
+def soa_book(lang, lic_w, free_w):
+    return book_line(lang, lic_w, free_w, 'https://www.nasa.gov/smallsat-institute/sst-soa/', 'State-of-the-Art Small Spacecraft Technology (NASA/TP-20260003140)',
+                     ['NASA Ames Research Center'], 'Published 2026', publisher=None, lic=(None, _PD[lang]), lic_url='https://www.usa.gov/government-copyright')
+
+
+def heat_book(lang, lic_w, free_w):
+    lic = T('© the authors; free to download for personal or nonprofit teaching use', '© les auteurs ; téléchargement gratuit pour un usage personnel ou un enseignement à but non lucratif',
+            '© los autores; descarga gratuita para uso personal o para enseñanza sin fines de lucro', '© المؤلفان؛ التنزيل مجاني للاستخدام الشخصي أو للتعليم غير الربحي',
+            '© gli autori; download gratuito per uso personale o per la didattica senza scopo di lucro', '© המחברים; הורדה חינם לשימוש אישי או להוראה ללא מטרת רווח')[lang]
+    s = book_line(lang, lic_w, '', 'https://ahtt.mit.edu/', 'A Heat Transfer Textbook, 6th edition', ['John H. Lienhard V', 'John H. Lienhard IV'], 'Published 2024',
+                  publisher='Phlogiston Press', lic=(None, lic), lic_url='https://ahtt.mit.edu/')
+    return s.replace('. </p>', '.</p>')
+
+
+def sustain_book(lang, lic_w, free_w):
+    lead = T('Free sources used throughout this course: ', 'Sources gratuites utilisées tout au long du cours : ', 'Fuentes gratuitas usadas a lo largo del curso: ',
+             'مصادر مجانية تُستخدم في المقرر كله: ', 'Fonti gratuite usate in tutto il corso: ', 'מקורות חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return ('<p>' + lead + _LI('https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/', 'NASA Aeronautics: Sustainable Flight National Partnership') + '; '
+            + _LI('https://afdc.energy.gov/fuels/sustainable-aviation-fuel', 'U.S. DOE Alternative Fuels Data Center: Sustainable aviation fuel') + '; '
+            + _LI('https://www.eia.gov/environment/emissions/co2_vol_mass.php', 'U.S. EIA: Carbon dioxide emissions coefficients') + '.</p>')
+
+
+def _y4(page, code, line1, field, book, sticks, **kw):
+    """as _y2, with the banner formulas given: unit number -> formula as it should read"""
+    c = _y2(page, code, line1, field, book)
+    out = []
+    for u, eq in sticks.items():
+        title = {l: html.unescape(re.sub(r'<[^>]+>', '', re.search(rf'<h2 id="u{u}-h">(.*?)</h2>', _page(l, page), re.S).group(1))).strip() for l in LANGS}
+        out.append({'id': f'{page[:-5].lower()}-u{u}', 'stick': eq, 'title': title, 'href': f'#u{u}'})
+    c['formulas'] = out
+    return {**c, **kw}
+
+
+COURSES['scdesign'] = _y4('Spacecraft_Design.html', 'AERO 430',
+    T('Astronautics', 'Astronautique', 'Astronáutica', 'الملاحة الفضائية', 'Astronautica', 'אסטרונאוטיקה'),
+    T('spacecraft design', 'en conception d’engins spatiaux', 'por el diseño de naves espaciales', 'في تصميم المركبات الفضائية', 'nella progettazione di veicoli spaziali', 'בתכנון חלליות'),
+    soa_book, {2: 'T = 2π√(a³/μ)', 3: 'P = SηA cos θ', 4: 'Ah = Wh/V', 5: 'Q = εσAT⁴', 7: 'vₑ = Iₛₚg₀', 9: 'λ = c/f'})
+COURSES['heat'] = _y4('Heat_Transfer.html', 'AERO 440',
+    T('Thermal Engineering', 'Génie thermique', 'Ingeniería térmica', 'الهندسة الحرارية', 'Ingegneria termica', 'הנדסה תרמית'),
+    T('heat transfer', 'en transfert de chaleur', 'por la transferencia de calor', 'في انتقال الحرارة', 'nella trasmissione del calore', 'במעבר חום'),
+    heat_book, {1: 'q = kAΔT/L', 2: 'R = 1/(hA)', 4: 'τ = ρcV/(hA)', 6: 'q = UAΔT', 8: 'E = εσT⁴', 9: 'A₁F₁₂ = A₂F₂₁'})
+COURSES['avionics'] = _y4('Avionics_Systems_Engineering.html', 'AERO 450',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('avionics and systems engineering', 'en avionique et ingénierie des systèmes', 'por la aviónica y la ingeniería de sistemas', 'في إلكترونيات الطيران وهندسة النظم', 'nell’avionica e nell’ingegneria dei sistemi', 'באוויוניקה ובהנדסת מערכות'),
+    sehb_book, {2: 'I = n(n − 1)/2', 3: 'R(t) = e^(−λt)', 5: 'L = 2ᴺ', 7: 'K = P/(P + R)', 8: 'λ = c/f', 9: 'f = 1/T'})
+COURSES['sustain'] = _y4('Sustainable_Aviation.html', 'AERO 470',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('sustainable aviation', 'en aviation durable', 'por la aviación sostenible', 'في الطيران المستدام', 'nell’aviazione sostenibile', 'בתעופה בת־קיימא'),
+    sustain_book, {3: 'AR = b²/S', 4: 'ηₚ = 2/(1 + Vₑ/V₀)', 5: 's = b × r', 8: 'V = E/eᵥ', 9: 'ΔL = 20 log₁₀(r₂/r₁)', 10: 'Tₙ = T₀(1 + g)ⁿ'},
+    book_lbl=T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'))
+COURSES['capstone'] = _y4('Capstone_Design.html', 'AERO 490',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('aircraft or CubeSat design', 'en conception d’un avion ou d’un CubeSat', 'por el diseño de un avión o un CubeSat', 'في تصميم طائرة أو قمر CubeSat', 'nella progettazione di un velivolo o di un CubeSat', 'בתכנון מטוס או CubeSat'),
+    sehb_book, {2: 'S = Σwᵢsᵢ', 3: 'W = mg', 4: 'q = ½ρV²', 5: 'n = 1440/T', 6: 'P = SηA cos θ', 8: 'CPI = EV/AC'})
+
+
+# ---------------------------------------------------------------------------------------------
+# Senior Year, Phase 1 design pass, batch 2: Flight Dynamics & Controls. It already has its Template+ content (toolkit, films, Try it,
+# Sources), which the shell now carries over. No open textbook: its "book" is the MIT OpenCourseWare notes it already cites.
+# (Propulsion was already in the shell and has its own banner formulas.)
+# ---------------------------------------------------------------------------------------------
+def fdc_book(lang, lic_w, free_w):
+    lead = T('Free lecture notes used throughout this course: ', 'Notes de cours gratuites utilisées tout au long du cours : ', 'Apuntes de clase gratuitos usados a lo largo del curso: ',
+             'ملاحظات محاضرات مجانية تُستخدم في المقرر كله: ', 'Appunti di lezione gratuiti usati in tutto il corso: ', 'סיכומי הרצאות חינמיים שבהם משתמשים לאורך הקורס: ')[lang]
+    return ('<p>' + lead + _LI('https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/', 'MIT OpenCourseWare 16.333: Aircraft Stability and Control') + '; '
+            + _LI('https://ocw.mit.edu/courses/16-30-feedback-control-systems-fall-2010/', 'MIT OpenCourseWare 16.30: Feedback Control Systems') + '.</p>')
+
+
+COURSES['fdc'] = _y4('Flight_Dynamics_Controls.html', 'AERO 420',
+    T('Aerospace Engineering', 'Génie aérospatial', 'Ingeniería aeroespacial', 'هندسة الطيران والفضاء', 'Ingegneria aerospaziale', 'הנדסת אווירונאוטיקה וחלל'),
+    T('flight dynamics and controls', 'en dynamique du vol et automatique', 'por la dinámica de vuelo y el control', 'في ديناميكا الطيران والتحكم', 'nella dinamica del volo e nel controllo', 'בדינמיקת טיסה ובבקרה'),
+    fdc_book, {1: 'M = Fd', 4: 'tan φ = V²/(gR)', 5: 'ẋ = Ax + Bu', 6: 'T = G/(1 + GH)', 7: 'tₛ ≈ 4/(ζωₙ)', 10: 'τ = Iα'},
+    book_lbl=T('Free sources', 'Sources libres', 'Fuentes gratuitas', 'مصادر مجانية', 'Fonti gratuite', 'מקורות חינמיים'))

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "En un viraje nivelado y coordinado, el factor de carga es igual a…",
+      "opts": [
+        "tan φ",
+        "1/cos φ",
+        "cos φ",
+        "1/sin φ"
+      ],
+      "ok": 1,
+      "why": "La parte vertical de la sustentación debe seguir igualando al peso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Un viraje nivelado con 45° de alabeo tiene un factor de carga de alrededor de…",
+      "opts": [
+        "2.00",
+        "1.41",
+        "1.15",
+        "0.71"
+      ],
+      "ok": 1,
+      "why": "1/cos 45° = 1.414.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "¿Qué fuerza hace virar un avión?",
+      "opts": [
+        "El peso del ala exterior",
+        "La fuerza en el timón de dirección",
+        "El empuje de un motor",
+        "La parte horizontal de la sustentación"
+      ],
+      "ok": 3,
+      "why": "L sin φ apunta hacia el centro del viraje.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "El radio de un viraje nivelado y coordinado es…",
+      "opts": [
+        "V²/(g tan φ)",
+        "V² g tan φ",
+        "g tan φ/V²",
+        "V/(g tan φ)"
+      ],
+      "ok": 0,
+      "why": "Se deduce de L sin φ = mV²/R y L cos φ = mg.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Con el mismo ángulo de alabeo, duplicar la velocidad multiplica el radio de viraje por…",
+      "opts": [
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "R va como V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Con el mismo ángulo de alabeo, duplicar la velocidad multiplica la velocidad angular de viraje por…",
+      "opts": [
+        "1",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "ω = g tan φ/V.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "El radio de viraje a 100 m/s y 45° de alabeo es de unos…",
+      "opts": [
+        "1020 m",
+        "510 m",
+        "2040 m",
+        "102 m"
+      ],
+      "ok": 0,
+      "why": "100²/(9.81 × 1) = 1019 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Dos aviones viran a la misma velocidad y con el mismo alabeo. El más pesado tiene…",
+      "opts": [
+        "un radio mucho menor",
+        "ningún factor de carga",
+        "el mismo radio de viraje",
+        "el doble de radio de viraje"
+      ],
+      "ok": 2,
+      "why": "La masa se cancela en R = V²/(g tan φ).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Con n = 2.25, la velocidad de pérdida supera a la de vuelo nivelado en…",
+      "opts": [
+        "125 %",
+        "0 %",
+        "22.5 %",
+        "50 %"
+      ],
+      "ok": 3,
+      "why": "√2.25 = 1.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "En un viraje nivelado, la sustentación adicional también aumenta…",
+      "opts": [
+        "la resistencia inducida",
+        "la velocidad del sonido",
+        "el peso del avión",
+        "la superficie alar"
+      ],
+      "ok": 0,
+      "why": "La resistencia inducida va como n² a una velocidad dada, así que el viraje necesita más empuje.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "La velocidad de maniobra viene dada por…",
+      "opts": [
+        "V<sub>s</sub> n<sub>limit</sub>",
+        "1.3V<sub>s</sub>",
+        "V<sub>s</sub>√n<sub>limit</sub>",
+        "V<sub>s</sub>/√n<sub>limit</sub>"
+      ],
+      "ok": 2,
+      "why": "Es donde la curva de pérdida se encuentra con el factor de carga límite.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Con V<sub>s</sub> = 40 m/s y n<sub>limit</sub> = 3.8, V<sub>A</sub> es de unos…",
+      "opts": [
+        "152 m/s",
+        "21 m/s",
+        "52 m/s",
+        "78 m/s"
+      ],
+      "ok": 3,
+      "why": "40 × √3.8 = 78.0 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Cuando un avión pesa menos, su velocidad de maniobra es…",
+      "opts": [
+        "mayor",
+        "la misma",
+        "menor",
+        "igual a su velocidad de picado"
+      ],
+      "ok": 2,
+      "why": "V<sub>s</sub> va como √W, y V<sub>A</sub> la sigue.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Por debajo de V<sub>A</sub>, en aire tranquilo, un solo tirón completo hace que el ala…",
+      "opts": [
+        "entre en pérdida antes de alcanzar la carga límite",
+        "se rompa en el encastre",
+        "pierda su resistencia inducida",
+        "alcance la velocidad de picado"
+      ],
+      "ok": 0,
+      "why": "V<sub>A</sub> no cubre los movimientos completos repetidos o combinados de los mandos.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "En un diagrama V-n, el límite curvo de la izquierda es…",
+      "opts": [
+        "el factor de carga límite",
+        "la velocidad de picado",
+        "la línea de ráfaga",
+        "el límite de pérdida"
+      ],
+      "ok": 3,
+      "why": "Es n = (V/V<sub>s</sub>)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "En un diagrama V-n, el límite recto superior es…",
+      "opts": [
+        "la mayor velocidad",
+        "la menor velocidad",
+        "el techo último",
+        "el factor de carga límite positivo"
+      ],
+      "ok": 3,
+      "why": "Lo fija la resistencia de la estructura.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Un avión vuela al doble de su velocidad de pérdida nivelada. El mayor factor de carga que puede producir el ala es…",
+      "opts": [
+        "2",
+        "4",
+        "1.41",
+        "8"
+      ],
+      "ok": 1,
+      "why": "n = (V/V<sub>s</sub>)² = 4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Una ráfaga que de pronto mueve el aire hacia arriba en el ala, primero…",
+      "opts": [
+        "reduce el ángulo de ataque y la carga",
+        "aumenta el ángulo de ataque y la carga",
+        "aumenta el peso",
+        "para los motores"
+      ],
+      "ok": 1,
+      "why": "Las líneas de ráfaga añaden esta carga al diagrama V-n.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "Para un viraje nivelado a 60 m/s con tan φ = 0.50, la velocidad angular de viraje es de unos…",
+      "opts": [
+        "4.7°/s",
+        "9.4°/s",
+        "0.08°/s",
+        "3.0°/s"
+      ],
+      "ok": 0,
+      "why": "ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo en viraje y el diagrama V-n",
+      "q": "En el punto más bajo de una recuperación circular con V²/(gR) = 1.5, el factor de carga es…",
+      "opts": [
+        "1.5",
+        "2.5",
+        "3.0",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "n = 1 + V²/(gR).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Definición del factor de carga",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Factor de carga en un viraje nivelado",
+      "b": "n = 1/cos φ."
+    },
+    {
+      "f": "Fórmula del radio de viraje",
+      "b": "R = V²/(g tan φ)."
+    },
+    {
+      "f": "Radio de viraje a partir de n",
+      "b": "R = V²/(g√(n² − 1))."
+    },
+    {
+      "f": "Fórmula de la velocidad angular de viraje",
+      "b": "ω = V/R = g tan φ/V, en rad/s."
+    },
+    {
+      "f": "Velocidad de pérdida bajo carga",
+      "b": "V<sub>s</sub>√n."
+    },
+    {
+      "f": "Factor de carga con 60° de alabeo",
+      "b": "2."
+    },
+    {
+      "f": "Factor de carga con 30° de alabeo",
+      "b": "1.155."
+    },
+    {
+      "f": "Fórmula de la velocidad de maniobra",
+      "b": "V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>."
+    },
+    {
+      "f": "V<sub>A</sub> y el peso",
+      "b": "Baja como √W."
+    },
+    {
+      "f": "Lo que V<sub>A</sub> no cubre",
+      "b": "Movimientos completos repetidos o combinados de los mandos."
+    },
+    {
+      "f": "Curva de pérdida en un diagrama V-n",
+      "b": "n = (V/V<sub>s</sub>)²."
+    },
+    {
+      "f": "Borde derecho de un diagrama V-n",
+      "b": "La velocidad de picado."
+    },
+    {
+      "f": "Líneas de ráfaga",
+      "b": "Factor de carga adicional por un movimiento vertical repentino del aire."
+    },
+    {
+      "f": "Factor de carga en el punto más bajo de una recuperación",
+      "b": "n = 1 + V²/(gR)."
+    },
+    {
+      "f": "Viraje a régimen estándar",
+      "b": "3° por segundo: un círculo completo en 2 minutos."
+    },
+    {
+      "f": "Masa y radio de viraje",
+      "b": "Sin efecto con la misma velocidad y alabeo."
+    },
+    {
+      "f": "Resistencia en un viraje",
+      "b": "La resistencia inducida crece como n² a una velocidad dada."
+    },
+    {
+      "f": "Viraje coordinado",
+      "b": "Sin derrape: la fuerza que se siente apunta recta hacia abajo a través del asiento."
+    },
+    {
+      "f": "Factor de carga límite",
+      "b": "El mayor factor de carga esperado en servicio."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "⁦P(A) = 0.35⁩. احتمال ألا يقع A هو…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.35⁩",
+        "⁦0.65⁩",
+        "⁦1.35⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1 − 0.35 = 0.65.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "حدثان لا يمكن أن يقعا معًا. يسمى الحدثان…",
+      "opts": [
+        "مستقلين",
+        "شرطيين",
+        "متتامين",
+        "متنافيين"
+      ],
+      "ok": 3,
+      "why": "عندئذ ⁦P⁩(A أو B) = ⁦P(A) + P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "A وB متنافيان ولكل منهما احتمال موجب. هل هما مستقلان؟",
+      "opts": [
+        "نعم: لا يتداخلان أبدًا",
+        "فقط إذا تساوى احتمالاهما",
+        "لا: إذا وقع أحدهما استحال الآخر",
+        "فقط إذا كان مجموعهما 1"
+      ],
+      "ok": 2,
+      "why": "معرفة وقوع A تجعل ⁦P(B)⁩ صفرًا، فهما شديدا الترابط.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "لحدثين مستقلين الاحتمالان 0.5 و0.4. احتمال وقوعهما معًا هو…",
+      "opts": [
+        "⁦0.1⁩",
+        "⁦0.2⁩",
+        "⁦0.7⁩",
+        "⁦0.9⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.5 × 0.4 = 0.2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "⁦P(A) = 0.6⁩ و⁦P(B) = 0.5⁩ و⁦P⁩(A و B) = 0.3. إذن ⁦P⁩(A أو B) يساوي…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦0.8⁩",
+        "⁦0.9⁩",
+        "⁦1.1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.6 + 0.5 − 0.3 = 0.8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "⁦P(A) = 0.6⁩ و⁦P(B) = 0.5⁩ و⁦P⁩(A و B) = 0.3. هل A وB مستقلان؟",
+      "opts": [
+        "لا، لأن المجموع أكبر من 1",
+        "نعم، لأن 0.8 أقل من 1",
+        "لا، لأنهما يتقاطعان",
+        "نعم، لأن ⁦0.6 × 0.5 = 0.3⁩"
+      ],
+      "ok": 3,
+      "why": "الاختبار هو ⁦P⁩(A و B) = ⁦P(A)P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "ما احتمال فيضان الـ50 سنة في أي سنة واحدة؟",
+      "opts": [
+        "⁦2%⁩",
+        "⁦5%⁩",
+        "⁦50%⁩",
+        "⁦0.5%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/50 = 0.02.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "وقع فيضان الـ100 سنة العام الماضي. في النموذج البسيط، الاحتمال هذا العام هو…",
+      "opts": [
+        "⁦0.01%⁩",
+        "⁦1%⁩",
+        "⁦0%⁩",
+        "⁦2%⁩"
+      ],
+      "ok": 1,
+      "why": "تُعامَل السنوات على أنها مستقلة، فلا يتغير شيء.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "احتمال نجاح واحد على الأقل في n محاولة مستقلة هو…",
+      "opts": [
+        "np لأي n",
+        "⁦pⁿ⁩",
+        "⁦(1 − p)ⁿ⁩",
+        "⁦1 − (1 − p)ⁿ⁩"
+      ],
+      "ok": 3,
+      "why": "هو متمم عدم وقوع أي نجاح.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "لماذا np خطأ في حالة «واحد على الأقل»؟",
+      "opts": [
+        "هو أصغر من اللازم دائمًا",
+        "يحتاج إلى توزيع طبيعي",
+        "يعدّ التقاطعات أكثر من مرة وقد يتجاوز 1",
+        "يتجاهل عدد المحاولات"
+      ],
+      "ok": 2,
+      "why": "مع ⁦p = 0.4⁩ و⁦n = 3⁩ سيعطي 1.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "بكم طريقة يمكن اختيار 4 آبار اختبار من 10؟",
+      "opts": [
+        "⁦210⁩",
+        "⁦5040⁩",
+        "⁦24⁩",
+        "⁦40⁩"
+      ],
+      "ok": 0,
+      "why": "⁦C(10, 4) = 210.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "بكم ترتيب يمكن تحليل 5 عينات؟",
+      "opts": [
+        "⁦25⁩",
+        "⁦5⁩",
+        "⁦120⁩",
+        "⁦60⁩"
+      ],
+      "ok": 2,
+      "why": "⁦5! = 120.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "يختلف التبديل عن التوفيق لأنه…",
+      "opts": [
+        "أصغر دائمًا",
+        "يحتاج إلى احتمالات متساوية",
+        "يسمح بالتكرار",
+        "يعدّ الترتيبات المختلفة كلًا على حدة"
+      ],
+      "ok": 3,
+      "why": "لكل اختيار من k عنصر k! ترتيبًا.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "⁦C(9, 2)⁩ يساوي…",
+      "opts": [
+        "⁦C(9, 7)⁩",
+        "⁦C(7, 2)⁩",
+        "⁦C(9, 8)⁩",
+        "⁦C(2, 9)⁩"
+      ],
+      "ok": 0,
+      "why": "اختيار 2 للإبقاء هو نفسه اختيار 7 للاستبعاد. كلاهما 36.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "رُمي حجرا نرد متوازنان. احتمال أن يكون المجموع 7 هو…",
+      "opts": [
+        "⁦1/12⁩",
+        "⁦7/36⁩",
+        "⁦1/7⁩",
+        "⁦1/6⁩"
+      ],
+      "ok": 3,
+      "why": "6 من الأزواج الـ36 المتساوية الاحتمال مجموعها 7.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "مجموع احتمالات كل النواتج في فضاء العينة هو…",
+      "opts": [
+        "عدد النواتج",
+        "⁦100⁩",
+        "⁦1⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 2,
+      "why": "لا بد أن يقع أحد النواتج.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "يعطي حساب احتمالًا مقداره 1.2. هذا يعني…",
+      "opts": [
+        "أن هناك خطأ",
+        "أن المحاولات كانت غير مستقلة",
+        "أن الحدث مرجح جدًا",
+        "أن الحدث مؤكد"
+      ],
+      "ok": 0,
+      "why": "تقع الاحتمالات بين 0 و1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "إذا كان احتمال عدم الفيضان في السنة 0.98، فما احتمال عدم الفيضان في 2 من السنوات المستقلة؟",
+      "opts": [
+        "⁦1.96⁩",
+        "⁦0.9604⁩",
+        "⁦0.96⁩",
+        "⁦0.98⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.98² = 0.9604.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "أي افتراض يسمح بضرب الاحتمالات السنوية بعضها في بعض؟",
+      "opts": [
+        "الاستقلال بين السنوات",
+        "تساوي الاحتمالات في كل مكان",
+        "توزيع طبيعي",
+        "عدد كبير من السنوات"
+      ],
+      "ok": 0,
+      "why": "من دونه يلزم استخدام احتمالات شرطية.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "قواعد الاحتمال والعدّ والاستقلال",
+      "q": "ما الاحتمال السنوي الذي يقابل فترة تكرار 500 سنة في جدول USGS؟",
+      "opts": [
+        "⁦0.02%⁩",
+        "⁦0.2%⁩",
+        "⁦5%⁩",
+        "⁦0.5%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/500 = 0.002.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "فضاء العينة",
+      "b": "مجموعة كل النواتج الممكنة."
+    },
+    {
+      "f": "الحدث",
+      "b": "مجموعة من النواتج."
+    },
+    {
+      "f": "قاعدة المتمم",
+      "b": "⁦P⁩(ليس A) = ⁦1 − P(A)⁩."
+    },
+    {
+      "f": "قاعدة الجمع لحدثين",
+      "b": "⁦P⁩(A أو B) = ⁦P(A)⁩ + ⁦P(B)⁩ − ⁦P⁩(A و B)."
+    },
+    {
+      "f": "حدثان متنافيان",
+      "b": "لا يمكن أن يقعا معًا، إذن ⁦P⁩(A و B) = ⁦0⁩."
+    },
+    {
+      "f": "اختبار استقلال حدثين",
+      "b": "⁦P⁩(A و B) = ⁦P(A)P(B)⁩."
+    },
+    {
+      "f": "واحد على الأقل في n محاولة مستقلة",
+      "b": "⁦1 − (1 − p)ⁿ.⁩"
+    },
+    {
+      "f": "المضروب",
+      "b": "⁦n! = n × (n − 1) ×⁩ … ⁦× 1⁩، عدد ترتيبات n عنصر."
+    },
+    {
+      "f": "صيغة التوافيق",
+      "b": "⁦C(n, k) = n!/(k!(n − k)!).⁩"
+    },
+    {
+      "f": "صيغة التباديل",
+      "b": "⁦n!/(n − k)!⁩، عدد الاختيارات المرتبة لـk عنصر."
+    },
+    {
+      "f": "⁦C(8, 3)⁩",
+      "b": "⁦56.⁩"
+    },
+    {
+      "f": "زيارات مرتبة لـ3 من 8 مواقع",
+      "b": "⁦336.⁩"
+    },
+    {
+      "f": "احتمال فيضان 1% خلال 30 سنة",
+      "b": "نحو ⁦26%⁩، إذا كانت السنوات مستقلة."
+    },
+    {
+      "f": "احتمال فيضان 1% خلال 100 سنة",
+      "b": "نحو ⁦63.4%⁩، لا ⁦100%⁩."
+    },
+    {
+      "f": "تطابق أعياد الميلاد بين 23 شخصًا",
+      "b": "نحو ⁦50.7%⁩."
+    },
+    {
+      "f": "الاحتمال السنوي لفيضان الـ10 سنوات",
+      "b": "⁦10%.⁩"
+    },
+    {
+      "f": "حدود الاحتمال",
+      "b": "بين 0 و1."
+    },
+    {
+      "f": "خطأ شائع مع «أو»",
+      "b": "نسيان طرح التقاطع."
+    },
+    {
+      "f": "مغالطة المقامر",
+      "b": "الاعتقاد بأن سلسلة من الإخفاقات تجعل النجاح أرجح في محاولات مستقلة."
+    },
+    {
+      "f": "نواتج متساوية الاحتمال",
+      "b": "⁦P⁩ = النواتج المواتية/كل النواتج."
+    }
+  ]
+}

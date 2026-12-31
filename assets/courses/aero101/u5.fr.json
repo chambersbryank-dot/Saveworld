@@ -1,312 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Performances",
-   "q": "La finesse de plané est égale…",
-   "why": "Distance sur hauteur = L/D.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "W/D",
-    "L/D",
-    "T/W",
-    "V/a"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Performances",
-   "q": "La puissance nécessaire en vol en palier est…",
-   "why": "La traînée multipliée par la vitesse.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "L × V",
-    "D × V",
-    "W/V",
-    "T/V"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Performances",
-   "q": "La distance de Breguet augmente avec…",
-   "why": "R ∝ L/D.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "c",
-    "L/D",
-    "la masse de la structure",
-    "à la traînée"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Performances",
-   "q": "La montée vient…",
-   "why": "RC = excédent de puissance/W.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "de l’excédent de puissance",
-    "d’un surplus de portance uniquement",
-    "d’une masse plus faible uniquement",
-    "d’une vitesse plus faible"
-   ],
-   "ok": 0
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "Un planeur plus lourd plane plus loin.",
-   "why": "La finesse dépend de L/D, pas de la masse ; la masse change la vitesse optimale.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "La distance franchissable ne dépend que de la quantité de carburant.",
-   "why": "Elle dépend du rendement des moteurs, de L/D et de la fraction de masse (Breguet).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "Voler plus vite donne toujours plus de distance.",
-   "why": "La meilleure distance s’obtient à une vitesse modérée liée à la meilleure finesse.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Un planeur de finesse L/D = 20 est à 1000 m d’altitude. Jusqu’où peut-il planer en air calme, et sous quel angle ? Donnez la réponse en km.",
-   "why": "20 km, avec un angle de plané d’environ 2.9°.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 20,
-   "tol": 0.5,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Un avion à réaction vole en croisière à 230 m/s avec L/D = 17 et une consommation spécifique c = 0.6 par heure. La combustion du carburant fait passer sa masse de W_i à W_i/1.25. Trouvez sa distance franchissable. Donnez la réponse en km.",
-   "why": "≈ 5,235 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 5235,
-   "tol": 60,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "L’avion de l’exemple 3.1, avec la polaire de l’exemple 4.3, a environ 957 N de traînée à 55 m/s. Quelle puissance le vol en palier exige-t-il ? Donnez la réponse en kW.",
-   "why": "≈ 52.6 kW (environ 71 ch).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 52.6,
-   "tol": 1,
-   "unit": "kW"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Un planeur en papier a L/D = 5. Lancé à l’horizontale depuis 2 m, jusqu’où plane-t-il environ ?",
-   "why": "10 m.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 10,
-   "tol": 0.2,
-   "unit": "m"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Un avion pesant 10800 N dispose de 30 kW d’excédent de puissance. Trouvez son taux de montée. Donnez la réponse en m/s.",
-   "why": "30,000/10,800 ≈ 2.8 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 2.8,
-   "tol": 0.2,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Dans l’exemple 5.2, comment la distance franchissable change-t-elle si L/D passe de 17 à 20 ? Donnez la réponse en km.",
-   "why": "Distance ∝ L/D : 5235 × 20/17 ≈ 6159 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 6159,
-   "tol": 50,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Performances",
-   "q": "Jusqu’où l’avion de l’exemple 4.3 peut-il planer depuis 1500 m à sa meilleure finesse de 13.7 ? Donnez la réponse en km.",
-   "why": "1,500 × 13.7 ≈ 20.6 km.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": 20.6,
-   "tol": 0.4,
-   "unit": "km"
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "L’équation de Breguet est l’équation climatique de l’aviation : pour un trajet donné, le carburant brûlé diminue quand les moteurs deviennent plus efficaces, que les ailes ont une meilleure finesse L/D ou que les structures s’allègent. Les autres termes étant fixés, la distance franchissable est proportionnelle à L/D.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "La NASA estime qu’avec la flotte et les modes d’exploitation actuels, le trafic aérien mondial en 2050 nécessiterait plus de 620 millions de tonnes de carburant et émettrait près de 2000 millions de tonnes de CO₂ : c’est pourquoi chaque terme de l’équation compte.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "Un planeur de finesse L/D parcourt L/D mètres vers l’avant pour chaque mètre de hauteur perdu : tan γ = D/L.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "La poussée nécessaire en palier égale la traînée ; la puissance nécessaire vaut traînée × vitesse. L’excédent de puissance devient de la montée : taux de montée = (P_avail − P_req)/W.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "Pour un avion à réaction, la distance franchissable suit l’équation de Breguet : R = (V/c)(L/D) ln(W_i/W_f). Trois leviers : le rendement des moteurs (V/c), l’aérodynamique (L/D) et les structures (fraction de masse).",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Performances",
-   "q": "L’endurance (temps de vol) est maximale à une autre vitesse que la distance franchissable.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Finesse de plané",
-   "b": "Distance horizontale par unité de hauteur = L/D."
-  },
-  {
-   "f": "Puissance nécessaire",
-   "b": "P_R = DV."
-  },
-  {
-   "f": "Taux de montée",
-   "b": "(P_A − P_R)/W."
-  },
-  {
-   "f": "Distance de Breguet",
-   "b": "R = (V/c)(L/D) ln(W_i/W_f)."
-  },
-  {
-   "f": "TSFC",
-   "b": "Débit de carburant par unité de poussée."
-  },
-  {
-   "f": "Endurance",
-   "b": "Temps de vol."
-  },
-  {
-   "f": "Un planeur plus lourd plane plus loin.",
-   "b": "La finesse dépend de L/D, pas de la masse ; la masse change la vitesse optimale."
-  },
-  {
-   "f": "La distance franchissable ne dépend que de la quantité de carburant.",
-   "b": "Elle dépend du rendement des moteurs, de L/D et de la fraction de masse (Breguet)."
-  },
-  {
-   "f": "Voler plus vite donne toujours plus de distance.",
-   "b": "La meilleure distance s’obtient à une vitesse modérée liée à la meilleure finesse."
-  },
-  {
-   "f": "Un planeur de finesse L/D = 20 est à 1000 m d’altitude. Jusqu’où peut-il planer en air calme, et sous quel angle ?",
-   "b": "20 km, avec un angle de plané d’environ 2.9°."
-  },
-  {
-   "f": "Un avion à réaction vole en croisière à 230 m/s avec L/D = 17 et une consommation spécifique c = 0.6 par heure. La combustion du carburant fait passer sa masse de W_i à W_i/1.25. Trouvez sa distance franchissable.",
-   "b": "≈ 5,235 km."
-  },
-  {
-   "f": "L’avion de l’exemple 3.1, avec la polaire de l’exemple 4.3, a environ 957 N de traînée à 55 m/s. Quelle puissance le vol en palier exige-t-il ?",
-   "b": "≈ 52.6 kW (environ 71 ch)."
-  },
-  {
-   "f": "Un planeur en papier a L/D = 5. Lancé à l’horizontale depuis 2 m, jusqu’où plane-t-il environ ?",
-   "b": "10 m."
-  },
-  {
-   "f": "Un avion pesant 10800 N dispose de 30 kW d’excédent de puissance. Trouvez son taux de montée.",
-   "b": "30,000/10,800 ≈ 2.8 m/s."
-  },
-  {
-   "f": "Dans l’exemple 5.2, comment la distance franchissable change-t-elle si L/D passe de 17 à 20 ?",
-   "b": "Distance ∝ L/D : 5235 × 20/17 ≈ 6159 km."
-  },
-  {
-   "f": "Jusqu’où l’avion de l’exemple 4.3 peut-il planer depuis 1500 m à sa meilleure finesse de 13.7 ?",
-   "b": "1,500 × 13.7 ≈ 20.6 km."
-  },
-  {
-   "f": "Un planeur de finesse L/D parcourt L/D mètres vers l’avant pour chaque mètre de hauteur perdu",
-   "b": "tan γ = D/L."
-  },
-  {
-   "f": "La poussée nécessaire en palier égale la traînée ; la puissance nécessaire vaut traînée × vitesse. L’excédent de puissance devient de la montée",
-   "b": "taux de montée = (P_avail − P_req)/W."
-  },
-  {
-   "f": "Pour un avion à réaction, la distance franchissable suit l’équation de Breguet",
-   "b": "R = (V/c)(L/D) ln(W_i/W_f). Trois leviers : le rendement des moteurs (V/c), l’aérodynamique (L/D) et les structures (fraction de masse)."
-  },
-  {
-   "f": "L’endurance (temps de vol) est maximale à une autre vitesse que la distance franchissable.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "L’équation de Breguet est l’équation climatique de l’aviation",
-   "b": "pour un trajet donné, le carburant brûlé diminue quand les moteurs deviennent plus efficaces, que les ailes ont une meilleure finesse L/D ou que les structures s’allègent. Les autres termes étant fixés, la distance franchissable est proportionnelle à L/D."
-  },
-  {
-   "f": "La NASA estime qu’avec la flotte et les modes d’exploitation actuels, le trafic aérien mondial en 2050 nécessiterait plus de 620 millions de tonnes de carburant et émettrait près de 2000 millions de tonnes de CO₂",
-   "b": "c’est pourquoi chaque terme de l’équation compte."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vol plané",
+      "q": "En air calme, la finesse d’un avion sans moteur est égale à…",
+      "why": "C’est la distance parcourue divisée par l’altitude perdue.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L/D",
+        "W/S",
+        "D/L",
+        "T/W"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Puissance",
+      "q": "La puissance nécessaire au vol horizontal est…",
+      "why": "La puissance est la force multipliée par la vitesse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "traînée ÷ vitesse",
+        "portance × vitesse",
+        "poids × altitude",
+        "traînée × vitesse"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable",
+      "q": "Toutes choses égales par ailleurs, la distance franchissable de Breguet d’un avion à réaction est proportionnelle à…",
+      "why": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1/(L/D)",
+        "L/D",
+        "la traînée",
+        "la masse à vide"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Montée",
+      "q": "Un avion monte de façon stable grâce à…",
+      "why": "La vitesse ascensionnelle est l’excédent de puissance divisé par le poids.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "son excédent de puissance",
+        "son excédent de poids",
+        "sa traînée induite",
+        "sa pression dynamique"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vol plané",
+      "q": "Deux planeurs ont le même L/D maximal, mais l’un est plus lourd. En air calme et depuis la même altitude, le plus lourd plane…",
+      "why": "La finesse dépend de L/D. Le poids ne change que la meilleure vitesse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "deux fois plus loin",
+        "à la même distance, mais plus vite",
+        "deux fois moins loin",
+        "pas du tout"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable",
+      "q": "Quelles sont les trois choses qui fixent la distance franchissable d’un avion à réaction dans l’équation de Breguet ?",
+      "why": "Emporter plus de carburant n’est pas la seule façon de voler plus loin.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La peinture, les sièges et le nombre de hublots",
+        "La portance, le poids et la longueur de piste",
+        "L’efficacité du moteur, L/D, et le rapport entre poids au départ et à la fin",
+        "La flèche de l’aile, le bruit et le prix du billet"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable",
+      "q": "Quel est l’effet d’un vol bien plus rapide que la vitesse de meilleure distance ?",
+      "why": "La meilleure distance s’obtient à une vitesse modérée liée à L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Cela allonge toujours la distance franchissable",
+        "Cela ne change ni la traînée ni la distance",
+        "Cela supprime le besoin de carburant",
+        "Cela réduit la distance, car la traînée augmente"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Vol plané",
+      "q": "Un planeur en papier avec L/D = 5 part d’une hauteur de 2 m en air calme. À quelle distance plane-t-il environ ?",
+      "why": "2 × 5 = 10 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2.5 m",
+        "7 m",
+        "25 m",
+        "10 m"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Distance franchissable",
+      "q": "Un avion à réaction parcourt 5 235 km avec L/D = 17. Quelle distance parcourt-il avec L/D = 20 si rien d’autre ne change ?",
+      "why": "La distance est proportionnelle à L/D : 5 235 × 20/17 = 6 159 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "5 238 km",
+        "4 450 km",
+        "6 159 km",
+        "7 246 km"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Vol plané",
+      "q": "Le L/D maximal d’un avion est de 13.7. À quelle distance peut-il planer depuis 1 500 m en air calme ?",
+      "why": "1 500 × 13.7 = 20 550 m, soit environ 20.6 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 km",
+        "20.6 km",
+        "10.9 km",
+        "109 km"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vol plané",
+      "q": "Un planeur vole avec L/D = 20. Quel est son angle de plané ?",
+      "why": "tan γ = 1/20, donc γ = 2.9°.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2.9°",
+        "20°",
+        "5.7°",
+        "0.05°"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Durée de vol",
+      "q": "L’autonomie d’un avion (en durée) indique…",
+      "why": "La distance qu’il peut parcourir est sa distance franchissable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "à quelle distance un avion peut voler",
+        "combien de temps un avion peut rester en l’air",
+        "à quelle altitude un avion peut voler",
+        "quelle charge un avion peut porter"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Durée de vol",
+      "q": "Pour un même avion, la vitesse de plus longue durée en l’air et celle de plus longue distance sont…",
+      "why": "L’une économise le carburant par heure, l’autre le carburant par kilomètre.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "toujours les mêmes",
+        "toutes deux égales à la vitesse de décrochage",
+        "toutes deux égales à la vitesse du son",
+        "en général différentes"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Montée",
+      "q": "À une certaine altitude, la puissance disponible égale tout juste la puissance nécessaire. L’avion peut…",
+      "why": "Sans excédent de puissance, la vitesse ascensionnelle est nulle.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "voler en palier, mais pas monter de façon stable",
+        "monter à sa vitesse maximale",
+        "seulement descendre",
+        "accélérer et monter en même temps"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Montée",
+      "q": "Un avion pèse 10 000 N. Il dispose de 120 kW et a besoin de 90 kW pour le vol horizontal. Quelle est sa vitesse ascensionnelle ?",
+      "why": "(120 000 − 90 000)/10 000 = 3.0 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "12 m/s",
+        "9.0 m/s",
+        "3.0 m/s",
+        "0.3 m/s"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Climat",
+      "q": "Avec la flotte et les opérations d’aujourd’hui, combien de CO₂ le trafic aérien mondial émettrait-il en 2050 selon l’estimation de la NASA ?",
+      "why": "Il viendrait de la combustion de plus de 620 millions de tonnes de carburant.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Près de 2 millions de tonnes",
+        "Près de 20 millions de tonnes",
+        "Près de 2 000 millions de tonnes",
+        "Rien du tout"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "num",
+      "topic": "Vol plané",
+      "q": "Un planeur avec L/D = 20 est à 1 000 m d’altitude. À quelle distance peut-il planer en air calme ? Donnez votre réponse en km.",
+      "why": "1 000 × 20 = 20 000 m = 20 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 20,
+      "tol": 0.2,
+      "unit": "km"
+    },
+    {
+      "type": "num",
+      "topic": "Distance franchissable",
+      "q": "Un avion à réaction vole en croisière à 230 m/s avec L/D = 17 et c = 0.6 par heure. Son poids passe de W<sub>i</sub> à W<sub>i</sub>/1.25. Trouvez sa distance franchissable avec R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>). Donnez votre réponse en km.",
+      "why": "c = 0.6/3 600 par seconde, donc R = (230/0.0001667) × 17 × ln 1.25 = 5 235 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 5235,
+      "tol": 40,
+      "unit": "km"
+    },
+    {
+      "type": "num",
+      "topic": "Puissance",
+      "q": "Un avion a 957 N de traînée à 55 m/s. Quelle puissance le vol horizontal exige-t-il ? Donnez votre réponse en kW.",
+      "why": "957 × 55 = 52 600 W = 52.6 kW, soit environ 71 hp.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn",
+      "ok": 52.6,
+      "tol": 0.5,
+      "unit": "kW"
+    },
+    {
+      "type": "num",
+      "topic": "Montée",
+      "q": "Un avion pesant 10 800 N a 30 kW d’excédent de puissance. Trouvez sa vitesse ascensionnelle. Donnez votre réponse en m/s.",
+      "why": "30 000/10 800 = 2.8 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 2.8,
+      "tol": 0.05,
+      "unit": "m/s"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Finesse (rapport de plané)",
+      "b": "Distance parcourue par unité d’altitude perdue. En air calme, elle égale L/D."
+    },
+    {
+      "f": "Angle de plané",
+      "b": "tan γ = D/L."
+    },
+    {
+      "f": "Puissance nécessaire en vol horizontal",
+      "b": "P = DV : traînée multipliée par vitesse."
+    },
+    {
+      "f": "Excédent de puissance",
+      "b": "Puissance disponible moins puissance nécessaire."
+    },
+    {
+      "f": "Vitesse ascensionnelle",
+      "b": "Excédent de puissance divisé par le poids."
+    },
+    {
+      "f": "Distance de Breguet d’un avion à réaction",
+      "b": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Consommation spécifique de carburant c",
+      "b": "Débit de carburant pour chaque unité de poussée."
+    },
+    {
+      "f": "Distance franchissable",
+      "b": "La distance qu’un avion peut parcourir."
+    },
+    {
+      "f": "Autonomie (durée de vol)",
+      "b": "Le temps qu’un avion peut rester en l’air."
+    },
+    {
+      "f": "Trois leviers de l’équation de Breguet",
+      "b": "L’efficacité du moteur, L/D et le rapport des poids."
+    },
+    {
+      "f": "Pourquoi chaque avion a un plafond",
+      "b": "À mesure qu’un avion monte, l’excédent de puissance diminue jusqu’à presque disparaître."
+    },
+    {
+      "f": "Un planeur plus lourd avec le même L/D",
+      "b": "Il plane tout aussi loin en air calme, mais plus vite."
+    },
+    {
+      "f": "Plané depuis 1 500 m à L/D = 13.7",
+      "b": "1 500 × 13.7 = 20.6 km."
+    },
+    {
+      "f": "L/D porté de 17 à 20",
+      "b": "La distance est multipliée par 20/17, soit environ 18 % de plus."
+    },
+    {
+      "f": "Angle de plané à L/D = 20",
+      "b": "Environ 2.9°."
+    },
+    {
+      "f": "Vitesse ascensionnelle avec 30 kW d’excédent à 10 800 N",
+      "b": "30 000/10 800 = 2.8 m/s."
+    },
+    {
+      "f": "Poussée nécessaire en vol horizontal",
+      "b": "Elle est égale à la traînée."
+    },
+    {
+      "f": "ln(W<sub>i</sub>/W<sub>f</sub>)",
+      "b": "Le logarithme népérien du poids au départ sur le poids à la fin."
+    },
+    {
+      "f": "Comment l’équation de Breguet aide le climat",
+      "b": "Elle montre ce qui réduit le carburant d’un trajet : de meilleurs moteurs, un L/D plus élevé et des structures plus légères."
+    },
+    {
+      "f": "La puissance en watts",
+      "b": "Un newton de force se déplaçant à un mètre par seconde exige un watt."
+    }
+  ]
 }

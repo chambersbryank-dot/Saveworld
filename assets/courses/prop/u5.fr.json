@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "bpr = …",
-   "opts": [
-    "ṁ_f/ṁ_c",
-    "ṁ_c/ṁ_f",
-    "V_f/V_e",
-    "F/ṁ"
-   ],
-   "ok": 0,
-   "why": "Définition.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Les soufflantes à forte dilution…",
-   "opts": [
-    "sont supersoniques",
-    "n’ajoutent aucune poussée",
-    "brûlent du carburant",
-    "déplacent beaucoup d’air lentement"
-   ],
-   "ok": 3,
-   "why": "Rendement.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Les turbopropulseurs conviennent…",
-   "opts": [
-    "aux fusées",
-    "à l’espace",
-    "aux basses vitesses",
-    "à Mach 2"
-   ],
-   "ok": 2,
-   "why": "Limites des hélices.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Même cœur, ajout d’une soufflante : la poussée…",
-   "opts": [
-    "zéro",
-    "augmente",
-    "diminue",
-    "reste la même"
-   ],
-   "ok": 1,
-   "why": "Plus d’air.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "La soufflante produit peu de poussée.",
-   "ok": false,
-   "why": "Dans les moteurs à forte dilution, elle en produit la majeure partie.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Une dilution plus élevée est toujours meilleure.",
-   "ok": false,
-   "why": "La masse et la traînée croissent avec la taille de la soufflante.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Les turbosoufflantes consomment plus que les turboréacteurs.",
-   "ok": false,
-   "why": "Elles consomment moins pour la même poussée.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Taux de dilution bpr = ṁ_fan/ṁ_core ; débit total ṁ₀ = ṁ_fan + ṁ_core.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Poussée de turbosoufflante selon NASA Glenn : F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "La soufflante accélère un peu beaucoup d’air, si bien que son flux a un rendement propulsif élevé.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Les turbopropulseurs et rotors non carénés poussent la dilution encore plus haut, efficaces à plus basse vitesse.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "tf",
-   "q": "Des soufflantes plus grandes ajoutent masse, traînée et bruit et exigent des vitesses de soufflante plus lentes, souvent avec un réducteur.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Taux de dilution » ?",
-   "opts": [
-    "Débit de soufflante/débit primaire.",
-    "Primaire + soufflante − quantité de mouvement entrante.",
-    "η_p élevé.",
-    "Dilution très élevée via une hélice."
-   ],
-   "ok": 0,
-   "why": "Taux de dilution: Débit de soufflante/débit primaire.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Poussée de turbosoufflante » ?",
-   "opts": [
-    "η_p élevé.",
-    "Dilution très élevée via une hélice.",
-    "Soufflante plus lente, turbine plus rapide.",
-    "Primaire + soufflante − quantité de mouvement entrante."
-   ],
-   "ok": 3,
-   "why": "Poussée de turbosoufflante: Primaire + soufflante − quantité de mouvement entrante.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Flux de soufflante » ?",
-   "opts": [
-    "Dilution très élevée via une hélice.",
-    "Soufflante plus lente, turbine plus rapide.",
-    "η_p élevé.",
-    "Soufflante non carénée."
-   ],
-   "ok": 2,
-   "why": "Flux de soufflante: η_p élevé.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Turbopropulseur » ?",
-   "opts": [
-    "Soufflante plus lente, turbine plus rapide.",
-    "Dilution très élevée via une hélice.",
-    "Soufflante non carénée.",
-    "Débit de soufflante/débit primaire."
-   ],
-   "ok": 1,
-   "why": "Turbopropulseur: Dilution très élevée via une hélice.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Soufflante à réducteur » ?",
-   "opts": [
-    "Soufflante plus lente, turbine plus rapide.",
-    "Soufflante non carénée.",
-    "Débit de soufflante/débit primaire.",
-    "Primaire + soufflante − quantité de mouvement entrante."
-   ],
-   "ok": 0,
-   "why": "Soufflante à réducteur: Soufflante plus lente, turbine plus rapide.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Rotor non caréné » ?",
-   "opts": [
-    "Débit de soufflante/débit primaire.",
-    "Primaire + soufflante − quantité de mouvement entrante.",
-    "η_p élevé.",
-    "Soufflante non carénée."
-   ],
-   "ok": 3,
-   "why": "Rotor non caréné: Soufflante non carénée.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « Débit de soufflante/débit primaire. » ?",
-   "opts": [
-    "Poussée de turbosoufflante",
-    "Taux de dilution",
-    "Flux de soufflante",
-    "Turbopropulseur"
-   ],
-   "ok": 1,
-   "why": "Taux de dilution: Débit de soufflante/débit primaire.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « Primaire + soufflante − quantité de mouvement entrante. » ?",
-   "opts": [
-    "Poussée de turbosoufflante",
-    "Flux de soufflante",
-    "Turbopropulseur",
-    "Soufflante à réducteur"
-   ],
-   "ok": 0,
-   "why": "Poussée de turbosoufflante: Primaire + soufflante − quantité de mouvement entrante.",
-   "topic": "Turbosoufflantes et turbopropulseurs",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Turbofan thrust"
-  }
- ],
- "cards": [
-  {
-   "f": "Taux de dilution",
-   "b": "Débit de soufflante/débit primaire."
-  },
-  {
-   "f": "Poussée de turbosoufflante",
-   "b": "Primaire + soufflante − quantité de mouvement entrante."
-  },
-  {
-   "f": "Flux de soufflante",
-   "b": "η_p élevé."
-  },
-  {
-   "f": "Turbopropulseur",
-   "b": "Dilution très élevée via une hélice."
-  },
-  {
-   "f": "Soufflante à réducteur",
-   "b": "Soufflante plus lente, turbine plus rapide."
-  },
-  {
-   "f": "Rotor non caréné",
-   "b": "Soufflante non carénée."
-  },
-  {
-   "f": "La soufflante produit peu de poussée.",
-   "b": "Dans les moteurs à forte dilution, elle en produit la majeure partie."
-  },
-  {
-   "f": "Une dilution plus élevée est toujours meilleure.",
-   "b": "La masse et la traînée croissent avec la taille de la soufflante."
-  },
-  {
-   "f": "Les turbosoufflantes consomment plus que les turboréacteurs.",
-   "b": "Elles consomment moins pour la même poussée."
-  },
-  {
-   "f": "bpr = …",
-   "b": "ṁ_f/ṁ_c"
-  },
-  {
-   "f": "Les soufflantes à forte dilution…",
-   "b": "déplacent beaucoup d’air lentement"
-  },
-  {
-   "f": "Les turbopropulseurs conviennent…",
-   "b": "aux basses vitesses"
-  },
-  {
-   "f": "Même cœur, ajout d’une soufflante : la poussée…",
-   "b": "augmente"
-  },
-  {
-   "f": "Une turbosoufflante a un débit primaire de 100 kg/s et bpr = 10, avec V_e = 450 m/s, V_f = 300 m/s et V₀ = 250 m/s (valeurs d’exemple). Trouvez le débit total et la poussée.",
-   "b": "F = 70 kN."
-  },
-  {
-   "f": "η_p du flux primaire (450 à 250 m/s) ?",
-   "b": "0.714."
-  },
-  {
-   "f": "Pourquoi un réducteur sur la soufflante ?",
-   "b": "Pour que la soufflante tourne plus lentement que la turbine basse pression."
-  },
-  {
-   "f": "Pourquoi des hélices sur les avions lents ?",
-   "b": "Efficaces à basse vitesse ; les extrémités deviennent supersoniques à haute vitesse."
-  },
-  {
-   "f": "Une turbosoufflante a un débit primaire de 100 kg/s et bpr = 10, avec V_e = 450 m/s, V_f = 300 m/s et V₀ = 250 m/s (valeurs d’exemple). Trouvez le débit total et la poussée. Comparez avec un turboréacteur ayant le même débit primaire et la même vitesse de sortie.",
-   "b": "20 kN : la soufflante multiplie la poussée par 3.5."
-  },
-  {
-   "f": "Une turbosoufflante a un débit primaire de 100 kg/s et bpr = 10, avec V_e = 450 m/s, V_f = 300 m/s et V₀ = 250 m/s (valeurs d’exemple). Trouvez le débit total et la poussée. Trouvez le rendement propulsif du flux de soufflante.",
-   "b": "η_p = 0.909."
-  },
-  {
-   "f": "Poussée de turbosoufflante selon NASA Glenn",
-   "b": "F = (ṁV)_e + bpr·ṁ_c·V_f − ṁ₀V₀."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Le taux de dilution est…",
+      "opts": [
+        "le débit autour du cœur divisé par le débit qui le traverse",
+        "la poussée divisée par le poids",
+        "le débit du cœur divisé par le débit total",
+        "la vitesse de la soufflante divisée par celle du cœur"
+      ],
+      "ok": 0,
+      "why": "bpr = ṁ<sub>f</sub>/ṁ<sub>c</sub>.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Le débit du cœur est de 40 kg/s et bpr = 8. Le débit total est…",
+      "opts": [
+        "280 kg/s",
+        "320 kg/s",
+        "48 kg/s",
+        "360 kg/s"
+      ],
+      "ok": 3,
+      "why": "40 × (1 + 8) = 360.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Dans un moteur à fort taux de dilution en croisière, l’essentiel de la poussée vient…",
+      "opts": [
+        "du flux de soufflante",
+        "du réducteur",
+        "de la lèvre d’entrée d’air",
+        "du jet du cœur"
+      ],
+      "ok": 0,
+      "why": "C’est la plus grande partie de l’air.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Une turbosoufflante à réducteur permet…",
+      "opts": [
+        "au moteur de tourner sans carburant",
+        "au cœur de tourner à l’envers",
+        "à la soufflante de tourner plus vite que sa turbine",
+        "à la soufflante de tourner moins vite que sa turbine"
+      ],
+      "ok": 3,
+      "why": "Chaque partie peut tourner près de sa meilleure vitesse.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Qu’est-ce qui limite les très grands taux de dilution ?",
+      "opts": [
+        "La seule pression d’entrée de la turbine",
+        "La vitesse de la lumière",
+        "La taille, le poids et la traînée de la soufflante",
+        "La chimie du carburant"
+      ],
+      "ok": 2,
+      "why": "Une soufflante plus grande exige une nacelle plus grande et plus de garde au sol.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Une hélice perd en rendement à grande vitesse de vol parce que…",
+      "opts": [
+        "l’air se réchauffe",
+        "ses extrémités atteignent la vitesse du son",
+        "le carburant brûle trop vite",
+        "l’arbre patine"
+      ],
+      "ok": 1,
+      "why": "Les chocs en bout de pale ajoutent de la traînée et du bruit.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un flux de soufflante à V<sub>f</sub> = 300 m/s en vol à 250 m/s a η<sub>p</sub> = …",
+      "opts": [
+        "1.200",
+        "0.833",
+        "0.545",
+        "0.909"
+      ],
+      "ok": 3,
+      "why": "2/(1 + 300/250) = 0.909.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Comparée à un turboréacteur de même cœur, une turbosoufflante produit…",
+      "opts": [
+        "plus de poussée pour presque le même débit de carburant",
+        "la même poussée",
+        "moins de poussée avec plus de carburant",
+        "de la poussée seulement au sol"
+      ],
+      "ok": 0,
+      "why": "NASA Glenn l’explique par l’effet de la soufflante ajoutée.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un rotor non caréné est…",
+      "opts": [
+        "un étage de fusée",
+        "une turbine sans aubes",
+        "une soufflante sans carénage",
+        "un hélicoptère"
+      ],
+      "ok": 2,
+      "why": "Il atteint de très grands taux de dilution sans nacelle lourde.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un turbopropulseur tire l’essentiel de sa poussée…",
+      "opts": [
+        "de la postcombustion",
+        "de l’hélice",
+        "de l’entrée d’air",
+        "du jet d’échappement"
+      ],
+      "ok": 1,
+      "why": "Sa turbine extrait presque toute l’énergie utile du gaz.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Cœur 100 kg/s, bpr = 5, V<sub>e</sub> = 450, V<sub>f</sub> = 300, V₀ = 250 m/s. La poussée est…",
+      "opts": [
+        "20 kN",
+        "45 kN",
+        "70 kN",
+        "25 kN"
+      ],
+      "ok": 1,
+      "why": "100 × 200 + 500 × 50 = 45 000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un cœur laisse passer 100 kg/s. Le flux de soufflante sort à 300 m/s en vol à 250 m/s. Chaque unité de taux de dilution en plus ajoute…",
+      "opts": [
+        "50 kN",
+        "20 kN",
+        "5 kN",
+        "0.5 kN"
+      ],
+      "ok": 2,
+      "why": "100 × (300 − 250) = 5000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Pourquoi la soufflante prend-elle de la puissance à une turbine ?",
+      "opts": [
+        "Elle alimente la pompe à carburant",
+        "Elle démarre le moteur",
+        "Elle refroidit la turbine",
+        "Elle doit fournir du travail à l’air de dilution"
+      ],
+      "ok": 3,
+      "why": "La puissance de la soufflante vient de la turbine basse pression par l’arbre.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Une turbosoufflante à flux mélangés…",
+      "opts": [
+        "vole dans l’air et dans l’eau",
+        "mélange les flux de soufflante et du cœur avant la tuyère",
+        "a deux cœurs",
+        "brûle deux carburants"
+      ],
+      "ok": 1,
+      "why": "Le mélange égalise les vitesses.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Le corps basse pression porte en général…",
+      "opts": [
+        "la soufflante",
+        "le compresseur haute pression",
+        "le réservoir de carburant",
+        "la chambre de combustion"
+      ],
+      "ok": 0,
+      "why": "Il tourne plus lentement que le corps haute pression.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un taux de compression de soufflante plus faible s’accompagne…",
+      "opts": [
+        "d’une soufflante plus petite",
+        "d’une vitesse de jet plus grande",
+        "d’un cœur plus chaud",
+        "d’un taux de dilution plus élevé"
+      ],
+      "ok": 3,
+      "why": "Plus d’air reçoit une poussée plus légère.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un taux de dilution de 0 décrit…",
+      "opts": [
+        "une fusée",
+        "un rotor non caréné",
+        "un turboréacteur",
+        "un turbopropulseur"
+      ],
+      "ok": 2,
+      "why": "Tout l’air passe par le cœur.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "La vitesse en bout de soufflante est 0.9 m × 400 rad/s =…",
+      "opts": [
+        "36 m/s",
+        "720 m/s",
+        "360 m/s",
+        "444 m/s"
+      ],
+      "ok": 2,
+      "why": "Vitesse en bout = rω.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Un fort taux de dilution rend aussi les moteurs plus silencieux parce que…",
+      "opts": [
+        "le jet est plus lent",
+        "le carburant est différent",
+        "la soufflante est plus petite",
+        "le cœur est plus bruyant"
+      ],
+      "ok": 0,
+      "why": "Le bruit de jet chute fortement avec la vitesse du jet, comme le montre l’unité 13.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbosoufflantes et turbopropulseurs",
+      "q": "Caréner une soufflante est utile parce que le carénage…",
+      "opts": [
+        "supprime le besoin d’une turbine",
+        "réduit les pertes en bout de pale",
+        "ajoute du carburant",
+        "alourdit l’air"
+      ],
+      "ok": 1,
+      "why": "Il ralentit aussi l’air devant la soufflante et retient les pales cassées.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    }
+  ],
+  "cards": [
+    {
+      "f": "bpr",
+      "b": "ṁ<sub>f</sub>/ṁ<sub>c</sub>."
+    },
+    {
+      "f": "Débit total à partir du débit du cœur",
+      "b": "ṁ₀ = ṁ<sub>c</sub>(1 + bpr)."
+    },
+    {
+      "f": "Poussée d’une turbosoufflante, flux par flux",
+      "b": "ṁ<sub>c</sub>(V<sub>e</sub> − V₀) + ṁ<sub>f</sub>(V<sub>f</sub> − V₀), avec des tuyères adaptées."
+    },
+    {
+      "f": "Faible et forte dilution",
+      "b": "Faible : chasseurs. Forte : avions de ligne."
+    },
+    {
+      "f": "Cœur de 100 kg/s, bpr 10, 450/300/250 m/s",
+      "b": "70 kN, 3.5 fois le turboréacteur."
+    },
+    {
+      "f": "Ce que coûte la soufflante",
+      "b": "De la puissance de la turbine, du poids, de la traînée et de l’encombrement."
+    },
+    {
+      "f": "Réducteur",
+      "b": "Laisse la soufflante tourner lentement et la turbine rapidement."
+    },
+    {
+      "f": "Taux de compression de la soufflante",
+      "b": "Pression après la soufflante divisée par la pression avant."
+    },
+    {
+      "f": "Turbopropulseur",
+      "b": "Une turbine à gaz qui entraîne une hélice."
+    },
+    {
+      "f": "Rotor non caréné",
+      "b": "Une soufflante sans carénage."
+    },
+    {
+      "f": "Corps",
+      "b": "Un compresseur et une turbine qui partagent un arbre."
+    },
+    {
+      "f": "Nacelle",
+      "b": "L’enveloppe qui entoure un moteur."
+    },
+    {
+      "f": "Vitesse en bout de pale",
+      "b": "ω × rayon."
+    },
+    {
+      "f": "Section de passage d’une soufflante",
+      "b": "ṁ/(ρV)."
+    },
+    {
+      "f": "Diamètre et débit",
+      "b": "d croît comme la racine carrée du débit."
+    },
+    {
+      "f": "Meilleure plage de vitesse d’une hélice",
+      "b": "Sous Mach 0.6 à 0.7 environ pour la plupart des modèles."
+    },
+    {
+      "f": "Pourquoi le même cœur donne plus de poussée avec une soufflante",
+      "b": "L’énergie est répartie sur beaucoup plus d’air."
+    },
+    {
+      "f": "Flux séparés et flux mélangés",
+      "b": "Deux tuyères, ou une seule tuyère après un mélangeur."
+    },
+    {
+      "f": "η<sub>p</sub> d’un flux à 300 m/s en vol à 250 m/s",
+      "b": "0.909."
+    },
+    {
+      "f": "Baisse de poussée en vol",
+      "b": "La baisse de poussée avec la vitesse et l’altitude, forte à grand taux de dilution."
+    }
+  ]
 }

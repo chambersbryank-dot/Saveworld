@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "La fatica è…",
+      "opts": [
+        "un cedimento per carichi ripetuti, spesso sotto lo snervamento",
+        "uno scorrimento lento ad alta temperatura",
+        "una perdita di materiale per ruggine",
+        "un cedimento per un solo carico molto grande"
+      ],
+      "ok": 0,
+      "why": "Piccole cricche nascono e crescono a ogni ciclo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Una curva S-N rappresenta…",
+      "opts": [
+        "la velocità in funzione del fattore di carico",
+        "la tensione in funzione dei cicli a rottura",
+        "la deformazione in funzione della temperatura",
+        "la lunghezza della cricca in funzione della pressione"
+      ],
+      "ok": 1,
+      "why": "Deriva da molte prove a diversi livelli di tensione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Secondo la regola di Miner, la rottura è prevista quando la somma del danno raggiunge…",
+      "opts": [
+        "10",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "ok": 3,
+      "why": "D = Σ n/N = 1.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Un pezzo ha usato 3000 cicli su 12 000 a un livello e 20 000 su 80 000 a un altro. Il suo danno di Miner è…",
+      "opts": [
+        "0.25",
+        "0.75",
+        "0.50",
+        "1.00"
+      ],
+      "ok": 2,
+      "why": "0.25 + 0.25 = 0.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Un pezzo con danno di Miner di 0.6 viene poi caricato solo a un livello con vita di 50 000 cicli. I cicli rimasti sono…",
+      "opts": [
+        "30 000",
+        "20 000",
+        "50 000",
+        "83 000"
+      ],
+      "ok": 1,
+      "why": "(1 − 0.6) × 50 000 = 20 000.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "La regola di Miner trascura…",
+      "opts": [
+        "il numero di cicli",
+        "la presenza di più livelli di tensione",
+        "l’ordine in cui i carichi sono applicati",
+        "la vita a ogni livello di tensione"
+      ],
+      "ok": 2,
+      "why": "Le vite reali dipendono dall’ordine, quindi la regola è una stima.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "In K = σ√(πa), per una cricca passante centrale in una lamiera larga, a è…",
+      "opts": [
+        "la larghezza della lamiera",
+        "lo spessore della lamiera",
+        "metà della lunghezza della cricca",
+        "tutta la lunghezza della cricca"
+      ],
+      "ok": 2,
+      "why": "La cricca è lunga 2a da apice ad apice.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Una cricca centrale lunga 40 mm da apice ad apice è in una lamiera larga a 100 MPa. K è circa…",
+      "opts": [
+        "12.5 MPa√m",
+        "25.1 MPa√m",
+        "50.1 MPa√m",
+        "35.4 MPa√m"
+      ],
+      "ok": 1,
+      "why": "100 × √(π × 0.020) = 25.1 MPa√m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Una cricca si propaga di colpo quando K raggiunge…",
+      "opts": [
+        "la tensione di snervamento",
+        "la tenacità a frattura",
+        "la densità",
+        "il modulo elastico"
+      ],
+      "ok": 1,
+      "why": "Per sezioni spesse in deformazione piana quel valore è K<sub>IC</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Raddoppiare la tensione moltiplica la lunghezza critica della cricca per…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> va come (K<sub>IC</sub>/σ)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Un materiale con tenacità a frattura doppia ha, a parità di tensione, una lunghezza critica della cricca pari a…",
+      "opts": [
+        "la metà",
+        "2 volte tanto",
+        "la stessa",
+        "4 volte tanto"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "La legge di Paris lega la crescita della cricca per ciclo…",
+      "opts": [
+        "al colore dell’ossido",
+        "all’ampiezza ΔK dell’intensità degli sforzi",
+        "alla temperatura media",
+        "solo al numero totale di cicli"
+      ],
+      "ok": 1,
+      "why": "da/dN = C(ΔK)^m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Con m = 3 nella legge di Paris, raddoppiare ΔK fa crescere la cricca…",
+      "opts": [
+        "2 volte più in fretta",
+        "6 volte più in fretta",
+        "3 volte più in fretta",
+        "8 volte più in fretta"
+      ],
+      "ok": 3,
+      "why": "2³ = 8.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Una struttura tollerante al danno è progettata per…",
+      "opts": [
+        "non avere mai alcuna cricca",
+        "cedere alla prima cricca",
+        "restare sicura con una cricca finché l’ispezione non la trova",
+        "essere sostituita dopo ogni volo"
+      ],
+      "ok": 2,
+      "why": "Si prevede la crescita della cricca e su questa si pianificano le ispezioni.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Un progetto fail-safe ha…",
+      "opts": [
+        "più di un percorso del carico",
+        "un solo pezzo molto spesso",
+        "nessun bisogno di ispezione",
+        "nessuna giunzione"
+      ],
+      "ok": 0,
+      "why": "Se una parte si rompe, altre portano il carico.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Un pezzo safe-life è un pezzo…",
+      "opts": [
+        "ritirato dopo un numero fissato di cicli",
+        "mai caricato",
+        "tenuto finché non si vede una cricca",
+        "ispezionato solo una volta al secolo"
+      ],
+      "ok": 0,
+      "why": "Esce dal servizio ben prima che si prevedano cricche.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Gli intervalli di ispezione si fissano in modo che una cricca…",
+      "opts": [
+        "possa essere trovata prima di diventare critica",
+        "non possa mai nascere",
+        "sia sempre più lunga della dimensione critica",
+        "cresca il più in fretta possibile"
+      ],
+      "ok": 0,
+      "why": "Ci deve essere più di un’occasione per trovarla.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "I fori dei rivetti sono punti comuni di cricche di fatica perché…",
+      "opts": [
+        "nessun carico passa vicino a loro",
+        "sono verniciati",
+        "la tensione si concentra sui loro bordi",
+        "lì il metallo ha una densità più bassa"
+      ],
+      "ok": 2,
+      "why": "L’usura da sfregamento e i piccoli graffi aumentano l’effetto.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Rispetto a un pezzo liscio, un pezzo intagliato con la stessa ampiezza di tensione nominale ha di solito…",
+      "opts": [
+        "nessuna fatica",
+        "una vita a fatica più lunga",
+        "la stessa vita a fatica",
+        "una vita a fatica più corta"
+      ],
+      "ok": 3,
+      "why": "L’ampiezza di tensione locale all’intaglio è più alta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatica, frattura e tolleranza al danno",
+      "q": "Verifica delle unità: l’intensità degli sforzi si misura in…",
+      "opts": [
+        "MPa√m",
+        "MPa/m",
+        "MPa",
+        "N·m"
+      ],
+      "ok": 0,
+      "why": "È una tensione per la radice quadrata di una lunghezza.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fatica",
+      "b": "Crescita di cricche e cedimento sotto carichi ripetuti."
+    },
+    {
+      "f": "Curva S-N",
+      "b": "Livello di tensione in funzione dei cicli a rottura."
+    },
+    {
+      "f": "Regola di Miner",
+      "b": "La rottura è prevista quando Σ n/N = 1."
+    },
+    {
+      "f": "Limite della regola di Miner",
+      "b": "Ignora l’ordine dei carichi."
+    },
+    {
+      "f": "Intensità degli sforzi, lamiera larga",
+      "b": "K = σ√(πa), per una cricca passante centrale di lunghezza 2a."
+    },
+    {
+      "f": "Significato di a per una cricca centrale",
+      "b": "Metà della lunghezza della cricca."
+    },
+    {
+      "f": "Tenacità a frattura K<sub>IC</sub>",
+      "b": "Il K critico per sezioni spesse in deformazione piana."
+    },
+    {
+      "f": "Semilunghezza critica",
+      "b": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π."
+    },
+    {
+      "f": "Legge di Paris",
+      "b": "da/dN = C(ΔK)^m."
+    },
+    {
+      "f": "ΔK",
+      "b": "L’ampiezza dell’intensità degli sforzi in un ciclo."
+    },
+    {
+      "f": "Progetto tollerante al danno",
+      "b": "Resta sicuro con una cricca finché l’ispezione non la trova."
+    },
+    {
+      "f": "Progetto safe-life",
+      "b": "I pezzi sono ritirati dopo un numero fissato di cicli."
+    },
+    {
+      "f": "Progetto fail-safe",
+      "b": "Altri percorsi del carico subentrano se un pezzo si rompe."
+    },
+    {
+      "f": "Tensione doppia",
+      "b": "Un quarto della lunghezza critica della cricca."
+    },
+    {
+      "f": "Dove nascono spesso le cricche di fatica",
+      "b": "Presso fori, intagli e graffi."
+    },
+    {
+      "f": "Unità dell’intensità degli sforzi",
+      "b": "MPa√m."
+    },
+    {
+      "f": "Fattore geometrico",
+      "b": "Un numero che adatta K = σ√(πa) a una forma reale."
+    },
+    {
+      "f": "Intervallo di ispezione",
+      "b": "Fissato in modo da trovare una cricca prima che sia critica."
+    },
+    {
+      "f": "Semilunghezza critica dell’esempio",
+      "b": "43.6 mm a 100 MPa e 37 MPa√m."
+    },
+    {
+      "f": "Lamiere sottili e tenacità",
+      "b": "Mostrano spesso una tenacità maggiore di K<sub>IC</sub>."
+    }
+  ]
+}

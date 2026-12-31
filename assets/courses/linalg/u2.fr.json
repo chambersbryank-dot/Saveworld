@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Dans une matrice augmentée échelonnée, une ligne 0 0 0 | 5 signifie…",
+      "opts": [
+        "une solution",
+        "aucune solution",
+        "une infinité de solutions",
+        "x = 5"
+      ],
+      "ok": 1,
+      "why": "0 = 5 est impossible.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Laquelle des opérations suivantes n’est pas une opération élémentaire sur les lignes ?",
+      "opts": [
+        "échanger deux lignes",
+        "ajouter à une ligne un multiple d’une autre",
+        "multiplier une ligne par 3",
+        "élever au carré les coefficients d’une ligne"
+      ],
+      "ok": 3,
+      "why": "Élever les coefficients au carré n’est pas une opération linéaire.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Dans un système compatible, une colonne de coefficients sans pivot correspond à…",
+      "opts": [
+        "une variable libre",
+        "aucune solution",
+        "un déterminant nul seulement",
+        "une solution unique"
+      ],
+      "ok": 0,
+      "why": "Sa variable peut être choisie librement.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Dans l’interprétation par les colonnes, Ax = b revient à demander si b est…",
+      "opts": [
+        "orthogonal à A",
+        "une combinaison des colonnes de A",
+        "une ligne de A",
+        "un vecteur propre"
+      ],
+      "ok": 1,
+      "why": "Ax = x₁a₁ + x₂a₂ + …",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Quel couple vérifie à la fois 2x + y = 7 et x − y = 2 ?",
+      "ok": 2,
+      "why": "L’addition des équations donne 3x = 9, puis y = 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(1, 5)",
+        "(4, −1)",
+        "(3, 1)",
+        "(2, 3)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "La deuxième équation est 4x − 2y = 8 et la première est 2x − y = 4. Qu’obtient-on en soustrayant deux fois la première de la seconde ?",
+      "ok": 3,
+      "why": "Les deux équations représentent la même droite.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "0 = 4",
+        "x = 4",
+        "y = 2",
+        "0 = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Les premiers membres de deux équations sont proportionnels, mais leurs seconds membres sont incompatibles. Combien le système a-t-il de solutions ?",
+      "ok": 0,
+      "why": "Une étape d’élimination donne une contradiction.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Zéro",
+        "Un",
+        "Deux",
+        "Une infinité"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Quelle ligne augmentée ne donne aucune contrainte du tout ?",
+      "ok": 2,
+      "why": "Seule la ligne nulle correspond à l’identité 0 = 0 et ne pose aucune contrainte.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 1, 0 : 0]",
+        "[1, 0, 0 : 0]",
+        "[0, 0, 0 : 0]",
+        "[0, 0, 0 : 1]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "La matrice des coefficients d’un système compatible a 6 variables et 4 colonnes pivots. Combien de paramètres libres faut-il ?",
+      "ok": 2,
+      "why": "Il faut un paramètre par colonne sans pivot ; il y en a 6 − 4.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "4",
+        "6",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Quel est le résultat de R₂ ← R₂ − 3R₁ pour les lignes [2, 1 : 4] et [6, 5 : 14] ?",
+      "ok": 3,
+      "why": "Le second membre varie lui aussi de −3 × 4.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "[0, 2 : 14]",
+        "[0, 8 : 2]",
+        "[0, 2 : −2]",
+        "[0, 2 : 2]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Quelle opération peut-on effectuer si le premier coefficient de la première ligne est nul, mais que la ligne suivante a un coefficient non nul à cette position ?",
+      "ok": 0,
+      "why": "L’échange de lignes est réversible et place un pivot non nul à la position voulue.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Échanger ces deux lignes",
+        "Diviser la première ligne par zéro",
+        "Supprimer les deux lignes",
+        "Élever au carré la ligne du dessous"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Qu’est-ce qui distingue la forme échelonnée réduite de la forme échelonnée ordinaire ?",
+      "ok": 1,
+      "why": "En forme réduite, on annule les coefficients au-dessus comme au-dessous des pivots.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Chaque colonne libre ne contient que des zéros",
+        "Chaque pivot vaut 1 et est le seul coefficient non nul de sa colonne",
+        "Chaque ligne commence par un coefficient non nul",
+        "Tout système fini est carré"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Que représentent dans le plan les équations x + y = 6 et x + y = 6 ?",
+      "ok": 2,
+      "why": "Les deux équations sont identiques ; leur ensemble de solutions est donc une droite.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Un point isolé",
+        "Tout le plan",
+        "Une droite",
+        "Deux droites parallèles distinctes"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Que faut-il faire après avoir trouvé (x, y) dans un modèle exact ?",
+      "ok": 3,
+      "why": "La substitution dans toutes les équations de départ teste directement le résultat.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Vérifier seulement la première ligne réduite",
+        "Diviser ses composantes par leur somme",
+        "Supposer qu’il convient si x et y sont positifs",
+        "Le substituer dans chaque équation de départ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Pour x + 2y = 5, quel paramètre décrit toutes les solutions ?",
+      "ok": 0,
+      "why": "Posez y = t, puis isolez x dans l’équation initiale.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "(x, y) = (5 − 2t, t)",
+        "(x, y) = (5 + 2t, t)",
+        "(x, y) = (t, 5 − 2t)",
+        "(x, y) = (5, t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Un système linéaire compatible comporte un pivot dans chaque colonne de variables. Combien de solutions admet-il ?",
+      "ok": 1,
+      "why": "Aucune variable n’est libre ; la compatibilité garantit l’existence d’une solution.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Une infinité",
+        "Une seule",
+        "Aucune",
+        "Deux"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Qu’indique le coefficient à la ligne 3 et à la colonne 2 ?",
+      "ok": 2,
+      "why": "L’indice de ligne désigne l’équation ; l’indice de colonne désigne la variable.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "La solution pour l’inconnue 2",
+        "La deuxième composante de la troisième inconnue",
+        "Le coefficient de l’inconnue 2 dans l’équation 3",
+        "Le second membre de l’équation 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Pourquoi procéder par substitution arrière une fois la forme triangulaire obtenue ?",
+      "ok": 3,
+      "why": "Commencez par le bas, puis reportez chaque valeur connue dans les équations du dessus.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "Elle échange le rôle des entrées et des sorties",
+        "Elle évite de lire le second membre",
+        "Elle rend compatible un système incompatible",
+        "La dernière équation pivot isole une inconnue"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Pour x + y = 3 et x − y = 1, quelle variable disparaît lorsqu’on additionne les équations ?",
+      "ok": 0,
+      "why": "Les coefficients des termes en y sont +1 et −1.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "y",
+        "x",
+        "Les deux",
+        "Ni l’une ni l’autre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes d’équations linéaires et élimination de Gauss",
+      "q": "Combien d’équations représente une matrice augmentée 4 × 6 dont la dernière colonne contient le second membre ?",
+      "ok": 1,
+      "why": "Chacune des 4 lignes correspond à une équation ; 5 colonnes contiennent des coefficients de variables.",
+      "src": "https://textbooks.math.gatech.edu/ila/row-reduction.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 1.2",
+      "opts": [
+        "10",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matrice augmentée",
+      "b": "[A | b]."
+    },
+    {
+      "f": "Pivot",
+      "b": "Premier coefficient non nul d’une ligne d’une matrice échelonnée."
+    },
+    {
+      "f": "Variable libre",
+      "b": "Variable dont la colonne ne contient pas de pivot."
+    },
+    {
+      "f": "Forme échelonnée réduite (RREF)",
+      "b": "Pivots égaux à 1, avec des zéros au-dessus et au-dessous."
+    },
+    {
+      "f": "Incompatibilité d’un système",
+      "b": "Une ligne 0 = c, avec c ≠ 0."
+    },
+    {
+      "f": "Substitution arrière",
+      "b": "Résolution d’un système triangulaire de bas en haut."
+    },
+    {
+      "f": "Forme échelonnée",
+      "b": "Les lignes non nulles sont au-dessus des lignes nulles ; le premier coefficient non nul de chaque ligne est à droite de celui de la ligne précédente."
+    },
+    {
+      "f": "Remplacement d’une ligne par combinaison linéaire",
+      "b": "Ajouter à une ligne un multiple d’une autre ligne ; on revient en arrière en soustrayant le même multiple."
+    },
+    {
+      "f": "Coefficient d’une équation",
+      "b": "Le scalaire qui multiplie une inconnue donnée dans une équation donnée."
+    },
+    {
+      "f": "Second membre",
+      "b": "Le vecteur b donné dans Ax = b ; ses composantes doivent subir les mêmes opérations sur les lignes."
+    },
+    {
+      "f": "Système compatible",
+      "b": "Ensemble d’équations qui admet au moins une solution commune."
+    },
+    {
+      "f": "Systèmes équivalents",
+      "b": "Systèmes qui ont exactement le même ensemble de solutions."
+    },
+    {
+      "f": "Forme paramétrique",
+      "b": "Écriture de toutes les solutions en fonction d’un ou de plusieurs paramètres libres, lorsqu’il y en a."
+    },
+    {
+      "f": "Système linéaire sous-déterminé",
+      "b": "Système qui a moins d’équations que d’inconnues ; s’il est compatible, sa solution ne peut pas être unique."
+    },
+    {
+      "f": "Système linéaire surdéterminé",
+      "b": "Système qui a plus d’équations que d’inconnues ; il peut tout de même être compatible."
+    },
+    {
+      "f": "Recherche d’un pivot",
+      "b": "Chercher un pivot non nul avant de diviser ; permuter des lignes si nécessaire."
+    },
+    {
+      "f": "Élimination progressive",
+      "b": "Annuler les coefficients situés sous les pivots pour obtenir un système échelonné ou triangulaire."
+    },
+    {
+      "f": "Interprétation de Ax = b par les colonnes",
+      "b": "Trouver les coefficients x qui combinent les colonnes de A pour donner b."
+    },
+    {
+      "f": "Existence d’une solution d’un système homogène",
+      "b": "Un système homogène Ax = 0 admet toujours la solution x = 0."
+    },
+    {
+      "f": "Nombre de colonnes de coefficients",
+      "b": "Le nombre d’inconnues, sans compter la colonne du second membre."
+    }
+  ]
+}

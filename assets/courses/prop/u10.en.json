@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Jet fuel vs battery (textbook)…",
-   "opts": [
-    "172×",
-    "2×",
-    "10×",
-    "1000×"
-   ],
-   "ok": 0,
-   "why": "43/0.25.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Hydrogen’s weak point…",
-   "opts": [
-    "mass",
-    "energy",
-    "color",
-    "volume"
-   ],
-   "ok": 3,
-   "why": "Density.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "DOE biomass potential…",
-   "opts": [
-    "1 million tons",
-    "none",
-    ">1 billion tons a year",
-    "1 ton"
-   ],
-   "ok": 2,
-   "why": "Billion-Ton Report.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "LANL SAF energy vs jet fuel…",
-   "opts": [
-    "+100%",
-    "+12%",
-    "−50%",
-    "same"
-   ],
-   "ok": 1,
-   "why": "DOE.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Hydrogen is energy-poor.",
-   "ok": false,
-   "why": "Per kilogram it beats jet fuel; per liter it does not.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Batteries will soon match jet fuel.",
-   "ok": false,
-   "why": "The gap is over 100×.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "SAF needs new engines.",
-   "ok": false,
-   "why": "It is designed to work in existing ones.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Specific energy (MJ/kg) sets how far an aircraft can fly per kilogram carried; jet fuel ≈ 43 MJ/kg, liquid hydrogen ≈ 120 MJ/kg and good batteries ≈ 0.25 MJ/kg (textbook values).",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "SAF is made from biomass, wastes or captured carbon and can drop into existing engines with blending limits.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Hydrogen has high energy per kilogram but very low density, so tanks are large and heavy.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Batteries suit short flights and small aircraft; their low specific energy limits range.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Life-cycle emissions depend on how the fuel is made, not just what comes out of the engine.",
-   "ok": true,
-   "why": "This is stated in the unit.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “SAF”?",
-   "opts": [
-    "Sustainable aviation fuel.",
-    "MJ/kg.",
-    "Liquid hydrogen.",
-    "Works in current engines."
-   ],
-   "ok": 0,
-   "why": "SAF: Sustainable aviation fuel.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Specific energy”?",
-   "opts": [
-    "Liquid hydrogen.",
-    "Works in current engines.",
-    "Production to combustion.",
-    "MJ/kg."
-   ],
-   "ok": 3,
-   "why": "Specific energy: MJ/kg.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “LH₂”?",
-   "opts": [
-    "Works in current engines.",
-    "Production to combustion.",
-    "Liquid hydrogen.",
-    "DOE biomass study."
-   ],
-   "ok": 2,
-   "why": "LH₂: Liquid hydrogen.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Drop-in fuel”?",
-   "opts": [
-    "Production to combustion.",
-    "Works in current engines.",
-    "DOE biomass study.",
-    "Sustainable aviation fuel."
-   ],
-   "ok": 1,
-   "why": "Drop-in fuel: Works in current engines.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Life cycle”?",
-   "opts": [
-    "Production to combustion.",
-    "DOE biomass study.",
-    "Sustainable aviation fuel.",
-    "MJ/kg."
-   ],
-   "ok": 0,
-   "why": "Life cycle: Production to combustion.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which matches “Billion-Ton Report”?",
-   "opts": [
-    "Sustainable aviation fuel.",
-    "MJ/kg.",
-    "Liquid hydrogen.",
-    "DOE biomass study."
-   ],
-   "ok": 3,
-   "why": "Billion-Ton Report: DOE biomass study.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “Sustainable aviation fuel.”?",
-   "opts": [
-    "Specific energy",
-    "SAF",
-    "LH₂",
-    "Drop-in fuel"
-   ],
-   "ok": 1,
-   "why": "SAF: Sustainable aviation fuel.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Which term matches “MJ/kg.”?",
-   "opts": [
-    "Specific energy",
-    "LH₂",
-    "Drop-in fuel",
-    "Life cycle"
-   ],
-   "ok": 0,
-   "why": "Specific energy: MJ/kg.",
-   "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  }
- ],
- "cards": [
-  {
-   "f": "SAF",
-   "b": "Sustainable aviation fuel."
-  },
-  {
-   "f": "Specific energy",
-   "b": "MJ/kg."
-  },
-  {
-   "f": "LH₂",
-   "b": "Liquid hydrogen."
-  },
-  {
-   "f": "Drop-in fuel",
-   "b": "Works in current engines."
-  },
-  {
-   "f": "Life cycle",
-   "b": "Production to combustion."
-  },
-  {
-   "f": "Billion-Ton Report",
-   "b": "DOE biomass study."
-  },
-  {
-   "f": "Hydrogen is energy-poor.",
-   "b": "Per kilogram it beats jet fuel; per liter it does not."
-  },
-  {
-   "f": "Batteries will soon match jet fuel.",
-   "b": "The gap is over 100×."
-  },
-  {
-   "f": "SAF needs new engines.",
-   "b": "It is designed to work in existing ones."
-  },
-  {
-   "f": "Jet fuel vs battery (textbook)…",
-   "b": "172×"
-  },
-  {
-   "f": "Hydrogen’s weak point…",
-   "b": "volume"
-  },
-  {
-   "f": "DOE biomass potential…",
-   "b": ">1 billion tons a year"
-  },
-  {
-   "f": "LANL SAF energy vs jet fuel…",
-   "b": "+12%"
-  },
-  {
-   "f": "How many times more energy per kg does jet fuel hold than a battery (textbook values)?",
-   "b": "172 times."
-  },
-  {
-   "f": "How does liquid hydrogen compare with jet fuel per kg?",
-   "b": "2.79 times."
-  },
-  {
-   "f": "DOE says a LANL bio-acetone SAF has 12% more energy than conventional jet fuel. Using 43 MJ/kg as the base (textbook value), estimate its energy.",
-   "b": "About 48.2 MJ/kg."
-  },
-  {
-   "f": "Battery mass to store the energy in 1 kg of jet fuel?",
-   "b": "172 kg."
-  },
-  {
-   "f": "Hydrogen mass for the energy of 1000 kg of jet fuel?",
-   "b": "358 kg."
-  },
-  {
-   "f": "Name a SAF feedstock.",
-   "b": "Biomass, wet waste or waste CO."
-  },
-  {
-   "f": "Why is hydrogen hard to store?",
-   "b": "Very low density; cryogenic tanks."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Specific energy is energy per…",
+      "opts": [
+        "kilogram",
+        "liter",
+        "passenger",
+        "second"
+      ],
+      "ok": 0,
+      "why": "Energy per volume is called energy density.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "With textbook values, jet fuel holds how many times the energy of a battery, per kilogram?",
+      "opts": [
+        "1.7",
+        "2.8",
+        "172",
+        "17"
+      ],
+      "ok": 2,
+      "why": "43/0.25.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Per kilogram, liquid hydrogen beats jet fuel by a factor of about…",
+      "opts": [
+        "1.2",
+        "2.8",
+        "28",
+        "0.36"
+      ],
+      "ok": 1,
+      "why": "120/43 = 2.79.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Hydrogen’s main problem in aircraft is its…",
+      "opts": [
+        "high CO₂ when burned",
+        "weight per joule",
+        "low energy per kilogram",
+        "low density"
+      ],
+      "ok": 3,
+      "why": "The tanks are big, cold and heavy.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "SAF can cut lifecycle emissions because its carbon…",
+      "opts": [
+        "was recently taken from the air or from waste",
+        "is not real carbon",
+        "stays in the engine as a thin layer of solid soot",
+        "disappears when burned"
+      ],
+      "ok": 0,
+      "why": "Burning it still releases CO₂.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A drop-in fuel…",
+      "opts": [
+        "needs a new engine and a pressurized fuel tank",
+        "is dropped from aircraft",
+        "is a solid",
+        "works in today’s engines and fuel systems"
+      ],
+      "ok": 3,
+      "why": "It must meet the same fuel standard after blending.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Burning hydrogen makes no CO₂, but it still makes…",
+      "opts": [
+        "soot and CO",
+        "nothing at all",
+        "water vapor and NOx",
+        "sulfur dioxide"
+      ],
+      "ok": 2,
+      "why": "NOx comes from hot air, not from the fuel.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A battery aircraft gets no lighter in flight, so its landing weight is…",
+      "opts": [
+        "the same as its takeoff weight",
+        "zero fuel weight",
+        "lower than its empty weight",
+        "half its takeoff weight, once the charge is used"
+      ],
+      "ok": 0,
+      "why": "Jets land lighter because they burn fuel.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Hybrid-electric means…",
+      "opts": [
+        "burning hydrogen in batteries",
+        "flying on batteries only",
+        "using both fuel and electric power",
+        "using two kinds of jet fuel"
+      ],
+      "ok": 2,
+      "why": "NASA’s SUSAN concept is one example.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "43,000 MJ of energy needs how much battery at 0.25 MJ/kg?",
+      "opts": [
+        "10,750 kg",
+        "1720 kg",
+        "172,000 kg",
+        "1000 kg"
+      ],
+      "ok": 2,
+      "why": "43,000/0.25.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A fuel with 12% more energy per kilogram than 43 MJ/kg holds…",
+      "opts": [
+        "55.0 MJ/kg",
+        "48.2 MJ/kg",
+        "37.8 MJ/kg",
+        "43.1 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "1.12 × 43 = 48.16.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "The DOE’s 2023 Billion-Ton Report says that U.S. biomass production could…",
+      "opts": [
+        "reach 1 million tons a year",
+        "fall to zero",
+        "replace all food crops",
+        "triple to more than 1 billion tons a year"
+      ],
+      "ok": 3,
+      "why": "DOE puts that at about 60 billion gallons of liquid biofuels.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Lifecycle emissions count…",
+      "opts": [
+        "making, moving and burning the fuel",
+        "only the airport",
+        "only the farm",
+        "only the gas that leaves the engine in flight"
+      ],
+      "ok": 0,
+      "why": "They allow a fair comparison between fuels.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Which has the lowest specific energy?",
+      "opts": [
+        "Liquid hydrogen",
+        "Jet fuel",
+        "SAF",
+        "Battery"
+      ],
+      "ok": 3,
+      "why": "About 0.25 MJ/kg in the textbook values used here.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "1 kWh equals…",
+      "opts": [
+        "3.6 MJ",
+        "3600 MJ",
+        "0.36 MJ",
+        "1 MJ"
+      ],
+      "ok": 0,
+      "why": "1000 W × 3600 s.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Batteries fit best on…",
+      "opts": [
+        "rocket first stages",
+        "short flights with small aircraft",
+        "supersonic jets",
+        "transoceanic airliners"
+      ],
+      "ok": 1,
+      "why": "Range is limited by battery mass.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "Green hydrogen is made with…",
+      "opts": [
+        "jet fuel",
+        "coal",
+        "renewable electricity and water",
+        "natural gas, with its CO₂ released to the air"
+      ],
+      "ok": 2,
+      "why": "Other routes can release a lot of CO₂.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A 50% blend of a fuel with 70% lower lifecycle emissions cuts emissions by…",
+      "opts": [
+        "50%",
+        "35%",
+        "120%",
+        "70%"
+      ],
+      "ok": 1,
+      "why": "0.50 × 0.70 = 0.35.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A more efficient engine helps SAF because…",
+      "opts": [
+        "SAF burns only in new engines",
+        "SAF is free",
+        "it can burn fuels that contain a lot more water",
+        "the limited supply then covers more flights"
+      ],
+      "ok": 3,
+      "why": "Less energy per flight means less fuel to make.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Sustainable Propulsion: SAF, Hydrogen and Electric Flight",
+      "q": "A fuel cell turns hydrogen into…",
+      "opts": [
+        "thrust directly",
+        "electricity",
+        "methane",
+        "jet fuel"
+      ],
+      "ok": 1,
+      "why": "The electricity then drives a motor and a propeller or fan.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Specific energy",
+      "b": "Energy per kilogram, in MJ/kg."
+    },
+    {
+      "f": "Energy density",
+      "b": "Energy per volume, in MJ/L or MJ/m³."
+    },
+    {
+      "f": "Jet fuel, liquid hydrogen, battery (textbook values)",
+      "b": "43, 120 and 0.25 MJ/kg."
+    },
+    {
+      "f": "Mass for a given energy",
+      "b": "E/e."
+    },
+    {
+      "f": "Electric range equation",
+      "b": "(η e/g)(L/D)(m<sub>battery</sub>/m)."
+    },
+    {
+      "f": "Why electric range has no logarithm",
+      "b": "The aircraft’s mass stays constant."
+    },
+    {
+      "f": "Drop-in fuel",
+      "b": "Works in today’s engines after blending."
+    },
+    {
+      "f": "Where SAF saves carbon",
+      "b": "In the source of its carbon, not at the tailpipe."
+    },
+    {
+      "f": "Feedstock",
+      "b": "The raw material a fuel is made from."
+    },
+    {
+      "f": "SAF feedstocks named by DOE",
+      "b": "Biomass, wet waste and waste CO, among others."
+    },
+    {
+      "f": "Density of liquid hydrogen",
+      "b": "About 71 kg/m³, against about 800 for jet fuel."
+    },
+    {
+      "f": "Boiling point of hydrogen",
+      "b": "About −253 °C at sea-level pressure."
+    },
+    {
+      "f": "Hydrogen for 1000 kg of jet fuel",
+      "b": "358 kg, by energy."
+    },
+    {
+      "f": "Battery for 1000 kg of jet fuel",
+      "b": "172,000 kg, by energy."
+    },
+    {
+      "f": "Fuel cell",
+      "b": "Turns fuel into electricity without a flame."
+    },
+    {
+      "f": "Blend limit",
+      "b": "The largest share of SAF a fuel standard allows."
+    },
+    {
+      "f": "Turboelectric",
+      "b": "A gas turbine makes electricity that drives fans."
+    },
+    {
+      "f": "1 kWh in megajoules",
+      "b": "3.6 MJ."
+    },
+    {
+      "f": "Lifecycle emissions",
+      "b": "Emissions from making, moving and burning a fuel."
+    },
+    {
+      "f": "Best order for cutting emissions",
+      "b": "Use less energy, then use cleaner energy."
+    }
+  ]
 }

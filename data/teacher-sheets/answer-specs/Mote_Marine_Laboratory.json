@@ -1,0 +1,201 @@
+{
+ "sheet": "Mote_Marine_Laboratory",
+ "source": "data/teacher-sheets/en/Mote_Marine_Laboratory.json",
+ "note": "Answer spec for the scientific gate, added with MOTE-001. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong claims, units and citations. 216,000 and 350 are simplified classroom inputs from Mote's more-than-216,000 restored corals and about 350 miles of reef. Four independent spawned draws can be mixed or all alike.",
+ "answers": [
+  {
+   "id": "MOTE-PER-MILE",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "corals": 216000,
+    "miles": 350
+   },
+   "formula": "corals / miles",
+   "units": "corals per mile",
+   "expected": 617.1428571428571,
+   "tolerance": 1e-9,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 617,
+   "wrong_patterns": [
+    "at least, since it is more than 216,000",
+    "Which set shows variation\\?"
+   ],
+   "correct_patterns": [
+    "216,000 ÷ 350 = 617\\.14",
+    "about 617"
+   ],
+   "unit_patterns": [
+    "corals per mile"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-PER-MILE-2DP",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "corals": 216000,
+    "miles": 350
+   },
+   "formula": "corals / miles",
+   "units": "corals per mile",
+   "expected": 617.1428571428571,
+   "tolerance": 1e-9,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 617.14,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "617\\.14"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-NOT-LOWER-BOUND",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "corals": 216001,
+    "miles": 351
+   },
+   "formula": "corals / miles",
+   "units": "corals per mile",
+   "expected": 615.3874643874644,
+   "tolerance": 1e-9,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 615.4,
+   "wrong_patterns": [
+    "at least, since it is more than 216,000"
+   ],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "MOTE-FOUR-DRAW-ALIKE",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "p_all_Rr": 0.0625,
+    "p_all_rr": 0.0625
+   },
+   "formula": "p_all_Rr + p_all_rr",
+   "units": "probability that four independent spawned draws are all alike",
+   "expected": 0.125,
+   "tolerance": 1e-12,
+   "rounding": {
+    "decimals": 3
+   },
+   "rounded_expected": 0.125,
+   "wrong_patterns": [
+    "The spawned set shows variation"
+   ],
+   "correct_patterns": [
+    "four draws do not have to show it",
+    "mixed or all alike"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-FOUR-DRAW-BOTH",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "outcomes": 16,
+    "alike": 2
+   },
+   "formula": "(outcomes - alike) / outcomes",
+   "units": "probability that four independent spawned draws show both kinds",
+   "expected": 0.875,
+   "tolerance": 1e-12,
+   "rounding": {
+    "decimals": 3
+   },
+   "rounded_expected": 0.875,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "MOTE-CLONE-A-SURVIVE",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "clones": 4
+   },
+   "formula": "clones",
+   "units": "surviving clones of Parent A under the practice rule",
+   "expected": 4,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 4,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "All 4 clones of Parent A survive"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-CLONE-B-SURVIVE",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "survivors": 0
+   },
+   "formula": "survivors",
+   "units": "surviving clones of Parent B under the practice rule",
+   "expected": 0,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 0,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "none survive"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-EXTENSION-RR",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "draws": 20,
+    "p_rr": 0.25
+   },
+   "formula": "draws * p_rr",
+   "units": "expected rr offspring in 20 draws if Parent B is also Rr",
+   "expected": 5,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 5,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "About 5 of 20"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "MOTE-LESSON-MINUTES",
+   "ledger_id": "MOTE-001",
+   "inputs": {
+    "engage": 7,
+    "explore": 16,
+    "explain": 12,
+    "elaborate": 13,
+    "evaluate": 12
+   },
+   "formula": "engage + explore + explain + elaborate + evaluate",
+   "units": "minutes",
+   "expected": 60,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 60,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "60-minute lesson"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}

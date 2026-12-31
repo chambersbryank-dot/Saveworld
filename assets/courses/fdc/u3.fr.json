@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"Équilibrage : C_m = …","opts":["0","1","C_L","C_mα"],"ok":0,"why":"Pas de moment net.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"δ_e de l’exemple…","opts":["1.07°","10°","0°","−5°"],"ok":0,"why":"Résolu.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"La traînée d’équilibrage vient…","opts":["de la portance supplémentaire de l’aile","du frottement seul","des moteurs","du train"],"ok":0,"why":"Induite.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"C_mδe pour un empennage est…","opts":["négatif","positif","zéro","infinie"],"ok":0,"why":"Piqueur.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"C_m0 = 0,06, C_mα = −0,60 et C_mδe = −1,0 par radian. Le δ_e d’équilibre à α = 0,05 rad vaut…","ok":0,"why":"0.06 − 0.030 − δ_e = 0  ⇒  δ_e = 0.030 rad","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["0.030 rad","−0.030 rad","0.090 rad","0.060 rad"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"Avec les mêmes valeurs et δ_e = 0, l’incidence d’équilibre vaut…","ok":0,"why":"α = −C_m0/C_mα = 0.06/0.60 = 0.10 rad","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["0.10 rad","0.036 rad","1.0 rad","0.06 rad"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"C_Lα = 5,0 par radian à α = 0,10 rad donne C_L =…","ok":0,"why":"5.0 × 0.10 = 0.50","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["0.50","5.0","0.05","50"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"ρ = 1,2 kg/m³, V = 50 m/s, S = 16 m² et C_L = 0,50. La portance vaut…","ok":0,"why":"½ × 1.2 × 2500 × 16 × 0.50 = 12000 N","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["12000 N","24000 N","6000 N","1200 N"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"W = 9000 N, q = 1500 Pa et S = 15 m². Le coefficient de portance en palier vaut…","ok":0,"why":"C_L = W/(q S) = 9000/22500 = 0.40","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["0.40","0.60","2.5","0.04"]},{"type":"tf","topic":"Équilibrage et gouverne de profondeur","q":"Pour une gouverne de profondeur arrière, bord de fuite vers le bas donne un moment piqueur.","ok":true,"why":"Plus de portance d’empennage derrière le centre de gravité fait piquer : C_mδe < 0.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"tf","topic":"Équilibrage et gouverne de profondeur","q":"Équilibré signifie que l’avion vole en palier.","ok":false,"why":"L’équilibre est un moment total nul ; un avion peut être équilibré en montée ou en descente.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"W = 10 000 N et l’empennage pousse vers le bas avec 500 N. Sans autres forces, l’aile doit porter…","ok":0,"why":"L_wing = W + 500 = 10500 N","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["10500 N","9500 N","10000 N","500 N"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"La traînée d’équilibrage est une forme de…","ok":0,"why":"La portance supplémentaire qui compense la charge d’empennage entraîne de la traînée induite.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["traînée induite","frottement seul","traînée d’onde","traînée moteur"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"0,020 rad de profondeur valent environ…","ok":0,"why":"0.020 × 57.3 = 1.15°","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["1.15°","0.35°","11.5°","2.0°"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"C_mδe = −1,2 par radian et δ_e augmente de 0,010 rad. La variation de C_m vaut…","ok":0,"why":"−1.2 × 0.010 = −0.012","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["−0.012","+0.012","−0.12","−1.2"]},{"type":"tf","topic":"Équilibrage et gouverne de profondeur","q":"Un canard est une surface de contrôle en tangage placée devant l’aile.","ok":true,"why":"Le Wright Flyer de 1903 en avait un.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"Par rapport à la stabilité manche bloqué, la stabilité manche libre est en général…","ok":0,"why":"Une gouverne libre flotte dans l’écoulement, ce qui affaiblit le moment de rappel de l’empennage.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["plus faible","plus forte","la même","nulle"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"En palier, s’équilibrer à une plus grande incidence signifie…","ok":0,"why":"V = √(2W / (ρ S C_L)): C_L ↑ ⇒ V ↓","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["une vitesse plus faible","une vitesse plus élevée","la même vitesse","une portance nulle"]},{"type":"mc","topic":"Équilibrage et gouverne de profondeur","q":"Pour s’équilibrer à α positif avec C_mα < 0 et sans profondeur, C_m0 doit être…","ok":0,"why":"C_m0 = −C_mα α > 0","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1","opts":["positif","négatif","nul","quelconque"]},{"type":"tf","topic":"Équilibrage et gouverne de profondeur","q":"Avancer le centre de gravité augmente le braquage de profondeur nécessaire pour équilibrer à C_L donné.","ok":true,"why":"Une marge statique plus grande donne une tendance piqueuse plus raide, que la profondeur doit compenser.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L1"}],"cards":[{"f":"Équilibrage (trim)","b":"Moment net nul."},{"f":"C_mδe","b":"Efficacité de la profondeur."},{"f":"Gouverne de profondeur","b":"Gouverne de tangage."},{"f":"Déportance de l’empennage","b":"Portance négative de l’empennage."},{"f":"Traînée d’équilibrage","b":"Traînée due à l’équilibrage."},{"f":"Canard","b":"Surface de profondeur avant."},{"f":"Condition d’équilibre","b":"C_m0 + C_mα α + C_mδe δ_e = 0"},{"f":"Profondeur d’équilibre","b":"δ_e = −(C_m0 + C_mα α)/C_mδe"},{"f":"α d’équilibre sans profondeur","b":"α = −C_m0/C_mα"},{"f":"Coefficient de portance","b":"C_L = C_Lα α"},{"f":"Portance","b":"L = ½ρV² S C_L"},{"f":"Vitesse d’équilibre","b":"V = √(2W / (ρ S C_L))"},{"f":"Signe de C_m0 pour l’équilibre","b":"positif (avec C_mα < 0 et α > 0)"},{"f":"Signe de C_mδe pour un empennage","b":"négatif"},{"f":"Compensateur","b":"petite surface qui maintient δ_e pour que le pilote n’ait pas d’effort"},{"f":"Manche bloqué","b":"gouverne tenue à angle fixe"},{"f":"Manche libre","b":"gouverne libre de flotter ; en général moins stable"},{"f":"Portance de l’aile avec charge d’empennage","b":"L_wing = W + L_tail,down"},{"f":"Radians en degrés","b":"× 57.3"},{"f":"Centre de gravité avant et équilibre","b":"plus de profondeur nécessaire"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Un avion est équilibré en tangage quand…",
+      "opts": [
+        "le moment de tangage total est nul",
+        "la portance est nulle",
+        "il vole en palier",
+        "la gouverne de profondeur est à zéro"
+      ],
+      "ok": 0,
+      "why": "L’équilibrage concerne les moments : C<sub>m</sub> = 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "C<sub>m0</sub> = 0.05, C<sub>mα</sub> = −0.55 et C<sub>mδe</sub> = −1.2 par radian. Le braquage de profondeur qui équilibre l’avion à α = 0.05 rad vaut…",
+      "opts": [
+        "2.39°",
+        "1.07°",
+        "0.02°",
+        "−1.07°"
+      ],
+      "ok": 1,
+      "why": "(0.05 − 0.0275)/1.2 = 0.01875 rad = 1.07°.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "La traînée d’équilibrage apparaît parce que l’aile doit…",
+      "opts": [
+        "battre dans l’écoulement",
+        "porter les moteurs",
+        "rester parfaitement propre",
+        "porter davantage pour compenser la déportance de l’empennage"
+      ],
+      "ok": 3,
+      "why": "La portance supplémentaire ajoute de la traînée induite.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Pour une gouverne de profondeur à l’arrière, C<sub>mδe</sub> est…",
+      "opts": [
+        "toujours −1",
+        "négatif",
+        "nul",
+        "positif"
+      ],
+      "ok": 1,
+      "why": "Le bord de fuite vers le bas soulève l’empennage et abaisse le nez.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "C<sub>m0</sub> = 0.06, C<sub>mα</sub> = −0.60 et C<sub>mδe</sub> = −1.0 par radian. Le δ<sub>e</sub> d’équilibre à α = 0.05 rad vaut…",
+      "opts": [
+        "0.090 rad",
+        "0.030 rad",
+        "0.060 rad",
+        "−0.030 rad"
+      ],
+      "ok": 1,
+      "why": "0.06 − 0.030 − δ<sub>e</sub> = 0  ⇒  δ<sub>e</sub> = 0.030 rad.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "C<sub>m0</sub> = 0.06 et C<sub>mα</sub> = −0.60 par radian. Sans braquage de la gouverne de profondeur, l’avion s’équilibre à α = …",
+      "opts": [
+        "0.036 rad",
+        "1.0 rad",
+        "0.10 rad",
+        "0.06 rad"
+      ],
+      "ok": 2,
+      "why": "α = −C<sub>m0</sub>/C<sub>mα</sub> = 0.06/0.60 = 0.10 rad.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "C<sub>Lα</sub> = 5.0 par radian à α = 0.10 rad donne C<sub>L</sub> =…",
+      "opts": [
+        "0.50",
+        "50",
+        "5.0",
+        "0.05"
+      ],
+      "ok": 0,
+      "why": "5.0 × 0.10 = 0.50.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "ρ = 1.2 kg/m³, V = 50 m/s, S = 16 m² et C<sub>L</sub> = 0.50. La portance vaut…",
+      "opts": [
+        "1200 N",
+        "24000 N",
+        "12000 N",
+        "6000 N"
+      ],
+      "ok": 2,
+      "why": "½ × 1.2 × 2500 × 16 × 0.50 = 12000 N.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "W = 9000 N, q = 1500 Pa et S = 15 m². Le coefficient de portance en palier vaut…",
+      "opts": [
+        "0.40",
+        "0.04",
+        "0.60",
+        "2.5"
+      ],
+      "ok": 0,
+      "why": "C<sub>L</sub> = W/(q S) = 9000/22500 = 0.40.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Le bord de fuite d’une gouverne de profondeur arrière s’abaisse. Le nez…",
+      "opts": [
+        "tourne à droite",
+        "ne bouge pas",
+        "monte",
+        "descend"
+      ],
+      "ok": 3,
+      "why": "Plus de portance derrière le centre de gravité crée un moment piqueur.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Un avion est équilibré en montée stabilisée. C’est…",
+      "opts": [
+        "possible seulement pour un planeur",
+        "possible seulement moteur coupé",
+        "possible : son moment total est nul",
+        "impossible : équilibré veut dire en palier"
+      ],
+      "ok": 2,
+      "why": "Tout régime de vol stabilisé peut être équilibré.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "W = 10 000 N et l’empennage pousse vers le bas avec 500 N. Sans autres forces, l’aile doit porter…",
+      "opts": [
+        "9500 N",
+        "10000 N",
+        "500 N",
+        "10500 N"
+      ],
+      "ok": 3,
+      "why": "L<sub>wing</sub> = W + 500 = 10500 N.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "La traînée d’équilibrage est une forme de…",
+      "opts": [
+        "frottement seul",
+        "traînée induite",
+        "traînée moteur",
+        "traînée d’onde"
+      ],
+      "ok": 1,
+      "why": "La portance supplémentaire qui compense la charge d’empennage entraîne de la traînée induite.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "0.020 rad de profondeur valent environ…",
+      "opts": [
+        "1.15°",
+        "0.35°",
+        "2.0°",
+        "11.5°"
+      ],
+      "ok": 0,
+      "why": "0.020 × 57.3 = 1.15°.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "C<sub>mδe</sub> = −1.2 par radian et δ<sub>e</sub> augmente de 0.010 rad. La variation de C<sub>m</sub> vaut…",
+      "opts": [
+        "−0.012",
+        "−0.12",
+        "−1.2",
+        "+0.012"
+      ],
+      "ok": 0,
+      "why": "−1.2 × 0.010 = −0.012.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Le Wright Flyer de 1903 portait sa gouverne de tangage…",
+      "opts": [
+        "sous le pilote",
+        "aux extrémités d’aile",
+        "devant l’aile",
+        "derrière la gouverne de direction"
+      ],
+      "ok": 2,
+      "why": "Une gouverne de tangage placée à l’avant s’appelle un canard.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Par rapport à la stabilité manche bloqué, la stabilité manche libre est en général…",
+      "opts": [
+        "la même",
+        "nulle",
+        "plus faible",
+        "plus forte"
+      ],
+      "ok": 2,
+      "why": "Une gouverne libre flotte dans l’écoulement, ce qui affaiblit le moment de rappel de l’empennage.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "En palier, s’équilibrer à une plus grande incidence signifie…",
+      "opts": [
+        "la même vitesse",
+        "une portance nulle",
+        "une vitesse plus élevée",
+        "une vitesse plus faible"
+      ],
+      "ok": 3,
+      "why": "V = √(2W / (ρ S C<sub>L</sub>)): C<sub>L</sub> ↑ ⇒ V ↓.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Pour s’équilibrer à α positif avec C<sub>mα</sub> < 0 et sans profondeur, C<sub>m0</sub> doit être…",
+      "opts": [
+        "négatif",
+        "positif",
+        "quelconque",
+        "nul"
+      ],
+      "ok": 1,
+      "why": "C<sub>m0</sub> = −C<sub>mα</sub> α > 0.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    },
+    {
+      "type": "mc",
+      "topic": "Équilibrage et gouverne de profondeur",
+      "q": "Le centre de gravité avance. Pour s’équilibrer au même C<sub>L</sub>, la gouverne de profondeur doit se braquer…",
+      "opts": [
+        "moins",
+        "autant",
+        "seulement en virage",
+        "davantage"
+      ],
+      "ok": 3,
+      "why": "Une marge statique plus grande donne un moment piqueur plus fort à compenser.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_1/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L1"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équilibrage (trim)",
+      "b": "Moment net nul."
+    },
+    {
+      "f": "C<sub>mδe</sub>",
+      "b": "Efficacité de la profondeur."
+    },
+    {
+      "f": "Gouverne de profondeur",
+      "b": "Gouverne de tangage."
+    },
+    {
+      "f": "Déportance de l’empennage",
+      "b": "Portance négative de l’empennage."
+    },
+    {
+      "f": "Traînée d’équilibrage",
+      "b": "Traînée due à l’équilibrage."
+    },
+    {
+      "f": "Canard",
+      "b": "Surface de profondeur avant."
+    },
+    {
+      "f": "Condition d’équilibre",
+      "b": "C<sub>m0</sub> + C<sub>mα</sub> α + C<sub>mδe</sub> δ<sub>e</sub> = 0"
+    },
+    {
+      "f": "Profondeur d’équilibre",
+      "b": "δ<sub>e</sub> = −(C<sub>m0</sub> + C<sub>mα</sub> α)/C<sub>mδe</sub>"
+    },
+    {
+      "f": "α d’équilibre sans profondeur",
+      "b": "α = −C<sub>m0</sub>/C<sub>mα</sub>"
+    },
+    {
+      "f": "Coefficient de portance",
+      "b": "C<sub>L</sub> = C<sub>Lα</sub> α"
+    },
+    {
+      "f": "Portance",
+      "b": "L = ½ρV² S C<sub>L</sub>"
+    },
+    {
+      "f": "Vitesse d’équilibre",
+      "b": "V = √(2W / (ρ S C<sub>L</sub>))"
+    },
+    {
+      "f": "Signe de C<sub>m0</sub> pour l’équilibre",
+      "b": "positif (avec C<sub>mα</sub> < 0 et α > 0)"
+    },
+    {
+      "f": "Signe de C<sub>mδe</sub> pour un empennage",
+      "b": "négatif"
+    },
+    {
+      "f": "Compensateur",
+      "b": "petite surface qui maintient δ<sub>e</sub> pour que le pilote n’ait pas d’effort"
+    },
+    {
+      "f": "Manche bloqué",
+      "b": "gouverne tenue à angle fixe"
+    },
+    {
+      "f": "Manche libre",
+      "b": "gouverne libre de flotter ; en général moins stable"
+    },
+    {
+      "f": "Portance de l’aile avec charge d’empennage",
+      "b": "L<sub>aile</sub> = W + déportance de l’empennage"
+    },
+    {
+      "f": "Radians en degrés",
+      "b": "× 57.3"
+    },
+    {
+      "f": "Centre de gravité avant et équilibre",
+      "b": "plus de profondeur nécessaire"
+    }
+  ]
+}

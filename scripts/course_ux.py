@@ -38,6 +38,7 @@ _spec.loader.exec_module(FN)
 
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 VER = '20261214d'
+FB_VER = '20261219b'  # visitor feedback form (assets/sp-feedback.js); Template+ courses inherit it
 
 
 def T(en, fr, es, ar, it, he):
@@ -75,6 +76,9 @@ S = {
 }
 DATES = {  # localized review dates set by a course's 'review' entry
     '2026-12-14': T('December 14, 2026', '14 décembre 2026', '14 de diciembre de 2026', '14 ديسمبر 2026', '14 dicembre 2026', '14 בדצמבר 2026'),
+    '2026-12-16': T('December 16, 2026', '16 décembre 2026', '16 de diciembre de 2026', '16 ديسمبر 2026', '16 dicembre 2026', '16 בדצמבר 2026'),
+    '2026-12-20': T('December 20, 2026', '20 décembre 2026', '20 de diciembre de 2026', '20 ديسمبر 2026', '20 dicembre 2026', '20 בדצמבר 2026'),
+    '2026-12-29': T('December 29, 2026', '29 décembre 2026', '29 de diciembre de 2026', '29 ديسمبر 2026', '29 dicembre 2026', '29 בדצמבר 2026'),
 }
 FOLD_EN = [('>Expand Sections<', '>Expand sections<'), ('>Collapse Sections<', '>Collapse sections<')]
 SUP = re.compile(r'<sup class="crs-cite"><a href="#src-(\d+)" id="ref-[\d-]+" role="doc-noteref" aria-label="[^"]*">\d+</a></sup>')
@@ -107,7 +111,10 @@ def label_of(s, id_):
 def fold_ids(s, before):
     """Section ids of the course's top-level folds, in page order, before or after the units."""
     u = s.index('id="units"')
-    part = s[:u] if before else s[u:s.index('id="sources"')]
+    end = s.find('id="sources"')
+    if end < 0:  # no numbered Sources yet (Sophomore design pass, Dec 16 2026): the folds end at the related courses
+        end = s.find('<!-- CRSREL:START -->', u)
+    part = s[:u] if before else s[u:end]
     ids = []
     for m in re.finditer(r'<details class="crs-fold"(?: id="([^"]+)")?[^>]*>\s*<summary[^>]*>\s*<h2(?: id="([^"]+)")?', part):
         if 'crs-urow' in m.group(0):
@@ -214,10 +221,101 @@ def sources_only(s, lang, titles, extra):
     return s, len(reg.order), sum(reg.cites.values())
 
 
+# Owner decision, Dec 15 2026: no Study Guide or Solving Guide PDFs on courses marked 'no_guide_pdfs' in
+# scripts/courses/ux_courses.py (first Calculus I, Calculus II, ENGR 130). The PDF files stay on the media server and can
+# still be built on request (study-guide.yml / course-guide.yml); the page carries no link or mention of them. Canvas and
+# Google Classroom downloads stay. Other courses follow when Template+ is updated or on March 15, 2027, whichever is first.
+GUIDE_PDF_LINK = re.compile(r'<a\b[^>]*href="[^"]*_Study_Guide[^"]*\.pdf"[^>]*>.*?</a>', re.S)
+GUIDE_CARD = re.compile(r'<div class="crs-book" id="solving-guide">.*?</div>', re.S)
+
+
+def drop_guide_pdfs(s):
+    """remove the Study Guide link (Download menu) and the Solving Guide card; idempotent"""
+    s = GUIDE_PDF_LINK.sub('', s)
+    s = GUIDE_CARD.sub('', s)
+    assert not re.search(r'_(?:Study|Solving)_Guide[^"]*\.pdf', s), 'a guide PDF link is still on the page'
+    return s
+
+
+# "Print this unit" + "Print whole course" (owner approved Dec 15 2026; Calculus I first: 'print_unit' in ux_courses.py).
+# assets/courses/print-unit.js builds the print copy; this adds the buttons, the menu entry, the labels and the two files.
+PU_VER = '20261216d'  # Dec 16 2026: <sub>/<sup> in quiz and card text
+PU = {
+ 'unit': T('Print this unit', 'Imprimer cette unité', 'Imprimir esta unidad', 'اطبع هذه الوحدة', 'Stampa questa unità', 'הדפיסו את היחידה הזו'),
+ 'course': T('Print whole course', 'Imprimer tout le cours', 'Imprimir todo el curso', 'اطبع المقرر كاملًا', 'Stampa tutto il corso', 'הדפיסו את כל הקורס'),
+ 'answers': T('Answers', 'Réponses', 'Respuestas', 'الإجابات', 'Risposte', 'תשובות'),
+ 'practice': T('Practice problems', 'Exercices', 'Ejercicios', 'التمارين', 'Esercizi', 'תרגילים'),
+ 'tryit_sol': T('Try it: full solution', 'À vous : solution complète', 'Inténtalo: solución completa', 'جرّب بنفسك: الحل الكامل', 'Prova tu: soluzione completa', 'נסו בעצמכם: פתרון מלא'),
+ 'key': T('Quiz answer key', 'Corrigé du quiz', 'Clave de respuestas del cuestionario', 'مفتاح إجابات الاختبار', 'Soluzioni del quiz', 'מפתח התשובות לבוחן'),
+ 'quiz': T('Self-check quiz', 'Quiz d’autoévaluation', 'Cuestionario de autoevaluación', 'اختبار ذاتي', 'Quiz di autoverifica', 'בוחן עצמי'),
+ 'cards': T('Flashcards', 'Cartes mémoire', 'Tarjetas de repaso', 'بطاقات المراجعة', 'Flashcard', 'כרטיסיות'),
+ 'hint': T('Hint', 'Indice', 'Pista', 'تلميح', 'Suggerimento', 'רמז'),
+ 'watch': T('Watch online:', 'À regarder en ligne :', 'Ver en línea:', 'شاهد عبر الإنترنت:', 'Guarda online:', 'לצפייה ברשת:'),
+ 'sources': T('Sources', 'Sources', 'Fuentes', 'المصادر', 'Fonti', 'מקורות'),
+ 'reviewed': T('Reviewed', 'Relu le', 'Revisado el', 'روجع في', 'Rivisto il', 'נבדק ב-'),
+ 'licence': T('Free self-study course by Saving Planets · CC BY-NC-SA 4.0', 'Cours gratuit en autoformation de Saving Planets · CC BY-NC-SA 4.0',
+              'Curso gratuito de autoaprendizaje de Saving Planets · CC BY-NC-SA 4.0', 'مقرر مجاني للتعلم الذاتي من Saving Planets · CC BY-NC-SA 4.0',
+              'Corso gratuito di autoapprendimento di Saving Planets · CC BY-NC-SA 4.0', 'קורס חינמי ללמידה עצמית של Saving Planets · CC BY-NC-SA 4.0'),
+ 'truth': T('True', 'Vrai', 'Verdadero', 'صح', 'Vero', 'נכון'),
+ 'fals': T('False', 'Faux', 'Falso', 'خطأ', 'Falso', 'לא נכון'),
+}
+
+
+def add_print_unit(s, lang):
+    """idempotent: remove any earlier copy, then add everything again"""
+    import json as _json
+    pre = '' if lang == 'en' else '../'
+    s = re.sub(r'<p class="crs-print-row">.*?</p>', '', s, flags=re.S)
+    s = re.sub(r'<button type="button" data-print-course>.*?</button>', '', s, flags=re.S)
+    s = re.sub(r'<!-- PRINTUNIT:START -->.*?<!-- PRINTUNIT:END -->', '', s, flags=re.S)
+    lab = PU['unit'][lang]
+
+    def btn(m):
+        return m.group(0) + f'<p class="crs-print-row"><button type="button" class="btn crs-btn crs-print-unit" data-unit="{m.group(1)}">{lab}</button></p>'
+    s, k = re.subn(r'<section class="crs-unit" id="(u\d+)"[^>]*>(?:<p class="crs-kicker">.*?</p>)?', btn, s, flags=re.S)
+    assert k >= 1, 'no units'
+    s, k = re.subn(r'(<span class="crs-dl-pop"[^>]*>)', lambda m: m.group(1) + f'<button type="button" data-print-course>{PU["course"][lang]}</button>', s, count=1)
+    assert k == 1, 'no Download menu'
+    cfg = _json.dumps({k2: v[lang] for k2, v in PU.items()}, ensure_ascii=False).replace('</', '<\\/')
+    s = s.replace('</head>', f'<!-- PRINTUNIT:START --><link rel="stylesheet" href="{pre}assets/courses/print-unit.css?v={PU_VER}"><!-- PRINTUNIT:END --></head>', 1)
+    s = s.replace('</body>', f'<!-- PRINTUNIT:START --><script type="application/json" id="crs-pu-i18n">{cfg}</script>'
+                  f'<script src="{pre}assets/courses/print-unit.js?v={PU_VER}" defer></script><!-- PRINTUNIT:END --></body>', 1)
+    return s
+
+
+# Leftover keywords tag from the old page template (Kids Planet Map), found on course pages Dec 16 2026: never on a course
+KIDS_KW = re.compile(r'<meta\b(?=[^>]*\bname="keywords")(?=[^>]*\bcontent="Kids Planet Map, playful, Oceans, Forests, Lakes, Rivers, Space, solutions")[^>]*>\n?')
+
+
+LEVEL2 = T('Free self-study, second-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau deuxième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de segundo año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثانية. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello secondo anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה שנייה באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+LEVEL3 = T('Free self-study, third-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau troisième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de tercer año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثالثة. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello terzo anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה שלישית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+LEVEL4 = T('Free self-study, fourth-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau quatrième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de cuarto año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الرابعة. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello quarto anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה רביעית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
     assert ' cux' not in s[s.index('<body'):s.index('<body') + 200] and 'c1ux' not in s, 'page already has the course design'
     titles = {} if titles is None else titles
+    s = KIDS_KW.sub('', s)
+    if '<dl class="crs-gl">' in s:  # glossary in the AERO 101 letter-grouped form (Sophomore design pass, Dec 16 2026)
+        from glossary_dl import regroup
+        s = regroup(s)
+    if cfg.get('no_guide_pdfs'):
+        s = drop_guide_pdfs(s)
     pre = '' if lang == 'en' else '../'
     L = {k: v[lang] for k, v in S.items()}
     colon = L['colon']
@@ -231,12 +329,22 @@ def apply(s, lang, cfg, titles=None):
     s, k = re.subn(r'<body class="pranjay crs-page', '<body class="pranjay crs-page cux', s, count=1)
     assert k == 1
     s = s.replace('</body>', f'<script src="{pre}assets/courses/course-ux.js?v={VER}" defer></script></body>', 1)
+    # Visitor feedback: collapsed unit strips + Course contents trigger, injected by sp-feedback.js
+    if 'data-sp-feedback="course"' not in s:
+        s, k = re.subn(r'<body\b([^>]*)>', r'<body\1 data-sp-feedback="course">', s, count=1)
+        assert k == 1
+    if 'assets/sp-feedback.css' not in s:
+        s = s.replace('</head>', f'<!-- SPFB:START --><link rel="stylesheet" href="{pre}assets/sp-feedback.css?v={FB_VER}"><!-- SPFB:END --></head>', 1)
+    if 'assets/sp-feedback.js' not in s:
+        s = s.replace('</body>', f'<!-- SPFB-JS:START --><script src="{pre}assets/sp-feedback.js?v={FB_VER}" defer></script><!-- SPFB-JS:END --></body>', 1)
     # 6a. unit cards: "Unit N · Week(s) a–b"; lab kickers the same (week -> unit from the units' own ranges)
     word = re.search(r'<p class="crs-kicker">([^<\d]+?)\s*\d+</p>', s).group(1)
     ranges = re.findall(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>', s)
     assert ranges, 'no week labels'
+    order = [int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)]  # the page's own unit numbers, in page order (Propulsion: 1–4, 11, 5–7, 12, 8–10, 13)
+    assert len(order) == len(ranges), (order, ranges)
     week_unit = {}
-    for n, r in enumerate(ranges, 1):
+    for n, r in zip(order, ranges):
         a_, b_ = (int(x) for x in (re.split('[–-]', r) * 2)[:2])
         for w in range(a_, b_ + 1):
             week_unit[w] = n
@@ -244,7 +352,7 @@ def apply(s, lang, cfg, titles=None):
 
     def wk(r):
         return f'<span class="cux-wk"> · {L["weeks"] if re.search("[–-]", r) else L["week"]} <bdi dir="ltr">{r}</bdi></span>'
-    cnt = iter(range(1, len(ranges) + 1))
+    cnt = iter(order)
     s, k = re.subn(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>',
                    lambda m: f'<span class="crs-wk-lab">{word}&nbsp;<bdi dir="ltr">{next(cnt)}</bdi>{wk(m.group(1))}{colon}</span>', s)
 
@@ -255,7 +363,7 @@ def apply(s, lang, cfg, titles=None):
     # 6b. one title style: the page title in normal case; the first line, if it adds something, as a small label above
     m = re.search(r'<h1><span class="crs-t-line crs-t-line1">([^<]*)</span>\s*<span class="crs-t-line crs-t-line2">(.*?)</span></h1>', s)
     l1, l2 = m.group(1), m.group(2)
-    if lang in ('en', 'fr', 'es', 'it') and l2 == l2.upper():
+    if lang in ('en', 'fr', 'es', 'it') and html.unescape(l2).replace('\xa0', ' ').upper() == html.unescape(l2).replace('\xa0', ' '):
         l2 = html.escape(html.unescape(re.search(r'<title>([^<|]*)', s).group(1)).strip(), quote=False)
     if lang == 'en':
         l1 = sentence_en(l1)
@@ -282,7 +390,8 @@ def apply(s, lang, cfg, titles=None):
     has_f = bool(m)
     # 3. course at a glance
     t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
-    rows = (f'<dt>{L["level"]}</dt><dd>{L["level_v"]}</dd>'
+    lv = LEVEL4[lang] if cfg.get('year') == 4 else LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
+    rows = (f'<dt>{L["level"]}</dt><dd>{lv}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
         name, url = cfg['book']
@@ -293,16 +402,17 @@ def apply(s, lang, cfg, titles=None):
     # 4. outline (the units' own titles, as "Unit N: Title")
     nunits = len(ranges)
     titles_u = {}
-    for u in range(1, nunits + 1):
+    for u in order:
         h = re.search(rf'<h2 id="u{u}-h">(.*?)</h2>', s, re.S).group(1)
         name = re.sub(r'^[^:]*:\s*', '', text(h), count=1)  # the card says "Unit N · Week(s) …: Title"; keep the title
         titles_u[u] = html.escape(f'{word} {u}') + colon + ' ' + html.escape(name)
     items = [f'<li><a class="cux-go" href="#{i_}">{html.escape(label_of(s, i_))}</a></li>' for i_ in fold_ids(s, True)]
     items.append(f'<li><a class="cux-go" href="#units">{html.escape(label_of(s, "unit-index"))}</a><ol>')
-    items += [f'<li class="cux-toc-u"><a class="cux-go" href="#u{u}">{titles_u[u]}</a></li>' for u in range(1, nunits + 1)]
+    items += [f'<li class="cux-toc-u"><a class="cux-go" href="#u{u}">{titles_u[u]}</a></li>' for u in order]
     items.append('</ol></li>')
     items += [f'<li><a class="cux-go" href="#{i_}">{html.escape(label_of(s, i_))}</a></li>' for i_ in fold_ids(s, False)]
-    items.append(f'<li><a href="#sources">{html.escape(label_of(s, "sources-h"))}</a></li>')
+    if 'id="sources-h"' in s:  # not yet on Sophomore pages in the design pass
+        items.append(f'<li><a href="#sources">{html.escape(label_of(s, "sources-h"))}</a></li>')
     toc = (f'<nav class="cux-toc" id="cux-toc" aria-labelledby="cux-toc-h"><h2 id="cux-toc-h">{L["toc"]}</h2><ol>' + ''.join(items) + '</ol></nav>'
            f'<button type="button" class="cux-toc-btn" aria-controls="cux-toc" aria-expanded="false">{L["toc_btn"]}</button>')
     k = s.index('<div class="crs" data-course=')
@@ -310,16 +420,21 @@ def apply(s, lang, cfg, titles=None):
     k = s.rindex('<script src="' + pre + 'assets/courses/course-ux.js')
     s = s[:k] + toc + s[k:]  # outside main, so position:fixed is not trapped
     # 4b. Previous / Next under each unit
-    for u in range(1, nunits + 1):
+    for u, before, after in zip(order, [None, *order], [*order[1:], None]):
         a_ = s.index(f'<section class="crs-unit" id="u{u}"')
         b_ = s.index('</section></details>', a_)
-        pv = (f'<a class="cux-go cux-prev" href="#u{u - 1}"><small>{L["prev"]}</small><span>{titles_u[u - 1]}</span></a>' if u > 1 else '')
-        nx = (f'<a class="cux-go cux-next" href="#u{u + 1}"><small>{L["next"]}</small><span>{titles_u[u + 1]}</span></a>' if u < nunits else '')
+        pv = (f'<a class="cux-go cux-prev" href="#u{before}"><small>{L["prev"]}</small><span>{titles_u[before]}</span></a>' if before else '')
+        nx = (f'<a class="cux-go cux-next" href="#u{after}"><small>{L["next"]}</small><span>{titles_u[after]}</span></a>' if after else '')
         s = s[:b_] + f'<nav class="cux-pn" aria-label="{L["prev"]} / {L["next"]}">{pv}{nx}</nav>' + s[b_:]
     # 7. off-site links only through the numbered sources
-    s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
+    if 'id="sources"' in s:
+        s, nsrc, ncit = sources_only(s, lang, titles, cfg.get('extra_sources', {}))
+    else:  # Sophomore design pass (Dec 16 2026): numbered Sources come with the course's content phase; links stay as they are
+        nsrc, ncit = 0, 0
     if lang == 'fr':
         s = french_colons(s)
+    if cfg.get('print_unit'):
+        s = add_print_unit(s, lang)
     return s, {'units': nunits, 'weeks': weeks_total, 'sources': nsrc, 'citations': ncit, 'formulas': has_f}
 
 

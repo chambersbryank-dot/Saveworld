@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Il nome del prodotto GM di un pianeta è…",
+      "opts": [
+        "energia specifica",
+        "parametro gravitazionale",
+        "momento angolare",
+        "velocità di fuga"
+      ],
+      "ok": 1,
+      "why": "Si scrive μ, e per la Terra vale 3.986 × 10¹⁴ m³/s².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un satellite passa a un’orbita circolare con raggio 4 volte maggiore. La sua velocità diventa…",
+      "opts": [
+        "1/4 del valore precedente",
+        "2 volte il valore precedente",
+        "1/2 del valore precedente",
+        "uguale a prima"
+      ],
+      "ok": 2,
+      "why": "v = √(μ/r), e √(1/4) = 1/2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un satellite passa a un’orbita circolare con raggio 4 volte maggiore. Il suo periodo si moltiplica per…",
+      "opts": [
+        "4",
+        "2",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "T cresce come r^1.5, e 4^1.5 = 8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Perché gli astronauti fluttuano in orbita bassa?",
+      "opts": [
+        "Lì la gravità è nulla",
+        "La pressione dell’aria li sostiene",
+        "La stazione blocca la gravità",
+        "Loro e la stazione cadono insieme intorno alla Terra"
+      ],
+      "ok": 3,
+      "why": "A 400 km la gravità è ancora circa l’89% del valore in superficie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un satellite più pesante ha bisogno di una velocità diversa per la stessa orbita circolare?",
+      "opts": [
+        "No, la sua massa si semplifica",
+        "Sì, una velocità minore",
+        "Sì, una velocità maggiore",
+        "Solo sopra l’atmosfera"
+      ],
+      "ok": 0,
+      "why": "La gravità e la forza necessaria per curvare crescono entrambe con la sua massa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un satellite geostazionario deve orbitare…",
+      "opts": [
+        "sopra i poli",
+        "sopra l’equatore",
+        "sopra la sua stazione di terra",
+        "con qualsiasi inclinazione"
+      ],
+      "ok": 1,
+      "why": "Qualsiasi altro piano lo porterebbe a nord e a sud ogni giorno.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un giorno siderale è…",
+      "opts": [
+        "un’orbita della Luna",
+        "un giro della Terra rispetto alle stelle",
+        "esattamente 24 ore",
+        "il tempo da mezzogiorno a mezzogiorno"
+      ],
+      "ok": 1,
+      "why": "Dura 86 164.1 s, circa 4 minuti meno di un giorno solare.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "La velocità circolare a un certo raggio è 5 km/s. Lì la velocità di fuga è circa…",
+      "opts": [
+        "5 km/s",
+        "2.5 km/s",
+        "10 km/s",
+        "7.07 km/s"
+      ],
+      "ok": 3,
+      "why": "√2 × 5 = 7.07.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Nell’equazione dei due corpi, l’accelerazione punta…",
+      "opts": [
+        "lungo la velocità",
+        "in verso opposto al corpo centrale",
+        "verso il corpo centrale",
+        "verso il Sole"
+      ],
+      "ok": 2,
+      "why": "La gravità tira lungo la linea che unisce i due corpi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "La seconda legge di Keplero dice che il raggio vettore di un satellite…",
+      "opts": [
+        "spazza aree uguali in tempi uguali",
+        "ruota a velocità angolare costante",
+        "mantiene una lunghezza costante",
+        "punta sempre a nord"
+      ],
+      "ok": 0,
+      "why": "È la conservazione del momento angolare.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Due satelliti condividono la stessa orbita circolare. Uno è 100 volte più pesante. I loro periodi sono…",
+      "opts": [
+        "di 10 a 1",
+        "di 1000 a 1",
+        "uguali",
+        "di 100 a 1"
+      ],
+      "ok": 2,
+      "why": "Il periodo dipende solo da μ e r.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "La quota dell’orbita geostazionaria è circa…",
+      "opts": [
+        "35 786 km",
+        "42 164 km",
+        "705 km",
+        "20 200 km"
+      ],
+      "ok": 0,
+      "why": "42 164 km è il raggio, misurato dal centro della Terra.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "I satelliti GOES della NOAA orbitano a 22 236 miglia di quota. In chilometri sono circa…",
+      "opts": [
+        "42 164",
+        "22 236",
+        "35 785",
+        "13 800"
+      ],
+      "ok": 2,
+      "why": "22 236 × 1.609344 = 35 785. Corrisponde, al miglio più vicino, ai 35 786 km di quota dell’orbita geostazionaria.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Quale orbita ha il periodo più breve?",
+      "opts": [
+        "Circolare a 20 200 km",
+        "Circolare a 300 km",
+        "Circolare a 700 km",
+        "Geostazionaria"
+      ],
+      "ok": 1,
+      "why": "Le orbite più basse sono più veloci e più corte.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "La terza legge di Keplero confronta due orbite solo se…",
+      "opts": [
+        "girano intorno allo stesso corpo",
+        "hanno la stessa velocità",
+        "hanno la stessa forma",
+        "stanno nello stesso piano"
+      ],
+      "ok": 0,
+      "why": "La costante 4π²/μ dipende dal corpo centrale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un errore comune nel trovare la velocità orbitale è…",
+      "opts": [
+        "usare il μ della Terra",
+        "usare i secondi per il tempo",
+        "usare la massa del satellite",
+        "usare la quota al posto del raggio"
+      ],
+      "ok": 3,
+      "why": "Raggio = raggio della Terra + quota.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Il periodo di un’orbita circolare radente la superficie di un pianeta dipende dalla sua…",
+      "opts": [
+        "densità media",
+        "distanza dal Sole",
+        "velocità di rotazione",
+        "temperatura superficiale"
+      ],
+      "ok": 0,
+      "why": "T = 2π√(R³/(GM)), e M/R³ è proporzionale alla densità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Alla velocità di fuga, l’energia totale di un veicolo spaziale è…",
+      "opts": [
+        "infinita",
+        "negativa",
+        "zero",
+        "uguale alla sua energia cinetica"
+      ],
+      "ok": 2,
+      "why": "La sua energia cinetica compensa esattamente l’energia potenziale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Un satellite in un’orbita di 98.9 min fa circa quante orbite in 24 ore?",
+      "opts": [
+        "16",
+        "12",
+        "98.9",
+        "14.6"
+      ],
+      "ok": 3,
+      "why": "1440/98.9 = 14.56.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Gravità, problema dei due corpi e orbite circolari",
+      "q": "Secondo la NOAA, quale parte del globo sorvegliano due satelliti GOES?",
+      "opts": [
+        "Tutto",
+        "Più di metà",
+        "Circa un decimo",
+        "Solo il Nord America"
+      ],
+      "ok": 1,
+      "why": "Stanno sopra il lato atlantico e quello pacifico delle Americhe.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Legge di gravitazione di Newton",
+      "b": "F = Gm₁m₂/r²."
+    },
+    {
+      "f": "Parametro gravitazionale",
+      "b": "μ = GM, in m³/s²."
+    },
+    {
+      "f": "μ della Terra",
+      "b": "3.986 × 10¹⁴ m³/s²."
+    },
+    {
+      "f": "L’equazione dei due corpi a parole",
+      "b": "Accelerazione = μ/r², diretta verso il corpo centrale."
+    },
+    {
+      "f": "Velocità su un’orbita circolare",
+      "b": "√(μ/r)."
+    },
+    {
+      "f": "Periodo di un’orbita",
+      "b": "2π√(a³/μ), con a il semiasse maggiore."
+    },
+    {
+      "f": "Velocità di fuga al raggio r",
+      "b": "√(2μ/r), cioè √2 volte la velocità circolare."
+    },
+    {
+      "f": "Prima legge di Keplero",
+      "b": "Le orbite sono ellissi con il corpo centrale in un fuoco."
+    },
+    {
+      "f": "Seconda legge di Keplero",
+      "b": "Aree uguali in tempi uguali."
+    },
+    {
+      "f": "Terza legge di Keplero",
+      "b": "T² è proporzionale ad a³ per orbite intorno allo stesso corpo."
+    },
+    {
+      "f": "Velocità e periodo a 400 km",
+      "b": "7.67 km/s e 92.6 min."
+    },
+    {
+      "f": "Velocità e periodo a 705 km",
+      "b": "7.50 km/s e 98.9 min."
+    },
+    {
+      "f": "Raggio geostazionario",
+      "b": "42 164 km dal centro della Terra."
+    },
+    {
+      "f": "Quota geostazionaria",
+      "b": "35 786 km, cioè 22 236 miglia."
+    },
+    {
+      "f": "Durata di un giorno siderale",
+      "b": "86 164.1 s."
+    },
+    {
+      "f": "Orbita bassa, media e geostazionaria",
+      "b": "LEO: fino a circa 2000 km. MEO: tra LEO e GEO. GEO: 35 786 km."
+    },
+    {
+      "f": "Perché gli astronauti fluttuano",
+      "b": "Sono in caduta libera insieme al loro veicolo."
+    },
+    {
+      "f": "Quota o raggio?",
+      "b": "Le formule orbitali vogliono il raggio: quota + 6378 km per la Terra."
+    },
+    {
+      "f": "Orbita più alta: velocità e periodo",
+      "b": "Velocità minore e periodo più lungo."
+    },
+    {
+      "f": "Ruolo della massa del satellite",
+      "b": "Nessuno, finché è minuscola rispetto al pianeta."
+    }
+  ]
+}

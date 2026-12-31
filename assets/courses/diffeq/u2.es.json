@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Si τ = 5 años, ¿qué fracción queda al cabo de 5 años?",
+      "opts": [
+        "0",
+        "e^(−1) ≈ 0.37",
+        "0.5",
+        "0.1"
+      ],
+      "ok": 1,
+      "why": "Evalúa e^(−t/τ) en t = τ.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "¿Cuál es el rendimiento máximo sostenible en el modelo de crecimiento logístico?",
+      "opts": [
+        "rK",
+        "rK/4",
+        "K/2",
+        "r/K"
+      ],
+      "ok": 1,
+      "why": "Es el máximo de rP(1 − P/K).",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "¿En qué caso es estable el equilibrio y* de y′ = f(y)?",
+      "opts": [
+        "f′(y*) > 0",
+        "f′(y*) < 0",
+        "f(y*) > 0",
+        "y* > 0"
+      ],
+      "ok": 1,
+      "why": "Las soluciones cercanas tienden a volver al equilibrio.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "¿Qué lago se recupera más rápido de la contaminación?",
+      "opts": [
+        "Superior (191 años)",
+        "Erie (2.6 años)",
+        "Ambos al mismo ritmo",
+        "Ninguno"
+      ],
+      "ok": 1,
+      "why": "El tiempo de retención es menor.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Un tanque cerrado y bien mezclado contiene 120 L. Los caudales de entrada y salida son iguales a 6 L/min. ¿Cuál es el tiempo de residencia?",
+      "ok": 2,
+      "why": "El tiempo de renovación idealizado es V/q = 120/6 = 20 min.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.05 min",
+        "126 min",
+        "20 min",
+        "720 min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Una corriente con concentración de 0.8 g/L entra en un tanque a 5 L/min. ¿Cuánta sal entra por minuto?",
+      "ok": 3,
+      "why": "La concentración multiplicada por el caudal volumétrico da el caudal másico.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "4 L/min",
+        "0.16 g/min",
+        "5.8 g/min",
+        "4 g/min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Un tanque con mezcla uniforme contiene 8 g de soluto en 40 L y se vacía a 2 L/min. ¿Cuánto soluto sale por minuto en ese instante?",
+      "ok": 0,
+      "why": "La concentración de salida es 8/40 = 0.2 g/L; multiplícala por 2 L/min.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.4 g/min",
+        "4 g/min",
+        "16 g/min",
+        "0.1 g/min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Los caudales de entrada y salida son iguales y no nulos, y la concentración de entrada es fija. ¿A qué equivale la concentración del tanque en estado estacionario?",
+      "ok": 2,
+      "why": "En estado estacionario los caudales iguales transportan la misma masa por unidad de tiempo, por lo que las concentraciones coinciden.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "a la concentración de entrada multiplicada por el volumen del tanque",
+        "siempre a la concentración inicial",
+        "a la concentración de entrada",
+        "a cero, sea cual sea la concentración de entrada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "En un modelo, la sal entra a 4 g/min y sale a A/5 g/min. ¿Qué cantidad hay en estado estacionario?",
+      "ok": 3,
+      "why": "Iguala A′ = 4 − A/5 a cero.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.8 g",
+        "5 g",
+        "4 g",
+        "20 g"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Un tanque contiene inicialmente 70 L, recibe 5 L/min y pierde 3 L/min. ¿Cuánto contiene después de 10 min?",
+      "ok": 0,
+      "why": "El caudal neto es +2 L/min, por lo que se añaden 20 L.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "90 L",
+        "50 L",
+        "120 L",
+        "100 L"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Un sensor está inicialmente más frío que la habitación. ¿Qué predice la ley de enfriamiento de Newton si k > 0?",
+      "ok": 0,
+      "why": "Si T − Tₐ < 0, entonces T′ = −k(T − Tₐ) > 0; la magnitud de la diferencia disminuye.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "un aumento hacia la temperatura ambiente",
+        "un descenso que lo aleja de la temperatura ambiente",
+        "una temperatura constante del sensor",
+        "un salto inmediato"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "La diferencia respecto de la temperatura ambiente disminuye de 48 °C a 24 °C en 6 min. Según el mismo modelo, ¿cuál es la diferencia a los 12 min del inicio?",
+      "ok": 2,
+      "why": "Dos intervalos de igual duración multiplican la diferencia por (1/2)².",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "24 °C",
+        "18 °C",
+        "12 °C",
+        "0 °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Para A′ = −0.2A, con el tiempo medido en horas, ¿qué parámetro se expresa en h⁻¹?",
+      "ok": 3,
+      "why": "La constante de tasa multiplica una cantidad y da una cantidad por hora.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "A",
+        "A′",
+        "el tiempo transcurrido",
+        "0.2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Para y′ = (y−2)(y−4), ¿qué pasa justo por encima y por debajo de y = 2?",
+      "ok": 3,
+      "why": "Por debajo de 2 el producto es positivo; entre 2 y 4 es negativo.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "El flujo se aleja del equilibrio por ambos lados.",
+        "En ambos casos el flujo se dirige hacia valores mayores de y.",
+        "En ambos casos el flujo se dirige hacia valores menores de y.",
+        "El flujo se dirige hacia 2 por ambos lados."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "En P′ = 0.3P(1 − P/900), ¿cuánto vale P′ cuando P = 900?",
+      "ok": 0,
+      "why": "El factor de densidad 1 − P/900 se anula.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "0",
+        "270",
+        "0.3",
+        "−270"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Si P es positivo y muy cercano a cero en P′ = rP(1 − P/K), ¿a qué valor se aproxima la tasa instantánea de crecimiento por individuo P′/P?",
+      "ok": 2,
+      "why": "El factor (1 − P/K) se aproxima a 1.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "rK",
+        "0",
+        "r",
+        "K"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Si r = 0.4 años⁻¹ y K = 500, ¿cuál es la tasa máxima de producción logística en este modelo idealizado?",
+      "ok": 2,
+      "why": "En K/2 la tasa es rK/4 = 0.4×500/4 = 50.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "125 al año",
+        "500 al año",
+        "50 al año",
+        "200 al año"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Si la extracción constante supera la producción logística máxima, ¿qué ocurre en el modelo mientras la población sea positiva?",
+      "ok": 3,
+      "why": "La producción no compensa la extracción para ningún tamaño de población.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "El cambio neto es positivo en K.",
+        "La población vuelve a K/2.",
+        "Todos los niveles son equilibrios.",
+        "El cambio neto de población es negativo en todos los niveles positivos."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "Para z′ = 2z(1−z), ¿qué estado inicial da una solución constante?",
+      "ok": 0,
+      "why": "La tasa se anula en z=1, pero no en ninguno de los demás valores indicados.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "z(0)=1",
+        "z(0)=1/2",
+        "z(0)=2",
+        "z(0)=−1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelización con ecuaciones de primer orden",
+      "q": "La concentración cerca de la salida del tanque es sistemáticamente distinta de la de una muestra aguas arriba dentro del mismo tanque. ¿Qué supuesto del modelo deberías comprobar primero?",
+      "ok": 1,
+      "why": "El modelo ideal asigna la misma concentración a todos los puntos del tanque.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "La ausencia de soluto en la salida",
+        "La mezcla perfecta instantánea",
+        "La igualdad de las unidades de tiempo y volumen",
+        "Si concentración y masa son lo mismo"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ley de balance",
+      "b": "Tasa de entrada menos tasa de salida."
+    },
+    {
+      "f": "Constante de tiempo",
+      "b": "Es τ en e^(−t/τ); al cabo de τ se ha producido el 63% del cambio."
+    },
+    {
+      "f": "Tiempo de retención",
+      "b": "Volumen del lago dividido por el caudal de salida."
+    },
+    {
+      "f": "Equilibrio escalar",
+      "b": "f(y*) = 0."
+    },
+    {
+      "f": "Criterio de estabilidad escalar",
+      "b": "Si f′(y*) < 0, el equilibrio es estable."
+    },
+    {
+      "f": "Rendimiento máximo sostenible",
+      "b": "Es rK/4 cuando P = K/2."
+    },
+    {
+      "f": "Concentración frente a cantidad",
+      "b": "En un volumen de mezcla uniforme V, la concentración es A/V; la cantidad A no está expresada por unidad de volumen."
+    },
+    {
+      "f": "Caudal másico de sal en la entrada",
+      "b": "Multiplica el caudal volumétrico de entrada por la concentración de entrada."
+    },
+    {
+      "f": "Concentración de sal en la salida",
+      "b": "Con mezcla ideal, coincide con la concentración del tanque A/V."
+    },
+    {
+      "f": "Volumen variable del tanque",
+      "b": "Incorpora al volumen inicial la variación debida al caudal volumétrico neto; detén el modelo cuando el tanque se vacíe o se desborde."
+    },
+    {
+      "f": "Variable en el modelo de enfriamiento",
+      "b": "A temperatura ambiente fija, la diferencia T − Tₐ sigue una ley exponencial simple."
+    },
+    {
+      "f": "Temperatura inicial inferior a la ambiente",
+      "b": "Si k es positiva, la temperatura sube hacia la del ambiente; la diferencia con respecto al ambiente sigue siendo negativa."
+    },
+    {
+      "f": "Semivida en el decrecimiento exponencial",
+      "b": "Una cantidad no negativa con constante de decaimiento k > 0 tarda ln(2)/k en reducirse a la mitad."
+    },
+    {
+      "f": "Función de una ecuación autónoma",
+      "b": "La tasa neta depende del estado actual y no explícitamente de la variable independiente."
+    },
+    {
+      "f": "Flecha en la recta de fases",
+      "b": "Apunta hacia valores mayores del estado si f > 0 y hacia valores menores si f < 0."
+    },
+    {
+      "f": "Equilibrio escalar inestable",
+      "b": "Las trayectorias que parten cerca se alejan de él al menos por uno de los dos lados."
+    },
+    {
+      "f": "Capacidad de carga sin extracción",
+      "b": "Es el equilibrio positivo K en el que se anula la producción del modelo logístico."
+    },
+    {
+      "f": "Tasa de crecimiento por individuo",
+      "b": "Tasa de crecimiento total dividida por la población actual, siempre que esta sea positiva."
+    },
+    {
+      "f": "Límite de un modelo de extracción constante",
+      "b": "Un término de extracción fija puede predecir una población negativa; detén el modelo cuando llegue a cero."
+    },
+    {
+      "f": "Parámetros sintéticos del modelo",
+      "b": "Valores elegidos para un ejemplo resuelto, no datos medidos directamente en el sistema real."
+    }
+  ]
+}

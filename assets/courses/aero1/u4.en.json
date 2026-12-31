@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "A flow is irrotational when…",
+      "opts": [
+        "its density is constant",
+        "its speed is constant",
+        "it has no pressure",
+        "its vorticity is zero"
+      ],
+      "ok": 3,
+      "why": "ω = ∇ × V = 0 means the fluid particles do not spin.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "The Kutta–Joukowski theorem gives lift per unit span as…",
+      "opts": [
+        "½ρ∞V∞²",
+        "ρ∞V∞²Γ",
+        "ρ∞V∞Γ",
+        "Γ/(ρ∞V∞)"
+      ],
+      "ok": 2,
+      "why": "It holds for steady, inviscid, incompressible 2D flow.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "In ideal flow, the lowest C<sub>p</sub> on a cylinder without lift is…",
+      "opts": [
+        "−3",
+        "−4",
+        "−1",
+        "0"
+      ],
+      "ok": 0,
+      "why": "At θ = 90° the surface speed is 2V∞, so C<sub>p</sub> = 1 − 4 = −3.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "A uniform flow plus a doublet models the flow past a…",
+      "opts": [
+        "sphere",
+        "flat plate",
+        "cambered airfoil",
+        "circular cylinder"
+      ],
+      "ok": 3,
+      "why": "With the right strength, a circle becomes a streamline.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "This course traces the curve counterclockwise and writes Γ = −∮V·ds. A clockwise vortex then has Γ…",
+      "opts": [
+        "that depends on r",
+        "positive",
+        "negative",
+        "equal to zero"
+      ],
+      "ok": 1,
+      "why": "V·ds is negative along the curve, and the minus sign makes Γ positive.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "For a vortex with Γ = 12 m²/s, the signed V<sub>θ</sub> at r = 2 m (θ counterclockwise) is about…",
+      "opts": [
+        "−6.0 m/s",
+        "−0.95 m/s",
+        "+0.95 m/s",
+        "+1.9 m/s"
+      ],
+      "ok": 1,
+      "why": "V<sub>θ</sub> = −Γ/(2πr) = −12/(4π) = −0.95 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "With the curve traced counterclockwise, Stokes’ theorem makes Γ equal to…",
+      "opts": [
+        "twice the vorticity at its center",
+        "zero in every flow",
+        "the vorticity flux through it",
+        "minus the vorticity flux through it"
+      ],
+      "ok": 3,
+      "why": "The minus sign comes from the definition Γ = −∮V·ds.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Why can elementary potential flows be added together?",
+      "opts": [
+        "Air is viscous",
+        "Pressure is linear in speed",
+        "Laplace’s equation is linear",
+        "The flows never overlap"
+      ],
+      "ok": 2,
+      "why": "The sum of two solutions of a linear equation is also a solution.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Lines of constant stream function ψ are…",
+      "opts": [
+        "lines of constant pressure",
+        "shock waves",
+        "lines of constant speed",
+        "streamlines"
+      ],
+      "ok": 3,
+      "why": "No flow crosses a line of constant ψ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "d’Alembert’s paradox is that ideal flow predicts…",
+      "opts": [
+        "zero drag on a closed body",
+        "no flow around the body",
+        "negative pressure everywhere",
+        "infinite lift at zero angle"
+      ],
+      "ok": 0,
+      "why": "Real drag comes from viscosity, wakes, trailing vortices or shocks.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "A body at sea level (1.225 kg/m³) in a 40 m/s stream has Γ = 10 m²/s. Its lift per metre is…",
+      "opts": [
+        "490 N/m",
+        "980 N/m",
+        "49 N/m",
+        "400 N/m"
+      ],
+      "ok": 0,
+      "why": "L′ = 1.225 × 40 × 10 = 490 N/m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Is φ = x² + y² a valid potential for incompressible flow?",
+      "opts": [
+        "No, ∇²φ = 2",
+        "Yes, ∇²φ = 0",
+        "No, ∇²φ = 4",
+        "Yes, for any flow"
+      ],
+      "ok": 2,
+      "why": "2 + 2 = 4, which is not zero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "The speed induced by a point vortex falls with distance as…",
+      "opts": [
+        "r",
+        "it stays constant",
+        "1/r²",
+        "1/r"
+      ],
+      "ok": 3,
+      "why": "Speed = |Γ|/(2πr).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "On a non-lifting cylinder in ideal flow, C<sub>p</sub> at the front stagnation point is…",
+      "opts": [
+        "−3",
+        "1",
+        "4",
+        "0"
+      ],
+      "ok": 1,
+      "why": "sin θ = 0 there, so C<sub>p</sub> = 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Ideal flow over a cylinder agrees with a real one best…",
+      "opts": [
+        "in the wake",
+        "nowhere at all",
+        "over the front, where flow is attached",
+        "at the rear stagnation point"
+      ],
+      "ok": 2,
+      "why": "Behind the point of separation the real pressure is quite different.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Vorticity equals…",
+      "opts": [
+        "the local speed",
+        "half the local rotation rate",
+        "twice the local rotation rate",
+        "the local pressure"
+      ],
+      "ok": 2,
+      "why": "For rigid rotation at rate Ω, |∇ × V| = 2Ω.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "In 2D, the stream function gives the velocity as…",
+      "opts": [
+        "u = ∂ψ/∂y, v = −∂ψ/∂x",
+        "u = ψ/y, v = ψ/x",
+        "u = ∂ψ/∂x, v = ∂ψ/∂y",
+        "u = −∂ψ/∂x, v = ∂ψ/∂y"
+      ],
+      "ok": 0,
+      "why": "This form satisfies continuity automatically.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Circulation around a lifting wing section means that…",
+      "opts": [
+        "the wing itself is rotating",
+        "the line integral of velocity around it is not zero",
+        "air particles circle the wing",
+        "the flow is supersonic"
+      ],
+      "ok": 1,
+      "why": "It is a net value. Each particle still passes from front to back.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "Doubling the circulation at the same speed and density multiplies lift per span by…",
+      "opts": [
+        "2",
+        "√2",
+        "1/2",
+        "4"
+      ],
+      "ok": 0,
+      "why": "L′ = ρ∞V∞Γ is proportional to Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Potential Flow and the Kutta–Joukowski Theorem",
+      "q": "The flow from a source of strength Λ has a radial speed of…",
+      "opts": [
+        "2πrΛ",
+        "Λ/(2πr)",
+        "Λ/r²",
+        "Λr"
+      ],
+      "ok": 1,
+      "why": "The same volume flow Λ crosses every circle of circumference 2πr.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vorticity",
+      "b": "ω = ∇ × V, twice the local rotation rate."
+    },
+    {
+      "f": "Circulation",
+      "b": "Γ = −∮V·ds, curve counterclockwise; clockwise is positive."
+    },
+    {
+      "f": "Stokes’ theorem here",
+      "b": "Γ = minus the vorticity flux through the curve."
+    },
+    {
+      "f": "Velocity potential",
+      "b": "V = ∇φ, when ω = 0."
+    },
+    {
+      "f": "Laplace’s equation",
+      "b": "∇²φ = 0 for irrotational, incompressible flow."
+    },
+    {
+      "f": "Superposition",
+      "b": "Solutions of a linear equation can be added."
+    },
+    {
+      "f": "Stream function",
+      "b": "u = ∂ψ/∂y, v = −∂ψ/∂x."
+    },
+    {
+      "f": "Source flow",
+      "b": "V<sub>r</sub> = Λ/(2πr)."
+    },
+    {
+      "f": "Point vortex, signed",
+      "b": "V<sub>θ</sub> = −Γ/(2πr), θ counterclockwise."
+    },
+    {
+      "f": "Point vortex, speed",
+      "b": "|Γ|/(2πr)."
+    },
+    {
+      "f": "Doublet",
+      "b": "A source and a sink brought together with constant strength × distance."
+    },
+    {
+      "f": "Surface speed on a cylinder",
+      "b": "2V∞|sin θ|, ideal and without lift."
+    },
+    {
+      "f": "Cylinder pressure",
+      "b": "C<sub>p</sub> = 1 − 4 sin²θ, ideal and without lift."
+    },
+    {
+      "f": "Where cylinder C<sub>p</sub> = 0",
+      "b": "θ = 30°, 150°, 210° and 330°."
+    },
+    {
+      "f": "Kutta–Joukowski theorem",
+      "b": "L′ = ρ∞V∞Γ, steady ideal 2D flow."
+    },
+    {
+      "f": "d’Alembert’s paradox",
+      "b": "Ideal flow predicts no drag."
+    },
+    {
+      "f": "Irrotational flow",
+      "b": "Particles do not spin: ω = 0."
+    },
+    {
+      "f": "Streamline",
+      "b": "A line everywhere along the velocity."
+    },
+    {
+      "f": "Cylinder with a vortex",
+      "b": "Uniform flow + doublet + vortex: it lifts."
+    },
+    {
+      "f": "Limit of potential flow",
+      "b": "Good where the flow is attached; it has no friction drag or stall."
+    }
+  ]
+}
