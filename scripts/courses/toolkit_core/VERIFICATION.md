@@ -401,5 +401,6 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | phys1 builder | 2 panels after all course changes | as the source | as the source | Pass | None |
 | calc2 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | chem1 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
+| all published panels | each visible character changed in turn: does the comparison see it? | 341151 changes | all seen | Pass | None |
 | builders | every course with a panel has its builder in this gate | none left out | none left out | Pass | None |
-398 rows, 273 published panels, 0 problems; 32 of 32 planted errors caught
+399 rows, 273 published panels, 0 problems; 40 of 40 planted errors caught

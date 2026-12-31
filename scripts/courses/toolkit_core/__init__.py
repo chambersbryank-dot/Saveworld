@@ -142,10 +142,23 @@ def keep(x):
     return len(re.findall('[abxyt](?:\u00a0|&nbsp;)(?:>|&gt;|≠)(?:\u00a0|&nbsp;)0', x))
 
 
+def same(x, y):
+    """is a published line the source line? The two pieces of HTML are compared as they stand, never decoded, so no sign can be lost: "<" is &lt; in both.
+    Only two things may differ: where a left-to-right isolate starts and ends, and the kind of space. Small letters, signs, digits and marks may not."""
+    raw = lambda t: re.sub(r'\s+', ' ', t.replace('<bdi dir="ltr">', '').replace('</bdi>', '').replace('&nbsp;', ' ').replace('\u00a0', ' ')).strip()  # noqa: E731
+    return raw(x) == raw(y)
+
+
 def norm(x):
-    """two pages may write the same line with other marks: &nbsp; or the character, <sub> or not, an isolate more or less"""
-    x = re.sub(r'<[^>]+>', '', H.unescape(x))
+    """what a reader sees of a piece of HTML, without its marks. Tags go first and signs are decoded afterwards: the other way round, "q &lt; 0</bdi>"
+    turned into "q " and any other limit read the same (found by ChatGPT in 6ad86d8a). Plain source text must go through plain_norm."""
+    x = H.unescape(re.sub(r'</?[A-Za-z][^<>]*>', '', x))
     return re.sub(r'\s+', ' ', x.replace('\u00a0', ' ').replace('\u200f', '').replace('\u200e', '').replace('\u2066', '').replace('\u2069', '')).strip()
+
+
+def plain_norm(x):
+    """the same for source text that is not HTML, where < and > are signs"""
+    return norm(H.escape(x, quote=False))
 
 
 _KX = {}
@@ -187,7 +200,7 @@ def compare(s, page, lang, pid, src=None):
                 out.append((name, 'another formula', p['tex']))
         elif name not in t:
             out.append((name, x[u:v], None))
-        elif norm(x[u:v]) != norm(r := render(t[name], lang, dec)) or keep(x[u:v]) != keep(r):
+        elif not same(x[u:v], r := render(t[name], lang, dec)) or keep(x[u:v]) != keep(r):
             out.append((name, x[u:v], r))
     return out + [(k, None, render(v, lang, dec)) for k, v in t.items() if k not in seen]
 
@@ -206,7 +219,7 @@ def sync(s, page, lang, src=None):
         for name, u, v in reversed(sl):
             if name == 'math':
                 x = x[:u] + katex(p['tex']) + x[v:]
-            elif not name.startswith('explain') and (norm(x[u:v]) != norm(r := render(t[name], lang, dec)) or keep(x[u:v]) != keep(r)):
+            elif not name.startswith('explain') and (not same(x[u:v], r := render(t[name], lang, dec)) or keep(x[u:v]) != keep(r)):
                 x = x[:u] + r + x[v:]
         i = x.index('<div class="crs-tk-body">') + len('<div class="crs-tk-body">'); j = x.index('<h4>', i)
         x = x[:i] + ''.join(f'<p>{render(v, lang, dec)}</p>' for k, v in t.items() if k.startswith('explain')) + x[j:]

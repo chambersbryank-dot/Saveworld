@@ -7,7 +7,7 @@
     ... gate.py --accept           after a person or reviewer has read a changed text against the law; records it in reviewed.json
 
 1 science    each statement, number and condition of the four source panels, and each number in a course's own paragraph, is worked out again here
-2 pages      every published panel, in every language, reads as the source plus this course's own paragraph; formula, text line under it, and
+2 pages      every published panel, in every language, is the source plus this course's own paragraph, compared as HTML without decoding; formula, text line under it, and
              left-to-right marks included; pages are found by reading them, and one that is not in inventory.json is a failure
 3 builders   the panels each course builder really hands to the page, after its own changes
 4 old lines  none of the withdrawn statements stands anywhere in a course page
@@ -105,9 +105,9 @@ def shared_text(x, key):
 def fingerprints(src, extras):
     """a short mark of every reviewed text: change one word and it changes"""
     import hashlib
-    h = lambda x: hashlib.sha256(K.norm(x).encode()).hexdigest()[:16]  # noqa: E731
-    out = {f'shared/{i}/{g}': h(text(src[i], g) + src[i]['tex']) for i in K.IDS for g in K.LANGS}
-    out.update({f'{p}/{i}/{g}': h(t) for p, v in extras.items() for i, d in v.items() for g, t in d.items()})
+    h = lambda x: hashlib.sha256(x.encode()).hexdigest()[:16]  # noqa: E731
+    out = {f'shared/{i}/{g}': h(K.plain_norm(text(src[i], g)) + src[i]['tex']) for i in K.IDS for g in K.LANGS}
+    out.update({f'{p}/{i}/{g}': h(K.norm(t)) for p, v in extras.items() for i, d in v.items() for g, t in d.items()})
     return out
 
 
@@ -264,9 +264,37 @@ def run():
         for cid, page in group.items():
             pr, n = builder_problems(kind, cid, page, src, ['en'] if kind == 'build' else K.LANGS)
             row(f'{cid} builder', f'{n} panels after all course changes', 'as the source', 'as the source' if not pr else ' | '.join(pr[:4]), not pr and n)
+    seen, lost, first = every_sign(src)
+    row('all published panels', 'each visible character changed in turn: does the comparison see it?', f'{seen} changes', 'all seen' if not lost else f'{lost} not seen, first: {first}', not lost and seen > 100000)
     missing = sorted(set(pg) - set(BUILDERS.values()) - set(TOOLS.values()) - {'Thermodynamics'})
     row('builders', 'every course with a panel has its builder in this gate', 'none left out', ', '.join(missing) or 'none left out', not missing)
     return src, total
+
+
+def pieces(x):
+    """a line of HTML as tags, entities and characters"""
+    return re.findall(r'</?[A-Za-z][^<>]*>|&#?\w+;|.', x, re.S)
+
+
+def every_sign(src):
+    """changes every visible character of every published line, one at a time: digits, signs, letters, small letters. Each change must be seen"""
+    seen = lost = 0; first = ''; other = {'&lt;': '&gt;', '&gt;': '&lt;'}
+    for page, langs in K.pages().items():
+        for lang, ids in langs.items():
+            s = K.inline(K.path(page, lang).read_text(encoding='utf-8'))
+            for pid in ids:
+                x = s[slice(*K.span(s, pid))]
+                for name, a, b in K.slots(x):
+                    if name == 'math':
+                        continue   # drawn formulas are compared byte for byte
+                    p = pieces(x[a:b])
+                    for i, c in enumerate(p):
+                        if c.startswith('</bdi') or c.startswith('<bdi') or not c.strip() or c == '&nbsp;':
+                            continue
+                        new = '' if c.startswith('<') else other.get(c, '9' if c != '9' else '8'); seen += 1
+                        if K.same(x[a:b], ''.join(p[:i] + [new] + p[i + 1:])):
+                            lost += 1; first = first or f'{page} {lang} {pid} {name}: {c} to {new}'
+    return seen, lost, first
 
 
 def plants(src):
@@ -291,6 +319,17 @@ def plants(src):
     page_plant('a power rule without its exception', 'Statics', 'en', ' + C (n ≠ −1)', ' + C')
     page_plant('a heat balance without its conditions', 'Thermodynamics', 'it', 'Si trascurano così', 'Si considerano così')
     page_plant('a turbine without its power coefficient', 'Dynamics', 'fr', 'avec le même coefficient de puissance', 'avec la même hauteur')
+    for name, page, lang, pid, old, new in (
+            ('a changed limit inside an isolate, ar: q < 0 to q < 9', 'Thermodynamics', 'ar', 'tk-heat', 'q &lt; 0', 'q &lt; 9'), ('a changed limit inside an isolate, he: q < 0 to q < 9', 'General_Chemistry_I', 'he', 'tk-heat', 'q &lt; 0', 'q &lt; 9'),
+            ('a turned sign, he: q < 0 to q > 0', 'Thermodynamics', 'he', 'tk-heat', 'q &lt; 0', 'q &gt; 0'), ('a turned sign, ar: a > 0 to a < 0', 'Calculus_II', 'ar', 'tk-explog', 'a\u00a0&gt;\u00a00', 'a\u00a0&lt;\u00a00'),
+            ('a changed small letter, ar', 'Propulsion', 'ar', 'tk-prop', 'V<sub>e</sub>', 'V<sub>i</sub>'), ('a small letter made large, he', 'Sustainable_Aviation', 'he', 'tk-prop', 'C<sub>L</sub>', 'CL'),
+            ('an isolate turned right to left, ar', 'Heat_Transfer', 'ar', 'tk-prop', '<bdi dir="ltr">q = kAΔT/L</bdi>', '<bdi dir="rtl">q = kAΔT/L</bdi>')):
+        s = K.inline(K.path(page, lang).read_text(encoding='utf-8')); z = K.span(s, pid); x = s[slice(*z)]
+        assert old in x, (name, old); names.append(name); hit = bool(page_problems(s[:z[0]] + x.replace(old, new) + s[z[1]:], page, lang, src)) and not page_problems(s[:z[0]] + x + s[z[1]:], page, lang, src); got += hit
+        if not hit:
+            bad.append('planted error not caught: ' + name)
+    names.append('signs in plain source text'); a = 'if x<b and c>0, q < 0'
+    got += K.plain_norm(a) == a and len({K.plain_norm(t) for t in (a, a.replace('q < 0', 'q < 9'), a.replace('c>0', 'c>1'), a.replace('x<b', 'x<d'))}) == 4 and K.norm('<bdi dir="ltr">q &lt; 0</bdi>') == 'q < 0'
     page_plant('a formula replaced', 'General_Chemistry_I', 'en', K.katex(src['tk-heat']['tex']), K.katex('q=mc\\,\\Delta T'))
     page_plant('a formula without its left-to-right mark', 'Aircraft_Performance', 'he', '<bdi dir="ltr">ln(aʳ) = r ln a</bdi>', 'ln(aʳ) = r ln a')
     page_plant('a course paragraph lost', 'Orbital_Mechanics', 'ar', K.EXTRAS['Orbital_Mechanics']['tk-prop']['ar'], '')
