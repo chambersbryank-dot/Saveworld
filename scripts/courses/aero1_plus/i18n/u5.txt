@@ -3,7 +3,7 @@ Flaps	Volets	Flaps	القلابات	Flap	מדפים
 Stall speed and weight	Vitesse de décrochage et poids	Velocidad de pérdida y peso	سرعة الانهيار والوزن	Velocità di stallo e peso	מהירות ההזדקרות והמשקל
 Goes as √W.	Varie comme √W.	Va como √W.	تتناسب مع √W.	Va come √W.	משתנה כמו √W.
 the speed of sound	la vitesse du son	la velocidad del sonido	سرعة الصوت	la velocità del suono	מהירות הקול
-unchanged	inchangée	igual que antes	دون تغيير	invariata	ללא שינוי
+unchanged	inchangée	igual que antes	دون تغيير	invariata	לא משתנה
 higher	plus élevée	mayor	أعلى	più alta	גבוהה יותר
 L = qSC_L.	L = qSC_L.	L = qSC_L.	L = qSC_L.	L = qSC_L.	L = qSC_L.
 D = qSC_D.	D = qSC_D.	D = qSC_D.	D = qSC_D.	D = qSC_D.	D = qSC_D.
@@ -21,7 +21,7 @@ The first digit is the maximum camber in percent of chord.	Le premier chiffre es
 the flow separates from the upper surface	l’écoulement se sépare de l’extrados	el flujo se separa del extradós	ينفصل الجريان عن السطح العلوي	il flusso si separa dal dorso	הזרימה נפרדת מהמשטח העליון
 the engine stops	le moteur s’arrête	el motor se para	يتوقف المحرك	il motore si ferma	המנוע נעצר
 the air becomes too thin	l’air devient trop raréfié	el aire se vuelve demasiado poco denso	يصبح الهواء رقيقًا جدًا	l’aria diventa troppo rarefatta	האוויר נעשה דליל מדי
-a shock wave forms on it	une onde de choc se forme sur elle	se forma una onda de choque sobre ella	تتشكل عليها موجة صدمة	si forma un’onda d’urto su di essa	נוצר עליה גל הלם
+a shock wave forms on it	une onde de choc se forme sur elle	se forma una onda de choque sobre ella	تتشكل عليه موجة صدمة	si forma un’onda d’urto su di essa	נוצר עליה גל הלם
 At low speed, a wing stalls because…	À basse vitesse, une aile décroche parce que…	A baja velocidad, un ala entra en pérdida porque…	عند السرعة المنخفضة، ينهار الجناح لأن…	A bassa velocità, un’ala stalla perché…	במהירות נמוכה, כנף מזדקרת כי…
 Past the stall angle the boundary layer cannot stay attached.	Passé l’angle de décrochage, la couche limite ne peut plus rester attachée.	Pasado el ángulo de pérdida, la capa límite no puede permanecer adherida.	بعد زاوية الانهيار لا تستطيع الطبقة الحدية أن تبقى ملتصقة.	Oltre l’angolo di stallo lo strato limite non riesce a restare attaccato.	מעבר לזווית ההזדקרות שכבת הגבול אינה יכולה להישאר צמודה.
 the thickness of the airfoil	l’épaisseur du profil	el espesor del perfil	سماكة المقطع	lo spessore del profilo	עובי הפרופיל
@@ -41,17 +41,17 @@ the span	l’envergure	la envergadura	الباع	l’apertura	המוטה
 A section lift coefficient c_l is based on lift per unit span and…	Un coefficient de portance de profil c_l se rapporte à la portance par unité d’envergure et…	Un coeficiente de sustentación de perfil c_l se basa en la sustentación por unidad de envergadura y…	معامل رفع المقطع c_l يعتمد على الرفع لوحدة الباع و…	Un coefficiente di portanza di profilo c_l si basa sulla portanza per unità di apertura e…	מקדם עילוי של פרופיל c_l מבוסס על העילוי ליחידת מוטה ו…
 An airfoil with ordinary positive camber has a zero-lift angle that is…	Un profil à cambrure positive ordinaire a un angle de portance nulle qui est…	Un perfil con curvatura positiva ordinaria tiene un ángulo de sustentación nula que es…	لمقطع ذي تقوس موجب معتاد زاوية رفع صفري تكون…	Un profilo con curvatura positiva ordinaria ha un angolo di portanza nulla che è…	לפרופיל עם קימור חיובי רגיל יש זווית עילוי אפס שהיא…
 It already makes lift at α = 0, so α must drop below zero to remove it.	Il produit déjà de la portance à α = 0, donc α doit descendre sous zéro pour l’annuler.	Ya produce sustentación en α = 0, así que α debe bajar de cero para anularla.	هو يولّد رفعًا أصلًا عند α = 0، لذا يجب أن تنخفض α دون الصفر لإزالته.	Produce già portanza a α = 0, quindi α deve scendere sotto zero per annullarla.	הוא כבר מפיק עילוי ב־α = 0, ולכן α צריכה לרדת מתחת לאפס כדי לבטלו.
-half chord	la mi-corde	la semicuerda	منتصف الوتر	la semicorda	אמצע המיתר
-the trailing edge	le bord de fuite	el borde de salida	حافة الخلف	il bordo d’uscita	שפת הזרימה
-quarter chord	le quart de corde	el cuarto de cuerda	ربع الوتر	il quarto di corda	רבע המיתר
-the leading edge	le bord d’attaque	el borde de ataque	حافة الأمام	il bordo d’attacco	שפת ההתקפה
+half chord	de la mi-corde	de la semicuerda	منتصف الوتر	alla semicorda	אמצע המיתר
+the trailing edge	du bord de fuite	del borde de salida	حافة الخلف	al bordo d’uscita	שפת הזרימה
+quarter chord	du quart de corde	del cuarto de cuerda	ربع الوتر	al quarto di corda	רבע המיתר
+the leading edge	du bord d’attaque	del borde de ataque	حافة الأمام	al bordo d’attacco	שפת ההתקפה
 At low speed, the aerodynamic center of an airfoil is near…	À basse vitesse, le centre aérodynamique d’un profil est près…	A baja velocidad, el centro aerodinámico de un perfil está cerca…	عند السرعة المنخفضة، يكون المركز الديناميكي الهوائي للمقطع قرب…	A bassa velocità, il centro aerodinamico di un profilo è vicino…	במהירות נמוכה, המרכז האווירודינמי של פרופיל נמצא ליד…
 About this point the moment does not change with α.	Autour de ce point, le moment ne change pas avec α.	Alrededor de este punto, el momento no cambia con α.	حول هذه النقطة لا يتغير العزم مع α.	Intorno a questo punto il momento non cambia con α.	סביב נקודה זו המומנט אינו משתנה עם α.
 q = 1000 Pa, S = 20 m² and C_L = 0.4. The lift is…	q = 1000 Pa, S = 20 m² et C_L = 0.4. La portance est…	q = 1000 Pa, S = 20 m² y C_L = 0.4. La sustentación es…	q = 1000 Pa وS = 20 m² وC_L = 0.4. الرفع هو…	q = 1000 Pa, S = 20 m² e C_L = 0.4. La portanza è…	q = 1000 Pa, S = 20 m² ו־C_L = 0.4. העילוי הוא…
 L = qSC_L = 1000 × 20 × 0.4 = 8000 N.	L = qSC_L = 1000 × 20 × 0.4 = 8000 N.	L = qSC_L = 1000 × 20 × 0.4 = 8000 N.	L = qSC_L = 1000 × 20 × 0.4 = 8000 N.	L = qSC_L = 1000 × 20 × 0.4 = 8000 N.	L = qSC_L = 1000 × 20 × 0.4 = 8000 N.
 If weight grows by 21%, the stall speed grows by…	Si le poids augmente de 21%, la vitesse de décrochage augmente de…	Si el peso crece un 21%, la velocidad de pérdida crece un…	إذا ازداد الوزن بنسبة 21%، تزداد سرعة الانهيار بنسبة…	Se il peso cresce del 21%, la velocità di stallo cresce del…	אם המשקל גדל ב־21%, מהירות ההזדקרות גדלה ב…
 V_stall goes as √W, and √1.21 = 1.10.	V_stall varie comme √W, et √1.21 = 1.10.	V_stall va como √W, y √1.21 = 1.10.	تتناسب V_stall مع √W، و√1.21 = 1.10.	V_stall va come √W, e √1.21 = 1.10.	V_stall משתנה כמו √W, ו־√1.21 = 1.10.
-Raising C_L,max with flaps makes the stall speed…	Augmenter C_L,max avec les volets rend la vitesse de décrochage…	Aumentar C_L,max con los flaps hace que la velocidad de pérdida sea…	رفع C_L,max بالقلابات يجعل سرعة الانهيار…	Aumentare C_L,max con i flap rende la velocità di stallo…	העלאת C_L,max במדפים הופכת את מהירות ההזדקרות ל…
+Raising C_L,max with flaps makes the stall speed…	Augmenter C_L,max avec les volets rend la vitesse de décrochage…	Aumentar C_L,max con los flaps hace que la velocidad de pérdida sea…	رفع C_L,max بالقلابات يجعل سرعة الانهيار…	Aumentare C_L,max con i flap rende la velocità di stallo…	העלאת C_L,max במדפים גורמת לכך שמהירות ההזדקרות…
 V_stall goes as 1/√C_L,max.	V_stall varie comme 1/√C_L,max.	V_stall va como 1/√C_L,max.	تتناسب V_stall مع 1/√C_L,max.	V_stall va come 1/√C_L,max.	V_stall משתנה כמו 1/√C_L,max.
 the fuselage length	la longueur du fuselage	la longitud del fuselaje	طول جسم الطائرة	la lunghezza della fusoliera	אורך גוף המטוס
 the mean aerodynamic chord	la corde aérodynamique moyenne	la cuerda aerodinámica media	الوتر الديناميكي الهوائي المتوسط	la corda aerodinamica media	המיתר האווירודינמי הממוצע
@@ -64,7 +64,7 @@ At zero lift, the center of pressure of a cambered airfoil is…	À portance nul
 There is still a moment but no lift force, so no point on the chord works.	Il reste un moment mais aucune force de portance, donc aucun point de la corde ne convient.	Sigue habiendo un momento pero ninguna fuerza de sustentación, así que ningún punto de la cuerda sirve.	يبقى عزم دون قوة رفع، لذا لا تصلح أي نقطة على الوتر.	Resta un momento ma nessuna forza di portanza, quindi nessun punto della corda va bene.	עדיין יש מומנט אבל אין כוח עילוי, ולכן אף נקודה על המיתר אינה מתאימה.
 In a steady 60° banked level turn the load factor is 2. Compared with 1 g flight, the stall speed is higher by a factor of…	Dans un virage horizontal permanent incliné à 60°, le facteur de charge vaut 2. Par rapport au vol à 1 g, la vitesse de décrochage est plus élevée d’un facteur…	En un viraje horizontal estacionario con 60° de alabeo, el factor de carga es 2. Comparada con el vuelo a 1 g, la velocidad de pérdida es mayor por un factor de…	في منعطف أفقي مستقر بميل 60° يكون معامل الحمل 2. مقارنة بالطيران عند 1 g، تكون سرعة الانهيار أعلى بعامل…	In una virata livellata stazionaria con 60° di inclinazione, il fattore di carico è 2. Rispetto al volo a 1 g, la velocità di stallo è più alta di un fattore…	בפנייה אופקית יציבה בהטיה של 60° מקדם העומס הוא 2. לעומת טיסה ב־1 g, מהירות ההזדקרות גבוהה יותר בגורם של…
 Lift must be 2W, so V grows by √2.	La portance doit valoir 2W, donc V croît de √2.	La sustentación debe ser 2W, así que V crece en √2.	يجب أن يكون الرفع 2W، لذا تزداد V بالعامل √2.	La portanza deve essere 2W, quindi V cresce di √2.	העילוי חייב להיות 2W, ולכן V גדלה פי √2.
-no drag at all	aucune traînée du tout	ninguna resistencia en absoluto	لا سحب على الإطلاق	nessuna resistenza	בלי גרר כלל
+no drag at all	aucune traînée du tout	ninguna resistencia en absoluto	لا سحب على الإطلاق	nessuna resistenza	גרר אפס
 less lift and more drag	moins de portance et plus de traînée	menos sustentación y más resistencia	رفع أقل وسحب أكبر	meno portanza e più resistenza	פחות עילוי ויותר גרר
 more lift and less drag	plus de portance et moins de traînée	más sustentación y menos resistencia	رفع أكبر وسحب أقل	più portanza e meno resistenza	יותר עילוי ופחות גרר
 the same lift and drag	la même portance et la même traînée	la misma sustentación y la misma resistencia	الرفع نفسه والسحب نفسه	la stessa portanza e la stessa resistenza	אותו עילוי ואותו גרר
@@ -96,7 +96,7 @@ At the same C_L, area and density, flying 10% faster gives…	À C_L, surface et
 positive lift	une portance positive	sustentación positiva	رفعًا موجبًا	portanza positiva	עילוי חיובי
 negative lift	une portance négative	sustentación negativa	رفعًا سالبًا	portanza negativa	עילוי שלילי
 lift only above M = 1	de la portance seulement au-dessus de M = 1	sustentación solo por encima de M = 1	رفعًا فقط فوق M = 1	portanza solo sopra M = 1	עילוי רק מעל M = 1
-no lift	aucune portance	ninguna sustentación	لا رفع	nessuna portanza	בלי עילוי
+no lift	aucune portance	ninguna sustentación	لا رفع	nessuna portanza	אפס עילוי
 A symmetric airfoil at a small positive angle of attack makes…	Un profil symétrique à un petit angle d’attaque positif produit…	Un perfil simétrico con un pequeño ángulo de ataque positivo produce…	مقطع متناظر عند زاوية هجوم موجبة صغيرة ينتج…	Un profilo simmetrico a un piccolo angolo di attacco positivo produce…	פרופיל סימטרי בזווית התקפה חיובית קטנה מפיק…
 It makes no lift only at α = 0.	Il ne produit aucune portance seulement à α = 0.	Solo produce sustentación nula en α = 0.	لا ينتج رفعًا إلا عند α = 0.	Non produce portanza solo a α = 0.	הוא אינו מפיק עילוי רק ב־α = 0.
 Wing lift force	Force de portance de l’aile	Fuerza de sustentación del ala	قوة رفع الجناح	Forza di portanza dell’ala	כוח העילוי של הכנף
@@ -149,7 +149,7 @@ x_cp = 0.333c, behind quarter chord. As c_l falls toward zero this point runs of
 undefined	non défini	indefinido	غير معرّف	non definito	לא מוגדר
 Load factor	Facteur de charge	Factor de carga	معامل الحمل	Fattore di carico	מקדם עומס
 the wing area	la surface alaire	la superficie alar	مساحة الجناح	la superficie alare	שטח הכנף
-zero	zéro	cero	صفر	zero	אפס
-positive	positif	positivo	موجبة	positivo	חיובית
-negative	négatif	negativo	سالبًا	negativo	שלילית
+zero	zéro	cero	صفرًا	zero	אפס
+positive	positif	positivo	موجبةً	positivo	חיובית
+negative	négatif	negativo	سالبةً	negativo	שלילית
 lower	plus faible	menor	أقل	minore	נמוכה יותר
