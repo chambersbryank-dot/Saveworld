@@ -41,73 +41,91 @@
     {
      "path": "data/teacher-sheets/en/Copernicus_Marine.json",
      "edition": "English site source (v2.0 draft)",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Copernicus_Marine.json",
      "edition": "English Tes overlay",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Copernicus_Marine.json",
      "edition": "Arabic source",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Copernicus_Marine.html",
      "edition": "English site page, For Teachers block",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.pdf",
      "edition": "English Tes PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.docx",
      "edition": "English Tes Word",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.pdf",
      "edition": "Arabic PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
      "edition": "Arabic Word",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
      "edition": "Spanish eduki PDF (unmerged PR #793)",
-     "ref": "origin/claude/es-teacher-sheets",
-     "status": "wrong value present"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
      "edition": "Italian eduki PDF (unmerged PR #792)",
-     "ref": "origin/claude/it-teacher-sheets",
-     "status": "wrong value present"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #975",
-    "site": "fixed in PR #975 (pending merge & deploy)",
-    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
-    "MERLOT": "listed (row 35, id 824242467); replacement pending; hosted version not fingerprinted",
-    "Zenodo": "listed (row 52, record 25398362, EN/ES/AR); replacement pending; hosted version not fingerprinted",
-    "eduki": "Italian (row 104) and Spanish (row 111) published; replacement pending; hosted version not fingerprinted",
-    "OpenStuff": "Hebrew Copernicus pending approval (row 90, ?p=25230); version unknown",
-    "jenseigne.fr": "French Copernicus pending moderation (row 89); version unknown",
-    "Tes": "published (row 12, resource 13743418); replacement pending Bryan's go-ahead",
-    "Internet Archive": "English published (row 72); replacement pending",
-    "Arab Educators": "Arabic published (row 96); replacement pending"
+    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf md5 8e23bb84b1932043ecb7eee15b9eb73b matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
+    "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13743418 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
    },
    "status": "open",
    "note": "PR #966 head d2e81305f0 quotes the old equation in the corrected sentence (\"not 5,500 ÷ 50 = 110 m\"); a hit inside that quotation is not an open error."
@@ -157,70 +175,88 @@
     {
      "path": "data/teacher-sheets/en/Sargassum_Watch.json",
      "edition": "English source v2.1",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Sargassum_Watch.json",
      "edition": "English Tes overlay",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Sargassum_Watch.json",
      "edition": "Arabic source",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Sargassum_Watch.html",
      "edition": "English site page",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Sargassum_Watch-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.pdf",
      "edition": "English Tes PDF",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.docx",
      "edition": "English Tes Word",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/sargassum-seaweed-belt-satellite-tracking-lesson-ar.pdf",
      "edition": "Arabic PDF",
-     "status": "fixed in PR #973 (pending merge & deploy)"
+     "status": "fixed in PR #973 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.pdf",
      "edition": "Spanish PDF (unmerged PR #793)",
-     "ref": "origin/claude/es-teacher-sheets",
-     "status": "wrong value present"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.pdf",
      "edition": "Italian PDF (unmerged PR #792)",
-     "ref": "origin/claude/it-teacher-sheets",
-     "status": "wrong value present"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Sargassum_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Sargassum_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "note": "The 2019 USF news release cited as source [2] literally says 'more than 20 million tons'; the ledger correction relies on the primary study (Wang et al. 2019) reporting metric tons. PR #966 fixes the answer key and adds the primary source, but on PR #966 the English data table still reads 'More than 20 million tons' (en and tes JSON), so that copy would stay open.",
    "hosts": {
-    "source": "fixed in PR #973",
-    "site": "fixed in PR #973 (pending merge & deploy)",
-    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
-    "MERLOT": "listed (row 4, id 824242247); replacement pending",
-    "Zenodo": "listed (row 52, EN/ES/AR); replacement pending",
-    "eduki": "Italian (row 107) and Spanish (row 113) published; replacement pending",
-    "OpenStuff": "Hebrew Sargassum pending (row 90, ?p=25224); version unknown",
-    "jenseigne.fr": "French Sargassum pending moderation (row 89); version unknown",
-    "Tes": "published (row 9); replacement pending Bryan's go-ahead",
-    "QUBES": "published (row 62); replacement pending",
-    "Internet Archive": "published (row 72); replacement pending",
-    "Arab Educators": "Arabic published (row 96); replacement pending"
+    "source": "fixed on main (PR #973 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Sargassum_Watch-teacher-sheet.pdf md5 a7c7339f4f3b0c36840ada79f969ebd3 matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242247 links to the live savingplanets.com PDF, which is the corrected file (md5 a7c7339f4f3b0c36840ada79f969ebd3); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 e55b6d411381d120e5b08c61d36cfec6; ES PDF md5 857463217aaf96eb7ba03a934d374e2c; AR PDF md5 d8e401ffc8636686deda1784577c5d3e",
+    "eduki": "replaced: IT 2642377 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 16ecf6edb0edba20af8adfaa69761900, 11 pages; A4 DOCX md5 601a2be7ce7afbd09935c420a2e47802); verified about 1:57 PM HST; ES 2642525 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 c42a851cc8e4ba141fdf5a2b9ef297e7, 11 pages; A4 DOCX md5 815599db15fd241705daea660abc1b69); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13732075 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-sargassum-watch-teacher-sheet (EN site PDF) md5 a7c7339f4f3b0c36840ada79f969ebd3. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 48 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
+    "QUBES": "replaced: QUBES 6317 version 1.1 https://qubeshub.org/publications/6317/2 (DOI 10.25334/8XH0-H365), hosted EN site PDF md5 a7c7339f4f3b0c36840ada79f969ebd3"
    },
    "status": "open"
   },
@@ -593,58 +629,77 @@
     {
      "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
      "edition": "English source v2.1",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
      "edition": "English Tes overlay",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
      "edition": "Arabic source",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
      "edition": "English Tes PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
      "edition": "Arabic PDF",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
      "edition": "Spanish PDF (unmerged PR #793)",
-     "ref": "origin/claude/es-teacher-sheets",
-     "status": "check"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
      "edition": "Italian PDF (unmerged PR #792)",
-     "ref": "origin/claude/it-teacher-sheets",
-     "status": "check"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #975",
-    "site": "fixed in PR #975 (pending merge & deploy)",
-    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
-    "MERLOT": "listed (row 25, id 824242261); replacement pending",
-    "Zenodo": "listed (row 52); replacement pending",
-    "eduki": "Italian (row 106) and Spanish (row 112) published; replacement pending",
-    "OpenStuff": "Hebrew published (row 91, https://openstuff.co.il/25226/); replacement pending",
-    "jenseigne.fr": "French pending moderation (row 89)",
-    "Tes": "published (row 10); replacement pending Bryan's go-ahead",
-    "QUBES": "published (row 63)",
-    "Internet Archive": "published (row 72)"
+    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
+    "eduki": "replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13730837 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
+    "QUBES": "replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
    },
    "status": "open"
   },
@@ -1098,75 +1153,95 @@
     {
      "path": "data/teacher-sheets/en/Copernicus_Marine.json",
      "edition": "json-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Copernicus_Marine.json",
      "edition": "json-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Copernicus_Marine.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
      "edition": "tes-ar-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.pdf",
      "edition": "tes-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Copernicus_Marine.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
      "edition": "tes-es (origin/claude/es-teacher-sheets@dd4fcf8658)",
-     "status": "wrong value present",
-     "ref": "origin/claude/es-teacher-sheets"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
      "edition": "tes-it (origin/claude/it-teacher-sheets@7460ad69f3)",
-     "status": "wrong value present",
-     "ref": "origin/claude/it-teacher-sheets"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #975",
-    "site": "fixed in PR #975 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
-    "OpenStuff": "not listed in TRACKER_MIRROR.md",
-    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf md5 8e23bb84b1932043ecb7eee15b9eb73b matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
+    "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13743418 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
    },
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false,
    "note": "440,856,000 already appears as the product 8,817,120 × 50, so that number alone is not evidence of the fix. On PR #966 the corrected 112.24 m sentence quotes the old equation (\"not 5,500 ÷ 50 = 110 m\"), so COP-001 pattern hits there are the quoted old value, not an uncorrected answer."
   },
@@ -1204,75 +1279,96 @@
     {
      "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
      "edition": "json-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
      "edition": "json-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.docx",
      "edition": "tes-ar-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
      "edition": "tes-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Coral_Reef_Watch.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
      "edition": "tes-es (origin/claude/es-teacher-sheets@dd4fcf8658)",
-     "status": "neither value found",
-     "ref": "origin/claude/es-teacher-sheets"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
      "edition": "tes-it (origin/claude/it-teacher-sheets@7460ad69f3)",
-     "status": "neither value found",
-     "ref": "origin/claude/it-teacher-sheets"
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #975",
-    "site": "fixed in PR #975 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
-    "OpenStuff": "not listed in TRACKER_MIRROR.md",
-    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
+    "eduki": "replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13730837 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
+    "QUBES": "replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
    },
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false
   },
   {
@@ -1644,45 +1740,336 @@
    },
    "wrong_patterns": [
     "2,355 years old",
-    "128 years old"
+    "128 years old",
+    "0\\.5 mm a year",
+    "1,?177\\.5",
+    "640 mm",
+    "7 to 18 units"
    ],
    "fixed_patterns": [
     "basal"
    ],
-   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0; published-artifact regression confirmed Dec 30, 2026 HST",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Posidonia_Meadows.json",
      "edition": "json-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
     },
     {
      "path": "assets/teacher-sheets/Posidonia_Meadows-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
     },
     {
      "path": "Posidonia_Meadows.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "fr/Posidonia_Meadows.html",
+     "edition": "site-html-fr",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "es/Posidonia_Meadows.html",
+     "edition": "site-html-es",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "ar/Posidonia_Meadows.html",
+     "edition": "site-html-ar",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "it/Posidonia_Meadows.html",
+     "edition": "site-html-it",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "he/Posidonia_Meadows.html",
+     "edition": "site-html-he",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "Search.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "fr/Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "fr/Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "fr/Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "es/Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "es/Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "es/Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "ar/Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "ar/Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "it/Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "it/Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "it/Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "he/Solutions.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "he/Oceans.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "he/Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/edu.en.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.en.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.en.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.en.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.fr.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.es.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.ar.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.it.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/kids-world.he.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "ar/Ways_to_Help.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "he/World_Map.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/edu.ar.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/edu.es.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/edu.fr.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/edu.it.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.ar.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.es.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.fr.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.he.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/map.it.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.ar.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.es.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.fr.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.he.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/match.it.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/question-bank.csv",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "search/semantic-index.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "assets/data/solutions.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "Amazing_Facts.html",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "i18n/ar.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "i18n/es.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "i18n/fr.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "i18n/it.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
+    },
+    {
+     "path": "i18n/he.json",
+     "edition": "public-copy",
+     "status": "verified live Dec 30, 2026, about 3:49 PM HST, after PR #1005 merge ab6829e67ba1cf3a2711e910877621c30e47dc95: corrected basal-core wording present; stale meadow-age / 0.5 mm table / old rubric values absent"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #977",
-    "site": "fixed in PR #977 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
-    "OpenStuff": "not listed in TRACKER_MIRROR.md",
-    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "source": "fixed: merged in PR #1005 (merge ab6829e67ba1cf3a2711e910877621c30e47dc95, Dec 30, 2026)",
+    "site": "verified live Dec 30, 2026, about 3:49 PM HST: live PDF sha256 898675b81a81df14bbce8fd5fad6f9d5704f609903f8ed8c02038c95924de338 matches main; six language pages and the previously missed public copies match main; student table 0.44 mm/year; rubric 44 mm, 508 mm, about 11.5, 25 t CO2-eq/ha, about 11.4, 25 percent of the sample only; English page keeps noindex, follow",
+    "OER Commons": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "MERLOT": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "Zenodo": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "eduki": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "OpenStuff": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "jenseigne.fr": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "Tes": "not listed: absent from TRACKER_MIRROR.md, the Master Listings Tracker, and data/teacher-sheets records (checked Dec 30, 2026). No external copy to replace. OER Commons and Tes.com were not edited.",
+    "Internet Archive": "not listed: archive.org search for saving-planets Posidonia items returned 0 (Dec 30, 2026)"
    },
-   "status": "open",
+   "status": "closed",
    "caught": true,
-   "fixed": false,
-   "replaced": false
+   "fixed": true,
+   "replaced": true,
+   "note": "PR #1005 corrected the source, PDF, six language pages and remaining public copies. Merged as ab6829e67ba1cf3a2711e910877621c30e47dc95 and verified live Dec 30, 2026, about 3:49 PM HST. No external host lists this sheet, so there was no external file to replace. Closed."
   },
   {
    "id": "AMD-PAPA-002",
@@ -1770,63 +2157,95 @@
     {
      "path": "data/teacher-sheets/en/Webb_2024_YR4.json",
      "edition": "json-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/ar/Webb_2024_YR4.json",
      "edition": "json-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Webb_2024_YR4.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Webb_2024_YR4-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.docx",
      "edition": "tes-ar-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.pdf",
      "edition": "tes-ar",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Webb_2024_YR4.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #975 (pending merge & deploy)"
+     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/es/Webb_2024_YR4.json",
+     "edition": "json-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/it/Webb_2024_YR4.json",
+     "edition": "json-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #975",
-    "site": "fixed in PR #975 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
-    "OpenStuff": "not listed in TRACKER_MIRROR.md",
-    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Webb_2024_YR4-teacher-sheet.pdf md5 b99c9c7d8cb3ba15e51cc21227f1e215 matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242263 links to the live savingplanets.com PDF, which is the corrected file (md5 b99c9c7d8cb3ba15e51cc21227f1e215); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 da2e27164a1cecca96e072b9b5fe45d9; ES PDF md5 27938f699d0298bf8fb880eaa598030f; AR PDF md5 52dce9f269330a485dd6d19c246d1e1d",
+    "eduki": "replaced: IT 2642308 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 ae742f900bf10753b56436cb1c7ffdcf, 16 pages; A4 DOCX md5 3670fc5601fba9985795bd9e20ef4afe); verified about 1:57 PM HST; ES 2642553 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 052db0d745adb55bf7ce39ec209a7c71, 15 pages; A4 DOCX md5 1103341d5585450e5e5cdfaa6609f7c5); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
+    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "Tes": "hold: Tes 13730748 not replaced; waits for Bryan's go-ahead (Tes account banned from Jan 4, 2027)",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-webb-2024-yr4-teacher-sheet (EN site PDF) md5 b99c9c7d8cb3ba15e51cc21227f1e215. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending: Arabic resource 50 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
    },
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false
   },
   {
@@ -1851,93 +2270,94 @@
     {
      "path": "data/teacher-sheets/en/Global_Fishing_Watch.json",
      "edition": "json-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/es/Global_Fishing_Watch.json",
      "edition": "json-es",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/it/Global_Fishing_Watch.json",
      "edition": "json-it",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/Global_Fishing_Watch.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.docx",
      "edition": "tes-es-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
      "edition": "tes-es",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
      "edition": "tes-es-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.docx",
      "edition": "tes-it-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
      "edition": "tes-it",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
      "edition": "tes-it-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
      "edition": "tes-en-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "Global_Fishing_Watch.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #977",
-    "site": "fixed in PR #977 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
+    "source": "fixed on main (PR #977 merged Dec 29, 2026)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf md5 401126a1d794f49c6491314490033cf3 matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242520 links to the live savingplanets.com PDF, which is the corrected file (md5 401126a1d794f49c6491314490033cf3); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25771554 (DOI 10.5281/zenodo.25771554), new version v2 of record 25429417; EN/IT/ES corrected files. This sheet: EN PDF md5 472b8033ae4488431fec993cfa6b058f; IT PDF md5 e1a4e871f9bb5441328138dc76a41f75; ES PDF md5 2f97281a2ba03c651a65a1d256498e71",
+    "eduki": "replaced: IT 2649402 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 4fb8ef34f116bfb64fec5442a67e9742, 9 pages; A4 DOCX md5 87f3fedf5bac69c12a4bebf4d71a1964); verified about 1:57 PM HST; ES 2649571 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 292df407edecdab02c451ec1b6521467, 9 pages; A4 DOCX md5 0f76c81b8588380d3642002c8e19f8b5); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
     "OpenStuff": "not listed in TRACKER_MIRROR.md",
     "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "Tes": "not listed in TRACKER_MIRROR.md",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-global-fishing-watch-teacher-sheet (EN Tes PDF) md5 472b8033ae4488431fec993cfa6b058f; https://archive.org/details/saving-planets-global-fishing-watch-teacher-sheet-it (IT PDF) md5 e1a4e871f9bb5441328138dc76a41f75; https://archive.org/details/saving-planets-global-fishing-watch-teacher-sheet-es (ES PDF) md5 2f97281a2ba03c651a65a1d256498e71. md5 re-checked against the Internet Archive metadata API Dec 29, 2026"
    },
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false
   },
   {
@@ -1962,93 +2382,94 @@
     {
      "path": "data/teacher-sheets/en/International_Coastal_Cleanup.json",
      "edition": "json-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/es/International_Coastal_Cleanup.json",
      "edition": "json-es",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/it/International_Coastal_Cleanup.json",
      "edition": "json-it",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "data/teacher-sheets/tes/International_Coastal_Cleanup.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "assets/teacher-sheets/International_Coastal_Cleanup-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.docx",
      "edition": "tes-es-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
      "edition": "tes-es",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
      "edition": "tes-es-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/international-coastal-cleanup-plastic-data-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/international-coastal-cleanup-plastic-data-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.docx",
      "edition": "tes-it-docx",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
      "edition": "tes-it",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
      "edition": "tes-it-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "docs/tes/preview/international-coastal-cleanup-preview-student-pages.pdf",
      "edition": "tes-en-preview",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     },
     {
      "path": "International_Coastal_Cleanup.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "fixed in PR #977 (merged and deployed; live site PDF verified Dec 29, 2026)"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #977",
-    "site": "fixed in PR #977 (pending merge & deploy)",
-    "OER Commons": "not listed in TRACKER_MIRROR.md",
-    "MERLOT": "not listed in TRACKER_MIRROR.md",
-    "Zenodo": "not listed in TRACKER_MIRROR.md",
-    "eduki": "not listed in TRACKER_MIRROR.md",
+    "source": "fixed on main (PR #977 merged Dec 29, 2026)",
+    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/International_Coastal_Cleanup-teacher-sheet.pdf md5 3837ed7783f785b366b0f0377f464200 matches main (verified Dec 29, 2026)",
+    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
+    "MERLOT": "replaced (link listing): MERLOT 824242521 links to the live savingplanets.com PDF, which is the corrected file (md5 3837ed7783f785b366b0f0377f464200); checked Dec 29, 2026",
+    "Zenodo": "replaced: https://zenodo.org/records/25771592 (DOI 10.5281/zenodo.25771592), new version v2 of record 25429465; EN/IT/ES corrected files. This sheet: EN PDF md5 303576d71a58f12505f7e3d69e673b63; IT PDF md5 03ea337c762575d0d08a563ffeb546ac; ES PDF md5 cc68a98e9650c90dc310a48f4fd3128b",
+    "eduki": "replaced: IT 2649483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 d291b73888e4ed4a411d9963cc0dd08e, 8 pages; A4 DOCX md5 90ac798a6906d6b2a9eb0e13c4dfeafe); verified about 1:57 PM HST; ES 2649611 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 87c7d447f5c7b957a55ee88579c8ea18, 8 pages; A4 DOCX md5 f6492fd55f7c2d395901e907fb75f49b); cover now shows page 1 of the new PDF, as before; verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
     "OpenStuff": "not listed in TRACKER_MIRROR.md",
     "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
-    "Tes": "not listed in TRACKER_MIRROR.md"
+    "Tes": "not listed in TRACKER_MIRROR.md",
+    "Internet Archive": "replaced: https://archive.org/details/saving-planets-international-coastal-cleanup-teacher-sheet (EN Tes PDF) md5 303576d71a58f12505f7e3d69e673b63; https://archive.org/details/saving-planets-international-coastal-cleanup-teacher-sheet-it (IT PDF) md5 03ea337c762575d0d08a563ffeb546ac; https://archive.org/details/saving-planets-international-coastal-cleanup-teacher-sheet-es (ES PDF) md5 cc68a98e9650c90dc310a48f4fd3128b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026"
    },
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false
   },
   {
@@ -2135,6 +2556,99 @@
    "caught": true,
    "fixed": false,
    "replaced": false
+  },
+  {
+   "id": "MOTE-001",
+   "sheet": "Mote_Marine_Laboratory",
+   "title": "Four spawned draws need not show variation, and 617 corals per mile is an even-spread classroom average, not a minimum",
+   "type": "calculation",
+   "wrong_value": "Task 1 asks which set shows variation and the key says the spawned set shows variation, although four independent draws can all be identical. Task 3 treats 216,000 ÷ 350 ≈ 617 as at least 617 corals per mile, although 350 miles is approximate.",
+   "correct_value": "Any valid set of four spawned draws is accepted, mixed or all alike. Spawning can produce variation; four draws do not have to show it. The card model is simplified. Using 216,000 and 350 as simplified classroom inputs, 216,000 ÷ 350 = 617.142857… ≈ 617 corals per mile if spread evenly. That figure is an even-spread average for those rounded inputs.",
+   "derivation": {
+    "inputs": {
+     "classroom_corals": 216000,
+     "classroom_miles": 350,
+     "p_spawned_Rr": 0.5,
+     "four_draw_outcomes": 16,
+     "all_alike_outcomes": 2,
+     "extension_draws": 20,
+     "extension_p_rr": 0.25
+    },
+    "formula": "classroom_corals / classroom_miles; all_alike_outcomes / four_draw_outcomes; extension_draws * extension_p_rr",
+    "result": [
+     617.1428571428571,
+     0.125,
+     5
+    ],
+    "rounded": [
+     "617 corals per mile",
+     "12.5 percent all-alike four-draw samples",
+     "about 5 of 20"
+    ],
+    "published_wrong": "spawned set shows variation; 617 as a minimum because the count is more than 216,000",
+    "note": "Parent A is Rr and Parent B is rr, cards replaced after each draw, so each spawned offspring is Rr or rr with equal chance. P(all four alike) = 2/16 = 0.125. Clone results stay 4/4 for Parent A and 0/4 for Parent B under the practice rule. 216001/351 ≈ 615.4, so 617 is not a lower bound."
+   },
+   "wrong_patterns": [
+    "The spawned set shows variation",
+    "at least, since it is more than 216,000",
+    "Which set shows variation\\?",
+    "why spawned offspring differ"
+   ],
+   "fixed_patterns": [
+    "four draws do not have to show it",
+    "216,000 ÷ 350 = 617\\.14",
+    "simplified classroom inputs"
+   ],
+   "first_reported": "Issue #871 comment 8203733285, ChatGPT handoff to Chief of Staff, Dec 29, 2026, about 1:44 PM HST; live https://www.savingplanets.com/Mote_Marine_Laboratory.html#teachers",
+   "owner": "Chief of Staff applies; ChatGPT audit; Claude independent check",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Mote_Marine_Laboratory.json",
+     "edition": "English site source (v2.1 -> v2.2)",
+     "status": "fixed: merged in PR #995 (merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e, Dec 29, 2026, 3:54 PM HST)"
+    },
+    {
+     "path": "Mote_Marine_Laboratory.html",
+     "edition": "English site page, For Teachers block",
+     "status": "verified live Dec 29, 2026, about 3:58 PM HST: https://www.savingplanets.com/Mote_Marine_Laboratory.html#teachers shows Version 2.2 and the corrected wording; live HTML identical to main"
+    },
+    {
+     "path": "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "verified live Dec 29, 2026, about 3:58 PM HST: live PDF sha256 2c784ea8ea64501890d3af7c79cd59fcc3bd5eb8ef129a2a84113f1343c06265 matches main; pdftotext shows the corrected wording"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX (en, ar, es, it, fr, he)",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Mote_Marine_Laboratory.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation files"
+    },
+    {
+     "path": "{ar,es,it,fr,he}/Mote_Marine_Laboratory.html",
+     "edition": "translated topic pages",
+     "status": "carry no v2 teacher-sheet text; the short discussion-question teacher blocks do not include Task 1, Task 3 or the answer key, and were not changed"
+    }
+   ],
+   "hosts": {
+    "source": "fixed: merged in PR #995 (merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e)",
+    "site": "verified live Dec 29, 2026, about 3:58 PM HST, after merge e96cf2f7448280ae9ce057ae4830aa6d3a857f2e and deploy: English page and PDF show v2.2 wording; no stale claims",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "review_line": "founder_review keeps {who: Founder, date: December 29, 2026}; its notes now read 'Version 2.1. No changes requested. Later corrections were checked by SI.', following the Sargassum Watch, Coral Reef Watch and Webb 2024 YR4 pattern, so the December 29, 2026 Founder review stays an accurate record of the uncorrected v2.1 sheet and does not read as a review of the corrected v2.2.",
+   "status": "closed",
+   "caught": true,
+   "fixed": true,
+   "replaced": true
   }
  ]
 }

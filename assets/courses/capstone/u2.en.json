@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Which of these is a function?",
+      "opts": [
+        "A charger with two ports",
+        "Store energy for the flight",
+        "A lithium battery of 1.3 kg",
+        "The color of the battery case"
+      ],
+      "ok": 1,
+      "why": "A function says what must happen. The battery is one way to do it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Why list functions before parts?",
+      "opts": [
+        "It removes the need for tests",
+        "It makes the parts list longer",
+        "It fixes the price early",
+        "It leaves room for more than one solution"
+      ],
+      "ok": 3,
+      "why": "A part is already an answer. A function is still a question.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "What is an interface?",
+      "opts": [
+        "The screen that the pilot looks at during a flight",
+        "The outer shell of a satellite",
+        "The place where two parts meet, and what crosses it",
+        "The contract with the launch company"
+      ],
+      "ok": 2,
+      "why": "Force, power, data and heat can all cross an interface.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A concept cannot meet a legal weight limit but scores best on everything else. What happens to it?",
+      "opts": [
+        "It wins, because it has the best score",
+        "It is kept as a second choice",
+        "It gets a smaller weight",
+        "It is out, because the limit is a gate"
+      ],
+      "ok": 3,
+      "why": "No score makes up for a requirement that cannot be met.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A concept scores 8 with weight 0.6 and 5 with weight 0.4. Its weighted score is…",
+      "opts": [
+        "6.8",
+        "5.2",
+        "13",
+        "6.5"
+      ],
+      "ok": 0,
+      "why": "0.6 × 8 + 0.4 × 5 = 4.8 + 2.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "The weights in a decision table should add up to…",
+      "opts": [
+        "5",
+        "10",
+        "the number of concepts",
+        "1"
+      ],
+      "ok": 3,
+      "why": "Then the result stays on the same scale as the scores.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Raising one weight from 0.20 to 0.22 changes the winner. What does that show?",
+      "opts": [
+        "There are too many criteria",
+        "The two concepts are nearly tied",
+        "The winner is certain",
+        "The arithmetic must be wrong"
+      ],
+      "ok": 1,
+      "why": "A firm choice survives small changes in the weights.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Why does a multirotor use more power than a plane of the same weight in level flight?",
+      "opts": [
+        "Its camera points down",
+        "It carries more people",
+        "It has to push air down to hold itself up",
+        "Its battery has a lower voltage"
+      ],
+      "ok": 2,
+      "why": "A wing in forward flight holds up the same weight with much less power.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A multirotor gets propellers with four times the disk area. With the same weight, its ideal hover power…",
+      "opts": [
+        "doubles",
+        "drops to a quarter",
+        "stays the same",
+        "is cut in half"
+      ],
+      "ok": 3,
+      "why": "Power goes with 1/√A, and 1/√4 is one half.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A radio sends 10,000 bit/s for 500 seconds. How much data is that?",
+      "opts": [
+        "50 Mbit",
+        "0.5 Mbit",
+        "5 Mbit",
+        "20 Mbit"
+      ],
+      "ok": 2,
+      "why": "10,000 × 500 = 5,000,000 bits.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A design has 4 wing options, 3 motors and 2 batteries. How many combinations are possible?",
+      "opts": [
+        "9",
+        "24",
+        "12",
+        "14"
+      ],
+      "ok": 1,
+      "why": "4 × 3 × 2 = 24.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "What should be the first line in a list of concepts?",
+      "opts": [
+        "The cheapest new design",
+        "What already exists",
+        "The heaviest one",
+        "The one the team likes best"
+      ],
+      "ok": 1,
+      "why": "If an existing service does the job, nothing new has to be built.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Together, Landsat 8 and Landsat 9 cover Earth’s land every…",
+      "opts": [
+        "8 days",
+        "16 weeks",
+        "30 days",
+        "1 day"
+      ],
+      "ok": 0,
+      "why": "Each has a 16-day cycle, and the two are 8 days apart.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "What makes a score of 7 out of 10 useful to a reader?",
+      "opts": [
+        "The reason written next to it",
+        "A second decimal place",
+        "The name of the person who typed it",
+        "A larger font"
+      ],
+      "ok": 0,
+      "why": "Without a reason, nobody can check it or disagree with it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Two parts were designed by two people who never agreed on a voltage. Where will the problem appear?",
+      "opts": [
+        "In the measures of success",
+        "At the interface",
+        "In the mission statement",
+        "In the launch date"
+      ],
+      "ok": 1,
+      "why": "Each part may work alone and still fail when they are joined.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "Under U.S. rules, a visual observer joins a small-drone flight. Who must be able to see the drone?",
+      "opts": [
+        "Only the owner",
+        "Nobody, if the drone has a camera",
+        "Only the observer",
+        "The pilot and the observer, each of them"
+      ],
+      "ok": 3,
+      "why": "An observer helps, but does not make it legal to fly out of the pilot’s sight.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "What is the best outcome of a requirements review?",
+      "opts": [
+        "A list of open points with owners and dates",
+        "A promise that nothing will change",
+        "A decision to skip the next review",
+        "A longer list of features"
+      ],
+      "ok": 0,
+      "why": "Open points that somebody owns get solved.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A crew stands in the middle of a site 800 m long and 600 m wide. How far away is a corner?",
+      "opts": [
+        "500 m",
+        "400 m",
+        "700 m",
+        "1,000 m"
+      ],
+      "ok": 0,
+      "why": "√(400² + 300²) = 500.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "When is it too early to score concepts?",
+      "opts": [
+        "After the users were asked",
+        "After the weights are written down",
+        "Before the gates have been checked",
+        "After the reasons are written"
+      ],
+      "ok": 2,
+      "why": "Scoring a concept that cannot work wastes time and can mislead.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Concepts and Selection",
+      "q": "A team member works alone. How can she still hold a review?",
+      "opts": [
+        "Skip it, because reviews need ten people",
+        "Wait until the design is finished",
+        "Ask someone new to read it, or read it herself after a break",
+        "Give herself full marks"
+      ],
+      "ok": 2,
+      "why": "A fresh look is what counts.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Function or part?",
+      "b": "A function is a verb: store energy. A part is one answer: a battery."
+    },
+    {
+      "f": "What can cross an interface",
+      "b": "Force, power, data, heat, fluid or people’s hands."
+    },
+    {
+      "f": "Concept zero",
+      "b": "What already exists. Compare every new idea with it."
+    },
+    {
+      "f": "Gate",
+      "b": "A must-have. Fail it, and the concept is out."
+    },
+    {
+      "f": "Criterion",
+      "b": "A quality that you score, after the gates."
+    },
+    {
+      "f": "Weighted score",
+      "b": "S = Σ wᵢsᵢ, with weights that add up to 1."
+    },
+    {
+      "f": "Break-even weight",
+      "b": "The weight at which the winner changes."
+    },
+    {
+      "f": "When the scores are close",
+      "b": "Treat it as a tie and look for a new fact."
+    },
+    {
+      "f": "Hover power",
+      "b": "P = W^(3/2)/(η √(2ρA)). Large propellers help."
+    },
+    {
+      "f": "Hover power and weight",
+      "b": "Twice the weight takes 2.83 times the power."
+    },
+    {
+      "f": "Data in a day",
+      "b": "Bit rate × seconds per pass × passes."
+    },
+    {
+      "f": "Number of combinations",
+      "b": "Multiply the number of options for each function."
+    },
+    {
+      "f": "Four questions of a requirements review",
+      "b": "Traced? Checkable? In conflict? Why this concept?"
+    },
+    {
+      "f": "Open point",
+      "b": "A question from a review, with an owner and a date."
+    },
+    {
+      "f": "Seeing the drone",
+      "b": "Under U.S. rules, pilot and observer must each be able to see it."
+    },
+    {
+      "f": "Landsat 8 and 9",
+      "b": "All land every 8 days, 30 m pixels in most bands, free data."
+    },
+    {
+      "f": "Why give a reason with each score",
+      "b": "So that others can check it and disagree."
+    },
+    {
+      "f": "A useful review",
+      "b": "It changes something in the design."
+    },
+    {
+      "f": "N options: 3, 2 and 2",
+      "b": "12 combinations."
+    },
+    {
+      "f": "Best time to agree on an interface",
+      "b": "Before both sides build their part."
+    }
+  ]
+}

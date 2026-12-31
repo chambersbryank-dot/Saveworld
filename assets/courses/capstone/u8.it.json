@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Che cos’è una buona parte in una struttura di scomposizione del lavoro?",
+      "opts": [
+        "Una che nessuno può stimare",
+        "Una senza fine",
+        "Una che contiene tutto il progetto",
+        "Una con un solo responsabile e un risultato chiaro"
+      ],
+      "ok": 3,
+      "why": "Così puoi pianificarla, assegnarla e vedere quando è finita.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Che cosa fissa la durata minima possibile di un progetto?",
+      "opts": [
+        "Il numero di attività",
+        "L’attività più costosa",
+        "La catena più lunga di attività che si aspettano a vicenda",
+        "L’ultima revisione"
+      ],
+      "ok": 2,
+      "why": "Le altre attività possono procedere in parallelo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Un’attività ha uno scorrimento di 3 settimane e inizia con 2 settimane di ritardo. Che cosa succede alla data di fine?",
+      "opts": [
+        "Si sposta di 5 settimane",
+        "Si sposta di 3 settimane",
+        "Si sposta di 2 settimane",
+        "Nulla"
+      ],
+      "ok": 3,
+      "why": "Il ritardo rientra nello scorrimento.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Un’attività sul percorso critico dura 2 settimane in più. Che cosa succede alla data di fine?",
+      "opts": [
+        "Si sposta di 2 settimane",
+        "Arriva 2 settimane prima",
+        "Si sposta di 1 settimana",
+        "Nulla"
+      ],
+      "ok": 0,
+      "why": "Le attività sul percorso critico non hanno scorrimento.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "È finito lavoro per $40k, ed è costato $50k. L’indice dei costi è…",
+      "opts": [
+        "0.90",
+        "0.10",
+        "1.25",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "40/50 = 0.80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "È finito lavoro per $40k, mentre a oggi erano previsti $50k. L’indice dei tempi è…",
+      "opts": [
+        "1.25",
+        "0.80",
+        "10",
+        "0.20"
+      ],
+      "ok": 1,
+      "why": "40/50. Il progetto è in ritardo sul piano.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Un progetto previsto a $100k ha un indice dei costi di 0.80. La sua previsione è…",
+      "opts": [
+        "$120k",
+        "$125k",
+        "$180k",
+        "$80k"
+      ],
+      "ok": 1,
+      "why": "100/0.80 = 125.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Una squadra ha speso esattamente quanto previsto. È in orario?",
+      "opts": [
+        "Non si può dire senza il valore del lavoro finito",
+        "No, mai",
+        "Solo se i soldi sono arrivati presto",
+        "Sì, sempre"
+      ],
+      "ok": 0,
+      "why": "Il denaro speso non è avanzamento.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "A che cosa serve una riserva?",
+      "opts": [
+        "Ai costi che nessuno poteva prevedere",
+        "A una festa alla fine",
+        "A stipendi più alti",
+        "A un lavoro dimenticato apposta"
+      ],
+      "ok": 0,
+      "why": "Deve ridursi solo man mano che si riducono le incognite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Che cosa trasforma una preoccupazione in un rischio gestito?",
+      "opts": [
+        "Una seconda riunione",
+        "Una penna rossa",
+        "Una descrizione più lunga",
+        "Un responsabile, un’azione e un segnale d’allarme"
+      ],
+      "ok": 3,
+      "why": "Così qualcuno agisce, e sa quando.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Quale segnale d’allarme è scritto bene?",
+      "opts": [
+        "«Se le cose si mettono male»",
+        "«Quando la squadra si sente insicura»",
+        "«Sotto 145 Wh nella prova a freddo»",
+        "«Prima o poi, prima del lancio»"
+      ],
+      "ok": 2,
+      "why": "Si può misurare, quindi non si discute.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Al meglio 3 settimane, probabile 4, al peggio 11. Il tempo atteso è…",
+      "opts": [
+        "6 settimane",
+        "5 settimane",
+        "11 settimane",
+        "4 settimane"
+      ],
+      "ok": 1,
+      "why": "(3 + 16 + 11)/6 = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Perché il tempo atteso è di solito più lungo del tempo probabile?",
+      "opts": [
+        "I ritardi possono essere molto più lunghi degli anticipi",
+        "La formula contiene un errore",
+        "Le persone mentono sempre sui tempi",
+        "Le settimane hanno sette giorni"
+      ],
+      "ok": 0,
+      "why": "Il caso peggiore alza la media.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Dopo la revisione critica di progetto, un progettista trova una vite migliore. Che cosa deve succedere?",
+      "opts": [
+        "Aspettare il rapporto finale",
+        "Cambiarla e non dire nulla",
+        "Non cambiare mai più nulla",
+        "Proporre la modifica, controllarne gli effetti e registrare la decisione"
+      ],
+      "ok": 3,
+      "why": "Le piccole modifiche possono combinarsi male.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Che cosa chiede una revisione critica di progetto?",
+      "opts": [
+        "Ogni dettaglio è pronto per essere costruito?",
+        "L’idea è interessante?",
+        "Chi ha avuto l’idea per primo?",
+        "Si può cambiare nome alla missione?"
+      ],
+      "ok": 0,
+      "why": "La revisione preliminare ha già verificato l’idea.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Una modifica aggiunge 0.2 kg e alza il margine più sottile dal 4% al 9%. Il margine di massa scende dal 16% all’11%. È…",
+      "opts": [
+        "sempre sbagliata, perché la massa è aumentata",
+        "vietata dopo la prima revisione",
+        "degna di un esame attento, perché il punto più debole si rafforza",
+        "gratuita, perché la media resta uguale"
+      ],
+      "ok": 2,
+      "why": "Una buona modifica sposta spazio da dove abbonda a dove scarseggia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Le attività A (4 settimane) e B (7 settimane) procedono in parallelo. C (3 settimane) aspetta entrambe. Il progetto dura…",
+      "opts": [
+        "11 settimane",
+        "14 settimane",
+        "10 settimane",
+        "7 settimane"
+      ],
+      "ok": 2,
+      "why": "7 + 3 = 10. A ha 3 settimane di scorrimento.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Altre persone si uniscono a un’attività che aspetta una consegna. Di quanto diventa più veloce?",
+      "opts": [
+        "Finisce subito",
+        "Per niente",
+        "Tante volte quante sono le persone",
+        "Due volte più veloce"
+      ],
+      "ok": 1,
+      "why": "L’attesa non si può dividere.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Quali due rapporti danno un quadro rapido di un progetto?",
+      "opts": [
+        "Rischio e colore",
+        "Massa e velocità",
+        "L’indice dei costi e l’indice dei tempi",
+        "Pagine e diapositive"
+      ],
+      "ok": 2,
+      "why": "Uno confronta il valore con il denaro, l’altro il valore con il piano.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Costi, tempi e rischi",
+      "q": "Un budget ha costi di $80k e una riserva di $20k. La riserva come quota dei costi è…",
+      "opts": [
+        "20%",
+        "25%",
+        "4%",
+        "80%"
+      ],
+      "ok": 1,
+      "why": "20/80 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Struttura di scomposizione del lavoro",
+      "b": "Il progetto come un albero di parti, ciascuna con un responsabile."
+    },
+    {
+      "f": "Percorso critico",
+      "b": "La catena più lunga di attività in attesa. Fissa la fine."
+    },
+    {
+      "f": "Scorrimento",
+      "b": "Inizio più tardo − inizio più precoce."
+    },
+    {
+      "f": "CPI",
+      "b": "Valore realizzato/costo reale. Sotto 1: troppo caro."
+    },
+    {
+      "f": "SPI",
+      "b": "Valore realizzato/valore pianificato. Sotto 1: troppo lento."
+    },
+    {
+      "f": "Previsione del costo finale",
+      "b": "Costo pianificato/CPI."
+    },
+    {
+      "f": "Valore realizzato",
+      "b": "Quanto era previsto che costasse il lavoro finito."
+    },
+    {
+      "f": "Riserva",
+      "b": "Per ciò che nessuno poteva sapere. 20% e 25% nei nostri esempi."
+    },
+    {
+      "f": "Tempo atteso",
+      "b": "(migliore + 4 × probabile + peggiore)/6."
+    },
+    {
+      "f": "Tre parti di un rischio",
+      "b": "Che cosa potrebbe succedere, quanto è probabile e che effetto avrebbe."
+    },
+    {
+      "f": "Un rischio con un piano",
+      "b": "Responsabile, azione, segnale d’allarme."
+    },
+    {
+      "f": "Buon segnale d’allarme",
+      "b": "Si può misurare, come «sotto 145 Wh»."
+    },
+    {
+      "f": "Versione di riferimento dopo la revisione critica",
+      "b": "Congelata. Le modifiche prima solo sulla carta."
+    },
+    {
+      "f": "Richiesta di modifica di una pagina",
+      "b": "Che cosa, perché, effetto su ogni bilancio, chi ha deciso."
+    },
+    {
+      "f": "Revisione preliminare o critica?",
+      "b": "Preliminare: l’idea funziona? Critica: è pronto da costruire?"
+    },
+    {
+      "f": "Prova di buoni documenti",
+      "b": "Un estraneo potrebbe costruirlo senza chiederti nulla."
+    },
+    {
+      "f": "Buona modifica",
+      "b": "Sposta spazio al margine più sottile."
+    },
+    {
+      "f": "Attività senza scorrimento",
+      "b": "È sul percorso critico."
+    },
+    {
+      "f": "Licenze",
+      "b": "Comincia presto. Possono richiedere più tempo dell’hardware."
+    },
+    {
+      "f": "Spendere metà",
+      "b": "Non è lo stesso che essere a metà."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "What is the difference between a hazard and a risk?",
+      "opts": [
+        "A risk also says how likely and how bad the harm is",
+        "There is no difference",
+        "A hazard is always worse than a risk",
+        "A risk happens only in space"
+      ],
+      "ok": 0,
+      "why": "A sharp propeller is a hazard. How likely it is to cut someone makes it a risk.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Which guard is the strongest?",
+      "opts": [
+        "A training course",
+        "A warning sign",
+        "Removing the hazard",
+        "A note in the manual"
+      ],
+      "ok": 2,
+      "why": "What is not there cannot hurt anyone.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Why is a rule for people the weakest guard?",
+      "opts": [
+        "Rules cost too much money",
+        "Rules are written in ink",
+        "People get tired and forget",
+        "People always break rules"
+      ],
+      "ok": 2,
+      "why": "A guard that works by itself does not depend on attention.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A hazard has likelihood 4 and consequence 3. Its score is…",
+      "opts": [
+        "12",
+        "43",
+        "7",
+        "1"
+      ],
+      "ok": 0,
+      "why": "4 × 3 = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A drone at 16 m/s waits 5 s after losing its link before it turns. How far does it fly straight on?",
+      "opts": [
+        "21 m",
+        "160 m",
+        "3 m",
+        "80 m"
+      ],
+      "ok": 3,
+      "why": "16 × 5 = 80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A drone banks more steeply in a turn at the same speed. Its turn radius…",
+      "opts": [
+        "becomes endless",
+        "gets smaller",
+        "gets larger",
+        "stays the same"
+      ],
+      "ok": 1,
+      "why": "R = V²/(g tan φ), and tan φ grows with the bank.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A drone flies twice as fast with the same bank angle. Its turn radius becomes…",
+      "opts": [
+        "the same",
+        "2 times as large",
+        "half as large",
+        "4 times as large"
+      ],
+      "ok": 3,
+      "why": "The radius goes with the square of the speed.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "What should stand next to every rule in a rules table?",
+      "opts": [
+        "Its source and the day you read it",
+        "A picture of the drone",
+        "The size of the fine",
+        "The name of your favorite lawyer"
+      ],
+      "ok": 0,
+      "why": "Then others can check whether it is still true.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Under U.S. rules, a drone that must be registered also has to…",
+      "opts": [
+        "be painted orange",
+        "carry a parachute",
+        "have two pilots",
+        "send Remote ID, with few exceptions"
+      ],
+      "ok": 3,
+      "why": "It broadcasts its identity and position.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A U.S. team builds a private satellite that takes pictures of Earth. Besides the radio license, it should ask about…",
+      "opts": [
+        "a passport for the satellite",
+        "a fishing license",
+        "a remote sensing license",
+        "a building permit for space"
+      ],
+      "ok": 2,
+      "why": "NOAA licenses private systems that can photograph Earth’s surface.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "How long after its mission may a new U.S.-licensed satellite stay in low orbit?",
+      "opts": [
+        "5 years",
+        "50 years",
+        "as long as it likes",
+        "25 months"
+      ],
+      "ok": 0,
+      "why": "The FCC set this limit for orbits below 2,000 km.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A tumbling box without hollows has a surface of 0.40 m². On average it shows the flow…",
+      "opts": [
+        "0.20 m²",
+        "0.10 m²",
+        "0.40 m²",
+        "0.04 m²"
+      ],
+      "ok": 1,
+      "why": "One quarter of its surface.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A satellite fails right after launch. Why does this case deserve its own check?",
+      "opts": [
+        "It uses more power",
+        "It becomes invisible",
+        "It flies faster than planned",
+        "It cannot turn or open anything to come down sooner"
+      ],
+      "ok": 3,
+      "why": "A plan that needs a working satellite does not help a dead one.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Which of these is a fail-safe design?",
+      "opts": [
+        "A valve with a spare label",
+        "A valve that closes when the power is lost",
+        "A valve with a longer handle",
+        "A valve painted red"
+      ],
+      "ok": 1,
+      "why": "The failure itself leads to the safe state.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A sign warns of a spinning propeller. Which number of the risk score can it change?",
+      "opts": [
+        "Neither, ever",
+        "Both to zero",
+        "The consequence",
+        "The likelihood"
+      ],
+      "ok": 3,
+      "why": "A cut is just as deep with a sign next to it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Your managers press you to fly although your written limit says no. What do you do?",
+      "opts": [
+        "Do not fly, say why, and offer another way to help",
+        "Let the youngest member decide",
+        "Change the limit in the document first",
+        "Fly, but do not tell anyone"
+      ],
+      "ok": 0,
+      "why": "Limits are written on calm days for days like this.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "What comes first in the code of ethics of aerospace engineers in the AIAA?",
+      "opts": [
+        "The weight of the vehicle",
+        "The safety, health and welfare of the public",
+        "The profit of the employer",
+        "The launch date"
+      ],
+      "ok": 1,
+      "why": "Everything else follows after it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A test failed once in 20 tries, and nobody knows why. What is the honest next step?",
+      "opts": [
+        "Leave it for the next team",
+        "Report it and look for the cause",
+        "Repeat it until it works and stop",
+        "Count only the 19 good tries"
+      ],
+      "ok": 1,
+      "why": "One unexplained failure may be the first of many.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "A planning distance of 300 m protects a 100 m limit around nests. Why the extra 200 m?",
+      "opts": [
+        "It makes the map larger",
+        "The camera needs a zoom",
+        "The drone could stray before it turns back",
+        "Birds cannot count"
+      ],
+      "ok": 2,
+      "why": "The limit has to hold even after a failure.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Safety, Rules and Responsibility",
+      "q": "Which question tests a decision that affects others?",
+      "opts": [
+        "Will anyone find out?",
+        "Is it the fastest one?",
+        "Would I explain it openly to the people it affects?",
+        "Is it the cheapest one?"
+      ],
+      "ok": 2,
+      "why": "If the answer is no, think again.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Hazard and risk",
+      "b": "A hazard can do harm. A risk says how likely and how bad."
+    },
+    {
+      "f": "Order of guards",
+      "b": "Remove, keep away, guard by machine, then rely on people."
+    },
+    {
+      "f": "Risk score",
+      "b": "Likelihood × consequence, each from 1 to 5."
+    },
+    {
+      "f": "When a score must come down",
+      "b": "In our course, from 10 upward."
+    },
+    {
+      "f": "How far a drone strays",
+      "b": "Speed × waiting time + turn radius, plus the drift with the wind."
+    },
+    {
+      "f": "Turn radius",
+      "b": "V²/(g tan φ)."
+    },
+    {
+      "f": "Planning distance",
+      "b": "The limit plus the farthest that a failure can carry you."
+    },
+    {
+      "f": "Remote ID",
+      "b": "A drone’s identity and position, sent by radio."
+    },
+    {
+      "f": "Flying over people",
+      "b": "In the United States, not allowed for people who take no part, except under special conditions."
+    },
+    {
+      "f": "Two U.S. licenses for a private camera satellite",
+      "b": "Radio (FCC) and pictures of Earth (NOAA)."
+    },
+    {
+      "f": "5-year rule",
+      "b": "Below 2,000 km, a satellite must leave orbit within 5 years after its mission."
+    },
+    {
+      "f": "Average area of a tumbling box",
+      "b": "A quarter of its surface."
+    },
+    {
+      "f": "Dead on arrival",
+      "b": "Check how long a satellite stays up if it never works."
+    },
+    {
+      "f": "Fail-safe",
+      "b": "A failure leads to a safe state."
+    },
+    {
+      "f": "A date next to a rule",
+      "b": "Shows when you read it. Rules change."
+    },
+    {
+      "f": "Voluntary drone privacy advice",
+      "b": "Tell people, collect only what you need, keep it safe."
+    },
+    {
+      "f": "First duty of an engineer",
+      "b": "The safety, health and welfare of the public."
+    },
+    {
+      "f": "Who carries the danger?",
+      "b": "Often not the person who gets the benefit."
+    },
+    {
+      "f": "A hard case in half a page",
+      "b": "Facts, options, who carries the danger, decision, whom you tell."
+    },
+    {
+      "f": "An unexplained test failure",
+      "b": "Report it and find the cause."
+    }
+  ]
+}

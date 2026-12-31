@@ -1,159 +1,102 @@
 {
   "source": "NASA/JPL Horizons API",
-  "generated": "2026-12-29T00:00:00Z",
+  "generated": "2026-12-30T00:00:00Z",
   "missions": {
     "europa-clipper": {
       "slug": "europa-clipper",
       "horizonsId": "-159",
       "destName": "Europa",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 0.17412127352182,
-      "earthKm": 26048172,
-      "target": "Europa Clipper (spacecraft) (-159)",
-      "destAu": 4.49654573066304,
-      "destKm": 672673667
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "juice": {
       "slug": "juice",
       "horizonsId": "-28",
       "destName": "Ganymede",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 0.54366666137292,
-      "earthKm": 81331375,
-      "target": "JUICE (spacecraft) (-28)",
-      "destAu": 4.31629955957627,
-      "destKm": 645709223
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "juno": {
       "slug": "juno",
       "horizonsId": "-61",
       "destName": "Jupiter",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 4.63256154527599,
-      "earthKm": 693021343,
-      "target": "Juno (spacecraft) (-61)",
-      "destAu": 0.03763535219852,
-      "destKm": 5630169
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "psyche": {
       "slug": "psyche",
       "horizonsId": "-255",
       "destName": "Psyche",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 1.31628803583759,
-      "earthKm": 196913887,
-      "target": "Psyche (spacecraft) (-255)",
-      "destError": "no ephemeris row"
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "lucy": {
       "slug": "lucy",
       "horizonsId": "-49",
       "destName": "",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 6.0035514037538,
-      "earthKm": 898118507,
-      "target": "Lucy (spacecraft) (-49)"
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "bepicolombo": {
       "slug": "bepicolombo",
       "horizonsId": "-121",
       "destName": "Mercury",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 1.44392923213365,
-      "earthKm": 216008739,
-      "target": "MPO-BepiColombo (Spacecraft) (-121)",
-      "destAu": 8.020876576e-05,
-      "destKm": 11999
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "hera": {
       "slug": "hera",
       "horizonsId": "-91",
       "destName": "Didymos",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 1.20799673080895,
-      "earthKm": 180713739,
-      "target": "Hera (spacecraft) (-91)",
-      "destAu": 2.530884e-07,
-      "destKm": 38
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "parker-solar-probe": {
       "slug": "parker-solar-probe",
       "horizonsId": "-96",
       "destName": "Sun",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 1.55260407203919,
-      "earthKm": 232266263,
-      "target": "Parker Solar Probe (spacecraft) (-96)",
-      "destAu": 0.65599517600036,
-      "destKm": 98135482
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "solar-orbiter": {
       "slug": "solar-orbiter",
       "horizonsId": "-144",
       "destName": "Sun",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 0.6124530746182,
-      "earthKm": 91621676,
-      "target": "Solar Orbiter (spacecraft) (-144)",
-      "destAu": 0.6885557952512,
-      "destKm": 103006481
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "new-horizons": {
       "slug": "new-horizons",
       "horizonsId": "-98",
       "destName": "Sun",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 67.3678908868912,
-      "earthKm": 10078093030,
-      "target": "New Horizons (spacecraft) (-98)",
-      "destAu": 66.4051375943123,
-      "destKm": 9934067188
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "voyager-1": {
       "slug": "voyager-1",
       "horizonsId": "-31",
       "destName": "Sun",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 173.531284816964,
-      "earthKm": 25959910708,
-      "target": "Voyager 1 (spacecraft) (-31)",
-      "destAu": 172.775118998272,
-      "destKm": 25846789912
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     },
     "voyager-2": {
       "slug": "voyager-2",
       "horizonsId": "-32",
       "destName": "Sun",
-      "ok": true,
-      "asOf": "2026-12-29T00:00:00Z",
-      "auKm": 149597870.7,
-      "earthAu": 145.599732643063,
-      "earthKm": 21781409978,
-      "target": "Voyager 2 (spacecraft) (-32)",
-      "destAu": 144.851712536538,
-      "destKm": 21669507763
+      "ok": false,
+      "asOf": "2026-12-30T00:00:00Z",
+      "error": "Horizons did not state the AU length"
     }
   }
 }

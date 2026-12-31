@@ -64,12 +64,28 @@ class OverlayCannotWin(unittest.TestCase):
 class PlantedStaleValueFails(unittest.TestCase):
     def _checkout(self):
         td = Path(tempfile.mkdtemp(prefix="ts-gate-"))
-        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes", "assets/data", "i18n"):
             src = ROOT / rel
             if src.exists():
                 shutil.copytree(src, td / rel, dirs_exist_ok=True)
+        (td / "search").mkdir(exist_ok=True)
+        index = ROOT / "search/semantic-index.json"
+        if index.exists():
+            shutil.copy2(index, td / "search/semantic-index.json")
         for p in ROOT.glob("*.html"):
             shutil.copy2(p, td / p.name)
+        for lang in ("fr", "es", "ar", "it", "he"):
+            src_dir = ROOT / lang
+            if not src_dir.exists():
+                continue
+            (td / lang).mkdir(exist_ok=True)
+            for name in (
+                "Posidonia_Meadows.html", "Ways_to_Help.html", "Solutions.html",
+                "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
+            ):
+                src = src_dir / name
+                if src.exists():
+                    shutil.copy2(src, td / lang / name)
         return td
 
     def run_gate(self, root, *extra):
@@ -112,6 +128,108 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
             self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
             self.assertIn("COP-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_mote_value_fails_strict_gate(self):
+        """Plant MOTE-001's old four-draw and per-mile claims and prove the strict gate fails."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+
+            def source_flagged(output):
+                section, hit = None, False
+                for l in output.splitlines():
+                    if l.startswith("[") and "MOTE-001" in l:
+                        section = "MOTE-001"
+                    elif l.startswith("["):
+                        section = None
+                    if section == "MOTE-001" and l.strip().startswith("WRONG") and "data/teacher-sheets/en/Mote_Marine_Laboratory.json" in l:
+                        hit = True
+                return hit
+
+            before = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "The spawned set shows variation. 216,000 ÷ 350 ≈ 617 corals per mile (at least, since it is more than 216,000)."
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
+            self.assertIn("MOTE-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_posidonia_rubric_fails_even_when_key_is_correct(self):
+        """A correct Task 1 key must not hide an obsolete rubric value, and a matching
+        artifact hash is not a scientific pass. Reuses the narrow Copernicus planted-value pattern."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Posidonia_Meadows.json"
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            self.assertIn("Posidonia item-bound", before.stdout)
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            # Keep the corrected key. Plant the obsolete Strong criterion only.
+            data["rubric"]["rows"][0][1] = "1,177.5 mm, 640 mm, 7 to 18 units, 616.9 million and 53 percent correct."
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("obsolete", after.stdout)
+            self.assertIn("44 mm", json.dumps(data["answers"]))
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_wrong_posidonia_citation_fails_even_when_title_remains(self):
+        """Changing source [3] to the press-summary URL must fail even if the genetics title stays."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Posidonia_Meadows.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["sources"][2][2] = "https://www.ceab.csic.es/en/the-illetes-posidonia-meadow-is-over-2000-years-old/"
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("genetics paper", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_arabic_posidonia_copy_fails(self):
+        """A corrected sheet must not hide the old meadow-age claim on an Arabic copy."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            path = td / "ar/Ways_to_Help.html"
+            text = path.read_text(encoding="utf-8")
+            planted = "يشكّل عشب البوسيدونيا المتوسطي (Posidonia oceanica) مروجًا عمر بعضها أكثر من 2000 عام، تخزّن الكربون في قاع البحر وتؤوي صغار الأسماك (CEAB-CSIC)."
+            path.write_text(text + planted, encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("ar/Ways_to_Help.html", after.stdout)
+            self.assertIn("whole-meadow age", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hebrew_posidonia_copy_fails(self):
+        """A corrected sheet must not hide the old meadow-age claim on a Hebrew copy."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            path = td / "he/World_Map.html"
+            text = path.read_text(encoding="utf-8")
+            planted = "עשב הים הים-תיכוני Posidonia oceanica יוצר כרי מרעה בני אלפי שנים שאוגרים פחמן בקרקעית הים (CEAB-CSIC)."
+            path.write_text(text + planted, encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("he/World_Map.html", after.stdout)
+            self.assertIn("whole-meadow age", after.stdout)
         finally:
             shutil.rmtree(td)
 
