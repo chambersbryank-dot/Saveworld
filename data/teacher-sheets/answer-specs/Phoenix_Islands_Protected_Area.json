@@ -1,7 +1,7 @@
 {
  "sheet": "Phoenix_Islands_Protected_Area",
  "source": "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
- "note": "Answer spec for the scientific gate, added with PIPA-002. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations. PIPA-002 changes no printed number; the 3.12 percent share is now also the no-fishing share as of 2022 (IUCN 2025).",
+ "note": "Answer spec for the scientific gate, added with PIPA-002. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations. PIPA-002 changes no printed number; the 3.12 percent share is the no-fishing share by 2022 (IUCN 2025). The 2015 closure was lifted in November 2021 (UNESCO news, 2 December 2021).",
  "answers": [
   {
    "id": "PIPA-AREA-12",
@@ -160,10 +160,13 @@
    },
    "rounded_expected": 3.12,
    "wrong_patterns": [
-    "has been closed to all commercial fishing"
+    "has been closed to all commercial fishing",
+    "reopened most of it in 2022",
+    "as of 2022 Kiribati removed protection"
    ],
    "correct_patterns": [
-    "as of 2022"
+    "as of 2022",
+    "November 2021"
    ],
    "require_correct_in_english": true
   }

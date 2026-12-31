@@ -80,7 +80,8 @@ class PlantedStaleValueFails(unittest.TestCase):
                 continue
             (td / lang).mkdir(exist_ok=True)
             for name in (
-                "Posidonia_Meadows.html", "Ways_to_Help.html", "Solutions.html",
+                "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
+                "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
             ):
                 src = src_dir / name
@@ -230,6 +231,35 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
             self.assertIn("he/World_Map.html", after.stdout)
             self.assertIn("whole-meadow age", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_pipa_2022_date_fails_english_arabic_hebrew(self):
+        """A planted 'reversed in 2022'-style date must fail the strict gate in English,
+        Arabic and Hebrew copies, even when the teacher-sheet numbers stay correct."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+
+            en = td / "Phoenix_Islands_Protected_Area.html"
+            en.write_text(en.read_text(encoding="utf-8") + " Planted stale date: reversed in 2022.", encoding="utf-8")
+            after_en = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
+            self.assertNotEqual(after_en.returncode, 0, after_en.stdout[-1500:])
+            self.assertIn("Phoenix_Islands_Protected_Area.html", after_en.stdout)
+            self.assertIn("reversed in 2022", after_en.stdout)
+
+            ar = td / "ar/Phoenix_Islands_Protected_Area.html"
+            ar.write_text(ar.read_text(encoding="utf-8") + " ثم أعادت فتح معظمها عام 2022.", encoding="utf-8")
+            after_ar = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
+            self.assertNotEqual(after_ar.returncode, 0, after_ar.stdout[-1500:])
+            self.assertIn("ar/Phoenix_Islands_Protected_Area.html", after_ar.stdout)
+
+            he = td / "he/Phoenix_Islands_Protected_Area.html"
+            he.write_text(he.read_text(encoding="utf-8") + " ופתחה מחדש את רובם ב-2022.", encoding="utf-8")
+            after_he = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
+            self.assertNotEqual(after_he.returncode, 0, after_he.stdout[-1500:])
+            self.assertIn("he/Phoenix_Islands_Protected_Area.html", after_he.stdout)
         finally:
             shutil.rmtree(td)
 
