@@ -3,6 +3,32 @@
  "rule": "data/teacher-sheets/en/<Sheet>.json is authoritative. Each translation records the source sha256 it was translated from. Unlinked means that version was never recorded.",
  "derivatives": [
   {
+   "sheet": "Argo",
+   "lang": "es",
+   "path": "data/teacher-sheets/es/Argo.json",
+   "kind": "translation source",
+   "source": "data/teacher-sheets/en/Argo.json",
+   "source_version_now": "2.1",
+   "source_sha256_now": "38d865d43e1c28b8635930555391894f783e6866856a8d1866f4e3512988db2e",
+   "derivative_sha256": "ce8c3b44d29d8755a3db3b760745a7c0d3f6f50c0dffb06dfa35baede511cb5d",
+   "translated_from_source_sha256": "38d865d43e1c28b8635930555391894f783e6866856a8d1866f4e3512988db2e",
+   "translated_from_source_version": "2.1",
+   "link_status": "linked, current"
+  },
+  {
+   "sheet": "Argo",
+   "lang": "it",
+   "path": "data/teacher-sheets/it/Argo.json",
+   "kind": "translation source",
+   "source": "data/teacher-sheets/en/Argo.json",
+   "source_version_now": "2.1",
+   "source_sha256_now": "38d865d43e1c28b8635930555391894f783e6866856a8d1866f4e3512988db2e",
+   "derivative_sha256": "936ed280d67ee5c96d84710fd3616fbea71c7303fe8d87de7ac39a924142cc3b",
+   "translated_from_source_sha256": "38d865d43e1c28b8635930555391894f783e6866856a8d1866f4e3512988db2e",
+   "translated_from_source_version": "2.1",
+   "link_status": "linked, current"
+  },
+  {
    "sheet": "Billion_Oyster_Project",
    "lang": "es",
    "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
