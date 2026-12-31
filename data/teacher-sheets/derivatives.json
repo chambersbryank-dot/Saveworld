@@ -3,6 +3,32 @@
  "rule": "data/teacher-sheets/en/<Sheet>.json is authoritative. Each translation records the source sha256 it was translated from. Unlinked means that version was never recorded.",
  "derivatives": [
   {
+   "sheet": "Argo",
+   "lang": "es",
+   "path": "data/teacher-sheets/es/Argo.json",
+   "kind": "translation source",
+   "source": "data/teacher-sheets/en/Argo.json",
+   "source_version_now": "2.2",
+   "source_sha256_now": "99bf89c82265d89e85fb9870ca1a142dcb64f3fbed4dc6754d12a46042e674eb",
+   "derivative_sha256": "1e8a4c573fbfc0db14765d0891f85785339b1d37e1eef952d163eee323d7bea7",
+   "translated_from_source_sha256": "99bf89c82265d89e85fb9870ca1a142dcb64f3fbed4dc6754d12a46042e674eb",
+   "translated_from_source_version": "2.2",
+   "link_status": "linked, current"
+  },
+  {
+   "sheet": "Argo",
+   "lang": "it",
+   "path": "data/teacher-sheets/it/Argo.json",
+   "kind": "translation source",
+   "source": "data/teacher-sheets/en/Argo.json",
+   "source_version_now": "2.2",
+   "source_sha256_now": "99bf89c82265d89e85fb9870ca1a142dcb64f3fbed4dc6754d12a46042e674eb",
+   "derivative_sha256": "11c13e3b67eb7c91ba3734ca4621778262904757f1bf57bc61aeee0e376b9ec1",
+   "translated_from_source_sha256": "99bf89c82265d89e85fb9870ca1a142dcb64f3fbed4dc6754d12a46042e674eb",
+   "translated_from_source_version": "2.2",
+   "link_status": "linked, current"
+  },
+  {
    "sheet": "Billion_Oyster_Project",
    "lang": "es",
    "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
@@ -268,8 +294,8 @@
    "path": "data/teacher-sheets/tes/Argo.json",
    "kind": "Tes edition overlay (cannot override source content)",
    "source": "data/teacher-sheets/en/Argo.json",
-   "source_version_now": "2.1",
-   "source_sha256_now": "38d865d43e1c28b8635930555391894f783e6866856a8d1866f4e3512988db2e",
+   "source_version_now": "2.2",
+   "source_sha256_now": "99bf89c82265d89e85fb9870ca1a142dcb64f3fbed4dc6754d12a46042e674eb",
    "derivative_sha256": "7295bea6267ec0ab52808d86ded2a722a74e8c400cd1105aa1a4150d9422f68f"
   },
   {
