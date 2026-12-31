@@ -4,6 +4,7 @@
 - <main id="main"> landmark around page content, skip links pointing at it, aria-labels on <video>.
 - extras.css (contrast fixes, footer map, About sources list) linked on every page."""
 import re, os, sys, glob, importlib.util, html, json
+from discovery_links import SITEMAP_KEYS
 rd = lambda f: open(f, encoding='utf8').read()
 def wr(f, s):
     if rd(f) != s: open(f, 'w', encoding='utf8').write(s); return 1
@@ -11,7 +12,7 @@ def wr(f, s):
 esc = lambda s: html.escape(s, quote=True)
 V = '20261014u'
 CSS = f'<link rel="stylesheet" href="extras.css?v={V}">'
-KEY = [('Solutions.html', 'All Solutions'), ('Search.html', 'Search'), ('Glossary.html', 'Glossary'), ('Teachers.html', 'Teacher Sheets'),
+KEY = [('Solutions.html', 'All Solutions'), ('Search.html', 'Search'), ('Glossary.html', 'Glossary'), ('Teachers.html', 'Teacher Sheets'), *SITEMAP_KEYS,
        ('Amazing_Facts.html', 'Amazing Facts'), ('Kids_Map.html', 'Kids Planet Map'), ('World_Map.html', 'World Solutions Map'), ('Lesson_Builder.html', 'Lesson Plan Builder'), ('Satellite_Explorer.html', 'Satellite Explorer'), ('Ways_to_Help.html', 'Ways to Help'), ('About.html', 'About'), ('Press.html', 'Press &amp; media'),
        ('Contact.html', 'Contact'), ('Topics.html', 'Topics A to Z'), ('Privacy.html', 'Privacy'), ('Terms.html', 'Terms of Use'), ('Accessibility.html', 'Accessibility'), ('Editorial_Policy.html', 'Editorial Policy'), ('Corrections.html', 'Corrections'), ('Sitemap.html', 'Site Map')]
 UI = {'Topics A to Z': ('Sujets de A à Z', 'Temas de la A a la Z', 'الموضوعات من الألف إلى الياء'), 'Privacy': ('Confidentialité', 'Privacidad', 'الخصوصية'), 'Editorial Policy': ('Politique éditoriale', 'Política editorial', 'السياسة التحريرية'), 'Corrections': ('Corrections', 'Correcciones', 'التصحيحات'),

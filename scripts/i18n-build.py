@@ -8,6 +8,8 @@ from bs4 import BeautifulSoup, Comment
 
 SITE = 'https://www.savingplanets.com/'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from collections import ChainMap
+from discovery_links import translations as discovery_translations, local_link as discovery_local_link
 import langs as L10N  # Oct 17: shared language lists + HE_PUBLIC launch switch (scripts/langs.py)
 LANGS = L10N.BUILD          # languages built (incl. Hebrew)
 PUBLIC = L10N.PUBLIC        # languages linked (switcher, hreflang); Hebrew only once L10N.HE_PUBLIC is True
@@ -117,6 +119,8 @@ def localize_search(js, m):
     return js.replace('return p.text.indexOf(q)', 'return p.text.toLowerCase().indexOf(q)')
 
 def build(page, lang, m):
+    if page in ('index.html', 'Sitemap.html'):
+        m = ChainMap(discovery_translations(lang), m)
     raw = re.sub(r'<!-- (LEARNLINK|SIHELPER|REPORTFORM|LICENSE|LICABOUT|CLSHARE|NLCALL|GROWNUPS|STARTHERE|EMBED|EMBEDMODE|STDTAGS|STDMAP|HEROTHEME|SPTOPIC|LCPPRE|KIDSP1|ANIMBAN|COURSELINK|HOMESTD|PUBLISHED|MILESTONES|KIDSWORLD|LESSONPLAN|SATEXPL|UET):START -->[\s\S]*?<!-- \1:END -->', '', unglossary(open(page, encoding='utf8').read()))  # Oct 16: re-added per language by build-learn.py; HOMESTD by build-a11y-terms.py --home
     soup = BeautifulSoup(raw, 'html.parser')
     html = soup.html
@@ -135,6 +139,8 @@ def build(page, lang, m):
             tag['data-milestones'] = ';'.join((lambda p: p[0] + ('|' + tr(m, p[1]) if len(p) > 1 else ''))(x.split('|', 1)) for x in tag['data-milestones'].split(';'))
         for a in ('href', 'src', 'poster', 'data-image', 'data-fact-page'):
             if tag.get(a) and not (tag.name == 'link' and tag.get('rel') in (['canonical'], ['alternate'])):
+                if a == 'href' and tag.name == 'a' and discovery_local_link(page, tag[a]):
+                    continue
                 tag[a] = fix_url(tag[a])
         if tag.get('srcset'):  # Oct 14: responsive images (comma list of "url width")
             tag['srcset'] = ', '.join(' '.join([fix_url(p.split()[0])] + p.split()[1:]) for p in tag['srcset'].split(','))
@@ -189,6 +195,7 @@ def english_head(page):
 def missing(lang):
     """Print English strings on the PAGES that have no entry in i18n/<lang>.json (to translate next)."""
     m = json.load(open(f'i18n/{lang}.json', encoding='utf8')); seen = set()
+    m = ChainMap(discovery_translations(lang), m)
     for page in (L10N.pages_for(lang, PAGES) if len(sys.argv) < 4 else sys.argv[3:]):  # optional page list: --missing he Page.html ...
         soup = BeautifulSoup(unglossary(open(page, encoding='utf8').read()), 'html.parser')  # Oct 16: same source build() translates (no glossary fragments)
         for li in soup.select('li.lang-switch, nav#topnav'): li.decompose()
