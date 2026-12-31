@@ -506,18 +506,63 @@ def check_posidonia_items(root):
         "forms meadows that are thousands of years old",
         "growing for about 2,355 years",
         "growing for more than 2,000 years",
+        "Age of the Illetes meadow",
         "vieux de milliers d'années",
+        "pousse depuis environ 2 355",
+        "depuis environ 2 355 ans",
         "praderas de miles de años",
+        "lleva unos 2.355 años creciendo",
+        "lleva creciendo unos 2.355",
         "vecchie di migliaia di anni",
+        "in crescita per circa 2.355",
+        "in crescita da circa 2.355",
+        "مروجًا عمرها آلاف",
+        "مروجًا عمر بعضها أكثر من 2000",
+        "عمر بعضها أكثر من 2000",
+        "منذ نحو 2,355",
+        "בני אלפי שנים",
+        "גדל כבר כ-2,355",
+        "גדלים כבר יותר מ-2,000",
     )
-    pages = ["Posidonia_Meadows.html"] + [f"{lang}/Posidonia_Meadows.html" for lang in ("fr", "es", "ar", "it", "he")]
-    for rel in pages:
+    langs = ("fr", "es", "ar", "it", "he")
+    pages = ["Posidonia_Meadows.html"] + [f"{lang}/Posidonia_Meadows.html" for lang in langs]
+    hub_names = (
+        "Ways_to_Help.html", "Solutions.html", "Oceans.html", "Search.html",
+        "World_Map.html", "Amazing_Facts.html",
+    )
+    copies = list(pages)
+    for name in hub_names:
+        copies.append(name)
+        copies.extend(f"{lang}/{name}" for lang in langs)
+    copies.extend([
+        "assets/data/edu.en.json", "assets/data/edu.fr.json", "assets/data/edu.es.json",
+        "assets/data/edu.ar.json", "assets/data/edu.it.json",
+        "assets/data/map.en.json", "assets/data/map.fr.json", "assets/data/map.es.json",
+        "assets/data/map.ar.json", "assets/data/map.it.json", "assets/data/map.he.json",
+        "assets/data/match.en.json", "assets/data/match.fr.json", "assets/data/match.es.json",
+        "assets/data/match.ar.json", "assets/data/match.it.json", "assets/data/match.he.json",
+        "assets/data/kids-world.en.json", "assets/data/kids-world.fr.json",
+        "assets/data/kids-world.es.json", "assets/data/kids-world.ar.json",
+        "assets/data/kids-world.it.json", "assets/data/kids-world.he.json",
+        "assets/data/solutions.json",
+        "assets/data/question-bank.csv",
+        "search/semantic-index.json",
+    ])
+    for rel in copies:
         path = root / rel
         if not path.exists():
-            # Temp checkouts used by the planted-value tests copy English pages only.
-            if "/" in rel and not (root / rel.split("/", 1)[0]).exists():
+            # Temp checkouts may omit a language folder or a data file that this tree does not ship.
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in langs and not (root / parent).exists():
                 continue
-            problems.append(f"POS-ITEM: missing public page {rel}")
+            if rel.startswith(("assets/data/", "search/")) and not path.exists():
+                # A planted-value checkout copies these files. If the source tree has the file
+                # and the checkout does not, the scan cannot see a stale copy.
+                if (Path(__file__).resolve().parent.parent / rel).exists() and root.resolve() != Path(__file__).resolve().parent.parent:
+                    problems.append(f"POS-ITEM: check copy missing from this checkout: {rel}")
+                continue
+            if rel in pages or rel in hub_names or rel == "Posidonia_Meadows.html":
+                problems.append(f"POS-ITEM: missing public page {rel}")
             continue
         text = path.read_text(encoding="utf-8")
         for stale in stale_public:
@@ -526,6 +571,28 @@ def check_posidonia_items(root):
                 break
         if rel == "Posidonia_Meadows.html" and 'content="noindex, follow"' not in text:
             problems.append("POS-ITEM: English Posidonia page lost its noindex hold")
+    # Translation values, not the historical English keys, must not republish the old claim.
+    for lang in langs:
+        path = root / "i18n" / f"{lang}.json"
+        if not path.exists():
+            if (root / "i18n").exists():
+                problems.append(f"POS-ITEM: missing translation file i18n/{lang}.json")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            problems.append(f"POS-ITEM: i18n/{lang}.json is not valid JSON")
+            continue
+        for key, val in data.items():
+            if not isinstance(val, str):
+                continue
+            for stale in stale_public:
+                if stale in val:
+                    problems.append(f"POS-ITEM: i18n/{lang}.json still translates a Posidonia claim as a whole-meadow age ({stale})")
+                    break
+            else:
+                continue
+            break
     return problems
 
 
@@ -898,7 +965,7 @@ def run(root, args):
                 P(f"  FAIL {msg}")
                 problems.append(msg)
         else:
-            P("  Pass: table, Task 1 key and rubric agree; citation destinations match the claim.")
+            P("  Pass: table, Task 1 key and rubric agree; citation destinations match the claim; published copies use the basal-core age.")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")

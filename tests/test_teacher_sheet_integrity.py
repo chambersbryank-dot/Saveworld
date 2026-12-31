@@ -64,12 +64,28 @@ class OverlayCannotWin(unittest.TestCase):
 class PlantedStaleValueFails(unittest.TestCase):
     def _checkout(self):
         td = Path(tempfile.mkdtemp(prefix="ts-gate-"))
-        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes", "assets/data", "i18n"):
             src = ROOT / rel
             if src.exists():
                 shutil.copytree(src, td / rel, dirs_exist_ok=True)
+        (td / "search").mkdir(exist_ok=True)
+        index = ROOT / "search/semantic-index.json"
+        if index.exists():
+            shutil.copy2(index, td / "search/semantic-index.json")
         for p in ROOT.glob("*.html"):
             shutil.copy2(p, td / p.name)
+        for lang in ("fr", "es", "ar", "it", "he"):
+            src_dir = ROOT / lang
+            if not src_dir.exists():
+                continue
+            (td / lang).mkdir(exist_ok=True)
+            for name in (
+                "Posidonia_Meadows.html", "Ways_to_Help.html", "Solutions.html",
+                "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
+            ):
+                src = src_dir / name
+                if src.exists():
+                    shutil.copy2(src, td / lang / name)
         return td
 
     def run_gate(self, root, *extra):
@@ -180,6 +196,40 @@ class PlantedStaleValueFails(unittest.TestCase):
             after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
             self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
             self.assertIn("genetics paper", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_arabic_posidonia_copy_fails(self):
+        """A corrected sheet must not hide the old meadow-age claim on an Arabic copy."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            path = td / "ar/Ways_to_Help.html"
+            text = path.read_text(encoding="utf-8")
+            planted = "يشكّل عشب البوسيدونيا المتوسطي (Posidonia oceanica) مروجًا عمر بعضها أكثر من 2000 عام، تخزّن الكربون في قاع البحر وتؤوي صغار الأسماك (CEAB-CSIC)."
+            path.write_text(text + planted, encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("ar/Ways_to_Help.html", after.stdout)
+            self.assertIn("whole-meadow age", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hebrew_posidonia_copy_fails(self):
+        """A corrected sheet must not hide the old meadow-age claim on a Hebrew copy."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            path = td / "he/World_Map.html"
+            text = path.read_text(encoding="utf-8")
+            planted = "עשב הים הים-תיכוני Posidonia oceanica יוצר כרי מרעה בני אלפי שנים שאוגרים פחמן בקרקעית הים (CEAB-CSIC)."
+            path.write_text(text + planted, encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("he/World_Map.html", after.stdout)
+            self.assertIn("whole-meadow age", after.stdout)
         finally:
             shutil.rmtree(td)
 
