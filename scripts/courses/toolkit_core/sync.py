@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bring the four general toolkit panels of every published course page to the shared source (TOOLKIT-001).
 
-    NODE_PATH=<folder with katex> python3 scripts/courses/toolkit_core/sync.py [Page ...]
+    NODE_PATH=<folder with katex 0.18.2> python3 scripts/courses/toolkit_core/sync.py [Page ...]
 
 Reads the pages to find the panels, changes only text inside them, and rewrites the course's shared formula file when a formula changed.
 Run it after a change in one of the three source modules or in extras.json, and after any rebuild of a page that has one of the panels.

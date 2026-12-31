@@ -2,337 +2,385 @@
   "quiz": [
     {
       "type": "mc",
-      "q": "La legge di velocità di combustione è…",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "In un motore solido, il carburante e l’ossidante sono…",
       "opts": [
-        "r = a P^n",
-        "r = P / a",
-        "r = constant",
-        "r = V_e"
-      ],
-      "ok": 0,
-      "why": "NASA TM X-52393.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "Una parete più sottile…",
-      "opts": [
-        "abbassa lo sforzo circonferenziale",
-        "non cambia lo sforzo",
-        "smette di bruciare",
-        "alza lo sforzo circonferenziale"
+        "pompati come liquidi",
+        "in due serbatoi",
+        "presi dall’aria",
+        "mescolati in un unico grano solido"
       ],
       "ok": 3,
-      "why": "S = P R / t.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "Una volta acceso, il grano brucia sulla superficie esposta.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Un rivestimento ablativo…",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "La legge della velocità di combustione è…",
       "opts": [
-        "è un refrigerante liquido",
-        "è l’accenditore",
-        "si decompone e si erode",
-        "non cambia mai forma"
+        "r = nPᵃ",
+        "r = aP + n",
+        "r = P/a",
+        "r = aPⁿ"
+      ],
+      "ok": 3,
+      "why": "Le costanti a e n appartengono a un dato propellente.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un esponente di combustione maggiore di 1 renderebbe il motore…",
+      "opts": [
+        "a pressione costante",
+        "impossibile da accendere",
+        "instabile",
+        "molto sicuro"
       ],
       "ok": 2,
-      "why": "NASA TM X-52393.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "Più pressione produrrebbe gas più in fretta di quanto l’ugello possa scaricarlo.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Il controllo vettoriale della spinta…",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un grano a combustione frontale dà…",
       "opts": [
-        "è l’impulso specifico",
-        "cambia la direzione della spinta",
-        "cambia solo la pressione di camera",
-        "è la legge di velocità di combustione"
-      ],
-      "ok": 1,
-      "why": "La definizione del rapporto.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "L’esponente della velocità di combustione è universale.",
-      "ok": false,
-      "why": "Quel rapporto dice che è una proprietà del propellente, in genere da 0,4 a quasi 1.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Una parete di involucro più sottile abbassa lo sforzo circonferenziale.",
-      "ok": false,
-      "why": "Lo sforzo è la pressione per il raggio fratto lo spessore, quindi una parete più sottile alza lo sforzo.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "L’ablazione significa che il rivestimento non cambia.",
-      "ok": false,
-      "why": "Quel rapporto dice che il materiale ablativo si decompone e si erode.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Un grano solido è una miscela di combustibile e ossidante che brucia senza un ossidante iniettato a parte. La sua velocità di combustione segue r = a Pⁿ, dove a e n dipendono dal propellente.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Un rapporto NASA del 1974 sull’analisi dei motori definisce lo spessore di web come lo spessore di propellente consumato in direzione normale alla superficie di combustione. A velocità costante, il tempo è il web diviso per r.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "La formula della NASA Glenn per la velocità di uscita ideale usa un solo rapporto dei calori specifici. Il calendario MIT 16.50 (CC BY-NC-SA) ha lezioni sul flusso in ugello di gas reagenti e sui calori specifici dipendenti dalla temperatura, perché un scarico reale non mantiene un solo gamma. Cambiare gamma nella formula NASA cambia la velocità. Quel confronto è una prova di sensitività, non una soluzione di flusso con reazione.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "L’involucro di un motore a propellente solido è di solito un cilindro il cui sforzo principale di parete è quello circonferenziale, S = P R<sub>c</sub> / t<sub>w</sub>. Una parete più sottile richiede quindi un materiale più resistente.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "tf",
-      "q": "Il controllo vettoriale della spinta cambia la direzione della spinta: una spinta F ruotata di un piccolo angolo δ ha una componente laterale F sin δ.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Grain»?",
-      "opts": [
-        "La carica solida combustibile-ossidante.",
-        "Brucia sulla faccia di testa.",
-        "Spessore consumato in direzione normale alla superficie.",
-        "S = P R_c / t_w."
-      ],
-      "ok": 0,
-      "why": "Grano: la carica solida combustibile-ossidante.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «End-burning»?",
-      "opts": [
-        "Spessore consumato in direzione normale alla superficie.",
-        "S = P R_c / t_w.",
-        "Rivestimento che si decompone e si erode.",
-        "Brucia sulla faccia di testa."
+        "una spinta molto alta e breve",
+        "una spinta che cresce fino all’esaurimento",
+        "nessuna spinta",
+        "una spinta bassa e quasi costante"
       ],
       "ok": 3,
-      "why": "Combustione di testa: brucia sulla faccia di testa.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "L’area in combustione resta la stessa ed è piccola.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «Web»?",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un grano con un foro centrale rotondo, che brucia verso l’esterno, ha un’area di combustione che…",
       "opts": [
-        "S = P R_c / t_w.",
-        "Rivestimento che si decompone e si erode.",
-        "Spessore consumato in direzione normale alla superficie.",
-        "Sterzare ruotando la spinta."
+        "diminuisce nel tempo",
+        "cresce nel tempo",
+        "resta costante",
+        "è nulla"
+      ],
+      "ok": 1,
+      "why": "Il foro si allarga. La spinta aumenta: si parla di combustione progressiva.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un foro a stella serve a…",
+      "opts": [
+        "alleggerire il motore",
+        "raffreddare l’involucro",
+        "mantenere quasi costante l’area di combustione",
+        "pilotare il razzo"
       ],
       "ok": 2,
-      "why": "Web: spessore consumato in direzione normale alla superficie.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "Le punte della stella bruciano mentre il cerchio cresce.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «Tensione circonferenziale»?",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Lo spessore di web è…",
       "opts": [
-        "Rivestimento che si decompone e si erode.",
-        "S = P R_c / t_w.",
-        "Sterzare ruotando la spinta.",
-        "La carica solida combustibile-ossidante."
+        "la larghezza dell’ugello nel punto più stretto",
+        "lo spessore dell’involucro metallico",
+        "la profondità di propellente bruciata",
+        "la lunghezza del motore"
+      ],
+      "ok": 2,
+      "why": "Si misura ad angolo retto rispetto alla superficie di combustione.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un web di 120 mm a 10 mm/s brucia per…",
+      "opts": [
+        "1.2 s",
+        "12 s",
+        "120 s",
+        "1200 s"
       ],
       "ok": 1,
-      "why": "Tensione circonferenziale: S = P R_c / t_w.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "120/10.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «Ablative»?",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "La tensione circonferenziale in un cilindro sottile è…",
       "opts": [
-        "Rivestimento che si decompone e si erode.",
-        "Sterzare ruotando la spinta.",
-        "La carica solida combustibile-ossidante.",
-        "Brucia sulla faccia di testa."
+        "PR/(2t)",
+        "Pt/R",
+        "PR/t",
+        "P/(Rt)"
+      ],
+      "ok": 2,
+      "why": "È il doppio della tensione longitudinale.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Raddoppiare il raggio dell’involucro a parità di pressione e parete moltiplica la tensione circonferenziale…",
+      "opts": [
+        "per due",
+        "per un mezzo",
+        "per quattro",
+        "per uno"
       ],
       "ok": 0,
-      "why": "Ablativo: rivestimento che si decompone e si erode.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "S è proporzionale a R.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Che cosa corrisponde a «TVC»?",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un rivestimento ablativo protegge l’ugello…",
       "opts": [
-        "La carica solida combustibile-ossidante.",
-        "Brucia sulla faccia di testa.",
-        "Spessore consumato in direzione normale alla superficie.",
-        "Sterzare ruotando la spinta."
+        "carbonizzandosi e consumandosi",
+        "restando freddo",
+        "riflettendo la luce",
+        "facendo circolare carburante"
+      ],
+      "ok": 0,
+      "why": "Anche i gas che libera portano via calore.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Una volta accesi, la maggior parte dei motori solidi…",
+      "opts": [
+        "si fermano a comando",
+        "non si possono regolare o spegnere facilmente",
+        "hanno bisogno di una turbopompa",
+        "bruciano per ore a una pressione di camera molto bassa"
+      ],
+      "ok": 1,
+      "why": "L’andamento della spinta è fissato dalla forma del grano.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Una spinta di 500 kN ruotata di 4° ha una forza laterale di circa…",
+      "opts": [
+        "500 kN",
+        "125 kN",
+        "2 kN",
+        "35 kN"
       ],
       "ok": 3,
-      "why": "CVS: sterzare ruotando la spinta.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "500 × sin 4° = 34.9.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     },
     {
       "type": "mc",
-      "q": "Quale termine corrisponde a «The solid fuel-oxidizer charge.»?",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Il controllo vettoriale della spinta cambia…",
       "opts": [
-        "Combustione di testa",
-        "Grano",
-        "Web",
-        "Tensione circonferenziale"
-      ],
-      "ok": 1,
-      "why": "Grano: la carica solida combustibile-ossidante.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
-      "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
-    },
-    {
-      "type": "mc",
-      "q": "Quale termine corrisponde a «Burns on the end face.»?",
-      "opts": [
-        "Combustione di testa",
-        "Web",
-        "Tensione circonferenziale",
-        "Ablativo"
+        "la direzione della spinta",
+        "l’intera rampa di lancio",
+        "la velocità della pompa che alimenta il motore",
+        "la composizione del carburante"
       ],
       "ok": 0,
-      "why": "Combustione di testa: brucia sulla faccia di testa.",
-      "topic": "Grani solidi, ugelli con reazione, involucri e controllo vettoriale della spinta",
+      "why": "Pilota il veicolo.",
       "src": "https://ntrs.nasa.gov/citations/19680010362",
-      "srcName": "NASA TM X-52393: Solid-propellant rocket systems (Lewis Research Center)"
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Un giunto cardanico permette a un motore…",
+      "opts": [
+        "di orientarsi",
+        "di bruciare carburante solido",
+        "di girare come una turbina",
+        "di riavviarsi"
+      ],
+      "ok": 0,
+      "why": "Molti motori liquidi pilotano in questo modo.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "A regime stazionario, nella camera…",
+      "opts": [
+        "il gas prodotto è uguale al gas che esce",
+        "non esce gas",
+        "la pressione è nulla",
+        "il grano smette di bruciare e la pressione cala"
+      ],
+      "ok": 0,
+      "why": "Se se ne produce più di quanto ne esce, la pressione sale.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "Usare un solo γ per lo scarico di un razzo reale è…",
+      "opts": [
+        "una regola valida solo per i solidi",
+        "un’approssimazione",
+        "un calcolo esatto",
+        "un metodo vietato"
+      ],
+      "ok": 1,
+      "why": "La miscela e i suoi calori specifici cambiano raffreddandosi.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "NASA TM X-52393 indica come pressione di camera tipica dei motori solidi…",
+      "opts": [
+        "14.7 psi",
+        "da 4 a 10 psi",
+        "da 400 a 1000 psi",
+        "40 000 psi"
+      ],
+      "ok": 2,
+      "why": "Il rapporto è della fine degli anni 1960.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "1000 psi, un raggio di 60 in e una parete di 0.5 in danno una tensione circonferenziale di…",
+      "opts": [
+        "500 psi",
+        "120 000 psi",
+        "30 000 psi",
+        "60 000 psi"
+      ],
+      "ok": 1,
+      "why": "1000 × 60/0.5.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
+    },
+    {
+      "type": "mc",
+      "topic": "Grani solidi, ugelli reattivi, involucri e vectoring della spinta",
+      "q": "L’isolante tra grano e involucro serve a…",
+      "opts": [
+        "reggere l’ugello",
+        "far bruciare più in fretta il grano vicino alla parete",
+        "aggiungere spinta",
+        "tenere il gas caldo lontano dalla parete"
+      ],
+      "ok": 3,
+      "why": "La parete perde resistenza quando si scalda.",
+      "src": "https://ntrs.nasa.gov/citations/19680010362",
+      "srcName": "NASA TM X-52393: Solid-propellant rocket systems"
     }
   ],
   "cards": [
     {
-      "f": "Grano",
-      "b": "La carica solida combustibile-ossidante."
+      "f": "Legge della velocità di combustione",
+      "b": "r = aPⁿ, con a e n da prove di quel propellente."
     },
     {
-      "f": "Combustione di testa",
-      "b": "Brucia sulla faccia di testa."
+      "f": "Gas prodotto da un grano",
+      "b": "ṁ = ρ A<sub>b</sub> r."
     },
     {
-      "f": "Web",
-      "b": "Spessore consumato in direzione normale alla superficie."
+      "f": "Tempo di combustione a velocità costante",
+      "b": "Web/r."
     },
     {
-      "f": "Tensione circonferenziale",
-      "b": "S = P R_c / t_w."
+      "f": "Pressione di camera a regime",
+      "b": "Varia come A<sub>b</sub>^(1/(1 − n))."
     },
     {
-      "f": "Ablativo",
-      "b": "Rivestimento che si decompone e si erode."
+      "f": "Perché n deve essere minore di 1",
+      "b": "Altrimenti la pressione cresce senza controllo."
     },
     {
-      "f": "TVC",
-      "b": "Sterzare ruotando la spinta."
+      "f": "Grano a combustione frontale",
+      "b": "Brucia come una candela: spinta bassa e costante."
     },
     {
-      "f": "L’esponente della velocità di combustione è universale.",
-      "b": "Quel rapporto dice che è una proprietà del propellente, in genere da 0,4 a quasi 1."
+      "f": "Grano a combustione interna",
+      "b": "Brucia verso l’esterno da un foro centrale: più area, più spinta."
     },
     {
-      "f": "Una parete di involucro più sottile abbassa lo sforzo circonferenziale.",
-      "b": "Lo sforzo è la pressione per il raggio fratto lo spessore, quindi una parete più sottile alza lo sforzo."
+      "f": "Progressiva, neutra, regressiva",
+      "b": "Una spinta che sale, resta costante o cala."
     },
     {
-      "f": "L’ablazione significa che il rivestimento non cambia.",
-      "b": "Quel rapporto dice che il materiale ablativo si decompone e si erode."
+      "f": "Tensione circonferenziale di un involucro sottile",
+      "b": "PR/t."
     },
     {
-      "f": "La legge di velocità di combustione è…",
-      "b": "r = a P^n"
+      "f": "Tensione longitudinale di un involucro",
+      "b": "PR/(2t), metà della tensione circonferenziale."
     },
     {
-      "f": "Una parete più sottile…",
-      "b": "alza lo sforzo circonferenziale"
+      "f": "Ablazione",
+      "b": "Il materiale si carbonizza, si decompone e porta via calore."
     },
     {
-      "f": "Un rivestimento ablativo…",
-      "b": "si decompone e si erode"
+      "f": "Raffreddamento rigenerativo",
+      "b": "Il carburante scorre nella parete prima di bruciare, nei motori liquidi."
     },
     {
-      "f": "Il controllo vettoriale della spinta…",
-      "b": "cambia la direzione della spinta"
+      "f": "Forza laterale di una spinta ruotata",
+      "b": "F sin δ."
     },
     {
-      "f": "Coefficienti di esempio, non un propellente nominato: a = 0,05 e n = 0,4, con P = 1000 psi (il vertice dell’intervallo tipico 400-1000 psi di quel rapporto). Trova la velocità di combustione.",
-      "b": "r = 0.792 in/s."
+      "f": "Modi per orientare la spinta",
+      "b": "Motore su giunto cardanico, ugello mobile, alette nel getto o iniezione di fluido."
     },
     {
-      "f": "Involucro di esempio: P = 1000 psi, R_c = 60 in, t_w = 0,5 in. Trova lo sforzo circonferenziale.",
-      "b": "S = 120,000 psi."
+      "f": "Accenditore",
+      "b": "Una piccola carica che accende il grano."
     },
     {
-      "f": "Una spinta di esempio di 1.000.000 lbf è ruotata di 5°. Trova la componente laterale.",
-      "b": "Circa 87.200 lbf."
+      "f": "Punti forti dei motori solidi",
+      "b": "Semplici, pronti subito, spinta molto alta."
     },
     {
-      "f": "Velocità di combustione se n = 0 e a = 0,05, a qualsiasi pressione?",
-      "b": "0,05 in/s. Il termine di pressione scompare."
+      "f": "Limiti dei motori solidi",
+      "b": "I<sub>sp</sub> più basso e poco controllo dopo l’accensione."
     },
     {
-      "f": "Su che cosa brucia un grano a combustione di testa?",
-      "b": "La faccia di testa, non un condotto interno. La classificazione del rapporto."
+      "f": "1 000 000 lbf ruotate di 5°",
+      "b": "Circa 87 200 lbf di forza laterale."
     },
     {
-      "f": "Perché un solo gamma non basta per un ugello con reazione?",
-      "b": "Composizione e temperatura cambiano i calori specifici, quindi gamma non è un solo numero. Il calendario MIT lo elenca come lezioni a sé."
+      "f": "Fattore di sicurezza",
+      "b": "Resistenza divisa per la tensione in esercizio."
     },
     {
-      "f": "Quando quel rapporto NASA dice che un rivestimento ablativo dell’ugello è accettabile?",
-      "b": "Quando le prestazioni non sono gravemente penalizzate da un cambiamento del contorno dell’ugello o dell’area di gola."
+      "f": "Controllo di sensibilità",
+      "b": "Cambia un dato e guarda di quanto si sposta la risposta."
     }
   ]
 }

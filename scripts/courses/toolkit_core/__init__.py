@@ -155,7 +155,12 @@ def katex(tex):
     """what stands inside <div class="crs-math">: the drawn formula, parked in its template"""
     if tex not in _KX:
         r = subprocess.run(['node', 'scripts/katex-render.cjs'], input=json.dumps([tex]), capture_output=True, text=True, check=True, cwd=ROOT).stdout
-        _KX[tex] = '<template class="crs-kx">' + json.loads(r)[0] + '</template>'
+        r = json.loads(r)[0]
+        # KaTeX 0.18 renamed its classes (strut -> katex-strut), and the site's stylesheet has only the new names: a formula drawn by an older KaTeX
+        # loses its layout on the page. The first version of this branch (ed9b0da2) had that fault in its four new formulas.
+        css = (ROOT / 'assets/vendor/katex/katex.min.css').read_text(encoding='utf-8')
+        assert '.katex-strut' in css and 'class="katex-strut"' in r and 'class="strut"' not in r, 'this KaTeX does not match assets/vendor/katex/katex.min.css: use the version in package.json (0.18.2)'
+        _KX[tex] = '<template class="crs-kx">' + r + '</template>'
     return _KX[tex]
 
 

@@ -398,6 +398,15 @@ def main():
         print(f'warn  {kind:14} {len(warnings[kind])}')
         for msg in warnings[kind][:30]:
             print('   ', msg)
+    # PAPA-001 (Dec 29, 2026): retiring papahanaumokuakea.gov/about links or 'three co-trustees' must not return
+    import subprocess
+    papa = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'papa-001-check.py')],
+                          capture_output=True, text=True)
+    print(papa.stdout.strip())
+    if papa.returncode != 0:
+        add(errors, 'papa-001', 'scripts/papa-001-check.py failed')
+        if papa.stderr.strip():
+            print(papa.stderr.strip())
     if not errors:
         print('SEO gate: pass')
         return 0

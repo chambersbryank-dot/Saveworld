@@ -1,304 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Atmósfera",
-   "q": "En la troposfera la temperatura baja aproximadamente…",
-   "why": "El gradiente de la NASA es 0.00649 °C/m.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "1 °C/km",
-    "6.5 °C/km",
-    "15 °C/km",
-    "0 °C/km"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Velocidad del sonido",
-   "q": "La velocidad del sonido a nivel del mar es de aproximadamente…",
-   "why": "√(1.4 × 287 × 288).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "100 m/s",
-    "340 m/s",
-    "1,000 m/s",
-    "3,000 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Atmósfera",
-   "q": "¿Qué fracción de la densidad a nivel del mar tiene el aire a 11 km?",
-   "why": "0.366/1.227.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "90%",
-    "60%",
-    "30%",
-    "5%"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "Velocidad del sonido",
-   "q": "El número de Mach es…",
-   "why": "La velocidad dividida entre la velocidad local del sonido.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "V × a",
-    "V/a",
-    "a/V",
-    "V²/a"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "La velocidad del sonido depende de la presión.",
-   "why": "En un gas ideal solo depende de la temperatura.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "En la atmósfera, hace cada vez más frío a medida que se sube.",
-   "why": "La temperatura se estabiliza por encima de 11 km y vuelve a subir más arriba en la estratosfera.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "Un aire menos denso siempre ayuda.",
-   "why": "Reduce la resistencia pero también la sustentación y el empuje de los motores, así que las alas deben volar más rápido o con coeficientes de sustentación más altos.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Atmósfera",
-   "q": "Un avión de pasajeros vuela a 230 m/s de velocidad verdadera a 11 km. ¿Cuál es su número de Mach?",
-   "why": "M ≈ 0.78.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 0.78,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Atmósfera",
-   "q": "Halla la densidad del aire a 11000 m con el modelo de la NASA (T = −56.46 °C, p = 22.72 kPa). Da la respuesta en kg/m³.",
-   "why": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, cerca del 30% del nivel del mar.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 0.366,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "num",
-   "topic": "Atmósfera",
-   "q": "Halla la temperatura a 1500 m en el modelo de la NASA. Da la respuesta en °C.",
-   "why": "T = 15.04 − 9.74 = 5.3 °C.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 5.3,
-   "tol": 0.2,
-   "unit": "°C"
-  },
-  {
-   "type": "num",
-   "topic": "Atmósfera",
-   "q": "¿Cuánto es Mach 2 a nivel del mar en m/s?",
-   "why": "2 × 340 = 680 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 680,
-   "tol": 5,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Atmósfera",
-   "q": "Halla la densidad a nivel del mar a partir de p = 101.40 kPa y T = 15.04 °C. Da la respuesta en kg/m³.",
-   "why": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 1.227,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "Halla T, p y ρ a 5000 m con el modelo de la NASA. T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% del nivel del mar).",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "Halla la velocidad del sonido a nivel del mar (15 °C) y a 11 km (−56.5 °C). 340 m/s y 295 m/s.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "Los aviones vuelan donde ocurren el tiempo y el clima. La NASA estudia las emisiones de los aviones con modelos informáticos, ensayos de combustión en laboratorio y pruebas de vuelo, porque lo que los motores liberan en altitud importa para la atmósfera.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "La misma física atmosférica permite que los satélites conviertan la radiación que miden en perfiles de temperatura del aire.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "Una atmósfera estándar es un modelo promedio ajustado a mediciones. En el modelo de la NASA la troposfera va desde el suelo hasta 11000 m, y la temperatura baja unos 6.5 °C por kilómetro.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "De 11 a 25 km (baja estratosfera) la temperatura del modelo es constante en −56.46 °C, mientras la presión sigue bajando exponencialmente.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "La densidad se obtiene de la ley de los gases ideales, ρ = p/(RT). A 11 km el aire tiene cerca del 30% de la densidad a nivel del mar.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmósfera",
-   "q": "La velocidad del sonido es a = √(γRT), así que solo depende de la temperatura. Número de Mach M = V/a.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Atmósfera estándar",
-   "b": "Modelo promedio de T, p, ρ según la altitud."
-  },
-  {
-   "f": "Troposfera",
-   "b": "Del suelo a ~11 km; la temperatura baja con la altura."
-  },
-  {
-   "f": "Gradiente térmico",
-   "b": "≈ 6.5 °C por km en la troposfera."
-  },
-  {
-   "f": "Ley de los gases ideales",
-   "b": "p = ρRT."
-  },
-  {
-   "f": "Velocidad del sonido",
-   "b": "a = √(γRT)."
-  },
-  {
-   "f": "Número de Mach",
-   "b": "M = V/a."
-  },
-  {
-   "f": "La velocidad del sonido depende de la presión.",
-   "b": "En un gas ideal solo depende de la temperatura."
-  },
-  {
-   "f": "Hace cada vez más frío a medida que se sube.",
-   "b": "La temperatura se estabiliza por encima de 11 km y vuelve a subir más arriba en la estratosfera."
-  },
-  {
-   "f": "Un aire menos denso siempre ayuda.",
-   "b": "Reduce la resistencia pero también la sustentación y el empuje de los motores, así que las alas deben volar más rápido o con coeficientes de sustentación más altos."
-  },
-  {
-   "f": "Halla T, p y ρ a 5000 m con el modelo de la NASA.",
-   "b": "T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% del nivel del mar)."
-  },
-  {
-   "f": "Halla la velocidad del sonido a nivel del mar (15 °C) y a 11 km (−56.5 °C).",
-   "b": "340 m/s y 295 m/s."
-  },
-  {
-   "f": "Un avión de pasajeros vuela a 230 m/s de velocidad verdadera a 11 km. ¿Cuál es su número de Mach?",
-   "b": "M ≈ 0.78."
-  },
-  {
-   "f": "Halla la densidad del aire a 11000 m con el modelo de la NASA (T = −56.46 °C, p = 22.72 kPa).",
-   "b": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, cerca del 30% del nivel del mar."
-  },
-  {
-   "f": "Halla la temperatura a 1500 m en el modelo de la NASA.",
-   "b": "T = 15.04 − 9.74 = 5.3 °C."
-  },
-  {
-   "f": "¿Cuánto es Mach 2 a nivel del mar en m/s?",
-   "b": "2 × 340 = 680 m/s."
-  },
-  {
-   "f": "Halla la densidad a nivel del mar a partir de p = 101.40 kPa y T = 15.04 °C.",
-   "b": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³."
-  },
-  {
-   "f": "Una atmósfera estándar es un modelo promedio ajustado a mediciones. En el modelo de la NASA la troposfera va desde el suelo hasta ____m, y la temperatura baja unos 6.5 °C por kilómetro.",
-   "b": "Una atmósfera estándar es un modelo promedio ajustado a mediciones. En el modelo de la NASA la troposfera va desde el suelo hasta 11000 m, y la temperatura baja unos 6.5 °C por kilómetro."
-  },
-  {
-   "f": "De ____a 25 km (baja estratosfera) la temperatura del modelo es constante en −56.46 °C, mientras la presión sigue bajando exponencialmente.",
-   "b": "De 11 a 25 km (baja estratosfera) la temperatura del modelo es constante en −56.46 °C, mientras la presión sigue bajando exponencialmente."
-  },
-  {
-   "f": "La densidad se obtiene de la ley de los gases ideales, ρ = p/(RT). A ____km el aire tiene cerca del 30% de la densidad a nivel del mar.",
-   "b": "La densidad se obtiene de la ley de los gases ideales, ρ = p/(RT). A 11 km el aire tiene cerca del 30% de la densidad a nivel del mar."
-  },
-  {
-   "f": "La velocidad del sonido es a = √(γRT), así que solo depende de la temperatura. Número de Mach M = V/a.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "Un aire menos denso implica menos resistencia a una velocidad dada, por eso los reactores vuelan alto, pero las alas y los motores aún necesitan suficiente aire para funcionar.",
-   "b": "Esto está escrito en la unidad."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "En la troposfera, la temperatura baja unos…",
+      "why": "El modelo de la NASA usa 0.00649 °C por metro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "6.5 °C por km",
+        "1 °C por km",
+        "15 °C por km",
+        "100 °C por km"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "La velocidad del sonido al nivel del mar (15 °C) es de unos…",
+      "why": "√(1.4 × 287 × 288) = 340 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "34 m/s",
+        "1 000 m/s",
+        "340 m/s",
+        "3 000 m/s"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "La densidad del aire a 11 km es, más o menos, ¿qué fracción de su valor al nivel del mar?",
+      "why": "0.366/1.227 = 0.30.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "el 5 %",
+        "el 60 %",
+        "el 30 %",
+        "el 90 %"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "Un avión vuela a velocidad verdadera V donde la velocidad del sonido es a. Su número de Mach es…",
+      "why": "El número de Mach compara la velocidad del avión con la velocidad local del sonido.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "V/a",
+        "a/V",
+        "V × a",
+        "V − a"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "En el aire, tratado como gas ideal, la velocidad del sonido depende…",
+      "why": "a = √(γRT), y γ y R son constantes para el aire.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "solo de la presión",
+        "solo de la densidad",
+        "de la velocidad del avión",
+        "solo de la temperatura"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "En el modelo de la NASA, ¿qué hace la temperatura entre 11 km y 25 km?",
+      "why": "Es la estratosfera inferior, a unos −56.5 °C en el modelo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Baja más rápido que por debajo de 11 km",
+        "Se mantiene constante",
+        "Sube hasta el valor al nivel del mar",
+        "Oscila arriba y abajo"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "Un avión vuela en aire menos denso a la misma velocidad y con el mismo ángulo de ataque. ¿Qué pasa?",
+      "why": "Las dos fuerzas son proporcionales a la densidad del aire.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Baja la resistencia, y también la sustentación",
+        "Baja la resistencia, pero crece la sustentación",
+        "Crecen la resistencia y la sustentación",
+        "Nada cambia"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "La velocidad del sonido al nivel del mar es 340 m/s. ¿Qué velocidad es Mach 2 allí?",
+      "why": "2 × 340 = 680 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "170 m/s",
+        "680 m/s",
+        "342 m/s",
+        "1 360 m/s"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "¿Qué fórmula da la densidad del aire a partir de la presión y la temperatura?",
+      "why": "Es la ley de los gases ideales p = ρRT, despejada para la densidad.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ρ = pRT",
+        "ρ = RT/p",
+        "ρ = p/(RT)",
+        "ρ = p + RT"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "¿Cuál es la velocidad del sonido a −56.5 °C (216.7 K)? Usa γ = 1.4 y R = 287 J/(kg·K).",
+      "why": "√(1.4 × 287 × 216.7) = 295 m/s. El aire más frío transmite el sonido más despacio.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "340 m/s",
+        "249 m/s",
+        "87 m/s",
+        "295 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "¿Cómo cambia la presión del aire desde el suelo hasta 25 km?",
+      "why": "La presión viene del peso del aire que hay encima, y siempre hay menos cuanto más arriba.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Baja hasta 11 km y luego se mantiene constante",
+        "Sube todo el camino",
+        "Es la misma a cualquier altura",
+        "Baja todo el camino"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "La troposfera es…",
+      "why": "La mayor parte del tiempo atmosférico ocurre en esta capa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la capa de 11 a 25 km en el modelo de la NASA",
+        "el borde del espacio, a unos 100 km",
+        "la capa más baja, que llega a unos 11 km en el modelo de la NASA",
+        "solo la capa de ozono"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "La densidad del aire es 0.738 kg/m³ a 5 000 m y 1.227 kg/m³ al nivel del mar. La razón es de cerca de…",
+      "why": "0.738/1.227 = 0.60.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "el 30 %",
+        "el 60 %",
+        "el 74 %",
+        "el 166 %"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "Un avión a Mach 1.2 vuela…",
+      "why": "Por encima de Mach 1, el vuelo es supersónico.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "más rápido que la velocidad local del sonido",
+        "más despacio que la velocidad local del sonido",
+        "exactamente a la velocidad del sonido",
+        "a 1.2 m/s"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Velocidad del sonido",
+      "q": "Dos reactores vuelan a la misma velocidad verdadera, uno al nivel del mar y otro a 11 km. ¿Cuál tiene el mayor número de Mach?",
+      "why": "La velocidad del sonido baja de unos 340 m/s a unos 295 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El del nivel del mar, porque allí el aire es más denso",
+        "El de 11 km, porque el sonido es más lento en aire más frío",
+        "El del nivel del mar, porque allí el sonido es más lento",
+        "Ninguno: el número de Mach solo depende de la velocidad verdadera"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmósfera",
+      "q": "Se calienta aire mientras su presión se mantiene. Su densidad…",
+      "why": "ρ = p/(RT): una T mayor da una densidad menor. Por eso en los días calurosos hacen falta carreras de despegue más largas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "sube",
+        "queda igual",
+        "se duplica",
+        "baja"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "num",
+      "topic": "Velocidad del sonido",
+      "q": "Un avión de línea vuela a 230 m/s de velocidad verdadera a 11 km, donde la velocidad del sonido es 295 m/s. ¿Cuál es su número de Mach?",
+      "why": "230/295 = 0.78.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.78,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Atmósfera",
+      "q": "Halla la densidad del aire a 11 000 m, donde T = 216.64 K y p = 22.72 kPa. Usa R = 0.2869 kJ/(kg·K) y da tu respuesta en kg/m³.",
+      "why": "22.72/(0.2869 × 216.64) = 0.366 kg/m³, cerca del 30 % del valor al nivel del mar.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.366,
+      "tol": 0.004,
+      "unit": "kg/m³"
+    },
+    {
+      "type": "num",
+      "topic": "Atmósfera",
+      "q": "En el modelo de la NASA, la temperatura es 15.04 °C al nivel del mar y baja 0.00649 °C por metro. Hállala a 1 500 m. Da tu respuesta en °C.",
+      "why": "15.04 − 0.00649 × 1 500 = 5.3 °C.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 5.3,
+      "tol": 0.1,
+      "unit": "°C"
+    },
+    {
+      "type": "num",
+      "topic": "Atmósfera",
+      "q": "Halla la densidad del aire al nivel del mar a partir de p = 101.40 kPa y T = 288.14 K. Usa R = 0.2869 kJ/(kg·K) y da tu respuesta en kg/m³.",
+      "why": "101.40/(0.2869 × 288.14) = 1.227 kg/m³.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 1.227,
+      "tol": 0.01,
+      "unit": "kg/m³"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Atmósfera estándar",
+      "b": "Un modelo medio de temperatura, presión y densidad a cada altura."
+    },
+    {
+      "f": "Troposfera",
+      "b": "La capa más baja, del suelo a unos 11 km. La temperatura baja con la altura."
+    },
+    {
+      "f": "Estratosfera inferior en el modelo de la NASA",
+      "b": "De 11 a 25 km, a −56.46 °C constantes."
+    },
+    {
+      "f": "Gradiente térmico",
+      "b": "Con qué rapidez baja la temperatura con la altura: unos 6.5 °C por km en la troposfera."
+    },
+    {
+      "f": "Ley de los gases ideales para el aire",
+      "b": "p = ρRT, con R = 287 J/(kg·K)."
+    },
+    {
+      "f": "Velocidad del sonido",
+      "b": "a = √(γRT), con γ = 1.4 para el aire."
+    },
+    {
+      "f": "Número de Mach",
+      "b": "M = V/a: velocidad verdadera dividida entre la velocidad local del sonido."
+    },
+    {
+      "f": "Densidad",
+      "b": "Masa de aire en cada metro cúbico, en kg/m³."
+    },
+    {
+      "f": "De qué depende la velocidad del sonido",
+      "b": "En el aire, tratado como gas ideal, solo de la temperatura."
+    },
+    {
+      "f": "Por qué baja la presión con la altura",
+      "b": "Hay menos aire encima que presione."
+    },
+    {
+      "f": "Densidad del aire al nivel del mar y a 11 km",
+      "b": "Unos 1.227 y 0.366 kg/m³."
+    },
+    {
+      "f": "Velocidad del sonido al nivel del mar y a 11 km",
+      "b": "Unos 340 y 295 m/s."
+    },
+    {
+      "f": "De Celsius a kelvin",
+      "b": "Sumar 273.15. Las leyes de los gases necesitan kelvin."
+    },
+    {
+      "f": "Número de Mach de un reactor a 230 m/s a 11 km",
+      "b": "230/295 = 0.78."
+    },
+    {
+      "f": "El aire a 5 000 m en el modelo de la NASA",
+      "b": "Unos −17.4 °C, 54.1 kPa y 0.738 kg/m³."
+    },
+    {
+      "f": "Por qué los reactores vuelan alto",
+      "b": "El aire menos denso significa menos resistencia a una velocidad dada."
+    },
+    {
+      "f": "El límite para volar cada vez más alto",
+      "b": "Las alas y los motores siguen necesitando aire suficiente para funcionar."
+    },
+    {
+      "f": "Día caluroso en un aeropuerto",
+      "b": "El aire más cálido es menos denso, así que las alas y los motores producen menos fuerza a la misma velocidad."
+    },
+    {
+      "f": "Subsónico y supersónico",
+      "b": "Por debajo de Mach 1, y por encima de Mach 1."
+    },
+    {
+      "f": "Cómo estudia la NASA las emisiones de los aviones",
+      "b": "Con modelos informáticos, ensayos de combustión en laboratorio y ensayos en vuelo."
+    }
+  ]
 }

@@ -1,298 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Forces",
-   "q": "En vol stabilisé en palier, la portance est égale…",
-   "why": "Les forces verticales s’équilibrent.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "à la poussée",
-    "à la traînée",
-    "au poids",
-    "zéro"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "Histoire",
-   "q": "Le Wright Flyer a volé pour la première fois le…",
-   "why": "17 décembre 1903, à Kitty Hawk.",
-   "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
-   "srcName": "Smithsonian",
-   "opts": [
-    "1899",
-    "1903",
-    "1911",
-    "1927"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Conception",
-   "q": "Une étude de compromis…",
-   "why": "Elle classe les options de façon systématique.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "choisit la pièce la moins chère",
-    "compare des options selon des critères pondérés",
-    "teste un prototype jusqu’à la rupture",
-    "se fait après les essais en vol"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Conception",
-   "q": "La première étape du processus de conception est…",
-   "why": "Les exigences déterminent tout ce qui suit.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "les plans détaillés",
-    "la mission et les exigences",
-    "l’essai en vol",
-    "le choix d’un moteur"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Les ingénieurs conçoivent d’abord l’avion, puis lui trouvent une mission.",
-   "why": "La mission et ses exigences viennent en premier.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "En vol en palier, la poussée doit équilibrer le poids.",
-   "why": "La poussée équilibre la traînée ; la portance équilibre le poids.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Gagner un peu de masse n’économise que cette masse.",
-   "why": "Les gains de masse se cumulent via la taille de l’aile, la traînée et le carburant.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Forces",
-   "q": "Un avion léger de 1100 kg vole en croisière en palier. Quelle portance son aile doit-elle produire ? Donnez la réponse en N.",
-   "why": "10,791 N ≈ 10.8 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 10791,
-   "tol": 50,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Forces",
-   "q": "Le premier vol du Wright Flyer a couvert 36 m en 12 s. Quelle était sa vitesse sol moyenne ? Donnez la réponse en m/s.",
-   "why": "3 m/s par rapport au sol. Il volait face à un fort vent de face, donc sa vitesse air était bien plus élevée.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 3,
-   "tol": 0.05,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Forces",
-   "q": "Un avion de ligne de masse 70000 kg vole en croisière en palier. Trouvez sa portance. Donnez la réponse en N.",
-   "why": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 686700,
-   "tol": 500,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Forces",
-   "q": "En croisière en palier, les moteurs d’un avion fournissent 30 kN de poussée. Quelle est sa traînée ?",
-   "why": "30 kN, car la poussée équilibre la traînée en vol stabilisé.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": 30,
-   "tol": 0.5,
-   "unit": "kN"
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Pourquoi les frères Wright ont-ils construit une soufflerie ? Les données de portance publiées n’étaient pas fiables, alors ils ont mesuré eux-mêmes de nombreuses formes d’aile : tester avant de construire est le cœur du processus de conception.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Deux concepts d’aile sont notés sur 10 pour le coût (poids 0.3), l’efficacité (0.5) et la facilité de construction (0.2). Le concept A obtient 8, 6, 9 ; B obtient 5, 9, 6. Lequel l’emporte ? Égalité à 7.2 : l’équipe devrait tester les deux ou revoir les pondérations dont elle est le moins sûre.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Les priorités de conception évoluent avec l’époque. Les exigences pour les nouveaux avions incluent désormais la consommation de carburant et les émissions, de sorte que les mêmes outils d’étude de compromis pèsent le climat au même titre que le coût et les performances.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "La NASA cite trois grandes voies pour rendre l’aviation durable : une technologie aéronautique efficace, les carburants d’aviation durables, et de meilleures opérations et infrastructures.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Le 17 décembre 1903, le Wright Flyer a effectué un vol de 12 secondes sur 36 m (120 ft) ; le meilleur vol de la journée a couvert 260 m (852 ft) en 59 secondes. Les Wright ont réussi en testant : ils ont construit des planeurs et leur propre soufflerie avant d’ajouter un moteur.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Toute conception commence par une mission : charge utile, distance ou orbite, coût, sécurité. Les exigences traduisent la mission en nombres que la conception doit respecter.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "La conception est itérative : croquis du concept, dimensionnement, analyse, essai, nouvelle conception. Une étude de compromis compare les options selon des critères pondérés.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "Quatre forces agissent sur un avion : la portance, le poids, la poussée et la traînée. En vol stabilisé en palier, portance = poids et poussée = traînée.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Forces",
-   "q": "La masse s’accumule : une structure supplémentaire exige plus de portance, une aile plus grande, plus de traînée, plus de carburant, et encore plus de masse.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Exigences",
-   "b": "Objectifs mesurables qu’une conception doit atteindre."
-  },
-  {
-   "f": "Étude de compromis",
-   "b": "Comparaison pondérée des options de conception."
-  },
-  {
-   "f": "Cycle de conception",
-   "b": "Concept → préliminaire → conception détaillée → essai → itération."
-  },
-  {
-   "f": "Wright Flyer",
-   "b": "Premiers vols motorisés et contrôlés d’un avion, 17 déc. 1903."
-  },
-  {
-   "f": "Spirale de la masse",
-   "b": "Une masse supplémentaire fait grossir toute la conception."
-  },
-  {
-   "f": "Les ingénieurs conçoivent d’abord l’avion, puis lui trouvent une mission.",
-   "b": "La mission et ses exigences viennent en premier."
-  },
-  {
-   "f": "En vol en palier, la poussée doit équilibrer le poids.",
-   "b": "La poussée équilibre la traînée ; la portance équilibre le poids."
-  },
-  {
-   "f": "Gagner un peu de masse n’économise que cette masse.",
-   "b": "Les gains de masse se cumulent via la taille de l’aile, la traînée et le carburant."
-  },
-  {
-   "f": "Un avion léger de 1100 kg vole en croisière en palier. Quelle portance son aile doit-elle produire ?",
-   "b": "10,791 N ≈ 10.8 kN."
-  },
-  {
-   "f": "Deux concepts d’aile sont notés sur 10 pour le coût (poids 0.3), l’efficacité (0.5) et la facilité de construction (0.2). Le concept A obtient 8, 6, 9 ; B obtient 5, 9, 6. Lequel l’emporte ?",
-   "b": "Égalité à 7.2 : l’équipe devrait tester les deux ou revoir les pondérations dont elle est le moins sûre."
-  },
-  {
-   "f": "Le premier vol du Wright Flyer a couvert 36 m en 12 s. Quelle était sa vitesse sol moyenne ?",
-   "b": "3 m/s par rapport au sol. Il volait face à un fort vent de face, donc sa vitesse air était bien plus élevée."
-  },
-  {
-   "f": "Un avion de ligne de masse 70000 kg vole en croisière en palier. Trouvez sa portance.",
-   "b": "L = 70,000 × 9.81 = 686,700 N ≈ 687 kN."
-  },
-  {
-   "f": "En croisière en palier, les moteurs d’un avion fournissent 30 kN de poussée. Quelle est sa traînée ?",
-   "b": "30 kN, car la poussée équilibre la traînée en vol stabilisé."
-  },
-  {
-   "f": "Pourquoi les frères Wright ont-ils construit une soufflerie ?",
-   "b": "Les données de portance publiées n’étaient pas fiables, alors ils ont mesuré eux-mêmes de nombreuses formes d’aile : tester avant de construire est le cœur du processus de conception."
-  },
-  {
-   "f": "Le 17 décembre 1903, le Wright Flyer a effectué un vol de 12 secondes sur 36 m (120 ft) ; le meilleur vol de la journée a couvert 260 m (852 ft) en 59 secondes. Les Wright ont réussi en testant",
-   "b": "ils ont construit des planeurs et leur propre soufflerie avant d’ajouter un moteur."
-  },
-  {
-   "f": "Toute conception commence par une mission",
-   "b": "charge utile, distance ou orbite, coût, sécurité. Les exigences traduisent la mission en nombres que la conception doit respecter."
-  },
-  {
-   "f": "La conception est itérative",
-   "b": "croquis du concept, dimensionnement, analyse, essai, nouvelle conception. Une étude de compromis compare les options selon des critères pondérés."
-  },
-  {
-   "f": "Quatre forces agissent sur un avion",
-   "b": "la portance, le poids, la poussée et la traînée. En vol stabilisé en palier, portance = poids et poussée = traînée."
-  },
-  {
-   "f": "La masse s’accumule",
-   "b": "une structure supplémentaire exige plus de portance, une aile plus grande, plus de traînée, plus de carburant, et encore plus de masse."
-  },
-  {
-   "f": "La NASA cite trois grandes voies pour rendre l’aviation durable",
-   "b": "une technologie aéronautique efficace, les carburants d’aviation durables, et de meilleures opérations et infrastructures."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Forces",
+      "q": "En vol horizontal stabilisé, la portance est égale…",
+      "why": "Rien n’accélère vers le haut ou vers le bas : les forces verticales s’équilibrent donc.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "à la poussée",
+        "à la traînée",
+        "à zéro",
+        "au poids"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Histoire",
+      "q": "Le premier vol du Wright Flyer a eu lieu en…",
+      "why": "Le 17 décembre 1903, à Kitty Hawk, en Caroline du Nord.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "1903",
+        "1890",
+        "1914",
+        "1927"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Une étude de compromis…",
+      "why": "Elle transforme un choix en notes que l’équipe peut vérifier et discuter.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "vend des avions aux compagnies aériennes",
+        "teste un moteur terminé",
+        "compare des options selon des critères pondérés",
+        "fixe le prix du carburant"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "La première étape du processus de conception consiste à…",
+      "why": "Tous les choix suivants sont jugés selon les exigences.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "choisir la peinture et les sièges",
+        "construire le premier prototype volant",
+        "définir la mission et ses exigences",
+        "choisir le fournisseur du moteur"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Laquelle de ces phrases est une exigence et non un choix de conception ?",
+      "why": "Une exigence dit ce que l’avion doit faire. Les trois autres sont des façons d’y parvenir.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Transporter 150 passagers sur 3 000 km",
+        "Utiliser une aile en flèche",
+        "Placer les moteurs à l’arrière",
+        "Construire le fuselage en aluminium"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Forces",
+      "q": "En vol horizontal stabilisé, quelle force la poussée équilibre-t-elle ?",
+      "why": "La poussée et la traînée sont les deux forces horizontales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La portance",
+        "Le poids",
+        "La somme de la portance et du poids",
+        "La traînée"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Des ingénieurs ajoutent de la structure à une aile. Que se passe-t-il en général ensuite ?",
+      "why": "Les concepteurs parlent de spirale de masse. Elle marche aussi dans l’autre sens : gagner de la masse en fait gagner encore.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Seule l’aile s’alourdit, rien d’autre ne change",
+        "Il faut plus de portance, de traînée et de carburant : l’avion grossit donc encore",
+        "La traînée baisse, car les avions lourds sont plus stables",
+        "L’avion a besoin de moins de carburant pour le même trajet"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Histoire",
+      "q": "Pourquoi les frères Wright ont-ils construit une soufflerie ?",
+      "why": "Ils ont mesuré eux-mêmes de nombreuses formes d’aile avant de construire le Flyer.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "Les données de portance publiées n’étaient pas fiables",
+        "C’était moins cher que de construire un cerf-volant",
+        "Ils en avaient besoin pour tester leur moteur",
+        "La loi en exigeait une avant tout vol"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Un concept obtient 8 pour le coût (poids 0.3), 6 pour l’efficacité (poids 0.5) et 9 pour la facilité de construction (poids 0.2). Quelle est sa note pondérée ?",
+      "why": "8 × 0.3 + 6 × 0.5 + 9 × 0.2 = 2.4 + 3.0 + 1.8 = 7.2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "7.7",
+        "7.2",
+        "6.9",
+        "23"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Un essai montre qu’une conception ne respecte pas une de ses exigences. Que fait normalement l’équipe ?",
+      "why": "La conception est une boucle : chaque passage rapproche l’avion de ses exigences.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Retirer l’essai du programme",
+        "Commencer à construire l’avion pour les clients",
+        "Modifier la conception, puis l’analyser et la tester de nouveau",
+        "Garder la conception et cacher le résultat"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Climat",
+      "q": "Laquelle de ces voies est l’une des trois voies de la NASA vers une aviation durable ?",
+      "why": "Les deux autres sont une technologie d’avion efficace et de meilleures opérations et infrastructures.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-aviation/",
+      "srcName": "NASA",
+      "opts": [
+        "Des réservoirs de carburant plus grands",
+        "Des moteurs plus bruyants",
+        "Des itinéraires plus longs",
+        "Du carburant d’aviation durable"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Histoire",
+      "q": "Le plus long vol des Wright du 17 décembre 1903 a couvert 260 m en 59 s. Quelle a été sa vitesse moyenne par rapport au sol ?",
+      "why": "260/59 = 4.4 m/s. Un fort vent de face rendait la vitesse par rapport à l’air bien plus grande.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "opts": [
+        "3.0 m/s",
+        "8.8 m/s",
+        "15 m/s",
+        "4.4 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Forces",
+      "q": "Un avion est en vol horizontal stabilisé. Le pilote porte la poussée au-dessus de la traînée et garde l’altitude. Au début, l’avion…",
+      "why": "Les forces horizontales ne s’équilibrent plus : l’avion accélère jusqu’à ce que la traînée ait augmenté d’autant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ralentit",
+        "garde la même vitesse",
+        "accélère",
+        "perd son poids"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Les poids d’une étude de compromis doivent avoir pour somme 1. Deux des trois poids sont 0.5 et 0.2. Quel est le troisième ?",
+      "why": "1 − 0.5 − 0.2 = 0.3.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "0.1",
+        "0.3",
+        "0.7",
+        "1.7"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Conception",
+      "q": "Deux concepts sont à égalité dans une étude de compromis. Quelle est une bonne étape suivante ?",
+      "why": "Une égalité signifie que les notes ne suffisent pas à trancher ; une meilleure information le peut.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Tester les deux, ou revoir les poids dont l’équipe est la moins sûre",
+        "Choisir celui qui a été dessiné en premier",
+        "Faire la moyenne des deux dessins",
+        "Annuler le projet, car une égalité est un échec"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Forces",
+      "q": "Quelle liste nomme les quatre forces qui s’exercent sur un avion en vol ?",
+      "why": "La vitesse, l’altitude, la puissance et la masse volumique comptent, mais ce ne sont pas des forces.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Portance, vitesse, poussée, altitude",
+        "Portance, poids, poussée, traînée",
+        "Masse, poids, puissance, traînée",
+        "Pression, masse volumique, portance, carburant"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "Forces",
+      "q": "Un avion léger de 1 100 kg vole en croisière horizontale. Quelle portance son aile doit-elle produire ? Prenez g = 9.81 m/s² et donnez votre réponse en N.",
+      "why": "1 100 × 9.81 = 10 791 N, soit environ 10.8 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 10791,
+      "tol": 60,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Histoire",
+      "q": "Le premier vol du Wright Flyer a couvert 36 m en 12 s. Quelle a été sa vitesse moyenne par rapport au sol ? Donnez votre réponse en m/s.",
+      "why": "36/12 = 3 m/s. Il volait contre un fort vent de face : sa vitesse par rapport à l’air était donc bien plus grande.",
+      "src": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "srcName": "Smithsonian",
+      "ok": 3,
+      "tol": 0.05,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Forces",
+      "q": "Un avion de ligne de masse 70 000 kg vole en croisière horizontale. Trouvez sa portance. Prenez g = 9.81 m/s² et donnez votre réponse en N.",
+      "why": "70 000 × 9.81 = 686 700 N, soit environ 687 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 686700,
+      "tol": 4000,
+      "unit": "N"
+    },
+    {
+      "type": "num",
+      "topic": "Forces",
+      "q": "En croisière horizontale, les moteurs d’un avion fournissent 30 kN de poussée. Quelle est sa traînée ? Donnez votre réponse en kN.",
+      "why": "30 kN, car la poussée équilibre la traînée en vol horizontal stabilisé.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "srcName": "NASA Glenn",
+      "ok": 30,
+      "tol": 0.1,
+      "unit": "kN"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Exigence",
+      "b": "Un objectif mesurable qu’une conception doit atteindre."
+    },
+    {
+      "f": "Étude de compromis",
+      "b": "Une comparaison d’options de conception avec des notes pondérées."
+    },
+    {
+      "f": "Le cycle de conception",
+      "b": "Concept, avant-projet, conception détaillée, essai, puis améliorer et recommencer."
+    },
+    {
+      "f": "Wright Flyer",
+      "b": "Il a réalisé les premiers vols d’avion motorisés et contrôlés, le 17 décembre 1903."
+    },
+    {
+      "f": "Spirale de masse",
+      "b": "Un poids supplémentaire exige plus de portance, de traînée et de carburant, qui ajoutent encore du poids."
+    },
+    {
+      "f": "Portance",
+      "b": "La force qui soutient un avion, à angle droit avec l’air qui arrive."
+    },
+    {
+      "f": "Traînée",
+      "b": "La force de l’air qui freine un avion."
+    },
+    {
+      "f": "Poussée",
+      "b": "La force vers l’avant produite par une hélice, un réacteur ou une fusée."
+    },
+    {
+      "f": "Poids d’une masse m",
+      "b": "W = mg, avec g = 9.81 m/s² près du sol."
+    },
+    {
+      "f": "Deux équilibres en vol horizontal stabilisé",
+      "b": "La portance égale le poids, et la poussée égale la traînée."
+    },
+    {
+      "f": "Qu’est-ce qui vient en premier : la mission ou l’avion ?",
+      "b": "La mission. Ses exigences façonnent l’avion."
+    },
+    {
+      "f": "Charge utile",
+      "b": "Ce que l’avion est construit pour transporter : personnes, fret ou instruments."
+    },
+    {
+      "f": "Note pondérée",
+      "b": "Multiplier chaque note par son poids, puis additionner les résultats."
+    },
+    {
+      "f": "Portance nécessaire à un avion de 1 100 kg en vol horizontal",
+      "b": "1 100 × 9.81 = 10 791 N, soit environ 10.8 kN."
+    },
+    {
+      "f": "Pourquoi les Wright ont construit une soufflerie",
+      "b": "Les données de portance publiées n’étaient pas fiables : ils ont donc mesuré eux-mêmes des formes d’aile."
+    },
+    {
+      "f": "Premier et meilleur vol du 17 décembre 1903",
+      "b": "36 m en 12 s, et 260 m en 59 s."
+    },
+    {
+      "f": "Les trois voies de la NASA vers une aviation durable",
+      "b": "Des avions efficaces, du carburant d’aviation durable, et de meilleures opérations et infrastructures."
+    },
+    {
+      "f": "Pourquoi les exigences s’écrivent avec des nombres",
+      "b": "Pour qu’un essai puisse montrer si chacune est respectée."
+    },
+    {
+      "f": "Itération",
+      "b": "Refaire la boucle de conception avec ce que le dernier passage a appris."
+    },
+    {
+      "f": "Poussée supérieure à la traînée en vol horizontal",
+      "b": "L’avion accélère."
+    }
+  ]
 }

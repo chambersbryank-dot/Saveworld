@@ -1,0 +1,29 @@
+{
+ "sheet": "Kelp_Forests",
+ "source": "data/teacher-sheets/en/Kelp_Forests.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "KELP-REMAIN",
+   "ledger_id": "AMD-KELP-001",
+   "inputs": {
+    "later_km2": 2,
+    "reference_km2": 14.9
+   },
+   "formula": "later_km2 / reference_km2",
+   "units": "fraction remaining",
+   "expected": 0.1342281879194631,
+   "rounding": {
+    "decimals": 3
+   },
+   "rounded_expected": 0.134,
+   "wrong_patterns": [
+    "2\\s*÷\\s*50\\s*=\\s*0[.,]04"
+   ],
+   "correct_patterns": [
+    "13[.,]5\\s*%|13[.,]4\\s*%"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}

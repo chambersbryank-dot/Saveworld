@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "What should you find first when you size a structural part?",
+      "opts": [
+        "The date of the review",
+        "The hardest load it will ever see",
+        "The color of its coating",
+        "The cheapest material"
+      ],
+      "ok": 1,
+      "why": "The load decides. The material comes after it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A drone of 5.0 kg pulls up with a load factor of 3. The wing must carry about…",
+      "opts": [
+        "49 N",
+        "15 N",
+        "147 N",
+        "1,470 N"
+      ],
+      "ok": 2,
+      "why": "3 × 5.0 × 9.81 = 147.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "The strength is 300 MPa, the stress is 100 MPa and the safety factor is 1.5. The margin of safety is…",
+      "opts": [
+        "1.0",
+        "2.0",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 0,
+      "why": "300/150 − 1 = 1.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A margin of safety is −0.1. What does it mean?",
+      "opts": [
+        "The part is 10% too strong",
+        "The part does not meet the standard",
+        "The load was left out",
+        "The part is exactly right"
+      ],
+      "ok": 1,
+      "why": "Below zero, the strength does not cover the load with its factor.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "Where should a safety factor come from?",
+      "opts": [
+        "From a named standard",
+        "From the color code of the part",
+        "From the lowest offer",
+        "From the last page of the report"
+      ],
+      "ok": 0,
+      "why": "Then others can check that it fits the case.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "Which part of an airplane wing usually has the largest bending moment?",
+      "opts": [
+        "The trailing edge",
+        "It is the same everywhere",
+        "The tip",
+        "The middle, where the halves meet"
+      ],
+      "ok": 3,
+      "why": "All the lift farther out acts on the middle.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A flat bracket is made half as thick. Its bending stress becomes…",
+      "opts": [
+        "4 times as large",
+        "half as large",
+        "8 times as large",
+        "2 times as large"
+      ],
+      "ok": 0,
+      "why": "The stress goes with 1/t².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "Why is the rocket ride often the hardest moment for a satellite?",
+      "opts": [
+        "Strong vibration shakes every part",
+        "The Sun is brighter there",
+        "The radio is switched on",
+        "The battery is empty"
+      ],
+      "ok": 0,
+      "why": "Once in orbit, the structure carries almost no load.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A vibration has 10 g rms. The peak that is commonly used for design is…",
+      "opts": [
+        "10 g",
+        "100 g",
+        "20 g",
+        "30 g"
+      ],
+      "ok": 3,
+      "why": "Three times the rms value.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "How does a satellite lose heat to empty space?",
+      "opts": [
+        "By wind",
+        "By contact with cold air",
+        "By radiation",
+        "By boiling water"
+      ],
+      "ok": 2,
+      "why": "There is no air to carry the heat away.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A satellite takes in as much heat as it gives off. Its temperature…",
+      "opts": [
+        "swings every second",
+        "rises without end",
+        "falls to zero",
+        "stays constant"
+      ],
+      "ok": 3,
+      "why": "Balance of heat means a steady temperature.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A surface with high emissivity…",
+      "opts": [
+        "takes in no sunlight",
+        "cannot be painted",
+        "gives off heat well",
+        "is always black"
+      ],
+      "ok": 2,
+      "why": "Emissivity describes how well it radiates.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A battery warms by 8 °C in flight, starts at 30 °C and has a limit of 60 °C. How much room is left?",
+      "opts": [
+        "52 °C",
+        "8 °C",
+        "30 °C",
+        "22 °C"
+      ],
+      "ok": 3,
+      "why": "60 − 38 = 22.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "What decides whether a preliminary design review is passed?",
+      "opts": [
+        "All parts have been bought",
+        "The report has 100 pages",
+        "The concept meets its requirements with margin",
+        "Nobody asked a question"
+      ],
+      "ok": 2,
+      "why": "The details follow later.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "Which margins deserve the most time in a review?",
+      "opts": [
+        "The thinnest ones",
+        "The ones with round numbers",
+        "All of them equally",
+        "The largest ones"
+      ],
+      "ok": 0,
+      "why": "That is where the design is most likely to fail.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A wing tip bends up 10 cm in a sharp pull-up, and the margin of safety is 0.3. What does this tell you?",
+      "opts": [
+        "The wing is about to break",
+        "The wing bends but holds",
+        "The load was not applied",
+        "The spar is made of steel"
+      ],
+      "ok": 1,
+      "why": "Bending and breaking are different questions.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A satellite cools from 18 °C to 1 °C in each shadow. Its battery must stay above 0 °C. What is wise?",
+      "opts": [
+        "Remove the battery",
+        "Add a heater and insulation",
+        "Launch it in summer",
+        "Do nothing, because 1 is above 0"
+      ],
+      "ok": 1,
+      "why": "The estimate is rough, and one degree is no margin.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A tube gets a slightly larger diameter with the same wall. What happens to its bending strength?",
+      "opts": [
+        "It doubles the mass",
+        "It grows, for little extra mass",
+        "It does not change",
+        "It falls"
+      ],
+      "ok": 1,
+      "why": "Material far from the center line works hardest.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "NASA’s standard for metal flight parts that are themselves tested asks for a factor against breaking of…",
+      "opts": [
+        "4.0",
+        "1.0",
+        "1.4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "NASA-STD-5001B lists 1.4 for ultimate strength.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Structure and Heat",
+      "q": "A reviewer asks about a number that you cannot explain. What is the best answer?",
+      "opts": [
+        "“The computer says so.”",
+        "“That is not important.”",
+        "“Please ask something else.”",
+        "“I don’t know yet. I will find out by Friday.”"
+      ],
+      "ok": 3,
+      "why": "An open point with a date is worth more than a guess.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "First question for a structure",
+      "b": "What is the hardest moment?"
+    },
+    {
+      "f": "Load factor",
+      "b": "The load as a multiple of the weight."
+    },
+    {
+      "f": "Moment in the middle of a wing",
+      "b": "(n W/2) × 4/(3π) × half span, for elliptic lift."
+    },
+    {
+      "f": "Bending stress",
+      "b": "σ = M c/I."
+    },
+    {
+      "f": "Margin of safety",
+      "b": "σ<sub>allow</sub>/(FS × σ) − 1. Not below zero."
+    },
+    {
+      "f": "Safety factor for aircraft",
+      "b": "1.5 on the breaking strength."
+    },
+    {
+      "f": "NASA factors for tested metal flight parts",
+      "b": "1.25 on yielding and 1.4 on breaking."
+    },
+    {
+      "f": "Thin bracket",
+      "b": "Half the thickness, four times the stress."
+    },
+    {
+      "f": "Peak from vibration",
+      "b": "Three times the rms value."
+    },
+    {
+      "f": "Natural frequency",
+      "b": "Shaking at this rhythm makes a part swing the most."
+    },
+    {
+      "f": "Heat in space",
+      "b": "Leaves only as radiation."
+    },
+    {
+      "f": "Steady temperature",
+      "b": "Heat in = heat out: T = (Q/(ε σ<sub>SB</sub> A))^(1/4)."
+    },
+    {
+      "f": "Emissivity and absorptivity",
+      "b": "How well a surface gives off heat, and how much sunlight it takes in."
+    },
+    {
+      "f": "Most sensitive part",
+      "b": "Often the battery."
+    },
+    {
+      "f": "Heat in a battery",
+      "b": "Current² × resistance."
+    },
+    {
+      "f": "Page of margins",
+      "b": "Need, value and margin for every main requirement."
+    },
+    {
+      "f": "Preliminary design review",
+      "b": "Can this concept meet its requirements with margin?"
+    },
+    {
+      "f": "Thinnest margins",
+      "b": "Name two, and bring a plan for each."
+    },
+    {
+      "f": "“Go on, with conditions”",
+      "b": "A normal result of a review. Each condition gets an owner and a date."
+    },
+    {
+      "f": "A wing that bends",
+      "b": "Is not a wing that breaks. Check the stress."
+    }
+  ]
+}

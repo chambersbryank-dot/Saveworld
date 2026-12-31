@@ -1,0 +1,27 @@
+{
+ "sheet": "Tsunami_Early_Warning",
+ "source": "data/teacher-sheets/en/Tsunami_Early_Warning.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "TSU-SIXTH",
+   "ledger_id": "AMD-TSU-001",
+   "inputs": {
+    "interval_s": 15,
+    "sample_index": 5
+   },
+   "formula": "interval_s * sample_index",
+   "units": "s",
+   "expected": 75,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 75,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "75 seconds"
+   ],
+   "require_correct_in_english": false
+  }
+ ]
+}

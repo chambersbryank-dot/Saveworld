@@ -1,300 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "الصواريخ",
-   "q": "تعتمد Δv على نسبة الكتلة عبر…",
-   "why": "ln(m₀/m_f).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "opts": [
-    "مربع",
-    "لوغاريتم",
-    "جذر تربيعي",
-    "خط مستقيم"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "الصواريخ",
-   "q": "يفيد التقسيم إلى مراحل لأنه…",
-   "why": "الخزانات الفارغة لم تعد بحاجة إلى تسريع.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "opts": [
-    "يرفع I_sp",
-    "يتخلص من الكتلة الميتة",
-    "يضيف هواءً",
-    "يخفض الجاذبية"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "الصواريخ",
-   "q": "للإقلاع، يجب أن تكون نسبة الدفع إلى الوزن…",
-   "why": "يجب أن يتجاوز الدفع الوزن.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
-   "srcName": "ناسا غلين",
-   "opts": [
-    "< 1",
-    "> 1",
-    "= 0",
-    "1 تمامًا"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "الصواريخ",
-   "q": "سرعة العادم الفعلية عند I_sp = 300 s تقارب…",
-   "why": "I_sp × g₀.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
-   "srcName": "ناسا غلين",
-   "opts": [
-    "300 m/s",
-    "2,940 m/s",
-    "30 km/s",
-    "9.8 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "الصواريخ تدفع الهواء.",
-   "why": "تعمل على أفضل وجه في الفراغ؛ إنها تدفع عادمها نفسه.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "ضعف الوقود الدافع يعني ضعف Δv.",
-   "why": "تزداد Δv مع لوغاريتم نسبة الكتلة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "المدار يحتاج إلى 7.7 km/s فقط من Δv.",
-   "why": "خسائر الجاذبية والسحب ترفع المجموع إلى نحو 9.4 km/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "الصواريخ",
-   "q": "محرك فيه I_sp = 450 s يعمل حتى تصبح m₀/m_f = 5. أوجد Δv. أعطِ الإجابة بـm/s.",
-   "why": "≈ 7,102 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": 7102,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "الصواريخ",
-   "q": "صاروخ من مرحلتين: لكل مرحلة I_sp = 300 s ونسبة كتلة 4. أوجد Δv الكلية. أعطِ الإجابة بـm/s.",
-   "why": "≈ 8157 m/s، أي ضعف ما تعطيه مرحلة واحدة بنسبة كتلة 4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": 8157,
-   "tol": 50,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "الصواريخ",
-   "q": "أوجد Δv عندما I_sp = 311 s وm₀/m_f = 3. أعطِ الإجابة بـm/s.",
-   "why": "311 × 9.80665 × ln 3 ≈ 3,351 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": 3351,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "الصواريخ",
-   "q": "صاروخ كتلته 500000 kg ودفعه 7.5 MN. أوجد T/W عند الإقلاع.",
-   "why": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": 1.53,
-   "tol": 0.04,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "الصواريخ",
-   "q": "ما I_sp الذي يعطي Δv = 3000 m/s بنسبة كتلة 2؟",
-   "why": "3,000/(9.80665 × ln 2) ≈ 441 s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": 441,
-   "tol": 5,
-   "unit": "s"
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "ما نسبة الكتلة التي تحتاجها مرحلة واحدة لبلوغ 9.4 km/s مع I_sp = 300 s؟ ومع 450 s؟ ≈ 24.4 مقابل ≈ 8.4: يجب أن يكون نحو 96% مقابل 88% من الصاروخ وقودًا دافعًا.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "كل كيلوغرام إضافي من الأجهزة على القمر الصناعي يحتاج إلى مزيد من الوقود الدافع لبلوغ المدار، لذلك تُبنى الأقمار الصناعية خفيفة.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "يعتمد Δv للصاروخ على سرعة العادم وعلى نسبة كتلته الابتدائية إلى كتلته النهائية.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "يحمل الصاروخ كل وقوده الدافع، الوقود والمؤكسد. ودفعه F = ṁv_e + (p_e − p_a)A_e.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "معادلة الصاروخ المثالية: Δv = v_e ln(m₀/m_f)، حيث v_e = I_sp g₀. تزداد السرعة فقط مع لوغاريتم نسبة الكتلة.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "يتطلب الوصول إلى المدار الأرضي المنخفض نحو 9.4 km/s من Δv عند احتساب خسائر الجاذبية والسحب، لذا فإن معظم كتلة مركبة الإطلاق وقود دافع.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "التقسيم إلى مراحل يتخلص من الخزانات والمحركات الفارغة حتى لا تحمل المراحل اللاحقة وزنًا ميتًا.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "الصواريخ",
-   "q": "يجب أن تتجاوز نسبة الدفع إلى الوزن 1 للإقلاع.",
-   "why": "هذا مذكور في الوحدة.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
-   "srcName": "ناسا غلين",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "معادلة الصاروخ",
-   "b": "Δv = I_sp g₀ ln(m₀/m_f)."
-  },
-  {
-   "f": "نسبة الكتلة",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "التقسيم إلى مراحل",
-   "b": "التخلص من المراحل المستنفدة."
-  },
-  {
-   "f": "الدفع إلى الوزن",
-   "b": "يجب أن يتجاوز 1 عند الإقلاع."
-  },
-  {
-   "f": "Δv إلى المدار المنخفض (LEO)",
-   "b": "≈ 9.4 km/s شاملة الخسائر."
-  },
-  {
-   "f": "I_sp",
-   "b": "ثوانٍ من الدفع لكل وزن من الوقود الدافع."
-  },
-  {
-   "f": "الصواريخ تدفع الهواء.",
-   "b": "تعمل على أفضل وجه في الفراغ؛ إنها تدفع عادمها نفسه."
-  },
-  {
-   "f": "ضعف الوقود الدافع يعني ضعف Δv.",
-   "b": "تزداد Δv مع لوغاريتم نسبة الكتلة."
-  },
-  {
-   "f": "المدار يحتاج إلى 7.7 km/s فقط من Δv.",
-   "b": "خسائر الجاذبية والسحب ترفع المجموع إلى نحو 9.4 km/s."
-  },
-  {
-   "f": "محرك فيه I_sp = 450 s يعمل حتى تصبح m₀/m_f = 5. أوجد Δv.",
-   "b": "≈ 7,102 m/s."
-  },
-  {
-   "f": "ما نسبة الكتلة التي تحتاجها مرحلة واحدة لبلوغ 9.4 km/s مع I_sp = 300 s؟ ومع 450 s؟",
-   "b": "≈ 24.4 مقابل ≈ 8.4: يجب أن يكون نحو 96% مقابل 88% من الصاروخ وقودًا دافعًا."
-  },
-  {
-   "f": "صاروخ من مرحلتين: لكل مرحلة I_sp = 300 s ونسبة كتلة 4. أوجد Δv الكلية.",
-   "b": "≈ 8157 m/s، أي ضعف ما تعطيه مرحلة واحدة بنسبة كتلة 4."
-  },
-  {
-   "f": "أوجد Δv عندما I_sp = 311 s وm₀/m_f = 3.",
-   "b": "311 × 9.80665 × ln 3 ≈ 3,351 m/s."
-  },
-  {
-   "f": "صاروخ كتلته 500000 kg ودفعه 7.5 MN. أوجد T/W عند الإقلاع.",
-   "b": "7.5 × 10⁶/(500,000 × 9.81) ≈ 1.53."
-  },
-  {
-   "f": "ما I_sp الذي يعطي Δv = 3000 m/s بنسبة كتلة 2؟",
-   "b": "3,000/(9.80665 × ln 2) ≈ 441 s."
-  },
-  {
-   "f": "يحمل الصاروخ كل وقوده الدافع، الوقود والمؤكسد. ودفعه F = ṁv_e + (p_e − p_a)A_e.",
-   "b": "هذا مذكور في الوحدة."
-  },
-  {
-   "f": "معادلة الصاروخ المثالية",
-   "b": "Δv = v_e ln(m₀/m_f)، حيث v_e = I_sp g₀. تزداد السرعة فقط مع لوغاريتم نسبة الكتلة."
-  },
-  {
-   "f": "يتطلب الوصول إلى المدار الأرضي المنخفض نحو ____km/s من Δv عند احتساب خسائر الجاذبية والسحب، لذا فإن معظم كتلة مركبة الإطلاق وقود دافع.",
-   "b": "يتطلب الوصول إلى المدار الأرضي المنخفض نحو 9.4 km/s من Δv عند احتساب خسائر الجاذبية والسحب، لذا فإن معظم كتلة مركبة الإطلاق وقود دافع."
-  },
-  {
-   "f": "التقسيم إلى مراحل يتخلص من الخزانات والمحركات الفارغة حتى لا تحمل المراحل اللاحقة وزنًا ميتًا.",
-   "b": "هذا مذكور في الوحدة."
-  },
-  {
-   "f": "يجب أن تتجاوز نسبة الدفع إلى الوزن 1 للإقلاع.",
-   "b": "هذا مذكور في الوحدة."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "في معادلة الصاروخ، تعتمد Δv على نسبة الكتلة من خلال…",
+      "why": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "لوغاريتم",
+        "مربع",
+        "خط مستقيم",
+        "جيب"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "تعدد المراحل",
+      "q": "لماذا يفيد تعدد المراحل الصاروخ؟",
+      "why": "لا تضطر المراحل اللاحقة إلى تسريع ذلك الوزن الميت.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "يضيف محركات أكثر في الأعلى",
+        "يتخلص من الخزانات والمحركات الفارغة",
+        "يجعل الحمولة أثقل",
+        "يتيح للصاروخ التوقف في الجو"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "الانطلاق",
+      "q": "كي ينطلق الصاروخ من الأرض، يجب أن تكون نسبة دفعه إلى وزنه…",
+      "why": "يجب أن يكون الدفع أكبر من الوزن.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "أقل من 1",
+        "صفرًا تمامًا، أي 0",
+        "أكبر من 1",
+        "سالبة"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "لمحرك صاروخي ⁦I<sub>sp</sub> = 300 s⁩. مع ⁦g₀ = 9.80665 m/s²⁩، تكون سرعة عادمه الفعالة نحو…",
+      "why": "⁦300 × 9.80665 = 2,942 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦300 m/s⁩",
+        "⁦31 m/s⁩",
+        "⁦29,400 m/s⁩",
+        "⁦2,940 m/s⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع",
+      "q": "ما الذي يدفعه الصاروخ ليتقدم؟",
+      "why": "لهذا تعمل الصواريخ أيضًا في الفضاء الخالي.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "الهواء خلفه",
+        "منصة الإطلاق طوال الصعود",
+        "المجال المغناطيسي للأرض",
+        "عادمه نفسه"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "تتضاعف كمية الوقود الدافع في صاروخ ولا يتغير شيء آخر. تصبح Δv له…",
+      "why": "تزداد Δv مع لوغاريتم نسبة الكتلة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ضعف ما كانت تمامًا",
+        "أربعة أضعاف ما كانت",
+        "أكبر، لكن أقل من الضعف",
+        "أصغر"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "المدار",
+      "q": "السرعة المدارية في المدار الأرضي المنخفض نحو ⁦7.7 km/s⁩، لكن بلوغها يتطلب نحو ⁦9.4 km/s⁩ من Δv. لماذا؟",
+      "why": "تُسمى فواقد الجاذبية وفواقد السحب.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "تحتاج المدارات إلى قمرين صناعيين",
+        "تستهلك الجاذبية وسحب الهواء جزءًا من Δv في الطريق",
+        "يجب أن يبطئ الصاروخ أيضًا إلى الصفر",
+        "يدفع هواء الأرض الصاروخ أسرع"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "أي I<sub>sp</sub> يعطي ⁦Δv = 3,000 m/s⁩ مع نسبة كتلة 2؟ استخدم ⁦g₀ = 9.80665 m/s²⁩.",
+      "why": "⁦3,000/(9.80665 × ln 2) = 441 s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦441 s⁩",
+        "⁦306 s⁩",
+        "⁦153 s⁩",
+        "⁦1,500 s⁩"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "يجب أن تعطي مرحلة واحدة ⁦I<sub>sp</sub> = 300 s⁩ مقدار ⁦9.4 km/s⁩. أي نسبة كتلة تحتاج؟ استخدم ⁦g₀ = 9.80665 m/s²⁩.",
+      "why": "⁦e^(9,400/(300 × 9.80665)) = e^3.195 = 24.4.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦3.2⁩",
+        "⁦24.4⁩",
+        "⁦8.4⁩",
+        "⁦9.4⁩"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "لصاروخ نسبة كتلة ⁦m₀/m<sub>f</sub>⁩ قدرها 24.4. ما حصة الوقود الدافع من كتلته الابتدائية؟",
+      "why": "⁦1 − 1/24.4 = 0.96.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "نحو ⁦24%⁩",
+        "نحو ⁦50%⁩",
+        "نحو 4%",
+        "نحو ⁦96%⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع",
+      "q": "من أين يحصل المحرك الصاروخي على الأكسجين لحرق وقوده؟",
+      "why": "يأخذ المحرك النفاث الأكسجين من الهواء؛ أما الصاروخ فلا يستطيع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "من مؤكسد يحمله على متنه",
+        "من الهواء المحيط به",
+        "من عادمه",
+        "لا يحتاج إليه"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "المدار",
+      "q": "لماذا تُبنى الأقمار الصناعية خفيفة؟",
+      "why": "معظم كتلة مركبة الإطلاق وقود دافع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "تسقط الأقمار الثقيلة عموديًا",
+        "لا تستطيع الأقمار الثقيلة حمل الأجهزة",
+        "يحتاج كل كيلوغرام إضافي إلى وقود دافع أكثر لبلوغ المدار",
+        "لا تحتاج الأقمار الخفيفة إلى صاروخ"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "نسبة الكتلة لمرحلة صاروخ هي…",
+      "why": "تُكتب ⁦m₀/m<sub>f</sub>⁩ وهي دائمًا أكبر من 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "حمولتها مقسومة على دفعها",
+        "ارتفاعها مقسومًا على عرضها",
+        "كتلتها قبل الاحتراق مقسومة على كتلتها بعده",
+        "دفعها مقسومًا على وزنها"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "معادلة الصاروخ",
+      "q": "يرتفع I<sub>sp</sub> من ⁦300 s⁩ إلى ⁦450 s⁩ عند نسبة الكتلة نفسها. تصبح Δv…",
+      "why": "تتناسب Δv مع I<sub>sp</sub>، و⁦450/300 = 1.5⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "1.5 مرة قدر ما كانت",
+        "كما كانت",
+        "2.25 مرة قدر ما كانت",
+        "150 مرة قدر ما كانت"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "تعدد المراحل",
+      "q": "تعطي كل من مرحلتين ⁦4,000 m/s⁩ من Δv. تعطيان معًا…",
+      "why": "تُجمع قيم Δv للمراحل.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦4,000 m/s⁩",
+        "⁦2,000 m/s⁩",
+        "⁦16,000 m/s⁩",
+        "⁦8,000 m/s⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع",
+      "q": "يعمل المحرك الصاروخي نفسه عند مستوى سطح البحر وفي الفراغ بالتدفق نفسه. دفعه…",
+      "why": "⁦F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>⁩، والضغط الخارجي p<sub>a</sub> صفر في الفراغ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "أعلى عند مستوى سطح البحر",
+        "أعلى في الفراغ",
+        "صفر في الفراغ",
+        "هو نفسه في الموضعين"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "num",
+      "topic": "معادلة الصاروخ",
+      "q": "يعمل محرك ⁦I<sub>sp</sub> = 450 s⁩ حتى ⁦m₀/m<sub>f</sub> = 5⁩. أوجد Δv. استخدم ⁦g₀ = 9.80665 m/s²⁩ واكتب إجابتك بوحدة ⁦m/s⁩.",
+      "why": "⁦450 × 9.80665 × ln 5 = 7,102 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 7102,
+      "tol": 40,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "تعدد المراحل",
+      "q": "لصاروخ من مرحلتين ⁦I<sub>sp</sub> = 300 s⁩ ونسبة كتلة 4 في كل مرحلة. أوجد Δv الكلية. استخدم ⁦g₀ = 9.80665 m/s²⁩ واكتب إجابتك بوحدة ⁦m/s⁩.",
+      "why": "⁦2 × 300 × 9.80665 × ln 4 = 8,157 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 8157,
+      "tol": 45,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "معادلة الصاروخ",
+      "q": "أوجد Δv عندما ⁦I<sub>sp</sub> = 311 s⁩ و⁦m₀/m<sub>f</sub> = 3⁩. استخدم ⁦g₀ = 9.80665 m/s²⁩ واكتب إجابتك بوحدة ⁦m/s⁩.",
+      "why": "⁦311 × 9.80665 × ln 3 = 3,351 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 3351,
+      "tol": 20,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "الانطلاق",
+      "q": "لصاروخ كتلته ⁦500,000 kg⁩ دفع قدره ⁦7.5 MN⁩. أوجد نسبة دفعه إلى وزنه عند الانطلاق. استخدم ⁦g = 9.81 m/s²⁩.",
+      "why": "⁦7,500,000/(500,000 × 9.81) = 1.53.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/",
+      "srcName": "NASA Glenn",
+      "ok": 1.53,
+      "tol": 0.01,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "معادلة الصاروخ",
+      "b": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "⁦Δv⁩",
+      "b": "التغير الكلي في السرعة الذي يستطيع الصاروخ منحه لنفسه."
+    },
+    {
+      "f": "نسبة الكتلة",
+      "b": "⁦m₀/m<sub>f</sub>⁩: الكتلة قبل الاحتراق على الكتلة بعده."
+    },
+    {
+      "f": "دفع المحرك الصاروخي",
+      "b": "⁦F = ṁv<sub>e</sub> + (p<sub>e</sub> − p<sub>a</sub>)A<sub>e</sub>.⁩"
+    },
+    {
+      "f": "تعدد المراحل",
+      "b": "التخلص من المراحل الفارغة كي يصبح باقي الصاروخ أخف."
+    },
+    {
+      "f": "نسبة الدفع إلى الوزن عند الانطلاق",
+      "b": "يجب أن تكون أكبر من 1."
+    },
+    {
+      "f": "Δv إلى المدار الأرضي المنخفض",
+      "b": "نحو ⁦9.4 km/s⁩، بما فيها فواقد الجاذبية والسحب."
+    },
+    {
+      "f": "فقد الجاذبية",
+      "b": "Δv المصروفة لإبقاء الصاروخ مرفوعًا ضد الجاذبية أثناء صعوده."
+    },
+    {
+      "f": "المؤكسد",
+      "b": "المادة التي توفر الأكسجين كي يحترق الوقود."
+    },
+    {
+      "f": "الوقود الدافع",
+      "b": "الوقود والمؤكسد معًا."
+    },
+    {
+      "f": "لماذا تعمل الصواريخ في الفضاء",
+      "b": "تدفع عادمها نفسه لا الهواء."
+    },
+    {
+      "f": "مضاعفة الوقود الدافع",
+      "b": "تزداد Δv، لكن بأقل من الضعف."
+    },
+    {
+      "f": "نسبة الكتلة لبلوغ ⁦9.4 km/s⁩ بمرحلة واحدة",
+      "b": "نحو 24.4 مع ⁦I<sub>sp</sub> = 300 s⁩، ونحو 8.4 مع ⁦450 s⁩."
+    },
+    {
+      "f": "حصة الوقود الدافع عند نسبة كتلة 5",
+      "b": "⁦1 − 1/5 = 80%⁩ من الكتلة الابتدائية."
+    },
+    {
+      "f": "Δv لعدة مراحل",
+      "b": "اجمع Δv لكل مرحلة."
+    },
+    {
+      "f": "Δv عندما ⁦I<sub>sp</sub> = 450 s⁩ ونسبة الكتلة 5",
+      "b": "⁦7,102 m/s.⁩"
+    },
+    {
+      "f": "حمولة الصاروخ",
+      "b": "ما يحمله إلى المدار، مثل قمر صناعي."
+    },
+    {
+      "f": "⁦T/W⁩ لصاروخ كتلته ⁦500,000 kg⁩ مع ⁦7.5 MN⁩",
+      "b": "⁦7.5 × 10⁶/(500,000 × 9.81) = 1.53.⁩"
+    },
+    {
+      "f": "الجاذبية القياسية g₀",
+      "b": "⁦9.80665 m/s²⁩. تُستخدم لتعريف الدفع النوعي."
+    },
+    {
+      "f": "لماذا يزداد الدفع مع صعود الصاروخ",
+      "b": "ينخفض ضغط الهواء الخارجي."
+    }
+  ]
 }

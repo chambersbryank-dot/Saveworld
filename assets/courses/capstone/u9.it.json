@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Che cosa chiede la verifica?",
+      "opts": [
+        "È costato meno del previsto?",
+        "Chi lo venderà?",
+        "Il prodotto è stato costruito secondo i suoi requisiti?",
+        "Il suo colore piace agli utenti?"
+      ],
+      "ok": 2,
+      "why": "Se sia il prodotto giusto è la domanda della validazione.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Che cosa chiede la validazione?",
+      "opts": [
+        "Fa ciò che serve agli utenti?",
+        "Pesa quanto dice il piano?",
+        "Tutte le viti sono strette?",
+        "Il rapporto è abbastanza lungo?"
+      ],
+      "ok": 0,
+      "why": "Un prodotto può soddisfare ogni requisito e mancare comunque il bisogno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Quando va scritto il criterio di superamento di una prova?",
+      "opts": [
+        "Dopo la prova",
+        "Prima della prova",
+        "Solo se la prova fallisce",
+        "Alla revisione finale"
+      ],
+      "ok": 1,
+      "why": "Più tardi, il risultato ti tenta di spostarlo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Cinque misure sono 8, 9, 10, 11 e 12. La loro media è…",
+      "opts": [
+        "11",
+        "50",
+        "10",
+        "9"
+      ],
+      "ok": 2,
+      "why": "50/5 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Tre misure sono 4, 6 e 8. La loro deviazione standard campionaria è…",
+      "opts": [
+        "1.6",
+        "4",
+        "6",
+        "2"
+      ],
+      "ok": 3,
+      "why": "√((4 + 0 + 4)/2) = 2.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Si fanno quattro volte tante misure, con la stessa dispersione. L’intervallo per la media vera diventa circa…",
+      "opts": [
+        "quattro volte più largo",
+        "largo la metà",
+        "due volte più largo",
+        "non più stretto"
+      ],
+      "ok": 1,
+      "why": "La larghezza va come 1/√n.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un limite è di almeno 40 minuti. Una prova dà 41 ± 2 minuti. Qual è il verdetto?",
+      "opts": [
+        "Dimostrato, perché 41 è più di 40",
+        "Aperto: l’intervallo scende sotto 40",
+        "La prova va cancellata",
+        "Smentito, perché 39 è meno di 40"
+      ],
+      "ok": 1,
+      "why": "Il valore vero potrebbe scendere fino a 39.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un limite è di 5.0 kg al massimo. Una prova dà 4.4 ± 0.1 kg. Qual è il verdetto?",
+      "opts": [
+        "Smentito",
+        "Dimostrato",
+        "Impossibile dirlo",
+        "Aperto"
+      ],
+      "ok": 1,
+      "why": "Anche l’estremo superiore, 4.5 kg, è sotto il limite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un blocco si apre in 20 tentativi su 20. Che cosa puoi dire con una confidenza del 95%?",
+      "opts": [
+        "Funziona in almeno l’86% dei casi",
+        "Funziona nel 100% dei casi",
+        "Proprio nulla",
+        "Funziona esattamente nel 95% dei casi"
+      ],
+      "ok": 0,
+      "why": "0.05^(1/20) = 0.861.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un valore a ha un errore del 3%, e b un errore indipendente del 4%. L’errore di a/b è di circa…",
+      "opts": [
+        "5%",
+        "12%",
+        "7%",
+        "1%"
+      ],
+      "ok": 0,
+      "why": "√(3² + 4²) = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Quale modo di verifica è migliore per «entra nel dispenser 3U»?",
+      "opts": [
+        "Ispezione con una dima",
+        "Un volo nello spazio",
+        "Analisi di vecchie orbite",
+        "Una domanda agli utenti"
+      ],
+      "ok": 0,
+      "why": "Una dimensione si vede e si misura direttamente.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Quale modo di verifica è migliore per «resta in orbita almeno 2 anni»?",
+      "opts": [
+        "Dimostrazione in officina",
+        "Una bilancia",
+        "Ispezione",
+        "Analisi"
+      ],
+      "ok": 3,
+      "why": "Non si può provare a terra.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Una prova fallisce. Che cosa viene prima?",
+      "opts": [
+        "Dare la colpa al membro più giovane",
+        "Fermarsi e annotare che cosa è successo",
+        "Ripeterla finché riesce",
+        "Alzare il limite"
+      ],
+      "ok": 1,
+      "why": "Le tracce sono fresche, e ti serviranno per trovare la causa.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Una vite si allenta in una prova di vibrazione perché qualcuno ha dimenticato un passaggio. Che cosa deve cambiare?",
+      "opts": [
+        "L’orbita",
+        "La missione in una frase",
+        "Il nome della prova",
+        "L’istruzione di lavoro"
+      ],
+      "ok": 3,
+      "why": "Il progetto andava bene, ma il modo di costruirlo no.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un modello prevedeva 100 W, e la prova mostra 108 W. Qual è il miglior uso di questa differenza?",
+      "opts": [
+        "Riportare 100 W, perché è più vicino al piano",
+        "Rifare il modello con più decimali",
+        "Riportare la media, 104 W",
+        "Correggere il modello e controllare ogni risultato che vi si basa"
+      ],
+      "ok": 3,
+      "why": "I dati ti insegnano dove il modello sbagliava.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Perché «aperto» è un verdetto utile?",
+      "opts": [
+        "Dice con onestà che i dati non decidono ancora",
+        "Fa sembrare piena la tabella",
+        "Nasconde un fallimento",
+        "Mette fine al progetto"
+      ],
+      "ok": 0,
+      "why": "Ti dice anche quale prova manca ancora.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Tutti i 13 requisiti sono elencati, e 10 sono dimostrati. La quota di requisiti dimostrati è…",
+      "opts": [
+        "10%",
+        "23%",
+        "130%",
+        "77%"
+      ],
+      "ok": 3,
+      "why": "10/13 = 0.769.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Gli utenti guardano una mappa perfetta e chiedono: «Da dove cominciamo?» Che cosa ha imparato la squadra?",
+      "opts": [
+        "Che gli utenti non sono mai contenti",
+        "Che la mappa è sbagliata",
+        "Un bisogno che nessun requisito aveva indicato",
+        "Che le prove sono inutili"
+      ],
+      "ok": 2,
+      "why": "È a questo che serve la validazione.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Un requisito non si può soddisfare. Qual è una via d’uscita onesta?",
+      "opts": [
+        "Fare prove solo nei giorni buoni",
+        "Lasciare il requisito fuori dalla tabella",
+        "Concordare una modifica con gli utenti, per iscritto",
+        "Arrotondare il risultato"
+      ],
+      "ok": 2,
+      "why": "Un requisito modificato va bene se tutti lo sanno.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prove e dimostrazioni",
+      "q": "Dieci punti di controllo danno una dispersione di 6 cm, e il limite è di 7 cm. Perché non è ancora una dimostrazione?",
+      "opts": [
+        "La dispersione non si può misurare",
+        "Il limite è stato scritto prima della prova",
+        "Dieci punti dicono poco sulla vera dispersione",
+        "6 è più grande di 7"
+      ],
+      "ok": 2,
+      "why": "Con pochi punti, la vera dispersione può essere molto più grande.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Verifica",
+      "b": "L’abbiamo costruito bene?"
+    },
+    {
+      "f": "Validazione",
+      "b": "Abbiamo costruito la cosa giusta?"
+    },
+    {
+      "f": "Quattro modi di verificare, il più economico per ultimo",
+      "b": "Prova, analisi, dimostrazione, ispezione."
+    },
+    {
+      "f": "Criterio di superamento",
+      "b": "Scrivilo prima della prova."
+    },
+    {
+      "f": "Deviazione standard campionaria",
+      "b": "s = √(Σ(xᵢ − x̄)²/(n − 1))."
+    },
+    {
+      "f": "Intervallo per la media vera",
+      "b": "x̄ ± t s/√n."
+    },
+    {
+      "f": "t per cinque misure",
+      "b": "2.78 con una confidenza del 95%."
+    },
+    {
+      "f": "Un intervallo largo la metà",
+      "b": "Richiede quattro volte tante misure."
+    },
+    {
+      "f": "Tre verdetti",
+      "b": "Dimostrato, smentito, aperto."
+    },
+    {
+      "f": "Quando un limite è dimostrato?",
+      "b": "Quando tutto l’intervallo sta dalla parte giusta."
+    },
+    {
+      "f": "Riescono n tentativi su n",
+      "b": "Il tasso è almeno 0.05^(1/n), con una confidenza del 95%."
+    },
+    {
+      "f": "40 su 40",
+      "b": "Almeno il 92.8%, non il 100%."
+    },
+    {
+      "f": "Errori relativi di un quoziente",
+      "b": "Somma i quadrati e prendi la radice."
+    },
+    {
+      "f": "Dopo una prova fallita",
+      "b": "Fermarsi, annotare, trovare la causa, cambiare qualcosa, ripetere."
+    },
+    {
+      "f": "Un guasto che sparisce da solo",
+      "b": "Torna da solo."
+    },
+    {
+      "f": "Tabella delle dimostrazioni",
+      "b": "Una riga per ogni requisito: dimostrazione e risultato."
+    },
+    {
+      "f": "Modello e prova non concordano",
+      "b": "Correggi il modello e tutto ciò che vi si basa."
+    },
+    {
+      "f": "Pochi dati",
+      "b": "Intervallo ampio. Di’ «aperto» e pianifica una prova più grande."
+    },
+    {
+      "f": "Modificare un requisito",
+      "b": "Permesso con gli utenti, per iscritto."
+    },
+    {
+      "f": "Provalo con gli utenti",
+      "b": "Osserva che cosa fanno. Trovano ciò che nessun requisito indicava."
+    }
+  ]
+}

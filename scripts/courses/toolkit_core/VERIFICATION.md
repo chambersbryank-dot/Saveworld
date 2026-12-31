@@ -60,7 +60,38 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | tk-heat | conditions and results in ar | 12 lines | all there | Pass | None |
 | tk-heat | conditions and results in it | 12 lines | all there | Pass | None |
 | tk-heat | conditions and results in he | 12 lines | all there | Pass | None |
-| inventory.json | pages that hold a general panel | 122 pages, 22 courses | 122 pages, 22 courses | Pass | None |
+| Aerospace_Structures tk-explog, course paragraph | t = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Avionics_Systems_Engineering tk-explog, course paragraph | r = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Avionics_Systems_Engineering tk-explog, course paragraph | R = 1/2.718 = 0.368 | 0.368 | 0.368 | Pass | None |
+| Avionics_Systems_Engineering tk-explog, course paragraph | 10 log₁₀ 100 = 20 | 20 | 20 | Pass | None |
+| Avionics_Systems_Engineering tk-prop, course paragraph | 100 | 100 | 100 | Pass | None |
+| Heat_Transfer tk-explog, course paragraph | r = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Heat_Transfer tk-explog, course paragraph | e = 2.718 | 2.718 | 2.718 | Pass | None |
+| Heat_Transfer tk-prop, course paragraph | 16 | 16 | 16 | Pass | None |
+| Numerical_Methods tk-explog, course paragraph | t = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Numerical_Methods tk-explog, course paragraph | n = ln 0.001/ln 0.5 = 9.97 | 9.97 | 9.97 | Pass | None |
+| Numerical_Methods tk-prop, course paragraph | 1/4 | 4 | 4 | Pass | None |
+| Orbital_Mechanics tk-explog, course paragraph | r = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Probability_Statistics tk-explog, course paragraph | t = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Probability_Statistics tk-explog, course paragraph | n = ln 0.05/ln 0.98 = 148.3 | 148.3 | 148.3 | Pass | None |
+| Propulsion tk-explog, course paragraph | 10^0.2857 = 1.93 | 1.93 | 1.93 | Pass | None |
+| Propulsion tk-explog, course paragraph | = 10^0.2857 | 0.2857 | 0.2857 | Pass | None |
+| Propulsion tk-explog, course paragraph | 1.8^3.5 = 7.82 | 7.82 | 7.82 | Pass | None |
+| Spacecraft_Design tk-explog, course paragraph | r = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Spacecraft_Design tk-explog, course paragraph | 10 log₁₀ 100 = 20 | 20 | 20 | Pass | None |
+| Spacecraft_Design tk-prop, course paragraph | 16 | 16 | 16 | Pass | None |
+| Sustainable_Aviation tk-explog, course paragraph | r = 8^(1/3) = 2 | 2 | 2 | Pass | None |
+| Sustainable_Aviation tk-explog, course paragraph | n = ln 2/ln 1.03 = 0.69315 | 0.69315 | 0.69315 | Pass | None |
+| Sustainable_Aviation tk-explog, course paragraph | 0.69315/0.029559 | 0.029559 | 0.029559 | Pass | None |
+| Sustainable_Aviation tk-explog, course paragraph | = 23.4 | 23.4 | 23.4 | Pass | None |
+| Sustainable_Aviation tk-explog, course paragraph | 10 log₁₀ 2 = 3.01 | 3.01 | 3.01 | Pass | None |
+| Orbital_Mechanics tk-prop, course paragraph | a made four times larger, T eight times longer | 8 | 8 | Pass | None |
+| Heat_Transfer tk-prop, course paragraph | twice the insulation, half the heat | 0.5 | 0.5 | Pass | None |
+| Probability_Statistics tk-prop, course paragraph | four times the data, half the standard error | 0.5 | 0.5 | Pass | None |
+| Spacecraft_Design tk-prop, course paragraph | twice as far, a quarter of the sunlight | 0.25 | 0.25 | Pass | None |
+| Sustainable_Aviation tk-prop, course paragraph | twice the aspect ratio, half the induced drag | 0.5 | 0.5 | Pass | None |
+| extras.json | numbers of every course paragraph, each translation against the English | the same | the same | Pass | None |
+| inventory.json | pages that hold a general panel | 127 pages, 22 courses | 127 pages, 22 courses | Pass | None |
 | Aerodynamics_I, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
 | Aerospace_Structures, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
 | Aerospace_Structures, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
@@ -159,6 +190,11 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | Probability_Statistics, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
 | Probability_Statistics, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
 | Propulsion, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
 | Spacecraft_Design, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
 | Spacecraft_Design, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
 | Spacecraft_Design, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
@@ -206,3 +242,4 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | calc2 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | chem1 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | builders | every course with a panel has its builder in this gate | none left out | none left out | Pass | None |
+238 rows, 273 published panels, 0 problems; 12 of 12 planted errors caught

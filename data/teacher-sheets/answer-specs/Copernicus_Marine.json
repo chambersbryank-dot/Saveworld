@@ -1,0 +1,61 @@
+{
+ "sheet": "Copernicus_Marine",
+ "source": "data/teacher-sheets/en/Copernicus_Marine.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "COP-001",
+   "ledger_id": "COP-001",
+   "inputs": {
+    "depth_m": 5500,
+    "levels": 50
+   },
+   "formula": "depth_m / (levels - 1)",
+   "units": "m",
+   "expected": 112.24489795918367,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 112.24,
+   "wrong_patterns": [
+    "5[.,]?500\\s*÷\\s*50\\s*=\\s*110"
+   ],
+   "correct_patterns": [
+    "112[.,]24"
+   ],
+   "unit_patterns": [
+    "112[.,]24\\s*m"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "COP-GRID",
+   "ledger_id": "AMD-COP-002",
+   "inputs": {
+    "columns": 4320,
+    "rows": 2041,
+    "levels": 50
+   },
+   "formula": "columns * rows * levels",
+   "units": "possible grid slots",
+   "expected": 440856000,
+   "rounding": {
+    "significant": 3
+   },
+   "rounded_expected": 441000000,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "440[.,]856[.,]000|441\\s*mill"
+   ],
+   "require_correct_in_english": false
+  }
+ ],
+ "citations": [
+  {
+   "id": "copernicus-sources",
+   "patterns": [
+    "copernicusmarine\\.|marine\\.copernicus\\.eu|Copernicus Marine"
+   ]
+  }
+ ]
+}

@@ -24,7 +24,7 @@ jobs:
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/oe-http.log 2>&1 &
           python3 scripts/test-orbit-explorer-phone.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: orbit-explorer-phone-screens

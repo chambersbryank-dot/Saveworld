@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """TOOLKIT-001 regression gate for the four general toolkit panels. Run it before review of every course build or translation that has one of them.
 
-    NODE_PATH=<folder with katex> python3 scripts/courses/toolkit_core/gate.py            check, exit 1 on any problem
+    NODE_PATH=<folder with katex 0.18.2> python3 scripts/courses/toolkit_core/gate.py            check, exit 1 on any problem
     ... gate.py --table            the same, with the six-column table
     ... gate.py --write-inventory  after a page or language is added on purpose
 
-1 science    each statement, number and condition of the four source panels is worked out again here
+1 science    each statement, number and condition of the four source panels, and each number in a course's own paragraph, is worked out again here
 2 pages      every published panel, in every language, reads as the source plus this course's own paragraph; formula, text line under it, and
              left-to-right marks included; pages are found by reading them, and one that is not in inventory.json is a failure
 3 builders   the panels each course builder really hands to the page, after its own changes
@@ -60,6 +60,34 @@ WORDS = {   # conditions said in words: en fr es ar it he
 # withdrawn statements, as they stood in one of the six languages; none may come back
 OLD = ['2 ln x + ½ ln y', 'P ∝ area ∝ r²', 'q_lost = −q_gained', 'v = v₀ + ∫a dt', 'W = ∫F dx', 'wind power ∝ v³, gravity', 'puissance du vent ∝ v³, gravité', 'potencia del viento ∝ v³, gravedad', 'قدرة الرياح ∝ v³، والجاذبية',
        'potenza del vento ∝ v³, gravità', 'הספק הרוח ∝ v³, כבידה', 'ln|t| + C holds']
+
+
+# every number in the courses' own paragraphs (extras.json): course, panel, the words on the page, the value, decimals shown
+OWN = [('Aerospace_Structures', 'tk-explog', 't = 8^(1/3) = 2', 8 ** (1 / 3), 0), ('Avionics_Systems_Engineering', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0),
+       ('Avionics_Systems_Engineering', 'tk-explog', 'R = 1/2.718 = 0.368', math.exp(-1), 3), ('Avionics_Systems_Engineering', 'tk-explog', '10 log₁₀ 100 = 20', 10 * math.log10(100), 0),
+       ('Avionics_Systems_Engineering', 'tk-prop', '100', 10 ** 2, 0), ('Heat_Transfer', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0), ('Heat_Transfer', 'tk-explog', 'e = 2.718', math.e, 3),
+       ('Heat_Transfer', 'tk-prop', '16', 2 ** 4, 0), ('Numerical_Methods', 'tk-explog', 't = 8^(1/3) = 2', 8 ** (1 / 3), 0), ('Numerical_Methods', 'tk-explog', 'n = ln 0.001/ln 0.5 = 9.97', math.log(.001) / math.log(.5), 2),
+       ('Numerical_Methods', 'tk-prop', '1/4', 1 / (1 / 2) ** 2, 0), ('Orbital_Mechanics', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0), ('Probability_Statistics', 'tk-explog', 't = 8^(1/3) = 2', 8 ** (1 / 3), 0),
+       ('Probability_Statistics', 'tk-explog', 'n = ln 0.05/ln 0.98 = 148.3', math.log(.05) / math.log(.98), 1), ('Propulsion', 'tk-explog', '10^0.2857 = 1.93', 10 ** (.4 / 1.4), 2),
+       ('Propulsion', 'tk-explog', '= 10^0.2857', .4 / 1.4, 4), ('Propulsion', 'tk-explog', '1.8^3.5 = 7.82', 1.8 ** (1.4 / .4), 2), ('Spacecraft_Design', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0),
+       ('Spacecraft_Design', 'tk-explog', '10 log₁₀ 100 = 20', 10 * math.log10(100), 0), ('Spacecraft_Design', 'tk-prop', '16', 2 ** 4, 0), ('Sustainable_Aviation', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0),
+       ('Sustainable_Aviation', 'tk-explog', 'n = ln 2/ln 1.03 = 0.69315', math.log(2), 5), ('Sustainable_Aviation', 'tk-explog', '0.69315/0.029559', math.log(1.03), 6),
+       ('Sustainable_Aviation', 'tk-explog', '= 23.4', math.log(2) / math.log(1.03), 1), ('Sustainable_Aviation', 'tk-explog', '10 log₁₀ 2 = 3.01', 10 * math.log10(2), 2)]
+# proportions said in words in those paragraphs
+OWN_WORDS = [('Orbital_Mechanics', 'tk-prop', 'a made four times larger, T eight times longer', 4 ** 1.5, 8), ('Heat_Transfer', 'tk-prop', 'twice the insulation, half the heat', 1 / 2, .5), ('Probability_Statistics', 'tk-prop', 'four times the data, half the standard error', 1 / math.sqrt(4), .5),
+             ('Spacecraft_Design', 'tk-prop', 'twice as far, a quarter of the sunlight', 1 / 2 ** 2, .25), ('Sustainable_Aviation', 'tk-prop', 'twice the aspect ratio, half the induced drag', 1 / 2, .5)]
+
+
+def own_numbers(extras):
+    clean = lambda x: K.norm(x).replace('٫', '.')  # noqa: E731
+    nums = lambda x: sorted(n.replace(',', '.') for n in re.findall(r'\d+(?:[.,]\d+)?', clean(x)))  # noqa: E731
+    for page, pid, pub, val, dec in OWN:
+        shown = re.findall(r'\d+(?:\.\d+)?', pub)[-1]; there = [g for g, t in extras[page][pid].items() if pub.replace(' ', '') in clean(t).replace(',', '.').replace(' ', '')]
+        row(f'{page} {pid}, course paragraph', pub, shown, f'{val:.{dec}f}', f'{val:.{dec}f}' == shown and len(there) == len(extras[page][pid]))
+    for page, pid, item, val, want in OWN_WORDS:
+        row(f'{page} {pid}, course paragraph', item, f'{want:g}', f'{val:g}', abs(val - want) < 1e-9 and pid in extras[page])
+    diff = [f'{p} {i} {g}' for p, v in extras.items() for i, t in v.items() for g in t if nums(t[g]) != nums(t['en'])]
+    row('extras.json', 'numbers of every course paragraph, each translation against the English', 'the same', '; '.join(diff) or 'the same', not diff)
 
 
 def science(src):
@@ -168,6 +196,7 @@ def builder_problems(kind, cid, page, src, langs):
 def run():
     src = K.canon()
     science(src)
+    own_numbers(K.EXTRAS)
     pg = K.pages(); inv = inventory(pg)
     if '--write-inventory' in sys.argv:
         INV.write_text(json.dumps(inv, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -215,6 +244,10 @@ def plants(src):
     source_plant('a wrong sign for the spring', 'tk-antideriv', lambda p: p['explain'][1].update(he=p['explain'][1]['he'].replace('−½kx²', '½kx²')))
     source_plant('a wrong specific heat', 'tk-heat', lambda p: p['examples'][1].update(a='c = 0.46 J/(g·°C)'))
     source_plant('a log rule without its domain', 'tk-explog', lambda p: p['practice'].__setitem__(1, ({g: 'ln(x²√y)' for g in K.LANGS}, '√y = y^(1/2)', '2 ln x + ½ ln y')))
+    keep = rows[:], bad[:]; c = copy.deepcopy(K.EXTRAS); c['Propulsion']['tk-explog']['ar'] = c['Propulsion']['tk-explog']['ar'].replace('7.82', '7.28'); names.append('a wrong number in one course paragraph, one language')
+    own_numbers(c); hit = len(bad) > len(keep[1]); rows[:], bad[:] = keep; got += hit
+    if not hit:
+        bad.append('planted error not caught: ' + names[-1])
     known = json.loads(INV.read_text(encoding='utf-8')); known.pop('Circuits'); names.append('a course that is not in the inventory')
     got += known != inventory(K.pages())
     return got, len(names)
