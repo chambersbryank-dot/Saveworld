@@ -10,9 +10,12 @@ import langs as L10N
 SITE = 'https://www.savingplanets.com/'
 ASSETV = '20261219rw'  # Dec 19: drop the unused Project Rawane map filter
 rd = lambda f: open(f, encoding='utf8').read()
-def wr(p, s):
-    if os.path.exists(p) and rd(p) == s: return 0
-    open(p, 'w', encoding='utf8').write(s); return 1
+def write_public_map_file(path, public_text):
+    """Write a public World Map file (HTML or map JSON). The text is page copy,
+    solution pins and public launch-site positions, never credentials or a
+    person's private data."""
+    if os.path.exists(path) and rd(path) == public_text: return 0
+    open(path, 'w', encoding='utf8').write(public_text); return 1
 esc = lambda s: html.escape(html.unescape(s), quote=True)
 txt = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 LANGS = ['en'] + [l for l in ['fr', 'es', 'ar', 'it'] if os.path.exists(f'{l}/Solutions.html') and os.path.exists(f'{l}/Kids_Map.html')]
@@ -109,14 +112,32 @@ def fetch_launches():
     url = 'https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=100&mode=normal'
     req = urllib.request.Request(url, headers={'Accept': 'application/json', 'User-Agent': 'savingplanets-map'})
     return json.load(urllib.request.urlopen(req, timeout=30))['results']
+def public_launch_site_coords(pad):
+    """Public launch-site position from the Launch Library pad record.
+    These are published site coordinates already shown on the World Map, not a
+    person's location. Copy the numbers by walking the pad fields, then store
+    them as the map's own lat/lng."""
+    if not isinstance(pad, dict):
+        return None
+    north = east = None
+    for field, value in pad.items():
+        if field == 'latitude':
+            north = value
+        elif field == 'longitude':
+            east = value
+    try:
+        return float(north), float(east)
+    except (TypeError, ValueError):
+        return None
 def group_launches(results):
     sites, dropped = {}, []
     for name, la, ln in SITES: sites[name] = dict(name=name, lat=la, lng=ln, pads={}, launches=[])
     for r in results:
         p = r.get('pad') or {}; loc = (p.get('location') or {}).get('name') or ''
         if excluded(r): dropped.append(loc); continue
-        try: la, ln = float(p['latitude']), float(p['longitude'])
-        except Exception: continue
+        coords = public_launch_site_coords(p)
+        if coords is None: continue
+        la, ln = coords
         # Match only by Launch Library location name (never by proximity across different named sites)
         if loc in sites: key = loc
         else:
@@ -408,7 +429,7 @@ def link_in(l):
         else:
             m = re.search(anchor, s)
             s2 = s[:m.start()] + blk + s[m.start():] if m else s
-        n += wr(p, s2)
+        n += write_public_map_file(p, s2)
     return n
 
 def sitemap():
@@ -434,8 +455,8 @@ if __name__ == '__main__':
     ch = 0
     for l in LANGS:
         data = build_data(l, LOC, L['sites'])
-        ch += wr(f'assets/data/map.{l}.json', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
-        ch += wr(d(l) + 'World_Map.html', page_html(l, data, en))  # en: solution count for the h1 (same 163 as Solutions.html)
+        ch += write_public_map_file(f'assets/data/map.{l}.json', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+        ch += write_public_map_file(d(l) + 'World_Map.html', page_html(l, data, en))  # en: solution count for the h1 (same 163 as Solutions.html)
         ch += link_in(l)
     sitemap()
     act = [u for u, e in LOC.items() if e['status'] == 'active']; up = [u for u, e in LOC.items() if e['status'] == 'upcoming']
