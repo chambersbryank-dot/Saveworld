@@ -256,18 +256,12 @@ HUBS = ['Solutions', 'Earth_Observation', 'Deforestation', 'Lakes', 'Oceans', 'P
         'Space_Disposal', 'Space_Weather']
 STALE_DAYS = 30
 OUT = {
- 'en': dict(listed='Also listed:', out_h='Outreach Underway', status='Submitted, awaiting review',
-            out_lead='We’re reaching out to education organizations worldwide. These have our materials and are reviewing them.'),
- 'fr': dict(listed='Également référencé :', out_h='Démarches en cours', status='Soumis, en attente d’examen',
-            out_lead='Nous allons à la rencontre d’organisations éducatives dans le monde entier. Celles-ci ont reçu nos ressources et les examinent.'),
- 'es': dict(listed='También figura en:', out_h='Contactos en curso', status='Enviado, en espera de revisión',
-            out_lead='Estamos contactando con organizaciones educativas de todo el mundo. Estas tienen nuestros materiales y los están revisando.'),
- 'it': dict(listed='Inoltre:', out_h='Contatti in corso', status='Inviato, in attesa di revisione',
-            out_lead='Stiamo contattando organizzazioni educative in tutto il mondo. Queste hanno ricevuto i nostri materiali e li stanno esaminando.'),
- 'ar': dict(listed='مدرجون أيضًا:', out_h='تواصل جارٍ', status='أُرسلت، بانتظار المراجعة',
-            out_lead='نتواصل مع منظمات تعليمية حول العالم. وقد تسلّمت هذه المنظمات موادنا وهي تراجعها الآن.'),
- 'he': dict(listed='רשומים גם:', out_h='פניות בתהליך', status='נשלח, ממתין לבדיקה',
-            out_lead='אנחנו פונים לארגוני חינוך ברחבי העולם. הארגונים האלה קיבלו את החומרים שלנו ובודקים אותם.'),
+ 'en': dict(listed='Also listed:', out_h='Outreach Underway', status='Submitted, awaiting review'),
+ 'fr': dict(listed='Également référencé :', out_h='Démarches en cours', status='Soumis, en attente d’examen'),
+ 'es': dict(listed='También figura en:', out_h='Contactos en curso', status='Enviado, en espera de revisión'),
+ 'it': dict(listed='Inoltre:', out_h='Contatti in corso', status='Inviato, in attesa di revisione'),
+ 'ar': dict(listed='مدرجون أيضًا:', out_h='تواصل جارٍ', status='أُرسلت، بانتظار المراجعة'),
+ 'he': dict(listed='רשומים גם:', out_h='פניות בתהליך', status='נשלח, ממתין לבדיקה'),
 }
 # region: (name on About, "in ..." form for the strip). mena, latam and africa added Dec 18 2026.
 REGIONS = {
@@ -364,6 +358,29 @@ def name_html(o):
     return f'<a href="{esc(o["url"])}" target="_blank" rel="noopener">{n}</a>' if o.get('url') else n
 
 
+def outreach_copy(lang, count):
+    """Keep the outreach wording and disclosure already published on this language's About page."""
+    path = ('' if lang == 'en' else lang + '/') + 'About.html'
+    with open(path, 'rb') as f:
+        page = f.read().decode('utf-8')
+    block = re.search(r'<!-- MILESTONES:START -->.*?<!-- MILESTONES:END -->',page,re.S)
+    m = re.search(
+        r'<p class="pm-out-lead">(.*?)</p>'
+        r'(<details class="pm-out-fold" id="outreach-list"><summary>.*?</summary>)'
+        r'<ul class="pm-out">(.*?)</ul></details>',
+        block.group(0) if block else '', re.S)
+    if not m:
+        raise SystemExit(f'{path}: missing outreach introduction or collapsible #outreach-list; restore it before rebuilding')
+    lead, opening, rows = m.groups()
+    previous = len(re.findall(r'<li>',rows))
+    if previous != count:
+        # The published introduction and summary each state the number of outreach organizations.
+        pattern = r'(?<![\w])' + str(previous) + r'(?![\w])'
+        lead=re.sub(pattern,str(count),lead,count=1)
+        opening=re.sub(pattern,str(count),opening,count=1)
+    return lead, opening
+
+
 def extra_block(lang, listed, outreach):
     """the About additions, inside #milestones after the cards"""
     T = OUT[lang]
@@ -387,11 +404,16 @@ def extra_block(lang, listed, outreach):
     if outreach:
         rows = ''
         for o in outreach:
-            st = (o.get('status') or {}).get(lang) or T['status']
+            status = o.get('status') or {}
+            tag = ''
+            if status:  # Only explicit statuses are shown; the default list has no tags.
+                st = status.get(lang) or T['status']
+                tag = f'<span class="pm-o-tag">{txt(st, lang)}</span>'
             rows += (f'<li><span class="pm-o-name">{name_html(o)}</span><span class="pm-o-reg">{esc(REGIONS[o["region"]][lang][0])}</span>'
-                     f'<span class="pm-o-tag">{txt(st, lang)}</span></li>')
-        h += (f'<h3 class="pm-out-h" id="outreach">{T["out_h"]}</h3><p class="pm-out-lead">{T["out_lead"]}</p>'
-              f'<ul class="pm-out">{rows}</ul>')
+                     f'{tag}</li>')
+        lead, opening = outreach_copy(lang, len(outreach))
+        h += (f'<h3 class="pm-out-h" id="outreach">{T["out_h"]}</h3><p class="pm-out-lead">{lead}</p>'
+              f'{opening}<ul class="pm-out">{rows}</ul></details>')
     return css + h
 
 
