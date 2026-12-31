@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Un riscaldatore da 60 W resta acceso per 30 minuti. Quanta energia usa?",
+      "opts": [
+        "2 Wh",
+        "60 Wh",
+        "30 Wh",
+        "1800 Wh"
+      ],
+      "ok": 2,
+      "why": "60 × 0.5 = 30.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "La profondità di scarica è…",
+      "opts": [
+        "la sua distanza dal pannello",
+        "la quota della capacità di una batteria che viene usata",
+        "il suo numero di celle",
+        "la temperatura della batteria"
+      ],
+      "ok": 1,
+      "why": "Una DoD del 30% lascia il 70% nella batteria.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Una batteria deve fornire 200 Wh con una profondità di scarica del 20%. La sua capacità deve essere…",
+      "opts": [
+        "1000 Wh",
+        "240 Wh",
+        "40 Wh",
+        "220 Wh"
+      ],
+      "ok": 0,
+      "why": "200/0.20 = 1000.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "I satelliti in orbita bassa usano una scarica poco profonda soprattutto perché…",
+      "opts": [
+        "volano lentamente",
+        "affrontano migliaia di cicli all’anno",
+        "usano corrente alternata",
+        "non hanno luce solare"
+      ],
+      "ok": 1,
+      "why": "Circa 15 eclissi al giorno si sommano in fretta.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Un pacco batteria da 900 Wh a 150 Wh/kg ha una massa di…",
+      "opts": [
+        "135 kg",
+        "6 kg",
+        "60 kg",
+        "0.17 kg"
+      ],
+      "ok": 1,
+      "why": "900/150 = 6.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Qual è la tensione media di una cella agli ioni di litio, secondo la rassegna NASA?",
+      "opts": [
+        "3.6 V",
+        "12 V",
+        "1.2 V",
+        "28 V"
+      ],
+      "ok": 0,
+      "why": "Otto in serie danno circa 28.8 V.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "I wattora misurano…",
+      "opts": [
+        "la corrente",
+        "la tensione",
+        "la potenza",
+        "l’energia"
+      ],
+      "ok": 3,
+      "why": "I watt misurano quanto in fretta si usa l’energia.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Una batteria da 28 V contiene 560 Wh. La sua capacità in amperora è…",
+      "opts": [
+        "28 Ah",
+        "15 680 Ah",
+        "5 Ah",
+        "20 Ah"
+      ],
+      "ok": 3,
+      "why": "560/28 = 20.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Un pacco batteria completo ha meno Wh/kg delle sue celle perché…",
+      "opts": [
+        "la luce solare è più debole",
+        "le celle perdono tensione in un pacco",
+        "i pacchi sono più freddi",
+        "l’involucro, i cavi e i controlli aggiungono massa"
+      ],
+      "ok": 3,
+      "why": "Controlla sempre quale dei due valori dà una fonte.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Al sole, il pannello di un satellite in orbita bassa deve…",
+      "opts": [
+        "spegnersi",
+        "alimentare i carichi e ricaricare la batteria",
+        "solo ricaricare la batteria",
+        "solo alimentare i carichi"
+      ],
+      "ok": 1,
+      "why": "L’energia usata in eclissi va rimessa a ogni orbita.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Un satellite assorbe 400 W al sole per 60 min e 250 W in eclissi per 40 min. Il suo carico medio sull’orbita è…",
+      "opts": [
+        "340 W",
+        "325 W",
+        "300 W",
+        "650 W"
+      ],
+      "ok": 0,
+      "why": "(400 × 60 + 250 × 40)/100 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Che cosa fa la gestione e distribuzione della potenza?",
+      "opts": [
+        "Scatta immagini",
+        "Orienta l’antenna",
+        "Regola il bus e smista la potenza ai carichi",
+        "Brucia propellente"
+      ],
+      "ok": 2,
+      "why": "Isola anche un circuito guasto, così il resto continua a funzionare.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Le celle agli ioni di litio sono diffuse sui veicoli spaziali soprattutto per…",
+      "opts": [
+        "campo magnetico",
+        "colore",
+        "basso costo delle rampe di lancio",
+        "elevata energia per chilogrammo"
+      ],
+      "ok": 3,
+      "why": "La rassegna NASA riporta circa 150–270 Wh/kg.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Raddoppiare la profondità di scarica ammessa dal 20% al 40% porta la capacità di batteria necessaria a…",
+      "opts": [
+        "il doppio",
+        "quattro volte tanto",
+        "la metà",
+        "lo stesso valore"
+      ],
+      "ok": 2,
+      "why": "E = P t/DoD. Il prezzo è una vita in cicli più breve.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Otto celle da 3.6 V in serie danno…",
+      "opts": [
+        "11.6 V",
+        "0.45 V",
+        "3.6 V",
+        "28.8 V"
+      ],
+      "ok": 3,
+      "why": "8 × 3.6 = 28.8.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Quale elenco dei carichi è il più utile per dimensionare la potenza?",
+      "opts": [
+        "Quello con la potenza di ogni unità in ogni modalità",
+        "Quello con i prezzi unitari",
+        "Quello con solo l’unità più grande",
+        "Quello con i colori delle unità"
+      ],
+      "ok": 0,
+      "why": "Riprese, downlink, modo di sicurezza ed eclissi assorbono tutti quantità diverse.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Caricare una batteria e scaricarla restituisce il 90% dell’energia. Per ottenere 270 Wh bisogna immettere…",
+      "opts": [
+        "300 Wh",
+        "360 Wh",
+        "270 Wh",
+        "243 Wh"
+      ],
+      "ok": 0,
+      "why": "270/0.90 = 300.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Una batteria che si raffredda troppo di solito…",
+      "opts": [
+        "diventa una cella solare",
+        "acquista massa",
+        "eroga meno energia e si carica male",
+        "funziona meglio"
+      ],
+      "ok": 2,
+      "why": "Ecco perché i riscaldatori per batterie sono comuni.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Il «modo di sicurezza» di solito significa che il satellite…",
+      "opts": [
+        "accende il motore",
+        "spegne i carichi non essenziali e si orienta verso il Sole",
+        "torna sulla Terra",
+        "raddoppia la velocità dati"
+      ],
+      "ok": 1,
+      "why": "Protegge potenza e comunicazioni finché non intervengono gli ingegneri.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Accumulo di energia e bilancio di potenza",
+      "q": "Quanti cicli affronta un satellite con 15 eclissi al giorno in un anno di 365 giorni?",
+      "opts": [
+        "365",
+        "1500",
+        "5475",
+        "54 750"
+      ],
+      "ok": 2,
+      "why": "15 × 365 = 5475.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dimensione della batteria per un’eclissi",
+      "b": "E = P<sub>e</sub> t<sub>e</sub>/DoD."
+    },
+    {
+      "f": "Massa della batteria",
+      "b": "L’energia divisa per l’energia specifica, m<sub>b</sub> = E/e<sub>sp</sub>."
+    },
+    {
+      "f": "Dai wattora agli amperora",
+      "b": "Dividi per la tensione."
+    },
+    {
+      "f": "Potenza media sull’orbita",
+      "b": "(P<sub>d</sub> t<sub>d</sub> + P<sub>e</sub> t<sub>e</sub>)/T."
+    },
+    {
+      "f": "Watt o wattora?",
+      "b": "Watt: ritmo di consumo. Wattora: quantità consumata."
+    },
+    {
+      "f": "Intervallo delle celle agli ioni di litio nella rassegna NASA",
+      "b": "Circa 150–270 Wh/kg con 3.6 V in media."
+    },
+    {
+      "f": "500 W per 35.3 min",
+      "b": "294 Wh."
+    },
+    {
+      "f": "294 Wh con una DoD del 30%",
+      "b": "Una batteria da 980 Wh."
+    },
+    {
+      "f": "Scarica poco profonda",
+      "b": "Vita in cicli più lunga, ma batteria più pesante."
+    },
+    {
+      "f": "Cicli al giorno in orbita bassa",
+      "b": "Circa 15, uno per orbita."
+    },
+    {
+      "f": "Bilancio energetico",
+      "b": "L’energia immessa nella batteria al sole copre il consumo in eclissi più le perdite."
+    },
+    {
+      "f": "Rendimento di andata e ritorno",
+      "b": "La quota dell’energia di carica che si recupera."
+    },
+    {
+      "f": "Celle della batteria: numero in serie",
+      "b": "La tensione del bus divisa per quella della cella, arrotondata per eccesso."
+    },
+    {
+      "f": "Celle della batteria: numero in parallelo",
+      "b": "Il totale delle celle diviso per quelle di una stringa, arrotondato per eccesso."
+    },
+    {
+      "f": "PMAD",
+      "b": "Gestione e distribuzione della potenza."
+    },
+    {
+      "f": "Distacco dei carichi",
+      "b": "Spegnere i carichi meno importanti per risparmiare potenza."
+    },
+    {
+      "f": "Modo di sicurezza",
+      "b": "Uno stato semplice, al sole, che attende aiuto da terra."
+    },
+    {
+      "f": "Valore del pacco o della cella?",
+      "b": "I Wh/kg di un pacco sono meno, per via di involucro, cavi e controlli."
+    },
+    {
+      "f": "Sovraccaricare celle agli ioni di litio",
+      "b": "Può danneggiarle o incendiarle, quindi l’elettronica controlla ogni gruppo."
+    },
+    {
+      "f": "Carico di picco",
+      "b": "La potenza più alta richiesta in un dato momento."
+    }
+  ]
+}

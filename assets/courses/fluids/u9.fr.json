@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Une couche limite est la région où…",
+      "opts": [
+        "l’écoulement est toujours turbulent",
+        "la pression est nulle",
+        "le fluide quitte la surface",
+        "les effets visqueux près d’une paroi comptent"
+      ],
+      "ok": 3,
+      "why": "La vitesse passe de zéro à la paroi à presque la vitesse extérieure.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Selon la définition habituelle, le bord d’une couche limite est là où u atteint…",
+      "opts": [
+        "la vitesse du son",
+        "zéro",
+        "99 % de la vitesse extérieure",
+        "50 % de la vitesse extérieure"
+      ],
+      "ok": 2,
+      "why": "u tend progressivement vers la vitesse extérieure ; 99 % est donc une limite de convention.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Une couche limite laminaire sur une plaque plane s’épaissit avec la distance x au bord d’attaque comme…",
+      "opts": [
+        "x",
+        "√x",
+        "1/x",
+        "x²"
+      ],
+      "ok": 1,
+      "why": "δ = 5x/√Re<sub>x</sub>, et Re<sub>x</sub> est proportionnel à x.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Sur une plaque plane lisse, la couche limite devient en général turbulente vers un Re<sub>x</sub> d’environ…",
+      "opts": [
+        "5 × 10⁹",
+        "2300",
+        "1",
+        "5 × 10⁵"
+      ],
+      "ok": 3,
+      "why": "2300 concerne les conduites. Pour les plaques, la valeur d’ingénierie usuelle est d’environ 5 × 10⁵.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Le décollement de l’écoulement est provoqué par…",
+      "opts": [
+        "une viscosité nulle",
+        "une surface parfaitement lisse",
+        "une pression qui augmente dans le sens de l’écoulement",
+        "une pression qui diminue dans le sens de l’écoulement"
+      ],
+      "ok": 2,
+      "why": "Le fluide lent près de la paroi ne peut pas avancer loin contre un gradient de pression adverse.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "La traînée d’une plaque plane tenue perpendiculairement à l’écoulement est presque entièrement…",
+      "opts": [
+        "de la poussée d’Archimède",
+        "de la traînée de pression",
+        "de la traînée de vagues",
+        "de la traînée de frottement"
+      ],
+      "ok": 1,
+      "why": "Elle est due au sillage à basse pression derrière la plaque.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "La traînée d’une plaque plane mince alignée avec l’écoulement est presque entièrement…",
+      "opts": [
+        "de la traînée de vagues",
+        "de la traînée de pression",
+        "de la traînée de frottement",
+        "de la traînée induite"
+      ],
+      "ok": 2,
+      "why": "La surface frontale est presque nulle : il ne reste donc que le cisaillement à la paroi.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Les alvéoles d’une balle de golf réduisent la traînée parce qu’elles…",
+      "opts": [
+        "rendent la couche limite turbulente, qui décolle alors plus tard",
+        "augmentent la pression devant la balle",
+        "allègent la balle en vol",
+        "gardent la couche limite laminaire"
+      ],
+      "ok": 0,
+      "why": "Un décollement plus tardif donne un sillage plus étroit et moins de traînée de pression.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "La vitesse d’un corps double à C<sub>D</sub> constant. La puissance nécessaire pour vaincre la traînée devient…",
+      "opts": [
+        "4 fois plus grande",
+        "16 fois plus grande",
+        "8 fois plus grande",
+        "2 fois plus grande"
+      ],
+      "ok": 2,
+      "why": "P = F<sub>D</sub> V est proportionnelle à V³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Le coefficient de portance C<sub>L</sub> est la portance divisée par…",
+      "opts": [
+        "μVL",
+        "½ρV²A",
+        "ρgV",
+        "la traînée"
+      ],
+      "ok": 1,
+      "why": "Il a la même forme que le coefficient de traînée.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "La vitesse limite de chute est atteinte quand…",
+      "opts": [
+        "le corps cesse de tomber",
+        "la traînée est nulle",
+        "le nombre de Reynolds vaut 1",
+        "la traînée et la poussée d’Archimède équilibrent ensemble le poids"
+      ],
+      "ok": 3,
+      "why": "La force nette est alors nulle, donc la vitesse reste constante.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Pour l’écoulement de Stokes autour d’une sphère, le coefficient de traînée vaut…",
+      "opts": [
+        "64/Re",
+        "24/Re",
+        "1.328/√Re",
+        "0.47"
+      ],
+      "ok": 1,
+      "why": "En écrivant F = 3πμVD à l’aide de ½ρV²A, on obtient C<sub>D</sub> = 24/Re.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Le diamètre d’une particule triple. Sa vitesse de sédimentation de Stokes devient…",
+      "opts": [
+        "9 fois plus grande",
+        "identique",
+        "3 fois plus grande",
+        "27 fois plus grande"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> est proportionnelle à D².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "La vitesse du vent passe de 6 m/s à 9 m/s. La puissance du vent devient environ…",
+      "opts": [
+        "2.25 fois plus grande",
+        "5.1 fois plus grande",
+        "3.4 fois plus grande",
+        "1.5 fois plus grande"
+      ],
+      "ok": 2,
+      "why": "(9/6)³ = 3.375.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Une éolienne ne peut pas prendre toute l’énergie du vent, car…",
+      "opts": [
+        "la direction du vent change toujours",
+        "l’air n’a pas de viscosité",
+        "les pales sont toujours trop lourdes",
+        "l’air doit encore s’éloigner derrière le rotor"
+      ],
+      "ok": 3,
+      "why": "Si l’air s’arrêtait, il n’en passerait plus. Au mieux, un rotor idéal dans un courant libre et non confiné obtient 16/27 de la puissance.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "À la limite de Betz, la vitesse de l’air loin derrière le rotor est quelle fraction de la vitesse du vent ?",
+      "opts": [
+        "1/3",
+        "1/2",
+        "0",
+        "2/3"
+      ],
+      "ok": 0,
+      "why": "La vitesse vaut 2/3 au niveau du rotor et 1/3 loin en aval.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Une aile « décroche » quand…",
+      "opts": [
+        "l’écoulement se décolle de son extrados",
+        "sa vitesse dépasse Mach 1",
+        "le moteur perd de la puissance",
+        "sa couche limite est laminaire"
+      ],
+      "ok": 0,
+      "why": "Au-delà d’un certain angle d’attaque, la portance chute et la traînée bondit.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Des tourbillons réguliers détachés alternativement des deux côtés d’un cylindre forment…",
+      "opts": [
+        "une allée de tourbillons de von Kármán",
+        "un écoulement de Couette",
+        "un ressaut hydraulique",
+        "une couche limite"
+      ],
+      "ok": 0,
+      "why": "Ils peuvent faire bourdonner les câbles et osciller les cheminées.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Profiler un corps réduit surtout…",
+      "opts": [
+        "son poids",
+        "de la traînée de frottement",
+        "la viscosité du fluide",
+        "de la traînée de pression"
+      ],
+      "ok": 3,
+      "why": "Un effilement doux à l’arrière retarde le décollement, au prix d’un peu plus de frottement.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement externe : couches limites, traînée et portance",
+      "q": "Le diamètre du rotor d’une éolienne passe de 100 m à 150 m. À vitesse de vent égale, la puissance disponible devient…",
+      "opts": [
+        "5.1 fois plus grande",
+        "2.25 fois plus grande",
+        "1.5 fois plus grande",
+        "3.4 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "L’aire est proportionnelle à D², et 1.5² = 2.25.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Force de traînée",
+      "b": "F<sub>D</sub> = C<sub>D</sub> ½ρV²A"
+    },
+    {
+      "f": "Force de portance",
+      "b": "F<sub>L</sub> = C<sub>L</sub> ½ρV²A"
+    },
+    {
+      "f": "Pression dynamique",
+      "b": "½ρV²"
+    },
+    {
+      "f": "Traînée de frottement",
+      "b": "Traînée due à la contrainte de cisaillement le long de la surface."
+    },
+    {
+      "f": "Traînée de pression",
+      "b": "Traînée due à une pression élevée à l’avant et basse dans le sillage."
+    },
+    {
+      "f": "Épaisseur de la couche limite laminaire sur une plaque plane",
+      "b": "δ = 5x/√Re<sub>x</sub>"
+    },
+    {
+      "f": "Coefficient de frottement moyen, plaque plane laminaire",
+      "b": "C<sub>f</sub> = 1.328/√Re<sub>L</sub>"
+    },
+    {
+      "f": "Transition sur une plaque plane lisse",
+      "b": "Vers Re<sub>x</sub> = 5 × 10⁵."
+    },
+    {
+      "f": "Gradient de pression adverse",
+      "b": "Pression qui augmente dans le sens de l’écoulement et peut provoquer un décollement."
+    },
+    {
+      "f": "Décollement de l’écoulement",
+      "b": "La couche limite quitte la surface et un sillage se forme."
+    },
+    {
+      "f": "Crise de traînée",
+      "b": "Chute brusque du C<sub>D</sub> d’une sphère vers Re = 3 × 10⁵, quand sa couche limite devient turbulente."
+    },
+    {
+      "f": "C<sub>D</sub> d’une sphère lisse pour Re de 10³ à 2 × 10⁵",
+      "b": "Environ 0.47"
+    },
+    {
+      "f": "Loi de Stokes pour la traînée d’une sphère",
+      "b": "F = 3πμVD, pour un écoulement rampant : Re bien inférieur à 1. Près de Re = 1, ce n’est qu’une estimation grossière."
+    },
+    {
+      "f": "Vitesse de sédimentation de Stokes",
+      "b": "V<sub>s</sub> = (ρ<sub>p</sub> − ρ)gD²/(18μ)"
+    },
+    {
+      "f": "Vitesse limite de chute",
+      "b": "La vitesse constante à laquelle la traînée et la poussée d’Archimède équilibrent le poids."
+    },
+    {
+      "f": "Puissance d’un courant d’air ou d’eau",
+      "b": "P = ½ρAV³"
+    },
+    {
+      "f": "Limite de Betz",
+      "b": "Pour un rotor idéal dans un courant libre et non confiné, C<sub>P</sub> vaut au plus 16/27, soit 59.3 %."
+    },
+    {
+      "f": "Coefficient de puissance d’une turbine",
+      "b": "C<sub>P</sub> = puissance extraite divisée par ½ρAV³."
+    },
+    {
+      "f": "Décrochage",
+      "b": "Perte de portance quand l’écoulement se décolle de l’extrados d’une aile."
+    },
+    {
+      "f": "Détachement tourbillonnaire",
+      "b": "Tourbillons quittant alternativement les côtés d’un corps non profilé à une fréquence régulière."
+    }
+  ]
+}

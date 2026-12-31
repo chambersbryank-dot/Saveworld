@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "An impulsive burn is one that…",
+      "opts": [
+        "is treated as instant",
+        "uses no propellant",
+        "lasts a full orbit",
+        "changes only the position"
+      ],
+      "ok": 0,
+      "why": "The velocity jumps while the position stays the same.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A Hohmann transfer ellipse touches both circular orbits…",
+      "opts": [
+        "at right angles",
+        "at 45°",
+        "tangentially",
+        "at the nodes"
+      ],
+      "ok": 2,
+      "why": "The velocities line up, so no Δv is lost to turning.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "To raise a circular orbit with a Hohmann transfer, both burns point…",
+      "opts": [
+        "toward Earth",
+        "forward, then backward",
+        "forward",
+        "backward"
+      ],
+      "ok": 2,
+      "why": "The first raises apogee and the second raises perigee.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A burn at perigee mainly changes…",
+      "opts": [
+        "the node",
+        "the perigee height",
+        "the apogee height",
+        "the inclination"
+      ],
+      "ok": 2,
+      "why": "The orbit always returns to the point of the burn.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A transfer ellipse joins r₁ = 7000 km and r₂ = 9000 km. Its semi-major axis is…",
+      "opts": [
+        "16,000 km",
+        "2000 km",
+        "7937 km",
+        "8000 km"
+      ],
+      "ok": 3,
+      "why": "(7000 + 9000)/2 = 8000.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "The two circular speeds are 7.7 and 7.5 km/s. After the complete transfer, the satellite in the higher orbit moves…",
+      "opts": [
+        "faster than before",
+        "at escape speed",
+        "at the same speed",
+        "slower than before"
+      ],
+      "ok": 3,
+      "why": "Two forward burns still end with a lower speed. The energy went into height.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "Your target is ahead of you in the same orbit. First you should…",
+      "opts": [
+        "burn forward",
+        "burn backward",
+        "wait",
+        "burn sideways"
+      ],
+      "ok": 1,
+      "why": "A lower orbit has a shorter period, so you gain on the target.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "Your target is behind you in the same orbit. First you should…",
+      "opts": [
+        "burn backward",
+        "burn forward",
+        "turn around",
+        "burn downward"
+      ],
+      "ok": 1,
+      "why": "A longer period lets the target catch up.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A bi-elliptic transfer uses how many burns?",
+      "opts": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Out to a high point, raise the low end, then circularize.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A bi-elliptic transfer can beat a Hohmann transfer when r₂/r₁ is above about…",
+      "opts": [
+        "11.9",
+        "2",
+        "1.5",
+        "5"
+      ],
+      "ok": 0,
+      "why": "Even then, the saving is small and the trip is long.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "The time for a Hohmann transfer is…",
+      "opts": [
+        "the period of the lower orbit",
+        "a full period of the ellipse",
+        "half the period of the ellipse",
+        "the average of the two periods"
+      ],
+      "ok": 2,
+      "why": "It runs from periapsis to apoapsis.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "For the 400 km to GEO transfer, the larger burn is…",
+      "opts": [
+        "neither, they are equal",
+        "the first, 2.40 km/s",
+        "the second, 1.46 km/s",
+        "the second, 3.85 km/s"
+      ],
+      "ok": 1,
+      "why": "It is the burn at 400 km that starts the ellipse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A satellite drops its perigee into the upper atmosphere at end of life. The burn is made…",
+      "opts": [
+        "at the node, sideways",
+        "at the new perigee, forward",
+        "anywhere, toward Earth",
+        "at the opposite side of the orbit, backward"
+      ],
+      "ok": 3,
+      "why": "Slowing down at one point lowers the other side.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "Doubling the number of phasing revolutions makes the Δv…",
+      "opts": [
+        "about half as large",
+        "zero",
+        "four times as large",
+        "twice as large"
+      ],
+      "ok": 0,
+      "why": "Each revolution then has to gain only half as much.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "The Δv of a Hohmann transfer depends on the satellite’s mass…",
+      "opts": [
+        "as its square root",
+        "directly",
+        "inversely",
+        "not at all"
+      ],
+      "ok": 3,
+      "why": "The propellant needed does depend on mass.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "The FCC’s 5-year rule counts from…",
+      "opts": [
+        "the launch",
+        "the end of the mission",
+        "the start of construction",
+        "the first image"
+      ],
+      "ok": 1,
+      "why": "It covers the low-Earth-orbit operators the FCC regulates.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "Two burns are 84.4 and 83.5 m/s. The total Δv is…",
+      "opts": [
+        "83.9 m/s",
+        "0.9 m/s",
+        "118.7 m/s",
+        "167.9 m/s"
+      ],
+      "ok": 3,
+      "why": "Add the sizes, because each burn costs propellant.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "A slow, low-thrust spiral between two circular orbits needs…",
+      "opts": [
+        "more Δv than a Hohmann transfer",
+        "less Δv than a Hohmann transfer",
+        "no Δv",
+        "the same Δv in every case"
+      ],
+      "ok": 0,
+      "why": "It can still save mass, because electric thrusters have a high specific impulse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "Which equation gives the speed at each end of a transfer ellipse?",
+      "opts": [
+        "Vis-viva",
+        "Newton’s third law",
+        "The rocket equation",
+        "Kepler’s equation"
+      ],
+      "ok": 0,
+      "why": "v² = μ(2/r − 1/a).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Orbit Transfers: Hohmann and Beyond",
+      "q": "At the moment of an impulsive burn, which stays the same?",
+      "opts": [
+        "The period T",
+        "The semi-major axis a",
+        "The radius r",
+        "The energy ε"
+      ],
+      "ok": 2,
+      "why": "The burn is too short for the satellite to move far.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Impulsive burn",
+      "b": "A burn short enough to treat as an instant change of velocity."
+    },
+    {
+      "f": "Hohmann transfer: first burn",
+      "b": "Forward at the lower orbit, to raise apogee."
+    },
+    {
+      "f": "Hohmann transfer: second burn",
+      "b": "Forward at apogee, to raise perigee."
+    },
+    {
+      "f": "Semi-major axis of a transfer ellipse",
+      "b": "(r₁ + r₂)/2."
+    },
+    {
+      "f": "Time for a Hohmann transfer",
+      "b": "π√(a³/μ), half the ellipse’s period."
+    },
+    {
+      "f": "400 km to GEO: total Δv",
+      "b": "3.85 km/s in one plane."
+    },
+    {
+      "f": "400 km to GEO: time",
+      "b": "5.29 h."
+    },
+    {
+      "f": "Bi-elliptic transfer",
+      "b": "Three burns, by way of a very high point."
+    },
+    {
+      "f": "When bi-elliptic can win",
+      "b": "Radius ratio above about 11.9."
+    },
+    {
+      "f": "Phasing orbit",
+      "b": "A slightly different orbit used to gain or lose time on a target."
+    },
+    {
+      "f": "Catch a target ahead",
+      "b": "Slow down, drop lower, go around faster."
+    },
+    {
+      "f": "Let a target behind catch up",
+      "b": "Speed up, rise higher, go around slower."
+    },
+    {
+      "f": "Rendezvous",
+      "b": "Meeting another spacecraft with matched position and velocity."
+    },
+    {
+      "f": "Retrograde burn",
+      "b": "A burn against the motion. It lowers the far side of the orbit."
+    },
+    {
+      "f": "Prograde burn",
+      "b": "A burn along the motion. It raises the far side of the orbit."
+    },
+    {
+      "f": "Deorbit from 700 km to a 200 km perigee",
+      "b": "139 m/s."
+    },
+    {
+      "f": "Why total Δv adds sizes",
+      "b": "Every burn uses propellant, whatever its direction."
+    },
+    {
+      "f": "FCC rule for low Earth orbit",
+      "b": "Disposal within 5 years of the end of the mission."
+    },
+    {
+      "f": "What does not change in a burn",
+      "b": "Position. Only the velocity jumps."
+    },
+    {
+      "f": "Forward burns, slower orbit",
+      "b": "The added energy goes into height."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Le nombre de Reynolds compare…",
+      "opts": [
+        "la conduction au rayonnement",
+        "la pression à la gravité",
+        "l’inertie à la viscosité",
+        "la flottabilité à la viscosité"
+      ],
+      "ok": 2,
+      "why": "Un Re élevé signifie que la viscosité ne peut plus garder l’écoulement lisse.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "De l’air à 3 m/s avec ν = 1.5 × 10⁻⁵ m²/s s’écoule sur une plaque de 1 m. Son nombre de Reynolds est de…",
+      "opts": [
+        "20 000",
+        "200 000",
+        "5 × 10⁵",
+        "45 000"
+      ],
+      "ok": 1,
+      "why": "3 × 1/(1.5 × 10⁻⁵) = 2 × 10⁵.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Une plaque a Nu = 200, L = 0.4 m et k = 0.026 W/(m·K). Son h est de…",
+      "opts": [
+        "80 W/(m²·K)",
+        "130 W/(m²·K)",
+        "13 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "200 × 0.026/0.4 = 13.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Le nombre de Nusselt utilise la conductivité thermique…",
+      "opts": [
+        "de l’isolant",
+        "de la lame d’air",
+        "du solide",
+        "du fluide"
+      ],
+      "ok": 3,
+      "why": "La chaleur traverse par conduction la couche lente de fluide à la paroi.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "En écoulement laminaire sur une plaque, doubler la vitesse multiplie le h moyen par…",
+      "opts": [
+        "4",
+        "1.41",
+        "2",
+        "1.15"
+      ],
+      "ok": 1,
+      "why": "h croît comme la racine carrée de la vitesse.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "L’air a un nombre de Prandtl d’environ…",
+      "opts": [
+        "0.7",
+        "70",
+        "7",
+        "0.007"
+      ],
+      "ok": 0,
+      "why": "La chaleur et la quantité de mouvement se propagent presque au même rythme dans l’air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Pourquoi h est-il le plus élevé au bord avant d’une plaque en écoulement laminaire ?",
+      "opts": [
+        "L’air y est le plus rapide",
+        "Le rayonnement y est le plus fort",
+        "La couche limite y est la plus mince",
+        "La plaque y est la plus épaisse"
+      ],
+      "ok": 2,
+      "why": "Une couche mince est une petite résistance.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Sur une plaque plane lisse, l’écoulement devient en général turbulent vers un nombre de Reynolds de…",
+      "opts": [
+        "5 × 10⁵",
+        "10⁹",
+        "100",
+        "2300"
+      ],
+      "ok": 0,
+      "why": "2300 est la valeur pour un écoulement dans un tuyau.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "La turbulence augmente le transfert thermique parce qu’elle…",
+      "opts": [
+        "refroidit le solide à elle seule",
+        "rend le fluide plus dense",
+        "arrête l’écoulement",
+        "amène du fluide rapide et frais vers la paroi en le mélangeant"
+      ],
+      "ok": 3,
+      "why": "Les tourbillons transportent la chaleur à travers l’essentiel de la couche.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Que se passe-t-il à la paroi même dans un écoulement visqueux ?",
+      "opts": [
+        "Le fluide y va le plus vite",
+        "La pression est nulle",
+        "Le fluide bout",
+        "Le fluide adhère et a une vitesse nulle par rapport à la paroi"
+      ],
+      "ok": 3,
+      "why": "C’est la condition d’adhérence.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Une plaque de 0.5 m² est à 40 K au-dessus de l’air et h = 15 W/(m²·K). Elle perd…",
+      "opts": [
+        "30 W",
+        "1200 W",
+        "600 W",
+        "300 W"
+      ],
+      "ok": 3,
+      "why": "15 × 0.5 × 40 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Un fluide à grand nombre de Prandtl, comme l’huile, a une couche limite thermique…",
+      "opts": [
+        "plus épaisse que sa couche de vitesse",
+        "absente",
+        "plus mince que sa couche de vitesse",
+        "exactement aussi épaisse que sa couche de vitesse"
+      ],
+      "ok": 2,
+      "why": "Dans l’huile, la chaleur se propage plus lentement que la quantité de mouvement.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Une corrélation est donnée pour Re de 40 à 4000. À Re = 50 000, il faut…",
+      "opts": [
+        "trouver une autre corrélation",
+        "doubler la réponse",
+        "l’utiliser quand même",
+        "poser Re égal à 4000"
+      ],
+      "ok": 0,
+      "why": "Hors de sa plage, un ajustement peut être très faux.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Dans la plupart des corrélations, les propriétés du fluide sont prises à cette température :",
+      "opts": [
+        "température ambiante, toujours",
+        "température de film, à mi-chemin entre la surface et le courant",
+        "température de fusion",
+        "température de la surface"
+      ],
+      "ok": 1,
+      "why": "C’est une moyenne raisonnable à travers la couche.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Une surface est à 80 °C et l’air à 20 °C. La température de film est de…",
+      "opts": [
+        "30 °C",
+        "60 °C",
+        "100 °C",
+        "50 °C"
+      ],
+      "ok": 3,
+      "why": "(80 + 20)/2 = 50.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "À vitesse et taille égales, l’eau refroidit une plaque bien mieux que l’air surtout grâce à cette propriété :",
+      "opts": [
+        "k plus élevé et de son ν plus faible",
+        "masse volumique plus faible",
+        "capacité thermique plus faible",
+        "couleur"
+      ],
+      "ok": 0,
+      "why": "Les deux augmentent h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Selon la NASA, quelle part environ de l’énergie solaire incidente la convection emporte-t-elle de la surface terrestre vers l’air ?",
+      "opts": [
+        "25 %",
+        "5 %",
+        "90 %",
+        "48 %"
+      ],
+      "ok": 1,
+      "why": "L’évaporation en emporte environ cinq fois plus.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Le refroidissement éolien donne une sensation de froid parce que le vent…",
+      "opts": [
+        "augmente h : la peau perd donc plus vite sa chaleur",
+        "augmente le rayonnement",
+        "abaisse la température de l’air",
+        "retire l’oxygène"
+      ],
+      "ok": 0,
+      "why": "Un thermomètre dans le même vent indique la simple température de l’air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "En écoulement turbulent sur une plaque, le h moyen croît comme la vitesse à la puissance…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Nu ∝ Re^0.8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convection forcée externe",
+      "q": "Laquelle de ces réponses décrit la couche limite thermique ?",
+      "opts": [
+        "L’espace entre deux plaques",
+        "La mince région où la température du fluide passe de celle de la paroi à celle du courant",
+        "La première couche d’isolant",
+        "La peinture du mur"
+      ],
+      "ok": 1,
+      "why": "Presque toute la résistance thermique du fluide s’y trouve.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Nombre de Reynolds, plaque plane",
+      "b": "Re = VL/ν."
+    },
+    {
+      "f": "Nombre de Nusselt, plaque plane",
+      "b": "Nu = hL/k, avec le k du fluide."
+    },
+    {
+      "f": "Le nombre de Prandtl en symboles",
+      "b": "Pr = ν/α."
+    },
+    {
+      "f": "Plaque laminaire, moyenne",
+      "b": "Nu = 0.664 Re^(1/2) Pr^(1/3)."
+    },
+    {
+      "f": "Plaque turbulente, moyenne",
+      "b": "Nu = 0.037 Re^(4/5) Pr^(1/3)."
+    },
+    {
+      "f": "Transition sur une plaque plane",
+      "b": "Re ≈ 5 × 10⁵."
+    },
+    {
+      "f": "Pr de l’air et de l’eau",
+      "b": "Environ 0.7 et environ 7 près de la température ambiante."
+    },
+    {
+      "f": "h laminaire et vitesse",
+      "b": "h ∝ √V."
+    },
+    {
+      "f": "h turbulent et vitesse",
+      "b": "h ∝ V^0.8."
+    },
+    {
+      "f": "Température de film",
+      "b": "(T<sub>s</sub> + T<sub>∞</sub>)/2."
+    },
+    {
+      "f": "Condition d’adhérence",
+      "b": "Le fluide à la paroi se déplace avec elle."
+    },
+    {
+      "f": "h local le long d’une plaque",
+      "b": "Le plus élevé au bord avant, puis il baisse à mesure que la couche grossit."
+    },
+    {
+      "f": "La corrélation en une phrase",
+      "b": "Une formule ajustée à la théorie ou à des essais, valable seulement dans sa plage."
+    },
+    {
+      "f": "Étapes pour trouver h",
+      "b": "Re, puis type d’écoulement, puis Nu, puis h = Nu k/L."
+    },
+    {
+      "f": "Air à 5 m/s sur 0.5 m",
+      "b": "Re = 166 667 et h = 12.6 W/(m²·K)."
+    },
+    {
+      "f": "Air à 10 m/s sur 0.5 m",
+      "b": "h = 17.8 W/(m²·K)."
+    },
+    {
+      "f": "Tuyau en travers d’un écoulement",
+      "b": "Utilisez le diamètre dans Re et Nu."
+    },
+    {
+      "f": "Pourquoi le vent paraît froid",
+      "b": "Il augmente h sur la peau."
+    },
+    {
+      "f": "Refroidir à l’air ou à l’eau ?",
+      "b": "L’eau : k plus élevé et ν plus faible, donc un h bien plus élevé."
+    },
+    {
+      "f": "Chaleur quittant la surface terrestre par convection",
+      "b": "Environ 5 % de l’énergie solaire incidente, selon la NASA."
+    }
+  ]
+}

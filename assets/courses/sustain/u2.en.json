@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A flight carries 100 passengers over 1000 km. How many passenger-kilometers is that?",
+      "opts": [
+        "10",
+        "1000",
+        "1,100",
+        "100,000"
+      ],
+      "ok": 3,
+      "why": "100 × 1000.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "Why compare flights per passenger-kilometer?",
+      "opts": [
+        "It hides the total",
+        "It allows for both load and distance",
+        "It is required for short flights only",
+        "It makes every flight look the same"
+      ],
+      "ok": 1,
+      "why": "Totals alone favor short trips and small aircraft.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "An aircraft with 180 seats carries 153 passengers. Its load factor is…",
+      "opts": [
+        "0.15",
+        "0.85",
+        "0.27",
+        "1.18"
+      ],
+      "ok": 1,
+      "why": "153/180 = 0.85.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A flight makes 30,000 kg of CO₂ over 200,000 passenger-km. Per passenger-km, that is…",
+      "opts": [
+        "15 g",
+        "6.7 g",
+        "150 g",
+        "1500 g"
+      ],
+      "ok": 2,
+      "why": "30,000,000 g/200,000 = 150.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "With the same fuel burn, more empty seats make the CO₂ per passenger…",
+      "opts": [
+        "higher",
+        "unchanged",
+        "lower",
+        "zero"
+      ],
+      "ok": 0,
+      "why": "The same CO₂ is shared by fewer people.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A trip made 40,000 kg of CO₂. A 30% efficiency gain brings the same trip to…",
+      "opts": [
+        "52,000 kg",
+        "39,970 kg",
+        "28,000 kg",
+        "12,000 kg"
+      ],
+      "ok": 2,
+      "why": "40,000 × 0.70.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "According to NASA’s Sustainable Flight National Partnership page, what energy-efficiency improvement does it aim to enable in next-generation transports?",
+      "opts": [
+        "2–3%",
+        "25–30%",
+        "100%",
+        "75–80%"
+      ],
+      "ok": 1,
+      "why": "It also names 100% sustainable fuel and better trajectories.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "What makes energy intensity in MJ per passenger-km useful?",
+      "opts": [
+        "It compares aircraft that use different fuels",
+        "It needs no distance",
+        "It measures noise",
+        "It counts only the crew"
+      ],
+      "ok": 0,
+      "why": "Liters of jet fuel and kilograms of hydrogen cannot be compared directly.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "Efficiency improves by 25% and traffic doubles. Total emissions become…",
+      "opts": [
+        "1.5 times as large",
+        "0.75 times as large",
+        "2.25 times as large",
+        "1.25 times as large"
+      ],
+      "ok": 0,
+      "why": "0.75 × 2 = 1.5.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "Which change lowers CO₂ per passenger-km without a new aircraft?",
+      "opts": [
+        "Filling more of the seats",
+        "Flying a longer way around",
+        "Carrying extra fuel for no reason",
+        "Leaving engines on at the gate"
+      ],
+      "ok": 0,
+      "why": "Load factor is one of the quickest levers.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A baseline is…",
+      "opts": [
+        "the final result",
+        "the runway’s center line",
+        "the lowest possible emission",
+        "the reference that a saving is measured from"
+      ],
+      "ok": 3,
+      "why": "A “30% saving” means nothing without it.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A flight uses 3.0 L per 100 passenger-km. At 9.75 kg of CO₂ per gallon and 3.785 L per gallon, the CO₂ per passenger-km is…",
+      "opts": [
+        "293 g",
+        "29 g",
+        "7.7 g",
+        "77 g"
+      ],
+      "ok": 3,
+      "why": "0.030/3.785 × 9750 = 77.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "First-class seats take more floor area. A fair share of CO₂ for such a seat is…",
+      "opts": [
+        "the same as for every seat",
+        "smaller than for an economy seat",
+        "zero",
+        "larger than for an economy seat"
+      ],
+      "ok": 3,
+      "why": "Many calculators share CO₂ by the space each seat uses.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "Short flights often burn more fuel per passenger-km because…",
+      "opts": [
+        "the air is thicker on short routes",
+        "fuel is heavier on short flights",
+        "takeoff and climb are spread over fewer kilometers",
+        "they carry no passengers"
+      ],
+      "ok": 2,
+      "why": "Climbing costs fuel however far the flight goes.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "Aircraft A uses 0.030 and aircraft B 0.024 L per passenger-km. B uses…",
+      "opts": [
+        "25% less",
+        "80% less",
+        "20% less",
+        "6% less"
+      ],
+      "ok": 2,
+      "why": "(0.030 − 0.024)/0.030 = 0.20.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "The rebound effect means that…",
+      "opts": [
+        "fuel turns back into oil",
+        "savings per trip are partly used up by more trips",
+        "aircraft bounce on landing",
+        "efficiency gets worse with age only"
+      ],
+      "ok": 1,
+      "why": "Cheaper travel can lead to more travel.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A flight burns 6000 L with 150 passengers over 1000 km. Fuel per passenger-km is…",
+      "opts": [
+        "0.40 L",
+        "0.040 L",
+        "0.0040 L",
+        "40 L"
+      ],
+      "ok": 1,
+      "why": "6000/150,000 = 0.040.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A freight aircraft carries no passengers. A fair measure for it is…",
+      "opts": [
+        "CO₂ per tonne-kilometer",
+        "CO₂ per pilot",
+        "CO₂ per seat",
+        "CO₂ per window"
+      ],
+      "ok": 0,
+      "why": "It divides by the load carried and the distance.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "A company says its new jet is “20% more efficient”. The first question to ask is…",
+      "opts": [
+        "“What color is it?”",
+        "“Who flies it?”",
+        "“How loud is it?”",
+        "“Compared with what?”"
+      ],
+      "ok": 3,
+      "why": "The baseline could be last year’s jet or one from 1990.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficiency Metrics",
+      "q": "The CO₂ per passenger-km of a flight is 90 g. A passenger flying 2000 km accounts for…",
+      "opts": [
+        "18 kg",
+        "45 kg",
+        "180 kg",
+        "1800 kg"
+      ],
+      "ok": 2,
+      "why": "90 × 2000 = 180,000 g.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Passenger-kilometer",
+      "b": "One passenger carried one kilometer."
+    },
+    {
+      "f": "Fuel per passenger-km",
+      "b": "Fuel divided by passengers × distance."
+    },
+    {
+      "f": "Load factor",
+      "b": "Passengers divided by seats."
+    },
+    {
+      "f": "Energy intensity",
+      "b": "MJ per passenger-km. It works for every fuel."
+    },
+    {
+      "f": "Baseline",
+      "b": "The reference for a claimed saving."
+    },
+    {
+      "f": "Effect of a gain g",
+      "b": "New value = old value × (1 − g)."
+    },
+    {
+      "f": "Rebound effect",
+      "b": "More travel uses up part of a saving."
+    },
+    {
+      "f": "Tonne-kilometer",
+      "b": "One tonne carried one kilometer; the measure for freight."
+    },
+    {
+      "f": "CO₂ per passenger when seats are empty",
+      "b": "It rises, since fewer people share it."
+    },
+    {
+      "f": "Why short flights look worse",
+      "b": "Takeoff and climb are spread over fewer kilometers."
+    },
+    {
+      "f": "NASA SFNP efficiency aim",
+      "b": "25–30% better in next-generation transports."
+    },
+    {
+      "f": "Liters per 100 passenger-km",
+      "b": "Fuel per passenger-km × 100."
+    },
+    {
+      "f": "135 g per passenger-km over 2000 km",
+      "b": "270 kg of CO₂ per passenger."
+    },
+    {
+      "f": "Total and specific emissions",
+      "b": "Total: the whole fleet. Specific: per passenger-km or tonne-km."
+    },
+    {
+      "f": "Efficiency up 25%, traffic up 40%",
+      "b": "0.75 × 1.40 = 1.05: the total still rises 5%."
+    },
+    {
+      "f": "Seat class and CO₂",
+      "b": "A seat that takes more space gets a larger share."
+    },
+    {
+      "f": "Normalizing",
+      "b": "Dividing by a common measure so that cases can be compared."
+    },
+    {
+      "f": "Fuel per seat-km",
+      "b": "Leaves out how full the aircraft is."
+    },
+    {
+      "f": "Fastest lever on CO₂ per passenger",
+      "b": "Fill the seats that are already flying."
+    },
+    {
+      "f": "Two numbers needed for a fair comparison",
+      "b": "The same unit and the same boundary."
+    }
+  ]
+}

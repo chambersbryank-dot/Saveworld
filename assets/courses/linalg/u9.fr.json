@@ -3,7 +3,7 @@
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "Chaque matrice de Markov a la valeur propre...",
+      "q": "Toute matrice de Markov a pour valeur propre…",
       "opts": [
         "0",
         "1",
@@ -33,7 +33,7 @@
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "La vitesse de convergence d'une chaîne de Markov est fixée par...",
+      "q": "La vitesse de convergence d’une chaîne de Markov est fixée par…",
       "opts": [
         "λ₁ = 1",
         "|λ₂|",
@@ -69,10 +69,10 @@
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
-        "Lorsque ses entrées sont non négatives",
-        "Chaque fois qu'il a au moins un vecteur",
+        "Lorsque ses coefficients sont positifs ou nuls",
+        "Dès qu’elle a au moins un vecteur propre",
         "Lorsque A admet une base de vecteurs propres linéairement indépendants",
-        "Quand sa trace est nulle"
+        "Lorsque sa trace est nulle"
       ]
     },
     {
@@ -84,9 +84,9 @@
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
-        "diag( λ₂, λ₁) quel que soit l' ordre",
-        "La matrice de tous",
-        "La transposition de P",
+        "diag(λ₂, λ₁) quel que soit l’ordre",
+        "Une matrice remplie de uns",
+        "La transposée de P",
         "diag(λ₁, λ₂), dans l’ordre des colonnes de P"
       ]
     },
@@ -130,7 +130,7 @@
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
         "Son amplitude est constante",
-        "Son panneau se retourne à chaque étape",
+        "Son signe change à chaque étape",
         "Son amplitude tend vers zéro",
         "Son amplitude croît sans borne"
       ]
@@ -144,10 +144,10 @@
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
-        "Il se désintègre monotoniquement à zéro",
-        "Il croît sans borne",
-        "Il saute à zéro après deux étapes",
-        "Le signe de l’amplitude alterne sans que son module diminue"
+        "Elle décroît de façon monotone vers zéro",
+        "Elle croît sans borne",
+        "Elle devient nulle après deux étapes",
+        "Son signe alterne sans que son module diminue"
       ]
     },
     {
@@ -175,9 +175,9 @@
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
         "Probabilité de passer de l’état 1 à l’état 2",
-        "Probabilité d'aller à l'état 1 de l'état 2",
-        "Probabilité de séjour dans l'État 2",
-        "Probabilité totale dans l'état 1"
+        "Probabilité de passer de l’état 2 à l’état 1",
+        "Probabilité de rester dans l’état 2",
+        "Probabilité totale d’être dans l’état 1"
       ]
     },
     {
@@ -185,14 +185,14 @@
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
       "q": "Pour une matrice stochastique par colonnes M, quelle quantité reste égale à 1 si elle vaut 1 initialement ?",
       "ok": 2,
-      "why": "Les sommes de colonne conservent la probabilité totale.",
+      "why": "Comme la somme de chaque colonne vaut 1, la probabilité totale est conservée.",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
-        "La plus grande entrée de matrice",
-        "Trace du vecteur de probabilité",
+        "Le plus grand coefficient de la matrice",
+        "La trace du vecteur de probabilité",
         "La somme des composantes d’un vecteur de probabilité",
-        "Produit d'un vecteur de probabilité composants"
+        "Le produit des composantes d’un vecteur de probabilité"
       ]
     },
     {
@@ -213,22 +213,22 @@
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "Quelle est une distribution de probabilité stationnaire pour [[1, 0], [0, 1] ]?",
+      "q": "Quelle est une distribution de probabilité stationnaire pour [[1, 0], [0, 1]] ?",
       "ok": 3,
-      "why": "L'identité ne change jamais un état.",
+      "why": "La matrice identité ne change jamais un état.",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
         "Seulement (1, 0)",
         "Seulement (0, 1)",
-        "Pas de distribution",
+        "Aucune distribution",
         "Tout vecteur à composantes positives ou nulles dont la somme vaut 1"
       ]
     },
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "La matrice de transition échange deux états à chaque étape. À partir de (1, 0), quel est l'état après trois étapes?",
+      "q": "Une matrice de transition échange deux états à chaque étape. À partir de (1, 0), quel est l’état après trois étapes ?",
       "ok": 0,
       "why": "Un nombre impair d’échanges envoie l’état de départ sur l’autre état.",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
@@ -243,9 +243,9 @@
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "Si les colonnes de transition sont identiques et égales à (2/3, 1/3), quelle est la distribution après une étape pour toute distribution initiale valide?",
+      "q": "Si toutes les colonnes de la matrice de transition sont égales à (2/3, 1/3), quelle est la distribution après une étape, pour toute distribution initiale valide ?",
       "ok": 1,
-      "why": "La sortie est cette colonne multipliée par la somme des probabilités initiales, qui est 1.",
+      "why": "Le résultat est cette colonne multipliée par la somme des probabilités initiales, qui vaut 1.",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
@@ -258,9 +258,9 @@
     {
       "type": "mc",
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
-      "q": "Pour M = [[3/4, 1/4], [1/4, 3/4] ], qu'est-ce qu'une distribution fixe?",
+      "q": "Pour M = [[3/4, 1/4], [1/4, 3/4]], quelle distribution est stationnaire ?",
       "ok": 2,
-      "why": "La symmétrie donne un équilibre ; la multiplication renvoie (1/2, 1/2).",
+      "why": "La symétrie donne un équilibre ; la multiplication redonne (1/2, 1/2).",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
@@ -279,9 +279,9 @@
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
-        "Non, les racines répétées empêchent la diagonalisation",
-        "Seulement si c'est singulier",
-        "Seulement sur les nombres complexes",
+        "Non, les racines multiples empêchent la diagonalisation",
+        "Seulement si elle est singulière",
+        "Seulement dans les nombres complexes",
         "Oui"
       ]
     },
@@ -290,14 +290,14 @@
       "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
       "q": "Pourquoi distinguer un modèle de transition ajusté à des données des observations réelles sur un habitat ?",
       "ok": 0,
-      "why": "La matrice est un modèle simplifié, et non une preuve directe qu'un système reste fixe.",
+      "why": "La matrice est un modèle simplifié, et non la preuve qu’un système réel reste inchangé.",
       "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
       "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
       "opts": [
         "Les probabilités décrivent le système modélisé sous certaines hypothèses ; certains processus peuvent être omis ou évoluer",
-        "Ses états n'ont aucun sens lorsque les probabilités s'élèvent à 1",
-        "Ses prédictions ne peuvent pas dépendre de l'état de départ",
-        "La stationnarité prouve que l'habitat réel est inchangé"
+        "Ses états n’ont plus de sens lorsque la somme des probabilités vaut 1",
+        "Ses prédictions ne peuvent pas dépendre de l’état de départ",
+        "La stationnarité prouve que l’habitat réel n’a pas changé"
       ]
     }
   ],
@@ -312,11 +312,11 @@
     },
     {
       "f": "Matrice de Markov",
-      "b": "Non négatif, colonnes s' élevant à 1."
+      "b": "Coefficients positifs ou nuls ; la somme de chaque colonne vaut 1."
     },
     {
       "f": "État stationnaire",
-      "b": "Pq = q, montants inscrits à 1."
+      "b": "Pq = q ; la somme des composantes vaut 1."
     },
     {
       "f": "Théorème spectral",
@@ -324,7 +324,7 @@
     },
     {
       "f": "Matrice à base propre incomplète",
-      "b": "Trop peu de vecteurs propres à diagonaliser."
+      "b": "Matrice qui a trop peu de vecteurs propres pour être diagonalisable."
     },
     {
       "f": "Matrice diagonalisable",
@@ -332,15 +332,15 @@
     },
     {
       "f": "Matrice P des vecteurs propres",
-      "b": "La matrice dont les colonnes sont des vecteurs propres indépendants, correspondant à l' ordre utilisé en D."
+      "b": "La matrice dont les colonnes sont des vecteurs propres indépendants, dans le même ordre que les valeurs propres de D."
     },
     {
       "f": "Puissances d’une matrice diagonale",
-      "b": "Relever chaque entrée diagonale séparément pour former Dᵏ pour l'entier non négatif k."
+      "b": "On élève chaque coefficient diagonal à la puissance k pour obtenir Dᵏ, avec k entier positif ou nul."
     },
     {
       "f": "Convention des états en colonne",
-      "b": "Gardez l'état dans une colonne et multipliez par la matrice de transition à gauche."
+      "b": "L’état s’écrit en colonne et la matrice de transition le multiplie par la gauche."
     },
     {
       "f": "Coefficient d’une matrice de transition",
@@ -348,27 +348,27 @@
     },
     {
       "f": "Conservation de la masse de probabilité",
-      "b": "Les composantes d'un vecteur d'état de probabilité s'élèvent à 1 après chaque transition valide."
+      "b": "La somme des composantes d’un vecteur d’état de probabilité vaut 1 après chaque transition valide."
     },
     {
       "f": "État absorbant",
-      "b": "A indique que les transitions vers elle-même avec probabilité 1."
+      "b": "État qui revient sur lui-même avec une probabilité de 1."
     },
     {
       "f": "Chaîne périodique",
-      "b": "A chaîne avec comportement de vélo; une distribution stationnaire unique à elle seule ne doit pas impliquer de convergence."
+      "b": "Chaîne au comportement cyclique ; l’existence d’une distribution stationnaire unique ne suffit pas à garantir la convergence."
     },
     {
       "f": "Stationnarité et convergence",
-      "b": "Stationnaire signifie mise à jour laisse q fixe; convergence décrit ce qui arrive à la séquence à partir d'un état de départ."
+      "b": "Stationnarité : la mise à jour laisse q inchangée. Convergence : ce que devient la suite des états à partir d’un état de départ."
     },
     {
       "f": "Évolution transitoire",
-      "b": "Changements à partir d'un état initial spécifié avant que tout comportement limitatif soit atteint."
+      "b": "Évolution à partir d’un état initial donné, avant qu’un comportement limite soit atteint."
     },
     {
       "f": "Mode propre stable en temps discret",
-      "b": "A direction avec λ valeur absolue inférieure à 1 ; son amplitude tend à zéro sous des mises à jour répétées."
+      "b": "Direction propre associée à λ de valeur absolue inférieure à 1 ; son amplitude tend vers zéro au fil des mises à jour."
     },
     {
       "f": "Mode alterné non amorti",
@@ -376,11 +376,11 @@
     },
     {
       "f": "Diagonalisation d’une matrice symétrique",
-      "b": "La matrice A symétrique réelle admet une base orthonormale de vecteurs propres et une matrice de valeur propre diagonale réelle."
+      "b": "Une matrice symétrique réelle admet une base orthonormée de vecteurs propres et une matrice diagonale réelle de valeurs propres."
     },
     {
       "f": "Validation d’un modèle de transitions",
-      "b": "Comparer les distributions prédites avec les observations distinctes plutôt que de déclarer une bonne concordance de la normalisation seule."
+      "b": "Comparez les distributions prédites à des observations indépendantes ; la normalisation seule ne prouve pas que le modèle convient."
     }
   ]
 }

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "La energía cinética de un cuerpo que rueda incluye…",
+      "opts": [
+        "ambos términos",
+        "mgh",
+        "solo ½mv²",
+        "solo ½Iω²"
+      ],
+      "ok": 0,
+      "why": "Traslación más rotación.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Potencia de un eje giratorio:",
+      "opts": [
+        "mv",
+        "Iω",
+        "M/ω",
+        "Mω"
+      ],
+      "ok": 3,
+      "why": "P = Mω.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Reducir I a la mitad sin momento externo hace que ω…",
+      "opts": [
+        "la mitad",
+        "igual",
+        "el doble",
+        "cuatro veces mayor"
+      ],
+      "ok": 2,
+      "why": "Iω constante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Duplicar la velocidad de un volante multiplica su energía por…",
+      "opts": [
+        "2",
+        "4",
+        "8",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "ω².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un volante de inercia con I = 10 kg·m² gira a 100 rad/s. Almacena…",
+      "ok": 0,
+      "why": "T = ½Iω² = ½ × 10 × 100² = 50 000 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "50 kJ",
+        "1 kJ",
+        "100 kJ",
+        "5 kJ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un cilindro macizo de 2,0 kg rueda a 3,0 m/s. Su energía cinética total es…",
+      "ok": 2,
+      "why": "T = ¾mv² = 0,75 × 2,0 × 9,0 = 13,5 J (9,0 J de traslación, 4,5 J de rotación)",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "9,0 J",
+        "4,5 J",
+        "13,5 J",
+        "18 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un aro rueda desde el reposo sin deslizar por un desnivel de 1,0 m. Su rapidez abajo es…",
+      "ok": 3,
+      "why": "Para un aro T = mv², así que mgh = mv² y v = √(gh) = 3,13 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "4,43 m/s",
+        "3,62 m/s",
+        "2,21 m/s",
+        "3,13 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Una rueda rígida rueda sin deslizar sobre un suelo rígido fijo. Sin contar la resistencia a la rodadura, ¿qué trabajo hace el rozamiento estático en el contacto?",
+      "ok": 0,
+      "why": "El punto de contacto, inmóvil en ese instante, da una potencia de rozamiento nula: F·v = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "Cero",
+        "Positivo",
+        "Es igual al trabajo de la gravedad",
+        "Negativo"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un par constante de 20 N·m hace girar una rueda 10 vueltas. El trabajo realizado es de unos…",
+      "ok": 3,
+      "why": "U = Mθ = 20 × 10 × 2π = 1 257 J",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "2 000 J",
+        "200 J",
+        "63 J",
+        "1 257 J"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Una patinadora gira a 2,0 rev/s con I = 4,0 kg·m² y luego recoge los brazos hasta I = 1,6 kg·m². Desprecia el momento axial externo. ¿Cuál es su nueva velocidad de giro?",
+      "ok": 1,
+      "why": "I₁ω₁ = I₂ω₂: ω₂ = 4,0 × 2,0/1,6 = 5,0 vueltas/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "2,0 vueltas/s",
+        "5,0 vueltas/s",
+        "3,2 vueltas/s",
+        "0,8 vueltas/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Una patinadora cambia su inercia de 4,0 a 1,6 kg·m² sin momento axial externo. ¿Cuál es la razón entre la energía cinética de rotación final y la inicial?",
+      "ok": 2,
+      "why": "T = H²/(2I) con H fijo, así que T ∝ 1/I: 4,0/1,6 = 2,5. Sus brazos hicieron el trabajo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "×1",
+        "×0,4",
+        "×2,5",
+        "×6,25"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un motor entrega 5,0 kW a un eje que gira a 1 500 rpm. El par es de unos…",
+      "ok": 2,
+      "why": "ω = 1 500 × 2π/60 = 157,1 rad/s; M = P/ω = 5 000/157,1 = 31,8 N·m",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+      "srcName": "OpenStax University Physics Volume 1, 10.8",
+      "opts": [
+        "3,33 N·m",
+        "200 N·m",
+        "31,8 N·m",
+        "7 500 N·m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Si la componente del momento externo neto respecto a un eje inercial fijo es cero, ¿qué se conserva respecto a ese eje?",
+      "ok": 1,
+      "why": "La componente del momento externo determina la rapidez de cambio de la componente del momento angular.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "El momento de inercia",
+        "La componente correspondiente del momento angular",
+        "La energía cinética en todos los casos",
+        "La velocidad angular, aunque cambie la inercia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "El momento angular de una rueda de 0,20 kg·m² que gira a 30 rad/s es…",
+      "ok": 1,
+      "why": "H = Iω = 0,20 × 30 = 6,0 kg·m²/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.2",
+      "opts": [
+        "0,0067 kg·m²/s",
+        "6,0 kg·m²/s",
+        "90 kg·m²/s",
+        "150 kg·m²/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un freno aplica un momento constante de 50 N·m a una rueda con I = 2,0 kg·m² que gira a 100 rad/s. Se detiene en…",
+      "ok": 1,
+      "why": "Impulso angular: Iω = Mt, así que t = 2,0 × 100/50 = 4,0 s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "10 s",
+        "4,0 s",
+        "0,25 s",
+        "25 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un disco inmóvil (I = 0,5 kg·m²) se acopla coaxialmente a un disco que gira a 40 rad/s (I = 1,5 kg·m²). Desprecia el impulso angular externo. ¿Cuál es su velocidad angular común?",
+      "ok": 3,
+      "why": "1,5 × 40 = 2,0ω, así que ω = 30 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "20 rad/s",
+        "10 rad/s",
+        "40 rad/s",
+        "30 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Un disco de inercia 0,5 kg·m² en reposo se acopla a un disco de inercia 1,5 kg·m² que gira a 40 rad/s en el mismo eje. Desprecia el impulso angular externo. ¿Qué fracción de la energía cinética de rotación se pierde?",
+      "ok": 3,
+      "why": "T₁ = ½ × 1,5 × 1 600 = 1 200 J; T₂ = ½ × 2,0 × 900 = 900 J; 300/1 200 = 25%",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "srcName": "OpenStax University Physics Volume 1, 11.3",
+      "opts": [
+        "75%",
+        "0%",
+        "50%",
+        "25%"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "¿Por qué factor cambia la energía cinética de un volante de inercia fija si se duplica su velocidad angular?",
+      "ok": 2,
+      "why": "La energía cinética de rotación es ½Iω².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "Un medio",
+        "Dos",
+        "Cuatro",
+        "Uno"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "Para un cuerpo articulado en un eje fijo O, la energía cinética puede escribirse como…",
+      "ok": 0,
+      "why": "Respecto a un pasador fijo, ½I<sub>O</sub>ω² ya incluye el movimiento del centro de masa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+      "srcName": "OpenStax University Physics Volume 1, 10.4",
+      "opts": [
+        "½I<sub>O</sub>ω²",
+        "I<sub>O</sub>ω",
+        "solo ½mv<sub>G</sub>²",
+        "solo ½I<sub>G</sub>ω²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cuerpos rígidos: métodos de energía y de cantidad de movimiento",
+      "q": "De la energía cinética de una esfera maciza que rueda, la parte de rotación es…",
+      "ok": 0,
+      "why": "T<sub>rot</sub> = ⅕mv², T<sub>total</sub> = (7/10)mv², y (1/5)/(7/10) = 2/7.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "2/7",
+        "1/3",
+        "2/5",
+        "1/2"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Energía de la traslación pura",
+      "b": "Cuando ω = 0, la energía cinética del cuerpo rígido es ½mv²."
+    },
+    {
+      "f": "Trabajo del par constante",
+      "b": "Multiplica el par, con su signo, por el giro con signo en radianes."
+    },
+    {
+      "f": "Signo de la potencia en un eje giratorio",
+      "b": "Un par alineado con la velocidad angular transmite potencia positiva al eje."
+    },
+    {
+      "f": "Momento angular en eje fijo",
+      "b": "En un giro plano alrededor de un eje fijo, la componente axial del momento angular es Iω."
+    },
+    {
+      "f": "Por qué el giro aumenta cuando baja la inercia",
+      "b": "Si el momento axial externo es nulo, una I menor exige una ω mayor para mantener Iω constante."
+    },
+    {
+      "f": "Volante de inercia",
+      "b": "Almacena ½Iω²."
+    },
+    {
+      "f": "Reparto de energía en el movimiento plano general",
+      "b": "Suma la traslación del centro de masa y la rotación alrededor del centro de masa."
+    },
+    {
+      "f": "Energía cinética con eje fijo",
+      "b": "T = ½I<sub>O</sub>ω²"
+    },
+    {
+      "f": "Cilindro macizo que rueda",
+      "b": "T = ¾mv²"
+    },
+    {
+      "f": "Esfera maciza que rueda",
+      "b": "T = (7/10)mv²"
+    },
+    {
+      "f": "Aro que rueda",
+      "b": "T = mv²"
+    },
+    {
+      "f": "Trabajo de un momento que depende del ángulo",
+      "b": "Integra en el ángulo la componente del momento respecto al eje de rotación."
+    },
+    {
+      "f": "Par a partir de la potencia y las rpm",
+      "b": "M = P/ω, con ω = rpm × 2π/60"
+    },
+    {
+      "f": "Ritmo de giro cuando cambia I",
+      "b": "ω₂ = ω₁ I₁/I₂"
+    },
+    {
+      "f": "Efecto del impulso angular",
+      "b": "Un momento externo integrado en el tiempo cambia el momento angular; para este cálculo no lo integres en el ángulo."
+    },
+    {
+      "f": "Energía cinética a partir del momento angular",
+      "b": "T = H²/(2I)"
+    },
+    {
+      "f": "Patinadora que gira",
+      "b": "Recogerse baja I, así que ω sube; la energía cinética también sube"
+    },
+    {
+      "f": "El momento angular y la energía son distintos",
+      "b": "Una patinadora puede aumentar su energía de giro con momento angular constante haciendo trabajo interno."
+    },
+    {
+      "f": "Energía de la rodadura pura en un contacto inmóvil",
+      "b": "El rozamiento estático no hace trabajo en el contacto cuando ese punto está instantáneamente en reposo."
+    },
+    {
+      "f": "Acoplar dos discos que giran",
+      "b": "El momento angular se conserva; la energía cinética se pierde"
+    }
+  ]
+}

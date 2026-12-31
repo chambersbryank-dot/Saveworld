@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "זרימת הגזירה q בדופן דקה היא…",
+      "opts": [
+        "מאמץ הגזירה כפול עובי הדופן",
+        "המאמץ הנורמלי כפול השטח",
+        "מומנט הפיתול חלקי האורך",
+        "מאמץ הגזירה חלקי העובי"
+      ],
+      "ok": 0,
+      "why": "⁦q = τt⁩, בניוטון למטר.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "דופן בעובי ⁦2 mm⁩ נושאת מאמץ גזירה של ⁦40 MPa⁩. זרימת הגזירה שלה היא…",
+      "opts": [
+        "⁦8 kN/m⁩",
+        "⁦80 kN/m⁩",
+        "⁦20 kN/m⁩",
+        "⁦80 N/m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦40 × 10⁶ × 0.002 = 80,000 N/m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "בפיתול טהור של תא סגור יחיד, זרימת הגזירה סביב הדופן היא…",
+      "opts": [
+        "אפס בפינות",
+        "הגדולה ביותר היכן שהדופן עבה",
+        "קבועה",
+        "הגדולה ביותר למעלה"
+      ],
+      "ok": 2,
+      "why": "שיווי המשקל של כל קטע מהדופן מחייב זאת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "בפיתול טהור של תא סגור יחיד, מאמץ הגזירה הוא הגדול ביותר בדופן…",
+      "opts": [
+        "הדקה ביותר",
+        "הארוכה ביותר",
+        "העבה ביותר",
+        "המעוקלת"
+      ],
+      "ok": 0,
+      "why": "⁦τ = q/t⁩, עם אותו q בכל מקום.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "חתך סגור כולא ⁦0.10 m²⁩ ונושא ⁦30 kN·m⁩. זרימת הגזירה שלו היא…",
+      "opts": [
+        "⁦150 kN/m⁩",
+        "⁦600 kN/m⁩",
+        "⁦300 kN/m⁩",
+        "⁦3 kN/m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦30,000/(2 × 0.10) = 150,000 N/m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "בנוסחת Bredt–Batho, ‏A<sub>e</sub> הוא…",
+      "opts": [
+        "השטח של ציפוי אחד",
+        "שטח החתך של הדופן עצמה",
+        "שטח הפנים החיצוני",
+        "השטח הכלוא בתוך קו האמצע של הדופן"
+      ],
+      "ok": 3,
+      "why": "זה השטח שבתוך הלולאה הסגורה, לא שטח המתכת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "באותו מומנט פיתול ובאותו עובי דופן, הכפלת השטח הכלוא כופלת את מאמץ הגזירה בציפוי ב…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦τ = T/(2A<sub>e</sub> t).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "כשחותכים חריץ לאורך צינור דק סגור, קשיחות הפיתול שלו…",
+      "opts": [
+        "עולה מעט",
+        "נשארת זהה",
+        "יורדת פי מספר גדול מאוד",
+        "יורדת בדיוק לחצי"
+      ],
+      "ok": 2,
+      "why": "הוא נעשה חתך פתוח, בלי זרימת גזירה סביב לולאה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "מדוע בונים כנפיים סביב תיבה סגורה?",
+      "opts": [
+        "היא אינה יכולה לקרוס",
+        "אין בה מאמץ גזירה",
+        "היא יוצרת את העילוי הרב ביותר",
+        "היא עמידה בפיתול הרבה יותר מחתך פתוח"
+      ],
+      "ok": 3,
+      "why": "השטח הכלוא נותן קשיחות פיתול.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "קצב פיתול של ⁦0.01 rad/m⁩, קבוע לאורך קטע כנף של ⁦6 m⁩, נותן פיתול כולל של…",
+      "opts": [
+        "⁦0.6°⁩",
+        "⁦3.4°⁩",
+        "⁦6.0°⁩",
+        "⁦34°⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.06 rad = 3.44°.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "בתיבה רבת תאים, הגודל שחייב להיות זהה בכל התאים הוא…",
+      "opts": [
+        "זרימת הגזירה",
+        "עובי הדופן",
+        "השטח הכלוא",
+        "קצב הפיתול"
+      ],
+      "ok": 3,
+      "why": "החתך מתפתל כיחידה אחת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "בדופן משותפת לשני תאים, זרימת הגזירה היא…",
+      "opts": [
+        "פי שניים מהזרימה הגדולה יותר",
+        "ההפרש בין זרימות שני התאים",
+        "תמיד אפס",
+        "סכום זרימות שני התאים"
+      ],
+      "ok": 1,
+      "why": "שם שתי הזרימות מנוגדות בכיוונן.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "הגדלת G בגאומטריה קבועה הופכת את קצב הפיתול ל…",
+      "opts": [
+        "שלילי",
+        "ללא שינוי",
+        "קטן יותר",
+        "גדול יותר"
+      ],
+      "ok": 2,
+      "why": "⁦dθ/dz⁩ משתנה כמו ⁦1/G⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "לצינור דק ⁦r = 50 mm⁩, ‏⁦t = 2 mm⁩ ו־⁦T = 1 kN·m⁩. מאמץ הגזירה שלו הוא בערך…",
+      "opts": [
+        "⁦63.7 MPa⁩",
+        "⁦15.9 MPa⁩",
+        "⁦31.8 MPa⁩",
+        "⁦3.2 MPa⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "פיתול הכנף נוצר כשהעילוי פועל…",
+      "opts": [
+        "הרחק ממרכז הגזירה",
+        "בדיוק במרכז הגזירה",
+        "רק בקצה הכנף",
+        "רק במקדם עומס אפס"
+      ],
+      "ok": 0,
+      "why": "כוח כפול היסט הוא מומנט פיתול.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "רפרוף הוא…",
+      "opts": [
+        "רטט הולך וגדל שזרימת האוויר מזינה",
+        "גדילה איטית של סדק עייפות",
+        "קריסה של כן הנסע",
+        "סוג של בלאי צבע"
+      ],
+      "ok": 0,
+      "why": "קשיחות פיתול מספקת עוזרת להשאיר אותו מחוץ למעטפת הטיסה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "היפוך מאזנות יכול לקרות כאשר…",
+      "opts": [
+        "לכנף יש יותר מדי צלעות",
+        "זרימת הגזירה קבועה",
+        "הכנף מתפתלת כל כך שהמאזנת מאבדת את השפעתה",
+        "המאזנת קשיחה מכדי לנוע"
+      ],
+      "ok": 2,
+      "why": "הפיתול מבטל את שינוי העילוי שהמאזנת יוצרת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "האינטגרל ∮⁦ds/t⁩ לתיבה ריבועית שצלעה ⁦0.5 m⁩ ודופנה ⁦5 mm⁩ הוא…",
+      "opts": [
+        "⁦4⁩",
+        "⁦400⁩",
+        "⁦200⁩",
+        "⁦100⁩"
+      ],
+      "ok": 1,
+      "why": "⁦4 × 0.5/0.005 = 400.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "ה־J של צינור עגול דק סגור גדל עם הרדיוס הממוצע כמו…",
+      "opts": [
+        "⁦r²⁩",
+        "⁦1/r⁩",
+        "⁦r⁩",
+        "⁦r³⁩"
+      ],
+      "ok": 3,
+      "why": "⁦J = 2πr³t.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "פיתול וזרם גזירה בחתכים סגורים",
+      "q": "לשתי תיבות אותו היקף, אותה דופן ואותו מומנט פיתול. זו שבה מאמץ הגזירה קטן יותר היא זו עם…",
+      "opts": [
+        "הדופן הארוכה יותר",
+        "השטח הכלוא הקטן יותר",
+        "הפינות החדות יותר",
+        "השטח הכלוא הגדול יותר"
+      ],
+      "ok": 3,
+      "why": "⁦τ = T/(2A<sub>e</sub> t).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "זרימת גזירה",
+      "b": "⁦q = τt⁩, ב־⁦N/m⁩."
+    },
+    {
+      "f": "נוסחת Bredt–Batho",
+      "b": "⁦T = 2A<sub>e</sub> q⁩ לתא סגור אחד."
+    },
+    {
+      "f": "קצב הפיתול, תא אחד",
+      "b": "⁦dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G).⁩"
+    },
+    {
+      "f": "מאמץ גזירה בדופן סגורה",
+      "b": "⁦τ = T/(2A<sub>e</sub> t).⁩"
+    },
+    {
+      "f": "המשמעות של A<sub>e</sub>",
+      "b": "השטח הכלוא בתוך קו האמצע של הדופן."
+    },
+    {
+      "f": "זרימת גזירה בפיתול טהור, תא אחד",
+      "b": "קבועה סביב הדופן."
+    },
+    {
+      "f": "מאמץ הגזירה הגבוה ביותר בתא סגור",
+      "b": "היכן שהדופן הדקה ביותר."
+    },
+    {
+      "f": "J של צינור עגול דק",
+      "b": "⁦2πr³t.⁩"
+    },
+    {
+      "f": "J של צינור עגול חרוץ",
+      "b": "⁦2πrt³/3.⁩"
+    },
+    {
+      "f": "יחס הקשיחויות, סגור לחרוץ",
+      "b": "⁦3(r/t)².⁩"
+    },
+    {
+      "f": "מומנט פיתול של כמה תאים",
+      "b": "⁦T = 2 Σ A<sub>i</sub> q<sub>i</sub>.⁩"
+    },
+    {
+      "f": "התנאי לכמה תאים",
+      "b": "לכל התאים אותו קצב פיתול."
+    },
+    {
+      "f": "דופן משותפת לשני תאים",
+      "b": "נושאת את הפרש שתי זרימות הגזירה."
+    },
+    {
+      "f": "תיבת פיתול",
+      "b": "קורות וציפוי המחוברים לחתך סגור."
+    },
+    {
+      "f": "המקור של פיתול הכנף",
+      "b": "עילוי הפועל הרחק ממרכז הגזירה."
+    },
+    {
+      "f": "רפרוף",
+      "b": "רטט הולך וגדל שזרימת האוויר מזינה."
+    },
+    {
+      "f": "היפוך מאזנות",
+      "b": "פיתול הכנף מבטל את השפעת המאזנת."
+    },
+    {
+      "f": "זרימת הגזירה בתיבת הכנף לדוגמה",
+      "b": "⁦208.3 kN/m⁩ ב־⁦500 kN·m⁩."
+    },
+    {
+      "f": "מודול הגזירה של אלומיניום 7075",
+      "b": "⁦27 GPa⁩ (ערך מספרי לימוד)."
+    },
+    {
+      "f": "היחידה של ⁦dθ/dz⁩",
+      "b": "⁦rad/m.⁩"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Correlation r always lies between…",
+      "opts": [
+        "0 and 100",
+        "0 and 1",
+        "−1 and 1",
+        "−100 and 100"
+      ],
+      "ok": 2,
+      "why": "The sign gives the direction and the size gives the strength.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "r = −0.95 means…",
+      "opts": [
+        "no relationship",
+        "a strong linear decrease",
+        "a weak relationship",
+        "a mistake in the data"
+      ],
+      "ok": 1,
+      "why": "The sign shows direction only.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Heights are changed from metres to centimetres. The correlation with weight…",
+      "opts": [
+        "changes sign",
+        "is divided by 100",
+        "is multiplied by 100",
+        "stays the same"
+      ],
+      "ok": 3,
+      "why": "r has no units.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Sxy = 24 and Sxx = 8. The slope is…",
+      "opts": [
+        "0.33",
+        "192",
+        "3",
+        "16"
+      ],
+      "ok": 2,
+      "why": "24/8 = 3.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "A line has slope 3, x̄ = 2 and ȳ = 10. Its intercept is…",
+      "opts": [
+        "16",
+        "6",
+        "4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "10 − 3 × 2 = 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "The least-squares line minimizes…",
+      "opts": [
+        "the sum of squared vertical distances",
+        "the sum of horizontal distances",
+        "the largest distance",
+        "the number of points off the line"
+      ],
+      "ok": 0,
+      "why": "Squares keep positive and negative errors from cancelling.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "r = 0.8. R² is…",
+      "opts": [
+        "0.64",
+        "0.89",
+        "1.60",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.8² = 0.64.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "A residual of −3 means the point is…",
+      "opts": [
+        "3 to the left of the line",
+        "an outlier",
+        "3 above the line",
+        "3 below the line"
+      ],
+      "ok": 3,
+      "why": "Residual = observed − fitted.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "A good residual plot looks like…",
+      "opts": [
+        "a widening fan",
+        "a shapeless band around zero",
+        "a rising line",
+        "a U shape"
+      ],
+      "ok": 1,
+      "why": "Any clear pattern means the model missed something.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Residuals that fan out as x grows show…",
+      "opts": [
+        "a wrong sign",
+        "a perfect fit",
+        "a normal distribution",
+        "changing spread"
+      ],
+      "ok": 3,
+      "why": "The line’s usual error estimates then mislead.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "y = x² for x from −3 to 3 gives r =…",
+      "opts": [
+        "−1",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "ok": 1,
+      "why": "The relationship is exact but not linear, so r misses it.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Ice cream sales and drownings rise together. The likely reason is…",
+      "opts": [
+        "hot weather affects both",
+        "drownings raise sales",
+        "ice cream causes drownings",
+        "pure chance"
+      ],
+      "ok": 0,
+      "why": "A third variable can create a correlation.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "Using a line far outside the range of the data is called…",
+      "opts": [
+        "extrapolation",
+        "interpolation",
+        "correlation",
+        "standardizing"
+      ],
+      "ok": 0,
+      "why": "The pattern may change where there are no data.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "For the 1960–2020 Mauna Loa line, the residuals at both ends are…",
+      "opts": [
+        "negative",
+        "positive",
+        "zero",
+        "random"
+      ],
+      "ok": 1,
+      "why": "The data curve upward, so the line runs below both ends.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "The 1960–2020 line predicts 415.0 ppm for 2025. NOAA’s value was 427.35 ppm. The line is…",
+      "opts": [
+        "too low by about 2 ppm",
+        "right to within 1 ppm",
+        "too low by about 12 ppm",
+        "too high by about 12 ppm"
+      ],
+      "ok": 2,
+      "why": "427.35 − 415.0 = 12.35 ppm, or about 12.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "The slope of CO₂ (ppm) against time (years) has units of…",
+      "opts": [
+        "no units",
+        "ppm",
+        "years per ppm",
+        "ppm per year"
+      ],
+      "ok": 3,
+      "why": "Slope units are the y units divided by the x units.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "The least-squares line always passes through…",
+      "opts": [
+        "(x̄, ȳ)",
+        "the first point",
+        "the origin",
+        "the largest value"
+      ],
+      "ok": 0,
+      "why": "Put x̄ into b₀ + b₁x and you get ȳ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "One point far out in x can…",
+      "opts": [
+        "only change the units",
+        "never affect the line",
+        "swing the slope strongly",
+        "only change the intercept"
+      ],
+      "ok": 2,
+      "why": "It has high leverage. Fit with and without it to see.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "What gives the best evidence of cause?",
+      "opts": [
+        "A very low p-value",
+        "A designed experiment with random assignment",
+        "A very high r",
+        "A long time series"
+      ],
+      "ok": 1,
+      "why": "Random assignment balances the other variables.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlation and Linear Regression",
+      "q": "R² = 0.98 with a U-shaped residual plot. You should…",
+      "opts": [
+        "report r only",
+        "delete the end points",
+        "accept the line",
+        "try a curved model"
+      ],
+      "ok": 3,
+      "why": "High R² does not prove that the form is right.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Correlation coefficient formula",
+      "b": "r = Sxy/√(Sxx Syy)."
+    },
+    {
+      "f": "Sxy",
+      "b": "Σ(x − x̄)(y − ȳ)."
+    },
+    {
+      "f": "Least-squares slope",
+      "b": "b₁ = Sxy/Sxx."
+    },
+    {
+      "f": "Least-squares intercept",
+      "b": "b₀ = ȳ − b₁x̄."
+    },
+    {
+      "f": "R² for a straight-line fit",
+      "b": "r², the share of the variation in y that the line accounts for."
+    },
+    {
+      "f": "Definition of a residual",
+      "b": "Observed y minus fitted ŷ."
+    },
+    {
+      "f": "Sum of the residuals",
+      "b": "0 for a least-squares line with an intercept."
+    },
+    {
+      "f": "U-shaped residuals",
+      "b": "The data curve and the model does not."
+    },
+    {
+      "f": "Fan-shaped residuals",
+      "b": "The spread changes with x."
+    },
+    {
+      "f": "Extrapolating",
+      "b": "Predicting outside the range of the data. Risky."
+    },
+    {
+      "f": "Interpolating",
+      "b": "Predicting inside the range of the data."
+    },
+    {
+      "f": "Lurking variable",
+      "b": "A third variable that drives both x and y."
+    },
+    {
+      "f": "Leverage",
+      "b": "How strongly a point far out in x can pull the line."
+    },
+    {
+      "f": "r = 0",
+      "b": "No linear relationship. A curved one is still possible."
+    },
+    {
+      "f": "Units of r",
+      "b": "None."
+    },
+    {
+      "f": "Mauna Loa slope, 1960–2020",
+      "b": "1.613 ppm per year from decade values."
+    },
+    {
+      "f": "Mauna Loa slope, 2000–2020",
+      "b": "2.225 ppm per year from three values."
+    },
+    {
+      "f": "What correlation cannot show",
+      "b": "Cause and effect on its own."
+    },
+    {
+      "f": "Altitude of the Mauna Loa samples",
+      "b": "3400 m, so they may differ from the global surface average."
+    },
+    {
+      "f": "Spreadsheet function for a line",
+      "b": "LINEST, or a chart trendline."
+    }
+  ]
+}

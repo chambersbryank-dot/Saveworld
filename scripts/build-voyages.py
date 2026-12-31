@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Voyages.html in six languages from each language's Space.html shell.
+"""Build legacy Voyages.html redirects to each language’s Space mission explorer.
 
 The page name lives only in TITLE. Change it here if the name changes.
 """
@@ -60,10 +60,10 @@ MISSIONS = [
  M('psyche', mode='cruise', dest='assets/earth/cut/psyche.webp', official='https://science.nasa.gov/mission/psyche/'),
  M('lucy', mode='out', craft='assets/earth/cut/lucy.webp', official='https://science.nasa.gov/mission/lucy/'),
  M('bepicolombo', mode='cruise', dest='assets/earth/cut/mercury.webp', official='https://www.esa.int/Science_Exploration/Space_Science/BepiColombo'),
- M('hera', mode='there', dest='assets/earth/cut/hera.webp', official='https://www.esa.int/Space_Safety/Hera'),
+ M('hera', mode='there', dest='assets/earth/cut/hera.webp', official='https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview'),
  M('parker-solar-probe', mode='out', dest='assets/earth/cut/sun.webp', official='https://science.nasa.gov/mission/parker-solar-probe/'),
  M('solar-orbiter', mode='out', dest='assets/earth/cut/sun.webp', craft='assets/earth/cut/solar-orbiter.webp',
-   official='https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter'),
+   official='https://www.esa.int/missions/about-us/directorates/science/solar-orbiter'),
  M('new-horizons', mode='out', official='https://science.nasa.gov/mission/new-horizons/'),
  M('voyager-1', mode='out', official='https://science.nasa.gov/mission/voyager/voyager-1/'),
  M('voyager-2', mode='out', official='https://science.nasa.gov/mission/voyager/voyager-2/'),
@@ -102,30 +102,41 @@ def main_html(lang, ui, title, subtitle):
 '''
 
 
+REDIRECT_COPY = {'fr': ('Voyages au-delà de la Terre | Saving Planets',
+        'Les voyages au-delà de la Terre font désormais partie du pôle Espace. ',
+        'Explorer les missions.'),
+ 'es': ('Viajes más allá de la Tierra | Saving Planets',
+        'Viajes más allá de la Tierra forma ahora parte del centro temático del espacio. ',
+        'Explora las misiones.'),
+ 'ar': ('رحلات وراء الأرض | Saving Planets', 'أصبحت رحلات وراء الأرض جزءًا من محور الفضاء. ', 'استكشف البعثات.'),
+ 'it': ('Viaggi oltre la Terra | Saving Planets',
+        'Viaggi oltre la Terra fa ora parte dell’hub Spazio. ',
+        'Esplora le missioni.'),
+ 'he': ('מסעות מעבר לכדור הארץ | Saving Planets', 'מסעות מעבר לכדור הארץ הם כעת חלק ממרכז החלל. ', 'גלו את המשימות.')}
+
+
+def native_redirect(lang):
+    """Voyages is a native Space section in all supported languages. Keep old mission fragments valid."""
+    prefix = '' if lang == 'en' else lang + '/'
+    space = open(prefix + 'Space.html', encoding='utf-8').read()
+    if '<!-- SPACE-VOYAGES:START -->' not in space:
+        raise SystemExit(f'{lang} Space voyage section missing; refusing to replace the old page')
+    ids = json.dumps([m['id'] for m in MISSIONS], separators=(',', ':'))
+    page = "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Voyages Beyond Earth | Saving Planets</title>\n<meta name=\"robots\" content=\"noindex, follow\">\n<link rel=\"canonical\" href=\"https://www.savingplanets.com/Space.html#voyages\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.savingplanets.com/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"fr\" href=\"https://www.savingplanets.com/fr/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"es\" href=\"https://www.savingplanets.com/es/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.savingplanets.com/ar/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"it\" href=\"https://www.savingplanets.com/it/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"he\" href=\"https://www.savingplanets.com/he/Voyages.html\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.savingplanets.com/Voyages.html\">\n<meta http-equiv=\"refresh\" content=\"0; url=Space.html#voyages\">\n<script>(function(){var ids=__MISSION_IDS__;var h=location.hash.slice(1);var dest=ids.indexOf(h)>=0?\"voyage-\"+h:\"voyages\";var u=\"Space.html#\"+dest;var m=document.querySelector('meta[http-equiv=\"refresh\"]');if(m)m.setAttribute(\"content\",\"0; url=\"+u);location.replace(u);})();</script>\n<link rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\">\n</head>\n<body><p>Voyages Beyond Earth is now part of the Space hub. <a href=\"Space.html#voyages\">Explore the missions.</a></p></body>\n</html>\n".replace('__MISSION_IDS__', ids)
+    if lang != 'en':
+        title, intro, action = REDIRECT_COPY[lang]
+        lang_tag = f'<html lang="{lang}"' + (' dir="rtl"' if lang in ('ar', 'he') else '') + '>'
+        page = page.replace('<html lang="en">', lang_tag, 1)
+        page = page.replace('<title>Voyages Beyond Earth | Saving Planets</title>', '<title>' + html.escape(title) + '</title>', 1)
+        page = page.replace('https://www.savingplanets.com/Space.html#voyages', 'https://www.savingplanets.com/' + prefix + 'Space.html#voyages', 1)
+        page = page.replace('Voyages Beyond Earth is now part of the Space hub. ', html.escape(intro), 1).replace('Explore the missions.', html.escape(action), 1)
+    open(prefix + 'Voyages.html', 'w', encoding='utf-8').write(page)
+    print(lang + ' redirect')
+
+
+
 def build(lang):
-    src = 'Space.html' if lang == 'en' else f'{lang}/Space.html'
-    t = open(src, encoding='utf-8').read()
-    for code in LANGS:
-        old = 'https://www.savingplanets.com/' + ('' if code == 'en' else code + '/') + 'Space.html'
-        new = 'https://www.savingplanets.com/' + ('' if code == 'en' else code + '/') + 'Voyages.html'
-        t = t.replace(old, new)
-    title, subtitle = TITLE[lang]
-    desc = title + '. ' + subtitle
-    t = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(title)} | Saving Planets</title>', t, count=1)
-    t = re.sub(r'(<meta name="description" content=")[^"]*"', lambda m: m.group(1) + html.escape(desc, quote=True) + '"', t, count=1)
-    t = re.sub(r'(<meta property="og:title" content=")[^"]*"', lambda m: m.group(1) + html.escape(title + ' | Saving Planets', quote=True) + '"', t, count=1)
-    t = re.sub(r'(<meta name="twitter:title" content=")[^"]*"', lambda m: m.group(1) + html.escape(title + ' | Saving Planets', quote=True) + '"', t, count=1)
-    t = re.sub(r'(<meta property="og:description" content=")[^"]*"', lambda m: m.group(1) + html.escape(desc, quote=True) + '"', t, count=1)
-    t = re.sub(r'(<meta property="og:image:alt" content=")[^"]*"', lambda m: m.group(1) + html.escape(title, quote=True) + '"', t, count=1)
-    i, j = t.find('<main'), t.find('<footer')
-    if i < 0 or j < 0:
-        raise SystemExit('shell missing main/footer ' + src)
-    pre = '' if lang == 'en' else '../'
-    links = f'<link rel="stylesheet" href="{pre}voyages.css?v={V}">\n<script src="{pre}assets/voyages.js?v={V}" defer></script>\n'
-    if 'voyages.css' not in t:
-        t = t.replace('</body>', links + '</body>', 1)
-    open('Voyages.html' if lang == 'en' else f'{lang}/Voyages.html', 'w', encoding='utf-8').write(t[:i] + main_html(lang, UI[lang], title, subtitle) + '\n' + t[j:])
-    print(lang)
+    native_redirect(lang)
 
 
 if __name__ == '__main__':

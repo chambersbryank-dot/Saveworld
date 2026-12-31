@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "For a continuous variable, P(X = 5 exactly) is…",
+      "opts": [
+        "0.5",
+        "f(5)",
+        "0",
+        "1"
+      ],
+      "ok": 2,
+      "why": "Probability is area, and a single point has no width.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "The total area under a density curve is…",
+      "opts": [
+        "1",
+        "0.5",
+        "the mean",
+        "it depends on the units"
+      ],
+      "ok": 0,
+      "why": "Some value must happen.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "Can a density f(x) be larger than 1?",
+      "opts": [
+        "No, it is a probability",
+        "Yes, over a narrow interval",
+        "Only for the normal",
+        "Only when x is negative"
+      ],
+      "ok": 1,
+      "why": "A uniform density on [0, 0.5] is 2. The area is still 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "The CDF F(x) gives…",
+      "opts": [
+        "P(X ≤ x)",
+        "P(X > x)",
+        "the density at x",
+        "P(X = x)"
+      ],
+      "ok": 0,
+      "why": "It climbs from 0 to 1.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "X is uniform on [2, 10]. P(X < 4) is…",
+      "opts": [
+        "0.4",
+        "0.5",
+        "0.25",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "(4 − 2)/(10 − 2) = 0.25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "X is uniform on [2, 10]. Its mean is…",
+      "opts": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "ok": 0,
+      "why": "(2 + 10)/2 = 6.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "A normal has mean 50 and σ = 4. The z-score of 58 is…",
+      "opts": [
+        "1.16",
+        "0.5",
+        "8",
+        "2"
+      ],
+      "ok": 3,
+      "why": "(58 − 50)/4 = 2.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "About what share of a normal lies more than 2σ above the mean?",
+      "opts": [
+        "2.3%",
+        "5%",
+        "16%",
+        "0.1%"
+      ],
+      "ok": 0,
+      "why": "1 − Φ(2) = 0.023. About 4.6% lies outside ±2σ on both sides together.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "Φ(−1) equals…",
+      "opts": [
+        "0.8413",
+        "0.3413",
+        "0.1587",
+        "−0.8413"
+      ],
+      "ok": 2,
+      "why": "By symmetry it is 1 − Φ(1) = 1 − 0.8413.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "About what share of a normal lies within ±1σ?",
+      "opts": [
+        "50%",
+        "34%",
+        "68%",
+        "95%"
+      ],
+      "ok": 2,
+      "why": "It is 68.3%.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "An exponential wait has rate 0.2 per day. The mean wait is…",
+      "opts": [
+        "5 days",
+        "1.39 days",
+        "0.2 days",
+        "2 days"
+      ],
+      "ok": 0,
+      "why": "1/0.2 = 5.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "An exponential wait has mean 10 h. P(T > 20 h) is…",
+      "opts": [
+        "0.865",
+        "0.135",
+        "0.368",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "e⁻² = 0.135.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "“Memoryless” means that…",
+      "opts": [
+        "the wait is always the same",
+        "the data were not recorded",
+        "long waits cannot happen",
+        "the time already waited does not change the remaining odds"
+      ],
+      "ok": 3,
+      "why": "P(T > s + t | T > s) = P(T > t).",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "Which is a poor fit for an exponential model?",
+      "opts": [
+        "Time to the next radioactive decay",
+        "Waits between rare independent storms",
+        "Gaps between random calls",
+        "The life of a part that wears out"
+      ],
+      "ok": 3,
+      "why": "Wear-out makes failure more likely with age, so there is memory.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "For an exponential distribution, the median is…",
+      "opts": [
+        "above the mean",
+        "below the mean",
+        "equal to the mean",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "The median is 0.693 of the mean, because of the long right tail.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "An annual exceedance probability of 0.04 means a return period of…",
+      "opts": [
+        "40 years",
+        "4 years",
+        "96 years",
+        "25 years"
+      ],
+      "ok": 3,
+      "why": "1/0.04 = 25.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "A 1,000-year flood has what chance in any year?",
+      "opts": [
+        "10%",
+        "0.1%",
+        "1%",
+        "0.01%"
+      ],
+      "ok": 1,
+      "why": "1/1000 = 0.001.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "Why can the official 100-year flood level change?",
+      "opts": [
+        "It resets every 100 years",
+        "The definition of 1% changes",
+        "New records and changes in the basin update the estimate",
+        "Each flood lowers the next one"
+      ],
+      "ok": 2,
+      "why": "The USGS says the level is estimated from data that keep growing.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "A wait has already lasted 3 hours in an exponential model with mean 2 hours. The expected extra wait is…",
+      "opts": [
+        "0 hours",
+        "1 hour",
+        "5 hours",
+        "2 hours"
+      ],
+      "ok": 3,
+      "why": "No memory: the future looks the same as at the start.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Continuous Distributions: Normal, Exponential and Extremes",
+      "q": "Rain totals are strongly skewed. A normal model would most likely…",
+      "opts": [
+        "make every total positive",
+        "misjudge the extremes",
+        "match the extremes well",
+        "give no mean"
+      ],
+      "ok": 1,
+      "why": "The normal curve is symmetric with thin tails, and it even allows negative totals.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Probability density function",
+      "b": "A curve f(x) ≥ 0 with total area 1. Areas are probabilities."
+    },
+    {
+      "f": "Cumulative distribution function",
+      "b": "F(x) = P(X ≤ x)."
+    },
+    {
+      "f": "P(a < X < b) from a CDF",
+      "b": "F(b) − F(a)."
+    },
+    {
+      "f": "Uniform density on [a, b]",
+      "b": "1/(b − a)."
+    },
+    {
+      "f": "Uniform mean on [a, b]",
+      "b": "(a + b)/2."
+    },
+    {
+      "f": "The 68–95–99.7 rule",
+      "b": "Shares of a normal within 1, 2 and 3 standard deviations."
+    },
+    {
+      "f": "Standardizing",
+      "b": "z = (x − μ)/σ."
+    },
+    {
+      "f": "Back from z to x",
+      "b": "x = μ + zσ."
+    },
+    {
+      "f": "Φ(1)",
+      "b": "0.8413."
+    },
+    {
+      "f": "Φ(1.645)",
+      "b": "0.95."
+    },
+    {
+      "f": "Symmetry of the normal curve",
+      "b": "Φ(−z) = 1 − Φ(z)."
+    },
+    {
+      "f": "Exponential survival",
+      "b": "P(T > t) = e^(−λt)."
+    },
+    {
+      "f": "Exponential median",
+      "b": "ln 2/λ, or about 0.693 of the mean."
+    },
+    {
+      "f": "Memoryless property",
+      "b": "P(T > s + t | T > s) = P(T > t)."
+    },
+    {
+      "f": "Return period",
+      "b": "1/(annual exceedance probability)."
+    },
+    {
+      "f": "Mean wait at 0.0424 events per year",
+      "b": "23.6 years."
+    },
+    {
+      "f": "P(T > mean) for an exponential",
+      "b": "e⁻¹ = 0.368."
+    },
+    {
+      "f": "How to check for normal data",
+      "b": "Look at a histogram or a normal probability plot."
+    },
+    {
+      "f": "Link between Poisson and exponential",
+      "b": "Poisson counts the events. The gaps between them are exponential."
+    },
+    {
+      "f": "USGS minimum record for a flood analysis",
+      "b": "Ten or more years of data, and longer records earn more confidence."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "تستبدل قاعدة شبه المنحرف بالمنحنى بين نقطتين…",
+      "opts": [
+        "قيمة ثابتة",
+        "قطع مكافئ",
+        "خط مستقيم",
+        "شريحة تكعيبية"
+      ],
+      "ok": 2,
+      "why": "المساحة تحت كل قطعة شبه منحرف.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لدالة ملساء، مضاعفة n في قاعدة سيمبسون تقسم الخطأ على نحو…",
+      "opts": [
+        "⁦16⁩",
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦8⁩"
+      ],
+      "ok": 0,
+      "why": "يتناسب الخطأ مع h⁴.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لدالة ملساء، جعل n ثلاثة أمثالها في قاعدة شبه المنحرف يقسم الخطأ على نحو…",
+      "opts": [
+        "⁦81⁩",
+        "⁦3⁩",
+        "⁦9⁩",
+        "⁦27⁩"
+      ],
+      "ok": 2,
+      "why": "يتناسب الخطأ مع h².",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "تتطلب قاعدة سيمبسون أن يكون عدد الفترات…",
+      "opts": [
+        "أوليًا",
+        "زوجيًا",
+        "من مضاعفات 3",
+        "فرديًا"
+      ],
+      "ok": 1,
+      "why": "يغطي كل قطع مكافئ فترتين.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "قدّر ⁦∫₀² x² dx⁩ بقاعدة سيمبسون مع ⁦n = 2⁩.",
+      "opts": [
+        "⁦8/3⁩",
+        "⁦4⁩",
+        "⁦3⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(1/3)(0 + 4 × 1 + 4) = 8/3⁩، وهي قيمة دقيقة.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "قدّر ⁦∫₀⁴ f dx⁩ بقاعدة شبه المنحرف من ⁦f(0) = 1⁩ و⁦f(2) = 3⁩ و⁦f(4) = 5⁩.",
+      "opts": [
+        "⁦9⁩",
+        "⁦12⁩",
+        "⁦6⁩",
+        "⁦18⁩"
+      ],
+      "ok": 1,
+      "why": "⁦2 × (0.5 + 3 + 2.5) = 12.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "⁦T₂ = 5.0⁩ و⁦T₄ = 4.4⁩. خطوة رومبرغ واحدة تعطي…",
+      "opts": [
+        "⁦4.2⁩",
+        "⁦4.6⁩",
+        "⁦3.8⁩",
+        "⁦4.7⁩"
+      ],
+      "ok": 0,
+      "why": "⁦4.4 + (4.4 − 5.0)/3 = 4.2.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "خطوة رومبرغ الأولى على نتائج شبه المنحرف تعطي العدد نفسه الذي تعطيه…",
+      "opts": [
+        "تربيع غاوس بنقطتين (2)",
+        "التكامل الدقيق",
+        "قاعدة نقطة المنتصف",
+        "قاعدة سيمبسون"
+      ],
+      "ok": 3,
+      "why": "⁦S₂ₙ = T₂ₙ + (T₂ₙ − Tₙ)/3.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "على ⁦[−1, 1]⁩، تقع نقطتا غاوس (2) عند…",
+      "opts": [
+        "⁦±1/√3⁩",
+        "0 و1",
+        "⁦±1/2⁩",
+        "⁦±1⁩"
+      ],
+      "ok": 0,
+      "why": "هما جذرا كثيرة حدود لوجاندر.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "حتى أي درجة يكامل تربيع غاوس بـ3 نقاط تكاملًا دقيقًا؟",
+      "opts": [
+        "⁦6⁩",
+        "⁦2⁩",
+        "⁦3⁩",
+        "⁦5⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2 × 3 − 1 = 5.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لديك قراءات سرعة في أزمنة غير منتظمة. أي قاعدة تعمل مباشرة؟",
+      "opts": [
+        "تربيع غاوس",
+        "قاعدة شبه المنحرف",
+        "استكمال رومبرغ",
+        "قاعدة سيمبسون"
+      ],
+      "ok": 1,
+      "why": "يمكن أن يكون لكل شبه منحرف عرضه الخاص.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "قاعدة شبه المنحرف المطبقة على منحنى ينحني إلى أعلى تعطي جوابًا…",
+      "opts": [
+        "أصغر من اللازم",
+        "دقيق",
+        "سالب",
+        "أكبر من اللازم"
+      ],
+      "ok": 3,
+      "why": "تقع الخطوط المستقيمة فوق المنحنى.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "تُسحب قدرة ⁦2 kW⁩ عند 1 بعد الظهر و⁦4 kW⁩ عند 2 و⁦2 kW⁩ عند 3. بقاعدة شبه المنحرف، الطاقة المستخدمة هي…",
+      "opts": [
+        "⁦12 kWh⁩",
+        "⁦6 kWh⁩",
+        "⁦8 kWh⁩",
+        "⁦4 kWh⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1 × (1 + 4 + 1) = 6 kWh.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "تكامل قاعدة سيمبسون بدقة كل كثيرة حدود حتى الدرجة…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦3⁩",
+        "⁦1⁩"
+      ],
+      "ok": 2,
+      "why": "هذا أفضل بدرجة واحدة مما توحي به قطوعها المكافئة.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لماذا يحتاج تربيع غاوس إلى نقاط أقل؟",
+      "opts": [
+        "يستخدم النقطتين الطرفيتين فقط",
+        "يتجاهل الأوزان",
+        "يضيف نقطة جديدة في كل خطوة",
+        "يختار النقاط والأوزان معًا"
+      ],
+      "ok": 3,
+      "why": "خياران حرّان لكل نقطة يعطيان درجة دقة أعلى.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "كيف يرتبط متوسط f على [a, b] بتكاملها؟",
+      "opts": [
+        "التكامل ناقص ⁦(b − a)⁩",
+        "التكامل مضروبًا في ⁦(b − a)⁩",
+        "التكامل مقسومًا على ⁦(b − a)⁩",
+        "مربع التكامل"
+      ],
+      "ok": 2,
+      "why": "هذا هو تعريف المتوسط على فترة.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "في قاعدة سيمبسون المركبة، وزن النقاط الداخلية الأولى هو…",
+      "opts": [
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦3⁩",
+        "⁦4⁩"
+      ],
+      "ok": 3,
+      "why": "النمط هو 1, 4, 2, 4, …, 4, 1.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لـT₄ خطأ 0.012 في تكامل دالة ملساء. ما الخطأ التقريبي في T₈؟",
+      "opts": [
+        "⁦0.00075⁩",
+        "⁦0.003⁩",
+        "⁦0.012⁩",
+        "⁦0.006⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.012/4 = 0.003.⁩",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "تبني NOAA كل متوسط شهري لماونا لوا من…",
+      "opts": [
+        "متوسطات يومية مبنية على متوسطات ساعية",
+        "متوسط سنوي مقسوم على 12",
+        "خط مستقيم ملائم",
+        "قراءة واحدة في الشهر"
+      ],
+      "ok": 0,
+      "why": "تُستخدم فقط الساعات ذات ظروف «الخلفية».",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "التكامل العددي",
+      "q": "لدالة قفزة حادة داخل الفترة. ما الخطة الجيدة؟",
+      "opts": [
+        "تجاهل النقاط القريبة منها",
+        "تطبيق قاعدة سيمبسون عبرها",
+        "تقسيم التكامل عند القفزة",
+        "استخدام نقاط أقل"
+      ],
+      "ok": 2,
+      "why": "لا تصح رتب الخطأ إلا حيث تكون الدالة ملساء.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة قاعدة شبه المنحرف",
+      "b": "⁦h[½f₀ + f₁ + … + f<sub>n−1</sub> + ½f<sub>n</sub>].⁩"
+    },
+    {
+      "f": "صيغة قاعدة سيمبسون",
+      "b": "⁦(h/3)[f₀ + 4f₁ + 2f₂ + … + 4f<sub>n−1</sub> + f<sub>n</sub>].⁩"
+    },
+    {
+      "f": "رتبة خطأ شبه المنحرف",
+      "b": "h²، عندما تكون f ملساء."
+    },
+    {
+      "f": "رتبة خطأ سيمبسون",
+      "b": "h⁴، عندما تكون f ملساء."
+    },
+    {
+      "f": "خطوة رومبرغ الأولى",
+      "b": "⁦T₂ₙ + (T₂ₙ − Tₙ)/3.⁩"
+    },
+    {
+      "f": "نقطتا غاوس (2) على ⁦[−1, 1]⁩",
+      "b": "⁦±1/√3⁩، ووزن كل منهما 1."
+    },
+    {
+      "f": "دقة غاوس بـn نقطة",
+      "b": "الدرجة ⁦2n − 1⁩."
+    },
+    {
+      "f": "دقة قاعدة سيمبسون",
+      "b": "الدرجة 3."
+    },
+    {
+      "f": "ما تتطلبه قاعدة سيمبسون",
+      "b": "تباعد متساوٍ وعدد زوجي من الفترات."
+    },
+    {
+      "f": "أفضل قاعدة للبيانات غير المنتظمة",
+      "b": "قاعدة شبه المنحرف، فترة بعد فترة."
+    },
+    {
+      "f": "متوسط f على [a, b]",
+      "b": "التكامل مقسومًا على ⁦(b − a)⁩."
+    },
+    {
+      "f": "T₄ للتكامل ⁦∫₀¹ eˣ dx⁩",
+      "b": "⁦1.72722.⁩"
+    },
+    {
+      "f": "S₄ للتكامل ⁦∫₀¹ eˣ dx⁩",
+      "b": "⁦1.718319.⁩"
+    },
+    {
+      "f": "القيمة الدقيقة للتكامل ⁦∫₀¹ eˣ dx⁩",
+      "b": "⁦e − 1 = 1.71828.⁩"
+    },
+    {
+      "f": "القاعدة المركبة",
+      "b": "قاعدة بسيطة تُستخدم على فترات صغيرة كثيرة."
+    },
+    {
+      "f": "التربيع",
+      "b": "اسم آخر للتكامل العددي."
+    },
+    {
+      "f": "قاعدة شبه المنحرف على منحنى ينحني إلى أعلى",
+      "b": "تعطي قيمة أكبر من اللازم."
+    },
+    {
+      "f": "الأوزان في قاعدة سيمبسون",
+      "b": "⁦1, 4, 2, 4, …, 4, 1.⁩"
+    },
+    {
+      "f": "المساحة تحت منحنى السرعة–الزمن",
+      "b": "المسافة المقطوعة."
+    },
+    {
+      "f": "التكامل عبر قفزة",
+      "b": "قسّم الفترة عند القفزة."
+    }
+  ]
+}

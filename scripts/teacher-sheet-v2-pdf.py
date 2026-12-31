@@ -95,8 +95,8 @@ def doc(page, d, variant='web'):
     if variant == 'tes':
         lic = '<p class="lic">' + L['tes_lic'].format(imgs=imgs) + '</p>'
     else:
-        lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), '
-               f'the same license as the savingplanets.com website. Facts belong to their sources and are credited above.{imgs} '
+        lic = ('<p class="lic">Original text: &copy; Saving Planets, licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). '
+               f'Facts belong to their sources and are credited above.{imgs} '
                f'Online version: {T.E(url)}?sheet=1</p>')
     lg = lang_of(d)
     breaks = [sp['title'] for sp in d.get('student_pages', [])] + ([d['image_cards']['title']] if d.get('image_cards') else []) + [T.answer_key_label(page, d)]
@@ -110,18 +110,18 @@ def doc(page, d, variant='web'):
 # {"slug": file name, "replace": [[old, new], ...]} applied to the English data, plus "drop": [keys to remove].
 # Output goes to docs/tes/ (kept in the repo, not published on the website).
 def tes_data(page, d):
+    # Dec 29, 2026 (Bryan-approved efficiency amendment): data/teacher-sheets/en/<Page>.json is the one
+    # authoritative source. The Tes overlay may add keys the source lacks and set edition keys, but it can no
+    # longer replace content the source already has (on PR #966 the overlay put old Coral Reef Watch and
+    # Sargassum answers back into the Tes PDFs). See scripts/teacher_sheet_source.py.
     o = json.load(open(f'data/teacher-sheets/tes/{page.replace(".html", "")}.json', encoding='utf8'))
-    s = json.dumps(d, ensure_ascii=False)
-    for a, b in o['replace']:
-        ea, eb = json.dumps(a, ensure_ascii=False)[1:-1], json.dumps(b, ensure_ascii=False)[1:-1]
-        if ea not in s:
-            # Dec 16, 2026: the English data has since taken this Tes wording itself; skip it, but fail on a real mismatch.
-            if (eb and eb in s) or (not eb): continue
-            raise SystemExit(f'Tes override not found in {page}: {a[:60]}')
-        s = s.replace(ea, eb)
-    t = json.loads(s)
-    for k in o.get('drop', []): t.pop(k, None)
-    t.update(o.get('set', {}))  # e.g. the review log, copied from the signed rows of the sign-off log
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from teacher_sheet_source import apply_tes_overlay
+    t, notes = apply_tes_overlay(d, o)
+    if notes['ignored_overlay_keys']:
+        print('overlay: source wins over tes set for', page, ', '.join(notes['ignored_overlay_keys']))
+    for a in notes['stale_replacements']:
+        print('overlay: stale Tes replacement skipped for', page, ':', a[:70])
     return t, o['slug']
 
 def keywords(d):

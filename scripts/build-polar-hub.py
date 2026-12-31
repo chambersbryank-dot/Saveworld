@@ -47,7 +47,7 @@ def main():
     lm = m.group(0)
     bottom = re.search(r'<section class="donate-banner bottom-link".*?</section>', lm, re.S).group(0)
     bottom = re.sub(r'<p>.*?</p>', '<p>Want to go deeper? ESA tracks the polar ice from space.</p>', bottom, count=1)
-    bottom = re.sub(r'href="[^"]*"', 'href="https://www.esa.int/Applications/Observing_the_Earth/FutureEO/CryoSat"', bottom, count=1)
+    bottom = re.sub(r'href="[^"]*"', 'href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/cryosat"', bottom, count=1)
     bottom = re.sub(r'<img[^>]*>', f'<img src="assets/{IMG}" alt="Ice sheet in northeast Greenland seen from a NASA Operation IceBridge flight" width="400" height="400" loading="lazy" decoding="async">', bottom, count=1)
     nxt = ('<section class="next-solutions" aria-label="Explore another hub"><h2>Next: Explore Another Hub</h2><ul>'
            '<li><a href="Earth_Observation.html">Earth Observation</a></li><li><a href="Oceans.html">Ocean</a></li>'

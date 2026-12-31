@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Perché la portata radio cresce con la quota?",
+      "opts": [
+        "Le onde radio diventano più forti",
+        "L’antenna vede più lontano sulla Terra curva",
+        "L’aeromobile è più veloce",
+        "L’aria è più fredda"
+      ],
+      "ok": 1,
+      "why": "La VHF e le frequenze più alte viaggiano quasi in linea retta.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Altezze di 100 m e 25 m danno un orizzonte radio di circa…",
+      "opts": [
+        "62 km",
+        "515 km",
+        "6.2 km",
+        "41 km"
+      ],
+      "ok": 0,
+      "why": "4.12 × (10 + 5) = 61.8.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Quanta attenuazione nello spazio libero aggiunge il raddoppio della distanza?",
+      "opts": [
+        "3 dB",
+        "12 dB",
+        "6 dB",
+        "2 dB"
+      ],
+      "ok": 2,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Una frequenza di 300 MHz ha una lunghezza d’onda di circa…",
+      "opts": [
+        "1.0 m",
+        "0.1 m",
+        "3.0 m",
+        "10 m"
+      ],
+      "ok": 0,
+      "why": "3 × 10⁸/(3 × 10⁸) = 1.0.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Quanti dBm è una potenza di 1 W?",
+      "opts": [
+        "10 dBm",
+        "100 dBm",
+        "0 dBm",
+        "30 dBm"
+      ],
+      "ok": 3,
+      "why": "1 W = 1000 mW e 10 log₁₀ 1000 = 30.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Un trasmettitore invia 40 dBm e l’attenuazione di percorso è di 120 dB. Con antenne a guadagno 0 dB, il ricevitore riceve…",
+      "opts": [
+        "−160 dBm",
+        "160 dBm",
+        "−80 dBm",
+        "80 dBm"
+      ],
+      "ok": 2,
+      "why": "40 − 120 = −80.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Un ricevitore riceve −85 dBm e ha bisogno di −95 dBm. Il margine di collegamento è…",
+      "opts": [
+        "−10 dB",
+        "10 dB",
+        "180 dB",
+        "95 dB"
+      ],
+      "ok": 1,
+      "why": "−85 − (−95) = 10.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Che cosa fa l’ADS-B Out?",
+      "opts": [
+        "Chiede agli altri aeromobili il livello di carburante",
+        "Trasmette la posizione dell’aeromobile stesso",
+        "Governa l’aeromobile",
+        "Stampa una mappa meteo"
+      ],
+      "ok": 1,
+      "why": "La posizione viene dalla navigazione satellitare.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Che cosa aggiunge l’ADS-B In per un pilota?",
+      "opts": [
+        "Più potenza del motore",
+        "Una pista più corta",
+        "Un secondo trasmettitore",
+        "Una vista del traffico vicino e altre informazioni"
+      ],
+      "ok": 3,
+      "why": "Riceve ciò che gli altri trasmettono.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "La lettera D di ADS-B sta per «dependent» (dipendente). Che cosa è indispensabile al sistema?",
+      "opts": [
+        "I dati di navigazione dell’aeromobile stesso",
+        "La luce del giorno",
+        "Un radar a terra",
+        "I telefoni dei passeggeri"
+      ],
+      "ok": 0,
+      "why": "Se la posizione a bordo è sbagliata, lo è anche il rapporto.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Nelle norme statunitensi, quale regolamento indica lo spazio aereo in cui è richiesto l’ADS-B Out?",
+      "opts": [
+        "49 CFR 1.1",
+        "14 CFR 91.225",
+        "10 CFR 20",
+        "14 CFR 25.1309"
+      ],
+      "ok": 1,
+      "why": "La FAA lo cita nella sua pagina sull’ADS-B.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "In che cosa l’ADS-B differisce da un radar comune?",
+      "opts": [
+        "Non ha bisogno di un ricevitore",
+        "Invia impulsi più forti",
+        "Funziona solo di notte",
+        "L’aeromobile comunica la propria posizione"
+      ],
+      "ok": 3,
+      "why": "Il radar misura la posizione dall’esterno.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "La FAA gestisce oltre 44 000 voli al giorno. In media su 24 ore, sono circa…",
+      "opts": [
+        "1800 all’ora",
+        "18 000 all’ora",
+        "440 all’ora",
+        "180 all’ora"
+      ],
+      "ok": 0,
+      "why": "44 000/24 = 1833.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "A un collegamento mancano 3 dB. Quale modifica lo sistema?",
+      "opts": [
+        "Raddoppiare la frequenza",
+        "Raddoppiare la potenza del trasmettitore",
+        "Dimezzare il guadagno d’antenna",
+        "Raddoppiare la distanza"
+      ],
+      "ok": 1,
+      "why": "Il doppio della potenza è +3 dB.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "A parità di distanza, passare da 1 GHz a 2 GHz cambia l’attenuazione nello spazio libero di…",
+      "opts": [
+        "−6 dB",
+        "0 dB",
+        "+6 dB",
+        "+3 dB"
+      ],
+      "ok": 2,
+      "why": "La lunghezza d’onda si dimezza.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Molti aeromobili condividono una frequenza e trasmettono in momenti casuali. Che cosa limita il sistema quando il traffico è intenso?",
+      "opts": [
+        "L’orizzonte si avvicina",
+        "La lunghezza d’onda cambia",
+        "I messaggi si sovrappongono e vanno persi",
+        "Gli aeromobili diventano più pesanti"
+      ],
+      "ok": 2,
+      "why": "Perciò ogni aeromobile ripete spesso il suo messaggio.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "I rapporti di posizione di un aeromobile a 200 m/s arrivano ogni 5 s. Tra un rapporto e l’altro percorre…",
+      "opts": [
+        "205 m",
+        "10 km",
+        "1000 m",
+        "40 m"
+      ],
+      "ok": 2,
+      "why": "200 × 5 = 1000.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Perché un sistema di traffico aereo potrebbe tenere qualche radar anche con l’ADS-B?",
+      "opts": [
+        "Per aumentare l’attenuazione di percorso",
+        "Perché il radar non consuma energia",
+        "Per scaldare le torri",
+        "Come riserva che non dipende dalla navigazione satellitare"
+      ],
+      "ok": 3,
+      "why": "Sistemi indipendenti si guastano raramente insieme.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Un messaggio di 120 bit è inviato a 1 Mbit/s. Dura…",
+      "opts": [
+        "1.2 ms",
+        "12 µs",
+        "120 ms",
+        "120 µs"
+      ],
+      "ok": 3,
+      "why": "120/1 000 000 s.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicazione e sorveglianza: ADS-B",
+      "q": "Un bilancio di collegamento somma i guadagni e sottrae le perdite perché i decibel sono…",
+      "opts": [
+        "logaritmi di rapporti",
+        "sempre positivi",
+        "misurati in watt",
+        "unità di distanza"
+      ],
+      "ok": 0,
+      "why": "Sommare i logaritmi moltiplica i rapporti.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Orizzonte radio",
+      "b": "4.12(√h₁ + √h₂) km, altezze in metri."
+    },
+    {
+      "f": "Attenuazione nello spazio libero",
+      "b": "20 log₁₀(4πd/λ)."
+    },
+    {
+      "f": "Distanza doppia",
+      "b": "6 dB in più di attenuazione di percorso."
+    },
+    {
+      "f": "dBm",
+      "b": "Decibel rispetto a un milliwatt."
+    },
+    {
+      "f": "Lunghezza d’onda",
+      "b": "La velocità della luce divisa per la frequenza."
+    },
+    {
+      "f": "Margine di collegamento",
+      "b": "La potenza ricevuta meno quella necessaria, in dB."
+    },
+    {
+      "f": "ADS-B",
+      "b": "Sorveglianza dipendente automatica in modalità broadcast."
+    },
+    {
+      "f": "Chi sente l’ADS-B Out",
+      "b": "Le stazioni di terra e gli aeromobili con ADS-B In."
+    },
+    {
+      "f": "ADS-B In",
+      "b": "Riceve il traffico e altre informazioni."
+    },
+    {
+      "f": "Perché «dipendente»",
+      "b": "Si basa sulla navigazione dell’aeromobile stesso."
+    },
+    {
+      "f": "ADS-B a 1090 MHz: lunghezza d’onda",
+      "b": "0.275 m."
+    },
+    {
+      "f": "Attenuazione di percorso a 1090 MHz su 200 km",
+      "b": "139.2 dB."
+    },
+    {
+      "f": "Orizzonte da 10 000 m a un’antenna a 10 m",
+      "b": "425 km."
+    },
+    {
+      "f": "Linea di vista",
+      "b": "La VHF e le frequenze più alte viaggiano quasi in linea retta."
+    },
+    {
+      "f": "NAS",
+      "b": "Il sistema nazionale dello spazio aereo degli Stati Uniti."
+    },
+    {
+      "f": "Potenza ricevuta in dBm",
+      "b": "Potenza trasmessa + guadagni − perdite."
+    },
+    {
+      "f": "Carico del canale",
+      "b": "La quota di tempo in cui qualcuno trasmette."
+    },
+    {
+      "f": "Il doppio della potenza",
+      "b": "+3 dB."
+    },
+    {
+      "f": "Traffico FAA, anno fiscale 2024",
+      "b": "Oltre 44 000 voli al giorno."
+    },
+    {
+      "f": "Vantaggio di rapporti di posizione rapidi",
+      "b": "Virate e salite si vedono prima."
+    }
+  ]
+}

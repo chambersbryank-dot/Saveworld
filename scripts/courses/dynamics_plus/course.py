@@ -120,3 +120,8 @@ CFG['fix_text'] = [('aₜ = v̇', 'aₜ = dv/dt'), ('V_g = mgh', 'T = ½mv²'),
                    ('crs-t-line2">DINÁMICA (ENGR&nbsp;212)', 'crs-t-line2">Dinámica (ENGR&nbsp;212)'),
                    ('crs-t-line2">DINAMICA (ENGR&nbsp;212)', 'crs-t-line2">Dinamica (ENGR&nbsp;212)')]
 
+
+# translation pass (owner OK on the English, Dec 20 2026 10:13 HST): the five other languages come from tr_course.py and tr_u1.py … tr_u10.py
+from .common import tr as _tr  # noqa: E402
+for _k in ('refresh', 'toolkit', 'how'):
+    CFG[_k] = _tr(CFG[_k])

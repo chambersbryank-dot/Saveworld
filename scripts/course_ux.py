@@ -78,6 +78,7 @@ DATES = {  # localized review dates set by a course's 'review' entry
     '2026-12-14': T('December 14, 2026', '14 décembre 2026', '14 de diciembre de 2026', '14 ديسمبر 2026', '14 dicembre 2026', '14 בדצמבר 2026'),
     '2026-12-16': T('December 16, 2026', '16 décembre 2026', '16 de diciembre de 2026', '16 ديسمبر 2026', '16 dicembre 2026', '16 בדצמבר 2026'),
     '2026-12-20': T('December 20, 2026', '20 décembre 2026', '20 de diciembre de 2026', '20 ديسمبر 2026', '20 dicembre 2026', '20 בדצמבר 2026'),
+    '2026-12-29': T('December 29, 2026', '29 décembre 2026', '29 de diciembre de 2026', '29 ديسمبر 2026', '29 dicembre 2026', '29 בדצמבר 2026'),
 }
 FOLD_EN = [('>Expand Sections<', '>Expand sections<'), ('>Collapse Sections<', '>Collapse sections<')]
 SUP = re.compile(r'<sup class="crs-cite"><a href="#src-(\d+)" id="ref-[\d-]+" role="doc-noteref" aria-label="[^"]*">\d+</a></sup>')
@@ -298,6 +299,12 @@ LEVEL3 = T('Free self-study, third-year university level. Not for credit or a de
            'تعلّم ذاتي مجاني بمستوى السنة الجامعية الثالثة. لا يمنح ساعات معتمدة ولا شهادة.',
            'Autoapprendimento gratuito, livello terzo anno di università. Non dà crediti né titoli.',
            'לימוד עצמי חינמי ברמת שנה שלישית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
+LEVEL4 = T('Free self-study, fourth-year university level. Not for credit or a degree.',
+           'Autoformation gratuite, niveau quatrième année d’université. Ne donne ni crédits ni diplôme.',
+           'Autoestudio gratuito, nivel de cuarto año universitario. No otorga créditos ni título.',
+           'تعلّم ذاتي مجاني بمستوى السنة الجامعية الرابعة. لا يمنح ساعات معتمدة ولا شهادة.',
+           'Autoapprendimento gratuito, livello quarto anno di università. Non dà crediti né titoli.',
+           'לימוד עצמי חינמי ברמת שנה רביעית באוניברסיטה. לא מקנה נקודות זכות או תואר.')
 
 def apply(s, lang, cfg, titles=None):
     """One page (one language) of a Template+ course, before this step -> the page with the course design."""
@@ -334,8 +341,10 @@ def apply(s, lang, cfg, titles=None):
     word = re.search(r'<p class="crs-kicker">([^<\d]+?)\s*\d+</p>', s).group(1)
     ranges = re.findall(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>', s)
     assert ranges, 'no week labels'
+    order = [int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)]  # the page's own unit numbers, in page order (Propulsion: 1–4, 11, 5–7, 12, 8–10, 13)
+    assert len(order) == len(ranges), (order, ranges)
     week_unit = {}
-    for n, r in enumerate(ranges, 1):
+    for n, r in zip(order, ranges):
         a_, b_ = (int(x) for x in (re.split('[–-]', r) * 2)[:2])
         for w in range(a_, b_ + 1):
             week_unit[w] = n
@@ -343,7 +352,7 @@ def apply(s, lang, cfg, titles=None):
 
     def wk(r):
         return f'<span class="cux-wk"> · {L["weeks"] if re.search("[–-]", r) else L["week"]} <bdi dir="ltr">{r}</bdi></span>'
-    cnt = iter(range(1, len(ranges) + 1))
+    cnt = iter(order)
     s, k = re.subn(r'<span class="crs-wk-lab">[^<]*<bdi dir="ltr">([\d–-]+)</bdi>:</span>',
                    lambda m: f'<span class="crs-wk-lab">{word}&nbsp;<bdi dir="ltr">{next(cnt)}</bdi>{wk(m.group(1))}{colon}</span>', s)
 
@@ -381,7 +390,7 @@ def apply(s, lang, cfg, titles=None):
     has_f = bool(m)
     # 3. course at a glance
     t = re.search(r'\(CAO\)(?:&nbsp;| )?:\s*<time datetime="([^"]+)">(.*?)</time>', s)
-    lv = LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
+    lv = LEVEL4[lang] if cfg.get('year') == 4 else LEVEL3[lang] if cfg.get('year') == 3 else LEVEL2[lang] if cfg.get('year') == 2 else L['level_v']  # Sophomore courses (Dec 16 2026); junior when year is 3
     rows = (f'<dt>{L["level"]}</dt><dd>{lv}</dd>'
             f'<dt>{L["length"]}</dt><dd>{L["length_v"].format(u=len(ranges), w=weeks_total)}</dd>')
     if cfg.get('book'):
@@ -393,13 +402,13 @@ def apply(s, lang, cfg, titles=None):
     # 4. outline (the units' own titles, as "Unit N: Title")
     nunits = len(ranges)
     titles_u = {}
-    for u in range(1, nunits + 1):
+    for u in order:
         h = re.search(rf'<h2 id="u{u}-h">(.*?)</h2>', s, re.S).group(1)
         name = re.sub(r'^[^:]*:\s*', '', text(h), count=1)  # the card says "Unit N · Week(s) …: Title"; keep the title
         titles_u[u] = html.escape(f'{word} {u}') + colon + ' ' + html.escape(name)
     items = [f'<li><a class="cux-go" href="#{i_}">{html.escape(label_of(s, i_))}</a></li>' for i_ in fold_ids(s, True)]
     items.append(f'<li><a class="cux-go" href="#units">{html.escape(label_of(s, "unit-index"))}</a><ol>')
-    items += [f'<li class="cux-toc-u"><a class="cux-go" href="#u{u}">{titles_u[u]}</a></li>' for u in range(1, nunits + 1)]
+    items += [f'<li class="cux-toc-u"><a class="cux-go" href="#u{u}">{titles_u[u]}</a></li>' for u in order]
     items.append('</ol></li>')
     items += [f'<li><a class="cux-go" href="#{i_}">{html.escape(label_of(s, i_))}</a></li>' for i_ in fold_ids(s, False)]
     if 'id="sources-h"' in s:  # not yet on Sophomore pages in the design pass
@@ -411,11 +420,11 @@ def apply(s, lang, cfg, titles=None):
     k = s.rindex('<script src="' + pre + 'assets/courses/course-ux.js')
     s = s[:k] + toc + s[k:]  # outside main, so position:fixed is not trapped
     # 4b. Previous / Next under each unit
-    for u in range(1, nunits + 1):
+    for u, before, after in zip(order, [None, *order], [*order[1:], None]):
         a_ = s.index(f'<section class="crs-unit" id="u{u}"')
         b_ = s.index('</section></details>', a_)
-        pv = (f'<a class="cux-go cux-prev" href="#u{u - 1}"><small>{L["prev"]}</small><span>{titles_u[u - 1]}</span></a>' if u > 1 else '')
-        nx = (f'<a class="cux-go cux-next" href="#u{u + 1}"><small>{L["next"]}</small><span>{titles_u[u + 1]}</span></a>' if u < nunits else '')
+        pv = (f'<a class="cux-go cux-prev" href="#u{before}"><small>{L["prev"]}</small><span>{titles_u[before]}</span></a>' if before else '')
+        nx = (f'<a class="cux-go cux-next" href="#u{after}"><small>{L["next"]}</small><span>{titles_u[after]}</span></a>' if after else '')
         s = s[:b_] + f'<nav class="cux-pn" aria-label="{L["prev"]} / {L["next"]}">{pv}{nx}</nav>' + s[b_:]
     # 7. off-site links only through the numbered sources
     if 'id="sources"' in s:

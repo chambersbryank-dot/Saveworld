@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מהירות ההזדקרות בטיסה אופקית היא…",
+      "opts": [
+        "⁦W/(ρSC<sub>Lmax</sub>)⁩",
+        "⁦2W/(ρSC<sub>Lmax</sub>)⁩",
+        "⁦√(2W/(ρSC<sub>Lmax</sub>))⁩",
+        "⁦√(ρSC<sub>Lmax</sub>/(2W))⁩"
+      ],
+      "ok": 2,
+      "why": "זה ⁦L = W⁩, פתור עבור V במקדם העילוי הגדול ביותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "עם ⁦W = 80 kN⁩, ‏⁦S = 40 m²⁩, ‏⁦C<sub>Lmax</sub> = 2.0⁩ ו־⁦ρ = 1.225 kg/m³⁩, ‏V<sub>s</sub> היא בערך…",
+      "opts": [
+        "⁦80 m/s⁩",
+        "⁦40 m/s⁩",
+        "⁦57 m/s⁩",
+        "⁦29 m/s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦√(2 × 80,000/(1.225 × 40 × 2.0)) = 40.4 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "בקורס הזה, מהירות הניתוק נלקחת בערך כ…",
+      "opts": [
+        "⁦2.0V<sub>s</sub>⁩",
+        "⁦1.5V<sub>s</sub>⁩",
+        "⁦1.0V<sub>s</sub>⁩",
+        "⁦1.2V<sub>s</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "היא משאירה מרווח מעל ההזדקרות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "כשהדחף קבוע וגדול בהרבה מהגרר, ריצת ההמראה גדלה עם המשקל כמו…",
+      "opts": [
+        "⁦W³⁩",
+        "⁦W⁩",
+        "⁦√W⁩",
+        "⁦W²⁩"
+      ],
+      "ok": 3,
+      "why": "משקל גדול יותר מעלה את מהירות הניתוק ומקטין את התאוצה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מטוס כבד יותר ב־⁦10%⁩ באותו דחף צריך ריצה ארוכה יותר בערך ב…",
+      "opts": [
+        "⁦5%⁩",
+        "⁦21%⁩",
+        "⁦10%⁩",
+        "⁦33%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.10² = 1.21.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "C<sub>Lmax</sub> גבוה יותר בזכות מדפים מקצר את הריצה כי…",
+      "opts": [
+        "מהירות הניתוק נמוכה יותר",
+        "המשקל קטן יותר",
+        "האוויר צפוף יותר",
+        "הדחף גדול יותר"
+      ],
+      "ok": 0,
+      "why": "s<sub>g</sub> משתנה כמו ⁦1/C<sub>Lmax</sub>⁩ באומדן הפשוט.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מדוע לא להשתמש תמיד במדפי נחיתה מלאים בהמראה?",
+      "opts": [
+        "הגרר הנוסף שלהם פוגע בתאוצה ובטיפוס",
+        "הם מקטינים את מקדם העילוי המרבי",
+        "הם עושים את המטוס כבד מדי",
+        "הם מעלים את מהירות ההזדקרות"
+      ],
+      "ok": 0,
+      "why": "מצב המדפים להמראה הוא פשרה בין עילוי לגרר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "באומדן הפשוט, הכפלת הדחף הממוצע כופלת את ריצת הקרקע ב…",
+      "opts": [
+        "⁦1/√2⁩",
+        "⁦1/4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩"
+      ],
+      "ok": 3,
+      "why": "s<sub>g</sub> משתנה כמו ⁦1/T⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "אם הצפיפות יורדת ל־⁦90%⁩ והדחף אינו משתנה, ריצת הקרקע נעשית בערך…",
+      "opts": [
+        "ארוכה פי 1.23",
+        "ארוכה פי 1.05",
+        "פי 0.90 מאורכה",
+        "ארוכה פי 1.11"
+      ],
+      "ok": 3,
+      "why": "⁦1/0.90 = 1.11.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "במטוס סילון שהדחף שלו יורד עם הצפיפות, שדה גבוה מאריך את ההמראה…",
+      "opts": [
+        "רק בגלל מהירות הניתוק הגבוהה יותר",
+        "בכלל לא, כי המשקל זהה",
+        "רק בגלל הדחף הקטן יותר",
+        "פעמיים: מהירות גבוהה יותר ודחף קטן יותר"
+      ],
+      "ok": 3,
+      "why": "הצפיפות פועלת דרך ⁦V<sub>LOF</sub>²⁩ ודרך T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "עם רוח גבית בהמראה, מהירות הקרקע ברגע הניתוק היא…",
+      "opts": [
+        "נמוכה ממהירות האוויר",
+        "שווה למהירות האוויר",
+        "גבוהה ממהירות האוויר",
+        "אפס"
+      ],
+      "ok": 2,
+      "why": "הכנף צריכה אותה מהירות אוויר, ולכן הגלגלים חייבים להתגלגל מהר יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "V₁ היא המהירות…",
+      "opts": [
+        "שעד אליה חייבים להתחיל את הפעולה הראשונה לעצירה",
+        "שבה הגלגלים עוזבים את הקרקע",
+        "שבה הכנף מזדקרת כשהמדפים מקופלים",
+        "של קצב הטיפוס המיטבי"
+      ],
+      "ok": 0,
+      "why": "אחרי V₁ ממשיכים בהמראה גם אם מנוע מתקלקל.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "באורך מסלול מאוזן, המרחק לעצירה אחרי תקלת מנוע ב־V₁ שווה ל…",
+      "opts": [
+        "מרחק הנחיתה הרגיל",
+        "מחצית המסלול",
+        "המרחק להמשך עד גובה המכשול",
+        "המרחק לטיפוס עד השיוט"
+      ],
+      "ok": 2,
+      "why": "מרחק האצה־עצירה ומרחק האצה־המשך שווים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מסלול בעלייה עושה את ריצת הקרקע…",
+      "opts": [
+        "זהה",
+        "אפס",
+        "ארוכה יותר",
+        "קצרה יותר"
+      ],
+      "ok": 2,
+      "why": "חלק מהדחף פועל נגד הכבידה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מרחק ההמראה בספר הטיסה כולל בדרך כלל…",
+      "opts": [
+        "ההסעה אל המסלול",
+        "ריצת הקרקע והטיפוס עד גובה מכשול",
+        "ריצת הקרקע בלבד",
+        "הטיפוס עד גובה השיוט"
+      ],
+      "ok": 1,
+      "why": "החלק האווירי מעל המכשול יכול להיות נתח גדול.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מטוס ניתק ב־⁦60 m/s⁩ בתאוצה ממוצעת של ⁦2.4 m/s²⁩. הריצה שלו היא…",
+      "opts": [
+        "⁦25 m⁩",
+        "⁦750 m⁩",
+        "⁦144 m⁩",
+        "⁦1500 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦60²/(2 × 2.4) = 750 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מה האומדן ⁦1.44W²/(gρSC<sub>Lmax</sub>T)⁩ משמיט?",
+      "opts": [
+        "משקל המטוס",
+        "צפיפות האוויר",
+        "הגרר וחיכוך הגלגול",
+        "שטח הכנף"
+      ],
+      "ok": 2,
+      "why": "לכן הוא נותן ריצה קצרה מדי.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "כנפונים קדמיים ומדפים נקראים התקני עילוי גבוה כי הם…",
+      "opts": [
+        "מגדילים את יחס הממדים",
+        "מגדילים את C<sub>Lmax</sub>",
+        "מגדילים את הדחף",
+        "מקטינים את C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "הם מאפשרים לכנף להגיע למקדם עילוי גדול יותר לפני הזדקרות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "מהיכן מגיע המקדם 1.44 באומדן ריצת הקרקע?",
+      "opts": [
+        "מ־1.2 בריבוע",
+        "מיחס החומים הסגוליים",
+        "ממחצית של ⁦2.88 kN⁩",
+        "מהצפיפות ב־⁦1500 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V<sub>LOF</sub> = 1.2V<sub>s</sub>⁩, והמרחק משתנה עם ריבוע המהירות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי המראה",
+      "q": "איזה תנאי נותן את ריצת ההמראה הארוכה ביותר?",
+      "opts": [
+        "כבד, חם, גבוה ועם רוח גבית",
+        "קל, קר, נמוך ועם רוח נגדית",
+        "כבד, קר, נמוך ועם רוח נגדית",
+        "קל, חם, נמוך ועם רוח נגדית"
+      ],
+      "ok": 0,
+      "why": "כל אחד מהארבעה מעלה את מהירות הקרקע בניתוק או מקטין את התאוצה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת מהירות ההזדקרות",
+      "b": "⁦V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>)).⁩"
+    },
+    {
+      "f": "מהירות הניתוק בקורס הזה",
+      "b": "⁦V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>.⁩"
+    },
+    {
+      "f": "אומדן ריצת ההמראה",
+      "b": "⁦s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T).⁩"
+    },
+    {
+      "f": "מה מניח אומדן ריצת הקרקע",
+      "b": "דחף גדול בהרבה מהגרר ומהחיכוך, מסלול אופקי, בלי רוח."
+    },
+    {
+      "f": "ריצת הקרקע והמשקל",
+      "b": "גדלה כמו W² בדחף קבוע."
+    },
+    {
+      "f": "ריצת הקרקע והצפיפות, דחף קבוע",
+      "b": "משתנה כמו ⁦1/ρ⁩."
+    },
+    {
+      "f": "ריצת הקרקע והצפיפות, דחף שיורד עם ρ",
+      "b": "משתנה כמו ⁦1/ρ²⁩."
+    },
+    {
+      "f": "מדפים בהמראה",
+      "b": "מגדילים את C<sub>Lmax</sub> ומורידים את מהירות הניתוק, עם גרר נוסף."
+    },
+    {
+      "f": "רוח נגדית בהמראה",
+      "b": "מקטינה את מהירות הקרקע בניתוק, ולכן הריצה קצרה יותר."
+    },
+    {
+      "f": "רוח גבית בהמראה",
+      "b": "מעלה את מהירות הקרקע בניתוק, ולכן הריצה ארוכה יותר."
+    },
+    {
+      "f": "⁦V₁⁩",
+      "b": "מהירות ההחלטה: המהירות האחרונה שבה מותר להתחיל לעצור."
+    },
+    {
+      "f": "מסלול מאוזן",
+      "b": "מרחק האצה־עצירה שווה למרחק האצה־המשך."
+    },
+    {
+      "f": "מסלול בעלייה",
+      "b": "ריצת המראה ארוכה יותר."
+    },
+    {
+      "f": "הקטע האווירי",
+      "b": "מהניתוק ועד גובה המכשול."
+    },
+    {
+      "f": "כנפונים קדמיים",
+      "b": "חלקים נעים בשפת ההתקפה שמעכבים הזדקרות."
+    },
+    {
+      "f": "התאוצה הממוצעת באומדן הפשוט",
+      "b": "⁦gT/W.⁩"
+    },
+    {
+      "f": "מהירות ההזדקרות והמשקל",
+      "b": "משתנה כמו ⁦√W⁩."
+    },
+    {
+      "f": "מהירות ההזדקרות והמדפים",
+      "b": "משתנה כמו ⁦1/√C<sub>Lmax</sub>⁩."
+    },
+    {
+      "f": "ריצת ההמראה של מטוס הנוסעים לדוגמה בגובה פני הים",
+      "b": "⁦801 m⁩ עם ⁦180 kN⁩ ו־⁦C<sub>Lmax</sub> = 2.4⁩."
+    },
+    {
+      "f": "המקרה הגרוע ביותר להמראה",
+      "b": "כבד, חם, גבוה, בעלייה ועם רוח גבית."
+    }
+  ]
+}

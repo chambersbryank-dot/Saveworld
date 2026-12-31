@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A 60 W heater runs for 30 minutes. How much energy does it use?",
+      "opts": [
+        "2 Wh",
+        "60 Wh",
+        "30 Wh",
+        "1800 Wh"
+      ],
+      "ok": 2,
+      "why": "60 × 0.5 = 30.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Depth of discharge is…",
+      "opts": [
+        "its distance from the array",
+        "the share of a battery’s capacity that is used",
+        "its number of cells",
+        "the battery’s temperature"
+      ],
+      "ok": 1,
+      "why": "A 30% DoD leaves 70% in the battery.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A battery must supply 200 Wh at 20% depth of discharge. Its capacity should be…",
+      "opts": [
+        "1000 Wh",
+        "240 Wh",
+        "40 Wh",
+        "220 Wh"
+      ],
+      "ok": 0,
+      "why": "200/0.20 = 1000.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Low-orbit satellites use shallow discharge mainly because they…",
+      "opts": [
+        "fly slowly",
+        "go through thousands of cycles a year",
+        "use alternating current",
+        "have no sunlight"
+      ],
+      "ok": 1,
+      "why": "About 15 eclipses a day adds up quickly.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A 900 Wh battery pack at 150 Wh/kg has a mass of…",
+      "opts": [
+        "135 kg",
+        "6 kg",
+        "60 kg",
+        "0.17 kg"
+      ],
+      "ok": 1,
+      "why": "900/150 = 6.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "What is the average voltage of a lithium-ion cell, according to NASA’s survey?",
+      "opts": [
+        "3.6 V",
+        "12 V",
+        "1.2 V",
+        "28 V"
+      ],
+      "ok": 0,
+      "why": "Eight in series make about 28.8 V.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Watt-hours measure…",
+      "opts": [
+        "current",
+        "voltage",
+        "power",
+        "energy"
+      ],
+      "ok": 3,
+      "why": "Watts measure how fast energy is used.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A 28 V battery holds 560 Wh. Its capacity in amp-hours is…",
+      "opts": [
+        "28 Ah",
+        "15,680 Ah",
+        "5 Ah",
+        "20 Ah"
+      ],
+      "ok": 3,
+      "why": "560/28 = 20.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A whole battery pack has a lower Wh/kg than its cells because…",
+      "opts": [
+        "sunlight is weaker",
+        "cells lose voltage in a pack",
+        "packs are colder",
+        "the case, wires and controls add mass"
+      ],
+      "ok": 3,
+      "why": "Always check which figure a source gives.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "In sunlight, a low-orbit satellite’s array must…",
+      "opts": [
+        "shut down",
+        "run the loads and recharge the battery",
+        "only recharge the battery",
+        "only run the loads"
+      ],
+      "ok": 1,
+      "why": "The energy used in eclipse has to be put back every orbit.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A satellite draws 400 W in sunlight for 60 min and 250 W in eclipse for 40 min. Its orbit-average load is…",
+      "opts": [
+        "340 W",
+        "325 W",
+        "300 W",
+        "650 W"
+      ],
+      "ok": 0,
+      "why": "(400 × 60 + 250 × 40)/100 = 340.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "What does power management and distribution do?",
+      "opts": [
+        "Takes pictures",
+        "Points the antenna",
+        "Regulates the bus and switches power to loads",
+        "Burns propellant"
+      ],
+      "ok": 2,
+      "why": "It also isolates a faulty circuit so that the rest keeps working.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Lithium-ion cells are popular on spacecraft mainly for their…",
+      "opts": [
+        "magnetic field",
+        "color",
+        "low cost of launch pads",
+        "high energy per kilogram"
+      ],
+      "ok": 3,
+      "why": "NASA’s survey lists about 150–270 Wh/kg.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Doubling the allowed depth of discharge from 20% to 40% changes the required battery capacity to…",
+      "opts": [
+        "double",
+        "four times",
+        "half",
+        "the same"
+      ],
+      "ok": 2,
+      "why": "E = P t/DoD. The price is a shorter cycle life.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Eight 3.6 V cells in series give…",
+      "opts": [
+        "11.6 V",
+        "0.45 V",
+        "3.6 V",
+        "28.8 V"
+      ],
+      "ok": 3,
+      "why": "8 × 3.6 = 28.8.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Which load list is the most useful for sizing power?",
+      "opts": [
+        "One with the power of each unit in each mode",
+        "One with unit prices",
+        "One with only the largest unit",
+        "One with unit colors"
+      ],
+      "ok": 0,
+      "why": "Imaging, downlink, safe mode and eclipse all draw different amounts.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "Charging a battery and drawing from it returns 90% of the energy. To get 270 Wh out, you must put in…",
+      "opts": [
+        "300 Wh",
+        "360 Wh",
+        "270 Wh",
+        "243 Wh"
+      ],
+      "ok": 0,
+      "why": "270/0.90 = 300.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "A battery that gets too cold will usually…",
+      "opts": [
+        "turn into a solar cell",
+        "gain mass",
+        "deliver less energy and charge poorly",
+        "work better"
+      ],
+      "ok": 2,
+      "why": "That is why battery heaters are common.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "“Safe mode” usually means the satellite…",
+      "opts": [
+        "fires its engine",
+        "turns off nonessential loads and points at the Sun",
+        "returns to Earth",
+        "doubles its data rate"
+      ],
+      "ok": 1,
+      "why": "It protects power and communications until engineers respond.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Storage and the Power Budget",
+      "q": "How many cycles does a satellite with 15 eclipses a day see in one 365-day year?",
+      "opts": [
+        "365",
+        "1500",
+        "5475",
+        "54,750"
+      ],
+      "ok": 2,
+      "why": "15 × 365 = 5475.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Battery size for an eclipse",
+      "b": "E = P<sub>e</sub> t<sub>e</sub>/DoD."
+    },
+    {
+      "f": "Battery mass",
+      "b": "Energy divided by specific energy, m<sub>b</sub> = E/e<sub>sp</sub>."
+    },
+    {
+      "f": "Amp-hours from watt-hours",
+      "b": "Divide by the voltage."
+    },
+    {
+      "f": "Orbit-average power",
+      "b": "(P<sub>d</sub> t<sub>d</sub> + P<sub>e</sub> t<sub>e</sub>)/T."
+    },
+    {
+      "f": "Watt or watt-hour?",
+      "b": "Watt: rate of use. Watt-hour: amount used."
+    },
+    {
+      "f": "Lithium-ion cell range in NASA’s survey",
+      "b": "About 150–270 Wh/kg at 3.6 V average."
+    },
+    {
+      "f": "500 W through 35.3 min",
+      "b": "294 Wh."
+    },
+    {
+      "f": "294 Wh at 30% DoD",
+      "b": "A 980 Wh battery."
+    },
+    {
+      "f": "Shallow discharge",
+      "b": "Longer cycle life, but a heavier battery."
+    },
+    {
+      "f": "Cycles per day in low orbit",
+      "b": "About 15, one per orbit."
+    },
+    {
+      "f": "Energy balance",
+      "b": "Energy into the battery in sunlight covers eclipse use plus losses."
+    },
+    {
+      "f": "Round-trip efficiency",
+      "b": "The share of charging energy you get back."
+    },
+    {
+      "f": "Battery cells: series count",
+      "b": "Bus voltage divided by cell voltage, rounded up."
+    },
+    {
+      "f": "Battery cells: parallel count",
+      "b": "Total cells divided by cells per string, rounded up."
+    },
+    {
+      "f": "PMAD",
+      "b": "Power management and distribution."
+    },
+    {
+      "f": "Load shedding",
+      "b": "Turning off less important loads to save power."
+    },
+    {
+      "f": "Safe mode",
+      "b": "A simple, sunlit state that waits for help from the ground."
+    },
+    {
+      "f": "Pack or cell value?",
+      "b": "A pack’s Wh/kg is lower, because of its case, wiring and controls."
+    },
+    {
+      "f": "Overcharging lithium-ion cells",
+      "b": "Can damage or ignite them, so electronics watch each group."
+    },
+    {
+      "f": "Peak load",
+      "b": "The highest power needed at any moment."
+    }
+  ]
+}

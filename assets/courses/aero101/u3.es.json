@@ -1,306 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Sustentación y resistencia",
-   "q": "La sustentación es proporcional a…",
-   "why": "A través de la presión dinámica ½ρV².",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "V",
-    "V²",
-    "√V",
-    "1/V"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Sustentación y resistencia",
-   "q": "Duplicar la superficie alar a la misma velocidad y C_L…",
-   "why": "L ∝ S.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "reduce la sustentación a la mitad",
-    "duplica la sustentación",
-    "cuadruplica la sustentación",
-    "no tiene efecto"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Sustentación y resistencia",
-   "q": "El número de Reynolds compara…",
-   "why": "ρVc/μ.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "sustentación y resistencia",
-    "efectos inerciales y viscosos",
-    "la velocidad y la velocidad del sonido",
-    "empuje y peso"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Sustentación y resistencia",
-   "q": "La resistencia inducida se debe a…",
-   "why": "Los vórtices de punta de ala inclinan la sustentación hacia atrás.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "la rugosidad de la pintura",
-    "generar sustentación con un ala finita",
-    "el escape de los motores",
-    "solo las ondas de choque"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "El aire que pasa por arriba debe encontrarse con el de abajo en el borde de salida (tiempo de tránsito igual).",
-   "why": "No es así; el flujo superior en realidad llega primero. NASA Glenn incluye el tránsito igual entre las teorías incorrectas de la sustentación.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La sustentación es solo Bernoulli, o solo Newton.",
-   "why": "Ambas describen el mismo flujo; las diferencias de presión y la desviación del flujo van juntas.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La resistencia es solo fricción con el aire.",
-   "why": "La resistencia de presión y la inducida suelen ser mayores.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "Un avión de 1100 kg con un ala de 16.2 m² vuela nivelado a 55 m/s a nivel del mar (ρ = 1.227 kg/m³). Halla C_L.",
-   "why": "C_L ≈ 0.36.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 0.36,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "Con C_L,max = 1.6, halla la velocidad de pérdida de este avión a nivel del mar. Da la respuesta en m/s.",
-   "why": "V_s ≈ 26.1 m/s (unos 51 nudos).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 26.1,
-   "tol": 0.4,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "Halla el número de Reynolds de una cuerda de 1.5 m a 55 m/s a nivel del mar (μ = 1.789 × 10⁻⁵ kg/(m·s)). Da la respuesta en millón.",
-   "why": "Re ≈ 5.7 millones.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 5.7,
-   "tol": 0.2,
-   "unit": "millón"
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "Halla la presión dinámica a 230 m/s a 11 km (ρ = 0.366 kg/m³). Da la respuesta en Pa.",
-   "why": "q = ½ × 0.366 × 230² ≈ 9,680 Pa.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 9680,
-   "tol": 80,
-   "unit": "Pa"
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "Halla la resistencia del avión del ejemplo 3.1 si C_D = 0.032. Da la respuesta en N.",
-   "why": "D = 1,855 × 16.2 × 0.032 ≈ 962 N.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 962,
-   "tol": 20,
-   "unit": "N"
-  },
-  {
-   "type": "num",
-   "topic": "Sustentación y resistencia",
-   "q": "¿Cuánto mayor es la velocidad de pérdida a 1500 m (ρ = 1.060 kg/m³) que a nivel del mar? Da la respuesta en %.",
-   "why": "V_s ∝ 1/√ρ: √(1.227/1.060) = 1.076, así que cerca de un 7.6% mayor (≈ 28.0 m/s de velocidad verdadera).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": 7.6,
-   "tol": 0.4,
-   "unit": "%"
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "Sustentación ∝ V², así que se cuadruplica.",
-   "why": "Esto está escrito en la unidad. Si la velocidad se duplica con el mismo C_L, ¿cómo cambia la sustentación?",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La resistencia es combustible. En crucero, el empuje de los motores es igual a la resistencia, así que cada newton de resistencia eliminado es combustible que no se quema y CO₂ que no se emite. Necesitar menos energía para volar es la primera de las tres vías de la NASA hacia una aviación sostenible.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La misma física de la sustentación mueve las palas de los aerogeneradores, que convierten la fuerza aerodinámica del viento en electricidad limpia.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "Un ala desvía el flujo de aire hacia abajo; por la tercera ley de Newton, el aire empuja el ala hacia arriba. De forma equivalente, un flujo más rápido por encima implica menor presión allí (Bernoulli). Ambas describen un mismo flujo.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La presión dinámica q = ½ρV² fija la escala de toda fuerza aerodinámica. Los coeficientes de sustentación y resistencia C_L y C_D recogen la forma y el ángulo de ataque.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La sustentación crece con V², así que reducir la velocidad a la mitad exige cuatro veces más coeficiente de sustentación o superficie alar.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Sustentación y resistencia",
-   "q": "La resistencia proviene de la fricción superficial, la resistencia de presión (de forma) y la resistencia inducida, el costo de generar sustentación con un ala finita.",
-   "why": "Esto está escrito en la unidad.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Presión dinámica",
-   "b": "q = ½ρV²."
-  },
-  {
-   "f": "Ecuación de sustentación",
-   "b": "L = qSC_L."
-  },
-  {
-   "f": "Ecuación de resistencia",
-   "b": "D = qSC_D."
-  },
-  {
-   "f": "Velocidad de pérdida",
-   "b": "V_s = √(2W/(ρSC_L,max))."
-  },
-  {
-   "f": "Número de Reynolds",
-   "b": "ρVc/μ."
-  },
-  {
-   "f": "Resistencia inducida",
-   "b": "Resistencia debida a la sustentación en un ala finita."
-  },
-  {
-   "f": "El aire que pasa por arriba debe encontrarse con el de abajo en el borde de salida (tiempo de tránsito igual).",
-   "b": "No es así; el flujo superior en realidad llega primero. NASA Glenn incluye el tránsito igual entre las teorías incorrectas de la sustentación."
-  },
-  {
-   "f": "La sustentación es solo Bernoulli, o solo Newton.",
-   "b": "Ambas describen el mismo flujo; las diferencias de presión y la desviación del flujo van juntas."
-  },
-  {
-   "f": "La resistencia es solo fricción con el aire.",
-   "b": "La resistencia de presión y la inducida suelen ser mayores."
-  },
-  {
-   "f": "Un avión de 1100 kg con un ala de 16.2 m² vuela nivelado a 55 m/s a nivel del mar (ρ = 1.227 kg/m³). Halla C_L.",
-   "b": "C_L ≈ 0.36."
-  },
-  {
-   "f": "Con C_L,max = 1.6, halla la velocidad de pérdida de este avión a nivel del mar.",
-   "b": "V_s ≈ 26.1 m/s (unos 51 nudos)."
-  },
-  {
-   "f": "Halla el número de Reynolds de una cuerda de 1.5 m a 55 m/s a nivel del mar (μ = 1.789 × 10⁻⁵ kg/(m·s)).",
-   "b": "Re ≈ 5.7 millones."
-  },
-  {
-   "f": "Si la velocidad se duplica con el mismo C_L, ¿cómo cambia la sustentación?",
-   "b": "Sustentación ∝ V², así que se cuadruplica."
-  },
-  {
-   "f": "Halla la presión dinámica a 230 m/s a 11 km (ρ = 0.366 kg/m³).",
-   "b": "q = ½ × 0.366 × 230² ≈ 9,680 Pa."
-  },
-  {
-   "f": "Halla la resistencia del avión del ejemplo 3.1 si C_D = 0.032.",
-   "b": "D = 1,855 × 16.2 × 0.032 ≈ 962 N."
-  },
-  {
-   "f": "¿Cuánto mayor es la velocidad de pérdida a 1500 m (ρ = 1.060 kg/m³) que a nivel del mar?",
-   "b": "V_s ∝ 1/√ρ: √(1.227/1.060) = 1.076, así que cerca de un 7.6% mayor (≈ 28.0 m/s de velocidad verdadera)."
-  },
-  {
-   "f": "Un ala desvía el flujo de aire hacia abajo; por la tercera ley de Newton, el aire empuja el ala hacia arriba. De forma equivalente, un flujo más rápido por encima implica menor presión allí (Bernoulli). Ambas describen un mismo flujo.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La presión dinámica q = ½ρV² fija la escala de toda fuerza aerodinámica. Los coeficientes de sustentación y resistencia C_L y C_D recogen la forma y el ángulo de ataque.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La sustentación crece con V², así que reducir la velocidad a la mitad exige cuatro veces más coeficiente de sustentación o superficie alar.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "La resistencia proviene de la fricción superficial, la resistencia de presión (de forma) y la resistencia inducida, el costo de generar sustentación con un ala finita.",
-   "b": "Esto está escrito en la unidad."
-  },
-  {
-   "f": "El número de Reynolds Re = ρVc/μ compara los efectos inerciales y viscosos; los modelos de túnel de viento deben tenerlo en cuenta para predecir el comportamiento a escala real.",
-   "b": "Esto está escrito en la unidad."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "Con el mismo aire, ala y coeficiente de sustentación, la sustentación es proporcional a…",
+      "why": "La sustentación es qSC<sub>L</sub>, y la presión dinámica q = ½ρV².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "V",
+        "√V",
+        "V²",
+        "1/V"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "La superficie del ala se duplica mientras la velocidad, la densidad del aire y C<sub>L</sub> no cambian. La sustentación…",
+      "why": "L = qSC<sub>L</sub> es proporcional a S.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "queda igual",
+        "se reduce a la mitad",
+        "se duplica",
+        "se cuadruplica"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo",
+      "q": "El número de Reynolds compara…",
+      "why": "Re = ρVc/μ, con cuerda c y viscosidad μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "los efectos de inercia con los viscosos",
+        "la sustentación con la resistencia",
+        "la velocidad de vuelo con la del sonido",
+        "el empuje con el peso"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "La resistencia inducida viene…",
+      "why": "Los torbellinos de las puntas inclinan la sustentación ligeramente hacia atrás.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "de la pintura rugosa del ala",
+        "del peso del combustible",
+        "de ondas de choque a baja velocidad",
+        "de generar sustentación con un ala de envergadura finita"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "Compara el aire que pasa por encima de un ala que sustenta con el que pasa por debajo. El aire de arriba…",
+      "why": "La NASA incluye la idea del «tiempo de tránsito igual» entre las teorías incorrectas de la sustentación.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "se encuentra con el de abajo justo en el borde de salida",
+        "llega primero al borde de salida",
+        "llega mucho después al borde de salida",
+        "no se mueve a lo largo del ala"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "¿Cómo encajan las explicaciones de la sustentación de Bernoulli y de Newton?",
+      "why": "Las diferencias de presión y el giro del flujo van juntos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ambas describen el mismo flujo",
+        "Solo la de Bernoulli es correcta",
+        "Solo la de Newton es correcta",
+        "Cada una sirve para un tipo de ala distinto"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "¿Qué lista nombra los principales tipos de resistencia de un ala a baja velocidad?",
+      "why": "La fricción es solo una parte de la resistencia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Sustentación, peso y empuje",
+        "Fricción superficial, resistencia de presión y resistencia inducida",
+        "Cabeceo, alabeo y guiñada",
+        "Flujo de combustible, velocidad de escape y ruido"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "La velocidad se duplica con la misma densidad del aire, superficie del ala y C<sub>L</sub>. La sustentación pasa a ser…",
+      "why": "La sustentación crece con el cuadrado de la velocidad: 2² = 4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2 veces mayor",
+        "8 veces mayor",
+        "4 veces mayor",
+        "la mitad"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Resistencia",
+      "q": "La presión dinámica es 1 855 Pa, la superficie del ala 16.2 m² y C<sub>D</sub> = 0.032. ¿Cuánto vale la resistencia?",
+      "why": "D = qSC<sub>D</sub> = 1 855 × 16.2 × 0.032 = 962 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "59 N",
+        "30 100 N",
+        "3 850 N",
+        "962 N"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Pérdida",
+      "q": "El mismo avión vuela a mayor altura. Su velocidad de pérdida, como velocidad verdadera, es…",
+      "why": "V<sub>s</sub> = √(2W/(ρSC<sub>L,max</sub>)): una ρ menor da una velocidad mayor.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "menor, porque el aire es menos denso",
+        "la misma, porque el peso es el mismo",
+        "cero, porque en aire poco denso no hay pérdida",
+        "mayor, porque el aire es menos denso"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "Un avión reduce su velocidad a la mitad en vuelo nivelado a la misma altura. Su coeficiente de sustentación debe pasar a ser…",
+      "why": "La sustentación debe seguir igualando al peso, y V² ha bajado a la cuarta parte.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "2 veces mayor",
+        "la mitad",
+        "4 veces mayor",
+        "una cuarta parte"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "¿Qué describe el coeficiente de sustentación C<sub>L</sub>?",
+      "why": "La densidad del aire, la velocidad y la superficie del ala entran por separado en la ecuación de sustentación.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "El peso del ala en newtons",
+        "El efecto de la forma del ala y del ángulo de ataque",
+        "La velocidad del aire en m/s",
+        "La superficie del ala en m²"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo",
+      "q": "La presión dinámica es…",
+      "why": "Marca la escala de toda fuerza aerodinámica.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "½ρV²",
+        "ρV",
+        "½mV²",
+        "ρgh"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "¿Qué máquina usa la sustentación de sus palas para producir electricidad?",
+      "why": "Sus palas son perfiles aerodinámicos, como las alas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Un panel solar",
+        "Un aerogenerador moderno de tres palas",
+        "Una batería",
+        "Un calentador de gas"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Sustentación",
+      "q": "Para que un ala sea empujada hacia arriba, debe desviar el flujo de aire…",
+      "why": "Por la tercera ley de Newton, el aire empuja entonces el ala hacia arriba.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "hacia arriba",
+        "hacia la izquierda",
+        "en línea recta, sin desviarlo",
+        "hacia abajo"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Pérdida",
+      "q": "Un avión carga más combustible y pesa más. Su velocidad de pérdida…",
+      "why": "V<sub>s</sub> crece con la raíz cuadrada del peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "sube",
+        "baja",
+        "queda igual",
+        "cae a cero"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "num",
+      "topic": "Sustentación",
+      "q": "Un avión de 1 100 kg con un ala de 16.2 m² vuela nivelado a 55 m/s en aire de densidad 1.227 kg/m³. Halla C<sub>L</sub>. Usa g = 9.81 m/s².",
+      "why": "q = ½ × 1.227 × 55² = 1 856 Pa, y C<sub>L</sub> = 10 791/(1 856 × 16.2) = 0.36.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 0.36,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Pérdida",
+      "q": "Un avión de 1 100 kg tiene un ala de 16.2 m² y C<sub>L,max</sub> = 1.6. Halla su velocidad de pérdida en aire de densidad 1.227 kg/m³. Usa g = 9.81 m/s² y da tu respuesta en m/s.",
+      "why": "√(2 × 10 791/(1.227 × 16.2 × 1.6)) = 26 m/s, unos 51 nudos.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 26,
+      "tol": 0.4,
+      "unit": "m/s"
+    },
+    {
+      "type": "num",
+      "topic": "Flujo",
+      "q": "Halla el número de Reynolds para una cuerda de 1.5 m a 55 m/s. Usa ρ = 1.227 kg/m³ y μ = 1.789 × 10⁻⁵ kg/(m·s), y da tu respuesta en millones.",
+      "why": "1.227 × 55 × 1.5/(1.789 × 10⁻⁵) = 5.7 millones.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 5.7,
+      "tol": 0.1,
+      "unit": "millones"
+    },
+    {
+      "type": "num",
+      "topic": "Flujo",
+      "q": "Halla la presión dinámica a 230 m/s en aire de densidad 0.366 kg/m³. Da tu respuesta en Pa.",
+      "why": "½ × 0.366 × 230² = 9 680 Pa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn",
+      "ok": 9680,
+      "tol": 60,
+      "unit": "Pa"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Presión dinámica",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Ecuación de sustentación",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Ecuación de resistencia",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Velocidad de pérdida",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>L,max</sub>))."
+    },
+    {
+      "f": "Número de Reynolds",
+      "b": "Re = ρVc/μ. Compara los efectos de inercia con los viscosos."
+    },
+    {
+      "f": "Resistencia inducida",
+      "b": "La resistencia que acompaña a la sustentación en un ala finita."
+    },
+    {
+      "f": "Fricción superficial",
+      "b": "Resistencia del aire que roza a lo largo de la superficie."
+    },
+    {
+      "f": "Resistencia de presión",
+      "b": "Resistencia por una presión mayor delante de un cuerpo que detrás."
+    },
+    {
+      "f": "La sustentación según Newton",
+      "b": "El ala desvía el aire hacia abajo, y el aire empuja el ala hacia arriba."
+    },
+    {
+      "f": "La sustentación según Bernoulli",
+      "b": "El aire va más rápido por encima, así que allí la presión es menor."
+    },
+    {
+      "f": "Tiempo de tránsito igual",
+      "b": "Una teoría incorrecta. El aire de arriba llega primero al borde de salida."
+    },
+    {
+      "f": "Velocidad duplicada con el mismo C<sub>L</sub>",
+      "b": "La sustentación se hace 4 veces mayor."
+    },
+    {
+      "f": "Velocidad reducida a la mitad en vuelo nivelado",
+      "b": "C<sub>L</sub> debe hacerse 4 veces mayor."
+    },
+    {
+      "f": "Coeficiente de sustentación C<sub>L</sub>",
+      "b": "Un número para el efecto de la forma del ala y del ángulo de ataque."
+    },
+    {
+      "f": "Presión dinámica a 230 m/s con ρ = 0.366 kg/m³",
+      "b": "½ × 0.366 × 230² = 9 680 Pa."
+    },
+    {
+      "f": "Velocidad de pérdida a mayor altura",
+      "b": "Es una velocidad verdadera mayor, porque el aire es menos denso."
+    },
+    {
+      "f": "Velocidad de pérdida de un avión más pesado",
+      "b": "Mayor. Crece con la raíz cuadrada del peso."
+    },
+    {
+      "f": "Por qué los ensayos en túnel vigilan el número de Reynolds",
+      "b": "Un modelo pequeño puede comportarse de forma distinta al avión real."
+    },
+    {
+      "f": "Menos resistencia en crucero",
+      "b": "Hace falta menos empuje, así que se quema menos combustible."
+    },
+    {
+      "f": "Palas de aerogenerador",
+      "b": "Perfiles que giran: la sustentación los hace girar y produce electricidad."
+    }
+  ]
 }

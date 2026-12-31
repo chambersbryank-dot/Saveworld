@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Why is the temperature profile in a pipe wall curved, not straight?",
+      "opts": [
+        "k changes with pressure",
+        "The area for heat flow grows with radius",
+        "Water pushes the heat",
+        "Pipes are always hot"
+      ],
+      "ok": 1,
+      "why": "The same heat spreads over more area farther out, so the slope gets smaller.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "The thermal resistance of a cylinder wall contains…",
+      "opts": [
+        "ln(r₂/r₁)",
+        "r₂²",
+        "T⁴",
+        "r₂ − r₁ only"
+      ],
+      "ok": 0,
+      "why": "Integrating 1/r gives a logarithm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Insulation has k = 0.10 W/(m·K) and h = 5 W/(m²·K) outside. The critical radius is…",
+      "opts": [
+        "500 mm",
+        "2 mm",
+        "20 mm",
+        "50 mm"
+      ],
+      "ok": 2,
+      "why": "0.10/5 = 0.020 m.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Adding insulation to a wire thinner than the critical radius will at first…",
+      "opts": [
+        "lower the heat loss",
+        "raise the heat loss",
+        "change nothing",
+        "stop the current"
+      ],
+      "ok": 1,
+      "why": "The larger outer area helps convection more than the layer hurts conduction.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Where do fins help most?",
+      "opts": [
+        "On perfect insulators",
+        "On the side with the high h",
+        "On the side with the low h",
+        "Inside a vacuum flask"
+      ],
+      "ok": 2,
+      "why": "Extra area pays off where convection is the bottleneck.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A fin efficiency of 100% would mean that the fin…",
+      "opts": [
+        "is at the base temperature everywhere",
+        "is infinitely long",
+        "has no area",
+        "loses no heat"
+      ],
+      "ok": 0,
+      "why": "Real fins cool toward the tip, so η is less than 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Make a fin longer and keep everything else the same. Its efficiency…",
+      "opts": [
+        "stays the same",
+        "becomes negative",
+        "rises",
+        "falls"
+      ],
+      "ok": 3,
+      "why": "The far end gets cooler and does less work.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A fin has η = 0.80 and would lose 10 W if it were all at the base temperature. It really loses…",
+      "opts": [
+        "18 W",
+        "0.8 W",
+        "12.5 W",
+        "8 W"
+      ],
+      "ok": 3,
+      "why": "0.80 × 10 = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "For a round pin fin, m² equals…",
+      "opts": [
+        "hk/D",
+        "4h/(kD)",
+        "2h/(kD²)",
+        "kD/(4h)"
+      ],
+      "ok": 1,
+      "why": "hP/(kA<sub>c</sub>) with P = πD and A<sub>c</sub> = πD²/4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Which fin material gives the highest efficiency for the same shape and h?",
+      "opts": [
+        "Plastic",
+        "Stainless steel",
+        "Glass",
+        "Copper"
+      ],
+      "ok": 3,
+      "why": "A higher k means a smaller m.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A pin fin is 4 mm across with k = 160 W/(m·K) and h = 40 W/(m²·K). Its m is about…",
+      "opts": [
+        "4.0 m⁻¹",
+        "15.8 m⁻¹",
+        "63 m⁻¹",
+        "250 m⁻¹"
+      ],
+      "ok": 1,
+      "why": "√(4 × 40/(160 × 0.004)) = √250.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A pipe’s insulation has a resistance of 2.5 K/W per meter with 50 K across it. The loss per meter is…",
+      "opts": [
+        "0.05 W",
+        "125 W",
+        "20 W",
+        "47.5 W"
+      ],
+      "ok": 2,
+      "why": "50/2.5 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Why does a motorcycle engine have fins on its outside?",
+      "opts": [
+        "They make the engine lighter",
+        "They keep rain off",
+        "They warm the fuel",
+        "Air has a low h, so extra area helps"
+      ],
+      "ok": 3,
+      "why": "The hot gas inside needs no such help.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "For heat flow through a spherical shell, the resistance contains…",
+      "opts": [
+        "L/A only",
+        "1/r₁ − 1/r₂",
+        "r₁ + r₂",
+        "ln(r₂/r₁)"
+      ],
+      "ok": 1,
+      "why": "Integrating 1/r² gives 1/r.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A heat sink has 10 fins that each carry 1.5 W. Ignoring the bare base, it removes…",
+      "opts": [
+        "150 W",
+        "6.7 W",
+        "1.5 W",
+        "15 W"
+      ],
+      "ok": 3,
+      "why": "10 × 1.5 = 15.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "In the fin equation, what does the perimeter P describe?",
+      "opts": [
+        "The edge through which heat leaves by convection",
+        "The air pressure",
+        "The heat flow at the base",
+        "The fin’s mass"
+      ],
+      "ok": 0,
+      "why": "P times a short length gives the area that touches the fluid.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Two pipes have the same insulation thickness and k. Compared with the wide pipe, the thin pipe has…",
+      "opts": [
+        "no resistance",
+        "the same resistance per meter",
+        "a higher resistance per meter",
+        "a lower resistance per meter"
+      ],
+      "ok": 2,
+      "why": "ln(r₂/r₁) is larger when r₁ is small.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A fin’s temperature excess is largest at its…",
+      "opts": [
+        "base",
+        "edge",
+        "middle",
+        "tip"
+      ],
+      "ok": 0,
+      "why": "Heat enters at the base and is lost along the way.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "Doubling h on a fin changes m by a factor of…",
+      "opts": [
+        "4",
+        "2",
+        "1.41",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "m grows as the square root of h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cylinders, Spheres and Fins",
+      "q": "A chip’s heat sink has a resistance of 2 K/W and the chip makes 15 W. The sink’s base is how far above the air?",
+      "opts": [
+        "30 K",
+        "17 K",
+        "13 K",
+        "7.5 K"
+      ],
+      "ok": 0,
+      "why": "15 × 2 = 30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Resistance of a cylinder wall",
+      "b": "R = ln(r₂/r₁)/(2πkL)."
+    },
+    {
+      "f": "Resistance of a spherical shell",
+      "b": "R = (1/r₁ − 1/r₂)/(4πk)."
+    },
+    {
+      "f": "Critical radius of a cylinder",
+      "b": "r<sub>cr</sub> = k/h."
+    },
+    {
+      "f": "Below the critical radius",
+      "b": "More insulation means more heat loss."
+    },
+    {
+      "f": "Fin parameter",
+      "b": "m = √(hP/(kA<sub>c</sub>))."
+    },
+    {
+      "f": "m for a round pin",
+      "b": "√(4h/(kD))."
+    },
+    {
+      "f": "m for a wide flat fin",
+      "b": "√(2h/(kt))."
+    },
+    {
+      "f": "Efficiency of a fin",
+      "b": "η = tanh(mL)/(mL)."
+    },
+    {
+      "f": "Heat from one fin",
+      "b": "q = ηhA<sub>f</sub> θ<sub>b</sub>."
+    },
+    {
+      "f": "θ<sub>b</sub>",
+      "b": "Base temperature minus fluid temperature."
+    },
+    {
+      "f": "Best side for fins",
+      "b": "The side with the low h, usually a gas."
+    },
+    {
+      "f": "Best fin materials",
+      "b": "High k: copper and aluminum."
+    },
+    {
+      "f": "Longer fin",
+      "b": "More area, lower efficiency."
+    },
+    {
+      "f": "Profile in a pipe wall",
+      "b": "Logarithmic."
+    },
+    {
+      "f": "Pipe insulation, 50 to 100 mm, k = 0.04",
+      "b": "2.758 K/W per meter."
+    },
+    {
+      "f": "5 mm aluminum pin, 20 mm long, h = 50",
+      "b": "η = 0.974."
+    },
+    {
+      "f": "That same fin with a 50 K excess",
+      "b": "Carries 0.765 W."
+    },
+    {
+      "f": "Critical radius, k = 0.04 and h = 8",
+      "b": "5 mm."
+    },
+    {
+      "f": "Heat sink in one line",
+      "b": "Many fins sharing one base."
+    },
+    {
+      "f": "Radiator of a car",
+      "b": "Fins on the air side, coolant inside tubes."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 """Unit 8: Planar Kinetics of Rigid Bodies: Force, Mass and Acceleration. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -44,7 +44,7 @@ U = {
    ['3.27 m/s²', '4.91 m/s²', '2.45 m/s²', '3.50 m/s²'], 0, T('a = g sin θ/(1 + ½) = (2/3)(9.81)(0.5) = 3.27 m/s²'), '11.1'),
  Q(T('A hoop rolls without slipping down the same 30° slope. Its acceleration is…'),
    ['2.45 m/s²', '3.27 m/s²', '4.91 m/s²', '9.81 m/s²'], 0, T('I = mR², so a = g sin θ/2 = 2.45 m/s²'), '11.1'),
- Q(T('What friction force acts on that rolling solid cylinder (m = 2.0 kg)?'),
+ Q(T('A 2.0 kg solid cylinder rolls without slipping down a 30° slope. What friction force acts on it?'),
    ['3.27 N up the slope', '9.81 N up the slope', '0 N', '6.54 N down the slope'], 0,
    T('mg sin θ − F = ma: F = 2.0(4.905 − 3.27) = 3.27 N, up the slope. (It also equals ½ma.)'), '11.1'),
  TF(T('A body that rolls without slipping always needs friction to do so on a slope.'), True,
@@ -88,3 +88,5 @@ U = {
  ('MIT OpenCourseWare: 2.003SC Engineering Dynamics', 'https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/', T('Rigid-body equations of motion and moments of inertia, with problem sets.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "¿Qué impulsa la convección natural?",
+      "opts": [
+        "Solo la tensión superficial",
+        "Diferencias de densidad en un campo de gravedad",
+        "La presión de radiación",
+        "Un ventilador"
+      ],
+      "ok": 1,
+      "why": "El fluido caliente es más ligero y sube.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "En órbita, la convección natural casi desaparece porque…",
+      "opts": [
+        "el Sol es demasiado brillante",
+        "el aire no tiene densidad",
+        "no hay gravedad efectiva que haga subir el aire caliente",
+        "los metales no conducen"
+      ],
+      "ok": 2,
+      "why": "Las cabinas de las naves necesitan ventiladores para mover el aire.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Duplica la altura L de una placa vertical caliente. ¿Cuántas veces mayor se vuelve su número de Rayleigh?",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Ra ∝ L³, y 2³ = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Para un gas ideal a 250 K, el coeficiente de expansión β es…",
+      "opts": [
+        "0.004 K⁻¹",
+        "0.04 K⁻¹",
+        "0.4 K⁻¹",
+        "250 K⁻¹"
+      ],
+      "ok": 0,
+      "why": "1/250 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Comparada con la convección forzada en aire, la convección natural suele tener un h…",
+      "opts": [
+        "menor",
+        "igual",
+        "cero",
+        "mayor"
+      ],
+      "ok": 0,
+      "why": "Los valores típicos son de solo unos pocos W/(m²·K).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Una placa vertical caliente tiene Nu = 60, L = 0.5 m y k = 0.026 W/(m·K). Su h es…",
+      "opts": [
+        "6.2 W/(m²·K)",
+        "1.6 W/(m²·K)",
+        "31 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 3,
+      "why": "60 × 0.026/0.5 = 3.12.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "El calor latente es la energía necesaria para…",
+      "opts": [
+        "calentar un líquido 1 K",
+        "cambiar de fase sin cambiar de temperatura",
+        "calentar un metal",
+        "mover un fluido"
+      ],
+      "ok": 1,
+      "why": "El agua hirviendo se mantiene a 100 °C a nivel del mar mientras se convierte en vapor.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "¿Qué etapa de la ebullición mueve más calor con una pequeña diferencia de temperatura?",
+      "opts": [
+        "Condensación",
+        "Ebullición nucleada",
+        "Convección natural",
+        "Ebullición en película"
+      ],
+      "ok": 1,
+      "why": "Hileras de burbujas agitan el líquido en la pared.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Una gota de agua patina sobre una sartén muy caliente porque…",
+      "opts": [
+        "la sostiene una capa de vapor",
+        "la sartén resbala",
+        "el agua repele el metal",
+        "la gota está congelada"
+      ],
+      "ok": 0,
+      "why": "Es el efecto Leidenfrost, una forma de ebullición en película.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "¿Qué ocurre justo por encima del flujo de calor crítico?",
+      "opts": [
+        "La ebullición se vuelve más tranquila y segura",
+        "El líquido se congela",
+        "El vapor cubre la superficie y su temperatura puede dispararse",
+        "El flujo de calor se vuelve infinito"
+      ],
+      "ok": 2,
+      "why": "Los reactores y las calderas se diseñan para quedar muy por debajo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "¿Cuánto calor convierte en vapor 0.10 kg de agua a 100 °C, si h<sub>fg</sub> = 2.257 × 10⁶ J/kg?",
+      "opts": [
+        "22.6 kJ",
+        "2257 kJ",
+        "226 kJ",
+        "42 kJ"
+      ],
+      "ok": 2,
+      "why": "0.10 × 2.257 × 10⁶ = 2.257 × 10⁵ J.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Las quemaduras de vapor son peores que las de agua a 100 °C sobre todo porque el vapor…",
+      "opts": [
+        "conduce mejor que el metal",
+        "siempre está más caliente",
+        "pesa más",
+        "libera calor latente al condensarse en la piel"
+      ],
+      "ok": 3,
+      "why": "El calor latente se suma al calor sensible.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Un gas tiene un número de Grashof de 1 × 10⁸ y Pr = 0.7. Su número de Rayleigh es…",
+      "opts": [
+        "7 × 10⁷",
+        "7 × 10⁸",
+        "1 × 10⁸",
+        "1.4 × 10⁸"
+      ],
+      "ok": 0,
+      "why": "Ra = Gr × Pr.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "En una placa vertical en aire, la convección natural suele volverse turbulenta cerca de un número de Rayleigh de…",
+      "opts": [
+        "2300",
+        "10⁴",
+        "5 × 10⁵",
+        "10⁹"
+      ],
+      "ok": 3,
+      "why": "Esos otros límites corresponden a tuberías y a flujo forzado sobre placas.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "¿Por qué se mantiene estrecha la cámara de una ventana doble?",
+      "opts": [
+        "Para que el aire de dentro apenas circule",
+        "Para dejar entrar más luz",
+        "Para que sea más fácil de limpiar",
+        "Para ahorrar vidrio"
+      ],
+      "ok": 0,
+      "why": "En una cámara ancha, el aire da vueltas y lleva calor de un lado a otro.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "La NASA dice que la evaporación se lleva de la superficie terrestre ¿qué parte aproximada de la energía solar incidente?",
+      "opts": [
+        "48 %",
+        "1 %",
+        "5 %",
+        "25 %"
+      ],
+      "ok": 3,
+      "why": "La energía se libera cuando el vapor se condensa en las nubes.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Con una diferencia de temperatura de 20 K y h = 5 W/(m²·K), una superficie de 2 m² pierde por convección natural…",
+      "opts": [
+        "400 W",
+        "100 W",
+        "50 W",
+        "200 W"
+      ],
+      "ok": 3,
+      "why": "5 × 2 × 20 = 200.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "La condensación en gotas mueve más calor que la condensación en película porque…",
+      "opts": [
+        "las gotas pesan más",
+        "las gotas están más frías",
+        "entre las gotas queda metal desnudo",
+        "las películas son transparentes"
+      ],
+      "ok": 2,
+      "why": "Una película continua de líquido añade resistencia.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "En el rango laminar, el Nu promedio de una placa vertical crece con Ra elevado a…",
+      "opts": [
+        "3",
+        "1/4",
+        "1",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "Nu = 0.59 Ra^(1/4).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Convección natural y ebullición",
+      "q": "Una olla evapora 0.001 kg de agua por segundo, con h<sub>fg</sub> = 2.257 × 10⁶ J/kg. El calor que llega al agua es de unos…",
+      "opts": [
+        "23 kW",
+        "1.0 kW",
+        "2.3 kW",
+        "0.23 kW"
+      ],
+      "ok": 2,
+      "why": "0.001 × 2.257 × 10⁶ = 2257 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del número de Rayleigh",
+      "b": "Ra = gβΔTL³/(να)."
+    },
+    {
+      "f": "Grashof y Rayleigh",
+      "b": "Ra = Gr × Pr."
+    },
+    {
+      "f": "β de un gas ideal",
+      "b": "1/T, con T en kelvin."
+    },
+    {
+      "f": "Placa vertical laminar",
+      "b": "Nu = 0.59 Ra^(1/4), para Ra de unos 10⁴ a 10⁹."
+    },
+    {
+      "f": "Límite laminar de la convección natural",
+      "b": "Ra de unos 10⁹."
+    },
+    {
+      "f": "h típico de la convección natural en aire",
+      "b": "Unos pocos W/(m²·K)."
+    },
+    {
+      "f": "Convección natural y radiación",
+      "b": "De tamaño similar cerca de la temperatura ambiente. Cuenta ambas."
+    },
+    {
+      "f": "Sin gravedad",
+      "b": "No hay convección natural, así que las naves usan ventiladores."
+    },
+    {
+      "f": "Calor latente del agua a 100 °C",
+      "b": "2.257 × 10⁶ J/kg."
+    },
+    {
+      "f": "Ebullición nucleada",
+      "b": "Las burbujas dejan la pared y agitan el líquido. h muy alto."
+    },
+    {
+      "f": "Ebullición en película",
+      "b": "Una capa de vapor aísla la pared."
+    },
+    {
+      "f": "El flujo de calor crítico en una frase",
+      "b": "El máximo justo antes de que el vapor cubra la pared."
+    },
+    {
+      "f": "Efecto Leidenfrost",
+      "b": "Una gota flota sobre su propio vapor encima de una superficie muy caliente."
+    },
+    {
+      "f": "Estimación de Zuber para agua a 100 °C",
+      "b": "Unos 1.1 MW/m²."
+    },
+    {
+      "f": "La condensación en una frase",
+      "b": "El vapor pasa a líquido en una pared fría y cede calor latente."
+    },
+    {
+      "f": "¿Película o gotas?",
+      "b": "Las gotas mueven más calor, porque dejan metal desnudo."
+    },
+    {
+      "f": "Placa de 0.3 m, 30 K por encima del aire",
+      "b": "Ra = 7.52 × 10⁷ y h = 4.76 W/(m²·K)."
+    },
+    {
+      "f": "Evaporación desde la superficie terrestre",
+      "b": "Cerca del 25 % de la energía solar incidente, dice la NASA."
+    },
+    {
+      "f": "Por qué las ventanas dobles tienen una cámara estrecha",
+      "b": "El aire no puede circular con libertad."
+    },
+    {
+      "f": "Flotación",
+      "b": "El empuje hacia arriba sobre un fluido más ligero que su entorno."
+    }
+  ]
+}

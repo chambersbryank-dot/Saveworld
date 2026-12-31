@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "En palier, la vitesse de décrochage est…",
+      "opts": [
+        "W/(ρSC<sub>Lmax</sub>)",
+        "2W/(ρSC<sub>Lmax</sub>)",
+        "√(2W/(ρSC<sub>Lmax</sub>))",
+        "√(ρSC<sub>Lmax</sub>/(2W))"
+      ],
+      "ok": 2,
+      "why": "C’est L = W résolu pour V au plus grand coefficient de portance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Avec W = 80 kN, S = 40 m², C<sub>Lmax</sub> = 2.0 et ρ = 1.225 kg/m³, V<sub>s</sub> vaut environ…",
+      "opts": [
+        "80 m/s",
+        "40 m/s",
+        "57 m/s",
+        "29 m/s"
+      ],
+      "ok": 1,
+      "why": "√(2 × 80 000/(1.225 × 40 × 2.0)) = 40.4 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Dans ce cours, la vitesse d’envol est prise à environ…",
+      "opts": [
+        "2.0V<sub>s</sub>",
+        "1.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>",
+        "1.2V<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Cela laisse une marge au-dessus du décrochage.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "À poussée fixe et bien plus grande que la traînée, le roulage au décollage croît avec le poids comme…",
+      "opts": [
+        "W³",
+        "W",
+        "√W",
+        "W²"
+      ],
+      "ok": 3,
+      "why": "Plus de poids augmente la vitesse d’envol et réduit l’accélération.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Un avion 10 % plus lourd, à poussée égale, demande un roulage plus long d’environ…",
+      "opts": [
+        "5 %",
+        "21 %",
+        "10 %",
+        "33 %"
+      ],
+      "ok": 1,
+      "why": "1.10² = 1.21.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Un C<sub>Lmax</sub> plus élevé grâce aux volets raccourcit le roulage parce que…",
+      "opts": [
+        "la vitesse d’envol est plus faible",
+        "le poids est plus faible",
+        "l’air est plus dense",
+        "la poussée est plus forte"
+      ],
+      "ok": 0,
+      "why": "s<sub>g</sub> varie comme 1/C<sub>Lmax</sub> dans l’estimation simple.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Pourquoi ne pas toujours décoller avec les volets en position d’atterrissage ?",
+      "opts": [
+        "Leur traînée supplémentaire nuit à l’accélération et à la montée",
+        "Ils réduisent le coefficient de portance maximal",
+        "Ils rendent l’avion trop lourd",
+        "Ils augmentent la vitesse de décrochage"
+      ],
+      "ok": 0,
+      "why": "Le braquage de décollage est un compromis entre portance et traînée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Dans l’estimation simple, doubler la poussée moyenne multiplie le roulage par…",
+      "opts": [
+        "1/√2",
+        "1/4",
+        "2",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "s<sub>g</sub> varie comme 1/T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Si la masse volumique tombe à 90 % et que la poussée ne change pas, le roulage devient environ…",
+      "opts": [
+        "1.23 fois plus long",
+        "1.05 fois plus long",
+        "0.90 fois sa longueur",
+        "1.11 fois plus long"
+      ],
+      "ok": 3,
+      "why": "1/0.90 = 1.11.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Pour un réacteur dont la poussée baisse avec la masse volumique, un terrain élevé allonge le décollage…",
+      "opts": [
+        "seulement par la vitesse d’envol plus élevée",
+        "pas du tout, car le poids est le même",
+        "seulement par la poussée plus faible",
+        "doublement : vitesse plus élevée et poussée plus faible"
+      ],
+      "ok": 3,
+      "why": "La masse volumique agit par V<sub>LOF</sub>² et par T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Avec un vent arrière au décollage, la vitesse sol au moment de l’envol est…",
+      "opts": [
+        "inférieure à la vitesse air",
+        "égale à la vitesse air",
+        "supérieure à la vitesse air",
+        "nulle"
+      ],
+      "ok": 2,
+      "why": "L’aile a besoin de la même vitesse air : les roues doivent donc rouler plus vite.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "V₁ est la vitesse…",
+      "opts": [
+        "avant laquelle la première action pour s’arrêter doit être engagée",
+        "à laquelle les roues quittent le sol",
+        "à laquelle l’aile décroche volets rentrés",
+        "du meilleur taux de montée"
+      ],
+      "ok": 0,
+      "why": "Après V₁, on poursuit le décollage même si un moteur tombe en panne.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "À la longueur de piste équilibrée, la distance pour s’arrêter après une panne moteur à V₁ égale…",
+      "opts": [
+        "la distance d’atterrissage ordinaire",
+        "la moitié de la piste",
+        "la distance pour poursuivre jusqu’à la hauteur d’obstacle",
+        "la distance pour monter jusqu’à la croisière"
+      ],
+      "ok": 2,
+      "why": "Accélération-arrêt et accélération-poursuite sont égales.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Une piste en montée rend le roulage…",
+      "opts": [
+        "identique",
+        "nulle",
+        "plus long",
+        "plus court"
+      ],
+      "ok": 2,
+      "why": "Une partie de la poussée lutte contre la pesanteur.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Dans un manuel de vol, la distance de décollage comprend d’ordinaire…",
+      "opts": [
+        "le roulage au sol jusqu’à la piste",
+        "le roulage et la montée jusqu’à une hauteur d’obstacle",
+        "le roulage au décollage seulement",
+        "la montée jusqu’à l’altitude de croisière"
+      ],
+      "ok": 1,
+      "why": "La partie en vol au-dessus de l’obstacle peut en représenter une grande part.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Un avion quitte le sol à 60 m/s avec une accélération moyenne de 2.4 m/s². Son roulage est de…",
+      "opts": [
+        "25 m",
+        "750 m",
+        "144 m",
+        "1500 m"
+      ],
+      "ok": 1,
+      "why": "60²/(2 × 2.4) = 750 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Que néglige l’estimation 1.44W²/(gρSC<sub>Lmax</sub>T) ?",
+      "opts": [
+        "Le poids de l’avion",
+        "La masse volumique de l’air",
+        "La traînée et le frottement de roulement",
+        "La surface alaire"
+      ],
+      "ok": 2,
+      "why": "Elle donne donc un roulage trop court.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "On appelle les becs et les volets dispositifs hypersustentateurs parce qu’ils…",
+      "opts": [
+        "augmentent l’allongement",
+        "augmentent C<sub>Lmax</sub>",
+        "augmentent la poussée",
+        "réduisent C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "Ils permettent à l’aile d’atteindre un coefficient de portance plus grand avant de décrocher.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "D’où vient le facteur 1.44 de l’estimation du roulage ?",
+      "opts": [
+        "De 1.2 au carré",
+        "Du rapport des chaleurs massiques",
+        "De la moitié de 2.88 kN",
+        "De la masse volumique à 1500 m"
+      ],
+      "ok": 0,
+      "why": "V<sub>LOF</sub> = 1.2V<sub>s</sub>, et la distance varie comme la vitesse au carré.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances au décollage",
+      "q": "Quelle situation donne le plus long roulage au décollage ?",
+      "opts": [
+        "Avion lourd, air chaud, terrain élevé et vent arrière",
+        "Avion léger, air froid, terrain bas et vent de face",
+        "Avion lourd, air froid, terrain bas et vent de face",
+        "Avion léger, air chaud, terrain bas et vent de face"
+      ],
+      "ok": 0,
+      "why": "Chacun des quatre augmente la vitesse sol à l’envol ou réduit l’accélération.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de la vitesse de décrochage",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>))."
+    },
+    {
+      "f": "Vitesse d’envol dans ce cours",
+      "b": "V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>."
+    },
+    {
+      "f": "Estimation du roulage au décollage",
+      "b": "s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T)."
+    },
+    {
+      "f": "Ce que suppose l’estimation du roulage",
+      "b": "Poussée bien plus grande que la traînée et le frottement, piste horizontale, sans vent."
+    },
+    {
+      "f": "Roulage et poids",
+      "b": "Croît comme W² à poussée fixe."
+    },
+    {
+      "f": "Roulage et masse volumique, poussée fixe",
+      "b": "Varie comme 1/ρ."
+    },
+    {
+      "f": "Roulage et masse volumique, poussée décroissant avec ρ",
+      "b": "Varie comme 1/ρ²."
+    },
+    {
+      "f": "Volets au décollage",
+      "b": "Augmentent C<sub>Lmax</sub> et réduisent la vitesse d’envol, avec plus de traînée."
+    },
+    {
+      "f": "Vent de face au décollage",
+      "b": "Réduit la vitesse sol à l’envol : le roulage est donc plus court."
+    },
+    {
+      "f": "Vent arrière au décollage",
+      "b": "Augmente la vitesse sol à l’envol : le roulage est donc plus long."
+    },
+    {
+      "f": "V₁",
+      "b": "Vitesse de décision : la dernière vitesse à laquelle on peut commencer à s’arrêter."
+    },
+    {
+      "f": "Piste équilibrée",
+      "b": "La distance accélération-arrêt égale la distance accélération-poursuite."
+    },
+    {
+      "f": "Piste en montée",
+      "b": "Roulage au décollage plus long."
+    },
+    {
+      "f": "Segment en vol",
+      "b": "De l’envol jusqu’à la hauteur d’obstacle."
+    },
+    {
+      "f": "Becs de bord d’attaque",
+      "b": "Éléments mobiles au bord d’attaque qui retardent le décrochage."
+    },
+    {
+      "f": "Accélération moyenne dans l’estimation simple",
+      "b": "gT/W."
+    },
+    {
+      "f": "Vitesse de décrochage et poids",
+      "b": "Varie comme √W."
+    },
+    {
+      "f": "Vitesse de décrochage et volets",
+      "b": "Varie comme 1/√C<sub>Lmax</sub>."
+    },
+    {
+      "f": "Roulage de l’avion de ligne d’exemple au niveau de la mer",
+      "b": "801 m avec 180 kN et C<sub>Lmax</sub> = 2.4."
+    },
+    {
+      "f": "Le pire cas au décollage",
+      "b": "Avion lourd, air chaud, terrain élevé et en montée, vent arrière."
+    }
+  ]
+}

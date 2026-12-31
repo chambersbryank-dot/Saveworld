@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "בטיסה אופקית, הדחף הנדרש שווה ל…",
+      "opts": [
+        "משקל",
+        "הספק",
+        "עילוי",
+        "גרר"
+      ],
+      "ok": 3,
+      "why": "הכוחות האופקיים מאוזנים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "לאורך עקומת הדחף הנדרש, הגרר הטפילי גדל כמו…",
+      "opts": [
+        "⁦1/V²⁩",
+        "⁦V²⁩",
+        "⁦√V⁩",
+        "⁦V³⁩"
+      ],
+      "ok": 1,
+      "why": "הוא ⁦½ρV²SC<sub>D0</sub>⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "במשקל קבוע, הגרר המושרה בטיסה אופקית משתנה עם המהירות כמו…",
+      "opts": [
+        "קבוע",
+        "⁦V⁩",
+        "⁦V²⁩",
+        "⁦1/V²⁩"
+      ],
+      "ok": 3,
+      "why": "הוא ⁦2KW²/(ρV²S)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "במהירות הגרר המינימלי, הגרר המושרה והגרר הטפילי הם…",
+      "opts": [
+        "ביחס של 1 ל־3",
+        "שווים",
+        "ביחס של 3 ל־1",
+        "שניהם אפס"
+      ],
+      "ok": 1,
+      "why": "זה גם התנאי ל־⁦(L/D)max⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "במהירות ההספק המינימלי, הגרר המושרה הוא…",
+      "opts": [
+        "אפס",
+        "שווה לגרר הטפילי",
+        "פי שלושה מהגרר הטפילי",
+        "שליש מהגרר הטפילי"
+      ],
+      "ok": 2,
+      "why": "מזעור הגרר כפול המהירות מזיז את האיזון לעבר מהירות נמוכה יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "V<sub>mp</sub> הוא בערך איזה חלק מ־V<sub>md</sub>?",
+      "opts": [
+        "⁦0.87⁩",
+        "⁦0.50⁩",
+        "⁦0.76⁩",
+        "⁦1.32⁩"
+      ],
+      "ok": 2,
+      "why": "⁦3^(−¼) = 0.760.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "ב־V<sub>mp</sub>, איזה חלק מ־⁦(L/D)max⁩ הוא ⁦L/D⁩?",
+      "opts": [
+        "⁦0.866⁩",
+        "⁦0.500⁩",
+        "⁦0.760⁩",
+        "⁦1.000⁩"
+      ],
+      "ok": 0,
+      "why": "הוא ⁦√3/2⁩ בקוטבית פרבולית.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "הגרר של מטוס הוא ⁦40 kN⁩ ב־⁦100 m/s⁩. ההספק הנדרש הוא…",
+      "opts": [
+        "⁦40 MW⁩",
+        "⁦4.0 MW⁩",
+        "⁦2.5 MW⁩",
+        "⁦0.4 MW⁩"
+      ],
+      "ok": 1,
+      "why": "⁦P = DV = 40,000 × 100 = 4,000,000 W.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "אם המשקל יורד ל־⁦81%⁩ באותו גובה, V<sub>md</sub> נעשית…",
+      "opts": [
+        "⁦66%⁩ מערכה הקודם",
+        "⁦81%⁩ מערכה הקודם",
+        "⁦110%⁩ מערכה הקודם",
+        "⁦90%⁩ מערכה הקודם"
+      ],
+      "ok": 3,
+      "why": "V<sub>md</sub> משתנה כמו ⁦√W⁩, ו־⁦√0.81 = 0.90⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "טיפוס למקום שבו ⁦σ = 0.25⁩ כופל את ה־V<sub>md</sub> האמיתית ב…",
+      "opts": [
+        "⁦4⁩",
+        "⁦1/2⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "המהירות האמיתית באותו C<sub>L</sub> משתנה כמו ⁦1/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "כשהשפעות מאך קטנות, הגרר הקטן ביותר ב־⁦10 km⁩ בהשוואה לגובה פני הים באותו משקל הוא…",
+      "opts": [
+        "זהה",
+        "אפס",
+        "גדול בהרבה",
+        "קטן בהרבה"
+      ],
+      "ok": 0,
+      "why": "⁦D<sub>min</sub> = W/(L/D)max⁩ אינו מכיל את הצפיפות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "ההספק הנדרש הקטן ביותר בגובה, בהשוואה לגובה פני הים באותו משקל, הוא…",
+      "opts": [
+        "זהה",
+        "נמוך יותר",
+        "גבוה יותר",
+        "אפס"
+      ],
+      "ok": 2,
+      "why": "הגרר זהה אך המהירות האמיתית גבוהה יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "המהירות האופקית הגדולה ביותר היא היכן ש…",
+      "opts": [
+        "הכנף מזדקרת",
+        "הדחף הזמין שווה לדחף הנדרש",
+        "הגרר מינימלי",
+        "העילוי שווה לגרר"
+      ],
+      "ok": 1,
+      "why": "מעבר למהירות הזאת הגרר גדול מהדחף הזמין.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "איזה גודל מודל ראשון של מטוס מדחף לוקח כקבוע עם המהירות?",
+      "opts": [
+        "מקדם העילוי",
+        "הגרר",
+        "ההספק הזמין",
+        "הדחף הזמין"
+      ],
+      "ok": 2,
+      "why": "הדחף הוא אז ⁦P/V⁩ ויורד ככל שהמהירות עולה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "מדחף נותן ⁦90 kW⁩ של הספק דחף ב־⁦45 m/s⁩. הדחף שלו הוא…",
+      "opts": [
+        "⁦20,000 N⁩",
+        "⁦4050 N⁩",
+        "⁦500 N⁩",
+        "⁦2000 N⁩"
+      ],
+      "ok": 3,
+      "why": "⁦T = P/V = 90,000/45 = 2000 N.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "בצד האחורי של עקומת הגרר, האטה בדחף קבוע גורמת למטוס…",
+      "opts": [
+        "לאבד את כל הגרר המושרה",
+        "להאט עוד יותר",
+        "לטפס ביציבות",
+        "לחזור למהירותו הקודמת"
+      ],
+      "ok": 1,
+      "why": "הגרר עולה כשהמהירות יורדת, ולכן שגיאת המהירות גדלה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "הכפלת מקדם הגרר בעילוי אפס מזיזה את V<sub>md</sub>…",
+      "opts": [
+        "למהירות גבוהה יותר",
+        "לשום מקום",
+        "למהירות נמוכה יותר",
+        "מעל V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> משתנה כמו ⁦(K/C<sub>D0</sub>)^¼⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "תכנונים של זרימה למינרית מקטינים את הדחף הנדרש בעיקר על ידי הקטנת…",
+      "opts": [
+        "⁦C<sub>D0</sub>⁩",
+        "⁦C<sub>Lmax</sub>⁩",
+        "משקל",
+        "מהירות הקול"
+      ],
+      "ok": 0,
+      "why": "בשכבות גבול למינריות יש פחות חיכוך.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "מטוס סילון טס ב־V<sub>md</sub>. ספיקת הדלק שלו, ב־c קבועה, היא…",
+      "opts": [
+        "הקטן ביותר לטיסה אופקית",
+        "אפס",
+        "בלתי תלוי בגרר",
+        "הגדול ביותר לטיסה אופקית"
+      ],
+      "ok": 0,
+      "why": "ספיקת הדלק היא cT, ו־⁦T = D⁩ מינימלי ב־V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "דחף והספק נדרשים",
+      "q": "איזו מהירות חשובה ביותר למטוס מדחף שצריך להישאר באוויר הכי הרבה זמן?",
+      "opts": [
+        "⁦V<sub>mp</sub>⁩",
+        "מהירות ההזדקרות",
+        "⁦V<sub>md</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "ספיקת הדלק של מטוס מדחף עוקבת אחרי ההספק, והוא מינימלי ב־V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "דחף נדרש",
+      "b": "שווה לגרר בטיסה אופקית."
+    },
+    {
+      "f": "החלק הטפילי של הגרר",
+      "b": "⁦½ρV²SC<sub>D0</sub>⁩, גדל כמו V²."
+    },
+    {
+      "f": "החלק המושרה של הגרר",
+      "b": "⁦2KW²/(ρV²S)⁩, קטן כמו ⁦1/V²⁩."
+    },
+    {
+      "f": "מהירות גרר מינימלי",
+      "b": "⁦V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼.⁩"
+    },
+    {
+      "f": "מהירות הספק מינימלי",
+      "b": "⁦V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "⁦L/D⁩ ב־V<sub>mp</sub>",
+      "b": "0.866 מ־⁦(L/D)max⁩."
+    },
+    {
+      "f": "חלוקת הגרר ב־V<sub>mp</sub>",
+      "b": "הגרר המושרה פי שלושה מהגרר הטפילי."
+    },
+    {
+      "f": "הספק נדרש",
+      "b": "⁦P<sub>R</sub> = T<sub>R</sub> V.⁩"
+    },
+    {
+      "f": "V<sub>md</sub> והמשקל",
+      "b": "V<sub>md</sub> משתנה כמו ⁦√W⁩."
+    },
+    {
+      "f": "V<sub>md</sub> והגובה",
+      "b": "ה־V<sub>md</sub> האמיתית משתנה כמו ⁦1/√σ⁩."
+    },
+    {
+      "f": "הגרר המינימלי והגובה",
+      "b": "אינו משתנה באותו משקל, כשהשפעות מאך קטנות."
+    },
+    {
+      "f": "ההספק המינימלי והגובה",
+      "b": "משתנה כמו ⁦1/√σ⁩, ולכן עולה."
+    },
+    {
+      "f": "מודל פשוט של מנוע סילון",
+      "b": "דחף קבוע עם המהירות, יורד עם הצפיפות."
+    },
+    {
+      "f": "מודל פשוט של מדחף",
+      "b": "הספק קבוע עם המהירות, ולכן ⁦T = P/V⁩."
+    },
+    {
+      "f": "המהירות האופקית הגדולה ביותר",
+      "b": "היכן שהדחף הזמין שווה לדחף הנדרש."
+    },
+    {
+      "f": "הצד האחורי של עקומת הגרר",
+      "b": "מהירויות מתחת ל־V<sub>md</sub>, שבהן האטה מגדילה את הגרר."
+    },
+    {
+      "f": "יציבות מהירות",
+      "b": "מעל V<sub>md</sub>, בדחף קבוע, שינוי מהירות קטן נוטה לתקן את עצמו."
+    },
+    {
+      "f": "V<sub>md</sub> של מטוס הנוסעים לדוגמה בגובה פני הים",
+      "b": "⁦109.6 m/s.⁩"
+    },
+    {
+      "f": "V<sub>mp</sub> של מטוס הנוסעים לדוגמה בגובה פני הים",
+      "b": "⁦83.3 m/s.⁩"
+    },
+    {
+      "f": "זרימה למינרית ביחידה הזאת",
+      "b": "מקטינה את C<sub>D0</sub>, ולכן מקטינה את הדחף הנדרש."
+    }
+  ]
+}

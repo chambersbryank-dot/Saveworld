@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "In a steady climb with thrust along the path, sin γ equals…",
+      "opts": [
+        "D/L",
+        "T/D",
+        "(T − D)/W",
+        "(L − W)/W"
+      ],
+      "ok": 2,
+      "why": "Excess thrust carries the part of the weight along the path.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "An aircraft has T = 60 kN, D = 40 kN and W = 400 kN. sin γ is…",
+      "opts": [
+        "0.10",
+        "0.50",
+        "0.15",
+        "0.05"
+      ],
+      "ok": 3,
+      "why": "(60 − 40)/400 = 0.05.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "At constant true airspeed, rate of climb equals…",
+      "opts": [
+        "excess lift divided by weight",
+        "drag times speed",
+        "excess power divided by weight",
+        "thrust divided by drag"
+      ],
+      "ok": 2,
+      "why": "RC = (T − D)V/W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "With 2 MW of excess power and a weight of 250 kN, the rate of climb is…",
+      "opts": [
+        "125 m/s",
+        "0.8 m/s",
+        "8 m/s",
+        "50 m/s"
+      ],
+      "ok": 2,
+      "why": "2,000,000/250,000 = 8 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "In a steady climb, lift is…",
+      "opts": [
+        "zero",
+        "slightly more than weight",
+        "equal to thrust",
+        "slightly less than weight"
+      ],
+      "ok": 3,
+      "why": "L = W cos γ, and the thrust helps hold up the aircraft.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "Which speed gives the steepest climb?",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>x</sub>",
+        "V<sub>y</sub>",
+        "V<sub>md</sub> for every aircraft"
+      ],
+      "ok": 1,
+      "why": "V<sub>x</sub> is the best-angle speed.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "Which speed reaches a given altitude in the least time, ignoring speed changes?",
+      "opts": [
+        "V<sub>x</sub>",
+        "V<sub>max</sub>",
+        "V<sub>y</sub>",
+        "V<sub>s</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>y</sub> gives the greatest rate of climb.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "To clear trees just past the runway end, a pilot aims for…",
+      "opts": [
+        "the best glide ratio",
+        "the best climb rate",
+        "the best climb angle",
+        "the lowest fuel flow"
+      ],
+      "ok": 2,
+      "why": "What matters is height gained for each metre of ground covered.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "Specific excess power has the units of…",
+      "opts": [
+        "speed (m/s)",
+        "force (N)",
+        "energy (J)",
+        "power (W)"
+      ],
+      "ok": 0,
+      "why": "Power divided by weight is W/N = m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "An aircraft at 5000 m and 200 m/s has an energy height of about…",
+      "opts": [
+        "5010 m",
+        "7040 m",
+        "9080 m",
+        "5000 m"
+      ],
+      "ok": 1,
+      "why": "5000 + 200²/(2 × 9.81) = 7039 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "If an aircraft uses all of its P<sub>s</sub> to accelerate in level flight, its rate of climb is…",
+      "opts": [
+        "negative",
+        "zero",
+        "equal to P<sub>s</sub>",
+        "half of P<sub>s</sub>"
+      ],
+      "ok": 1,
+      "why": "P<sub>s</sub> can be split between climbing and speeding up.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "At the absolute ceiling, the greatest rate of climb is…",
+      "opts": [
+        "0 m/s",
+        "0.5 m/s",
+        "5 m/s",
+        "2.5 m/s"
+      ],
+      "ok": 0,
+      "why": "Power available only just equals the least power required.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "A commonly used service-ceiling rate of climb is…",
+      "opts": [
+        "0.5 m/s",
+        "0 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "ok": 0,
+      "why": "That is about 100 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "Why does rate of climb fall with altitude?",
+      "opts": [
+        "Power available falls and power required rises",
+        "Gravity becomes much stronger",
+        "The aircraft gets heavier",
+        "Lift is no longer needed"
+      ],
+      "ok": 0,
+      "why": "Both changes shrink the excess power.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "A climb of 6000 m at an average 12 m/s takes about…",
+      "opts": [
+        "5.0 min",
+        "72 min",
+        "12 min",
+        "8.3 min"
+      ],
+      "ok": 3,
+      "why": "6000/12 = 500 s = 8.33 min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "A rate of climb of 5 m/s is about…",
+      "opts": [
+        "984 ft/min",
+        "98 ft/min",
+        "1640 ft/min",
+        "300 ft/min"
+      ],
+      "ok": 0,
+      "why": "5 × 196.85 = 984 ft/min.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "Extra weight at the same speed and thrust lowers rate of climb because…",
+      "opts": [
+        "the wing area becomes smaller",
+        "the air becomes thinner",
+        "the engines give less power",
+        "excess power is shared over more weight and drag rises"
+      ],
+      "ok": 3,
+      "why": "Both the W in the denominator and the induced drag work against it.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "At γ = 5°, taking L = W instead of W cos γ gives an error in lift of about…",
+      "opts": [
+        "10%",
+        "25%",
+        "5%",
+        "0.4%"
+      ],
+      "ok": 3,
+      "why": "cos 5° = 0.9962.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "A headwind changes the climb angle relative to the ground so that it is…",
+      "opts": [
+        "shallower",
+        "steeper",
+        "always zero",
+        "unchanged"
+      ],
+      "ok": 1,
+      "why": "The rate of climb is the same but the ground speed is lower.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Climb Performance",
+      "q": "A jet has T/W = 0.25 and L/D = 12.5. Its climb gradient sin γ is about…",
+      "opts": [
+        "0.25",
+        "0.17",
+        "0.33",
+        "0.02"
+      ],
+      "ok": 1,
+      "why": "0.25 − 1/12.5 = 0.17.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Climb force balance",
+      "b": "T − D = W sin γ and L = W cos γ."
+    },
+    {
+      "f": "Climb angle formula",
+      "b": "sin γ = (T − D)/W."
+    },
+    {
+      "f": "Rate of climb formula",
+      "b": "RC = (T − D)V/W at constant true airspeed."
+    },
+    {
+      "f": "Best-angle speed",
+      "b": "V<sub>x</sub>: greatest excess thrust."
+    },
+    {
+      "f": "Best-rate speed",
+      "b": "V<sub>y</sub>: greatest excess power."
+    },
+    {
+      "f": "Specific excess power formula",
+      "b": "P<sub>s</sub> = (T − D)V/W."
+    },
+    {
+      "f": "Energy height",
+      "b": "h<sub>E</sub> = h + V²/(2g)."
+    },
+    {
+      "f": "What P<sub>s</sub> pays for",
+      "b": "Climbing plus speeding up: dh/dt + (V/g) dV/dt."
+    },
+    {
+      "f": "Absolute ceiling rate of climb",
+      "b": "Zero."
+    },
+    {
+      "f": "Service ceiling rate of climb",
+      "b": "Commonly 0.5 m/s, or 100 ft/min."
+    },
+    {
+      "f": "1 m/s in ft/min",
+      "b": "196.85."
+    },
+    {
+      "f": "Engine-out climb estimate",
+      "b": "sin γ ≈ T/W − 1/(L/D)."
+    },
+    {
+      "f": "Lift in a climb",
+      "b": "A little less than weight."
+    },
+    {
+      "f": "Climb and altitude",
+      "b": "Excess power shrinks as density falls."
+    },
+    {
+      "f": "Climb and weight",
+      "b": "More weight lowers both climb angle and climb rate."
+    },
+    {
+      "f": "Headwind in a climb",
+      "b": "Steeper path over the ground, same rate of climb."
+    },
+    {
+      "f": "Time to climb at a steady rate",
+      "b": "Height gained divided by rate of climb."
+    },
+    {
+      "f": "Climb gradient",
+      "b": "Height gained divided by horizontal distance; tan γ."
+    },
+    {
+      "f": "Sample airliner climb at sea level",
+      "b": "18.2 m/s at 130 m/s with 120 kN."
+    },
+    {
+      "f": "When L ≈ W is good enough",
+      "b": "Small climb angles: under 0.4% error at 5°."
+    }
+  ]
+}

@@ -46,7 +46,13 @@ PIT = ('https://islandtimes.org/president-whipps-outlines-progress-challenges-in
 PINA = ('https://pina.com.fj/2026/10/01/pacific-must-balance-ocean-protection-with-economic-needs-palau-president-whipps/', 'PINA, Pacific must balance ocean protection with economic needs (Oct. 1, 2026)')
 PPL = ('https://palaupledge.com/', 'Palau Pledge')
 NMS = ('https://sanctuaries.noaa.gov/papahanaumokuakea/', 'NOAA, Papahānaumokuākea National Marine Sanctuary')
-PMA = ('https://www.papahanaumokuakea.gov/about/', 'Papahānaumokuākea Marine National Monument, About')
+# PAPA-001 (Dec 29, 2026): the former monument website (papahanaumokuakea.gov, About page) retires Dec 31, 2026.
+# Each claim cites a current official page that states it (checked Dec 29, 2026).
+PMCO = ('https://papahanaumokuakea.hawaii.gov/management/', 'State of Hawaiʻi, Co-Management of Papahānaumokuākea')  # four co-trustees; seven-member management board; ecological integrity and Native Hawaiian culture
+PMFR = ('https://www.federalregister.gov/d/2024-30576', 'Federal Register, Papahānaumokuākea National Marine Sanctuary final regulations (January 2025)')  # June 15, 2006 monument; 2025 sanctuary; Northwestern Hawaiian Islands, Nihoa, Mokumanamana, Midway Atoll
+PM16 = ('https://sanctuaries.noaa.gov/news/aug16/president-announced-expansion-of-papahanaumokuakea-marine-national-monument.html', 'NOAA, Papahānaumokuākea Expands (August 2016)')  # over 7,000 marine species, one quarter found only in the Hawaiian Archipelago
+PMAB = ('https://papahanaumokuakea.hawaii.gov/about/', 'State of Hawaiʻi, About Papahānaumokuākea')  # July 30, 2010; first mixed UNESCO World Heritage Site in the United States
+PMMAG = ('https://sanctuaries.noaa.gov/magazine/4/papahanaumokuakea/', 'NOAA, Earth Is Blue Magazine: Papahānaumokuākea')  # 14 million seabirds representing 22 species breed and nest; endangered Hawaiian monk seal
 FWSW = ('https://www.fws.gov/story/2026-04/midway-atoll-national-wildlife-refuge-great-monument-people-who-passed-here', 'USFWS, Midway Atoll National Wildlife Refuge (April 2026)')
 FOM = 'https://friendsofmidway.org/get-involved/donations/'
 DOCW = ('https://www.doc.govt.nz/nature/pests-and-threats/predator-free-2050/what-is-predator-free/', 'DOC, What is Predator Free 2050')
@@ -347,15 +353,16 @@ PAGES = [
   eli=['Far out in the ocean past the main Hawaiian islands is a long chain of tiny islands and reefs.',
        'The United States protects the ocean all around them.',
        'Millions of seabirds nest there, and it is a sacred place for Native Hawaiians.'],
-  ws=[('Who', 'Three co-trustees and seven co-managing agencies, including NOAA, which runs the sanctuary.', PMA),
+  ws=[('Who', 'Four co-trustees jointly administer the monument: the U.S. Departments of Commerce and the Interior, the State of Hawaiʻi, and the Office of Hawaiian Affairs. A seven-member board oversees day-to-day monument management. NOAA administers the national marine sanctuary.', PMCO),
       ('What', 'The largest marine protected area in the U.S. National Marine Sanctuary System, protecting nature, culture and history.', NMS),
-      ('When', 'First protected as a marine national monument on June 15, 2006, and designated a national marine sanctuary in 2025.', PMA),
-      ('Where', 'The Northwestern Hawaiian Islands, including Nihoa, Mokumanamana and Midway Atoll.', PMA),
-      ('Why', 'To protect ecosystem health and diversity and the Native Hawaiian cultural significance of the area (Papahānaumokuākea).', PMA)],
-  impact=('Its reefs are home to over 7,000 marine species, a quarter of them found only in the Hawaiian Archipelago (Papahānaumokuākea).', PMA),
+      ('When', 'First protected as a marine national monument on June 15, 2006, and designated a national marine sanctuary in 2025.', PMFR),
+      ('Where', 'The Northwestern Hawaiian Islands, including Nihoa, Mokumanamana and Midway Atoll.', PMFR),
+      ('Why', 'To protect ecosystem health and diversity and the Native Hawaiian cultural significance of the area (Papahānaumokuākea).', PMCO)],
+  impact=('Its reefs are home to over 7,000 marine species, a quarter of them found only in the Hawaiian Archipelago (Papahānaumokuākea).', PM16),
+  more=NMS,  # PAPA-001: For Further Information points to the current NOAA sanctuary page
   fact=('A Long Life at Sea', 'Wisdom is estimated to have produced 50 to 60 eggs and 30 chicks that fledged in her lifetime (USFWS).', FWSW),
-  people=('It became the first mixed natural and cultural UNESCO World Heritage Site in the United States, on July 30, 2010 (Papahānaumokuākea).', PMA),
-  nature=('About 14 million seabirds of 22 species breed and nest there, along with endangered Hawaiian monk seals (Papahānaumokuākea).', PMA),
+  people=('It became the first mixed natural and cultural UNESCO World Heritage Site in the United States, on July 30, 2010 (Papahānaumokuākea).', PMAB),
+  nature=('About 14 million seabirds of 22 species breed and nest there, along with endangered Hawaiian monk seals (Papahānaumokuākea).', PMMAG),
   support_h='Support Midway Atoll',
   btns=[('Donate to Friends of Midway Atoll', FOM), ('Learn About the Sanctuary', NMS[0])],
   bottom=('Support Friends of Midway Atoll National Wildlife Refuge.', FOM, 'Donate'),
@@ -507,6 +514,11 @@ def bluf(p):
 def body(p):
     b, srcs = b18.body(p)
     b = b.replace('<!-- REVIEWED:START --><!-- REVIEWED:END -->', '<!-- REVIEWED:START --><!-- REVIEWED:END -->\n' + bluf(p), 1)
+    if 'more' in p:  # PAPA-001: the For Further Information link may cite a different page than the impact source
+        ic = p['impact'][1]; mu, mn = p['more']
+        a = f'<a class="inline-link" href="{ic[0]}" target="_blank" rel="noreferrer">For Further Information: {E(ic[1])}</a>'
+        assert b.count(a) == 1, p['slug']
+        b = b.replace(a, f'<a class="inline-link" href="{mu}" target="_blank" rel="noreferrer">For Further Information: {E(mn)}</a>')
     return b, sorted(set(srcs) | {p['wow'][1][0]})
 
 def main():

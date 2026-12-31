@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "La fatigue est…",
+      "opts": [
+        "une rupture due à des charges répétées, souvent sous la limite d’élasticité",
+        "un écoulement lent à haute température",
+        "une perte de matière par la rouille",
+        "une rupture due à une seule très grande charge"
+      ],
+      "ok": 0,
+      "why": "De petites fissures naissent et croissent à chaque cycle.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une courbe S-N représente…",
+      "opts": [
+        "la vitesse en fonction du facteur de charge",
+        "la contrainte en fonction des cycles à rupture",
+        "la déformation en fonction de la température",
+        "la longueur de fissure en fonction de la pression"
+      ],
+      "ok": 1,
+      "why": "Elle provient de nombreux essais à différents niveaux de contrainte.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Selon la règle de Miner, la rupture est prévue quand la somme des dommages atteint…",
+      "opts": [
+        "10",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "ok": 3,
+      "why": "D = Σ n/N = 1.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une pièce a utilisé 3000 cycles sur 12 000 à un niveau et 20 000 sur 80 000 à un autre. Son dommage de Miner est…",
+      "opts": [
+        "0.25",
+        "0.75",
+        "0.50",
+        "1.00"
+      ],
+      "ok": 2,
+      "why": "0.25 + 0.25 = 0.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une pièce avec un dommage de Miner de 0.6 est ensuite chargée seulement à un niveau dont la durée de vie est de 50 000 cycles. Il lui reste…",
+      "opts": [
+        "30 000",
+        "20 000",
+        "50 000",
+        "83 000"
+      ],
+      "ok": 1,
+      "why": "(1 − 0.6) × 50 000 = 20 000.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "La règle de Miner néglige…",
+      "opts": [
+        "le nombre de cycles",
+        "l’existence de plusieurs niveaux de contrainte",
+        "l’ordre dans lequel les charges sont appliquées",
+        "la durée de vie à chaque niveau de contrainte"
+      ],
+      "ok": 2,
+      "why": "Les durées de vie réelles dépendent de l’ordre : la règle est donc une estimation.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Dans K = σ√(πa), pour une fissure traversante centrale dans une large tôle, a est…",
+      "opts": [
+        "la largeur de la tôle",
+        "l’épaisseur de la tôle",
+        "la moitié de la longueur de la fissure",
+        "la longueur totale de la fissure"
+      ],
+      "ok": 2,
+      "why": "La fissure mesure 2a d’une pointe à l’autre.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une fissure centrale longue de 40 mm d’une pointe à l’autre se trouve dans une large tôle à 100 MPa. K vaut environ…",
+      "opts": [
+        "12.5 MPa√m",
+        "25.1 MPa√m",
+        "50.1 MPa√m",
+        "35.4 MPa√m"
+      ],
+      "ok": 1,
+      "why": "100 × √(π × 0.020) = 25.1 MPa√m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une fissure se propage brutalement quand K atteint…",
+      "opts": [
+        "la limite d’élasticité",
+        "la ténacité",
+        "la masse volumique",
+        "le module d’élasticité"
+      ],
+      "ok": 1,
+      "why": "Pour les sections épaisses en déformation plane, cette valeur est K<sub>IC</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Doubler la contrainte multiplie la longueur critique de fissure par…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> varie comme (K<sub>IC</sub>/σ)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Un matériau de ténacité deux fois plus grande a, à contrainte égale, une longueur critique de fissure…",
+      "opts": [
+        "deux fois plus petite",
+        "2 fois plus grande",
+        "la même",
+        "4 fois plus grande"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "La loi de Paris relie la croissance de fissure par cycle…",
+      "opts": [
+        "à la couleur de l’oxyde",
+        "à l’étendue ΔK de l’intensité de contrainte",
+        "à la température moyenne",
+        "au nombre total de cycles seulement"
+      ],
+      "ok": 1,
+      "why": "da/dN = C(ΔK)^m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Avec m = 3 dans la loi de Paris, doubler ΔK fait croître la fissure…",
+      "opts": [
+        "2 fois plus vite",
+        "6 fois plus vite",
+        "3 fois plus vite",
+        "8 fois plus vite"
+      ],
+      "ok": 3,
+      "why": "2³ = 8.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une structure tolérante aux dommages est conçue pour…",
+      "opts": [
+        "n’avoir jamais aucune fissure",
+        "rompre à la première fissure",
+        "rester sûre avec une fissure jusqu’à ce que l’inspection la trouve",
+        "être remplacée après chaque vol"
+      ],
+      "ok": 2,
+      "why": "On prédit la croissance des fissures et on planifie les inspections en conséquence.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une conception à sécurité intégrée (fail-safe) présente…",
+      "opts": [
+        "plus d’un cheminement des efforts",
+        "une seule pièce très épaisse",
+        "aucun besoin d’inspection",
+        "aucun assemblage"
+      ],
+      "ok": 0,
+      "why": "Si une pièce rompt, d’autres portent la charge.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Une pièce à durée de vie sûre (safe-life) est…",
+      "opts": [
+        "retirée après un nombre fixé de cycles",
+        "jamais chargée",
+        "gardée jusqu’à ce qu’on voie une fissure",
+        "inspectée une seule fois par siècle"
+      ],
+      "ok": 0,
+      "why": "Elle quitte le service bien avant l’apparition attendue de fissures.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "On fixe les intervalles d’inspection pour qu’une fissure…",
+      "opts": [
+        "puisse être trouvée avant de devenir critique",
+        "ne puisse jamais naître",
+        "soit toujours plus longue que la taille critique",
+        "croisse le plus vite possible"
+      ],
+      "ok": 0,
+      "why": "Il doit y avoir plus d’une occasion de la trouver.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Les trous de rivets sont des lieux fréquents de fissures de fatigue parce que…",
+      "opts": [
+        "aucune charge ne passe près d’eux",
+        "ils sont peints",
+        "la contrainte se concentre sur leurs bords",
+        "le métal y a une masse volumique plus faible"
+      ],
+      "ok": 2,
+      "why": "Le frottement local et les petites rayures ajoutent à l’effet.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Comparée à une pièce lisse, une pièce entaillée à même étendue de contrainte nominale a d’ordinaire…",
+      "opts": [
+        "aucune fatigue",
+        "une durée de vie en fatigue plus longue",
+        "la même durée de vie en fatigue",
+        "une durée de vie en fatigue plus courte"
+      ],
+      "ok": 3,
+      "why": "L’étendue de contrainte locale à l’entaille est plus élevée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatigue, rupture et tolérance aux dommages",
+      "q": "Vérification d’unité : l’intensité de contrainte se mesure en…",
+      "opts": [
+        "MPa√m",
+        "MPa/m",
+        "MPa",
+        "N·m"
+      ],
+      "ok": 0,
+      "why": "C’est une contrainte multipliée par la racine carrée d’une longueur.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fatigue",
+      "b": "Croissance de fissures et rupture sous charges répétées."
+    },
+    {
+      "f": "Courbe S-N",
+      "b": "Niveau de contrainte en fonction des cycles à rupture."
+    },
+    {
+      "f": "Règle de Miner",
+      "b": "La rupture est prévue quand Σ n/N = 1."
+    },
+    {
+      "f": "Limite de la règle de Miner",
+      "b": "Elle ignore l’ordre des charges."
+    },
+    {
+      "f": "Intensité de contrainte, large tôle",
+      "b": "K = σ√(πa), pour une fissure traversante centrale de longueur 2a."
+    },
+    {
+      "f": "Signification de a pour une fissure centrale",
+      "b": "La moitié de la longueur de la fissure."
+    },
+    {
+      "f": "Ténacité K<sub>IC</sub>",
+      "b": "Le K critique des sections épaisses en déformation plane."
+    },
+    {
+      "f": "Demi-longueur critique",
+      "b": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π."
+    },
+    {
+      "f": "Loi de Paris",
+      "b": "da/dN = C(ΔK)^m."
+    },
+    {
+      "f": "ΔK",
+      "b": "L’étendue de l’intensité de contrainte au cours d’un cycle."
+    },
+    {
+      "f": "Conception tolérante aux dommages",
+      "b": "Reste sûre avec une fissure jusqu’à ce que l’inspection la trouve."
+    },
+    {
+      "f": "Conception à durée de vie sûre",
+      "b": "Les pièces sont retirées après un nombre fixé de cycles."
+    },
+    {
+      "f": "Conception à sécurité intégrée",
+      "b": "D’autres cheminements prennent la charge si une pièce rompt."
+    },
+    {
+      "f": "Contrainte deux fois plus grande",
+      "b": "Un quart de la longueur critique de fissure."
+    },
+    {
+      "f": "Où naissent souvent les fissures de fatigue",
+      "b": "Aux trous, aux entailles et aux rayures."
+    },
+    {
+      "f": "Unité de l’intensité de contrainte",
+      "b": "MPa√m."
+    },
+    {
+      "f": "Facteur géométrique",
+      "b": "Un nombre qui adapte K = σ√(πa) à une forme réelle."
+    },
+    {
+      "f": "Intervalle d’inspection",
+      "b": "Fixé pour trouver une fissure avant qu’elle soit critique."
+    },
+    {
+      "f": "Demi-longueur critique de l’exemple",
+      "b": "43.6 mm à 100 MPa et 37 MPa√m."
+    },
+    {
+      "f": "Tôles minces et ténacité",
+      "b": "Elles montrent souvent une ténacité supérieure à K<sub>IC</sub>."
+    }
+  ]
+}

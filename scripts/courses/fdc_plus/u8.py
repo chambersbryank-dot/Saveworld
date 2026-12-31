@@ -106,7 +106,7 @@ U = {
   T('Pitch and altitude loops closed around a real aircraft model.', 'Boucles d’assiette et d’altitude fermées autour d’un modèle d’avion réel.', 'Lazos de cabeceo y altitud cerrados sobre un modelo de avión real.', 'حلقات الانحدار والارتفاع مغلقة حول نموذج طائرة حقيقي.', 'Anelli di beccheggio e quota chiusi su un modello di velivolo reale.', 'חוגי עלרוד וגובה שנסגרו סביב מודל מטוס אמיתי.')),
  ('MIT 16.06 Principles of Automatic Control (Fall 2012)', 'https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/',
   T('A full first course in feedback control from MIT Aeronautics and Astronautics.', 'Un premier cours complet de commande par rétroaction du département d’aéronautique du MIT.', 'Un primer curso completo de control realimentado de Aeronáutica y Astronáutica del MIT.', 'مقرر أول كامل في التحكم بالتغذية الراجعة من قسم الطيران والفضاء في MIT.', 'Un primo corso completo di controllo in retroazione di Aeronautica e Astronautica del MIT.', 'קורס ראשון מלא בבקרת משוב ממחלקת אווירונאוטיקה וחלל של MIT.')),
- ('NPTEL: Flight Dynamics II (Stability)', 'https://archive.nptel.ac.in/courses/101/106/101106042/',
+ ('NPTEL: Flight Dynamics II (Stability)', 'https://nptel.ac.in/courses/101106042',
   T('Lecture series on aircraft stability and stability augmentation.', 'Série de cours sur la stabilité des avions et son augmentation.', 'Serie de clases sobre estabilidad de aeronaves y su aumento.', 'سلسلة محاضرات عن استقرار الطائرات وزيادته.', 'Serie di lezioni sulla stabilità dei velivoli e il suo aumento.', 'סדרת הרצאות על יציבות מטוסים והגברתה.')),
 ],
 }

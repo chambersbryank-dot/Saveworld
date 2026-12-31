@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "בקורס הזה, צריכת הדלק הסגולית לדחף c היא…",
+      "opts": [
+        "משקל הדלק הנשרף ליחידת דחף ליחידת זמן",
+        "משקל הדלק ליחידת עילוי",
+        "הדחף ליחידת נפח של דלק",
+        "מסת הדלק הנשרפת ליחידת מרחק"
+      ],
+      "ok": 0,
+      "why": "כשהמשקל והדחף בניוטון, היחידה שלה היא ⁦1/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "טווח ברגה למטוס סילון ב־V, ‏c ו־⁦L/D⁩ קבועים הוא…",
+      "opts": [
+        "⁦(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)⁩",
+        "⁦(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩",
+        "⁦(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)⁩",
+        "⁦(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩"
+      ],
+      "ok": 1,
+      "why": "הוא מתקבל מאינטגרציה של ⁦dW/dt = −cT⁩ עם ⁦T = W/(L/D)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "למטוס סילון ⁦V/c = 1500 km⁩, ‏⁦L/D = 16⁩ ו־⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25⁩. הטווח שלו הוא…",
+      "opts": [
+        "⁦24,000 km⁩",
+        "⁦6000 km⁩",
+        "⁦9600 km⁩",
+        "⁦375 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1500 × 16 × 0.25 = 6000 km.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "מדוע מופיע לוגריתם במשוואת ברגה?",
+      "opts": [
+        "הדחף יורד ככל שהדלק נשרף",
+        "צפיפות האוויר יורדת עם הגובה",
+        "המהירות חייבת לעלות במהלך השיוט",
+        "מנועים מאבדים הספק ככל שהם מתיישנים"
+      ],
+      "ok": 0,
+      "why": "מטוס קל יותר צריך פחות דחף, ולכן כל קילוגרם דלק לוקח אותו קצת רחוק יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "הקטנת c ב־5% כשכל השאר קבוע משנה את הטווח בערך ב…",
+      "opts": [
+        "⁦+5.3%⁩",
+        "⁦+2.5%⁩",
+        "⁦−5.0%⁩",
+        "⁦+10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/0.95 = 1.0526.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "בקוטבית פרבולית וב־c קבועה, מהירות הטווח המיטבי של מטוס סילון בגובה נתון היא בערך…",
+      "opts": [
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦1.00V<sub>md</sub>⁩",
+        "⁦0.76V<sub>md</sub>⁩",
+        "⁦2.00V<sub>md</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "היא נותנת ⁦√C<sub>L</sub>/C<sub>D</sub>⁩ מרבי, ב־⁦C<sub>L</sub> = √(C<sub>D0</sub>/(3K))⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "בנקודת הטווח המיטבי של מטוס סילון, איזה חלק מ־⁦(L/D)max⁩ הוא ⁦L/D⁩?",
+      "opts": [
+        "⁦0.500⁩",
+        "⁦1.000⁩",
+        "⁦0.760⁩",
+        "⁦0.866⁩"
+      ],
+      "ok": 3,
+      "why": "טיסה מהירה מ־V<sub>md</sub> מוותרת על מעט ⁦L/D⁩ תמורת מהירות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "למטוס מדחף עם η ו־c<sub>p</sub> קבועים הטווח המיטבי הוא ב…",
+      "opts": [
+        "⁦V<sub>md</sub>⁩",
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦V<sub>mp</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "הטווח שלו אינו מכיל את V, ולכן ⁦(L/D)max⁩ הוא הטוב ביותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "למטוס מדחף עם η ו־c<sub>p</sub> קבועים משך השהייה המיטבי הוא ב…",
+      "opts": [
+        "⁦V<sub>max</sub>⁩",
+        "⁦V<sub>mp</sub>⁩",
+        "⁦1.32V<sub>md</sub>⁩",
+        "⁦V<sub>md</sub>⁩"
+      ],
+      "ok": 1,
+      "why": "ספיקת הדלק עוקבת אחרי ההספק, והוא מינימלי ב־V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "מטוס מדחף שרוצה את משך השהייה הארוך ביותר צריך לטוס…",
+      "opts": [
+        "במהירות הגדולה ביותר שלו",
+        "גבוה ככל שהוא יכול",
+        "בתקרת השירות שלו",
+        "נמוך, באוויר צפוף"
+      ],
+      "ok": 3,
+      "why": "E משתנה כמו ⁦√ρ⁩, ב־η וב־c<sub>p</sub> קבועים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "למטוס סילון עם ⁦c = 2.0 × 10⁻⁴ s⁻¹⁩, ‏⁦L/D = 18⁩ ו־⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20⁩ יש משך שהייה של…",
+      "opts": [
+        "⁦18 h⁩",
+        "⁦2.5 h⁩",
+        "⁦9.0 h⁩",
+        "⁦5.0 h⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.20 × 18/(2.0 × 10⁻⁴) = 18,000 s = 5.0 h.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "⁦SFC = 0.30 kg/kWh⁩ הוא ⁦c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹⁩. עבור ⁦SFC = 0.24 kg/kWh⁩, ‏c<sub>p</sub> הוא…",
+      "opts": [
+        "⁦8.175 × 10⁻⁷ m⁻¹⁩",
+        "⁦1.02 × 10⁻⁶ m⁻¹⁩",
+        "⁦6.54 × 10⁻⁶ m⁻¹⁩",
+        "⁦6.54 × 10⁻⁷ m⁻¹⁩"
+      ],
+      "ok": 3,
+      "why": "⁦8.175 × 0.24/0.30 = 6.54.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "מטוס סילון שורף כדלק ⁦20%⁩ ממשקלו ההתחלתי. ⁦ln(W<sub>i</sub>/W<sub>f</sub>)⁩ הוא…",
+      "opts": [
+        "⁦0.200⁩",
+        "⁦0.223⁩",
+        "⁦1.609⁩",
+        "⁦0.250⁩"
+      ],
+      "ok": 1,
+      "why": "⁦ln(1/0.80) = 0.2231.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "מה אינו כלול בטווח ברגה?",
+      "opts": [
+        "השפעת יעילות המנוע",
+        "השפעת יחס המשקלים",
+        "הדלק להמראה, לטיפוס ולרזרבות",
+        "השפעת ⁦L/D⁩ בשיוט"
+      ],
+      "ok": 2,
+      "why": "הוא מתאר שיוט יציב בלבד.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "V קבועה ו־⁦L/D⁩ קבוע בשיוט פירושם שככל שהדלק נשרף, המטוס…",
+      "opts": [
+        "חייב להאט",
+        "מנמיך לאט",
+        "מטפס לאט",
+        "שומר על אותו גובה"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> נשאר קבוע רק אם הצפיפות יורדת יחד עם המשקל.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "חיסכון במשקל המבנה מאריך את הטווח משום שהוא…",
+      "opts": [
+        "מוריד את מהירות השיוט",
+        "מגדיל את c באותו דחף",
+        "מגדיל את ⁦W<sub>i</sub>/W<sub>f</sub>⁩ באותה כמות דלק",
+        "מוריד את צפיפות האוויר"
+      ],
+      "ok": 2,
+      "why": "הדלק הוא אז חלק גדול יותר מהסך הכול.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "רוח גבית של ⁦20 m/s⁩ בשיוט ב־⁦200 m/s⁩ משנה את המרחק מעל הקרקע בערך ב…",
+      "opts": [
+        "⁦+20%⁩",
+        "⁦−10%⁩",
+        "⁦+10%⁩",
+        "⁦0%⁩"
+      ],
+      "ok": 2,
+      "why": "הזמן באוויר זהה ומהירות הקרקע היא ⁦220 m/s⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "כשמחליפים מטען מועיל בדלק באותו משקל המראה, המטוס…",
+      "opts": [
+        "טס פחות רחוק",
+        "מטפס הרבה יותר מהר",
+        "טס רחוק יותר",
+        "מזדקר במהירות נמוכה יותר"
+      ],
+      "ok": 2,
+      "why": "החילוף הזה הוא מה שמראה דיאגרמת מטען–טווח.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "פרויקט HyTEC של NASA מכוון למנוע ששורף עד ⁦10%⁩ פחות דלק מהטובים ביותר של היום. זה משפר במשוואת ברגה את האיבר…",
+      "opts": [
+        "⁦W<sub>i</sub>/W<sub>f</sub>⁩ בלבד",
+        "⁦c⁩",
+        "⁦L/D⁩",
+        "V בלבד"
+      ],
+      "ok": 1,
+      "why": "פחות דלק ליחידת דחף פירושו c קטנה יותר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טווח ומשך שהייה: משוואות בְּרֶגֶה",
+      "q": "שני מטוסי סילון שונים רק ב־⁦L/D⁩: ‏15 ו־18. הטווח של השני גדול יותר ב…",
+      "opts": [
+        "⁦3%⁩",
+        "⁦10%⁩",
+        "⁦44%⁩",
+        "⁦20%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦18/15 = 1.20.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "צריכת דלק סגולית לדחף c",
+      "b": "משקל דלק ליחידת דחף ליחידת זמן, ב־⁦1/s⁩."
+    },
+    {
+      "f": "צריכה סגולית להספק SFC",
+      "b": "מסת דלק ליחידת אנרגיה בציר, ב־⁦kg/kWh⁩."
+    },
+    {
+      "f": "מ־SFC ל־c<sub>p</sub>",
+      "b": "⁦c<sub>p</sub> = SFC × g/(3.6 × 10⁶)⁩, ב־⁦1/m⁩."
+    },
+    {
+      "f": "טווח ברגה, סילון",
+      "b": "⁦(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "טווח ברגה, מדחף",
+      "b": "⁦(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "משך שהייה, סילון",
+      "b": "⁦(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "משך שהייה, מדחף",
+      "b": "⁦(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>).⁩"
+    },
+    {
+      "f": "מה מניחה משוואת ברגה",
+      "b": "שיוט באוויר שקט עם V או η קבועים, c או c<sub>p</sub> קבועות ו־⁦L/D⁩ קבוע."
+    },
+    {
+      "f": "שלוש הקבוצות במשוואת ברגה",
+      "b": "מנוע, אווירודינמיקה ומבנה."
+    },
+    {
+      "f": "מהירות הטווח המיטבי של מטוס סילון",
+      "b": "⁦3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "⁦L/D⁩ בטווח המיטבי של מטוס סילון",
+      "b": "⁦0.866(L/D)max.⁩"
+    },
+    {
+      "f": "מהירות משך השהייה המיטבי של מטוס סילון",
+      "b": "⁦V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "מהירות הטווח המיטבי של מטוס מדחף",
+      "b": "⁦V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "מהירות משך השהייה המיטבי של מטוס מדחף",
+      "b": "⁦V<sub>mp</sub>.⁩"
+    },
+    {
+      "f": "חלק הדלק מתוך הטווח",
+      "b": "⁦W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D))).⁩"
+    },
+    {
+      "f": "שיוט־טיפוס",
+      "b": "טיפוס איטי ששומר על V ו־C<sub>L</sub> קבועים ככל שהמשקל יורד."
+    },
+    {
+      "f": "דיאגרמת מטען–טווח",
+      "b": "מראה כיצד מחליפים מטען מועיל בדלק ובמרחק."
+    },
+    {
+      "f": "c נמוכה ב־⁦10%⁩",
+      "b": "הטווח ארוך פי ⁦1/0.9 = 1.11⁩."
+    },
+    {
+      "f": "דלק רזרבה",
+      "b": "דלק שנשמר לעיכובים, להמתנות ולהסטות."
+    },
+    {
+      "f": "שהייה באוויר",
+      "b": "טיסה כדי להישאר באוויר זמן רב, לא כדי לעבור מרחק."
+    }
+  ]
+}

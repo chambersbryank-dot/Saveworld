@@ -35,7 +35,7 @@ U = {
    T('PL³/(3EI) = 2000 × 8/(3 × 70 × 10⁹ × 2 × 10⁻⁶)'), L20),
  Q(T('…and its tip slope is about…'), ['0.0286 rad', '0.0143 rad', '0.286 rad', '0.0571 rad'], 0, T('PL²/(2EI) = 2000 × 4/(2 × 1.4 × 10⁵) = 0.0286 rad (1.64°)'), L20),
  Q(T('A simply supported 3 m beam (E = 200 GPa, I = 1 × 10⁻⁵ m⁴) with 10 kN at midspan deflects about…'), ['2.81 mm', '28.1 mm', '0.28 mm', '5.63 mm'], 0, T('PL³/(48EI)'), L20),
- Q(T('If that beam also carries 2 kN/m along its length, the total midspan deflection is about…'), ['3.87 mm', '2.81 mm', '1.05 mm', '5.63 mm'], 0, T('Superposition: 2.81 + 5wL⁴/(384EI) = 2.81 + 1.05'), L21),
+ Q(T('A simply supported 3 m beam (E = 200 GPa, I = 1 × 10⁻⁵ m⁴) carries 10 kN at midspan and 2 kN/m along its length. The total midspan deflection is about…'), ['3.87 mm', '2.81 mm', '1.05 mm', '5.63 mm'], 0, T('Superposition: 2.81 + 5wL⁴/(384EI) = 2.81 + 1.05'), L21),
  Q(T('The span/360 limit for a 6 m floor beam is about…'), ['16.7 mm', '6 mm', '36 mm', '60 mm'], 0, T('6000/360'), L20),
  Q(T('A 2 m aluminum cantilever (EI = 1.4 × 10⁵ N·m²) with a 1 kN·m couple at its tip deflects…'), ['14.3 mm', '7.1 mm', '28.6 mm', '1.43 mm'], 0, T('ML²/(2EI) = 1000 × 4/(2.8 × 10⁵)'), L20),
  Q(T('A propped cantilever (fixed at one end, roller at the other) with uniform load w = 6 kN/m over 4 m has a roller reaction of…'), ['9 kN', '12 kN', '24 kN', '15 kN'], 0,

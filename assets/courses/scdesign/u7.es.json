@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Un balance de Δv suma…",
+      "opts": [
+        "la masa de cada pieza",
+        "el cambio de velocidad de cada maniobra prevista",
+        "el coste de cada ensayo",
+        "la potencia de cada carga"
+      ],
+      "ok": 1,
+      "why": "Después se aplica un margen.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "La velocidad de escape para Isp = 300 s es de unos…",
+      "opts": [
+        "9807 m/s",
+        "300 m/s",
+        "30.6 m/s",
+        "2942 m/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Las naves A y B tienen la misma masa inicial y el mismo Δv. A tiene el doble de Isp que B. A necesita…",
+      "opts": [
+        "más propulsante",
+        "ningún propulsante",
+        "menos propulsante",
+        "el mismo propulsante"
+      ],
+      "ok": 2,
+      "why": "Una mayor velocidad de escape hace que cada kilogramo rinda más.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Quemar 100 kg de una nave de 1000 kg con v<sub>e</sub> = 3000 m/s da unos…",
+      "opts": [
+        "3000 m/s",
+        "300 m/s",
+        "30 m/s",
+        "316 m/s"
+      ],
+      "ok": 3,
+      "why": "3000 × ln(1000/900) = 316.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Una asistencia gravitatoria cambia la velocidad de una nave respecto al Sol…",
+      "opts": [
+        "usando paneles solares",
+        "intercambiando cantidad de movimiento con un planeta",
+        "quemando combustible en el aire del planeta",
+        "por magnetismo"
+      ],
+      "ok": 1,
+      "why": "El cambio del propio planeta es demasiado pequeño para notarse.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "¿Junto a qué dos planetas pasó Europa Clipper, de la NASA, camino de Júpiter?",
+      "opts": [
+        "Saturno y Marte",
+        "la Tierra y Venus",
+        "Marte y la Tierra",
+        "Venus y Mercurio"
+      ],
+      "ok": 2,
+      "why": "Pasó junto a Marte en marzo de 2025 y junto a la Tierra el 3 de diciembre de 2026.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "El mantenimiento en posición significa…",
+      "opts": [
+        "hablar con una estación terrestre",
+        "estar aparcado en la plataforma de lanzamiento",
+        "pequeños encendidos que mantienen la órbita prevista",
+        "acoplarse a una estación espacial"
+      ],
+      "ok": 2,
+      "why": "La resistencia y la gravedad desigual apartan poco a poco a los satélites de su órbita.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Se elige un propulsor monopropulsante para satélites pequeños sobre todo porque es…",
+      "opts": [
+        "sencillo",
+        "el más eficiente",
+        "eléctrico",
+        "el más potente"
+      ],
+      "ok": 0,
+      "why": "Un solo líquido se descompone sobre un catalizador, sin mezcla ni encendido.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Un motor bipropulsante quema…",
+      "opts": [
+        "un combustible y un oxidante",
+        "xenón y electricidad",
+        "luz solar",
+        "un solo líquido"
+      ],
+      "ok": 0,
+      "why": "Da un Isp mayor que un monopropulsante, pero necesita más tanques y válvulas.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "La propulsión eléctrica tiene un Isp muy alto pero…",
+      "opts": [
+        "una vida muy corta en todos los casos",
+        "un empuje muy bajo",
+        "ningún propulsante",
+        "ninguna necesidad de potencia"
+      ],
+      "ok": 1,
+      "why": "Las maniobras pueden durar semanas.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Maniobras de 50, 30 y 20 m/s con un margen del 10 % dan un balance de…",
+      "opts": [
+        "100 m/s",
+        "130 m/s",
+        "90 m/s",
+        "110 m/s"
+      ],
+      "ok": 3,
+      "why": "100 × 1.10 = 110.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "¿Por qué debe incluirse el Δv de retirada en el balance desde el principio?",
+      "opts": [
+        "Para que el lanzamiento haga más ruido",
+        "Para calentar las baterías",
+        "Para aumentar la tasa de datos",
+        "Para que el satélite pueda dejar una órbita concurrida al terminar"
+      ],
+      "ok": 3,
+      "why": "Los satélites muertos que quedan en órbita son un peligro de colisión.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Para una masa seca fija, el propulsante crece con Δv…",
+      "opts": [
+        "nada",
+        "más rápido que en proporción",
+        "más despacio que en proporción",
+        "exactamente en proporción"
+      ],
+      "ok": 1,
+      "why": "m<sub>p</sub> = m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Un encendido gasta el 5 % de la masa de una nave a v<sub>e</sub> = 2942 m/s. El Δv es de unos…",
+      "opts": [
+        "147 m/s",
+        "15 m/s",
+        "2795 m/s",
+        "151 m/s"
+      ],
+      "ok": 3,
+      "why": "2942 × ln(1/0.95) = 151.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "¿Qué maniobra suele costar menos Δv a un satélite en órbita baja?",
+      "opts": [
+        "Apartarse de un residuo",
+        "Subir su órbita a la geoestacionaria",
+        "Salir hacia Marte",
+        "Cambiar su plano 10°"
+      ],
+      "ok": 0,
+      "why": "Los encendidos de evasión suelen ser muy inferiores a 1 m/s.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Un propulsor de 0.080 N empuja una nave de 800 kg. Su aceleración es…",
+      "opts": [
+        "64 m/s²",
+        "10⁴ m/s²",
+        "10⁻⁴ m/s²",
+        "0.08 m/s²"
+      ],
+      "ok": 2,
+      "why": "0.080/800 = 0.0001.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "El propulsante que sobra al final de la misión prevista puede…",
+      "opts": [
+        "venderse en órbita",
+        "prolongar la misión",
+        "cargar la batería",
+        "reducir a cero el periodo orbital"
+      ],
+      "ok": 1,
+      "why": "La NASA dice que Landsat 9 lleva combustible para al menos 10 años, el doble de su vida de diseño.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Los tanques de propulsante necesitan calentadores sobre todo para…",
+      "opts": [
+        "subir el Isp hasta el infinito",
+        "encender el motor",
+        "evitar que se congele el propulsante",
+        "aligerar el tanque"
+      ],
+      "ok": 2,
+      "why": "La hidracina, por ejemplo, se congela cerca de 2 °C.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "Compensar la resistencia con 12 m/s al año durante 5 años necesita…",
+      "opts": [
+        "60 m/s",
+        "2.4 m/s",
+        "17 m/s",
+        "600 m/s"
+      ],
+      "ok": 0,
+      "why": "12 × 5 = 60, antes del margen.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsión y el balance de delta-v",
+      "q": "¿Cuántos sobrevuelos cercanos de Europa tiene previsto hacer Europa Clipper?",
+      "opts": [
+        "49",
+        "1",
+        "9",
+        "365"
+      ],
+      "ok": 0,
+      "why": "Orbita Júpiter y pasa una y otra vez junto a Europa.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "El propulsante a partir del Δv",
+      "b": "m<sub>p</sub> = m₀(1 − e^(−Δv/v<sub>e</sub>))."
+    },
+    {
+      "f": "El Δv a partir del propulsante",
+      "b": "v<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Velocidad de escape efectiva",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Balance de Δv con margen",
+      "b": "Suma todas las maniobras y multiplica por 1 + M."
+    },
+    {
+      "f": "El propulsante a partir de la masa seca",
+      "b": "m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1)."
+    },
+    {
+      "f": "Partidas habituales del balance",
+      "b": "Ajuste de inserción, compensación de la resistencia, evasión de colisiones, retirada y margen."
+    },
+    {
+      "f": "Encendido de mantenimiento en posición",
+      "b": "Un pequeño encendido que mantiene la órbita prevista."
+    },
+    {
+      "f": "Propulsor monopropulsante",
+      "b": "Un solo líquido se descompone sobre un catalizador. Sencillo; Isp moderado."
+    },
+    {
+      "f": "Motor bipropulsante",
+      "b": "Quema combustible con un oxidante. Mayor Isp, más piezas."
+    },
+    {
+      "f": "Propulsor eléctrico",
+      "b": "Isp muy alto y empuje muy bajo."
+    },
+    {
+      "f": "Propulsor de gas frío",
+      "b": "Libera gas almacenado. Muy sencillo, con un Isp bajo."
+    },
+    {
+      "f": "La asistencia gravitatoria en una frase",
+      "b": "Un sobrevuelo que intercambia cantidad de movimiento con un planeta."
+    },
+    {
+      "f": "Las dos asistencias de Europa Clipper",
+      "b": "Marte en marzo de 2025 y la Tierra el 3 de diciembre de 2026."
+    },
+    {
+      "f": "Llegada de Europa Clipper a Júpiter",
+      "b": "Abril de 2030."
+    },
+    {
+      "f": "Opciones de retirada",
+      "b": "Bajar la órbita para que la resistencia lo haga caer, reentrar o subir a una órbita cementerio."
+    },
+    {
+      "f": "100 m/s para 1000 kg a 300 s",
+      "b": "33.4 kg de propulsante."
+    },
+    {
+      "f": "Duración de un encendido de bajo empuje",
+      "b": "Aproximadamente mΔv/F."
+    },
+    {
+      "f": "Propulsores de actitud",
+      "b": "Pequeños propulsores que giran la nave o descargan sus ruedas."
+    },
+    {
+      "f": "¿Por qué guardar un margen de Δv?",
+      "b": "Los errores de lanzamiento, la resistencia extra y las evasiones no se pueden predecir con exactitud."
+    },
+    {
+      "f": "Gas presurizante",
+      "b": "El gas que empuja el propulsante fuera de su tanque."
+    }
+  ]
+}

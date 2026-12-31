@@ -1,308 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "כנפיים",
-   "q": "שיפוע העילוי של פרופיל דק הוא…",
-   "why": "c_l = 2πα.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "π לרדיאן",
-    "2π לרדיאן",
-    "2π למעלה",
-    "1 לרדיאן"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "כנפיים",
-   "q": "יחס ממדים הוא…",
-   "why": "ריבוע המוטה חלקי השטח.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "b/S",
-    "b²/S",
-    "S/b",
-    "c/b"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "כנפיים",
-   "q": "ב-L/D מרבי…",
-   "why": "מזעור C_D/C_L נותן KC_L² = C_D0.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "גרר מושרה = גרר טפילי",
-    "הגרר אפס",
-    "C_L = 0",
-    "הכנף בהזדקרות"
-   ],
-   "ok": 0
-  },
-  {
-   "type": "mc",
-   "topic": "כנפיים",
-   "q": "יחס ממדים גבוה יותר מקטין בעיקר…",
-   "why": "K = 1/(πeAR).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "חיכוך פני שטח",
-    "גרר מושרה",
-    "משקל",
-    "גרר גלים"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "יותר זווית התקפה תמיד פירושה יותר עילוי.",
-   "why": "מעבר לזווית ההזדקרות הזרימה מתנתקת והעילוי צונח.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "פרופילים סימטריים לא יכולים לייצר עילוי.",
-   "why": "הם מייצרים עילוי בזווית התקפה חיובית.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "התקני קצה כנף מאפסים את הגרר המושרה.",
-   "why": "הם מקטינים אותו; רק לכנף ארוכה לאין סוף לא היה גרר מושרה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "כנפיים",
-   "q": "תאוריית הפרופיל הדק: מצאו את c_l ב-α = 5°.",
-   "why": "c_l ≈ 0.548.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": 0.548,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "כנפיים",
-   "q": "מצאו את יחס הממדים של כנף עם מוטה של 11 m ושטח של 16.2 m².",
-   "why": "AR = 121/16.2 ≈ 7.5.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": 7.5,
-   "tol": 0.15,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "כנפיים",
-   "q": "בעזרת c_l = 2πα, איזו זווית נותנת c_l = 0.5? כתבו את התשובה ב-°.",
-   "why": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": 4.6,
-   "tol": 0.2,
-   "unit": "°"
-  },
-  {
-   "type": "num",
-   "topic": "כנפיים",
-   "q": "עבור המטוס מדוגמה 4.3, מצאו את C_D ב-C_L = 0.36.",
-   "why": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": 0.0319,
-   "tol": 0.001,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "כנפיים",
-   "q": "אם AR עולה מ-7.5 ל-15 (אותם e ו-C_D0), איך משתנה (L/D)max?",
-   "why": "K נחצה, ולכן (L/D)max גדל פי √2 עד ≈ 19.4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": 19.4,
-   "tol": 0.4,
-   "unit": ""
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "4.92 לרדיאן ≈ 0.086 למעלה, 22% מתחת לערך הדו-ממדי (2D).",
-   "why": "זה כתוב ביחידה. מצאו את שיפוע העילוי של כנף עם AR = 8 ו-e = 0.9.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "(L/D)max ≈ 13.7 ב-C_L ≈ 0.69.",
-   "why": "זה כתוב ביחידה. עם C_D0 = 0.025, e = 0.8 ו-AR = 7.5, מצאו את (L/D)max ואת ה-C_L שבו הוא מתקבל.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "כנפיים ארוכות ודקות הן אחת הדרכים הישירות ביותר לחסוך בדלק, כי הגרר המושרה יורד ככל שיחס הממדים עולה. זה בדיוק נתיב \"טכנולוגיית המטוסים היעילה\" בעבודה של NASA על תעופה בת-קיימא.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "האלבטרוס, שדואה שעות מעל האוקיינוס, משתמש באותה פיזיקה: כנף ארוכה ודקה עם יחס עילוי לגרר גבוה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "פרופיל כנף הוא חתך הרוחב של כנף. הקמירות מאפשרת לו לייצר עילוי בזווית התקפה אפס; העובי מוסיף חוזק ומקום לדלק.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "תאוריית הפרופיל הדק חוזה שיפוע עילוי של 2π לרדיאן (כ-0.11 למעלה) עד שהזרימה מתנתקת והכנף מזדקרת.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "כנף סופית מאבדת שיפוע עילוי בגלל מערבולות הקצה שלה: a = a₀/(1 + a₀/(πeAR)), עם יחס ממדים AR = b²/S.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "כנפיים",
-   "q": "גרר כולל C_D = C_D0 + KC_L² עם K = 1/(πeAR). ה-L/D המרבי מתקבל כשהגרר המושרה שווה לגרר הטפילי.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "מיתר",
-   "b": "משפת ההתקפה ועד שפת הזרימה."
-  },
-  {
-   "f": "קמירות",
-   "b": "העקמומיות של קו האמצע."
-  },
-  {
-   "f": "זווית התקפה",
-   "b": "הזווית בין המיתר לזרימה הנכנסת."
-  },
-  {
-   "f": "הזדקרות",
-   "b": "ניתוק זרימה; העילוי צונח."
-  },
-  {
-   "f": "יחס ממדים",
-   "b": "b²/S."
-  },
-  {
-   "f": "פולרת גרר",
-   "b": "C_D = C_D0 + KC_L²."
-  },
-  {
-   "f": "יותר זווית התקפה תמיד פירושה יותר עילוי.",
-   "b": "מעבר לזווית ההזדקרות הזרימה מתנתקת והעילוי צונח."
-  },
-  {
-   "f": "פרופילים סימטריים לא יכולים לייצר עילוי.",
-   "b": "הם מייצרים עילוי בזווית התקפה חיובית."
-  },
-  {
-   "f": "התקני קצה כנף מאפסים את הגרר המושרה.",
-   "b": "הם מקטינים אותו; רק לכנף ארוכה לאין סוף לא היה גרר מושרה."
-  },
-  {
-   "f": "תאוריית הפרופיל הדק: מצאו את c_l ב-α = 5°.",
-   "b": "c_l ≈ 0.548."
-  },
-  {
-   "f": "מצאו את שיפוע העילוי של כנף עם AR = 8 ו-e = 0.9.",
-   "b": "4.92 לרדיאן ≈ 0.086 למעלה, 22% מתחת לערך הדו-ממדי (2D)."
-  },
-  {
-   "f": "עם C_D0 = 0.025, e = 0.8 ו-AR = 7.5, מצאו את (L/D)max ואת ה-C_L שבו הוא מתקבל.",
-   "b": "(L/D)max ≈ 13.7 ב-C_L ≈ 0.69."
-  },
-  {
-   "f": "מצאו את יחס הממדים של כנף עם מוטה של 11 m ושטח של 16.2 m².",
-   "b": "AR = 121/16.2 ≈ 7.5."
-  },
-  {
-   "f": "בעזרת c_l = 2πα, איזו זווית נותנת c_l = 0.5?",
-   "b": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°."
-  },
-  {
-   "f": "עבור המטוס מדוגמה 4.3, מצאו את C_D ב-C_L = 0.36.",
-   "b": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319."
-  },
-  {
-   "f": "אם AR עולה מ-7.5 ל-15 (אותם e ו-C_D0), איך משתנה (L/D)max?",
-   "b": "K נחצה, ולכן (L/D)max גדל פי √2 עד ≈ 19.4."
-  },
-  {
-   "f": "פרופיל כנף הוא חתך הרוחב של כנף. הקמירות מאפשרת לו לייצר עילוי בזווית התקפה אפס; העובי מוסיף חוזק ומקום לדלק.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "תאוריית הפרופיל הדק חוזה שיפוע עילוי של 2π לרדיאן (כ-0.11 למעלה) עד שהזרימה מתנתקת והכנף מזדקרת.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "כנף סופית מאבדת שיפוע עילוי בגלל מערבולות הקצה שלה",
-   "b": "a = a₀/(1 + a₀/(πeAR)), עם יחס ממדים AR = b²/S."
-  },
-  {
-   "f": "גרר כולל C_D = C_D0 + KC_L² עם K = 1/(πeAR). ה-L/D המרבי מתקבל כשהגרר המושרה שווה לגרר הטפילי.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "יחס ממדים גבוה (דאונים, אלבטרוסים, כנפי מטוסי נוסעים מודרניים) פירושו פחות גרר מושרה ו-L/D גבוה יותר.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "האלבטרוס, שדואה שעות מעל האוקיינוס, משתמש באותה פיזיקה",
-   "b": "כנף ארוכה ודקה עם יחס עילוי לגרר גבוה."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "תאוריית הפרופיל הדק נותנת שיפוע עילוי של…",
+      "why": "זה בערך 0.11 למעלה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "π לרדיאן",
+        "2π למעלה",
+        "2π לרדיאן",
+        "1 לרדיאן"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "לכנף מוטה b ושטח S. יחס הממדים שלה הוא…",
+      "why": "בכנף מלבנית, זהו המוטה חלקי המיתר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦b²/S⁩",
+        "⁦S/b²⁩",
+        "⁦b × S⁩",
+        "⁦b/S⁩"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "גרר",
+      "q": "עם הפולרה ⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²⁩, ה־⁦L/D⁩ המרבי מתקבל כאשר…",
+      "why": "⁦C<sub>D</sub>/C<sub>L</sub>⁩ קטן ביותר כאשר ⁦KC<sub>L</sub>² = C<sub>D0</sub>⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "הגרר המושרה הוא אפס",
+        "הגרר הפרזיטי הוא אפס",
+        "הכנף מזדקרת",
+        "הגרר המושרה שווה לגרר הפרזיטי"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "באותו מקדם עילוי, יחס ממדים גבוה יותר מקטין בעיקר…",
+      "why": "⁦K = 1/(πeAR)⁩ נעשה קטן יותר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "את חיכוך הדופן",
+        "את הגרר המושרה",
+        "את משקל הכנף",
+        "את מהירות הקול"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "מה קורה לעילוי כשזווית ההתקפה עוברת את זווית ההזדקרות?",
+      "why": "נוסחת העילוי הליניארית תקפה רק מתחת להזדקרות.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "הזרימה ניתקת והעילוי צונח",
+        "העילוי ממשיך לעלות בקו ישר",
+        "העילוי נשאר קבוע בדיוק",
+        "הגרר יורד לאפס"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "פרופיל סימטרי יוצר עילוי כאשר…",
+      "why": "מטוסים אירובטיים רבים משתמשים בפרופילים סימטריים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "זווית ההתקפה שלו היא בדיוק אפס",
+        "זווית ההתקפה שלו אינה אפס",
+        "הוא טס לאט יותר ממהירות ההזדקרות",
+        "לעולם לא, כי אין לו קמירות"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "מה עושות כנפוני קצה והתקנים אחרים בקצה הכנף?",
+      "why": "רק לכנף ארוכה אינסופית לא היה גרר מושרה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "הם מבטלים לגמרי את הגרר המושרה",
+        "הם מגדילים את המשקל שהמנוע יכול לשאת",
+        "הם מקטינים את הגרר המושרה",
+        "הם מנהגים את המטוס בגלגול"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "גרר",
+      "q": "לכנף יש ⁦C<sub>D0</sub> = 0.025, e = 0.8⁩ ויחס ממדים 15. מהו ה־⁦L/D⁩ הטוב ביותר שלה, ⁦1/(2√(KC<sub>D0</sub>))⁩ עם ⁦K = 1/(πeAR)⁩?",
+      "why": "⁦K = 1/(π × 0.8 × 15) = 0.0265⁩, ולכן ⁦L/D = 1/(2√(0.0265 × 0.025)) = 19.4⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦13.7⁩",
+        "⁦9.7⁩",
+        "⁦38.8⁩",
+        "⁦19.4⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "גרר",
+      "q": "לכנף יש ⁦C<sub>D0</sub> = 0.025, e = 0.8⁩ ויחס ממדים 7.5. מהו ה־⁦L/D⁩ הטוב ביותר שלה, ⁦1/(2√(KC<sub>D0</sub>))⁩ עם ⁦K = 1/(πeAR)⁩?",
+      "why": "⁦K = 1/(π × 0.8 × 7.5) = 0.0531⁩, ולכן ⁦L/D = 1/(2√(0.0531 × 0.025)) = 13.7⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦27.5⁩",
+        "⁦6.9⁩",
+        "⁦40.0⁩",
+        "⁦13.7⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "לפרופיל יש שיפוע עילוי של 2π לרדיאן. לכנף אמיתית עם יחס ממדים 8 שנבנתה ממנו יש שיפוע עילוי…",
+      "why": "⁦a = a₀/(1 + a₀/(πeAR))⁩. עם ⁦e = 0.9⁩ מתקבל 4.92 לרדיאן.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "גבוה יותר, בגלל מערבולות הקצה שלה",
+        "זהה בדיוק",
+        "נמוך יותר, בגלל מערבולות הקצה שלה",
+        "אפס"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "מה נותנת קמירות לפרופיל?",
+      "why": "קמירות היא העקמומיות של הקו האמצעי של הפרופיל.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "שום גרר בכל מהירות",
+        "עילוי גם בזווית התקפה אפס",
+        "כנף שאינה יכולה להזדקר",
+        "מהירות קול גבוהה יותר"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "אלבטרוס דואה שעות על כנפיים ארוכות ודקות. היתרון האווירודינמי העיקרי שלהן הוא…",
+      "why": "לכנפיים ארוכות ודקות יש יחס ממדים גבוה, ולכן ⁦L/D⁩ גבוה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "גרר מושרה נמוך",
+        "גרר מושרה גבוה",
+        "חיכוך דופן גבוה",
+        "מוטת כנפיים קטנה"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "המיתר של פרופיל נמתח…",
+      "why": "המרחק מקצה לקצה הוא המוטה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "מקצה כנף אחד לאחר",
+        "משפת ההתקפה לשפת הזרימה",
+        "מהמשטח העליון לתחתון",
+        "מאף המטוס אל זנבו"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "זווית ההתקפה היא הזווית בין…",
+      "why": "מטוס יכול לנסוק בתלילות בזווית התקפה קטנה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "קו המיתר לקרקע",
+        "הכנף לזנב",
+        "שתי הכנפיים",
+        "קו המיתר לאוויר המגיע"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילים",
+      "q": "למה כנפיים של מטוסי נוסעים אינן דקות ככל האפשר?",
+      "why": "כנף עבה יותר עומדת בכפיפה עם פחות חומר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "העובי נותן חוזק ומקום לדלק",
+        "כנפיים דקות אינן יוצרות עילוי כלל",
+        "העובי מעלה את מהירות הקול",
+        "כנפיים עבות אינן שוקלות דבר"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "כנפיים",
+      "q": "יחס הממדים קטן לחצי באותם C<sub>L</sub> ו־e. מקדם הגרר המושרה…",
+      "why": "הוא ⁦C<sub>L</sub>²/(πeAR)⁩, ולכן יחסי ל־⁦1/AR⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "קטן לחצי",
+        "נשאר זהה",
+        "מוכפל",
+        "גדל פי ארבעה"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "num",
+      "topic": "פרופילים",
+      "q": "בתאוריית הפרופיל הדק, ⁦c<sub>l</sub> = 2πα⁩ כאשר α ברדיאנים. מצאו את c<sub>l</sub> לפרופיל סימטרי ב־⁦α = 5°⁩.",
+      "why": "⁦5° = 0.0873 rad⁩, ו־⁦2π × 0.0873 = 0.548⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.548,
+      "tol": 0.006,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "כנפיים",
+      "q": "מצאו את יחס הממדים של כנף עם מוטה של ⁦11 m⁩ ושטח של ⁦16.2 m²⁩.",
+      "why": "⁦11²/16.2 = 7.5.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 7.5,
+      "tol": 0.1,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "פרופילים",
+      "q": "עם ⁦c<sub>l</sub> = 2πα⁩, איזו זווית התקפה נותנת ⁦c<sub>l</sub> = 0.5⁩? תנו את תשובתכם במעלות.",
+      "why": "⁦0.5/(2π) = 0.0796 rad = 4.6°.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 4.6,
+      "tol": 0.1,
+      "unit": "°"
+    },
+    {
+      "type": "num",
+      "topic": "גרר",
+      "q": "למטוס יש ⁦C<sub>D0</sub> = 0.025, e = 0.8⁩ ויחס ממדים 7.5. מצאו את C<sub>D</sub> ב־⁦C<sub>L</sub> = 0.36⁩, בעזרת ⁦C<sub>D</sub> = C<sub>D0</sub> + C<sub>L</sub>²/(πeAR)⁩.",
+      "why": "⁦0.025 + 0.36²/(π × 0.8 × 7.5) = 0.0319.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.0319,
+      "tol": 0.0004,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "מיתר",
+      "b": "הקו הישר משפת ההתקפה לשפת הזרימה."
+    },
+    {
+      "f": "מוטה",
+      "b": "המרחק מקצה כנף לקצה כנף."
+    },
+    {
+      "f": "קמירות",
+      "b": "העקמומיות של הקו האמצעי של פרופיל."
+    },
+    {
+      "f": "זווית התקפה",
+      "b": "הזווית בין קו המיתר לאוויר המגיע."
+    },
+    {
+      "f": "הזדקרות",
+      "b": "הזרימה ניתקת מהכנף, והעילוי צונח."
+    },
+    {
+      "f": "יחס ממדים",
+      "b": "⁦AR = b²/S⁩: המוטה בריבוע חלקי שטח הכנף."
+    },
+    {
+      "f": "פולרת גרר",
+      "b": "⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>².⁩"
+    },
+    {
+      "f": "גורם הגרר המושרה K",
+      "b": "⁦K = 1/(πeAR).⁩"
+    },
+    {
+      "f": "גרר פרזיטי C<sub>D0</sub>",
+      "b": "החלק של הגרר שקיים גם בלי עילוי."
+    },
+    {
+      "f": "מקדם יעילות המוטה e",
+      "b": "עד כמה כנף מתקרבת לפילוג העילוי האידיאלי, שבו ⁦e = 1⁩."
+    },
+    {
+      "f": "ה־⁦L/D⁩ הטוב ביותר",
+      "b": "⁦1/(2√(KC<sub>D0</sub>))⁩, כאשר הגרר המושרה שווה לגרר הפרזיטי."
+    },
+    {
+      "f": "שיפוע העילוי בתאוריית הפרופיל הדק",
+      "b": "2π לרדיאן, בערך 0.11 למעלה."
+    },
+    {
+      "f": "שיפוע העילוי של כנף סופית",
+      "b": "⁦a = a₀/(1 + a₀/(πeAR))⁩, תמיד נמוך מזה של הפרופיל."
+    },
+    {
+      "f": "שיפוע העילוי עבור ⁦AR = 8⁩ ו־⁦e = 0.9⁩",
+      "b": "4.92 לרדיאן, ⁦22%⁩ פחות מ־2π."
+    },
+    {
+      "f": "פרופיל סימטרי",
+      "b": "בלי קמירות. הוא יוצר עילוי רק כשזווית ההתקפה שלו אינה אפס."
+    },
+    {
+      "f": "כנפון קצה",
+      "b": "התקן בקצה הכנף שמקטין את הגרר המושרה."
+    },
+    {
+      "f": "יחס ממדים כפול, אותם e ו־C<sub>D0</sub>",
+      "b": "ה־⁦L/D⁩ הטוב ביותר גדל פי ⁦√2⁩."
+    },
+    {
+      "f": "למה לדאונים יש כנפיים ארוכות ודקות",
+      "b": "יחס ממדים גבוה פירושו גרר מושרה נמוך ו־⁦L/D⁩ גבוה."
+    },
+    {
+      "f": "c<sub>l</sub> ב־5° בתאוריית הפרופיל הדק",
+      "b": "⁦2π × 0.0873 = 0.548.⁩"
+    },
+    {
+      "f": "למה טוב עובי הכנף",
+      "b": "חוזק, ומקום לדלק."
+    }
+  ]
 }

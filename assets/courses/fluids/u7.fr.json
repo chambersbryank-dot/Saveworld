@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "De l’eau (ν = 1.0 × 10⁻⁶ m²/s) circule à 0.10 m/s dans un tube de 10 mm. L’écoulement est…",
+      "opts": [
+        "turbulent, avec Re = 100 000",
+        "turbulent, avec Re = 10 000",
+        "transitoire, avec Re = 3000",
+        "laminaire, avec Re = 1000"
+      ],
+      "ok": 3,
+      "why": "Re = VD/ν = 0.10 × 0.010/10⁻⁶ = 1000, en dessous d’environ 2300.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Le coefficient de frottement de Darcy pour un écoulement laminaire en conduite à Re = 800 vaut…",
+      "opts": [
+        "0.080",
+        "0.0080",
+        "0.020",
+        "0.125"
+      ],
+      "ok": 0,
+      "why": "f = 64/Re = 64/800 = 0.080.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "En écoulement laminaire en conduite, le coefficient de frottement dépend…",
+      "opts": [
+        "de la longueur de la conduite",
+        "de la rugosité seulement",
+        "de Re seulement",
+        "de Re et de la rugosité"
+      ],
+      "ok": 2,
+      "why": "La rugosité de la paroi n’a presque aucun effet tant que l’écoulement est laminaire.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Dans la zone entièrement rugueuse du diagramme de Moody, f dépend…",
+      "opts": [
+        "de la masse volumique du fluide seulement",
+        "de Re seulement",
+        "de la longueur de la conduite seulement",
+        "de la rugosité relative seulement"
+      ],
+      "ok": 3,
+      "why": "Les courbes deviennent horizontales : augmenter Re ne change plus f.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "La rugosité relative est…",
+      "opts": [
+        "εD",
+        "ε/D",
+        "D/ε",
+        "ε/L"
+      ],
+      "ok": 1,
+      "why": "Elle compare la hauteur des aspérités de la paroi au diamètre de la conduite.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Le coefficient de frottement de Darcy vaut combien de fois celui de Fanning ?",
+      "opts": [
+        "1",
+        "64",
+        "2",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Certains livres utilisent celui de Fanning : vérifiez lequel donne un diagramme avant de l’utiliser.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Le débit d’une conduite double à coefficient de frottement constant. La perte de charge devient…",
+      "opts": [
+        "2 fois plus grande",
+        "4 fois plus grande",
+        "8 fois plus grande",
+        "16 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> est proportionnelle à V², et V est proportionnelle à Q.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "À débit et coefficient de frottement fixés, diviser par deux le diamètre de la conduite rend la perte de charge…",
+      "opts": [
+        "8 fois plus grande",
+        "4 fois plus grande",
+        "2 fois plus grande",
+        "32 fois plus grande"
+      ],
+      "ok": 3,
+      "why": "h<sub>L</sub> est proportionnelle à Q²/D⁵, et 2⁵ = 32.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Le profil turbulent en conduite, comparé au profil laminaire, est…",
+      "opts": [
+        "exactement le même",
+        "plus pointu au milieu",
+        "nul au centre",
+        "plus plat au milieu et plus raide à la paroi"
+      ],
+      "ok": 3,
+      "why": "Le mélange turbulent uniformise la vitesse sur presque toute la conduite.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Une vanne à soupape de K = 10 laisse passer de l’eau à 2.0 m/s. Sa perte de charge est d’environ…",
+      "opts": [
+        "20 m",
+        "0.20 m",
+        "2.0 m",
+        "1.0 m"
+      ],
+      "ok": 2,
+      "why": "h<sub>m</sub> = KV²/(2g) = 10 × 4/19.62 = 2.0 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "De l’eau sort d’une conduite dans un grand réservoir. Le coefficient de perte à la sortie est d’environ…",
+      "opts": [
+        "0.5",
+        "1.0",
+        "10",
+        "0.0"
+      ],
+      "ok": 1,
+      "why": "Toute la charge de vitesse se dissipe par mélange dans le réservoir.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Comment réduire la perte à l’entrée d’une conduite ?",
+      "opts": [
+        "Arrondir le bord de l’entrée",
+        "Rendre rugueuse la paroi d’entrée",
+        "Enfoncer davantage la conduite dans le réservoir",
+        "Rendre plus vif le bord de l’entrée"
+      ],
+      "ok": 0,
+      "why": "Une entrée bien arrondie évite le décollement et n’a qu’un K de quelques centièmes.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Des conduites en série ont…",
+      "opts": [
+        "le même nombre de Reynolds",
+        "la même perte de charge",
+        "le même débit",
+        "la même vitesse"
+      ],
+      "ok": 2,
+      "why": "Toute l’eau traverse chaque conduite l’une après l’autre, et les pertes s’additionnent.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Le diamètre hydraulique d’un conduit carré de côté a est…",
+      "opts": [
+        "a",
+        "a/4",
+        "2a",
+        "4a"
+      ],
+      "ok": 0,
+      "why": "D<sub>h</sub> = 4a²/(4a) = a.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Une conduite de 1 km perd 20 m de charge. Si seule la longueur double, la perte devient…",
+      "opts": [
+        "80 m",
+        "40 m",
+        "10 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> est directement proportionnelle à L.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Pourquoi utilise-t-on souvent la formule de Haaland à la place de celle de Colebrook ?",
+      "opts": [
+        "Elle est exacte pour toute conduite.",
+        "Elle ne vaut que pour l’écoulement laminaire.",
+        "Elle donne f directement, sans itération.",
+        "Elle n’a pas besoin de la rugosité."
+      ],
+      "ok": 2,
+      "why": "Celle de Colebrook contient f des deux côtés. Celle de Haaland s’en écarte de 2 % environ au plus.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Dans la zone d’entrée d’une conduite, la contrainte de cisaillement à la paroi est…",
+      "opts": [
+        "plus élevée que plus en aval",
+        "nulle",
+        "plus faible que plus en aval",
+        "la même que plus en aval"
+      ],
+      "ok": 0,
+      "why": "La couche limite est mince près de l’entrée, donc le gradient de vitesse à la paroi est fort.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Les conduites d’eau s’entartrent au fil des années. À débit égal, la puissance de pompage nécessaire…",
+      "opts": [
+        "reste la même",
+        "diminue",
+        "augmente",
+        "tombe à zéro"
+      ],
+      "ok": 2,
+      "why": "Le tartre rend la paroi plus rugueuse et le passage plus étroit, et les deux augmentent la perte.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Aux nœuds d’un réseau de conduites, la solution doit vérifier…",
+      "opts": [
+        "débit entrant égal au débit sortant",
+        "vitesse égale dans toutes les conduites",
+        "diamètre égal pour toutes les conduites",
+        "pression nulle à chaque nœud"
+      ],
+      "ok": 0,
+      "why": "Elle doit aussi donner une perte de charge nette nulle le long de chaque boucle fermée.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement en conduite : frottement, diagramme de Moody et pertes singulières",
+      "q": "Éviter une fuite d’eau économise aussi de l’énergie, car cette eau a été…",
+      "opts": [
+        "transformée en vapeur",
+        "pompée contre la charge et le frottement",
+        "comprimée à une masse volumique plus élevée",
+        "chauffée par la fuite elle-même"
+      ],
+      "ok": 1,
+      "why": "Chaque litre livré a déjà consommé de l’énergie de pompage.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Écoulement laminaire, transitoire et turbulent en conduite",
+      "b": "Re inférieur à environ 2300, entre environ 2300 et 4000, et supérieur à environ 4000."
+    },
+    {
+      "f": "Équation de Darcy–Weisbach",
+      "b": "h<sub>L</sub> = f(L/D)V²/(2g)"
+    },
+    {
+      "f": "Coefficient de frottement de Darcy en laminaire",
+      "b": "f = 64/Re"
+    },
+    {
+      "f": "Formule de Haaland",
+      "b": "1/√f = −1.8 log₁₀[(ε/D/3.7)^1.11 + 6.9/Re]"
+    },
+    {
+      "f": "Diagramme de Moody",
+      "b": "Coefficient de frottement en fonction du nombre de Reynolds, avec une courbe par rugosité relative."
+    },
+    {
+      "f": "Rugosité relative",
+      "b": "ε/D : hauteur moyenne des aspérités de la paroi sur le diamètre de la conduite."
+    },
+    {
+      "f": "Perte singulière",
+      "b": "h<sub>m</sub> = KV²/(2g)"
+    },
+    {
+      "f": "K d’une entrée de conduite à arête vive",
+      "b": "Environ 0.5"
+    },
+    {
+      "f": "K d’une conduite débouchant dans un réservoir",
+      "b": "Environ 1.0"
+    },
+    {
+      "f": "Diamètre hydraulique",
+      "b": "D<sub>h</sub> = 4A/P, avec P le périmètre mouillé."
+    },
+    {
+      "f": "Diamètre hydraulique d’un conduit rectangulaire a × b",
+      "b": "2ab/(a + b)"
+    },
+    {
+      "f": "Règle des conduites en série",
+      "b": "Même débit ; les pertes de charge s’additionnent."
+    },
+    {
+      "f": "Règle des conduites en parallèle",
+      "b": "Même perte de charge ; les débits s’additionnent."
+    },
+    {
+      "f": "Variation de la perte de charge avec le diamètre, à Q et f fixés",
+      "b": "Comme 1/D⁵"
+    },
+    {
+      "f": "Longueur d’établissement en écoulement laminaire en conduite",
+      "b": "Environ 0.06 Re D"
+    },
+    {
+      "f": "De la perte de charge à la perte de pression dans une conduite horizontale de diamètre constant",
+      "b": "Δp = ρg h<sub>L</sub>"
+    },
+    {
+      "f": "Écoulement entièrement rugueux",
+      "b": "Écoulement à Re élevé où f ne dépend que de ε/D."
+    },
+    {
+      "f": "Coefficient de Darcy et coefficient de Fanning",
+      "b": "f<sub>Darcy</sub> = 4 f<sub>Fanning</sub>"
+    },
+    {
+      "f": "Longueur équivalente",
+      "b": "Longueur de conduite droite donnant la même perte qu’un raccord : L<sub>eq</sub> = KD/f."
+    },
+    {
+      "f": "Deux façons de réduire la perte par frottement à débit donné",
+      "b": "Utiliser une conduite plus large, ou plus lisse et plus courte."
+    }
+  ]
+}

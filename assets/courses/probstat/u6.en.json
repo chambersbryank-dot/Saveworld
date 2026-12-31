@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A parameter describes…",
+      "opts": [
+        "a graph",
+        "one measurement",
+        "a sample",
+        "a population"
+      ],
+      "ok": 3,
+      "why": "A statistic is the matching number computed from a sample.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A survey asks only people who visit a park. For the whole city, the result is likely to be…",
+      "opts": [
+        "normal",
+        "random",
+        "more precise",
+        "biased"
+      ],
+      "ok": 3,
+      "why": "Park visitors may differ from everyone else, and a bigger sample would not fix it.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "σ = 20 and n = 100 independent values. The standard error of the mean is…",
+      "opts": [
+        "0.2",
+        "20",
+        "0.02",
+        "2"
+      ],
+      "ok": 3,
+      "why": "20/√100 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "To cut a standard error to one third, multiply the data by…",
+      "opts": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "ok": 0,
+      "why": "SE falls like 1/√n.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "The sampling distribution of x̄ is…",
+      "opts": [
+        "the population itself",
+        "the data in one sample",
+        "how x̄ varies from sample to sample",
+        "a list of random numbers"
+      ],
+      "ok": 2,
+      "why": "Picture taking the same size of sample many times.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "The central limit theorem is about the shape of…",
+      "opts": [
+        "the population",
+        "averages of many independent values",
+        "small biased samples",
+        "every single data value"
+      ],
+      "ok": 1,
+      "why": "The raw data keep their own shape.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "Raw data are strongly skewed. Averages of 100 independent values will be…",
+      "opts": [
+        "just as skewed",
+        "all equal",
+        "uniform",
+        "close to normal"
+      ],
+      "ok": 3,
+      "why": "The more skewed the data, the larger n must be, but 100 is usually enough.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "The law of large numbers says that as n grows…",
+      "opts": [
+        "the average settles near the true mean",
+        "the data become normal",
+        "a run of losses must be followed by wins",
+        "every value gets closer to the mean"
+      ],
+      "ok": 0,
+      "why": "It describes the long-run average, not the next result.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A Monte Carlo estimate from 100 runs has SE 0.04. About what SE do 10,000 runs give?",
+      "opts": [
+        "0.04",
+        "0.0004",
+        "0.004",
+        "0.02"
+      ],
+      "ok": 2,
+      "why": "100 times the runs gives one tenth of the SE.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "SE and σ differ because SE measures…",
+      "opts": [
+        "the bias of the sample",
+        "the spread of an estimate",
+        "the spread of single values",
+        "the size of the population"
+      ],
+      "ok": 1,
+      "why": "σ stays fixed as n grows, and SE shrinks.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A Monte Carlo result is precise but wrong. The most likely cause is…",
+      "opts": [
+        "a wrong model or input",
+        "too many runs",
+        "a small standard error",
+        "using a computer"
+      ],
+      "ok": 0,
+      "why": "More runs reduce random error only.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A die has σ = 1.708. The mean of 4 independent rolls has SE…",
+      "opts": [
+        "6.83",
+        "0.427",
+        "1.708",
+        "0.854"
+      ],
+      "ok": 3,
+      "why": "1.708/√4 = 0.854.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "Doubling the sample size cuts the standard error by about…",
+      "opts": [
+        "29%",
+        "50%",
+        "75%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1/√2 = 0.707, a drop of about 29%.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "σ/√n is not valid when the values are…",
+      "opts": [
+        "measured in SI units",
+        "larger than 100",
+        "strongly dependent on one another",
+        "from a skewed population"
+      ],
+      "ok": 2,
+      "why": "Neighbouring days or places can repeat the same information.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A simple random sample gives…",
+      "opts": [
+        "volunteers only",
+        "every group of n the same chance of being picked",
+        "the first n items on the list",
+        "equal numbers from each street"
+      ],
+      "ok": 1,
+      "why": "Random choice removes the picker’s judgment.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A simulation gives 30 hits in 1000 runs. p̂ is…",
+      "opts": [
+        "0.3",
+        "33.3",
+        "0.03",
+        "0.003"
+      ],
+      "ok": 2,
+      "why": "30/1000 = 0.03.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "How many runs give a standard error of 0.01 when p = 0.5?",
+      "opts": [
+        "250",
+        "2500",
+        "10,000",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.25/0.01² = 2500.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "NASA publishes an uncertainty ensemble with GISTEMP. An ensemble is…",
+      "opts": [
+        "many plausible versions of the record",
+        "a list of station names",
+        "a forecast for next year",
+        "one corrected record"
+      ],
+      "ok": 0,
+      "why": "The spread across versions shows how sure the record is.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "Averaging 25 independent readings turns σ = 5 into a standard error of…",
+      "opts": [
+        "5",
+        "1",
+        "0.2",
+        "25"
+      ],
+      "ok": 1,
+      "why": "5/√25 = 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Sampling, Simulation and the Central Limit Theorem",
+      "q": "A larger sample does not help with…",
+      "opts": [
+        "the error of a simulation",
+        "the width of a confidence interval",
+        "bias in how the sample was chosen",
+        "random scatter in the average"
+      ],
+      "ok": 2,
+      "why": "Only a better sampling method fixes bias.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Population",
+      "b": "The whole group you want to know about."
+    },
+    {
+      "f": "Sample",
+      "b": "The part of the population you measure."
+    },
+    {
+      "f": "Parameter and statistic",
+      "b": "A parameter describes the population. A statistic is computed from a sample."
+    },
+    {
+      "f": "Standard error of the mean",
+      "b": "σ/√n for independent values."
+    },
+    {
+      "f": "Halving the standard error",
+      "b": "Takes four times the data."
+    },
+    {
+      "f": "Central limit theorem in one line",
+      "b": "Averages of many independent values are close to normal."
+    },
+    {
+      "f": "What the theorem needs",
+      "b": "Independent values, a finite standard deviation and a large enough n."
+    },
+    {
+      "f": "Law of large numbers",
+      "b": "Long-run averages settle near the true mean."
+    },
+    {
+      "f": "Sampling distribution",
+      "b": "The distribution of a statistic over repeated samples."
+    },
+    {
+      "f": "Simple random sample",
+      "b": "Every group of n items has the same chance of being chosen."
+    },
+    {
+      "f": "Sampling bias",
+      "b": "A choice of sample that favors some of the population."
+    },
+    {
+      "f": "Monte Carlo method",
+      "b": "Repeat a random experiment on a computer and count."
+    },
+    {
+      "f": "Standard error of a simulated chance",
+      "b": "√(p(1 − p)/N)."
+    },
+    {
+      "f": "Runs for SE = 0.05 at p = 0.5",
+      "b": "100."
+    },
+    {
+      "f": "Two kinds of error in a simulation",
+      "b": "Random error, which more runs reduce, and model error, which they do not."
+    },
+    {
+      "f": "σ of one fair die",
+      "b": "√(35/12) = 1.708."
+    },
+    {
+      "f": "Continuity correction",
+      "b": "Shift by 0.5 when a normal curve stands in for whole counts."
+    },
+    {
+      "f": "Mean of x̄",
+      "b": "The population mean μ."
+    },
+    {
+      "f": "Averages of 100 dice: standard error",
+      "b": "0.171."
+    },
+    {
+      "f": "Spreadsheet function for a random number",
+      "b": "RAND(), uniform between 0 and 1."
+    }
+  ]
+}

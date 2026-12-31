@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "מהירות נקודה ברדיוס r בגוף מסתובב:",
+      "opts": [
+        "⁦rω²⁩",
+        "⁦ω/r⁩",
+        "⁦r/ω⁩",
+        "rω"
+      ],
+      "ok": 3,
+      "why": "⁦v = rω⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגלי שיניים משולבים חולקים את אותה…",
+      "opts": [
+        "מספר שיניים",
+        "ω",
+        "מהירות מגע",
+        "רדיוס"
+      ],
+      "ok": 2,
+      "why": "⁦r₁ω₁ = r₂ω₂⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "מהי המהירות, ביחס לקרקע, של נקודת המגע של גלגל שמתגלגל בלי החלקה על רצפה קבועה?",
+      "opts": [
+        "0",
+        "2v",
+        "⁦rω²⁩",
+        "v"
+      ],
+      "ok": 0,
+      "why": "ללא החלקה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "1 rpm ב-⁦rad/s⁩ הוא בערך…",
+      "opts": [
+        "0.1047",
+        "60",
+        "1",
+        "6.28"
+      ],
+      "ok": 0,
+      "why": "⁦2π/60⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "מאוורר מסתובב ב־⁦1,200 rpm⁩. ב־⁦rad/s⁩ זה בערך…",
+      "ok": 1,
+      "why": "⁦1,200 × 2π/60 = 125.7 rad/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+      "srcName": "OpenStax University Physics Volume 1, 10.1",
+      "opts": [
+        "⁦20 rad/s⁩",
+        "⁦126 rad/s⁩",
+        "⁦1,200 rad/s⁩",
+        "⁦7,540 rad/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל מאיץ מ־⁦10 rad/s⁩ ל־⁦30 rad/s⁩ ב־⁦4.0 s⁩. מהי התאוצה הזוויתית הממוצעת שלו?",
+      "ok": 2,
+      "why": "⁦α = (30 − 10)/4.0 = 5.0 rad/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "⁦20 rad/s²⁩",
+        "⁦7.5 rad/s²⁩",
+        "⁦5.0 rad/s²⁩",
+        "⁦2.5 rad/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל מאיץ באופן אחיד מ־⁦10 rad/s⁩ ל־⁦30 rad/s⁩ ב־⁦4.0 s⁩. כמה סיבובים הוא משלים?",
+      "ok": 2,
+      "why": "θ ⁦=⁩ ω̄⁦t = 20 × 4.0 = 80 rad = 80/(2π) = 12.7⁩ סיבובים",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "⁦6.4⁩",
+        "⁦80⁩",
+        "⁦12.7⁩",
+        "⁦40⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "בדיסקה קשיחה שמסתובבת סביב ציר קבוע, איזה גודל משותף לכל הנקודות?",
+      "ok": 1,
+      "why": "המהירות הזוויתית מתארת את סיבוב הדיסקה; הגדלים הקוויים תלויים גם ברדיוס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "המרחק שעוברים בסיבוב אחד",
+        "מהירות זוויתית",
+        "גודל התאוצה הנורמלית",
+        "המהירות המשיקית"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "לנקודה במרחק ⁦0.20 m⁩ מהציר של דיסקה שמסתובבת ב־⁦15 rad/s⁩ יש מהירות של…",
+      "ok": 3,
+      "why": "⁦v = ωr = 15 × 0.20 = 3.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦75 m/s⁩",
+        "⁦0.013 m/s⁩",
+        "⁦45 m/s⁩",
+        "⁦3.0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל מתגלגל בלי החלקה על רצפה קבועה. איזו נקודה על ההיקף נמצאת לרגע במנוחה ביחס לרצפה?",
+      "ok": 2,
+      "why": "הנקודה הזאת היא המרכז הרגעי של מהירות אפס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "אף אחת",
+        "הנקודה העליונה",
+        "נקודת המגע עם הקרקע",
+        "המרכז"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל ברדיוס ⁦0.50 m⁩ מתגלגל בלי להחליק ב־⁦ω = 8.0 rad/s⁩. המרכז שלו נע ב…",
+      "ok": 1,
+      "why": "⁦v<sub>G</sub> = ωR = 8.0 × 0.50 = 4.0 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "⁦0.0625 m/s⁩",
+        "⁦4.0 m/s⁩",
+        "⁦8.0 m/s⁩",
+        "⁦16 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "סולם של ⁦2.0 m⁩ מחליק, והבסיס שלו מתרחק מהקיר ב־⁦1.0 m/s⁩. כשהבסיס במרחק ⁦1.2 m⁩ מהקיר, הראש יורד ב…",
+      "ok": 1,
+      "why": "הראש נמצא ב־⁦y = √(4 − 1.44) = 1.6 m⁩. מ־⁦x² + y² = L²⁩: ‏⁦xẋ + yẏ = 0⁩, ולכן ⁦ẏ = −1.2 × 1.0/1.6 = −0.75 m/s⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦0.6 m/s⁩",
+        "⁦0.75 m/s⁩",
+        "⁦1.33 m/s⁩",
+        "⁦1.0 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל שיניים ברדיוס ⁦0.10 m⁩ מניע גלגל שיניים ברדיוס ⁦0.30 m⁩. אם הקטן מסתובב ב־⁦600 rpm⁩, הגדול מסתובב ב…",
+      "ok": 3,
+      "why": "⁦ω₁r₁ = ω₂r₂: ω₂ = 600 × 0.10/0.30 = 200 rpm⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦300 rpm⁩",
+        "⁦1,800 rpm⁩",
+        "⁦600 rpm⁩",
+        "⁦200 rpm⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "בתנועה מישורית כללית, למרכז רגעי יש מהירות אפס באותו רגע. מה נובע מכך לגבי התאוצה שלו?",
+      "ok": 0,
+      "why": "מהירות אפס ברגע מסוים אינה מחייבת תאוצה אפס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "היא יכולה להיות שונה מאפס",
+        "הערך האפשרי היחיד שלה הוא g",
+        "היא חייבת להיות מכוונת לאורך קו המרכזים",
+        "היא חייבת להיות אפס"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "רצועה רצה בלי להחליק על גלגלת של ⁦0.40 m⁩ שמסתובבת ב־⁦25 rad/s⁩. מהירות הרצועה היא…",
+      "ok": 0,
+      "why": "⁦v = ωr = 25 × 0.40 = 10 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦10 m/s⁩",
+        "⁦62.5 m/s⁩",
+        "⁦0.016 m/s⁩",
+        "⁦25 m/s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "איבר המהירות היחסית ⁦ω × r<sub>B/A</sub>⁩ מכוון…",
+      "ok": 1,
+      "why": "מנקודת המבט של A, נקודה B נעה על מעגל סביב A.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "לאורך AB",
+        "בניצב לקו מ־A ל־B",
+        "לאורך ω",
+        "לכיוון A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "גלגל תנופה שמסתובב ב־⁦50 rad/s⁩ מאט ב־⁦2.0 rad/s²⁩ עד שהוא עוצר. זה לוקח לו…",
+      "ok": 3,
+      "why": "⁦0 = 50 − 2.0t⁩, ולכן ⁦t = 25 s⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "⁦50 s⁩",
+        "⁦100 s⁩",
+        "⁦12.5 s⁩",
+        "⁦25 s⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "לנקודה ברדיוס ⁦0.25 m⁩ יש ⁦α = 8.0 rad/s²⁩. התאוצה המשיקית שלה היא…",
+      "ok": 0,
+      "why": "⁦a<sub>t</sub> = αr = 8.0 × 0.25 = 2.0 m/s²⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦2.0 m/s²⁩",
+        "⁦0.5 m/s²⁩",
+        "⁦32 m/s²⁩",
+        "⁦64 m/s²⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "מה משותף ברגע נתון לכל הנקודות של גוף קשיח בהזזה טהורה?",
+      "ok": 3,
+      "why": "בהזזה טהורה אין סיבוב, ולכן איבר המהירות היחסית הסיבובי מתאפס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "מהירויות שונות שפרופורציוניות למרחק ממרכז השטח",
+        "תאוצה קווית אפס בכל מקרה",
+        "מהירות זוויתית שונה מאפס",
+        "אותו וקטור מהירות"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "קינמטיקה מישורית של גופים קשיחים",
+      "q": "הרוטור של טורבינת רוח מסתובב ב־⁦12 rpm⁩. קצה להב במרחק ⁦50 m⁩ מהטבור נע במהירות של בערך…",
+      "ok": 2,
+      "why": "⁦ω = 12 × 2π/60 = 1.257 rad/s; v = 1.257 × 50 = 62.8 m/s⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "⁦1.26 m/s⁩",
+        "⁦10.0 m/s⁩",
+        "⁦62.8 m/s⁩",
+        "⁦600 m/s⁩"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "הרכיב הנורמלי של התאוצה סביב ציר קבוע",
+      "b": "לנקודה שאינה על הציר יש רכיב פנימה גם במהירות זוויתית קבועה."
+    },
+    {
+      "f": "כיוון הסיבוב של גלגלי שיניים",
+      "b": "גלגלי שיניים בשילוב חיצוני הופכים את כיוון הסיבוב; רצועה פתוחה אינה הופכת אותו."
+    },
+    {
+      "f": "כיוון המהירות היחסית בגוף קשיח",
+      "b": "האיבר היחסי ⁦ω × r⁩ ניצב לווקטור שמחבר בין שתי הנקודות."
+    },
+    {
+      "f": "מרכז רגעי",
+      "b": "נקודה שמהירותה אפס ברגע נתון."
+    },
+    {
+      "f": "מגע גלגול שנייח לרגע",
+      "b": "על משטח קבוע ובלי החלקה, מהירות נקודת המגע ביחס לקרקע היא אפס."
+    },
+    {
+      "f": "סיבוב אחד לדקה",
+      "b": "⁦1 rpm⁩ שווה ל־⁦2π/60 rad/s⁩."
+    },
+    {
+      "f": "מהירות זוויתית",
+      "b": "⁦ω = dθ/dt (rad/s)⁩"
+    },
+    {
+      "f": "תאוצה זוויתית",
+      "b": "⁦α = dω/dt (rad/s²)⁩"
+    },
+    {
+      "f": "α קבועה",
+      "b": "⁦ω = ω₀ + αt,  θ = ω₀t + ½αt²,  ω² = ω₀² + 2αθ⁩"
+    },
+    {
+      "f": "תאוצה משיקית בסיבוב סביב ציר קבוע",
+      "b": "עבור תאוצה זוויתית נתונה, הרכיב המשיקי פרופורציוני לרדיוס."
+    },
+    {
+      "f": "תאוצה נורמלית בסיבוב סביב ציר קבוע",
+      "b": "כש־ω אינה משתנה, לנקודה רחוקה פי שניים מהציר יש תאוצה פנימה גדולה פי שניים."
+    },
+    {
+      "f": "המרת סיבובים",
+      "b": "שלושה סיבובים הם 6π רדיאנים."
+    },
+    {
+      "f": "העתקה",
+      "b": "כל קו בגוף שומר על הכיוון שלו: ⁦ω = 0⁩"
+    },
+    {
+      "f": "מהירות משיקית בסיבוב סביב ציר קבוע",
+      "b": "ב־ω קבועה, נקודה רחוקה פי שניים מהציר נעה מהר פי שניים."
+    },
+    {
+      "f": "תנועה מישורית כללית",
+      "b": "העתקה וסיבוב יחד, כמו גלגל מתגלגל או מוט מחבר"
+    },
+    {
+      "f": "המהירות של שתי נקודות בהזזה",
+      "b": "בהזזה טהורה, המהירות היחסית בין כל שתי נקודות היא אפס."
+    },
+    {
+      "f": "תאוצה יחסית בגוף קשיח",
+      "b": "⁦a<sub>B</sub> = a<sub>A</sub> + α × r<sub>B/A</sub> − ω²r<sub>B/A</sub>⁩"
+    },
+    {
+      "f": "גלגול בלי החלקה",
+      "b": "⁦v<sub>G</sub> = ωR,  a<sub>G</sub> = αR⁩"
+    },
+    {
+      "f": "ראש של גלגל מתגלגל",
+      "b": "נע ב־⁦2v<sub>G</sub>⁩"
+    },
+    {
+      "f": "רצועה או גלגלי שיניים משולבים",
+      "b": "⁦ω₁r₁ = ω₂r₂⁩"
+    }
+  ]
+}

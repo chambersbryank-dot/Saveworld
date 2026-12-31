@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Jacobi iteration updates each unknown from…",
+      "opts": [
+        "the newest values available",
+        "the inverse of the matrix",
+        "random starting values",
+        "the values of the previous step"
+      ],
+      "ok": 3,
+      "why": "That is why all its updates can be done at the same time.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "How does Gauss–Seidel differ from Jacobi?",
+      "opts": [
+        "It uses new values as soon as they exist",
+        "It needs the eigenvalues first",
+        "It never needs a starting guess",
+        "It works only for 2 × 2 systems"
+      ],
+      "ok": 0,
+      "why": "The later unknowns in a sweep already use the improved ones.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "An iterative method converges from every start exactly when its iteration matrix has…",
+      "opts": [
+        "determinant equal to 1",
+        "only positive entries",
+        "spectral radius below 1",
+        "an even number of rows"
+      ],
+      "ok": 2,
+      "why": "The error is multiplied by that matrix each step.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Which matrix is strictly diagonally dominant?",
+      "opts": [
+        "[[3, 4], [1, 6]]",
+        "[[1, 2], [3, 1]]",
+        "[[2, 2], [1, 4]]",
+        "[[5, 2], [1, 3]]"
+      ],
+      "ok": 3,
+      "why": "5 > 2 and 3 > 1. The others fail in at least one row.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Strict diagonal dominance is, for convergence of Jacobi…",
+      "opts": [
+        "required, but not enough",
+        "enough, but not required",
+        "of no use",
+        "the same as symmetry"
+      ],
+      "ok": 1,
+      "why": "Some matrices without it still converge.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "ρ = 0.1. After 4 steps the error has shrunk by a factor of about…",
+      "opts": [
+        "40",
+        "4",
+        "1,000",
+        "10,000"
+      ],
+      "ok": 3,
+      "why": "0.1⁴ = 10⁻⁴.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "A 2 × 2 system has ρ<sub>J</sub> = 0.3. Its Gauss–Seidel spectral radius is…",
+      "opts": [
+        "0.09",
+        "0.15",
+        "0.3",
+        "0.6"
+      ],
+      "ok": 0,
+      "why": "For 2 × 2 systems, ρ<sub>GS</sub> = ρ<sub>J</sub>².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "What is a sparse matrix?",
+      "opts": [
+        "One with only a few rows",
+        "One with no inverse",
+        "One with mostly zero entries",
+        "One with very small entries"
+      ],
+      "ok": 2,
+      "why": "Grid problems give only a few nonzeros in each row.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Why do large grid problems use iterative solvers?",
+      "opts": [
+        "They give the exact answer in one step",
+        "They need no computer memory",
+        "They keep only the nonzero entries",
+        "They work for any matrix"
+      ],
+      "ok": 2,
+      "why": "Elimination would fill in many of the zeros.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "One Jacobi step from (0, 0) on 2x + y = 6, x + 3y = 9 gives…",
+      "opts": [
+        "x = 3, y = 3",
+        "x = 6, y = 9",
+        "x = 2, y = 2",
+        "x = 3, y = 2"
+      ],
+      "ok": 0,
+      "why": "x = 6/2 and y = 9/3.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "One Gauss–Seidel step from (0, 0) on 2x + y = 6, x + 3y = 9 gives…",
+      "opts": [
+        "x = 1.5, y = 2.5",
+        "x = 3, y = 2",
+        "x = 2, y = 3",
+        "x = 3, y = 3"
+      ],
+      "ok": 1,
+      "why": "x = 6/2 = 3, then y = (9 − 3)/3 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "The residual is zero. What does that mean?",
+      "opts": [
+        "The method has diverged",
+        "The equations are met exactly",
+        "The matrix is singular",
+        "The spectral radius is 1"
+      ],
+      "ok": 1,
+      "why": "r = b − Ax = 0.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "A million-unknown grid matrix has 5 nonzeros per row. How many nonzeros does it have?",
+      "opts": [
+        "1 million",
+        "5 million",
+        "10¹²",
+        "25 million"
+      ],
+      "ok": 1,
+      "why": "Five for each of a million rows.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Why is a small change between two steps not proof of convergence?",
+      "opts": [
+        "The residual never shrinks",
+        "The change is always zero",
+        "Rounding makes every step large",
+        "Slow methods also take small steps"
+      ],
+      "ok": 3,
+      "why": "With ρ close to 1 the steps are small while the error is still large.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Iterations on a linear system grow without limit. The most likely cause is…",
+      "opts": [
+        "a spectral radius above 1",
+        "too many digits in the data",
+        "a residual that is too small",
+        "a starting guess of zero"
+      ],
+      "ok": 0,
+      "why": "Try reordering the equations or another method.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "Which method is easiest to run on many processors at once?",
+      "opts": [
+        "Gauss–Seidel",
+        "Back substitution",
+        "Bisection",
+        "Jacobi"
+      ],
+      "ok": 3,
+      "why": "Each unknown needs only old values, so all can be updated together.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "ρ = 0.5. How many steps cut the error by about 1000?",
+      "opts": [
+        "20",
+        "10",
+        "3",
+        "100"
+      ],
+      "ok": 1,
+      "why": "0.5¹⁰ = 1/1024.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "A good stopping test compares ‖b − Ax‖ with…",
+      "opts": [
+        "the first guess",
+        "‖A‖²",
+        "‖b‖",
+        "the number of unknowns"
+      ],
+      "ok": 2,
+      "why": "It makes the test independent of the units and size of b.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "A forecast grid has 3 million columns and 100 layers. How many cells does it have?",
+      "opts": [
+        "3 billion",
+        "103 million",
+        "300 million",
+        "30 million"
+      ],
+      "ok": 2,
+      "why": "3 × 10⁶ × 100 = 3 × 10⁸.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Iterative Solvers: Jacobi, Gauss–Seidel and Convergence",
+      "q": "What is fill-in?",
+      "opts": [
+        "New nonzeros created by elimination",
+        "Rounding of the last digit",
+        "Zeros added to pad a matrix",
+        "Extra rows for boundary values"
+      ],
+      "ok": 0,
+      "why": "It is why elimination can need far more memory than the original sparse matrix.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Jacobi iteration",
+      "b": "Update every unknown from the previous step’s values."
+    },
+    {
+      "f": "Gauss–Seidel iteration",
+      "b": "Update with the newest values at once."
+    },
+    {
+      "f": "Convergence test for an iterative solver",
+      "b": "Spectral radius ρ < 1."
+    },
+    {
+      "f": "Strict diagonal dominance",
+      "b": "|a<sub>ii</sub>| is larger than the sum of the other sizes in its row, for every row."
+    },
+    {
+      "f": "What strict dominance guarantees",
+      "b": "Jacobi and Gauss–Seidel converge from any start."
+    },
+    {
+      "f": "Spectral radius",
+      "b": "The largest size of any eigenvalue."
+    },
+    {
+      "f": "Error after k steps",
+      "b": "About ρᵏ times the starting error."
+    },
+    {
+      "f": "ρ<sub>GS</sub> for a 2 × 2 system",
+      "b": "ρ<sub>J</sub>²."
+    },
+    {
+      "f": "Residual vector",
+      "b": "r = b − Ax."
+    },
+    {
+      "f": "Sparse matrix",
+      "b": "Mostly zeros; store only the nonzeros."
+    },
+    {
+      "f": "Fill-in",
+      "b": "New nonzeros made during elimination."
+    },
+    {
+      "f": "Relative residual test",
+      "b": "‖b − Ax‖/‖b‖ below a tolerance."
+    },
+    {
+      "f": "Sweep",
+      "b": "One update of every unknown."
+    },
+    {
+      "f": "Why Jacobi suits parallel computers",
+      "b": "All its updates can run at the same time."
+    },
+    {
+      "f": "Steps to cut the error by 10⁶ at ρ = 1/12",
+      "b": "About 6."
+    },
+    {
+      "f": "If a Jacobi run diverges",
+      "b": "Try reordering the equations so the diagonal dominates."
+    },
+    {
+      "f": "GFS vertical layers",
+      "b": "127."
+    },
+    {
+      "f": "Columns on a 13 km global grid",
+      "b": "About 3.0 million."
+    },
+    {
+      "f": "Cells with 127 layers at 13 km",
+      "b": "About 383 million."
+    },
+    {
+      "f": "Nonzeros in a full matrix for 383 million unknowns",
+      "b": "About 1.5 × 10¹⁷ entries, which is why sparse methods are used."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "En un planeo estacionario sin empuje, ¿qué fuerza equilibra la resistencia a lo largo de la trayectoria?",
+      "opts": [
+        "Una componente de la sustentación",
+        "Una componente del peso",
+        "La inercia del aire",
+        "Un empuje de las alas"
+      ],
+      "ok": 1,
+      "why": "D = W sin γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "En un planeo estacionario, tan γ es igual a…",
+      "opts": [
+        "D/L",
+        "W/L",
+        "L/D",
+        "L/W"
+      ],
+      "ok": 0,
+      "why": "Divide D = W sin γ entre L = W cos γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un planeador con L/D = 25 parte de 800 m en aire en calma. Recorre unos…",
+      "opts": [
+        "25 km",
+        "20 km",
+        "32 km",
+        "3.2 km"
+      ],
+      "ok": 1,
+      "why": "800 × 25 = 20 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "La mayor distancia de planeo en aire en calma se vuela a…",
+      "opts": [
+        "V<sub>mp</sub>",
+        "la velocidad de pérdida",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> es la velocidad de (L/D)max.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Sin corrientes ascendentes, el mayor tiempo en el aire se consigue a…",
+      "opts": [
+        "V<sub>A</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 1,
+      "why": "La velocidad de descenso es la potencia requerida dividida por el peso, así que es mínima a V<sub>mp</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un velero vuela a 36 m/s con L/D = 45. Su velocidad de descenso es de unos…",
+      "opts": [
+        "1.62 m/s",
+        "1.25 m/s",
+        "0.80 m/s",
+        "0.45 m/s"
+      ],
+      "ok": 2,
+      "why": "36/45 = 0.80 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un ángulo de planeo de 2.0° corresponde a una L/D de alrededor de…",
+      "opts": [
+        "29",
+        "2",
+        "50",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1/tan 2.0° = 28.6.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Añadir lastre de agua a un velero cambia su mejor relación de planeo…",
+      "opts": [
+        "hasta cero",
+        "casi nada",
+        "en un factor de 2",
+        "en proporción al peso"
+      ],
+      "ok": 1,
+      "why": "(L/D)max depende de la polar de resistencia, no del peso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un velero un 44 % más pesado tiene una velocidad de mejor planeo…",
+      "opts": [
+        "un 20 % mayor",
+        "un 44 % mayor",
+        "un 20 % menor",
+        "la misma"
+      ],
+      "ok": 0,
+      "why": "√1.44 = 1.20.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "¿Por qué los veleros de competición llevan lastre de agua en días de ascendencias fuertes?",
+      "opts": [
+        "Para planear con una relación mucho mejor",
+        "Para descender más despacio",
+        "Para planear con la misma relación pero más rápido",
+        "Para bajar la velocidad de pérdida"
+      ],
+      "ok": 2,
+      "why": "El coste es una mayor velocidad de descenso, que unas ascendencias fuertes pueden compensar.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Con viento de frente, la mejor velocidad para la distancia sobre el suelo es…",
+      "opts": [
+        "la velocidad de pérdida",
+        "más lenta que V<sub>mp</sub>",
+        "más rápida que V<sub>md</sub>",
+        "exactamente V<sub>md</sub>"
+      ],
+      "ok": 2,
+      "why": "Volar más rápido reduce el tiempo que el viento tiene para empujar el avión hacia atrás.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Levantar el morro por debajo de la velocidad de mejor planeo hace el planeo…",
+      "opts": [
+        "horizontal",
+        "igual",
+        "más tendido",
+        "más empinado"
+      ],
+      "ok": 3,
+      "why": "La resistencia inducida aumenta, así que L/D baja.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Con el mismo peso y la misma L/D, la velocidad de descenso a mayor altitud es…",
+      "opts": [
+        "menor, porque el aire es más ligero",
+        "cero por encima de 11 km",
+        "igual a cualquier altitud",
+        "mayor, porque la velocidad verdadera es mayor"
+      ],
+      "ok": 3,
+      "why": "w ≈ V/(L/D), y la velocidad verdadera va como 1/√σ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un planeador desciende a 1.0 m/s en aire en calma y vuela en aire que sube a 1.5 m/s. El planeador…",
+      "opts": [
+        "se mantiene a la misma altura",
+        "desciende a 0.5 m/s",
+        "asciende a 0.5 m/s",
+        "asciende a 2.5 m/s"
+      ],
+      "ok": 2,
+      "why": "Su movimiento respecto al suelo suma el movimiento del aire: 1.5 − 1.0 = 0.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un avión con motor y (L/D)max = 17 está a 10 km. En aire en calma podría planear como máximo unos…",
+      "opts": [
+        "58 km",
+        "170 km",
+        "1700 km",
+        "17 km"
+      ],
+      "ok": 1,
+      "why": "10 × 17 = 170 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "En aire en calma, la mejor relación de planeo se lee en una gráfica de velocidad de descenso frente a velocidad…",
+      "opts": [
+        "midiendo el área bajo la curva",
+        "hallando la menor velocidad de descenso",
+        "hallando la mayor velocidad",
+        "trazando una tangente desde el origen"
+      ],
+      "ok": 3,
+      "why": "La tangente da el menor w/V, que es la mayor L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Los hermanos Wright hallaban un ángulo de planeo volando en paralelo a una duna, porque entonces…",
+      "opts": [
+        "la velocidad respecto al aire iguala al viento",
+        "la sustentación iguala al empuje",
+        "la resistencia se hace cero",
+        "el ángulo de planeo iguala a la pendiente"
+      ],
+      "ok": 3,
+      "why": "La NASA describe este método para sus planeadores de 1900 a 1902.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "El viento de cola hace que la trayectoria de planeo sobre el suelo sea…",
+      "opts": [
+        "más tendido",
+        "igual",
+        "vertical",
+        "más empinado"
+      ],
+      "ok": 0,
+      "why": "Se recorre más suelo en el mismo tiempo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "Un planeador que pesa 4000 N tiene 100 N de resistencia en un planeo estacionario. Su L/D es de alrededor de…",
+      "opts": [
+        "40",
+        "400",
+        "100",
+        "4"
+      ],
+      "ok": 0,
+      "why": "Para ángulos pequeños L ≈ W, así que 4000/100 = 40.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "El vuelo planeado",
+      "q": "¿Qué cambio de diseño reduce más directamente la velocidad de descenso mínima?",
+      "opts": [
+        "Una envergadura menor",
+        "Un peso mayor",
+        "Un C<sub>D0</sub> mayor",
+        "Una carga alar menor"
+      ],
+      "ok": 3,
+      "why": "La velocidad de descenso va como √(W/S) para la misma polar de resistencia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equilibrio de fuerzas en planeo",
+      "b": "D = W sin γ y L = W cos γ."
+    },
+    {
+      "f": "Fórmula del ángulo de planeo",
+      "b": "tan γ = 1/(L/D)."
+    },
+    {
+      "f": "Distancia de planeo en aire en calma",
+      "b": "d = h(L/D)."
+    },
+    {
+      "f": "Fórmula de la velocidad de descenso",
+      "b": "w ≈ V/(L/D), para ángulos pequeños."
+    },
+    {
+      "f": "Velocidad para planear más lejos",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocidad para planear más tiempo",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Peso y mejor relación de planeo",
+      "b": "Sin cambios; solo aumenta la velocidad, como √W."
+    },
+    {
+      "f": "Viento de frente y planeo",
+      "b": "Menor distancia sobre el suelo; vuela algo más rápido que V<sub>md</sub>."
+    },
+    {
+      "f": "Viento de cola y planeo",
+      "b": "Mayor distancia sobre el suelo."
+    },
+    {
+      "f": "Alargar un planeo levantando el morro",
+      "b": "No funciona por debajo de la velocidad de mejor planeo; la trayectoria se hace más empinada."
+    },
+    {
+      "f": "Ángulo de planeo con L/D = 40",
+      "b": "1.43°."
+    },
+    {
+      "f": "Ángulo de planeo con L/D = 10",
+      "b": "5.71°."
+    },
+    {
+      "f": "Por qué llevar lastre de agua",
+      "b": "La misma relación de planeo a mayor velocidad."
+    },
+    {
+      "f": "El coste del lastre de agua",
+      "b": "Mayor velocidad de descenso y de pérdida."
+    },
+    {
+      "f": "Carga alar",
+      "b": "Peso dividido por la superficie alar, W/S."
+    },
+    {
+      "f": "Tangente en una gráfica de velocidad de descenso",
+      "b": "Una tangente desde el origen toca en la velocidad de mejor planeo."
+    },
+    {
+      "f": "Planeador en aire ascendente",
+      "b": "Régimen de ascenso = velocidad ascendente del aire − velocidad de descenso."
+    },
+    {
+      "f": "Planificar un planeo con el motor parado",
+      "b": "Usa la velocidad de mejor planeo y deja un margen para virajes y viento."
+    },
+    {
+      "f": "Planeo del avión comercial de ejemplo desde 10 km",
+      "b": "166.7 km en aire en calma."
+    },
+    {
+      "f": "C<sub>L</sub> de descenso mínimo",
+      "b": "√(3C<sub>D0</sub>/K), si el ala puede alcanzarlo."
+    }
+  ]
+}

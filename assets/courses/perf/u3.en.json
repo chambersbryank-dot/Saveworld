@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "In level flight, the thrust required equals…",
+      "opts": [
+        "weight",
+        "power",
+        "lift",
+        "drag"
+      ],
+      "ok": 3,
+      "why": "The horizontal forces balance.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Along the thrust-required curve, parasite drag grows as…",
+      "opts": [
+        "1/V²",
+        "V²",
+        "√V",
+        "V³"
+      ],
+      "ok": 1,
+      "why": "It is ½ρV²SC<sub>D0</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "At fixed weight, induced drag in level flight changes with speed as…",
+      "opts": [
+        "a constant",
+        "V",
+        "V²",
+        "1/V²"
+      ],
+      "ok": 3,
+      "why": "It is 2KW²/(ρV²S).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "At the minimum-drag speed, induced and parasite drag are…",
+      "opts": [
+        "in the ratio 1 to 3",
+        "equal",
+        "in the ratio 3 to 1",
+        "both zero"
+      ],
+      "ok": 1,
+      "why": "This is also the (L/D)max condition.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "At the minimum-power speed, induced drag is…",
+      "opts": [
+        "zero",
+        "equal to parasite drag",
+        "three times parasite drag",
+        "one third of parasite drag"
+      ],
+      "ok": 2,
+      "why": "Minimizing drag times speed moves the balance toward lower speed.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "V<sub>mp</sub> is about what fraction of V<sub>md</sub>?",
+      "opts": [
+        "0.87",
+        "0.50",
+        "0.76",
+        "1.32"
+      ],
+      "ok": 2,
+      "why": "3^(−¼) = 0.760.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "At V<sub>mp</sub>, L/D is what fraction of (L/D)max?",
+      "opts": [
+        "0.866",
+        "0.500",
+        "0.760",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "It is √3/2 for a parabolic polar.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "An aircraft has 40 kN of drag at 100 m/s. The power required is…",
+      "opts": [
+        "40 MW",
+        "4.0 MW",
+        "2.5 MW",
+        "0.4 MW"
+      ],
+      "ok": 1,
+      "why": "P = DV = 40,000 × 100 = 4,000,000 W.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "If weight falls to 81% at the same altitude, V<sub>md</sub> becomes…",
+      "opts": [
+        "66% of its old value",
+        "81% of its old value",
+        "110% of its old value",
+        "90% of its old value"
+      ],
+      "ok": 3,
+      "why": "V<sub>md</sub> goes as √W, and √0.81 = 0.90.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Climbing to where σ = 0.25 changes the true V<sub>md</sub> by a factor of…",
+      "opts": [
+        "4",
+        "1/2",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "True speed at the same C<sub>L</sub> goes as 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "With small Mach effects, the least drag at 10 km compared with sea level at the same weight is…",
+      "opts": [
+        "the same",
+        "zero",
+        "much larger",
+        "much smaller"
+      ],
+      "ok": 0,
+      "why": "D<sub>min</sub> = W/(L/D)max does not contain density.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "The least power required at altitude, compared with sea level at the same weight, is…",
+      "opts": [
+        "the same",
+        "lower",
+        "higher",
+        "zero"
+      ],
+      "ok": 2,
+      "why": "The drag is the same but the true speed is higher.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Greatest level speed is found where…",
+      "opts": [
+        "the wing stalls",
+        "available thrust equals required thrust",
+        "drag is least",
+        "lift equals drag"
+      ],
+      "ok": 1,
+      "why": "Beyond that speed drag is larger than the thrust available.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "A first model of a propeller aircraft takes which quantity as constant with speed?",
+      "opts": [
+        "Lift coefficient",
+        "Drag",
+        "Power available",
+        "Thrust available"
+      ],
+      "ok": 2,
+      "why": "Thrust is then P/V and falls as speed rises.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "A propeller gives 90 kW of thrust power at 45 m/s. Its thrust is…",
+      "opts": [
+        "20,000 N",
+        "4050 N",
+        "500 N",
+        "2000 N"
+      ],
+      "ok": 3,
+      "why": "T = P/V = 90,000/45 = 2000 N.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "On the back side of the drag curve, slowing down at fixed thrust makes the aircraft…",
+      "opts": [
+        "lose all induced drag",
+        "slow down further",
+        "climb steadily",
+        "return to its old speed"
+      ],
+      "ok": 1,
+      "why": "Drag rises as speed falls, so the speed error grows.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Doubling the zero-lift drag coefficient moves V<sub>md</sub>…",
+      "opts": [
+        "to a higher speed",
+        "nowhere",
+        "to a lower speed",
+        "above V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> goes as (K/C<sub>D0</sub>)^¼.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Laminar-flow designs lower the thrust required mainly by reducing…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "C<sub>Lmax</sub>",
+        "weight",
+        "the speed of sound"
+      ],
+      "ok": 0,
+      "why": "Laminar boundary layers have less friction.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "A jet flies at V<sub>md</sub>. Its fuel flow at constant c is…",
+      "opts": [
+        "the least for level flight",
+        "zero",
+        "independent of drag",
+        "the most for level flight"
+      ],
+      "ok": 0,
+      "why": "Fuel flow is cT, and T = D is least at V<sub>md</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Thrust and Power Required",
+      "q": "Which speed matters most for a propeller aircraft that must stay in the air longest?",
+      "opts": [
+        "V<sub>mp</sub>",
+        "Stall speed",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "Propeller fuel flow follows power, which is least at V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Thrust required",
+      "b": "Equal to drag in level flight."
+    },
+    {
+      "f": "Parasite part of drag",
+      "b": "½ρV²SC<sub>D0</sub>, growing as V²."
+    },
+    {
+      "f": "Induced part of drag",
+      "b": "2KW²/(ρV²S), falling as 1/V²."
+    },
+    {
+      "f": "Minimum-drag speed",
+      "b": "V<sub>md</sub> = √(2W/(ρS)) (K/C<sub>D0</sub>)^¼."
+    },
+    {
+      "f": "Minimum-power speed",
+      "b": "V<sub>mp</sub> = V<sub>md</sub>/3^¼ = 0.760V<sub>md</sub>."
+    },
+    {
+      "f": "L/D at V<sub>mp</sub>",
+      "b": "0.866 of (L/D)max."
+    },
+    {
+      "f": "Drag balance at V<sub>mp</sub>",
+      "b": "Induced drag is three times parasite drag."
+    },
+    {
+      "f": "Power required",
+      "b": "P<sub>R</sub> = T<sub>R</sub> V."
+    },
+    {
+      "f": "V<sub>md</sub> and weight",
+      "b": "V<sub>md</sub> goes as √W."
+    },
+    {
+      "f": "V<sub>md</sub> and altitude",
+      "b": "True V<sub>md</sub> goes as 1/√σ."
+    },
+    {
+      "f": "Least drag and altitude",
+      "b": "Unchanged at the same weight, with small Mach effects."
+    },
+    {
+      "f": "Least power and altitude",
+      "b": "Goes as 1/√σ, so it rises."
+    },
+    {
+      "f": "Simple jet model",
+      "b": "Thrust constant with speed, falling with density."
+    },
+    {
+      "f": "Simple propeller model",
+      "b": "Power constant with speed, so T = P/V."
+    },
+    {
+      "f": "Greatest level speed",
+      "b": "Where thrust available equals thrust required."
+    },
+    {
+      "f": "Back side of the drag curve",
+      "b": "Speeds below V<sub>md</sub>, where slowing raises drag."
+    },
+    {
+      "f": "Speed stability",
+      "b": "Above V<sub>md</sub>, a small speed change tends to correct itself at fixed thrust."
+    },
+    {
+      "f": "Sample airliner V<sub>md</sub> at sea level",
+      "b": "109.6 m/s."
+    },
+    {
+      "f": "Sample airliner V<sub>mp</sub> at sea level",
+      "b": "83.3 m/s."
+    },
+    {
+      "f": "Laminar flow in this unit",
+      "b": "Lowers C<sub>D0</sub>, so it lowers thrust required."
+    }
+  ]
+}

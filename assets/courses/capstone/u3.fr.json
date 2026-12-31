@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Pourquoi le dimensionnement demande-t-il plusieurs tours ?",
+      "opts": [
+        "Chaque tour utilise un drone différent",
+        "La batterie dépend de la masse, et la masse de la batterie",
+        "Les règles demandent trois tours",
+        "L’ordinateur est trop lent pour tout faire d’un coup"
+      ],
+      "ok": 1,
+      "why": "On entre dans le cercle avec une estimation, puis on la corrige.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Une boucle de dimensionnement donne 5 kg, 7 kg, 10 kg, 14 kg… Qu’est-ce que cela signifie ?",
+      "opts": [
+        "La batterie est trop grosse",
+        "La conception ne se boucle pas",
+        "La réponse est 14 kg",
+        "La première estimation était parfaite"
+      ],
+      "ok": 1,
+      "why": "Chaque tour ajoute plus que le précédent, donc la valeur ne se stabilise jamais.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Les pièces fixes pèsent 2.0 kg, et les parties qui grandissent prennent 60 % du total. Le total est de…",
+      "opts": [
+        "5.0 kg",
+        "1.2 kg",
+        "3.2 kg",
+        "3.3 kg"
+      ],
+      "ok": 0,
+      "why": "2.0/(1 − 0.60) = 5.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Pourquoi la formule d’autonomie des avions de ligne ne convient-elle pas à un drone à batterie ?",
+      "opts": [
+        "Un drone n’a pas d’ailes",
+        "Une batterie ne s’allège pas en se vidant",
+        "Les avions de ligne volent la nuit",
+        "Les batteries contiennent plus d’énergie que le carburant"
+      ],
+      "ok": 1,
+      "why": "La formule repose sur le poids du carburant brûlé.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Une batterie de 2.0 kg fournit 120 Wh utilisables par kilogramme. Combien de temps peut-elle alimenter une charge de 240 W ?",
+      "opts": [
+        "1 heure",
+        "30 minutes",
+        "2 heures",
+        "4 heures"
+      ],
+      "ok": 0,
+      "why": "240 Wh/240 W = 1 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Une batterie est donnée pour 150 Wh/kg, mais l’équipe compte sur 120 Wh/kg. Pourquoi ?",
+      "opts": [
+        "L’étiquette est toujours fausse",
+        "Les batteries vieilles et froides fournissent moins",
+        "Le chargeur utilise le reste",
+        "Cela rend le drone plus rapide"
+      ],
+      "ok": 1,
+      "why": "Une conception doit aussi fonctionner par temps froid, la deuxième année.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "La finesse d’un drone double. À même masse et même vitesse, la puissance contre la traînée…",
+      "opts": [
+        "tombe à un quart de sa valeur",
+        "reste la même",
+        "double",
+        "est divisée par deux"
+      ],
+      "ok": 3,
+      "why": "Une traînée deux fois plus faible demande deux fois moins de puissance.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Que devient le pixel au sol d’une caméra quand on relève l’orbite de 10 % ?",
+      "opts": [
+        "Il ne change pas",
+        "Il diminue de 10 %",
+        "Il augmente de 21 %",
+        "Il augmente de 10 %"
+      ],
+      "ok": 3,
+      "why": "La taille du pixel est proportionnelle à l’altitude.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Qu’est-ce qui ralentit un satellite à 500 km ?",
+      "opts": [
+        "Les ondes radio venues du sol",
+        "L’attraction de la Lune",
+        "Un air très ténu",
+        "La lumière du Soleil sur la caméra"
+      ],
+      "ok": 2,
+      "why": "Il y a peu d’air, mais le satellite le rencontre à plus de 7 km/s.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Le Soleil devient plus actif. Un satellite en orbite basse…",
+      "opts": [
+        "va plus vite et monte",
+        "reste plus longtemps en orbite",
+        "n’est pas affecté",
+        "redescend plus tôt"
+      ],
+      "ok": 3,
+      "why": "La haute atmosphère se dilate, donc la traînée augmente.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Deux satellites ont la même forme et la même orbite. L’un est deux fois plus lourd. Lequel reste le plus longtemps en orbite ?",
+      "opts": [
+        "Le léger",
+        "Le lourd",
+        "Celui qui a été lancé en premier",
+        "Les deux autant"
+      ],
+      "ok": 1,
+      "why": "La traînée est la même, mais elle ralentit deux fois moins le lourd.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Pourquoi un satellite mettrait-il ses panneaux face à l’écoulement à la fin de sa mission ?",
+      "opts": [
+        "Pour charger sa batterie",
+        "Pour prendre de meilleures images",
+        "Pour éviter la Lune",
+        "Pour redescendre plus tôt"
+      ],
+      "ok": 3,
+      "why": "Plus de surface signifie plus de traînée.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "De trois options, un satellite à 550 km resterait le plus longtemps en orbite. Pourquoi l’a-t-on écarté ?",
+      "opts": [
+        "Ses pixels étaient trop grands",
+        "Sa masse était trop faible",
+        "Il était impossible de l’atteindre",
+        "Il volerait trop vite"
+      ],
+      "ok": 0,
+      "why": "À 550 km, un pixel couvre 61.1 m, et la limite est de 60 m.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Les composants occupent 2.4U d’un satellite 3U. La marge de volume, (3 − 2.4)/2.4, est de…",
+      "opts": [
+        "80 %",
+        "20 %",
+        "60 %",
+        "25 %"
+      ],
+      "ok": 3,
+      "why": "0.6/2.4 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Qu’est-ce qu’une version de référence ?",
+      "opts": [
+        "Le dessous de l’aile",
+        "L’orbite la plus basse autorisée",
+        "La seule version actuelle de la conception",
+        "La première idée, qui ne change jamais"
+      ],
+      "ok": 2,
+      "why": "Elle peut changer, mais à un seul endroit et avec une note.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Quel élément d’un drone de relevé n’augmente PAS quand la durée de vol double ?",
+      "opts": [
+        "La batterie",
+        "La masse totale",
+        "La caméra",
+        "La cellule"
+      ],
+      "ok": 2,
+      "why": "La caméra prend les mêmes photos. Le reste doit porter plus de batterie.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Une orbite dure 90 minutes. Combien d’orbites tiennent en un jour ?",
+      "opts": [
+        "16",
+        "15",
+        "24",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1 440/90 = 16.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Dans la formule de l’orbite T = 2π√(r³/μ), r se mesure depuis…",
+      "opts": [
+        "la station au sol",
+        "le sommet de l’atmosphère",
+        "le centre de la Terre",
+        "la surface de la Terre"
+      ],
+      "ok": 2,
+      "why": "Ajoutez le rayon de la Terre à l’altitude.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Pourquoi vérifier une boucle de dimensionnement avec une formule directe ?",
+      "opts": [
+        "Deux chemins vers une même réponse révèlent les erreurs",
+        "La formule est toujours fausse",
+        "Cela change le résultat",
+        "Cela remplace les hypothèses"
+      ],
+      "ok": 0,
+      "why": "Une faute sur un chemin apparaît rarement sur l’autre.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Premier dimensionnement",
+      "q": "Une conception respecte tout juste une limite dans un air moyen. Que l’équipe doit-elle vérifier ensuite ?",
+      "opts": [
+        "Le même cas encore une fois",
+        "La couleur des panneaux",
+        "Un mauvais cas et un bon cas",
+        "Seulement le meilleur cas"
+      ],
+      "ok": 2,
+      "why": "La valeur réelle ne sera pas la moyenne.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Cercle du dimensionnement",
+      "b": "Plus de masse demande plus de batterie, et plus de batterie ajoute de la masse."
+    },
+    {
+      "f": "« La conception se boucle »",
+      "b": "La boucle se stabilise, et le résultat respecte la limite."
+    },
+    {
+      "f": "« La conception s’emballe »",
+      "b": "Chaque tour ajoute davantage. Les parts qui grandissent approchent de 100 %."
+    },
+    {
+      "f": "Masse totale à partir des parts",
+      "b": "Masse fixe/(1 − somme des parts)."
+    },
+    {
+      "f": "Part k de la batterie",
+      "b": "k = g V t/((L/D) η e)."
+    },
+    {
+      "f": "Batterie et avion de ligne",
+      "b": "Le carburant se consume. Une batterie garde son poids."
+    },
+    {
+      "f": "Énergie utilisable",
+      "b": "Ce que fournit encore une batterie vieille et froide."
+    },
+    {
+      "f": "Ce qui fixe la taille du drone",
+      "b": "La durée de vol à la vitesse de relevé."
+    },
+    {
+      "f": "Ce que fixe l’altitude de l’orbite",
+      "b": "Taille du pixel, période orbitale, ombre et temps en orbite."
+    },
+    {
+      "f": "Période orbitale",
+      "b": "T = 2π √(r³/μ), avec r depuis le centre de la Terre."
+    },
+    {
+      "f": "Une orbite à 520 km",
+      "b": "95.0 minutes, environ 15 orbites par jour."
+    },
+    {
+      "f": "Temps en orbite plus long",
+      "b": "Plus de masse, moins de surface ou un air plus ténu."
+    },
+    {
+      "f": "Soleil actif",
+      "b": "Dilate la haute atmosphère et fait redescendre les satellites plus tôt."
+    },
+    {
+      "f": "Trop bas, trop haut",
+      "b": "Trop bas : il retombe tôt. Trop haut : de grands pixels, et des débris pendant des années."
+    },
+    {
+      "f": "Version de référence",
+      "b": "Une seule version actuelle, modifiée à un seul endroit, avec une note."
+    },
+    {
+      "f": "Marge de volume",
+      "b": "(disponible − utilisé)/utilisé, comme pour la masse."
+    },
+    {
+      "f": "Trois cas",
+      "b": "Moyen, mauvais et bon. Vérifiez une limite dans les trois."
+    },
+    {
+      "f": "Durée de vol et masse",
+      "b": "Dans notre exemple, 1.5 fois la durée donne plus de deux fois la masse."
+    },
+    {
+      "f": "Debris Assessment Software",
+      "b": "Un outil de la NASA qui compare un satellite aux limites sur les débris."
+    },
+    {
+      "f": "Une boucle stabilisée prouve…",
+      "b": "…seulement que les nombres concordent avec les hypothèses."
+    }
+  ]
+}

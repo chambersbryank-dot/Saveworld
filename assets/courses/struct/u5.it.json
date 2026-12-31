@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In τ = VQ/(It), Q è…",
+      "opts": [
+        "il flusso di taglio",
+        "il momento d’inerzia di tutta l’area",
+        "il momento torcente sulla sezione",
+        "il momento statico dell’area oltre il taglio"
+      ],
+      "ok": 3,
+      "why": "Si prende rispetto all’asse neutro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "La tensione tangenziale in una trave rettangolare piena è massima…",
+      "opts": [
+        "all’asse neutro",
+        "sulla faccia inferiore",
+        "sulla faccia superiore",
+        "nei quattro angoli"
+      ],
+      "ok": 0,
+      "why": "Lì Q è massimo, e la larghezza è costante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Un rettangolo pieno di area 2000 mm² porta V = 8 kN. La sua massima tensione tangenziale è…",
+      "opts": [
+        "12 MPa",
+        "6 MPa",
+        "8 MPa",
+        "4 MPa"
+      ],
+      "ok": 1,
+      "why": "1.5 × 8000/2000 = 6 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In una sezione aperta a parete sottile soggetta a taglio, il flusso di taglio a un bordo libero è…",
+      "opts": [
+        "nullo",
+        "uguale alla media",
+        "al suo massimo",
+        "uguale a V/h"
+      ],
+      "ok": 0,
+      "why": "Oltre il bordo non c’è parete a cui trasmettere il carico.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Il centro di taglio è il punto in cui un carico trasversale provoca…",
+      "opts": [
+        "nessuna tensione",
+        "torsione senza flessione",
+        "solo trazione diretta",
+        "flessione senza torsione"
+      ],
+      "ok": 3,
+      "why": "È la sua definizione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Per una trave a I doppiamente simmetrica, il centro di taglio è…",
+      "opts": [
+        "a un bordo libero",
+        "all’ala superiore",
+        "fuori dall’anima",
+        "nel baricentro"
+      ],
+      "ok": 3,
+      "why": "Deve stare su entrambi gli assi di simmetria.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In un profilo a C, il centro di taglio si trova…",
+      "opts": [
+        "dentro l’ala inferiore",
+        "fuori dall’anima, dal lato opposto alle ali",
+        "nel baricentro",
+        "alle estremità delle ali"
+      ],
+      "ok": 1,
+      "why": "I flussi di taglio delle ali formano una coppia che questo scostamento deve equilibrare.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Un profilo a C caricato lungo la sua anima, non nel centro di taglio, …",
+      "opts": [
+        "si flette senza torcersi",
+        "si torce mentre si flette",
+        "si allunga soltanto",
+        "resta diritto"
+      ],
+      "ok": 1,
+      "why": "Lo scostamento dal centro di taglio dà un momento torcente.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Un’anima spessa 2 mm ha un flusso di taglio di 90 N/mm. La sua tensione tangenziale è…",
+      "opts": [
+        "45 MPa",
+        "4.5 MPa",
+        "180 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "90/2 = 45 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Un longherone a due aree concentrate alto 0.30 m porta V = 45 kN. Il flusso di taglio nella sua anima è…",
+      "opts": [
+        "75 kN/m",
+        "13.5 kN/m",
+        "150 kN/m",
+        "300 kN/m"
+      ],
+      "ok": 2,
+      "why": "45/0.30 = 150 kN/m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Lo shear lag significa che in un’ala larga…",
+      "opts": [
+        "la tensione normale è disuniforme, più alta vicino alle anime",
+        "l’ala è sempre troppo spessa",
+        "la tensione tangenziale è zero",
+        "il carico arriva più tardi nel tempo"
+      ],
+      "ok": 0,
+      "why": "Il carico entra nell’ala dalle anime, quindi la zona centrale ne porta meno.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "La larghezza efficace di un’ala larga è…",
+      "opts": [
+        "la larghezza di un corrente",
+        "sempre il doppio della larghezza reale",
+        "la larghezza ridotta che porterebbe lo stesso carico alla tensione massima",
+        "la larghezza totale più l’anima"
+      ],
+      "ok": 2,
+      "why": "È un modo semplice per tenere conto dello shear lag.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Raddoppiare lo spessore dell’anima, con V, Q e I quasi invariati, moltiplica la tensione tangenziale dell’anima per…",
+      "opts": [
+        "1/2",
+        "1",
+        "1/4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "τ = VQ/(It).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In una trave a I sottile soggetta a taglio verticale, la maggior parte della forza verticale la porta…",
+      "opts": [
+        "l’ala superiore",
+        "l’ala inferiore",
+        "i raccordi",
+        "l’anima"
+      ],
+      "ok": 3,
+      "why": "Il flusso di taglio nelle ali corre di lato.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Una sezione ha V = 30 kN, Q = 40 000 mm³ e I = 24 × 10⁶ mm⁴. Il suo flusso di taglio è…",
+      "opts": [
+        "500 N/mm",
+        "5 N/mm",
+        "50 N/mm",
+        "32 N/mm"
+      ],
+      "ok": 2,
+      "why": "30 000 × 40 000/(24 × 10⁶) = 50 N/mm.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In una sezione con un solo asse di simmetria, il centro di taglio si trova…",
+      "opts": [
+        "sempre nel baricentro",
+        "nel punto più largo",
+        "sull’asse di simmetria",
+        "sempre nell’anima"
+      ],
+      "ok": 2,
+      "why": "Lo richiede la simmetria del flusso di taglio.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Perché un carico un po’ spostato dal centro di taglio può contare tanto per una sezione aperta?",
+      "opts": [
+        "Il materiale diventa più debole",
+        "Le sezioni aperte hanno una rigidezza torsionale molto bassa",
+        "Le sezioni aperte non hanno rigidezza a flessione",
+        "La forza di taglio diventa zero"
+      ],
+      "ok": 1,
+      "why": "Un piccolo momento torcente causa grande rotazione e grande tensione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Un carico di 5 kN agisce a 20 mm dal centro di taglio. Il momento torcente che provoca è…",
+      "opts": [
+        "250 N·m",
+        "1000 N·m",
+        "100 N·m",
+        "10 N·m"
+      ],
+      "ok": 2,
+      "why": "5000 × 0.020 = 100 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "In un rettangolo pieno la tensione tangenziale varia lungo l’altezza come…",
+      "opts": [
+        "una costante",
+        "una parabola",
+        "una retta",
+        "un gradino"
+      ],
+      "ok": 1,
+      "why": "Q varia con il quadrato della distanza dall’asse neutro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Taglio nelle sezioni aperte e centro di taglio",
+      "q": "Le ali di un profilo a C diventano molto strette rispetto all’anima (b molto minore di h). Il suo centro di taglio si sposta allora…",
+      "opts": [
+        "verso le estremità delle ali",
+        "verso l’ala superiore",
+        "molto lontano dall’anima",
+        "verso l’anima"
+      ],
+      "ok": 3,
+      "why": "e = 3b²/(h + 6b) tende a zero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tensione tangenziale in una trave",
+      "b": "τ = VQ/(It)."
+    },
+    {
+      "f": "Flusso di taglio in una sezione aperta",
+      "b": "q = VQ/I, per flessione attorno a un asse principale."
+    },
+    {
+      "f": "Momento statico Q",
+      "b": "Q = ∫y dA sull’area oltre il taglio."
+    },
+    {
+      "f": "Flusso di taglio a un bordo libero",
+      "b": "Zero."
+    },
+    {
+      "f": "Massima tensione tangenziale in un rettangolo pieno",
+      "b": "3V/(2A), all’asse neutro."
+    },
+    {
+      "f": "Centro di taglio",
+      "b": "Il punto in cui un carico trasversale flette senza torcere."
+    },
+    {
+      "f": "Centro di taglio, sezione doppiamente simmetrica",
+      "b": "Nel baricentro."
+    },
+    {
+      "f": "Centro di taglio di un profilo a C",
+      "b": "Fuori dall’anima, dal lato opposto alle ali."
+    },
+    {
+      "f": "Scostamento per un profilo a C, spessore uniforme",
+      "b": "e = 3b²/(h + 6b)."
+    },
+    {
+      "f": "Carico lontano dal centro di taglio",
+      "b": "Aggiunge un momento torcente pari a forza per scostamento."
+    },
+    {
+      "f": "J di una sezione aperta sottile",
+      "b": "Σ (lunghezza × t³)/3."
+    },
+    {
+      "f": "Tensione tangenziale da torsione, sezione aperta",
+      "b": "τ = Tt/J, nella parete più spessa."
+    },
+    {
+      "f": "Flusso di taglio dell’anima, due aree concentrate",
+      "b": "q = V/h."
+    },
+    {
+      "f": "Shear lag",
+      "b": "Tensione normale disuniforme in un’ala larga."
+    },
+    {
+      "f": "Larghezza efficace",
+      "b": "Larghezza ridotta dell’ala usata per tenere conto dello shear lag."
+    },
+    {
+      "f": "Che cosa porta un’anima",
+      "b": "La maggior parte del taglio trasversale."
+    },
+    {
+      "f": "Andamento della tensione tangenziale in un rettangolo",
+      "b": "Una parabola, zero sulle facce."
+    },
+    {
+      "f": "Tensione tangenziale media",
+      "b": "V/A."
+    },
+    {
+      "f": "Perché le sezioni aperte si torcono facilmente",
+      "b": "Nessun flusso di taglio può percorrere un anello chiuso."
+    },
+    {
+      "f": "Simmetria e centro di taglio",
+      "b": "Si trova su ogni asse di simmetria."
+    }
+  ]
+}

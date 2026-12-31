@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "تجمع ميزانية Δv…",
+      "opts": [
+        "كتلة كل قطعة",
+        "تغير السرعة لكل مناورة مخططة",
+        "تكلفة كل اختبار",
+        "قدرة كل حمل"
+      ],
+      "ok": 1,
+      "why": "ثم يُطبق هامش.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "سرعة العادم عند ⁦Isp = 300 s⁩ نحو…",
+      "opts": [
+        "⁦9807 m/s⁩",
+        "⁦300 m/s⁩",
+        "⁦30.6 m/s⁩",
+        "⁦2942 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦300 × 9.80665 = 2942.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "للمركبتين A وB الكتلة الابتدائية نفسها وΔv نفسها. وIsp للمركبة A ضعف نظيره في B. تحتاج A إلى…",
+      "opts": [
+        "وقود دافع أكثر",
+        "لا وقود دافع إطلاقًا",
+        "وقود دافع أقل",
+        "الوقود الدافع نفسه"
+      ],
+      "ok": 2,
+      "why": "سرعة عادم أعلى تجعل كل كيلوغرام أكثر فائدة.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "حرق ⁦100 kg⁩ من مركبة كتلتها ⁦1000 kg⁩ مع ⁦v<sub>e</sub> = 3000 m/s⁩ يعطي نحو…",
+      "opts": [
+        "⁦3000 m/s⁩",
+        "⁦300 m/s⁩",
+        "⁦30 m/s⁩",
+        "⁦316 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3000 × ln(1000/900) = 316.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "تغيّر مساعدة الجاذبية سرعة المركبة الفضائية بالنسبة إلى الشمس عبر…",
+      "opts": [
+        "استخدام الألواح الشمسية",
+        "تبادل الزخم مع كوكب",
+        "حرق الوقود في هواء الكوكب",
+        "المغناطيسية"
+      ],
+      "ok": 1,
+      "why": "تغير الكوكب نفسه أصغر بكثير من أن يُلاحظ.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "بأي كوكبين مرت Europa Clipper التابعة لـ NASA في طريقها إلى المشتري؟",
+      "opts": [
+        "زحل والمريخ",
+        "الأرض والزهرة",
+        "المريخ والأرض",
+        "الزهرة وعطارد"
+      ],
+      "ok": 2,
+      "why": "مرت بالمريخ في مارس 2025 وبالأرض في 3 ديسمبر 2026.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "الحفاظ على الموقع يعني…",
+      "opts": [
+        "التحدث مع محطة أرضية",
+        "الوقوف على منصة الإطلاق",
+        "دفعات صغيرة تحافظ على المدار المخطط",
+        "الالتحام بمحطة فضائية"
+      ],
+      "ok": 2,
+      "why": "يدفع السحب والجاذبية غير المنتظمة الأقمار الصناعية ببطء بعيدًا عن مدارها.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "يُختار الدافع أحادي الوقود للأقمار الصغيرة أساسًا لأنه…",
+      "opts": [
+        "بسيط",
+        "الأكثر كفاءة",
+        "كهربائي",
+        "الأقوى"
+      ],
+      "ok": 0,
+      "why": "يتفكك سائل واحد فوق محفّز، بلا خلط ولا نظام إشعال.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "يحرق المحرك ثنائي الوقود…",
+      "opts": [
+        "وقودًا ومؤكسدًا",
+        "زينونًا وكهرباء",
+        "ضوء الشمس",
+        "سائلًا واحدًا فقط"
+      ],
+      "ok": 0,
+      "why": "يعطي Isp أعلى من الوقود الأحادي لكنه يحتاج إلى خزانات وصمامات أكثر.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "للدفع الكهربائي Isp عالٍ جدًا لكن…",
+      "opts": [
+        "عمره قصير جدًا في كل الحالات",
+        "دفعه منخفض جدًا",
+        "لا وقود دافع إطلاقًا",
+        "لا يحتاج إلى قدرة"
+      ],
+      "ok": 1,
+      "why": "قد تستغرق المناورات أسابيع.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "مناورات 50 و30 و⁦20 m/s⁩ مع هامش ⁦10%⁩ تعطي ميزانية قدرها…",
+      "opts": [
+        "⁦100 m/s⁩",
+        "⁦130 m/s⁩",
+        "⁦90 m/s⁩",
+        "⁦110 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × 1.10 = 110.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "لماذا ينبغي أن يكون Δv للتخلص جزءًا من الميزانية منذ البداية؟",
+      "opts": [
+        "لجعل الإطلاق أعلى صوتًا",
+        "لتدفئة البطاريات",
+        "لرفع معدل البيانات",
+        "ليتمكن القمر الصناعي من مغادرة مدار مزدحم عند انتهائه"
+      ],
+      "ok": 3,
+      "why": "الأقمار الصناعية المتوقفة المتروكة في المدار خطر تصادم.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "لكتلة جافة ثابتة، يزداد الوقود الدافع مع Δv…",
+      "opts": [
+        "لا يزداد إطلاقًا",
+        "أسرع من التناسب",
+        "أبطأ من التناسب",
+        "بتناسب تام"
+      ],
+      "ok": 1,
+      "why": "⁦m<sub>p</sub> = m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "تستهلك دفعة 5% من كتلة مركبة فضائية عند ⁦v<sub>e</sub> = 2942 m/s⁩. قيمة Δv نحو…",
+      "opts": [
+        "⁦147 m/s⁩",
+        "⁦15 m/s⁩",
+        "⁦2795 m/s⁩",
+        "⁦151 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2942 × ln(1/0.95) = 151.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "أي مناورة تكلف عادةً القمر الصناعي في المدار المنخفض أقل Δv؟",
+      "opts": [
+        "التنحي عن حطام",
+        "رفع مداره إلى الثابت بالنسبة إلى الأرض",
+        "المغادرة إلى المريخ",
+        "تغيير مستواه بمقدار ⁦10°⁩"
+      ],
+      "ok": 0,
+      "why": "غالبًا ما تكون دفعات التجنب أقل بكثير من ⁦1 m/s⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "يدفع دافع ⁦0.080 N⁩ مركبة كتلتها ⁦800 kg⁩. تسارعها هو…",
+      "opts": [
+        "⁦64 m/s²⁩",
+        "⁦10⁴ m/s²⁩",
+        "⁦10⁻⁴ m/s²⁩",
+        "⁦0.08 m/s²⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.080/800 = 0.0001.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "الوقود الدافع المتبقي في نهاية المهمة المخططة يمكن…",
+      "opts": [
+        "أن يُباع في المدار",
+        "أن يمدد المهمة",
+        "أن يشحن البطارية",
+        "أن يقصّر دور المدار إلى الصفر"
+      ],
+      "ok": 1,
+      "why": "تقول NASA إن لدى Landsat 9 وقودًا لمدة 10 سنوات على الأقل، أي ضعف عمره التصميمي.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "تحتاج خزانات الوقود الدافع إلى سخانات أساسًا من أجل…",
+      "opts": [
+        "رفع Isp إلى ما لا نهاية",
+        "إشعال المحرك",
+        "منع الوقود الدافع من التجمد",
+        "جعل الخزان أخف"
+      ],
+      "ok": 2,
+      "why": "الهيدرازين مثلًا يتجمد قرب ⁦2 °C⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "خطة لتعويض السحب بمقدار ⁦12 m/s⁩ في السنة لمدة 5 سنوات تحتاج إلى…",
+      "opts": [
+        "⁦60 m/s⁩",
+        "⁦2.4 m/s⁩",
+        "⁦17 m/s⁩",
+        "⁦600 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦12 × 5 = 60⁩، قبل الهامش.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "الدفع وميزانية delta-v",
+      "q": "كم تحليقًا قريبًا من يوروبا يُخطط أن تقوم به Europa Clipper؟",
+      "opts": [
+        "⁦49⁩",
+        "⁦1⁩",
+        "⁦9⁩",
+        "⁦365⁩"
+      ],
+      "ok": 0,
+      "why": "تدور حول المشتري وتمر بيوروبا مرة بعد مرة.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الوقود الدافع من Δv",
+      "b": "⁦m<sub>p</sub> = m₀(1 − e^(−Δv/v<sub>e</sub>)).⁩"
+    },
+    {
+      "f": "قيمة Δv من الوقود الدافع",
+      "b": "⁦v<sub>e</sub> ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "سرعة العادم الفعالة",
+      "b": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀.⁩"
+    },
+    {
+      "f": "ميزانية Δv مع هامش",
+      "b": "اجمع كل المناورات، ثم اضرب في ⁦1 + M⁩."
+    },
+    {
+      "f": "الوقود الدافع من الكتلة الجافة",
+      "b": "⁦m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).⁩"
+    },
+    {
+      "f": "بنود الميزانية المعتادة",
+      "b": "ضبط الإدخال، وتعويض السحب، وتجنب التصادم، والتخلص، والهامش."
+    },
+    {
+      "f": "دفعة الحفاظ على الموقع",
+      "b": "دفعة صغيرة تحافظ على المدار المخطط."
+    },
+    {
+      "f": "الدافع أحادي الوقود",
+      "b": "يتفكك سائل واحد فوق محفّز. بسيط؛ وIsp معتدل."
+    },
+    {
+      "f": "المحرك ثنائي الوقود",
+      "b": "يحرق الوقود مع مؤكسد. Isp أعلى وقطع أكثر."
+    },
+    {
+      "f": "الدافع الكهربائي",
+      "b": "Isp عالٍ جدًا ودفع منخفض جدًا."
+    },
+    {
+      "f": "دافع الغاز البارد",
+      "b": "يطلق غازًا مخزنًا. بسيط جدًا وIsp منخفض."
+    },
+    {
+      "f": "مساعدة الجاذبية في سطر واحد",
+      "b": "تحليق يتبادل الزخم مع كوكب."
+    },
+    {
+      "f": "مساعدتا الجاذبية لـ Europa Clipper",
+      "b": "المريخ في مارس 2025 والأرض في 3 ديسمبر 2026."
+    },
+    {
+      "f": "وصول Europa Clipper إلى المشتري",
+      "b": "أبريل 2030."
+    },
+    {
+      "f": "خيارات التخلص",
+      "b": "خفض المدار ليسقطه السحب، أو العودة إلى الغلاف الجوي، أو الصعود إلى مدار مقبرة."
+    },
+    {
+      "f": "⁦100 m/s⁩ لكتلة ⁦1000 kg⁩ عند ⁦300 s⁩",
+      "b": "⁦33.4 kg⁩ من الوقود الدافع."
+    },
+    {
+      "f": "زمن دفعة منخفضة الدفع",
+      "b": "نحو ⁦mΔv/F⁩."
+    },
+    {
+      "f": "دوافع التحكم في الوضع",
+      "b": "دوافع صغيرة تُستخدم لتدوير المركبة أو تفريغ عجلاتها."
+    },
+    {
+      "f": "لماذا نحتفظ بهامش من Δv؟",
+      "b": "لا يمكن التنبؤ بدقة بأخطاء الإطلاق والسحب الإضافي ودفعات التجنب."
+    },
+    {
+      "f": "غاز الضغط",
+      "b": "غاز يدفع الوقود الدافع إلى خارج خزانه."
+    }
+  ]
+}

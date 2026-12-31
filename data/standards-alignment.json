@@ -1,0 +1,603 @@
+{
+  "_doc": "Standards and outcomes alignment for Saving Planets undergraduate courses. Curriculum-reference and self-study alignment only; Saving Planets is not an ABET-accredited institution and does not grant college credit or carry College Board endorsement.",
+  "verifiedDate": "2026-12-29",
+  "frameworks": {
+    "abet_so": {
+      "name": "ABET EAC Criteria for Accrediting Engineering Programs (2026–2027)",
+      "url": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2026-2027/",
+      "outcomes": {
+        "1": {
+          "targetName": "ABET Student Outcome 1: Identify, formulate, and solve complex engineering problems",
+          "short": {
+            "en": "complex engineering problem solving",
+            "fr": "résolution de problèmes d’ingénierie complexes",
+            "es": "resolución de problemas complejos de ingeniería",
+            "ar": "حل المسائل الهندسية المعقدة",
+            "it": "risoluzione di problemi complessi di ingegneria",
+            "he": "פתרון בעיות הנדסיות מורכבות"
+          }
+        },
+        "2": {
+          "targetName": "ABET Student Outcome 2: Apply engineering design to produce solutions meeting specified needs",
+          "short": {
+            "en": "engineering design for specified needs",
+            "fr": "conception technique répondant à des besoins précis",
+            "es": "diseño de ingeniería para necesidades específicas",
+            "ar": "التصميم الهندسي لتلبية احتياجات محددة",
+            "it": "progettazione ingegneristica per esigenze specifiche",
+            "he": "תכן הנדסי לצרכים מוגדרים"
+          }
+        },
+        "3": {
+          "targetName": "ABET Student Outcome 3: Communicate effectively with a range of audiences",
+          "short": {
+            "en": "effective technical communication",
+            "fr": "communication technique efficace",
+            "es": "comunicación técnica eficaz",
+            "ar": "التواصل التقني الفعّال",
+            "it": "comunicazione tecnica efficace",
+            "he": "תקשורת טכנית יעילה"
+          }
+        },
+        "4": {
+          "targetName": "ABET Student Outcome 4: Recognize ethical and professional responsibilities and global/environmental/societal impact",
+          "short": {
+            "en": "ethical, professional, and environmental responsibility",
+            "fr": "responsabilité éthique, professionnelle et environnementale",
+            "es": "responsabilidad ética, profesional y ambiental",
+            "ar": "المسؤولية الأخلاقية والمهنية والبيئية",
+            "it": "responsabilità etica, professionale e ambientale",
+            "he": "אחריות אתית, מקצועית וסביבתית"
+          }
+        },
+        "5": {
+          "targetName": "ABET Student Outcome 5: Function effectively on a team to establish goals, plan tasks, and meet objectives",
+          "short": {
+            "en": "collaborative teamwork and project planning",
+            "fr": "travail d’équipe et planification de projet",
+            "es": "trabajo en equipo y planificación de proyectos",
+            "ar": "العمل الجماعي وتخطيط المشاريع",
+            "it": "lavoro di squadra e pianificazione di progetto",
+            "he": "עבודת צוות ותכנון פרויקטים"
+          }
+        },
+        "6": {
+          "targetName": "ABET Student Outcome 6: Develop and conduct experimentation, analyze and interpret data, and draw conclusions",
+          "short": {
+            "en": "experimentation and data analysis",
+            "fr": "expérimentation et analyse de données",
+            "es": "experimentación y análisis de datos",
+            "ar": "التجريب وتحليل البيانات",
+            "it": "sperimentazione e analisi dei dati",
+            "he": "ניסויים וניתוח נתונים"
+          }
+        },
+        "7": {
+          "targetName": "ABET Student Outcome 7: Acquire and apply new knowledge using appropriate learning strategies",
+          "short": {
+            "en": "independent learning and knowledge synthesis",
+            "fr": "apprentissage autonome et synthèse des connaissances",
+            "es": "aprendizaje autónomo y síntesis de conocimientos",
+            "ar": "التعلّم الذاتي وتركيب المعرفة",
+            "it": "apprendimento autonomo e sintesi delle conoscenze",
+            "he": "למידה עצמאית ושילוב ידע"
+          }
+        }
+      }
+    },
+    "abet_aero": {
+      "name": "ABET EAC Aerospace Engineering Program Criteria (2026–2027)",
+      "url": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2026-2027/",
+      "criteria": {
+        "modeling_simulation": {
+          "targetName": "Aerospace Program Criteria: Modeling, simulation, computing, and testing",
+          "label": {
+            "en": "modeling, simulation, computing, and testing",
+            "fr": "modélisation, simulation, calcul et essais",
+            "es": "modelado, simulación, computación y ensayos",
+            "ar": "النمذجة والمحاكاة والحوسبة والاختبار",
+            "it": "modellazione, simulazione, calcolo e collaudo",
+            "he": "מידול, סימולציה, חישוב ובדיקות"
+          }
+        },
+        "atmospheric_flight": {
+          "targetName": "Aerospace Program Criteria: Atmospheric flight (aeronautical engineering)",
+          "label": {
+            "en": "atmospheric flight (aeronautical)",
+            "fr": "vol atmosphérique (aéronautique)",
+            "es": "vuelo atmosférico (aeronáutica)",
+            "ar": "الطيران الجوي (هندسة الطيران)",
+            "it": "volo atmosferico (aeronautica)",
+            "he": "טיסה אטמוספרית (אווירונאוטיקה)"
+          }
+        },
+        "space_flight": {
+          "targetName": "Aerospace Program Criteria: Space flight and means to get to space (astronautical engineering)",
+          "label": {
+            "en": "space flight and launch (astronautical)",
+            "fr": "vol spatial et lancement (astronautique)",
+            "es": "vuelo espacial y lanzamiento (astronáutica)",
+            "ar": "الطيران الفضائي والإطلاق (هندسة الفضاء)",
+            "it": "volo spaziale e lancio (astronautica)",
+            "he": "טיסת חלל ושיגור (אסטרונאוטיקה)"
+          }
+        },
+        "aerospace_design": {
+          "targetName": "Aerospace Program Criteria: Aerospace system design experience",
+          "label": {
+            "en": "aerospace system design experience",
+            "fr": "expérience de conception de systèmes aérospatiaux",
+            "es": "experiencia de diseño de sistemas aeroespaciales",
+            "ar": "خبرة تصميم الأنظمة الفضائية والجوية",
+            "it": "esperienza di progettazione di sistemi aerospaziali",
+            "he": "ניסיון בתכן מערכות תעופה וחלל"
+          }
+        }
+      }
+    },
+    "exams": {
+      "ap_calc_ab": {
+        "framework": "College Board AP",
+        "name": "AP Calculus AB",
+        "targetName": "AP Calculus AB (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab"
+      },
+      "ap_calc_bc": {
+        "framework": "College Board AP",
+        "name": "AP Calculus BC",
+        "targetName": "AP Calculus BC (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-calculus-bc"
+      },
+      "ap_phys_c_mech": {
+        "framework": "College Board AP",
+        "name": "AP Physics C: Mechanics",
+        "targetName": "AP Physics C: Mechanics (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics"
+      },
+      "ap_phys_c_em": {
+        "framework": "College Board AP",
+        "name": "AP Physics C: Electricity and Magnetism",
+        "targetName": "AP Physics C: Electricity and Magnetism (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism"
+      },
+      "ap_chem": {
+        "framework": "College Board AP",
+        "name": "AP Chemistry",
+        "targetName": "AP Chemistry (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-chemistry"
+      },
+      "ap_stats": {
+        "framework": "College Board AP",
+        "name": "AP Statistics",
+        "targetName": "AP Statistics (self-study preparation)",
+        "url": "https://apstudents.collegeboard.org/courses/ap-statistics"
+      },
+      "clep_calc": {
+        "framework": "College Board CLEP",
+        "name": "CLEP Calculus",
+        "targetName": "CLEP Calculus (self-study preparation)",
+        "url": "https://clep.collegeboard.org/clep-exams/calculus"
+      },
+      "clep_chem": {
+        "framework": "College Board CLEP",
+        "name": "CLEP Chemistry",
+        "targetName": "CLEP Chemistry (self-study preparation)",
+        "url": "https://clep.collegeboard.org/clep-exams/chemistry"
+      }
+    }
+  },
+  "i18n": {
+    "heading": {
+      "en": "Standards & outcomes alignment",
+      "fr": "Alignement sur les référentiels et acquis",
+      "es": "Alineación con estándares y resultados",
+      "ar": "التوافق مع المعايير ومخرجات التعلّم",
+      "it": "Allineamento agli standard e ai risultati",
+      "he": "התאמה לתקנים ולתוצרי למידה"
+    },
+    "abet_so_prefix": {
+      "en": "Aligned to ABET Student Outcomes (2026–2027):",
+      "fr": "Aligné sur les acquis étudiants <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> (<bdi dir=\"ltr\">2026–2027</bdi>) :",
+      "es": "Alineado con los resultados estudiantiles <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> (<bdi dir=\"ltr\">2026–2027</bdi>):",
+      "ar": "متوافق مع مخرجات طلاب <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> (<bdi dir=\"ltr\">2026–2027</bdi>):",
+      "it": "Allineato ai risultati degli studenti <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> (<bdi dir=\"ltr\">2026–2027</bdi>):",
+      "he": "מותאם לתוצרי הסטודנטים של <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> (<bdi dir=\"ltr\">2026–2027</bdi>):"
+    },
+    "abet_aero_prefix": {
+      "en": "Aligned to ABET Aerospace Engineering Program Criteria:",
+      "fr": "Aligné sur les critères du programme de génie aérospatial <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> :",
+      "es": "Alineado con los criterios del programa de ingeniería aeroespacial <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>:",
+      "ar": "متوافق مع معايير برنامج هندسة الطيران والفضاء <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>:",
+      "it": "Allineato ai criteri del programma di ingegneria aerospaziale <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>:",
+      "he": "מותאם לקריטריונים לתוכנית הנדסת תעופה וחלל של <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>:"
+    },
+    "exam_prefix": {
+      "en": "Self-study preparation for AP/CLEP:",
+      "fr": "Préparation en autonomie aux examens <bdi dir=\"ltr\" lang=\"en\">AP</bdi>/<bdi dir=\"ltr\" lang=\"en\">CLEP</bdi> :",
+      "es": "Preparación autodidacta para exámenes <bdi dir=\"ltr\" lang=\"en\">AP</bdi>/<bdi dir=\"ltr\" lang=\"en\">CLEP</bdi>:",
+      "ar": "تحضير للتعلّم الذاتي لاختبارات <bdi dir=\"ltr\" lang=\"en\">AP</bdi>/<bdi dir=\"ltr\" lang=\"en\">CLEP</bdi>:",
+      "it": "Preparazione allo studio autonomo per <bdi dir=\"ltr\" lang=\"en\">AP</bdi>/<bdi dir=\"ltr\" lang=\"en\">CLEP</bdi>:",
+      "he": "הכנה ללמידה עצמית למבחני <bdi dir=\"ltr\" lang=\"en\">AP</bdi>/<bdi dir=\"ltr\" lang=\"en\">CLEP</bdi>:"
+    },
+    "disclaimer": {
+      "en": "Curriculum alignment is provided for self-study and educator reference only. Saving Planets is not an ABET-accredited institution and does not grant college credit or carry College Board endorsement.",
+      "fr": "Cet alignement sert uniquement de repère pédagogique et d’autoformation. <bdi dir=\"ltr\" lang=\"en\">Saving Planets</bdi> n’est pas un établissement accrédité par <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>, n’accorde pas de crédits universitaires et ne bénéficie d’aucune homologation du <bdi dir=\"ltr\" lang=\"en\">College Board</bdi>.",
+      "es": "Esta alineación se ofrece solo como referencia curricular y de estudio autónomo. <bdi dir=\"ltr\" lang=\"en\">Saving Planets</bdi> no es una institución acreditada por <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>, no otorga créditos universitarios ni cuenta con el aval de <bdi dir=\"ltr\" lang=\"en\">College Board</bdi>.",
+      "ar": "يُقدَّم هذا التوافق كمرجع منهجي وللتعلّم الذاتي فقط. <bdi dir=\"ltr\" lang=\"en\">Saving Planets</bdi> ليست مؤسسة معتمدة من <bdi dir=\"ltr\" lang=\"en\">ABET</bdi> ولا تمنح ساعات جامعية معتمدة ولا تحمل اعتماد <bdi dir=\"ltr\" lang=\"en\">College Board</bdi>.",
+      "it": "Questo allineamento è fornito solo come riferimento didattico e per lo studio autonomo. <bdi dir=\"ltr\" lang=\"en\">Saving Planets</bdi> non è un istituto accreditato <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>, non conferisce crediti universitari e non è patrocinato da <bdi dir=\"ltr\" lang=\"en\">College Board</bdi>.",
+      "he": "התאמה זו ניתנת לעיון פדגוגי וללמידה עצמית בלבד. <bdi dir=\"ltr\" lang=\"en\">Saving Planets</bdi> אינה מוסד מוסמך על ידי <bdi dir=\"ltr\" lang=\"en\">ABET</bdi>, אינה מעניקה נקודות זכות אקדמיות ואינה מאושרת על ידי <bdi dir=\"ltr\" lang=\"en\">College Board</bdi>."
+    }
+  },
+  "courses": {
+    "General_Chemistry_I.html": {
+      "id": "chem110",
+      "code": "CHEM 110/110L",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_chem",
+        "clep_chem"
+      ]
+    },
+    "Physics_I.html": {
+      "id": "phys110",
+      "code": "PHYS 110/110L",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_phys_c_mech"
+      ]
+    },
+    "Calculus_I.html": {
+      "id": "calc1",
+      "code": "MATH 110",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_calc_ab",
+        "clep_calc"
+      ]
+    },
+    "Calculus_II.html": {
+      "id": "calc2",
+      "code": "MATH 111",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_calc_bc"
+      ]
+    },
+    "Intro_to_Aerospace_Engineering.html": {
+      "id": "aero101",
+      "code": "AERO 101",
+      "abet_so": [
+        "1",
+        "2",
+        "4"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "space_flight"
+      ],
+      "exams": []
+    },
+    "Engineering_Graphics_CAD.html": {
+      "id": "cad101",
+      "code": "ENGR 120",
+      "abet_so": [
+        "2",
+        "3"
+      ],
+      "abet_aero": [
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Intro_to_Programming.html": {
+      "id": "prog101",
+      "code": "ENGR 130",
+      "abet_so": [
+        "1",
+        "6",
+        "7"
+      ],
+      "abet_aero": [
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Calculus_III.html": {
+      "id": "calc3",
+      "code": "MATH 210",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Differential_Equations.html": {
+      "id": "diffeq",
+      "code": "MATH 220",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Physics_II.html": {
+      "id": "phys2",
+      "code": "PHYS 210/210L",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_phys_c_em"
+      ]
+    },
+    "Statics.html": {
+      "id": "statics",
+      "code": "ENGR 211",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Dynamics.html": {
+      "id": "dynamics",
+      "code": "ENGR 212",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Mechanics_of_Materials.html": {
+      "id": "mom",
+      "code": "ENGR 213",
+      "abet_so": [
+        "1",
+        "2"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Linear_Algebra.html": {
+      "id": "linalg",
+      "code": "MATH 230",
+      "abet_so": [
+        "1"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Circuits.html": {
+      "id": "circuits",
+      "code": "ENGR 214/214L",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Aerodynamics_I.html": {
+      "id": "aero1",
+      "code": "AERO 310",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Thermodynamics.html": {
+      "id": "thermo",
+      "code": "ENGR 320",
+      "abet_so": [
+        "1",
+        "4"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Fluid_Mechanics.html": {
+      "id": "fluids",
+      "code": "ENGR 330",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": []
+    },
+    "Aircraft_Performance.html": {
+      "id": "perf",
+      "code": "AERO 320",
+      "abet_so": [
+        "1",
+        "2",
+        "4"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Aerospace_Structures.html": {
+      "id": "struct",
+      "code": "AERO 330",
+      "abet_so": [
+        "1",
+        "2"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Orbital_Mechanics.html": {
+      "id": "orbit",
+      "code": "AERO 340",
+      "abet_so": [
+        "1",
+        "4"
+      ],
+      "abet_aero": [
+        "space_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Numerical_Methods.html": {
+      "id": "numerics",
+      "code": "MATH 340",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Probability_Statistics.html": {
+      "id": "probstat",
+      "code": "MATH 350",
+      "abet_so": [
+        "1",
+        "6"
+      ],
+      "abet_aero": [],
+      "exams": [
+        "ap_stats"
+      ]
+    },
+    "Propulsion.html": {
+      "id": "prop",
+      "code": "AERO 410",
+      "abet_so": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "space_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Flight_Dynamics_Controls.html": {
+      "id": "fdc",
+      "code": "AERO 420",
+      "abet_so": [
+        "1",
+        "2"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Spacecraft_Design.html": {
+      "id": "scdesign",
+      "code": "AERO 430",
+      "abet_so": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "abet_aero": [
+        "space_flight",
+        "aerospace_design",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Heat_Transfer.html": {
+      "id": "heat",
+      "code": "AERO 440",
+      "abet_so": [
+        "1",
+        "2",
+        "4"
+      ],
+      "abet_aero": [
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Avionics_Systems_Engineering.html": {
+      "id": "avionics",
+      "code": "AERO 450",
+      "abet_so": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "abet_aero": [
+        "modeling_simulation",
+        "atmospheric_flight"
+      ],
+      "exams": []
+    },
+    "Sustainable_Aviation.html": {
+      "id": "sustain",
+      "code": "AERO 470",
+      "abet_so": [
+        "1",
+        "2",
+        "4"
+      ],
+      "abet_aero": [
+        "atmospheric_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    },
+    "Capstone_Design.html": {
+      "id": "capstone",
+      "code": "AERO 490",
+      "abet_so": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "abet_aero": [
+        "aerospace_design",
+        "atmospheric_flight",
+        "space_flight",
+        "modeling_simulation"
+      ],
+      "exams": []
+    }
+  }
+}

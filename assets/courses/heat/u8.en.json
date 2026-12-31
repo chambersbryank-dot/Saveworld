@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A blackbody at 2000 K has its peak near which wavelength?",
+      "opts": [
+        "0.145 µm",
+        "14.5 µm",
+        "1.45 µm",
+        "5.8 µm"
+      ],
+      "ok": 2,
+      "why": "2898/2000 = 1.449.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Two bodies are at 300 K and 900 K. The hotter one’s blackbody emission is how many times greater?",
+      "opts": [
+        "81",
+        "3",
+        "27",
+        "9"
+      ],
+      "ok": 0,
+      "why": "3⁴ = 81.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A surface has ε = 0.5 at 400 K. With σ = 5.67 × 10⁻⁸ W/(m²·K⁴), it emits about…",
+      "opts": [
+        "73 W/m²",
+        "1452 W/m²",
+        "363 W/m²",
+        "726 W/m²"
+      ],
+      "ok": 3,
+      "why": "0.5 × 5.67 × 10⁻⁸ × 400⁴ = 726.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "What is a blackbody?",
+      "opts": [
+        "Any object painted black",
+        "An object at 0 K",
+        "A body that emits nothing",
+        "An ideal surface that absorbs all radiation"
+      ],
+      "ok": 3,
+      "why": "It also emits the most possible at its temperature.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Heat an object and its radiation peak moves toward…",
+      "opts": [
+        "the same wavelength",
+        "longer wavelengths",
+        "shorter wavelengths",
+        "radio waves"
+      ],
+      "ok": 2,
+      "why": "λ<sub>max</sub> is proportional to 1/T.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A surface reflects 70% of the light that hits it and lets none through. Its absorptivity for that light is…",
+      "opts": [
+        "0.70",
+        "0.30",
+        "0.49",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Kirchhoff’s law says that at the same wavelength…",
+      "opts": [
+        "absorptivity equals emissivity",
+        "reflectivity equals emissivity",
+        "all surfaces are black",
+        "emissivity is zero"
+      ],
+      "ok": 0,
+      "why": "Good absorbers are good emitters.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Polished aluminum has a low infrared emissivity. A shiny foil therefore…",
+      "opts": [
+        "emits like a blackbody",
+        "blocks conduction",
+        "is always cold",
+        "emits and absorbs little infrared"
+      ],
+      "ok": 3,
+      "why": "That is why foil is used in insulation and rescue blankets.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "NASA gives the Sun’s surface temperature as about…",
+      "opts": [
+        "580 K",
+        "58,000 K",
+        "5800 K",
+        "15,000,000 K"
+      ],
+      "ok": 2,
+      "why": "Its peak is near 0.5 µm. The last value is typical of the Sun’s core.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Earth’s surface glows mostly in the…",
+      "opts": [
+        "ultraviolet",
+        "thermal infrared",
+        "X-ray range",
+        "visible"
+      ],
+      "ok": 1,
+      "why": "At 288 K the peak is near 10 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "What makes Earth’s surface warmer than its effective temperature of about 255 K?",
+      "opts": [
+        "Gases that absorb and re-emit infrared",
+        "Heat from the Moon",
+        "The oceans’ salt",
+        "Volcanoes"
+      ],
+      "ok": 0,
+      "why": "NASA: the surface averages about 15 °C, more than 30 °C warmer than with no atmosphere.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A planet absorbs 200 W/m² on average. With σ = 5.67 × 10⁻⁸ W/(m²·K⁴), its effective temperature is about…",
+      "opts": [
+        "288 K",
+        "352 K",
+        "122 K",
+        "244 K"
+      ],
+      "ok": 3,
+      "why": "(200/(5.67 × 10⁻⁸))^(1/4) = 243.7.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Which law gives a blackbody’s emission at each separate wavelength?",
+      "opts": [
+        "Newton’s law of cooling",
+        "Planck’s law",
+        "Fourier’s law",
+        "Ohm’s law"
+      ],
+      "ok": 1,
+      "why": "Adding it over all wavelengths gives σT⁴.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A thermal camera shows a person brighter than the wall because the person…",
+      "opts": [
+        "is moving",
+        "reflects more sunlight",
+        "conducts better",
+        "is warmer and emits more infrared"
+      ],
+      "ok": 3,
+      "why": "Skin and most walls have similar, high emissivities.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A white roof stays cooler in the sun than a black roof because it…",
+      "opts": [
+        "weighs less",
+        "absorbs less sunlight",
+        "emits no infrared",
+        "conducts less"
+      ],
+      "ok": 1,
+      "why": "In the infrared, both usually emit well.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "Cool a radiating surface from 400 K to 200 K. Its emission falls to what fraction?",
+      "opts": [
+        "1/2",
+        "1/16",
+        "1/4",
+        "1/8"
+      ],
+      "ok": 1,
+      "why": "(1/2)⁴ = 1/16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "NASA says water vapor lets some infrared escape in a window between about…",
+      "opts": [
+        "8 and 14 µm",
+        "1 and 2 µm",
+        "100 and 200 µm",
+        "0.4 and 0.7 µm"
+      ],
+      "ok": 0,
+      "why": "Visible light covers about 0.4 to 0.7 µm.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A gray surface is one whose…",
+      "opts": [
+        "emissivity is the same at every wavelength",
+        "color looks gray",
+        "emissivity is zero",
+        "temperature is constant"
+      ],
+      "ok": 0,
+      "why": "It is a useful simplification, not a paint color.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "A star has its peak at 0.29 µm. By Wien’s law its surface is near…",
+      "opts": [
+        "5800 K",
+        "1000 K",
+        "10,000 K",
+        "29,000 K"
+      ],
+      "ok": 2,
+      "why": "2898/0.29 = 9993.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    },
+    {
+      "type": "mc",
+      "topic": "Radiation Fundamentals",
+      "q": "The Stefan–Boltzmann constant is close to…",
+      "opts": [
+        "1.38 × 10⁻²³ J/K",
+        "6.67 × 10⁻¹¹ N·m²/kg²",
+        "5.67 × 10⁻⁸ W/(m²·K⁴)",
+        "8.31 J/(mol·K)"
+      ],
+      "ok": 2,
+      "why": "The others belong to gravity, single particles and gases.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 10"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Wien’s law in symbols",
+      "b": "λ<sub>max</sub> = 2898/T, in µm with T in K."
+    },
+    {
+      "f": "Stefan–Boltzmann law",
+      "b": "E<sub>b</sub> = σT⁴."
+    },
+    {
+      "f": "Value of σ",
+      "b": "5.67 × 10⁻⁸ W/(m²·K⁴)."
+    },
+    {
+      "f": "Emissivity in one line",
+      "b": "Real emission divided by blackbody emission, from 0 to 1."
+    },
+    {
+      "f": "Absorptivity",
+      "b": "The share of arriving radiation that is absorbed."
+    },
+    {
+      "f": "α + ρ + τ",
+      "b": "Always 1: absorbed, reflected and transmitted shares."
+    },
+    {
+      "f": "Kirchhoff’s law in one line",
+      "b": "At each wavelength, α = ε."
+    },
+    {
+      "f": "Gray surface",
+      "b": "The same emissivity at every wavelength."
+    },
+    {
+      "f": "Peak of sunlight",
+      "b": "About 0.50 µm."
+    },
+    {
+      "f": "Peak of Earth’s glow",
+      "b": "About 10 µm."
+    },
+    {
+      "f": "Effective temperature of Earth",
+      "b": "About 255 K, or −18 °C."
+    },
+    {
+      "f": "Emission at 288 K",
+      "b": "390 W/m² for a blackbody."
+    },
+    {
+      "f": "Double T in kelvin",
+      "b": "Emission grows 16 times."
+    },
+    {
+      "f": "Planck’s law in one line",
+      "b": "Emission at each wavelength for a given temperature."
+    },
+    {
+      "f": "Shiny metal",
+      "b": "Low ε: emits and absorbs little infrared."
+    },
+    {
+      "f": "White paint",
+      "b": "Absorbs little sunlight but emits infrared well."
+    },
+    {
+      "f": "Why a glowing ring looks red",
+      "b": "Red light is the first visible part of its spectrum to appear."
+    },
+    {
+      "f": "Solar or infrared α?",
+      "b": "They can differ, because the wavelengths differ."
+    },
+    {
+      "f": "Radiation at 300 K",
+      "b": "σT⁴ = 459 W/m²."
+    },
+    {
+      "f": "Infrared window",
+      "b": "About 8 to 14 µm, where some infrared escapes the air."
+    }
+  ]
+}

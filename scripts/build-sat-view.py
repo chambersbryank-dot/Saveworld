@@ -15,7 +15,7 @@ M = [
  dict(id='landsat9', page='Landsat_9.html', fn='land', regime='leo', agency='NASA / USGS', official='https://landsat.gsfc.nasa.gov/', imageQ='Landsat 9', feed='https://www.nasa.gov/feed/'),
  dict(id='s2c', page='Sentinel-2C.html', fn='land', regime='leo', agency='ESA', official='https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2', imageQ='Sentinel-2', imageMust='sentinel'),
  dict(id='nisar', page='NISAR.html', fn='land', regime='leo', agency='NASA / ISRO', official='https://nisar.jpl.nasa.gov/', imageQ='NISAR satellite', feed='https://www.nasa.gov/feed/'),
- dict(id='biomass', page='Biomass.html', fn='land', regime='leo', agency='ESA', official='https://www.esa.int/Applications/Observing_the_Earth/Future_missions/Biomass', imageQ='Biomass satellite ESA', imageMust='biomass'),
+ dict(id='biomass', page='Biomass.html', fn='land', regime='leo', agency='ESA', official='https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/biomass', imageQ='Biomass satellite ESA', imageMust='biomass'),
  dict(id='alos4', page='ALOS-4.html', fn='land', regime='leo', agency='JAXA', official='https://www.eorc.jaxa.jp/ALOS/en/alos-4/a4_about.htm'),
  dict(id='smap', page='SMAP.html', fn='land', regime='leo', agency='NASA', official='https://smap.jpl.nasa.gov/', imageQ='SMAP satellite', feed='https://www.nasa.gov/feed/'),
  dict(id='pace', page='PACE.html', fn='ocean', regime='leo', agency='NASA', official='https://pace.oceansciences.org/', imageQ='PACE satellite NASA', feed='https://www.nasa.gov/feed/'),
@@ -24,8 +24,8 @@ M = [
  dict(id='eos06', page='EOS-06.html', fn='ocean', regime='leo', agency='ISRO', official='https://www.isro.gov.in/EOS-06Mission.html'),
  dict(id='s3', page='Sentinel-3.html', fn='ocean', regime='leo', agency='ESA / EUMETSAT', official='https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3'),
  dict(id='icesat2', page='ICESat-2.html', fn='ice', regime='leo', agency='NASA', official='https://icesat-2.gsfc.nasa.gov/', imageQ='ICESat-2', feed='https://www.nasa.gov/feed/'),
- dict(id='cryosat', page='CryoSat.html', fn='ice', regime='leo', agency='ESA', official='https://www.esa.int/Applications/Observing_the_Earth/Future_missions/CryoSat'),
- dict(id='aws', page='Arctic_Weather_Satellite.html', fn='ice', regime='leo', agency='ESA / EUMETSAT', official='https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/Arctic_Weather_Satellite'),
+ dict(id='cryosat', page='CryoSat.html', fn='ice', regime='leo', agency='ESA', official='https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/cryosat'),
+ dict(id='aws', page='Arctic_Weather_Satellite.html', fn='ice', regime='leo', agency='ESA / EUMETSAT', official='https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/arctic-weather-satellite'),
  dict(id='prefire', page='PREFIRE.html', fn='ice', regime='leo', agency='NASA', official='https://prefire.ssec.wisc.edu/', imageQ='PREFIRE NASA', feed='https://www.nasa.gov/feed/'),
  dict(id='goes19', page='GOES-19.html', fn='weather', regime='geo', agency='NOAA', official='https://www.nesdis.noaa.gov/our-satellites/currently-flying/goes-east-west/goes-19', imageQ='GOES-19', feed='https://www.nasa.gov/feed/'),
  dict(id='insat', page='INSAT-3DS.html', fn='weather', regime='geo', agency='ISRO', official='https://www.isro.gov.in/INSAT_3DS.html'),
@@ -37,7 +37,7 @@ M = [
  dict(id='noaa-20', page='JPSS.html', fn='fire', regime='sso', agency='NOAA / NASA', prefer_extra=True, official='https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system'),
  dict(id='noaa-21', page='JPSS.html', fn='fire', regime='sso', agency='NOAA / NASA', prefer_extra=True, official='https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system'),
  dict(id='neossat', page='NEOSSat.html', fn='defense', regime='leo', agency='Canadian Space Agency', official='https://www.asc-csa.gc.ca/eng/satellites/neossat/'),
- dict(id='galileo', page='Galileo.html', fn='nav', regime='meo', agency='EU / ESA', official='https://www.esa.int/Applications/Satellite_navigation/Galileo'),
+ dict(id='galileo', page='Galileo.html', fn='nav', regime='meo', agency='EU / ESA', official='https://www.esa.int/missions/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo'),
  dict(id='hubble', fn='science', regime='leo', agency='NASA / ESA', when='1990', official='https://science.nasa.gov/mission/hubble/', imageQ='Hubble Space Telescope', imageMust='hubble', feed='https://www.nasa.gov/feed/', nasaPlus=True),
  dict(id='chandra', fn='science', regime='heo', agency='NASA', when='1999', official='https://chandra.harvard.edu/', imageQ='Chandra X-ray Observatory', imageMust='chandra', feed='https://www.nasa.gov/feed/'),
  dict(id='tess', fn='science', regime='heo', agency='NASA', when='2018', official='https://science.nasa.gov/mission/tess/', imageQ='TESS exoplanet', imageMust='tess', feed='https://www.nasa.gov/feed/', nasaPlus=True),
@@ -52,7 +52,7 @@ M = [
  dict(id='europa', page='Europa_Clipper.html', fn='science', regime='cruise', agency='NASA', official='https://science.nasa.gov/mission/europa-clipper/', imageQ='Europa Clipper', imageMust='europa', feed='https://www.nasa.gov/feed/', dsn=True, nasaPlus=True, photo='assets/sat/europa', credit='Photo: NASA (PIA25125). Europa Clipper during assembly.'),
  dict(id='juice', page='Juice.html', fn='science', regime='cruise', agency='ESA', official='https://www.esa.int/Science_Exploration/Space_Science/Juice', dsn=True, photo='assets/sat/juice', credit='Image: NASA/JPL-Caltech (PIA24026). Juice’s RIME radar.'),
  dict(id='psyche', page='Psyche.html', fn='science', regime='cruise', agency='NASA', official='https://science.nasa.gov/mission/psyche/', imageQ='Psyche spacecraft NASA', imageMust='psyche', feed='https://www.nasa.gov/feed/', dsn=True, photo='assets/sat/psyche', credit='Photo: NASA. Psyche spacecraft at Astrotech.'),
- dict(id='hera', page='Hera.html', fn='defense', regime='cruise', agency='ESA', official='https://www.esa.int/Space_Safety/Hera', dsn=True, photo='assets/sat/hera', credit="Artist's concept (ESA – Science Office, CC BY-SA 3.0 IGO)."),
+ dict(id='hera', page='Hera.html', fn='defense', regime='cruise', agency='ESA', official='https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview', dsn=True, photo='assets/sat/hera', credit="Artist's concept (ESA – Science Office, CC BY-SA 3.0 IGO)."),
 ]
 
 UI = {

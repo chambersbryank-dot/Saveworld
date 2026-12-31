@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"Weathercock stable if…","opts":["C_nβ > 0","C_nβ < 0","C_lβ > 0","L_p > 0"],"ok":0,"why":"Restoring yaw.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"Example bank…","opts":["27.0°","45°","10°","60°"],"ok":0,"why":"tan⁻¹ 0.51.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"n at 60° bank…","opts":["2","1","1.5","3"],"ok":0,"why":"1/cos.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"Roll mode τ…","opts":["1/|L_p|","L_p","L_δa","2π"],"ok":0,"why":"First order.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"A level turn at 80 m/s with a radius of 1000 m needs a bank of about…","ok":0,"why":"tan φ = 6400/(9.80665 × 1000) = 0.653  ⇒  φ = 33.1°","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["33.1°","6.5°","45.0°","57.3°"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"The load factor at 45° of bank is…","ok":0,"why":"1/cos 45° = 1.41","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["1.41","1.00","2.00","0.707"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"The load factor at 30° of bank is…","ok":0,"why":"1/cos 30° = 1/0.866 = 1.15","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["1.15","2.00","0.866","1.50"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"L_p = −5.0 s⁻¹. The roll-mode time constant is…","ok":0,"why":"τ = 1/|L_p| = 1/5.0 = 0.20 s","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["0.20 s","5.0 s","−0.20 s","0.50 s"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"L_δa = 3.0 s⁻², L_p = −6.0 s⁻¹ and δ_a = 0.05 rad. The steady roll rate is…","ok":0,"why":"p = −(3.0/−6.0) × 0.05 = 0.025 rad/s","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["0.025 rad/s","0.10 rad/s","0.90 rad/s","2.5 rad/s"]},{"type":"tf","topic":"Lateral-Directional Stability and Turns","q":"C_lβ < 0 is the stable dihedral effect.","ok":true,"why":"A sideslip then rolls the aircraft away from the slip, back toward wings level.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"tf","topic":"Lateral-Directional Stability and Turns","q":"Adverse yaw turns the nose away from the direction of the roll.","ok":true,"why":"Extra drag on the rising wing pulls it back.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"The radius of a level turn at 60 m/s and 30° of bank is about…","ok":0,"why":"3600/(9.80665 × 0.577) = 636 m","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["636 m","367 m","212 m","1100 m"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"A load factor of 1.5 in a level turn means a bank of about…","ok":0,"why":"cos φ = 1/1.5 = 0.667  ⇒  φ = 48.2°","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["48.2°","56.3°","33.7°","60.0°"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"The main source of weathercock stability is…","ok":0,"why":"The fin sits far behind the cg, so its side force yaws the nose back into the wind. The forward fuselage is destabilizing.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["the vertical fin","the fuselage nose","the ailerons","the elevator"]},{"type":"tf","topic":"Lateral-Directional Stability and Turns","q":"Wing sweepback adds to the dihedral effect.","ok":true,"why":"In a sideslip the forward-moving swept wing sees more of the airflow normal to it and lifts more.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"With τ = 0.25 s, the roll rate reaches 63% of its steady value after…","ok":0,"why":"1 − e^(−1) = 0.632 at t = τ","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["0.25 s","0.63 s","1.0 s","4.0 s"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"A roll rate of 0.10 rad/s held for 5.0 s changes the bank by about…","ok":0,"why":"0.10 × 5.0 = 0.50 rad = 28.6°","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["28.6°","0.50°","5.7°","50°"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"At 100 m/s on a 2000 m radius, the turn rate is…","ok":0,"why":"ω = V/R = 100/2000 = 0.050 rad/s","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["0.050 rad/s","20 rad/s","0.50 rad/s","200 rad/s"]},{"type":"mc","topic":"Lateral-Directional Stability and Turns","q":"A 10,000 N aircraft in a level 60° banked turn needs a lift of…","ok":0,"why":"L = nW = W/cos 60° = 20000 N","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8","opts":["20000 N","10000 N","5000 N","17300 N"]},{"type":"tf","topic":"Lateral-Directional Stability and Turns","q":"C_nβ < 0 gives weathercock stability.","ok":false,"why":"Stable is C_nβ > 0: a sideslip yaws the nose back into the wind.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L8"}],"cards":[{"f":"Sideslip β","b":"Wind angle from the side."},{"f":"C_nβ","b":"Directional stability."},{"f":"C_lβ","b":"Dihedral effect."},{"f":"Roll damping","b":"L_p."},{"f":"Adverse yaw","b":"Yaw opposite the roll."},{"f":"Load factor","b":"Lift/weight."},{"f":"Weathercock stability","b":"C_nβ > 0"},{"f":"Stable dihedral effect","b":"C_lβ < 0"},{"f":"Steady roll rate","b":"p_ss = −(L_δa/L_p) δ_a"},{"f":"Roll time constant","b":"τ = 1/|L_p|"},{"f":"Roll rate in time","b":"p(t) = p_ss(1 − e^(−t/τ))"},{"f":"Bank for a turn","b":"tan φ = V²/(gR)"},{"f":"Turn radius","b":"R = V²/(g tan φ)"},{"f":"Load factor in a level turn","b":"n = 1/cos φ"},{"f":"Turn rate","b":"ω = V/R"},{"f":"Coordinated turn","b":"no sideslip: β = 0"},{"f":"Cause of adverse yaw","b":"extra drag on the down-going aileron"},{"f":"Rudder in a turn","b":"cancels adverse yaw and keeps β = 0"},{"f":"Sweepback and roll","b":"adds to the dihedral effect"},{"f":"Fin versus forward fuselage","b":"fin stabilizes in yaw; forward fuselage destabilizes"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "Weathercock (directional) stability requires…",
+      "opts": [
+        "C<sub>lβ</sub> > 0",
+        "C<sub>nβ</sub> > 0",
+        "C<sub>nβ</sub> < 0",
+        "L<sub>p</sub> > 0"
+      ],
+      "ok": 1,
+      "why": "A sideslip then yaws the nose back into the wind.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A turn at 100 m/s with a radius of 2000 m needs a bank of…",
+      "opts": [
+        "14.3°",
+        "45.0°",
+        "27.0°",
+        "63.0°"
+      ],
+      "ok": 2,
+      "why": "tan φ = 10,000/(9.80665 × 2000) = 0.510.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "In a level turn at 60° of bank, the load factor is…",
+      "opts": [
+        "1",
+        "0.5",
+        "1.5",
+        "2"
+      ],
+      "ok": 3,
+      "why": "1/cos 60° = 2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "The roll-mode time constant equals…",
+      "opts": [
+        "1/|L<sub>p</sub>|",
+        "L<sub>δa</sub> δ<sub>a</sub>",
+        "2π/|L<sub>p</sub>|",
+        "|L<sub>p</sub>|"
+      ],
+      "ok": 0,
+      "why": "Roll rate follows a first-order equation with damping L<sub>p</sub>.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A level turn at 80 m/s with a radius of 1000 m needs a bank of about…",
+      "opts": [
+        "57.3°",
+        "33.1°",
+        "6.5°",
+        "45.0°"
+      ],
+      "ok": 1,
+      "why": "tan φ = 6400/(9.80665 × 1000) = 0.653  ⇒  φ = 33.1°.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "The load factor at 45° of bank is…",
+      "opts": [
+        "2.00",
+        "0.707",
+        "1.41",
+        "1.00"
+      ],
+      "ok": 2,
+      "why": "1/cos 45° = 1.41.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "The load factor at 30° of bank is…",
+      "opts": [
+        "0.866",
+        "1.50",
+        "1.15",
+        "2.00"
+      ],
+      "ok": 2,
+      "why": "1/cos 30° = 1/0.866 = 1.15.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "L<sub>p</sub> = −5.0 s⁻¹. The roll-mode time constant is…",
+      "opts": [
+        "5.0 s",
+        "0.50 s",
+        "−0.20 s",
+        "0.20 s"
+      ],
+      "ok": 3,
+      "why": "τ = 1/|L<sub>p</sub>| = 1/5.0 = 0.20 s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "L<sub>δa</sub> = 3.0 s⁻², L<sub>p</sub> = −6.0 s⁻¹ and δ<sub>a</sub> = 0.05 rad. The steady roll rate is…",
+      "opts": [
+        "0.10 rad/s",
+        "0.025 rad/s",
+        "0.90 rad/s",
+        "2.5 rad/s"
+      ],
+      "ok": 1,
+      "why": "p = −(3.0/−6.0) × 0.05 = 0.025 rad/s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A stable dihedral effect has…",
+      "opts": [
+        "C<sub>lβ</sub> > 0",
+        "C<sub>lβ</sub> < 0",
+        "L<sub>p</sub> > 0",
+        "C<sub>nβ</sub> < 0"
+      ],
+      "ok": 1,
+      "why": "A sideslip then rolls the aircraft away from the slip.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "Rolling into a right turn, adverse yaw first swings the nose…",
+      "opts": [
+        "to the right",
+        "straight down",
+        "straight up",
+        "to the left"
+      ],
+      "ok": 3,
+      "why": "The left aileron goes down, so the left wing makes more lift and more drag.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "The radius of a level turn at 60 m/s and 30° of bank is about…",
+      "opts": [
+        "212 m",
+        "1100 m",
+        "367 m",
+        "636 m"
+      ],
+      "ok": 3,
+      "why": "3600/(9.80665 × 0.577) = 636 m.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A load factor of 1.5 in a level turn means a bank of about…",
+      "opts": [
+        "56.3°",
+        "60.0°",
+        "48.2°",
+        "33.7°"
+      ],
+      "ok": 2,
+      "why": "cos φ = 1/1.5 = 0.667  ⇒  φ = 48.2°.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "The main source of weathercock stability is…",
+      "opts": [
+        "the vertical fin",
+        "the elevator",
+        "the fuselage nose",
+        "the ailerons"
+      ],
+      "ok": 0,
+      "why": "The fin sits far behind the cg, so its side force yaws the nose back into the wind. The forward fuselage is destabilizing.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "Sweeping the wing back changes the dihedral effect by…",
+      "opts": [
+        "nothing at all",
+        "increasing it",
+        "removing it",
+        "reversing its sign to unstable"
+      ],
+      "ok": 1,
+      "why": "In a sideslip, the wing on the windward side meets the air more squarely and lifts more.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "With τ = 0.25 s, the roll rate reaches 63% of its steady value after…",
+      "opts": [
+        "0.25 s",
+        "0.63 s",
+        "1.0 s",
+        "4.0 s"
+      ],
+      "ok": 0,
+      "why": "1 − e^(−1) = 0.632 at t = τ.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A roll rate of 0.10 rad/s held for 5.0 s changes the bank by about…",
+      "opts": [
+        "28.6°",
+        "5.7°",
+        "50°",
+        "0.50°"
+      ],
+      "ok": 0,
+      "why": "0.10 × 5.0 = 0.50 rad = 28.6°.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "At 100 m/s on a 2000 m radius, the turn rate is…",
+      "opts": [
+        "0.50 rad/s",
+        "20 rad/s",
+        "0.050 rad/s",
+        "200 rad/s"
+      ],
+      "ok": 2,
+      "why": "ω = V/R = 100/2000 = 0.050 rad/s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "A 10,000 N aircraft in a level 60° banked turn needs a lift of…",
+      "opts": [
+        "17300 N",
+        "5000 N",
+        "10000 N",
+        "20000 N"
+      ],
+      "ok": 3,
+      "why": "L = nW = W/cos 60° = 20000 N.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    },
+    {
+      "type": "mc",
+      "topic": "Lateral-Directional Stability and Turns",
+      "q": "An aircraft with C<sub>nβ</sub> < 0 meets a small sideslip. Its nose…",
+      "opts": [
+        "swings further from the wind",
+        "drops and stays down",
+        "swings back into the wind",
+        "does not react"
+      ],
+      "ok": 0,
+      "why": "A negative C<sub>nβ</sub> is directionally unstable.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_8/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L8"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sideslip β",
+      "b": "Wind angle from the side."
+    },
+    {
+      "f": "C<sub>nβ</sub>",
+      "b": "Directional stability."
+    },
+    {
+      "f": "C<sub>lβ</sub>",
+      "b": "Dihedral effect."
+    },
+    {
+      "f": "Roll damping",
+      "b": "L<sub>p</sub>."
+    },
+    {
+      "f": "Adverse yaw",
+      "b": "Yaw opposite the roll."
+    },
+    {
+      "f": "Load factor",
+      "b": "Lift/weight."
+    },
+    {
+      "f": "Weathercock stability",
+      "b": "C<sub>nβ</sub> > 0"
+    },
+    {
+      "f": "Stable dihedral effect",
+      "b": "C<sub>lβ</sub> < 0"
+    },
+    {
+      "f": "Steady roll rate",
+      "b": "p<sub>ss</sub> = −(L<sub>δa</sub>/L<sub>p</sub>) δ<sub>a</sub>"
+    },
+    {
+      "f": "Roll time constant",
+      "b": "τ = 1/|L<sub>p</sub>|"
+    },
+    {
+      "f": "Roll rate in time",
+      "b": "p(t) = p<sub>ss</sub>(1 − e^(−t/τ))"
+    },
+    {
+      "f": "Bank for a turn",
+      "b": "tan φ = V²/(gR)"
+    },
+    {
+      "f": "Turn radius",
+      "b": "R = V²/(g tan φ)"
+    },
+    {
+      "f": "Load factor in a level turn",
+      "b": "n = 1/cos φ"
+    },
+    {
+      "f": "Turn rate",
+      "b": "ω = V/R"
+    },
+    {
+      "f": "Coordinated turn",
+      "b": "no sideslip: β = 0"
+    },
+    {
+      "f": "Cause of adverse yaw",
+      "b": "extra drag on the down-going aileron"
+    },
+    {
+      "f": "Rudder in a turn",
+      "b": "cancels adverse yaw and keeps β = 0"
+    },
+    {
+      "f": "Sweepback and roll",
+      "b": "adds to the dihedral effect"
+    },
+    {
+      "f": "Fin versus forward fuselage",
+      "b": "fin stabilizes in yaw; forward fuselage destabilizes"
+    }
+  ]
+}

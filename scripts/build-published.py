@@ -11,7 +11,8 @@ Writes, in all six languages:
   index.html                         nothing: the home strip was removed Dec 14 2026 (owner); home_block() is kept for reference only
   About.html                         <!-- MILESTONES --> Publishing milestones: one card per organization in data/publishers.json (Dec 15 2026),
                                      then an "Also listed" line and "Outreach Underway" (listed / outreach in the same file)
-  Solutions.html + 10 solution hubs  <!-- PMSTRIP --> one-line strip above the share bar, linking to About#milestones (Dec 15 2026)
+  Solutions.html                     <!-- PMSTRIP --> full publisher summary strip (unchanged)
+  11 solution hubs                  <!-- PMSTRIP --> compact localized CTA to About#milestones (Dec 27 2026)
   Intro_to_Aerospace_Engineering.html, Propulsion.html, Calculus_I.html <!-- OERPUB --> small link in the license line
 
 Idempotent. Run from the repo root. i18n-build ignores PUBLISHED and MILESTONES, so this
@@ -250,7 +251,7 @@ def ms_block(lang, orgs, extra=''):
 # ---------- Listed + Outreach Underway (owner approved Dec 15 2026) ----------
 # About: a plain "Also listed" line and an "Outreach Underway" list under the cards (never styled or worded as published).
 # The outreach list is A–Z by organization name (case-insensitive), independent of JSON order.
-# Solutions.html and the 10 solution hubs: one slim strip above the share bar, linking to About#milestones.
+# Solutions.html keeps its full publisher strip; the 11 hubs get a compact CTA above the share bar.
 HUBS = ['Solutions', 'Earth_Observation', 'Deforestation', 'Lakes', 'Oceans', 'Planetary_Defense', 'Polar', 'Rivers', 'Space',
         'Space_Disposal', 'Space_Weather']
 STALE_DAYS = 30
@@ -320,6 +321,8 @@ def join(items, lang):
     conj = AND[lang]
     if lang == 'he' and re.match(r'^(?:<[^>]+>)*[A-Za-z0-9]', items[-1]):
         conj = ' ו-'  # Hebrew joins "and" to a Latin name with a hyphen
+    if lang == 'it' and re.match(r'^(?:<[^>]+>)*[eE]', items[-1]):
+        conj = ' ed '  # Italian euphonic d before a word that starts with e (e.g. "ed ebraico")
     return sep.join(items[:-1]) + conj + items[-1]
 
 
@@ -414,6 +417,93 @@ def strip_block(lang, orgs, listed, outreach, prefix):
     return ('<!-- PMSTRIP:START -->' + css + '<aside class="pm-strip" aria-label="' + html_attr(PM[lang]['h']) + '" data-pagefind-ignore>'
             + f'<p>{line} <a href="{prefix}About.html#milestones">{more}</a></p></aside><!-- PMSTRIP:END -->')
 
+
+# Dec 27 2026 (owner): compact CTA on every hub; keep the full publisher
+# summary only on Solutions.html, and keep About's actual milestone cards.
+CTA_HUBS = [hub for hub in HUBS if hub != 'Solutions'] + ['Upcoming_Launches']
+HUB_CTA = {
+    'en': 'View our Publishing Milestones',
+    'fr': 'Voir nos jalons de publication',
+    'es': 'Ver nuestros hitos de publicación',
+    'it': 'Scopri le nostre tappe di pubblicazione',
+    'ar': 'اطّلع على محطات النشر لدينا',
+    'he': 'צפו באבני הדרך שלנו בפרסום',
+}
+PMSTRIP_RX = re.compile(r'<!-- PMSTRIP:START -->.*?<!-- PMSTRIP:END -->', re.S)
+
+
+def hub_cta_block(lang):
+    """One localized, accessible action; no repeated provider list or large panel."""
+    css = ('<style>.pm-hub-cta{margin:1.15rem auto .85rem;padding:0 .75rem;text-align:center;box-sizing:border-box;max-width:100%}'
+           '.pm-hub-cta .pm-hub-link{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;box-sizing:border-box;'
+           'min-height:44px;min-width:44px;max-width:100%;padding:.55em 1em;border-radius:999px;'
+           'background:rgba(255,255,255,.85);color:#0a4f78!important;text-decoration:none!important;'
+           'border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 1px 0 #fff,inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08);'
+           'backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);'
+           'font:inherit;font-weight:600;line-height:1.35;white-space:normal;overflow-wrap:anywhere;text-align:center}'
+           '.pm-hub-cta .pm-hub-link:hover{background:#fff;text-decoration:underline!important}'
+           '.pm-hub-cta .pm-hub-link:focus-visible{outline:3px solid #0a4f78;outline-offset:3px}'
+           '.pm-hub-cta .pm-hub-link span{min-width:0}.pm-hub-cta .pm-hub-link svg{width:18px;height:18px;flex:none}'
+           'html[dir="rtl"] .pm-hub-cta .pm-hub-link svg{transform:scaleX(-1)}'
+           '@media(prefers-reduced-transparency:reduce){.pm-hub-cta .pm-hub-link{background:#fff;backdrop-filter:none}}'
+           '@media(forced-colors:active){.pm-hub-cta .pm-hub-link{border:1px solid ButtonText;box-shadow:none;color:LinkText!important}}'
+           '</style>')
+    arrow = ('<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+             'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>')
+    return ('<!-- PMSTRIP:START -->' + css
+            + f'<aside class="pm-hub-cta" aria-label="{html_attr(PM[lang]["h"])}" data-pagefind-ignore>'
+            + f'<a class="pm-hub-link" href="About.html#milestones"><span>{esc(HUB_CTA[lang])}</span>{arrow}</a>'
+            + '</aside><!-- PMSTRIP:END -->')
+
+
+def hub_cta_render(s, lang):
+    """Replace only the existing PMSTRIP region, or insert above SHARE on a new hub."""
+    starts, ends = s.count('<!-- PMSTRIP:START -->'), s.count('<!-- PMSTRIP:END -->')
+    matches = list(PMSTRIP_RX.finditer(s))
+    if starts != ends or starts != len(matches) or starts > 1:
+        raise ValueError('malformed or duplicate PMSTRIP markers')
+    anchor = '<!-- SHARE:START -->'
+    if s.count(anchor) != 1:
+        raise ValueError('missing or duplicate SHARE anchor')
+    block = hub_cta_block(lang)
+    if matches:
+        m = matches[0]
+        if m.end() > s.index(anchor):
+            raise ValueError('PMSTRIP must precede SHARE')
+        return s[:m.start()] + block + s[m.end():]
+    return s.replace(anchor, block + anchor, 1)
+
+
+def apply_hub_ctas(check=False):
+    """Prevalidate 66 outputs, preserving all bytes outside their designated marker."""
+    queue = []
+    for lang in LANGS:
+        pre = '' if lang == 'en' else lang + '/'
+        about = open(pre + 'About.html', 'rb').read().decode('utf-8')
+        if len(re.findall(r'<[^>]*\bid="milestones"[^>]*>', about)) != 1:
+            raise SystemExit(pre + 'About.html: missing or duplicate #milestones target')
+        for hub in CTA_HUBS:
+            path = pre + hub + '.html'
+            original = open(path, 'rb').read()
+            s = original.decode('utf-8')
+            try:
+                revised = hub_cta_render(s, lang)
+                assert hub_cta_render(revised, lang) == revised
+                assert PMSTRIP_RX.sub('', s) == PMSTRIP_RX.sub('', revised)
+            except (ValueError, AssertionError) as e:
+                raise SystemExit(f'{path}: {e or "outside-marker parity failed"}') from e
+            if revised.encode('utf-8') != original:
+                queue.append((path, original, revised.encode('utf-8')))
+    print(f'build-published: hub CTA {len(queue)} pending changes across {len(LANGS)*len(CTA_HUBS)} localized hubs')
+    if check:
+        return len(queue)
+    if any(open(path, 'rb').read() != old for path, old, _ in queue):
+        raise SystemExit('concurrent hub modification: rerun on latest main')
+    for path, _, revised in queue:
+        open(path, 'wb').write(revised)
+    return len(queue)
+
+
 def html_attr(h):
     return re.sub(r'<[^>]+>', '', h).replace('"', '&quot;')
 
@@ -450,7 +540,7 @@ def main():
     check_json()
     orgs = load_publishers()
     listed, outreach = load_extra()
-    n = 0
+    n = apply_hub_ctas()
     sr = re.compile(r'<!-- PMSTRIP:START -->.*?<!-- PMSTRIP:END -->', re.S)
     hr = re.compile(r'<!-- PUBLISHED:START -->.*?<!-- PUBLISHED:END -->', re.S)
     mr = re.compile(r'<!-- MILESTONES:START -->.*?<!-- MILESTONES:END -->', re.S)
@@ -464,12 +554,18 @@ def main():
             open(hp, 'w', encoding='utf8').write(hr.sub('', h))
             n += 1
         n += put(pre + 'About.html', mr, ms_block(lang, orgs, extra_block(lang, listed, outreach)), '<!-- SOURCES:START -->')
-        for hub in HUBS:  # the strip goes just above the share bar
-            n += put(pre + hub + '.html', sr, strip_block(lang, orgs, listed, outreach, ''), '<!-- SHARE:START -->')
+        n += put(pre + 'Solutions.html', sr, strip_block(lang, orgs, listed, outreach, ''), '<!-- SHARE:START -->')
         n += put(pre + 'Intro_to_Aerospace_Engineering.html', cr, oer_block(lang), '</p><!-- LICENSE:END -->')
         n += put(pre + 'Propulsion.html', cr, oer_block(lang, OER410), '</p><!-- LICENSE:END -->')
         n += put(pre + 'Calculus_I.html', cr, oer_block(lang, OERCALC1), '</p><!-- LICENSE:END -->')
     print(f'build-published: {n} file(s) updated')
 
 if __name__ == '__main__':
-    sys.exit(main())
+    if sys.argv[1:] == ['--hubs-only']:
+        apply_hub_ctas()
+    elif sys.argv[1:] == ['--check-hubs-only']:
+        sys.exit(1 if apply_hub_ctas(check=True) else 0)
+    elif not sys.argv[1:]:
+        sys.exit(main())
+    else:
+        raise SystemExit('usage: build-published.py [--hubs-only | --check-hubs-only]')

@@ -31,7 +31,7 @@ U = {
 ],
 'quiz_add': [
  Q(T('An 80 × 200 mm rectangle carries V = 30 kN. τ_max is about…'), ['2.81 MPa', '1.88 MPa', '5.63 MPa', '0.28 MPa'], 0, T('1.5 × 30,000/16,000'), SB10),
- Q(T('For that section, Q at the neutral axis is…'), ['4.0 × 10⁵ mm³', '8.0 × 10⁵ mm³', '1.6 × 10⁴ mm³', '5.3 × 10⁷ mm³'], 0, T('A′ȳ′ = (80 × 100) × 50'), SB10),
+ Q(T('For an 80 × 200 mm rectangle on edge, Q at the neutral axis is…'), ['4.0 × 10⁵ mm³', '8.0 × 10⁵ mm³', '1.6 × 10⁴ mm³', '5.3 × 10⁷ mm³'], 0, T('A′ȳ′ = (80 × 100) × 50'), SB10),
  Q(T('A built-up beam has V = 6 kN, Q = 4.5 × 10⁵ mm³ and I = 1.2 × 10⁸ mm⁴. The shear flow is…'), ['22.5 N/mm', '2.25 N/mm', '225 N/mm', '0.225 N/mm'], 0,
    T('q = VQ/I = 6000 × 4.5 × 10⁵/1.2 × 10⁸'), SB10),
  Q(T('…so nails that each carry 900 N can be spaced at most…'), ['40 mm', '400 mm', '20 mm', '4 mm'], 0, T('s = 900/22.5 = 40 mm'), SB10),

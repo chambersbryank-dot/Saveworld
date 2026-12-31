@@ -2192,6 +2192,8 @@ html body.pranjay.pol-page .sp-paa details{
   background:#f1f1f1 !important;color:#171717 !important;border-color:rgba(23,23,23,.14) !important
 }
 html body.pranjay.pol-page main a:not(.sol-top-a):not(.share-btn){color:#0a4f78}
+/* Policy-page action buttons: keep white text on the blue button (the link color above gave 1.47:1) */
+html body.pranjay.pol-page main .help-actions a.btn:not(.sol-top-a):not(.share-btn){color:#fff}
 html body.pranjay.pol-page .sp-art-credit{color:#171717 !important;font-size:.78rem;text-align:center}
 html body.pranjay.pol-page a.sticky-help{display:none !important}
 @media (max-width:700px){

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "P(A) = 0.35. La probabilità che A non si verifichi è…",
+      "opts": [
+        "0.5",
+        "0.35",
+        "0.65",
+        "1.35"
+      ],
+      "ok": 2,
+      "why": "1 − 0.35 = 0.65.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Due eventi non possono verificarsi entrambi. Si dicono…",
+      "opts": [
+        "indipendenti",
+        "condizionati",
+        "complementari",
+        "incompatibili"
+      ],
+      "ok": 3,
+      "why": "Allora P(A o B) = P(A) + P(B).",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "A e B sono incompatibili ed entrambi hanno probabilità positiva. Sono indipendenti?",
+      "opts": [
+        "Sì: non interferiscono mai",
+        "Solo se sono ugualmente probabili",
+        "No: se uno si verifica, l’altro non può",
+        "Solo se la loro somma è 1"
+      ],
+      "ok": 2,
+      "why": "Sapere che A si è verificato rende nulla P(B), quindi sono fortemente dipendenti.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Due eventi indipendenti hanno probabilità 0.5 e 0.4. La probabilità di entrambi è…",
+      "opts": [
+        "0.1",
+        "0.2",
+        "0.7",
+        "0.9"
+      ],
+      "ok": 1,
+      "why": "0.5 × 0.4 = 0.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "P(A) = 0.6, P(B) = 0.5 e P(A e B) = 0.3. Allora P(A o B) è…",
+      "opts": [
+        "0.3",
+        "0.8",
+        "0.9",
+        "1.1"
+      ],
+      "ok": 1,
+      "why": "0.6 + 0.5 − 0.3 = 0.8.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "P(A) = 0.6, P(B) = 0.5 e P(A e B) = 0.3. A e B sono indipendenti?",
+      "opts": [
+        "No, perché la somma supera 1",
+        "Sì, perché 0.8 è minore di 1",
+        "No, perché si sovrappongono",
+        "Sì, perché 0.6 × 0.5 = 0.3"
+      ],
+      "ok": 3,
+      "why": "Il test è P(A e B) = P(A)P(B).",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Che probabilità ha un’alluvione di 50 anni in un anno qualsiasi?",
+      "opts": [
+        "2%",
+        "5%",
+        "50%",
+        "0.5%"
+      ],
+      "ok": 0,
+      "why": "1/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "L’anno scorso c’è stata un’alluvione di 100 anni. Nel modello semplice, la probabilità quest’anno è…",
+      "opts": [
+        "0.01%",
+        "1%",
+        "0%",
+        "2%"
+      ],
+      "ok": 1,
+      "why": "Gli anni si trattano come indipendenti, quindi non cambia nulla.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "La probabilità di almeno un successo in n prove indipendenti è…",
+      "opts": [
+        "np per qualsiasi n",
+        "pⁿ",
+        "(1 − p)ⁿ",
+        "1 − (1 − p)ⁿ"
+      ],
+      "ok": 3,
+      "why": "È il complementare di «nessun successo».",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Perché np è sbagliato per «almeno uno»?",
+      "opts": [
+        "È sempre troppo piccolo",
+        "Richiede una distribuzione normale",
+        "Conta le sovrapposizioni più volte e può superare 1",
+        "Ignora il numero di prove"
+      ],
+      "ok": 2,
+      "why": "Con p = 0.4 e n = 3 darebbe 1.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "In quanti modi si possono scegliere 4 pozzi di prova su 10?",
+      "opts": [
+        "210",
+        "5040",
+        "24",
+        "40"
+      ],
+      "ok": 0,
+      "why": "C(10, 4) = 210.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "In quanti ordini si possono analizzare 5 campioni?",
+      "opts": [
+        "25",
+        "5",
+        "120",
+        "60"
+      ],
+      "ok": 2,
+      "why": "5! = 120.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Una permutazione differisce da una combinazione perché…",
+      "opts": [
+        "è sempre più piccola",
+        "richiede probabilità uguali",
+        "ammette ripetizioni",
+        "conta separatamente ordini diversi"
+      ],
+      "ok": 3,
+      "why": "Ogni selezione di k elementi ha k! ordini.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "C(9, 2) è uguale a…",
+      "opts": [
+        "C(9, 7)",
+        "C(7, 2)",
+        "C(9, 8)",
+        "C(2, 9)"
+      ],
+      "ok": 0,
+      "why": "Scegliere 2 da tenere equivale a scegliere 7 da scartare. Entrambi danno 36.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Si lanciano due dadi equilibrati. La probabilità che la somma sia 7 è…",
+      "opts": [
+        "1/12",
+        "7/36",
+        "1/7",
+        "1/6"
+      ],
+      "ok": 3,
+      "why": "6 delle 36 coppie equiprobabili hanno somma 7.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "La somma delle probabilità di tutti gli esiti di uno spazio campionario è…",
+      "opts": [
+        "il numero di esiti",
+        "100",
+        "1",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "Uno degli esiti deve verificarsi.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Un calcolo dà una probabilità di 1.2. Significa che…",
+      "opts": [
+        "c’è un errore",
+        "le prove erano dipendenti",
+        "l’evento è molto probabile",
+        "l’evento è certo"
+      ],
+      "ok": 0,
+      "why": "Le probabilità stanno tra 0 e 1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Se la probabilità annua di nessuna alluvione è 0.98, qual è quella di nessuna alluvione in 2 anni indipendenti?",
+      "opts": [
+        "1.96",
+        "0.9604",
+        "0.96",
+        "0.98"
+      ],
+      "ok": 1,
+      "why": "0.98² = 0.9604.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "Quale ipotesi permette di moltiplicare tra loro le probabilità annue?",
+      "opts": [
+        "L’indipendenza tra gli anni",
+        "Probabilità uguali in ogni luogo",
+        "Una distribuzione normale",
+        "Un gran numero di anni"
+      ],
+      "ok": 0,
+      "why": "Senza di essa servono probabilità condizionate.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "Regole della probabilità, calcolo combinatorio e indipendenza",
+      "q": "A quale probabilità annua la tabella dell’USGS associa un tempo di ritorno di 500 anni?",
+      "opts": [
+        "0.02%",
+        "0.2%",
+        "5%",
+        "0.5%"
+      ],
+      "ok": 1,
+      "why": "1/500 = 0.002.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Spazio campionario",
+      "b": "L’insieme di tutti gli esiti possibili."
+    },
+    {
+      "f": "Evento",
+      "b": "Un insieme di esiti."
+    },
+    {
+      "f": "Regola del complementare",
+      "b": "P(non A) = 1 − P(A)."
+    },
+    {
+      "f": "Regola della somma per due eventi",
+      "b": "P(A o B) = P(A) + P(B) − P(A e B)."
+    },
+    {
+      "f": "Eventi incompatibili",
+      "b": "Non possono verificarsi entrambi, quindi P(A e B) = 0."
+    },
+    {
+      "f": "Test di indipendenza di due eventi",
+      "b": "P(A e B) = P(A)P(B)."
+    },
+    {
+      "f": "Almeno uno in n prove indipendenti",
+      "b": "1 − (1 − p)ⁿ."
+    },
+    {
+      "f": "Fattoriale",
+      "b": "n! = n × (n − 1) × … × 1, il numero di ordini di n elementi."
+    },
+    {
+      "f": "Formula delle combinazioni",
+      "b": "C(n, k) = n!/(k!(n − k)!)."
+    },
+    {
+      "f": "Formula delle permutazioni",
+      "b": "n!/(n − k)!, il numero di selezioni ordinate di k elementi."
+    },
+    {
+      "f": "C(8, 3)",
+      "b": "56."
+    },
+    {
+      "f": "Visite ordinate a 3 siti su 8",
+      "b": "336."
+    },
+    {
+      "f": "Probabilità di un’alluvione dell’1% in 30 anni",
+      "b": "Circa il 26%, se gli anni sono indipendenti."
+    },
+    {
+      "f": "Probabilità di un’alluvione dell’1% in 100 anni",
+      "b": "Circa il 63.4%, non il 100%."
+    },
+    {
+      "f": "Compleanno in comune tra 23 persone",
+      "b": "Circa il 50.7%."
+    },
+    {
+      "f": "Probabilità annua di un’alluvione di 10 anni",
+      "b": "10%."
+    },
+    {
+      "f": "Limiti di una probabilità",
+      "b": "Tra 0 e 1."
+    },
+    {
+      "f": "Errore frequente con «o»",
+      "b": "Dimenticare di sottrarre la sovrapposizione."
+    },
+    {
+      "f": "Fallacia del giocatore",
+      "b": "Credere che una serie di insuccessi renda più probabile un successo in prove indipendenti."
+    },
+    {
+      "f": "Esiti equiprobabili",
+      "b": "P = esiti favorevoli/tutti gli esiti."
+    }
+  ]
+}

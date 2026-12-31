@@ -196,16 +196,16 @@ IMAGES = {
 # Page -> image key. These were the pages whose share photo was the beach or the beach card.
 PAGES = {
     'Undergraduate_Studies.html': 'x59',
-    'Intro_to_Aerospace_Engineering.html': 'f15',
+    # 'Intro_to_Aerospace_Engineering.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Aircraft_Performance.html': 'x59',
     'Sustainable_Aviation.html': 'x59',
     # 'Physics_I.html': Dec 17 2026, now its own per-language course card (scripts/course-og.py), kept on rerun
-    'Dynamics.html': 'f15',
+    # 'Dynamics.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Aerospace_Structures.html': 'wing',
-    'Mechanics_of_Materials.html': 'wing',
-    'Statics.html': 'wing',
+    # 'Mechanics_of_Materials.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
+    # 'Statics.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Capstone_Design.html': 'wing',
-    'Engineering_Graphics_CAD.html': 'wing',
+    # 'Engineering_Graphics_CAD.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Fluid_Mechanics.html': 'icing',
     'Heat_Transfer.html': 'icing',
     'Propulsion.html': 'nozzle',
@@ -215,21 +215,21 @@ PAGES = {
     'Orbital_Mechanics.html': 'artemis',
     # 'Calculus_I.html', 'Calculus_II.html', 'Calculus_III.html': Dec 17 2026, now their own per-language course cards
     # (scripts/course-og.py), kept below on rerun
-    'Differential_Equations.html': 'artemis',
+    # 'Differential_Equations.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Avionics_Systems_Engineering.html': 'cockpit',
     'Flight_Dynamics_Controls.html': 'cockpit',
-    'Circuits.html': 'cockpit',
+    # 'Circuits.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Physics_II.html': 'cockpit',
-    'Intro_to_Programming.html': 'mission',
+    # 'Intro_to_Programming.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Numerical_Methods.html': 'mission',
-    'Linear_Algebra.html': 'mission',
+    # 'Linear_Algebra.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'index.html': 'epic',
     'Accessibility.html': 'epic',
     'Big_Questions.html': 'epic',
     'Terms.html': 'epic',
     'Earth_Satellite_Explorer.html': 'epic',
     'Probability_Statistics.html': 'epic',
-    'General_Chemistry_I.html': 'epic',
+    # 'General_Chemistry_I.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     '4ocean.html': 'bahamas',
     'Plastic_Bank.html': 'bahamas',
 }

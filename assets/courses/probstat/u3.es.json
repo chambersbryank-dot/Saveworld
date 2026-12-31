@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "P(A y B) = 0.12 y P(B) = 0.4. Entonces P(A | B) es…",
+      "opts": [
+        "0.048",
+        "0.52",
+        "0.28",
+        "0.3"
+      ],
+      "ok": 3,
+      "why": "0.12/0.4 = 0.3.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "En P(A | B), la barra se lee…",
+      "opts": [
+        "«y»",
+        "«dado»",
+        "«dividido entre»",
+        "«o»"
+      ],
+      "ok": 1,
+      "why": "Es la probabilidad de A una vez que se sabe que B ocurrió.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Si A y B son independientes, P(A | B) es igual a…",
+      "opts": [
+        "1",
+        "P(B)",
+        "P(A)",
+        "P(A)P(B)"
+      ],
+      "ok": 2,
+      "why": "Conocer B no cambia nada sobre A.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "La regla de la multiplicación para dos eventos cualesquiera es P(A y B) =…",
+      "opts": [
+        "P(A)P(B)",
+        "P(A | B)/P(B)",
+        "P(A) + P(B)",
+        "P(A | B)P(B)"
+      ],
+      "ok": 3,
+      "why": "P(A)P(B) necesita independencia. Esta forma no.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "En un diagrama de árbol, la probabilidad de un camino completo se halla…",
+      "opts": [
+        "tomando la rama más grande",
+        "sumando a lo largo de sus ramas",
+        "multiplicando a lo largo de sus ramas",
+        "promediando sus ramas"
+      ],
+      "ok": 2,
+      "why": "Luego suma los caminos que terminan en el evento que buscas.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "La ley de la probabilidad total halla P(A)…",
+      "opts": [
+        "sumando P(A | B)P(B) sobre todos los casos de B",
+        "dividiendo entre el número de casos",
+        "eligiendo el caso más probable",
+        "multiplicando las probabilidades de todos los casos"
+      ],
+      "ok": 0,
+      "why": "Los casos deben cubrirlo todo y no solaparse.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Una prueba detecta el 90 % de las fallas y da falsa alarma en el 10 % de las unidades buenas. Con una tasa base del 50 %, P(falla | señal) es…",
+      "opts": [
+        "0.50",
+        "0.90",
+        "0.10",
+        "0.81"
+      ],
+      "ok": 1,
+      "why": "0.45/(0.45 + 0.05) = 0.90.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Una prueba detecta el 90 % de las fallas y da falsa alarma en el 10 % de las unidades buenas. Solo el 1 % de las unidades tiene la falla. P(falla | señal) es de cerca del…",
+      "opts": [
+        "0.083",
+        "0.90",
+        "0.010",
+        "0.50"
+      ],
+      "ok": 0,
+      "why": "0.009/(0.009 + 0.099) = 0.083.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "¿Por qué una falla rara da muchas falsas alarmas?",
+      "opts": [
+        "Hay muchas más unidades buenas que marcar por error",
+        "La prueba se vuelve menos sensible",
+        "Las señales no son independientes",
+        "Las fallas se cancelan"
+      ],
+      "ok": 0,
+      "why": "Una tasa pequeña de falsas alarmas en un grupo grande puede tapar las señales verdaderas.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "En el teorema de Bayes, la probabilidad a priori es…",
+      "opts": [
+        "la tasa de falsas alarmas",
+        "la probabilidad de la evidencia",
+        "la probabilidad antes de la nueva evidencia",
+        "la probabilidad después de la evidencia"
+      ],
+      "ok": 2,
+      "why": "La evidencia convierte la probabilidad a priori en la probabilidad a posteriori.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "La proporción de fallas reales que una prueba señala se llama…",
+      "opts": [
+        "tasa base",
+        "especificidad",
+        "valor predictivo",
+        "sensibilidad"
+      ],
+      "ok": 3,
+      "why": "La especificidad es la proporción de unidades buenas que no señala.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "¿Qué aumenta más P(falla | señal) para una falla rara?",
+      "opts": [
+        "Probar más unidades buenas",
+        "Ignorar la tasa base",
+        "Una tasa de detección algo mayor",
+        "Menos falsas alarmas"
+      ],
+      "ok": 3,
+      "why": "Las falsas alarmas dominan el grupo señalado.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "P(A | B) y P(B | A) son iguales… (¿en qué caso?)",
+      "opts": [
+        "cuando A y B son independientes",
+        "cuando P(A) = P(B), si ambos pueden ocurrir juntos",
+        "cuando ambas son mayores que 0.5",
+        "siempre"
+      ],
+      "ok": 1,
+      "why": "El teorema de Bayes da su cociente: P(A)/P(B).",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Una tasa constante de 0.05 eventos por año, ¿qué probabilidad da de al menos uno en 10 años?",
+      "opts": [
+        "5 %",
+        "60.7 %",
+        "50 %",
+        "39.3 %"
+      ],
+      "ok": 3,
+      "why": "1 − e^(−0.5) = 0.393.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "La probabilidad de al menos un evento en 30 años es del 60 %. La tasa anual es…",
+      "opts": [
+        "−ln(0.4)/30",
+        "0.4/30",
+        "ln(0.6)/30",
+        "0.6/30"
+      ],
+      "ok": 0,
+      "why": "Resuelve 1 − e^(−30λ) = 0.6 para λ.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Dividir entre 30 una probabilidad del 72 % a 30 años da 2.4 % al año. Ese resultado es…",
+      "opts": [
+        "exactamente correcto",
+        "demasiado bajo",
+        "correcto solo para inundaciones",
+        "demasiado alto"
+      ],
+      "ok": 1,
+      "why": "La fórmula de la tasa da 4.24 % al año. Las probabilidades grandes no se suman año a año.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Según el USGS, la probabilidad a 30 años de un terremoto de magnitud 6.7 o mayor en la región de Los Ángeles es…",
+      "opts": [
+        "72 %",
+        "60 %",
+        "7 %",
+        "31 %"
+      ],
+      "ok": 1,
+      "why": "La cifra para la región de San Francisco es 72 %.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Se saca una carta de 52 y se sabe que es roja. La probabilidad de que sea de corazones es…",
+      "opts": [
+        "1/26",
+        "1/13",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "13 de las 26 cartas rojas son corazones.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Se sacan dos cartas de una baraja de 52 sin devolver la primera. La probabilidad de que ambas sean ases es…",
+      "opts": [
+        "4/52 × 3/51",
+        "4/52 × 4/52",
+        "4/52 + 3/51",
+        "2/52"
+      ],
+      "ok": 0,
+      "why": "La segunda probabilidad depende de la primera extracción. El producto es de unas 0.0045.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "Probabilidad condicional y teorema de Bayes",
+      "q": "Un testigo acierta el 80 % de las veces. Antes de fiarse de su informe hace falta también…",
+      "opts": [
+        "una distribución normal",
+        "la desviación estándar del informe",
+        "lo frecuente que es lo que se informa",
+        "el nombre del testigo"
+      ],
+      "ok": 2,
+      "why": "Sin la tasa base, el 80 % no dice cuál es la probabilidad de que el informe sea cierto.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Definición de P(A | B)",
+      "b": "P(A y B)/P(B), cuando P(B) no es 0."
+    },
+    {
+      "f": "Regla general de la multiplicación",
+      "b": "P(A y B) = P(A | B)P(B)."
+    },
+    {
+      "f": "Ley de la probabilidad total",
+      "b": "P(A) = Σ P(A | Bᵢ)P(Bᵢ) sobre casos que lo cubren todo y no se solapan."
+    },
+    {
+      "f": "Teorema de Bayes en palabras",
+      "b": "A posteriori = verosimilitud × a priori/probabilidad de la evidencia."
+    },
+    {
+      "f": "A priori",
+      "b": "Probabilidad antes de la nueva evidencia."
+    },
+    {
+      "f": "A posteriori",
+      "b": "Probabilidad después de la nueva evidencia."
+    },
+    {
+      "f": "Tasa base",
+      "b": "Lo frecuente que es algo antes de cualquier prueba."
+    },
+    {
+      "f": "Olvido de la tasa base",
+      "b": "Juzgar una señal por la precisión de la prueba y olvidar lo rara que es la condición."
+    },
+    {
+      "f": "Sensibilidad",
+      "b": "P(señal | falla)."
+    },
+    {
+      "f": "Especificidad",
+      "b": "P(sin señal | sin falla)."
+    },
+    {
+      "f": "Tasa de falsas alarmas",
+      "b": "P(señal | sin falla), que es 1 − especificidad."
+    },
+    {
+      "f": "Valor predictivo positivo",
+      "b": "P(falla | señal)."
+    },
+    {
+      "f": "Reglas de un diagrama de árbol",
+      "b": "Multiplicar a lo largo de un camino. Sumar los caminos buscados."
+    },
+    {
+      "f": "Probabilidad en t años a tasa constante",
+      "b": "1 − e^(−λt)."
+    },
+    {
+      "f": "Tasa a partir de una probabilidad a t años",
+      "b": "λ = −ln(1 − P)/t."
+    },
+    {
+      "f": "Tasa anual a partir del 72 % en 30 años",
+      "b": "0.0424 por año."
+    },
+    {
+      "f": "Tasa anual a partir del 60 % en 30 años",
+      "b": "0.0305 por año."
+    },
+    {
+      "f": "Probabilidad de falla tras una señal (ejemplo 3.1)",
+      "b": "27.9 %, frente al 2 % de antes."
+    },
+    {
+      "f": "Cuándo P(A | B) = P(A)",
+      "b": "Cuando A y B son independientes."
+    },
+    {
+      "f": "Una confusión frecuente",
+      "b": "Tomar P(A | B) por P(B | A)."
+    }
+  ]
+}

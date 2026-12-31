@@ -1,5 +1,5 @@
 """Unit 6: Systems of Particles and Variable Mass: Jets and Rockets. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -38,7 +38,7 @@ U = {
    T('Only gravity acts from outside, so a_G = g as before.'), '9.6'),
  Q(T('Water (1,000 kg/m³) flows through a 0.002 m² pipe at 5.0 m/s. The mass flow rate is…'),
    ['10 kg/s', '2.5 kg/s', '50 kg/s', '0.01 kg/s'], 0, T('ṁ = ρAv = 1,000 × 0.002 × 5.0 = 10 kg/s')),
- Q(T('That jet hits a wall and stops. The force on the wall is…'),
+ Q(T('A water jet of 10 kg/s at 5.0 m/s hits a wall and stops. The force on the wall is…'),
    ['50 N', '10 N', '250 N', '5 N'], 0, T('F = ṁv = 10 × 5.0 = 50 N')),
  Q(T('A jet engine takes in 100 kg/s of air at 250 m/s and sends it out at 600 m/s (ignore the fuel’s mass). Its thrust is…'),
    ['35 kN', '60 kN', '85 kN', '350 N'], 0, T('F = ṁ(v_out − v_in) = 100 × 350 = 35,000 N')),
@@ -87,3 +87,5 @@ U = {
  ('MIT OpenCourseWare: 8.01SC Classical Mechanics', 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/', T('Lessons and worked problems on the center of mass, rockets and variable mass.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)

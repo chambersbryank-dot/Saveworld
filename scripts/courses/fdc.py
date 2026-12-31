@@ -64,7 +64,7 @@ UNITS.append(
  'concepts': ['In flight an aircraft rotates about its center of gravity (cg), the average location of its mass.',
               'Body axes: roll toward the nose, pitch toward the right wing tip, yaw toward the bottom of the aircraft.',
               'Control surfaces make aerodynamic forces at a distance from the cg, producing moments: elevators pitch, the rudder yaws, ailerons roll.',
-              'The cg of several masses is x_cg = Σm_ix_i/Σm_i; moving it changes stability and control.',
+              'The cg of several masses is x_cg = Σmᵢxᵢ/Σmᵢ; moving it changes stability and control.',
               'Euler angles (yaw ψ, pitch θ, roll φ, applied in that order) describe attitude relative to the Earth.'],
  'eqs': [('x_{cg}=\\frac{\\sum m_ix_i}{\\sum m_i}', 'Center of gravity'), ('M=Fd', 'Moment of a force'), ('L,\\ M,\\ N', 'Roll, pitch and yaw moments'), ('\\psi\\to\\theta\\to\\phi', 'Euler angle order')],
  'worked': [
@@ -268,7 +268,7 @@ UNITS.append(
               'A rule of thumb for second-order loops: ζ ≈ PM/100 (PM in degrees).'],
  'eqs': [('s^3+6s^2+11s+(6+K)=0', 'Example characteristic equation'), ('66>6+K', 'Routh condition'), ('PM=180^\\circ+\\angle G(j\\omega_c)', 'Phase margin'), ('\\zeta\\approx PM/100', 'Rule of thumb')],
  'worked': [
-  _w('Unity feedback around K/((s + 1)(s + 2)(s + 3)). Find the K limit.', ['Characteristic: s³ + 6s² + 11s + 6 + K.', 'Routh: 6 × 11 > 6 + K.'], 'Stable for K < 60.'),
+  _w('Unity feedback around K/((s + 1)(s + 2)(s + 3)). Find the K limit.', ['Characteristic: s³ + 6s² + 11s + 6 + K.', 'Routh: 6 × 11 > 6 + K, and 6 + K > 0.'], 'Stable for −6 < K < 60, so 60 is the limit for a positive gain.'),
   _w('At K = 60, at what frequency does it oscillate?', ['Auxiliary 6s² + 66 = 0.'], 'ω = √11 = 3.317 rad/s.'),
   _w('Find the phase margin of 16/(s(s + 2)).', ['|G| = 1 at ω_c = 3.758 rad/s.', 'PM = 90° − tan⁻¹(3.758/2).'], 'PM = 28.0°, so ζ ≈ 0.28 (exact 0.25).')],
  'practice': [('Is K = 30 stable in the example?', 'Yes.'), ('Gain margin at K = 30?', '2 (60/30).'),
@@ -388,10 +388,10 @@ EXAMS = [('Midterm practice set (Units 1–5)', [
   ('Bank angle for a 1500 m radius turn at 80 m/s?', ['tan φ = 6400/14,710.'], '23.5°.'),
   ('Find ω_n and ζ for s² + 3s + 25.', ['ω_n = 5; ζ = 3/10.'], 'ω_n = 5 rad/s; ζ = 0.3.')]),
  ('Final practice set (Units 1–10)', [
-  ('Step response of 4/(s + 4) at t = 0.25 s?', ['1 − e⁻¹.'], '0.632.'),
+  ('Unit-step response of 4/(s + 4) at t = 0.25 s?', ['1 − e⁻¹.'], '0.632.'),
   ('Overshoot and settling time for ω_n = 5, ζ = 0.3?', ['exp(−0.3π/√0.91).', '4/1.5.'], '37.2%; 2.67 s.'),
   ('K on 1/(s(s + 4)) for ζ = 0.5?', ['2ζω_n = 4 ⇒ ω_n = 4.'], 'K = 16.'),
-  ('Max K for s³ + 3s² + 2s + K?', ['3 × 2 > K.'], 'K < 6.'),
+  ('For which gains K is s³ + 3s² + 2s + K = 0 stable?', ['3 × 2 > K, and K > 0.'], '0 < K < 6, so K must stay below 6.'),
   ('Slew time for 60° with α = 0.001 rad/s²?', ['2√(1.0472/0.001).'], '64.7 s.'),
   ('Momentum of a 0.05 kg·m² wheel at 400 rad/s?', ['0.05 × 400.'], '20 N·m·s.')])]
 FORMULAS = ['x_{cg}=\\sum m_ix_i/\\sum m_i,\\ M=Fd', 'SM=(x_{np}-x_{cg})/\\bar c,\\ C_{m_\\alpha}=-C_{L_\\alpha}SM', '\\delta_e=-(C_{m_0}+C_{m_\\alpha}\\alpha)/C_{m_{\\delta_e}}',

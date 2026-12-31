@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El agua (ν = 1.0 × 10⁻⁶ m²/s) se mueve a 0.10 m/s en un tubo de 10 mm. El flujo es…",
+      "opts": [
+        "turbulento, con Re = 100 000",
+        "turbulento, con Re = 10 000",
+        "de transición, con Re = 3000",
+        "laminar, con Re = 1000"
+      ],
+      "ok": 3,
+      "why": "Re = VD/ν = 0.10 × 0.010/10⁻⁶ = 1000, por debajo de unos 2300.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El factor de fricción de Darcy para flujo laminar en tubería con Re = 800 es…",
+      "opts": [
+        "0.080",
+        "0.0080",
+        "0.020",
+        "0.125"
+      ],
+      "ok": 0,
+      "why": "f = 64/Re = 64/800 = 0.080.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "En flujo laminar en tubería, el factor de fricción depende de…",
+      "opts": [
+        "la longitud de la tubería",
+        "la rugosidad solamente",
+        "Re solamente",
+        "Re y la rugosidad"
+      ],
+      "ok": 2,
+      "why": "La rugosidad de la pared casi no influye mientras el flujo sea laminar.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "En la zona completamente rugosa del diagrama de Moody, f depende de…",
+      "opts": [
+        "la densidad del fluido solamente",
+        "Re solamente",
+        "la longitud de la tubería solamente",
+        "la rugosidad relativa solamente"
+      ],
+      "ok": 3,
+      "why": "Las curvas se vuelven planas: aumentar Re ya no cambia f.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "La rugosidad relativa es…",
+      "opts": [
+        "εD",
+        "ε/D",
+        "D/ε",
+        "ε/L"
+      ],
+      "ok": 1,
+      "why": "Compara la altura de las irregularidades de la pared con el diámetro de la tubería.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "¿Cuántas veces el factor de fricción de Fanning es el factor de Darcy?",
+      "opts": [
+        "1",
+        "64",
+        "2",
+        "4"
+      ],
+      "ok": 3,
+      "why": "Algunos libros usan el de Fanning, así que comprueba cuál da un diagrama antes de usarlo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El caudal de una tubería se duplica con factor de fricción constante. La pérdida de carga se hace…",
+      "opts": [
+        "2 veces mayor",
+        "4 veces mayor",
+        "8 veces mayor",
+        "16 veces mayor"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> es proporcional a V², y V es proporcional a Q.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Con caudal y factor de fricción fijos, reducir a la mitad el diámetro de la tubería hace la pérdida de carga…",
+      "opts": [
+        "8 veces mayor",
+        "4 veces mayor",
+        "2 veces mayor",
+        "32 veces mayor"
+      ],
+      "ok": 3,
+      "why": "h<sub>L</sub> es proporcional a Q²/D⁵, y 2⁵ = 32.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El perfil turbulento en tubería, comparado con el laminar, es…",
+      "opts": [
+        "exactamente igual",
+        "más puntiagudo en el centro",
+        "nulo en el centro",
+        "más plano en el centro y más empinado en la pared"
+      ],
+      "ok": 3,
+      "why": "La mezcla turbulenta iguala la velocidad en casi toda la tubería.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Por una válvula de globo con K = 10 pasa agua a 2.0 m/s. Su pérdida de carga es de unos…",
+      "opts": [
+        "20 m",
+        "0.20 m",
+        "2.0 m",
+        "1.0 m"
+      ],
+      "ok": 2,
+      "why": "h<sub>m</sub> = KV²/(2g) = 10 × 4/19.62 = 2.0 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El agua sale de una tubería a un tanque grande. El coeficiente de pérdida a la salida es de aproximadamente…",
+      "opts": [
+        "0.5",
+        "1.0",
+        "10",
+        "0.0"
+      ],
+      "ok": 1,
+      "why": "Toda la altura de velocidad se pierde al mezclarse en el tanque.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "¿Cómo se puede reducir la pérdida en la entrada de una tubería?",
+      "opts": [
+        "Redondear el borde de la entrada",
+        "Hacer rugosa la pared de la entrada",
+        "Meter más la tubería dentro del tanque",
+        "Afilar el borde de la entrada"
+      ],
+      "ok": 0,
+      "why": "Una entrada bien redondeada evita la separación y tiene una K de apenas unas centésimas.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Las tuberías en serie tienen…",
+      "opts": [
+        "el mismo número de Reynolds",
+        "la misma pérdida de carga",
+        "el mismo caudal",
+        "la misma velocidad"
+      ],
+      "ok": 2,
+      "why": "Toda el agua pasa por cada tubería una tras otra, y las pérdidas se suman.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "El diámetro hidráulico de un conducto cuadrado de lado a es…",
+      "opts": [
+        "a",
+        "a/4",
+        "2a",
+        "4a"
+      ],
+      "ok": 0,
+      "why": "D<sub>h</sub> = 4a²/(4a) = a.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Una tubería de 1 km pierde 20 m de carga. Si solo se duplica la longitud, la pérdida pasa a ser…",
+      "opts": [
+        "80 m",
+        "40 m",
+        "10 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "h<sub>L</sub> es directamente proporcional a L.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "¿Por qué se usa a menudo la fórmula de Haaland en lugar de la de Colebrook?",
+      "opts": [
+        "Es exacta para cualquier tubería.",
+        "Solo sirve para flujo laminar.",
+        "Da f directamente, sin iterar.",
+        "No necesita la rugosidad."
+      ],
+      "ok": 2,
+      "why": "La de Colebrook tiene f en ambos lados. La de Haaland coincide con ella con un margen de alrededor del 2 %.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "En la región de entrada de una tubería, el esfuerzo cortante en la pared es…",
+      "opts": [
+        "mayor que aguas abajo",
+        "nulo",
+        "menor que aguas abajo",
+        "igual que aguas abajo"
+      ],
+      "ok": 0,
+      "why": "La capa límite es delgada cerca de la entrada, así que el gradiente de velocidad en la pared es fuerte.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Las tuberías de agua acumulan sarro con los años. Con el mismo caudal, la potencia de bombeo necesaria…",
+      "opts": [
+        "no cambia",
+        "disminuye",
+        "aumenta",
+        "cae a cero"
+      ],
+      "ok": 2,
+      "why": "El sarro hace la pared más rugosa y el paso más estrecho, y ambas cosas aumentan la pérdida.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "En los nudos de una red de tuberías, la solución debe cumplir…",
+      "opts": [
+        "caudal entrante igual a caudal saliente",
+        "igual velocidad en todas las tuberías",
+        "igual diámetro en todas las tuberías",
+        "presión nula en cada nudo"
+      ],
+      "ok": 0,
+      "why": "También debe dar una pérdida de carga neta nula en cada circuito cerrado.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en tuberías: fricción, el diagrama de Moody y pérdidas menores",
+      "q": "Ahorrar un galón de agua fugada también ahorra energía porque esa agua fue…",
+      "opts": [
+        "convertida en vapor",
+        "bombeada contra la altura y la fricción",
+        "comprimida a mayor densidad",
+        "calentada por la propia fuga"
+      ],
+      "ok": 1,
+      "why": "Cada litro entregado ya ha consumido energía de bombeo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flujo laminar, de transición y turbulento en tubería",
+      "b": "Re por debajo de unos 2300, entre unos 2300 y 4000, y por encima de unos 4000."
+    },
+    {
+      "f": "Ecuación de Darcy–Weisbach",
+      "b": "h<sub>L</sub> = f(L/D)V²/(2g)"
+    },
+    {
+      "f": "Factor de fricción de Darcy en flujo laminar",
+      "b": "f = 64/Re"
+    },
+    {
+      "f": "Fórmula de Haaland",
+      "b": "1/√f = −1.8 log₁₀[(ε/D/3.7)^1.11 + 6.9/Re]"
+    },
+    {
+      "f": "Diagrama de Moody",
+      "b": "Factor de fricción frente al número de Reynolds, con una curva para cada rugosidad relativa."
+    },
+    {
+      "f": "Rugosidad relativa",
+      "b": "ε/D: altura media de las irregularidades de la pared entre el diámetro de la tubería."
+    },
+    {
+      "f": "Pérdida menor",
+      "b": "h<sub>m</sub> = KV²/(2g)"
+    },
+    {
+      "f": "K de una entrada de tubería de arista viva",
+      "b": "Aproximadamente 0.5"
+    },
+    {
+      "f": "K de una tubería que descarga en un tanque",
+      "b": "Aproximadamente 1.0"
+    },
+    {
+      "f": "Diámetro hidráulico",
+      "b": "D<sub>h</sub> = 4A/P, con P el perímetro mojado."
+    },
+    {
+      "f": "Diámetro hidráulico de un conducto rectangular a × b",
+      "b": "2ab/(a + b)"
+    },
+    {
+      "f": "Regla de las tuberías en serie",
+      "b": "Mismo caudal; las pérdidas de carga se suman."
+    },
+    {
+      "f": "Regla de las tuberías en paralelo",
+      "b": "Misma pérdida de carga; los caudales se suman."
+    },
+    {
+      "f": "Cómo varía la pérdida de carga con el diámetro para Q y f fijos",
+      "b": "Como 1/D⁵"
+    },
+    {
+      "f": "Longitud de entrada en flujo laminar en tubería",
+      "b": "Aproximadamente 0.06 Re D"
+    },
+    {
+      "f": "De pérdida de carga a caída de presión en una tubería horizontal de diámetro constante",
+      "b": "Δp = ρg h<sub>L</sub>"
+    },
+    {
+      "f": "Flujo completamente rugoso",
+      "b": "Flujo a Re alto en el que f depende solo de ε/D."
+    },
+    {
+      "f": "Factor de fricción de Darcy frente al de Fanning",
+      "b": "f<sub>Darcy</sub> = 4 f<sub>Fanning</sub>"
+    },
+    {
+      "f": "Longitud equivalente",
+      "b": "Longitud de tubería recta que da la misma pérdida que un accesorio: L<sub>eq</sub> = KD/f."
+    },
+    {
+      "f": "Dos formas de reducir la pérdida por fricción con un caudal dado",
+      "b": "Usar una tubería más ancha, o una más lisa y corta."
+    }
+  ]
+}

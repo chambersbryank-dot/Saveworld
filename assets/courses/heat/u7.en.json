@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "What drives natural convection?",
+      "opts": [
+        "Surface tension alone",
+        "Density differences in a gravity field",
+        "Radiation pressure",
+        "A fan"
+      ],
+      "ok": 1,
+      "why": "Warm fluid is lighter and rises.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "In orbit, natural convection almost disappears because…",
+      "opts": [
+        "the Sun is too bright",
+        "air has no density",
+        "there is no effective gravity to make warm air rise",
+        "metals do not conduct"
+      ],
+      "ok": 2,
+      "why": "Spacecraft cabins need fans to keep air moving.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Double the height L of a warm vertical plate. Its Rayleigh number becomes how many times larger?",
+      "opts": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Ra ∝ L³, and 2³ = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "For an ideal gas at 250 K, the expansion coefficient β is…",
+      "opts": [
+        "0.004 K⁻¹",
+        "0.04 K⁻¹",
+        "0.4 K⁻¹",
+        "250 K⁻¹"
+      ],
+      "ok": 0,
+      "why": "1/250 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Compared with forced convection in air, natural convection usually has an h that is…",
+      "opts": [
+        "lower",
+        "the same",
+        "zero",
+        "higher"
+      ],
+      "ok": 0,
+      "why": "Typical values are only a few W/(m²·K).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "A warm vertical plate has Nu = 60, L = 0.5 m and k = 0.026 W/(m·K). Its h is…",
+      "opts": [
+        "6.2 W/(m²·K)",
+        "1.6 W/(m²·K)",
+        "31 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 3,
+      "why": "60 × 0.026/0.5 = 3.12.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Latent heat is the energy needed to…",
+      "opts": [
+        "warm a liquid by 1 K",
+        "change phase without changing temperature",
+        "heat a metal",
+        "move a fluid"
+      ],
+      "ok": 1,
+      "why": "Boiling water stays at 100 °C at sea level while it turns to steam.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Which stage of boiling moves the most heat at a small temperature difference?",
+      "opts": [
+        "Condensation",
+        "Nucleate boiling",
+        "Natural convection",
+        "Film boiling"
+      ],
+      "ok": 1,
+      "why": "Streams of bubbles stir the liquid at the wall.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "A drop of water skates across a very hot pan because…",
+      "opts": [
+        "a layer of steam holds it up",
+        "the pan is slippery",
+        "water repels metal",
+        "the drop is frozen"
+      ],
+      "ok": 0,
+      "why": "This is the Leidenfrost effect, a form of film boiling.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "What happens just above the critical heat flux?",
+      "opts": [
+        "Boiling gets quieter and safer",
+        "The liquid freezes",
+        "Vapor covers the surface and its temperature can jump",
+        "The heat flow becomes infinite"
+      ],
+      "ok": 2,
+      "why": "Reactors and boilers are designed to stay well below it.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "How much heat turns 0.10 kg of water at 100 °C into steam, if h<sub>fg</sub> = 2.257 × 10⁶ J/kg?",
+      "opts": [
+        "22.6 kJ",
+        "2257 kJ",
+        "226 kJ",
+        "42 kJ"
+      ],
+      "ok": 2,
+      "why": "0.10 × 2.257 × 10⁶ = 2.257 × 10⁵ J.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Steam burns are worse than burns from water at 100 °C mainly because steam…",
+      "opts": [
+        "conducts better than metal",
+        "is always hotter",
+        "weighs more",
+        "releases latent heat as it condenses on skin"
+      ],
+      "ok": 3,
+      "why": "The latent heat arrives on top of the sensible heat.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "A gas has a Grashof number of 1 × 10⁸ and Pr = 0.7. Its Rayleigh number is…",
+      "opts": [
+        "7 × 10⁷",
+        "7 × 10⁸",
+        "1 × 10⁸",
+        "1.4 × 10⁸"
+      ],
+      "ok": 0,
+      "why": "Ra = Gr × Pr.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "On a vertical plate in air, natural convection usually turns turbulent near a Rayleigh number of…",
+      "opts": [
+        "2300",
+        "10⁴",
+        "5 × 10⁵",
+        "10⁹"
+      ],
+      "ok": 3,
+      "why": "Those other limits belong to pipes and to forced flow over plates.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Why is the gap in a double window kept narrow?",
+      "opts": [
+        "So the air inside hardly circulates",
+        "To let in more light",
+        "To make it easier to clean",
+        "To save glass"
+      ],
+      "ok": 0,
+      "why": "In a wide gap, air loops round and carries heat across.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "NASA says evaporation carries about what share of incoming solar energy away from Earth’s surface?",
+      "opts": [
+        "48%",
+        "1%",
+        "5%",
+        "25%"
+      ],
+      "ok": 3,
+      "why": "The energy is released when the vapor condenses in clouds.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "With a temperature difference of 20 K and h = 5 W/(m²·K), a 2 m² surface loses by natural convection…",
+      "opts": [
+        "400 W",
+        "100 W",
+        "50 W",
+        "200 W"
+      ],
+      "ok": 3,
+      "why": "5 × 2 × 20 = 200.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "Dropwise condensation moves more heat than filmwise condensation because…",
+      "opts": [
+        "drops are heavier",
+        "drops are colder",
+        "bare metal is exposed between the drops",
+        "films are transparent"
+      ],
+      "ok": 2,
+      "why": "A continuous film of liquid adds resistance.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "In the laminar range, a vertical plate’s average Nu grows with Ra to the power…",
+      "opts": [
+        "3",
+        "1/4",
+        "1",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "Nu = 0.59 Ra^(1/4).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Natural Convection and Boiling",
+      "q": "A pan boils away 0.001 kg of water each second, with h<sub>fg</sub> = 2.257 × 10⁶ J/kg. The heat reaching the water is about…",
+      "opts": [
+        "23 kW",
+        "1.0 kW",
+        "2.3 kW",
+        "0.23 kW"
+      ],
+      "ok": 2,
+      "why": "0.001 × 2.257 × 10⁶ = 2257 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 8 and 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rayleigh number formula",
+      "b": "Ra = gβΔTL³/(να)."
+    },
+    {
+      "f": "Grashof and Rayleigh",
+      "b": "Ra = Gr × Pr."
+    },
+    {
+      "f": "β of an ideal gas",
+      "b": "1/T, with T in kelvin."
+    },
+    {
+      "f": "Laminar vertical plate",
+      "b": "Nu = 0.59 Ra^(1/4), for Ra from about 10⁴ to 10⁹."
+    },
+    {
+      "f": "Laminar limit for natural convection",
+      "b": "Ra about 10⁹."
+    },
+    {
+      "f": "Typical natural-convection h in air",
+      "b": "A few W/(m²·K)."
+    },
+    {
+      "f": "Natural convection and radiation",
+      "b": "Similar in size near room temperature. Count both."
+    },
+    {
+      "f": "No gravity",
+      "b": "No natural convection, so spacecraft use fans."
+    },
+    {
+      "f": "Latent heat of water at 100 °C",
+      "b": "2.257 × 10⁶ J/kg."
+    },
+    {
+      "f": "Nucleate boiling",
+      "b": "Bubbles leave the wall and stir the liquid. Very high h."
+    },
+    {
+      "f": "Film boiling",
+      "b": "A vapor layer insulates the wall."
+    },
+    {
+      "f": "Critical heat flux in one line",
+      "b": "The peak just before vapor covers the wall."
+    },
+    {
+      "f": "Leidenfrost effect",
+      "b": "A drop floats on its own steam over a very hot surface."
+    },
+    {
+      "f": "Zuber’s estimate for water at 100 °C",
+      "b": "About 1.1 MW/m²."
+    },
+    {
+      "f": "Condensation in one line",
+      "b": "Vapor turns to liquid on a cold wall and gives up latent heat."
+    },
+    {
+      "f": "Film or drops?",
+      "b": "Drops move more heat, because they leave bare metal."
+    },
+    {
+      "f": "0.3 m plate, 30 K above air",
+      "b": "Ra = 7.52 × 10⁷ and h = 4.76 W/(m²·K)."
+    },
+    {
+      "f": "Evaporation from Earth’s surface",
+      "b": "About 25% of incoming solar energy, says NASA."
+    },
+    {
+      "f": "Why double windows have a narrow gap",
+      "b": "The air cannot circulate freely."
+    },
+    {
+      "f": "Buoyancy",
+      "b": "The upward push on fluid that is lighter than its surroundings."
+    }
+  ]
+}

@@ -96,24 +96,24 @@ TR = {
  'تتناسب القدرة مع مربع التيار، و(a + b)² ليست a² + b².',
  'La potenza va come il quadrato della corrente, e (a + b)² non è a² + b².',
  'ההספק תלוי בריבוע הזרם, ו־(a + b)² אינו a² + b².'),
-'For the Try it circuit (V_Th = 9 V, R_Th = 3 Ω), the largest power any load can take is…': (
- 'Pour le circuit de « À vous » (V_Th = 9 V, R_Th = 3 Ω), la plus grande puissance qu’une charge peut recevoir vaut…',
- 'Para el circuito de «Tu turno» (V_Th = 9 V, R_Th = 3 Ω), la mayor potencia que puede recibir una carga es…',
- 'لدائرة «جرّب بنفسك» (V_Th = 9 V وR_Th = 3 Ω)، أكبر قدرة يمكن أن يأخذها أي حمل تساوي…',
- 'Per il circuito di «Prova tu» (V_Th = 9 V, R_Th = 3 Ω), la potenza massima che un carico può ricevere è…',
- 'במעגל של ״נסו בעצמכם״ (V_Th = 9 V, \u200fR_Th = 3 Ω), ההספק הגדול ביותר שכל עומס יכול לקבל הוא…'),
+'A circuit has V_Th = 9 V and R_Th = 3 Ω. The largest power any load can take is…': (
+ 'Un circuit a V_Th = 9 V et R_Th = 3 Ω. La plus grande puissance qu’une charge peut recevoir vaut…',
+ 'Un circuito tiene V_Th = 9 V y R_Th = 3 Ω. La mayor potencia que puede recibir una carga es…',
+ 'دائرة فيها V_Th = 9 V وR_Th = 3 Ω. أكبر قدرة يمكن أن يأخذها أي حمل تساوي…',
+ 'Un circuito ha V_Th = 9 V e R_Th = 3 Ω. La potenza massima che un carico può ricevere è…',
+ 'במעגל יש V_Th = 9 V ו־R_Th = 3 Ω. ההספק הגדול ביותר שכל עומס יכול לקבל הוא…'),
 'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, with R_L = 3 Ω': (
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, avec R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, con R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W، مع R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, con R_L = 3 Ω',
  'P_max = V_Th²/(4R_Th) = 81/12 = 6.75 W, עם R_L = 3 Ω'),
-'The Norton current of that circuit is…': (
- 'Le courant de Norton de ce circuit vaut…',
- 'La corriente de Norton de ese circuito es…',
- 'تيار نورتن لتلك الدائرة يساوي…',
- 'La corrente di Norton di quel circuito è…',
- 'זרם נורטון של המעגל הזה הוא…'),
+'A circuit has V_Th = 9 V and R_Th = 3 Ω. Its Norton current is…': (
+ 'Un circuit a V_Th = 9 V et R_Th = 3 Ω. Son courant de Norton est…',
+ 'Un circuito tiene V_Th = 9 V y R_Th = 3 Ω. Su corriente de Norton es…',
+ 'في دائرة V_Th = 9 V وR_Th = 3 Ω. تيار نورتن لها يساوي…',
+ 'Un circuito ha V_Th = 9 V e R_Th = 3 Ω. La sua corrente di Norton è…',
+ 'במעגל נתון V_Th = 9 V, R_Th = 3 Ω. זרם נורטון שלו הוא…'),
 'To find R_Th, independent current sources are replaced by…': (
  'Pour trouver R_Th, les sources de courant indépendantes sont remplacées par…',
  'Para hallar R_Th, las fuentes de corriente independientes se sustituyen por…',

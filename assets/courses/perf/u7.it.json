@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "La velocità di stallo in volo livellato è…",
+      "opts": [
+        "W/(ρSC<sub>Lmax</sub>)",
+        "2W/(ρSC<sub>Lmax</sub>)",
+        "√(2W/(ρSC<sub>Lmax</sub>))",
+        "√(ρSC<sub>Lmax</sub>/(2W))"
+      ],
+      "ok": 2,
+      "why": "È L = W risolta per V al massimo coefficiente di portanza.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Con W = 80 kN, S = 40 m², C<sub>Lmax</sub> = 2.0 e ρ = 1.225 kg/m³, V<sub>s</sub> è circa…",
+      "opts": [
+        "80 m/s",
+        "40 m/s",
+        "57 m/s",
+        "29 m/s"
+      ],
+      "ok": 1,
+      "why": "√(2 × 80 000/(1.225 × 40 × 2.0)) = 40.4 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "In questo corso, la velocità di distacco si prende pari a circa…",
+      "opts": [
+        "2.0V<sub>s</sub>",
+        "1.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>",
+        "1.2V<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "Lascia un margine sopra lo stallo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "A spinta fissa e molto maggiore della resistenza, la corsa di decollo cresce con il peso come…",
+      "opts": [
+        "W³",
+        "W",
+        "√W",
+        "W²"
+      ],
+      "ok": 3,
+      "why": "Più peso aumenta la velocità di distacco e riduce l’accelerazione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Un velivolo più pesante del 10% a parità di spinta richiede una corsa più lunga di circa…",
+      "opts": [
+        "5%",
+        "21%",
+        "10%",
+        "33%"
+      ],
+      "ok": 1,
+      "why": "1.10² = 1.21.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Un C<sub>Lmax</sub> più alto grazie ai flap accorcia la corsa perché…",
+      "opts": [
+        "la velocità di distacco è minore",
+        "il peso è minore",
+        "l’aria è più densa",
+        "la spinta è maggiore"
+      ],
+      "ok": 0,
+      "why": "s<sub>g</sub> va come 1/C<sub>Lmax</sub> nella stima semplice.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Perché non usare sempre tutti i flap da atterraggio per il decollo?",
+      "opts": [
+        "La loro resistenza aggiuntiva penalizza accelerazione e salita",
+        "Riducono il massimo coefficiente di portanza",
+        "Rendono il velivolo troppo pesante",
+        "Aumentano la velocità di stallo"
+      ],
+      "ok": 0,
+      "why": "I flap da decollo sono un compromesso tra portanza e resistenza.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Nella stima semplice, raddoppiare la spinta media moltiplica la corsa per…",
+      "opts": [
+        "1/√2",
+        "1/4",
+        "2",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "s<sub>g</sub> va come 1/T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Se la densità scende al 90% e la spinta non cambia, la corsa diventa circa…",
+      "opts": [
+        "1.23 volte più lunga",
+        "1.05 volte più lunga",
+        "0.90 volte la precedente",
+        "1.11 volte più lunga"
+      ],
+      "ok": 3,
+      "why": "1/0.90 = 1.11.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Per un getto la cui spinta cala con la densità, un aeroporto in quota allunga il decollo…",
+      "opts": [
+        "solo per la velocità di distacco più alta",
+        "per niente, perché il peso è lo stesso",
+        "solo per la spinta minore",
+        "due volte: velocità più alta e spinta minore"
+      ],
+      "ok": 3,
+      "why": "La densità agisce attraverso V<sub>LOF</sub>² e attraverso T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Con vento in coda al decollo, la velocità al suolo al momento del distacco è…",
+      "opts": [
+        "minore della velocità rispetto all’aria",
+        "uguale alla velocità rispetto all’aria",
+        "maggiore della velocità rispetto all’aria",
+        "nulla"
+      ],
+      "ok": 2,
+      "why": "L’ala richiede la stessa velocità rispetto all’aria, quindi le ruote devono rotolare più velocemente.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "V₁ è la velocità…",
+      "opts": [
+        "entro la quale va iniziata la prima azione per fermarsi",
+        "a cui le ruote lasciano il suolo",
+        "a cui l’ala stalla con i flap retratti",
+        "del massimo rateo di salita"
+      ],
+      "ok": 0,
+      "why": "Dopo V₁ il decollo prosegue anche se un motore si guasta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Alla lunghezza di pista bilanciata, la distanza per fermarsi dopo un’avaria motore a V₁ è uguale a…",
+      "opts": [
+        "la normale distanza di atterraggio",
+        "metà della pista",
+        "la distanza per proseguire fino all’altezza dell’ostacolo",
+        "la distanza per salire alla quota di crociera"
+      ],
+      "ok": 2,
+      "why": "Accelerazione-arresto e accelerazione-prosecuzione sono uguali.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Una pista in salita rende la corsa…",
+      "opts": [
+        "uguale",
+        "nulla",
+        "più lunga",
+        "più corta"
+      ],
+      "ok": 2,
+      "why": "Parte della spinta lavora contro la gravità.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "La distanza di decollo in un manuale di volo comprende di solito…",
+      "opts": [
+        "il rullaggio fino alla pista",
+        "la corsa a terra e la salita fino all’altezza di un ostacolo",
+        "solo la corsa a terra",
+        "la salita fino alla quota di crociera"
+      ],
+      "ok": 1,
+      "why": "La parte in volo sopra l’ostacolo può esserne una quota grande.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Un velivolo si stacca a 60 m/s con un’accelerazione media di 2.4 m/s². La sua corsa è di…",
+      "opts": [
+        "25 m",
+        "750 m",
+        "144 m",
+        "1500 m"
+      ],
+      "ok": 1,
+      "why": "60²/(2 × 2.4) = 750 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Che cosa trascura la stima 1.44W²/(gρSC<sub>Lmax</sub>T)?",
+      "opts": [
+        "Il peso del velivolo",
+        "La densità dell’aria",
+        "La resistenza e l’attrito volvente",
+        "La superficie alare"
+      ],
+      "ok": 2,
+      "why": "Quindi dà una corsa troppo corta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Slat e flap si chiamano ipersostentatori perché…",
+      "opts": [
+        "aumentano l’allungamento",
+        "aumentano C<sub>Lmax</sub>",
+        "aumentano la spinta",
+        "riducono C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "Permettono all’ala di raggiungere un coefficiente di portanza maggiore prima dello stallo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Da dove viene il fattore 1.44 nella stima della corsa?",
+      "opts": [
+        "Da 1.2 al quadrato",
+        "Dal rapporto dei calori specifici",
+        "Dalla metà di 2.88 kN",
+        "Dalla densità a 1500 m"
+      ],
+      "ok": 0,
+      "why": "V<sub>LOF</sub> = 1.2V<sub>s</sub>, e la distanza va con la velocità al quadrato.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni al decollo",
+      "q": "Quale condizione dà la corsa di decollo più lunga?",
+      "opts": [
+        "Pesante, caldo, in quota e con vento in coda",
+        "Leggero, freddo, a bassa quota e con vento contrario",
+        "Pesante, freddo, a bassa quota e con vento contrario",
+        "Leggero, caldo, a bassa quota e con vento contrario"
+      ],
+      "ok": 0,
+      "why": "Ognuna delle quattro aumenta la velocità al suolo al distacco o riduce l’accelerazione.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula della velocità di stallo",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>))."
+    },
+    {
+      "f": "Velocità di distacco in questo corso",
+      "b": "V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>."
+    },
+    {
+      "f": "Stima della corsa di decollo",
+      "b": "s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T)."
+    },
+    {
+      "f": "Che cosa suppone la stima della corsa",
+      "b": "Spinta molto maggiore di resistenza e attrito, pista orizzontale, senza vento."
+    },
+    {
+      "f": "Corsa a terra e peso",
+      "b": "Cresce come W² a spinta fissa."
+    },
+    {
+      "f": "Corsa a terra e densità, spinta fissa",
+      "b": "Va come 1/ρ."
+    },
+    {
+      "f": "Corsa a terra e densità, spinta che cala con ρ",
+      "b": "Va come 1/ρ²."
+    },
+    {
+      "f": "Flap al decollo",
+      "b": "Aumentano C<sub>Lmax</sub> e riducono la velocità di distacco, con resistenza in più."
+    },
+    {
+      "f": "Vento contrario al decollo",
+      "b": "Riduce la velocità al suolo al distacco, quindi la corsa è più corta."
+    },
+    {
+      "f": "Vento in coda al decollo",
+      "b": "Aumenta la velocità al suolo al distacco, quindi la corsa è più lunga."
+    },
+    {
+      "f": "V₁",
+      "b": "Velocità di decisione: l’ultima a cui si può iniziare a fermarsi."
+    },
+    {
+      "f": "Pista bilanciata",
+      "b": "La distanza di accelerazione-arresto è uguale a quella di accelerazione-prosecuzione."
+    },
+    {
+      "f": "Pista in salita",
+      "b": "Corsa di decollo più lunga."
+    },
+    {
+      "f": "Tratto in volo",
+      "b": "Dal distacco all’altezza dell’ostacolo."
+    },
+    {
+      "f": "Slat",
+      "b": "Parti mobili al bordo d’attacco che ritardano lo stallo."
+    },
+    {
+      "f": "Accelerazione media nella stima semplice",
+      "b": "gT/W."
+    },
+    {
+      "f": "Velocità di stallo e peso",
+      "b": "Va come √W."
+    },
+    {
+      "f": "Velocità di stallo e flap",
+      "b": "Va come 1/√C<sub>Lmax</sub>."
+    },
+    {
+      "f": "Corsa a terra dell’aereo di linea di esempio al livello del mare",
+      "b": "801 m con 180 kN e C<sub>Lmax</sub> = 2.4."
+    },
+    {
+      "f": "Il caso peggiore per il decollo",
+      "b": "Pesante, caldo, in quota, in salita e con vento in coda."
+    }
+  ]
+}

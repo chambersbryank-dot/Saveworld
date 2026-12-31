@@ -1,0 +1,50 @@
+{
+ "sheet": "Hawaii_Wildlife_Fund",
+ "source": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "HWF-SHARE",
+   "ledger_id": "AMD-HWF-002",
+   "inputs": {
+    "hawaii_island": 54710,
+    "other_island": 154150
+   },
+   "formula": "hawaii_island / (hawaii_island + other_island)",
+   "units": "fraction",
+   "expected": 0.261945801015034,
+   "rounding": {
+    "decimals": 4
+   },
+   "rounded_expected": 0.2619,
+   "wrong_patterns": [
+    "375\\s*÷\\s*450"
+   ],
+   "correct_patterns": [
+    "26[.,]19\\s*%|26[.,]2\\s*%"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "HWF-NESTS",
+   "ledger_id": "HWF-001",
+   "inputs": {
+    "hawksbills": 2000
+   },
+   "formula": "hawksbills",
+   "units": "hawksbills",
+   "expected": 2000,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 2000,
+   "wrong_patterns": [
+    "2,000 nests"
+   ],
+   "correct_patterns": [
+    "2,000"
+   ],
+   "require_correct_in_english": false
+  }
+ ]
+}

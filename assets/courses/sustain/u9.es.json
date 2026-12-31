@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Dos fuentes iguales e independientes de 70 dB producen juntas…",
+      "opts": [
+        "73 dB",
+        "140 dB",
+        "70 dB",
+        "80 dB"
+      ],
+      "ok": 0,
+      "why": "Duplicar la potencia sonora añade 3 dB.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Diez fuentes iguales e independientes de 60 dB producen juntas…",
+      "opts": [
+        "70 dB",
+        "61 dB",
+        "600 dB",
+        "66 dB"
+      ],
+      "ok": 0,
+      "why": "10 log₁₀ 10 = 10 dB más.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Al aire libre, pasar de 100 m a 200 m de una fuente pequeña baja el nivel unos…",
+      "opts": [
+        "50 dB",
+        "3 dB",
+        "6 dB",
+        "20 dB"
+      ],
+      "ok": 2,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "¿Qué práctica ahorra combustible en tierra?",
+      "opts": [
+        "Rodar con un solo motor",
+        "Rodar dos veces alrededor del aeropuerto",
+        "Frenar todo el camino",
+        "Dejar todos los motores a gran potencia"
+      ],
+      "ok": 0,
+      "why": "Algunos aviones también pueden ser remolcados o usar motores eléctricos en las ruedas.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Un descenso continuo ahorra combustible porque el avión…",
+      "opts": [
+        "vuelve a ascender antes de aterrizar",
+        "vuela más tiempo nivelado a baja altura",
+        "aterriza sin flaps",
+        "baja planeando con los motores casi al ralentí"
+      ],
+      "ok": 3,
+      "why": "Los tramos nivelados a baja altura necesitan empuje.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Según la EPA, ¿qué aviones usan sobre todo combustible con plomo?",
+      "opts": [
+        "Los planeadores",
+        "Los aviones de línea",
+        "Los cohetes",
+        "Los aviones con motor de pistón"
+      ],
+      "ok": 3,
+      "why": "La EPA dice que suelen llevar de 2 a 10 pasajeros.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "En octubre de 2023, la EPA concluyó que las emisiones de plomo de ciertos motores de avión…",
+      "opts": [
+        "enfrían el clima",
+        "son inofensivas",
+        "contribuyen a una contaminación del aire que pone en peligro la salud",
+        "vienen sobre todo de los aviones de línea"
+      ],
+      "ok": 2,
+      "why": "La EPA y la FAA tienen ahora el deber de fijar normas.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "¿Por qué preocupa especialmente el plomo del aire en el caso de los niños?",
+      "opts": [
+        "Mejora la memoria",
+        "Los hace crecer demasiado rápido",
+        "Solo es peligroso en el mar",
+        "Daña el cerebro en desarrollo"
+      ],
+      "ok": 3,
+      "why": "Las agencias de salud no conocen ningún nivel seguro de plomo en la sangre de un niño.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Un nivel sonoro baja de 90 dB a 80 dB. Su intensidad cae a…",
+      "opts": [
+        "la mitad",
+        "una centésima parte",
+        "una décima parte",
+        "ocho novenos"
+      ],
+      "ok": 2,
+      "why": "Cada 10 dB es un factor de 10.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Un avión rueda por tierra 12 minutos y quema 0.20 kg/s en total. El combustible usado es…",
+      "opts": [
+        "144 kg",
+        "2.4 kg",
+        "1440 kg",
+        "14.4 kg"
+      ],
+      "ok": 0,
+      "why": "0.20 × 720 = 144.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "¿Qué contaminante cerca de los aeropuertos procede de las altas temperaturas de llama?",
+      "opts": [
+        "El oxígeno",
+        "Los óxidos de nitrógeno",
+        "El helio",
+        "La sal"
+      ],
+      "ok": 1,
+      "why": "Ayudan a formar esmog y partículas finas.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Una mejor gestión del tráfico aéreo puede ahorrar combustible…",
+      "opts": [
+        "subiendo el precio del billete",
+        "dando rutas más directas y menos espera",
+        "cambiando la química del combustible",
+        "haciendo más ligeros los aviones"
+      ],
+      "ok": 1,
+      "why": "Funciona con los aviones que ya vuelan.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "¿Por qué volar un poco más despacio suele ahorrar combustible?",
+      "opts": [
+        "La resistencia es menor cerca de la velocidad de mejor alcance",
+        "El combustible se vuelve más denso",
+        "El aire se vuelve menos denso",
+        "Los motores se apagan"
+      ],
+      "ok": 0,
+      "why": "Cuesta tiempo, así que las aerolíneas sopesan ambas cosas.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Una aproximación más silenciosa se puede lograr con…",
+      "opts": [
+        "sacar las ruedas muy pronto",
+        "usar más empuje",
+        "permanecer más alto durante más tiempo",
+        "volar más bajo durante más tiempo"
+      ],
+      "ok": 2,
+      "why": "La distancia al suelo es la protección más sencilla.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "El nivel sonoro medio día-noche añade 10 dB al ruido nocturno porque…",
+      "opts": [
+        "el sonido es más rápido de noche",
+        "la gente se molesta con más facilidad entonces",
+        "los aviones son más grandes de noche",
+        "los micrófonos son más débiles de noche"
+      ],
+      "ok": 1,
+      "why": "Es la medida que se usa en los estudios de ruido de aeropuertos de EE. UU.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Un avión lleva 1000 kg de combustible de más que no necesita. El resultado es…",
+      "opts": [
+        "menos combustible quemado",
+        "más combustible quemado para llevarlo",
+        "ningún cambio",
+        "un vuelo más silencioso"
+      ],
+      "ok": 1,
+      "why": "Más peso significa más sustentación y más resistencia.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Niveles de 80 dB y 60 dB se combinan en unos…",
+      "opts": [
+        "140 dB",
+        "80 dB",
+        "70 dB",
+        "83 dB"
+      ],
+      "ok": 1,
+      "why": "La fuente más silenciosa tiene solo el 1 % de la potencia de la más fuerte.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "Un vuelo ahorra 100 kg de combustible. A 3.16 kg de CO₂ por kg, el CO₂ evitado es…",
+      "opts": [
+        "100 kg",
+        "32 kg",
+        "316 kg",
+        "3160 kg"
+      ],
+      "ok": 2,
+      "why": "100 × 3.16.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "La energía de tierra en la puerta permite a un avión…",
+      "opts": [
+        "aterrizar más rápido",
+        "volar sin combustible",
+        "llevar más combustible",
+        "apagar su motor auxiliar"
+      ],
+      "ok": 3,
+      "why": "El pequeño motor de la cola quema combustible solo para mantener las luces y el aire.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    },
+    {
+      "type": "mc",
+      "topic": "Operaciones, ruido y calidad del aire",
+      "q": "¿Qué medida ayuda antes al clima?",
+      "opts": [
+        "Una pista en la Luna",
+        "Una planta de combustible que aún no está diseñada",
+        "Un avión nuevo previsto para 2045",
+        "Mejores operaciones con los aviones de hoy"
+      ],
+      "ok": 3,
+      "why": "Las operaciones no necesitan una flota nueva.",
+      "src": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-lead-emissions-aircraft",
+      "srcName": "EPA: Lead emissions from aircraft"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sumar fuentes sonoras iguales",
+      "b": "n fuentes iguales e independientes añaden 10 log₁₀ n dB."
+    },
+    {
+      "f": "Dos fuentes iguales",
+      "b": "+3 dB."
+    },
+    {
+      "f": "Diez fuentes iguales",
+      "b": "+10 dB."
+    },
+    {
+      "f": "Duplicar la distancia",
+      "b": "−6 dB al aire libre desde una fuente pequeña."
+    },
+    {
+      "f": "10 dB",
+      "b": "Un factor de 10 en la intensidad sonora."
+    },
+    {
+      "f": "Rodaje con un motor",
+      "b": "Rodar con un motor apagado para ahorrar combustible."
+    },
+    {
+      "f": "Descenso continuo",
+      "b": "Bajar con los motores casi al ralentí y sin tramos nivelados."
+    },
+    {
+      "f": "Gasolina de aviación con plomo",
+      "b": "Usada sobre todo por aviones con motor de pistón (EPA)."
+    },
+    {
+      "f": "Conclusión de la EPA de octubre de 2023",
+      "b": "El plomo de ciertos motores de avión contribuye a una contaminación que pone en peligro la salud."
+    },
+    {
+      "f": "Reactores de línea y plomo",
+      "b": "No usan combustible con plomo."
+    },
+    {
+      "f": "NOx cerca de los aeropuertos",
+      "b": "Ayuda a formar esmog y partículas finas."
+    },
+    {
+      "f": "Combustible usado en tierra",
+      "b": "Caudal de combustible × tiempo."
+    },
+    {
+      "f": "80 dB con 80 dB",
+      "b": "83 dB."
+    },
+    {
+      "f": "85 dB con 80 dB",
+      "b": "86.2 dB."
+    },
+    {
+      "f": "Nivel sonoro medio día-noche",
+      "b": "Una media de 24 horas que añade 10 dB al ruido nocturno."
+    },
+    {
+      "f": "Unidad de potencia auxiliar",
+      "b": "Un pequeño motor en la cola que genera energía en tierra."
+    },
+    {
+      "f": "Transporte de combustible de más (tankering)",
+      "b": "Llevar combustible de más para no comprarlo en otro sitio. En total se quema más."
+    },
+    {
+      "f": "Por qué importan ya las operaciones",
+      "b": "Reducen el combustible de los aviones que ya vuelan."
+    },
+    {
+      "f": "La primera barrera contra el ruido",
+      "b": "La distancia."
+    },
+    {
+      "f": "Trayectoria óptima",
+      "b": "La ruta y la altura que usan menos combustible con los vientos del día."
+    }
+  ]
+}

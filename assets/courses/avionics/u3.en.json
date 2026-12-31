@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A unit has a failure rate of 2 × 10⁻⁴ per hour. Its MTBF is…",
+      "opts": [
+        "50,000 h",
+        "5000 h",
+        "2000 h",
+        "500 h"
+      ],
+      "ok": 1,
+      "why": "1/(2 × 10⁻⁴) = 5000.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "With a constant failure rate, reliability falls with time as…",
+      "opts": [
+        "an exponential",
+        "a straight line",
+        "a sine wave",
+        "a parabola"
+      ],
+      "ok": 0,
+      "why": "R = e^(−λt).",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A unit has an MTBF of 1000 h. Its reliability over 1000 h is about…",
+      "opts": [
+        "1.00",
+        "0.90",
+        "0.50",
+        "0.37"
+      ],
+      "ok": 3,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Two parts in series have R = 0.9 and R = 0.8. Together they have…",
+      "opts": [
+        "1.70",
+        "0.98",
+        "0.72",
+        "0.85"
+      ],
+      "ok": 2,
+      "why": "0.9 × 0.8 = 0.72.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Two independent units in parallel each have R = 0.8. Together they have…",
+      "opts": [
+        "0.80",
+        "0.64",
+        "0.96",
+        "1.60"
+      ],
+      "ok": 2,
+      "why": "1 − 0.2² = 0.96.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A series system fails when…",
+      "opts": [
+        "half of the parts fail",
+        "all parts fail",
+        "any one part fails",
+        "the voter fails"
+      ],
+      "ok": 2,
+      "why": "Every part is needed.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Three units vote 2 of 3 with a perfect voter, and each has R = 0.90. The set has…",
+      "opts": [
+        "0.972",
+        "0.999",
+        "0.900",
+        "0.729"
+      ],
+      "ok": 0,
+      "why": "3 × 0.81 − 2 × 0.729 = 0.972.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "At which unit reliability does 2-of-3 voting equal a single unit?",
+      "opts": [
+        "0.1",
+        "0.67",
+        "0.9",
+        "0.5"
+      ],
+      "ok": 3,
+      "why": "3(0.25) − 2(0.125) = 0.5.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A machine has an MTBF of 95 h and a repair time of 5 h. Its availability is…",
+      "opts": [
+        "0.99",
+        "0.90",
+        "0.95",
+        "0.05"
+      ],
+      "ok": 2,
+      "why": "95/(95 + 5) = 0.95.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Why is an MTBF of 100,000 h not a promise of an 11-year life?",
+      "opts": [
+        "Hours are shorter in space",
+        "It counts only repairs",
+        "It holds only for batteries",
+        "It is an average rate, and many units fail earlier"
+      ],
+      "ok": 3,
+      "why": "With a constant failure rate, only 37% are still working at t = MTBF.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Which change raises the availability of a repairable system?",
+      "opts": [
+        "Shorter repair time",
+        "Fewer spares",
+        "A higher failure rate",
+        "More parts in series"
+      ],
+      "ok": 0,
+      "why": "A = MTBF/(MTBF + MTTR).",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Ten parts in series each have R = 0.99. The system has about…",
+      "opts": [
+        "0.95",
+        "0.90",
+        "0.99",
+        "0.10"
+      ],
+      "ok": 1,
+      "why": "0.99¹⁰ = 0.904.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A spare unit that is switched on only when the main one fails is called…",
+      "opts": [
+        "preventive maintenance",
+        "standby redundancy",
+        "series redundancy",
+        "majority voting"
+      ],
+      "ok": 1,
+      "why": "Units that all run at once are active redundancy.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Doubling λt in R = e^(−λt) does what to the reliability?",
+      "opts": [
+        "Squares it",
+        "Doubles it",
+        "Halves it",
+        "Leaves it unchanged"
+      ],
+      "ok": 0,
+      "why": "e^(−2λt) = (e^(−λt))².",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "NASA fitted Hubble with how many new gyroscopes in 2009?",
+      "opts": [
+        "Two",
+        "One",
+        "Six",
+        "Twelve"
+      ],
+      "ok": 2,
+      "why": "By June 2024, three were still operational.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "An instrument needs any 1 of 3 working gyros. For reliability, the gyros act in…",
+      "opts": [
+        "parallel",
+        "a loop",
+        "series",
+        "a queue"
+      ],
+      "ok": 0,
+      "why": "All three must fail before the instrument fails.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Three units in parallel each fail with probability 0.1. All three fail with probability…",
+      "opts": [
+        "0.3",
+        "0.001",
+        "0.03",
+        "0.1"
+      ],
+      "ok": 1,
+      "why": "0.1³ = 0.001, if the failures are independent.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "What does a voter do in triple modular redundancy?",
+      "opts": [
+        "Repairs the failed unit",
+        "Chooses the newest unit",
+        "Slows all three units",
+        "Passes on the answer that at least two units give"
+      ],
+      "ok": 3,
+      "why": "One wrong answer is outvoted.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "Which part of a series chain should be improved first?",
+      "opts": [
+        "The newest one",
+        "The least reliable one",
+        "The most reliable one",
+        "The cheapest one"
+      ],
+      "ok": 1,
+      "why": "The chain can never be better than its weakest link.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Redundancy",
+      "q": "A pump has a failure rate of 10⁻⁴ per hour. Over 100 h, its chance of failing is about…",
+      "opts": [
+        "0.01%",
+        "37%",
+        "10%",
+        "1%"
+      ],
+      "ok": 3,
+      "why": "1 − e^(−0.01) = 0.00995.",
+      "src": "https://nptel.ac.in/courses/101104796/lesson/365911",
+      "srcName": "NPTEL: Lec. 52: System reliability, Subsystems in series and Redundant Subsystems"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reliability at a constant failure rate",
+      "b": "R = e^(−λt)."
+    },
+    {
+      "f": "MTBF and failure rate",
+      "b": "MTBF = 1/λ."
+    },
+    {
+      "f": "Series system",
+      "b": "Multiply the reliabilities."
+    },
+    {
+      "f": "Parallel system",
+      "b": "1 − product of (1 − R)."
+    },
+    {
+      "f": "2-of-3 voting",
+      "b": "3R² − 2R³, with a perfect voter."
+    },
+    {
+      "f": "Availability",
+      "b": "MTBF/(MTBF + MTTR)."
+    },
+    {
+      "f": "MTTR",
+      "b": "Mean time to repair."
+    },
+    {
+      "f": "When voting stops helping",
+      "b": "When each unit falls below R = 0.5."
+    },
+    {
+      "f": "Reliability at t = MTBF",
+      "b": "About 0.37."
+    },
+    {
+      "f": "Active redundancy",
+      "b": "All units run at the same time."
+    },
+    {
+      "f": "Standby redundancy",
+      "b": "The spare starts when the main unit fails."
+    },
+    {
+      "f": "k-of-n system",
+      "b": "Works if at least k of its n units work."
+    },
+    {
+      "f": "Weakest link",
+      "b": "The least reliable part sets the limit of a series chain."
+    },
+    {
+      "f": "Hidden assumption of the parallel formula",
+      "b": "The failures are independent."
+    },
+    {
+      "f": "λ = 10⁻⁵ per hour for 10,000 h",
+      "b": "R = 0.905."
+    },
+    {
+      "f": "Two independent units in parallel, each with λ = 10⁻⁵ per hour, for 10,000 h",
+      "b": "R = 0.991."
+    },
+    {
+      "f": "Hubble’s one-gyro mode",
+      "b": "Science with one gyro, another kept in reserve."
+    },
+    {
+      "f": "Small λt",
+      "b": "Chance of failure is about λt."
+    },
+    {
+      "f": "Bathtub curve",
+      "b": "High early failures, a flat middle, then wear-out."
+    },
+    {
+      "f": "How to find λ from R and t",
+      "b": "λ = −ln(R)/t."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Qu’est-ce qu’un bon lot dans un organigramme des tâches ?",
+      "opts": [
+        "Un lot que personne ne peut estimer",
+        "Un lot sans fin",
+        "Un lot qui contient tout le projet",
+        "Un lot avec un seul responsable et un résultat clair"
+      ],
+      "ok": 3,
+      "why": "On peut alors le planifier, l’attribuer et voir quand il est terminé.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Qu’est-ce qui fixe la durée minimale d’un projet ?",
+      "opts": [
+        "Le nombre de tâches",
+        "La tâche la plus chère",
+        "La plus longue chaîne de tâches qui s’attendent les unes les autres",
+        "La dernière revue"
+      ],
+      "ok": 2,
+      "why": "Les autres tâches peuvent avancer en parallèle.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Une tâche a une marge libre de 3 semaines et commence avec 2 semaines de retard. Que devient la date de fin ?",
+      "opts": [
+        "Elle recule de 5 semaines",
+        "Elle recule de 3 semaines",
+        "Elle recule de 2 semaines",
+        "Rien"
+      ],
+      "ok": 3,
+      "why": "Le retard tient dans la marge libre.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Une tâche du chemin critique dure 2 semaines de plus. Que devient la date de fin ?",
+      "opts": [
+        "Elle recule de 2 semaines",
+        "Elle avance de 2 semaines",
+        "Elle recule de 1 semaine",
+        "Rien"
+      ],
+      "ok": 0,
+      "why": "Les tâches du chemin critique n’ont pas de marge libre.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Un travail d’une valeur de $40k est terminé, et il a coûté $50k. L’indice de coût est de…",
+      "opts": [
+        "0.90",
+        "0.10",
+        "1.25",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "40/50 = 0.80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Un travail d’une valeur de $40k est terminé, alors que $50k étaient prévus à ce jour. L’indice de délai est de…",
+      "opts": [
+        "1.25",
+        "0.80",
+        "10",
+        "0.20"
+      ],
+      "ok": 1,
+      "why": "40/50. Le projet est en retard sur son plan.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Un projet prévu à $100k a un indice de coût de 0.80. Sa prévision est de…",
+      "opts": [
+        "$120k",
+        "$125k",
+        "$180k",
+        "$80k"
+      ],
+      "ok": 1,
+      "why": "100/0.80 = 125.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Une équipe a dépensé exactement ce qu’elle avait prévu. Est-elle dans les temps ?",
+      "opts": [
+        "Impossible à dire sans la valeur du travail terminé",
+        "Non, jamais",
+        "Seulement si l’argent est arrivé tôt",
+        "Oui, toujours"
+      ],
+      "ok": 0,
+      "why": "L’argent dépensé n’est pas un avancement.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "À quoi sert une réserve ?",
+      "opts": [
+        "Aux coûts que personne ne pouvait prévoir",
+        "À une fête à la fin",
+        "À des salaires plus élevés",
+        "À un travail oublié exprès"
+      ],
+      "ok": 0,
+      "why": "Elle ne doit diminuer qu’à mesure que les inconnues diminuent.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Qu’est-ce qui transforme une inquiétude en risque maîtrisé ?",
+      "opts": [
+        "Une seconde réunion",
+        "Un stylo rouge",
+        "Une description plus longue",
+        "Un responsable, une action et un déclencheur"
+      ],
+      "ok": 3,
+      "why": "Quelqu’un agit alors, et sait quand.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Quel déclencheur est bien rédigé ?",
+      "opts": [
+        "« Si cela tourne mal »",
+        "« Quand l’équipe a des doutes »",
+        "« En dessous de 145 Wh lors de l’essai à froid »",
+        "« Un jour, avant le lancement »"
+      ],
+      "ok": 2,
+      "why": "On peut le mesurer, donc il n’y a pas de discussion.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Au mieux 3 semaines, probablement 4, au pire 11. La durée attendue est de…",
+      "opts": [
+        "6 semaines",
+        "5 semaines",
+        "11 semaines",
+        "4 semaines"
+      ],
+      "ok": 1,
+      "why": "(3 + 16 + 11)/6 = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Pourquoi la durée attendue est-elle en général plus longue que la durée probable ?",
+      "opts": [
+        "Les retards peuvent être bien plus longs que les avances",
+        "La formule contient une erreur",
+        "Les gens mentent toujours sur les délais",
+        "Les semaines ont sept jours"
+      ],
+      "ok": 0,
+      "why": "Le pire cas tire la moyenne vers le haut.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Après la revue de conception critique, un concepteur trouve une meilleure vis. Que doit-il se passer ?",
+      "opts": [
+        "Attendre le rapport final",
+        "La changer sans rien dire",
+        "Ne plus jamais rien changer",
+        "Proposer le changement, en vérifier les effets et consigner la décision"
+      ],
+      "ok": 3,
+      "why": "De petits changements peuvent mal se combiner.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Que demande une revue de conception critique ?",
+      "opts": [
+        "Chaque détail est-il prêt à être construit ?",
+        "L’idée est-elle intéressante ?",
+        "Qui a eu l’idée en premier ?",
+        "Peut-on renommer la mission ?"
+      ],
+      "ok": 0,
+      "why": "La revue préliminaire a déjà vérifié l’idée.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Un changement ajoute 0.2 kg et fait passer la marge la plus mince de 4 % à 9 %. La marge de masse passe de 16 % à 11 %. Il est…",
+      "opts": [
+        "toujours mauvais, car la masse augmente",
+        "interdit après la première revue",
+        "digne d’un examen attentif, car le point le plus faible se renforce",
+        "gratuit, car la moyenne reste la même"
+      ],
+      "ok": 2,
+      "why": "Un bon changement prend de la place là où il y en a beaucoup pour en donner là où elle manque.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Les tâches A (4 semaines) et B (7 semaines) se déroulent en parallèle. C (3 semaines) attend les deux. Le projet dure…",
+      "opts": [
+        "11 semaines",
+        "14 semaines",
+        "10 semaines",
+        "7 semaines"
+      ],
+      "ok": 2,
+      "why": "7 + 3 = 10. A a 3 semaines de marge libre.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "D’autres personnes rejoignent une tâche qui attend une livraison. De combien va-t-elle plus vite ?",
+      "opts": [
+        "Elle se termine aussitôt",
+        "Pas du tout",
+        "Autant de fois qu’il y a de personnes",
+        "Deux fois plus vite"
+      ],
+      "ok": 1,
+      "why": "L’attente ne se partage pas.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Quels deux rapports donnent une image rapide d’un projet ?",
+      "opts": [
+        "Risque et couleur",
+        "Masse et vitesse",
+        "L’indice de coût et l’indice de délai",
+        "Pages et diapositives"
+      ],
+      "ok": 2,
+      "why": "L’un compare la valeur à l’argent, l’autre la valeur au plan.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Coût, calendrier et risques",
+      "q": "Un budget compte $80k de coûts et $20k de réserve. La réserve, en part des coûts, est de…",
+      "opts": [
+        "20 %",
+        "25 %",
+        "4 %",
+        "80 %"
+      ],
+      "ok": 1,
+      "why": "20/80 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Organigramme des tâches",
+      "b": "Le projet sous forme d’arbre de lots, chacun avec un responsable."
+    },
+    {
+      "f": "Chemin critique",
+      "b": "La plus longue chaîne de tâches en attente. Elle fixe la fin."
+    },
+    {
+      "f": "Marge libre",
+      "b": "Début au plus tard − début au plus tôt."
+    },
+    {
+      "f": "CPI",
+      "b": "Valeur acquise/coût réel. En dessous de 1 : trop cher."
+    },
+    {
+      "f": "SPI",
+      "b": "Valeur acquise/valeur planifiée. En dessous de 1 : trop lent."
+    },
+    {
+      "f": "Prévision du coût final",
+      "b": "Coût planifié/CPI."
+    },
+    {
+      "f": "Valeur acquise",
+      "b": "Ce que le travail terminé devait coûter selon le plan."
+    },
+    {
+      "f": "Réserve",
+      "b": "Pour ce que personne ne pouvait savoir. 20 % et 25 % dans nos exemples."
+    },
+    {
+      "f": "Durée attendue",
+      "b": "(au mieux + 4 × probable + au pire)/6."
+    },
+    {
+      "f": "Trois parties d’un risque",
+      "b": "Ce qui pourrait arriver, avec quelle probabilité, et ce que cela ferait."
+    },
+    {
+      "f": "Un risque avec un plan",
+      "b": "Responsable, action, déclencheur."
+    },
+    {
+      "f": "Bon déclencheur",
+      "b": "Il se mesure, comme « en dessous de 145 Wh »."
+    },
+    {
+      "f": "Version de référence après la revue critique",
+      "b": "Figée. Les changements se font d’abord sur le papier seulement."
+    },
+    {
+      "f": "Demande de changement d’une page",
+      "b": "Quoi, pourquoi, effet sur chaque bilan, qui a décidé."
+    },
+    {
+      "f": "Revue préliminaire ou critique ?",
+      "b": "Préliminaire : l’idée marche-t-elle ? Critique : est-ce prêt à construire ?"
+    },
+    {
+      "f": "Test de bons documents",
+      "b": "Un inconnu pourrait construire l’ensemble sans vous interroger."
+    },
+    {
+      "f": "Bon changement",
+      "b": "Donne de la place à la marge la plus mince."
+    },
+    {
+      "f": "Tâche sans marge libre",
+      "b": "Elle est sur le chemin critique."
+    },
+    {
+      "f": "Licences",
+      "b": "Commencez tôt. Elles peuvent prendre plus de temps que le matériel."
+    },
+    {
+      "f": "Dépenser la moitié",
+      "b": "N’est pas la même chose qu’être à mi-chemin."
+    }
+  ]
+}

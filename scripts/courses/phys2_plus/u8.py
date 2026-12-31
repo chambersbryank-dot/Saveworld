@@ -39,7 +39,7 @@ U = {
  Q(T('A 1.0 mH inductor and a 10 µF capacitor form an LC circuit. Its angular frequency is…'),
    ['1.0 × 10⁴ rad/s', '1.0 × 10⁸ rad/s', '1.6 × 10³ rad/s', '1.0 × 10² rad/s'], 0,
    T('ω = 1/√(LC) = 1/√((1.0 × 10⁻³)(10 × 10⁻⁶)) = 1/√(10⁻⁸) = 1.0 × 10⁴ rad/s'), '14.5'),
- Q(T('In hertz, that frequency is about…'),
+ Q(T('An LC circuit has an angular frequency of 1.0 × 10⁴ rad/s. Its frequency in hertz is about…'),
    ['1.59 kHz', '10.0 kHz', '159 Hz', '62.8 kHz'], 0, T('f = ω/(2π) = 10,000/6.283 ≈ 1,590 Hz'), '14.5'),
  TF(T('Right after the switch closes in an RL circuit, the current is zero.'), True,
     T('The inductor does not let the current jump: it starts at zero and grows.')),

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "L’élimination de Gauss transforme Ax = b en…",
+      "opts": [
+        "un système symétrique",
+        "un système triangulaire supérieur",
+        "un système diagonal de valeurs propres",
+        "un système avec moins d’inconnues"
+      ],
+      "ok": 1,
+      "why": "La remontée le résout ensuite de bas en haut.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Pour une grande matrice dense, doubler n multiplie le coût de l’élimination par environ…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "Le coût croît comme n³.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Pour une grande matrice dense, tripler n multiplie le coût de l’élimination par environ…",
+      "opts": [
+        "9",
+        "81",
+        "27",
+        "3"
+      ],
+      "ok": 2,
+      "why": "3³ = 27.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Le pivot partiel choisit comme pivot…",
+      "opts": [
+        "le plus petit élément de la ligne",
+        "le premier élément non nul",
+        "l’élément diagonal tel quel",
+        "l’élément de plus grande taille de la colonne"
+      ],
+      "ok": 3,
+      "why": "De grands pivots gardent les multiplicateurs à 1 ou moins en taille.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Pourquoi la factorisation LU est-elle utile quand beaucoup de seconds membres partagent une même matrice ?",
+      "opts": [
+        "Elle supprime le besoin de résoudre",
+        "La factorisation coûteuse n’est faite qu’une fois",
+        "Elle change le conditionnement",
+        "Elle rend la matrice plus petite"
+      ],
+      "ok": 1,
+      "why": "Chaque nouveau second membre ne coûte que deux résolutions triangulaires.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Résoudre avec des facteurs L et U déjà prêts coûte environ…",
+      "opts": [
+        "n",
+        "2n²",
+        "2n³/3",
+        "n!"
+      ],
+      "ok": 1,
+      "why": "Chaque résolution triangulaire prend environ n² opérations.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Avec des échanges de lignes, la factorisation s’écrit…",
+      "opts": [
+        "PA = LU",
+        "A = PL",
+        "A = U",
+        "LU = 0"
+      ],
+      "ok": 0,
+      "why": "P garde l’ordre des lignes.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Une matrice a κ = 10⁶. En arithmétique à 16 chiffres, sur combien de chiffres, environ, peut-on compter ?",
+      "opts": [
+        "6",
+        "16",
+        "10",
+        "22"
+      ],
+      "ok": 2,
+      "why": "16 − 6 = 10.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "En norme 2, le conditionnement de la matrice identité est…",
+      "opts": [
+        "10",
+        "infini",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "Elle transmet les erreurs sans les agrandir.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Que dit un grand conditionnement ?",
+      "opts": [
+        "Le système n’a pas de solution",
+        "De petites erreurs de données peuvent beaucoup grandir",
+        "L’élimination prendra plus de temps",
+        "La matrice est très grande"
+      ],
+      "ok": 1,
+      "why": "Il mesure la sensibilité, pas le coût.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "b a une erreur relative de 10⁻⁴ et κ = 100. L’erreur relative sur x est au plus d’environ…",
+      "opts": [
+        "10⁻²",
+        "10⁻⁴",
+        "1",
+        "10⁻⁶"
+      ],
+      "ok": 0,
+      "why": "100 × 10⁻⁴ = 10⁻².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "La meilleure façon de résoudre un système linéaire sur ordinateur est de…",
+      "opts": [
+        "calculer tous les déterminants",
+        "deviner chaque inconnue et vérifier",
+        "calculer l’inverse et multiplier",
+        "factoriser la matrice et résoudre"
+      ],
+      "ok": 3,
+      "why": "L’inverse coûte plus cher et est en général moins précis.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "La ligne 1 est (2, 1) et la ligne 2 est (6, 5). Quel multiplicateur élimine le 6 ?",
+      "opts": [
+        "1/3",
+        "2",
+        "3",
+        "5"
+      ],
+      "ok": 2,
+      "why": "6/2 = 3, puis ligne 2 − 3 × ligne 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Résolvez 2x + y = 5, 3y = 9 par remontée. x vaut…",
+      "opts": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "y = 3, puis x = (5 − 3)/2 = 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Une résolution dense à 2 000 inconnues prend 1 s. Sur la même machine, 4 000 inconnues prennent environ…",
+      "opts": [
+        "4 s",
+        "8 s",
+        "2 s",
+        "16 s"
+      ],
+      "ok": 1,
+      "why": "Deux fois plus d’inconnues, 2³ fois plus de travail.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Que dire de 0.001 fois la matrice identité ?",
+      "opts": [
+        "Déterminant minuscule, mais κ = 1",
+        "Déterminant minuscule et κ énorme",
+        "Déterminant nul",
+        "Elle n’a pas d’inverse"
+      ],
+      "ok": 0,
+      "why": "Multiplier une matrice par un nombre ne change pas son conditionnement.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Un zéro apparaît à la place du pivot. Que faire ?",
+      "opts": [
+        "Le remplacer par l’epsilon machine",
+        "Supprimer la colonne",
+        "Diviser par lui quand même",
+        "Échanger avec une ligne dont l’élément n’est pas nul"
+      ],
+      "ok": 3,
+      "why": "Si toute la colonne en dessous est nulle aussi, la matrice est singulière.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Combien de flops 2n³/3 donne-t-il pour n = 300 ?",
+      "opts": [
+        "1.8 × 10⁷",
+        "9.0 × 10⁴",
+        "6.0 × 10⁴",
+        "2.7 × 10⁷"
+      ],
+      "ok": 0,
+      "why": "2 × 300³/3 = 1.8 × 10⁷.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "MODFLOW 6 peut réunir plusieurs modèles étroitement couplés en…",
+      "opts": [
+        "une série de calculs séparés à la main",
+        "un seul ajustement par une droite",
+        "un tableau de nombres aléatoires",
+        "un seul système d’équations"
+      ],
+      "ok": 3,
+      "why": "L’USGS en parle comme d’une fonction clé.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Systèmes linéaires : élimination de Gauss, LU et conditionnement",
+      "q": "Quelle grandeur est le résidu d’une solution calculée ?",
+      "opts": [
+        "A⁻¹ − A",
+        "κ(A)",
+        "x − b",
+        "b − Ax"
+      ],
+      "ok": 3,
+      "why": "Il montre à quel point les équations sont vérifiées.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Élimination de Gauss",
+      "b": "Opérations sur les lignes qui rendent un système triangulaire supérieur."
+    },
+    {
+      "f": "Remontée",
+      "b": "Résoudre un système triangulaire supérieur de la dernière ligne vers le haut."
+    },
+    {
+      "f": "Coût de l’élimination",
+      "b": "Environ 2n³/3 flops pour n grand."
+    },
+    {
+      "f": "Coût de deux résolutions triangulaires",
+      "b": "Environ 2n² flops."
+    },
+    {
+      "f": "Factorisation LU",
+      "b": "A = LU, ou PA = LU avec des échanges de lignes."
+    },
+    {
+      "f": "Règle du pivot partiel",
+      "b": "Prendre comme pivot l’élément de plus grande taille de la colonne."
+    },
+    {
+      "f": "Formule du conditionnement",
+      "b": "κ(A) = ‖A‖ ‖A⁻¹‖."
+    },
+    {
+      "f": "Chiffres que l’on peut perdre",
+      "b": "Jusqu’à environ log₁₀ κ."
+    },
+    {
+      "f": "Plus petit conditionnement possible en norme 2",
+      "b": "1."
+    },
+    {
+      "f": "Doubler n dans l’élimination",
+      "b": "8 fois plus de travail."
+    },
+    {
+      "f": "Multiplicateur",
+      "b": "L’élément à éliminer divisé par le pivot."
+    },
+    {
+      "f": "Pourquoi ne pas utiliser l’inverse",
+      "b": "Il coûte plus cher et est en général moins précis que la factorisation."
+    },
+    {
+      "f": "Matrice singulière",
+      "b": "Une matrice sans inverse."
+    },
+    {
+      "f": "Petit déterminant",
+      "b": "Pas un test de mauvais conditionnement ; utiliser κ."
+    },
+    {
+      "f": "κ de [[1, 1], [1, 1.0001]]",
+      "b": "Environ 40 002."
+    },
+    {
+      "f": "Flop",
+      "b": "Une opération en virgule flottante."
+    },
+    {
+      "f": "Matrice triangulaire supérieure",
+      "b": "Tous les éléments sous la diagonale sont 0."
+    },
+    {
+      "f": "Coût pour n = 1000",
+      "b": "Environ 6.67 × 10⁸ flops."
+    },
+    {
+      "f": "Borne d’erreur pour x",
+      "b": "κ fois l’erreur relative de b."
+    },
+    {
+      "f": "Calcul parallèle de carte avec MODFLOW 6",
+      "b": "256 domaines couplés sur 256 cœurs."
+    }
+  ]
+}

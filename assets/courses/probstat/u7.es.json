@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Un nivel de confianza del 95 % describe…",
+      "opts": [
+        "la probabilidad de que la muestra sea aleatoria",
+        "con qué frecuencia el método captura el valor verdadero",
+        "la proporción de los datos dentro del intervalo",
+        "la probabilidad de que este intervalo sea correcto"
+      ],
+      "ok": 1,
+      "why": "El valor verdadero es fijo. Los intervalos varían de una muestra a otra.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Un intervalo es 40 ± 3. Sus extremos son…",
+      "opts": [
+        "40 a 43",
+        "37 a 43",
+        "34 a 46",
+        "38.5 a 41.5"
+      ],
+      "ok": 1,
+      "why": "Resta y suma el margen.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Con los mismos datos, un intervalo del 99 % comparado con uno del 95 % es…",
+      "opts": [
+        "igual",
+        "más estrecho",
+        "centrado en otro lugar",
+        "más ancho"
+      ],
+      "ok": 3,
+      "why": "Más confianza requiere un valor crítico mayor.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Para una media, se usa t en lugar de z cuando…",
+      "opts": [
+        "σ se conoce exactamente",
+        "n es mayor que 1000",
+        "los datos son proporciones",
+        "σ se estima con s"
+      ],
+      "ok": 3,
+      "why": "La diferencia importa más con n pequeño.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Una muestra tiene n = 15. ¿Cuántos grados de libertad usa el intervalo t de su media?",
+      "opts": [
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "ok": 3,
+      "why": "n − 1 = 14.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Al crecer n, el valor crítico t del 95 %…",
+      "opts": [
+        "sube hacia 2.776",
+        "baja hacia 0",
+        "baja hacia 1.96",
+        "no cambia"
+      ],
+      "ok": 2,
+      "why": "s se vuelve una mejor estimación de σ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "El valor t del 95 % con 4 grados de libertad es 2.776. Si s = 2 y n = 5, el margen es de unos…",
+      "opts": [
+        "5.55",
+        "1.11",
+        "2.48",
+        "1.75"
+      ],
+      "ok": 2,
+      "why": "2.776 × 2/√5 = 2.48.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Para reducir a la mitad un margen de error, toma…",
+      "opts": [
+        "cuatro veces más datos",
+        "la mitad de los datos",
+        "diez veces más datos",
+        "el doble de datos"
+      ],
+      "ok": 0,
+      "why": "El margen baja como 1/√n.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Una encuesta halla 52 % ± 3 % (95 %). ¿Cuál es la mejor lectura?",
+      "opts": [
+        "la encuesta está sesgada en un 3 %",
+        "una mayoría es segura",
+        "la proporción verdadera podría ser menor del 50 %",
+        "se preguntó al 95 % de la gente"
+      ],
+      "ok": 2,
+      "why": "De 49 % a 55 % hay valores por debajo de la mitad.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "¿Qué no cubre el margen de error de una encuesta?",
+      "opts": [
+        "una muestra mal elegida",
+        "el tamaño de la muestra",
+        "el error aleatorio de muestreo",
+        "el nivel de confianza"
+      ],
+      "ok": 0,
+      "why": "Supone una muestra aleatoria y respuestas honestas.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "¿Qué p necesita la muestra más grande para un margen dado?",
+      "opts": [
+        "0.5",
+        "0.01",
+        "0.1",
+        "0.9"
+      ],
+      "ok": 0,
+      "why": "p(1 − p) es máximo en 0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Una fórmula de tamaño muestral da n = 384.2. Se debe usar…",
+      "opts": [
+        "384",
+        "384.2",
+        "385",
+        "380"
+      ],
+      "ok": 2,
+      "why": "Redondear hacia abajo dejaría el margen algo demasiado ancho.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "El intervalo simple para una proporción, p̂ ± z√(p̂(1 − p̂)/n), no es fiable cuando…",
+      "opts": [
+        "n es grande",
+        "p̂ está cerca de 0.5",
+        "la muestra es aleatoria",
+        "hay muy pocos éxitos o fracasos"
+      ],
+      "ok": 3,
+      "why": "Una guía común es al menos 10 de cada uno.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "NOAA da un 70 % de probabilidad de que el conteo de la temporada caiga en un rango. En temporadas parecidas, ¿con qué frecuencia debería caer fuera?",
+      "opts": [
+        "nunca",
+        "1 vez de cada 20",
+        "7 veces de cada 10",
+        "3 veces de cada 10"
+      ],
+      "ok": 3,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Se construye un intervalo del 95 % con cada una de 200 muestras independientes. ¿Cuántos, más o menos, no contienen el valor verdadero?",
+      "opts": [
+        "190",
+        "10",
+        "5",
+        "95"
+      ],
+      "ok": 1,
+      "why": "El 5 % de 200 es 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Un intervalo del 95 % para el aumento medio del CO₂ va de 1.93 a 3.33 ppm por año. El punto medio es…",
+      "opts": [
+        "1.40",
+        "2.63",
+        "0.70",
+        "3.33"
+      ],
+      "ok": 1,
+      "why": "(1.93 + 3.33)/2 = 2.63, la media muestral.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "¿Qué cambio estrecha un intervalo con la misma confianza?",
+      "opts": [
+        "Un valor crítico mayor",
+        "Mediciones menos variables",
+        "Menos lecturas",
+        "Una s mayor"
+      ],
+      "ok": 1,
+      "why": "El margen es proporcional a s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Para datos anuales que se siguen de cerca unos a otros, σ/√n es…",
+      "opts": [
+        "demasiado pequeño",
+        "demasiado grande",
+        "exactamente correcto",
+        "negativo"
+      ],
+      "ok": 0,
+      "why": "Los valores dependientes llevan menos información de la que sugiere su número.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "El valor crítico de un intervalo z del 90 % es…",
+      "opts": [
+        "0.90",
+        "2.576",
+        "1.645",
+        "1.96"
+      ],
+      "ok": 2,
+      "why": "El 5 % queda por encima de 1.645 y el 5 % por debajo de −1.645.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Intervalos de confianza",
+      "q": "Un intervalo de confianza para una media no te dice…",
+      "opts": [
+        "dónde está la mayoría de los valores individuales",
+        "lo precisa que es la estimación",
+        "el efecto del tamaño de la muestra",
+        "un rango plausible para la media"
+      ],
+      "ok": 0,
+      "why": "La dispersión de los valores individuales necesita s, no el error estándar.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forma de un intervalo de confianza",
+      "b": "Estimación ± valor crítico × error estándar."
+    },
+    {
+      "f": "Significado de una confianza del 95 %",
+      "b": "Cerca del 95 % de los intervalos construidos así contienen el valor verdadero."
+    },
+    {
+      "f": "Margen de error",
+      "b": "Valor crítico × error estándar, o la mitad del ancho del intervalo."
+    },
+    {
+      "f": "Intervalo t para una media",
+      "b": "x̄ ± t s/√n con n − 1 grados de libertad."
+    },
+    {
+      "f": "z para 95 %",
+      "b": "1.96."
+    },
+    {
+      "f": "z para 90 %",
+      "b": "1.645."
+    },
+    {
+      "f": "z para 99 %",
+      "b": "2.576."
+    },
+    {
+      "f": "t para 95 % con 4 grados de libertad",
+      "b": "2.776."
+    },
+    {
+      "f": "t para 95 % con 9 grados de libertad",
+      "b": "2.262."
+    },
+    {
+      "f": "Intervalo para una proporción",
+      "b": "p̂ ± z√(p̂(1 − p̂)/n)."
+    },
+    {
+      "f": "Tamaño muestral para una media",
+      "b": "(zσ/E)², redondeado hacia arriba."
+    },
+    {
+      "f": "Tamaño muestral para una proporción",
+      "b": "z²p(1 − p)/E², redondeado hacia arriba."
+    },
+    {
+      "f": "Valor más seguro de p al planificar",
+      "b": "0.5, que da la muestra más grande."
+    },
+    {
+      "f": "Supuestos de un intervalo t",
+      "b": "Datos independientes, y más o menos normales cuando n es pequeño."
+    },
+    {
+      "f": "Más confianza, mismos datos",
+      "b": "Un intervalo más ancho."
+    },
+    {
+      "f": "Lo que no cubre un intervalo de confianza",
+      "b": "El sesgo, las malas mediciones o una mala muestra."
+    },
+    {
+      "f": "Intervalo para el aumento medio del CO₂",
+      "b": "2.63 ± 0.70 ppm por año al 95 %, con cinco años."
+    },
+    {
+      "f": "Grados de libertad para una media",
+      "b": "n − 1."
+    },
+    {
+      "f": "Muestra para ±5 % al 95 %, sin idea de p",
+      "b": "385."
+    },
+    {
+      "f": "Cómo leer un rango del 70 %",
+      "b": "Debería cumplirse en cerca de 7 de cada 10 casos parecidos."
+    }
+  ]
+}

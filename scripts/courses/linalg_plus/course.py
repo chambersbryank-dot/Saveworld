@@ -115,6 +115,12 @@ CFG = dict(
 # Correct mathematically imprecise wording inherited from the approved shell.
 # English strings only; the other Phase 1 pages are intentionally left unchanged.
 CFG['base_fix'] = [
+ # Unit 8 wording of #840 (Dec 20 2026): the base page predates it, so a rebuild would bring the old text back without these four
+ ('Checks: the eigenvalues sum to the trace (sum of the diagonal) and multiply to det A.',
+  'For a square matrix A, list all eigenvalues over ℂ, each counted with its algebraic multiplicity. Their sum equals the trace (sum of the diagonal entries), and their product equals det A.'),
+ ('Trace check.</p>', 'List all eigenvalues over ℂ with algebraic multiplicity; their sum equals the trace.</p>'),
+ ('Σλ = trace.</p>', 'Σλ = trace, counting all eigenvalues over ℂ with algebraic multiplicity.</p>'),
+ ('Πλ = det A.</p>', 'Πλ = det A, counting all eigenvalues over ℂ with algebraic multiplicity.</p>'),
  ('Solution of x_{k+1} = Ax_k', 'Solution of x<sub>k+1</sub> = Ax<sub>k</sub>'),
  ('A column without a pivot gives a free variable and infinitely many solutions.',
   'In a consistent system, each coefficient column without a pivot gives a free variable; at least one free variable gives infinitely many solutions.'),

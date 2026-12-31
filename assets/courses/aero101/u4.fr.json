@@ -1,308 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Ailes",
-   "q": "La pente de portance d’un profil mince vaut…",
-   "why": "c_l = 2πα.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "π par rad",
-    "2π par rad",
-    "2π par degré",
-    "1 par rad"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Ailes",
-   "q": "L’allongement est…",
-   "why": "L’envergure au carré divisée par la surface.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "b/S",
-    "b²/S",
-    "S/b",
-    "c/b"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Ailes",
-   "q": "À la finesse maximale L/D…",
-   "why": "Minimiser C_D/C_L donne KC_L² = C_D0.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "traînée induite = traînée parasite",
-    "la traînée est nulle",
-    "C_L = 0",
-    "l’aile est décrochée"
-   ],
-   "ok": 0
-  },
-  {
-   "type": "mc",
-   "topic": "Ailes",
-   "q": "Un plus grand allongement réduit surtout…",
-   "why": "K = 1/(πeAR).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "le frottement",
-    "la traînée induite",
-    "au poids",
-    "la traînée d’onde"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Plus d’incidence signifie toujours plus de portance.",
-   "why": "Au-delà de l’angle de décrochage, l’écoulement décolle et la portance chute.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Les profils symétriques ne peuvent pas porter.",
-   "why": "Ils portent à incidence positive.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Les dispositifs de bout d’aile annulent la traînée induite.",
-   "why": "Ils la réduisent ; seule une aile infiniment longue n’en aurait pas.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Ailes",
-   "q": "Théorie des profils minces : trouvez c_l à α = 5°.",
-   "why": "c_l ≈ 0.548.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 0.548,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Ailes",
-   "q": "Trouvez l’allongement d’une aile d’envergure 11 m et de surface 16.2 m².",
-   "why": "AR = 121/16.2 ≈ 7.5.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 7.5,
-   "tol": 0.15,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Ailes",
-   "q": "Avec c_l = 2πα, quel angle donne c_l = 0.5 ? Donnez la réponse en °.",
-   "why": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 4.6,
-   "tol": 0.2,
-   "unit": "°"
-  },
-  {
-   "type": "num",
-   "topic": "Ailes",
-   "q": "Pour l’avion de l’exemple 4.3, trouvez C_D à C_L = 0.36.",
-   "why": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 0.0319,
-   "tol": 0.001,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Ailes",
-   "q": "Si AR passe de 7.5 à 15 (mêmes e et C_D0), comment (L/D)max évolue-t-elle ?",
-   "why": "K est divisé par deux, donc (L/D)max est multipliée par √2, soit ≈ 19.4.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": 19.4,
-   "tol": 0.4,
-   "unit": ""
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "4.92 par rad ≈ 0.086 par degré, 22% sous la valeur 2D.",
-   "why": "C’est écrit dans l’unité. Trouvez la pente de portance d’une aile avec AR = 8 et e = 0.9.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "(L/D)max ≈ 13.7 à C_L ≈ 0.69.",
-   "why": "C’est écrit dans l’unité. Avec C_D0 = 0.025, e = 0.8 et AR = 7.5, trouvez (L/D)max et le C_L correspondant.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Les ailes longues et fines sont l’un des moyens les plus directs de réduire la consommation, car la traînée induite baisse quand l’allongement augmente. C’est précisément la voie de la « technologie aéronautique efficace » dans les travaux de la NASA sur l’aviation durable.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "L’albatros, qui plane des heures au-dessus de l’océan, utilise la même physique : une aile longue et fine à grande finesse.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Un profil est la section d’une aile. La cambrure lui permet de porter à incidence nulle ; l’épaisseur apporte de la résistance et de la place pour le carburant.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "La théorie des profils minces prédit une pente de portance de 2π par radian (environ 0.11 par degré) jusqu’à ce que l’écoulement décolle et que l’aile décroche.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Une aile finie perd de la pente de portance à cause de ses tourbillons marginaux : a = a₀/(1 + a₀/(πeAR)), avec l’allongement AR = b²/S.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Ailes",
-   "q": "Traînée totale C_D = C_D0 + KC_L² avec K = 1/(πeAR). La finesse maximale L/D est atteinte quand la traînée induite égale la traînée parasite.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Corde",
-   "b": "Du bord d’attaque au bord de fuite."
-  },
-  {
-   "f": "Cambrure",
-   "b": "Courbure de la ligne moyenne."
-  },
-  {
-   "f": "Angle d’attaque",
-   "b": "Angle entre la corde et l’écoulement incident."
-  },
-  {
-   "f": "Décrochage",
-   "b": "Décollement de l’écoulement ; la portance chute."
-  },
-  {
-   "f": "Allongement",
-   "b": "b²/S."
-  },
-  {
-   "f": "Polaire de traînée",
-   "b": "C_D = C_D0 + KC_L²."
-  },
-  {
-   "f": "Plus d’incidence signifie toujours plus de portance.",
-   "b": "Au-delà de l’angle de décrochage, l’écoulement décolle et la portance chute."
-  },
-  {
-   "f": "Les profils symétriques ne peuvent pas porter.",
-   "b": "Ils portent à incidence positive."
-  },
-  {
-   "f": "Les dispositifs de bout d’aile annulent la traînée induite.",
-   "b": "Ils la réduisent ; seule une aile infiniment longue n’en aurait pas."
-  },
-  {
-   "f": "Théorie des profils minces : trouvez c_l à α = 5°.",
-   "b": "c_l ≈ 0.548."
-  },
-  {
-   "f": "Trouvez la pente de portance d’une aile avec AR = 8 et e = 0.9.",
-   "b": "4.92 par rad ≈ 0.086 par degré, 22% sous la valeur 2D."
-  },
-  {
-   "f": "Avec C_D0 = 0.025, e = 0.8 et AR = 7.5, trouvez (L/D)max et le C_L correspondant.",
-   "b": "(L/D)max ≈ 13.7 à C_L ≈ 0.69."
-  },
-  {
-   "f": "Trouvez l’allongement d’une aile d’envergure 11 m et de surface 16.2 m².",
-   "b": "AR = 121/16.2 ≈ 7.5."
-  },
-  {
-   "f": "Avec c_l = 2πα, quel angle donne c_l = 0.5 ?",
-   "b": "α = 0.5/(2π) = 0.0796 rad ≈ 4.6°."
-  },
-  {
-   "f": "Pour l’avion de l’exemple 4.3, trouvez C_D à C_L = 0.36.",
-   "b": "C_D = 0.025 + 0.0531 × 0.1296 ≈ 0.0319."
-  },
-  {
-   "f": "Si AR passe de 7.5 à 15 (mêmes e et C_D0), comment (L/D)max évolue-t-elle ?",
-   "b": "K est divisé par deux, donc (L/D)max est multipliée par √2, soit ≈ 19.4."
-  },
-  {
-   "f": "Un profil est la section d’une aile. La cambrure lui permet de porter à incidence nulle ; l’épaisseur apporte de la résistance et de la place pour le carburant.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "La théorie des profils minces prédit une pente de portance de 2π par radian (environ 0.11 par degré) jusqu’à ce que l’écoulement décolle et que l’aile décroche.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Une aile finie perd de la pente de portance à cause de ses tourbillons marginaux",
-   "b": "a = a₀/(1 + a₀/(πeAR)), avec l’allongement AR = b²/S."
-  },
-  {
-   "f": "Traînée totale C_D = C_D0 + KC_L² avec K = 1/(πeAR). La finesse maximale L/D est atteinte quand la traînée induite égale la traînée parasite.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Un grand allongement (planeurs, albatros, ailes des avions de ligne modernes) signifie moins de traînée induite et une finesse L/D plus élevée.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "L’albatros, qui plane des heures au-dessus de l’océan, utilise la même physique",
-   "b": "une aile longue et fine à grande finesse."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "La théorie des profils minces donne une pente de portance de…",
+      "why": "Cela fait environ 0.11 par degré.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "π par radian",
+        "2π par degré",
+        "2π par radian",
+        "1 par radian"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "Une aile a une envergure b et une surface S. Son allongement est…",
+      "why": "Pour une aile rectangulaire, c’est l’envergure divisée par la corde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "b²/S",
+        "S/b²",
+        "b × S",
+        "b/S"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "Avec la polaire C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>², la finesse L/D maximale est atteinte quand…",
+      "why": "C<sub>D</sub>/C<sub>L</sub> est minimal quand KC<sub>L</sub>² = C<sub>D0</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la traînée induite est nulle",
+        "la traînée parasite est nulle",
+        "l’aile décroche",
+        "la traînée induite égale la traînée parasite"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "À coefficient de portance égal, un allongement plus grand réduit surtout…",
+      "why": "K = 1/(πeAR) diminue.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "le frottement de surface",
+        "la traînée induite",
+        "la masse de l’aile",
+        "la vitesse du son"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "Que devient la portance quand l’angle d’attaque dépasse l’angle de décrochage ?",
+      "why": "La formule linéaire de la portance ne vaut qu’avant le décrochage.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L’écoulement se décolle et la portance chute",
+        "La portance continue d’augmenter en ligne droite",
+        "La portance reste exactement constante",
+        "La traînée tombe à zéro"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "Un profil symétrique produit de la portance quand…",
+      "why": "Beaucoup d’avions de voltige utilisent des profils symétriques.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "son angle d’attaque est exactement nul",
+        "son angle d’attaque n’est pas nul",
+        "il vole plus lentement qu’au décrochage",
+        "jamais, car il n’a pas de cambrure"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "Que font les ailettes (winglets) et autres dispositifs de bout d’aile ?",
+      "why": "Seule une aile infiniment longue n’aurait aucune traînée induite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Ils suppriment totalement la traînée induite",
+        "Ils augmentent le poids que le moteur peut porter",
+        "Ils réduisent la traînée induite",
+        "Ils pilotent l’avion en roulis"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "Une aile a C<sub>D0</sub> = 0.025, e = 0.8 et un allongement de 15. Quelle est sa finesse L/D maximale, 1/(2√(KC<sub>D0</sub>)) avec K = 1/(πeAR) ?",
+      "why": "K = 1/(π × 0.8 × 15) = 0.0265, donc L/D = 1/(2√(0.0265 × 0.025)) = 19.4.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "13.7",
+        "9.7",
+        "38.8",
+        "19.4"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Traînée",
+      "q": "Une aile a C<sub>D0</sub> = 0.025, e = 0.8 et un allongement de 7.5. Quelle est sa finesse L/D maximale, 1/(2√(KC<sub>D0</sub>)) avec K = 1/(πeAR) ?",
+      "why": "K = 1/(π × 0.8 × 7.5) = 0.0531, donc L/D = 1/(2√(0.0531 × 0.025)) = 13.7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "27.5",
+        "6.9",
+        "40.0",
+        "13.7"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "Un profil a une pente de portance de 2π par radian. Une aile réelle d’allongement 8 construite avec ce profil a une pente de portance…",
+      "why": "a = a₀/(1 + a₀/(πeAR)). Avec e = 0.9, cela donne 4.92 par radian.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "plus grande, à cause des tourbillons de bout d’aile",
+        "exactement la même",
+        "plus faible, à cause des tourbillons de bout d’aile",
+        "nulle"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "Qu’apporte la cambrure à un profil ?",
+      "why": "La cambrure est la courbure de la ligne moyenne du profil.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Aucune traînée à toute vitesse",
+        "De la portance même à angle d’attaque nul",
+        "Une aile qui ne peut pas décrocher",
+        "Une vitesse du son plus élevée"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "Un albatros plane des heures sur de longues ailes fines. Leur principal avantage aérodynamique est…",
+      "why": "Les ailes longues et fines ont un grand allongement, donc un L/D élevé.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "une faible traînée induite",
+        "une forte traînée induite",
+        "un fort frottement de surface",
+        "une petite envergure"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "La corde d’un profil va…",
+      "why": "La distance d’un bout à l’autre est l’envergure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "d’un bout d’aile à l’autre",
+        "du bord d’attaque au bord de fuite",
+        "de l’extrados à l’intrados",
+        "du nez de l’avion à la queue"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "L’angle d’attaque est l’angle entre…",
+      "why": "Un avion peut monter fortement avec un petit angle d’attaque.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la corde et le sol",
+        "l’aile et la queue",
+        "les deux ailes",
+        "la corde et l’air qui arrive"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Profils",
+      "q": "Pourquoi les ailes d’avion de ligne ne sont-elles pas aussi minces que possible ?",
+      "why": "Une aile plus épaisse résiste à la flexion avec moins de matière.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "L’épaisseur donne de la résistance et de la place pour le carburant",
+        "Les ailes minces ne produisent aucune portance",
+        "L’épaisseur augmente la vitesse du son",
+        "Les ailes épaisses ne pèsent rien"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes",
+      "q": "L’allongement est divisé par deux à C<sub>L</sub> et e identiques. Le coefficient de traînée induite…",
+      "why": "Il vaut C<sub>L</sub>²/(πeAR) : il est donc proportionnel à 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "est divisé par deux",
+        "reste le même",
+        "double",
+        "quadruple"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "num",
+      "topic": "Profils",
+      "q": "Selon la théorie des profils minces, c<sub>l</sub> = 2πα avec α en radians. Trouvez c<sub>l</sub> pour un profil symétrique à α = 5°.",
+      "why": "5° = 0.0873 rad, et 2π × 0.0873 = 0.548.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.548,
+      "tol": 0.006,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Ailes",
+      "q": "Trouvez l’allongement d’une aile d’envergure 11 m et de surface 16.2 m².",
+      "why": "11²/16.2 = 7.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 7.5,
+      "tol": 0.1,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Profils",
+      "q": "Avec c<sub>l</sub> = 2πα, quel angle d’attaque donne c<sub>l</sub> = 0.5 ? Donnez votre réponse en degrés.",
+      "why": "0.5/(2π) = 0.0796 rad = 4.6°.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 4.6,
+      "tol": 0.1,
+      "unit": "°"
+    },
+    {
+      "type": "num",
+      "topic": "Traînée",
+      "q": "Un avion a C<sub>D0</sub> = 0.025, e = 0.8 et un allongement de 7.5. Trouvez C<sub>D</sub> à C<sub>L</sub> = 0.36, avec C<sub>D</sub> = C<sub>D0</sub> + C<sub>L</sub>²/(πeAR).",
+      "why": "0.025 + 0.36²/(π × 0.8 × 7.5) = 0.0319.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn",
+      "ok": 0.0319,
+      "tol": 0.0004,
+      "unit": ""
+    }
+  ],
+  "cards": [
+    {
+      "f": "Corde",
+      "b": "La ligne droite du bord d’attaque au bord de fuite."
+    },
+    {
+      "f": "Envergure",
+      "b": "La distance d’un bout d’aile à l’autre."
+    },
+    {
+      "f": "Cambrure",
+      "b": "La courbure de la ligne moyenne d’un profil."
+    },
+    {
+      "f": "Angle d’attaque",
+      "b": "L’angle entre la corde et l’air qui arrive."
+    },
+    {
+      "f": "Décrochage",
+      "b": "L’écoulement se décolle de l’aile et la portance chute."
+    },
+    {
+      "f": "Allongement",
+      "b": "AR = b²/S : envergure au carré sur surface de l’aile."
+    },
+    {
+      "f": "Polaire de traînée",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "Facteur de traînée induite K",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Traînée parasite C<sub>D0</sub>",
+      "b": "La part de la traînée présente même sans portance."
+    },
+    {
+      "f": "Coefficient d’efficacité e",
+      "b": "À quel point une aile approche la répartition de portance idéale, pour laquelle e = 1."
+    },
+    {
+      "f": "L/D maximal",
+      "b": "1/(2√(KC<sub>D0</sub>)), quand la traînée induite égale la traînée parasite."
+    },
+    {
+      "f": "Pente de portance dans la théorie des profils minces",
+      "b": "2π par radian, environ 0.11 par degré."
+    },
+    {
+      "f": "Pente de portance d’une aile finie",
+      "b": "a = a₀/(1 + a₀/(πeAR)), toujours plus faible que celle du profil."
+    },
+    {
+      "f": "Pente de portance pour AR = 8 et e = 0.9",
+      "b": "4.92 par radian, soit 22 % de moins que 2π."
+    },
+    {
+      "f": "Profil symétrique",
+      "b": "Pas de cambrure. Il ne porte que si son angle d’attaque n’est pas nul."
+    },
+    {
+      "f": "Ailette (winglet)",
+      "b": "Un dispositif de bout d’aile qui réduit la traînée induite."
+    },
+    {
+      "f": "Allongement doublé, mêmes e et C<sub>D0</sub>",
+      "b": "L/D maximal est multiplié par √2."
+    },
+    {
+      "f": "Pourquoi les planeurs ont de longues ailes fines",
+      "b": "Un grand allongement signifie une faible traînée induite et un L/D élevé."
+    },
+    {
+      "f": "c<sub>l</sub> à 5° selon la théorie des profils minces",
+      "b": "2π × 0.0873 = 0.548."
+    },
+    {
+      "f": "À quoi sert l’épaisseur d’une aile",
+      "b": "Résistance, et place pour le carburant."
+    }
+  ]
 }

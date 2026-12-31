@@ -1,5 +1,5 @@
 """Unit 7: Planar Kinematics of Rigid Bodies. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -85,3 +85,5 @@ U = {
  ('MIT OpenCourseWare: 2.003SC Engineering Dynamics', 'https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/', T('Lecture notes on moving reference frames and rigid-body kinematics.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)

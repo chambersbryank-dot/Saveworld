@@ -114,12 +114,12 @@ TR = {
  '1/C = 1/2 + 1/3 + 1/6 = 1، إذن C = 1 µF',
  '1/C = 1/2 + 1/3 + 1/6 = 1, quindi C = 1 µF',
  '1/C = 1/2 + 1/3 + 1/6 = 1, ולכן C = 1 µF'),
-'The same three capacitors in parallel give…': (
- 'Les trois mêmes condensateurs en parallèle donnent…',
- 'Los mismos tres condensadores en paralelo dan…',
- 'المكثفات الثلاثة نفسها على التوازي تعطي…',
- 'Gli stessi tre condensatori in parallelo danno…',
- 'אותם שלושה קבלים במקביל נותנים…'),
+'2 µF, 3 µF and 6 µF in parallel give…': (
+ '2 µF, 3 µF et 6 µF en parallèle donnent…',
+ '2 µF, 3 µF y 6 µF en paralelo dan…',
+ '2 µF و3 µF و6 µF على التوازي تعطي…',
+ '2 µF, 3 µF e 6 µF in parallelo danno…',
+ '2 µF, 3 µF ו־6 µF במקביל נותנים…'),
 'Parallel capacitors add: 2 + 3 + 6 = 11 µF': (
  'Les condensateurs en parallèle s’additionnent : 2 + 3 + 6 = 11 µF',
  'Los condensadores en paralelo se suman: 2 + 3 + 6 = 11 µF',

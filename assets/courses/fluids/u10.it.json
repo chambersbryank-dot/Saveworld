@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Che cosa muove la corrente in un canale a pelo libero?",
+      "opts": [
+        "Solo il vento",
+        "La tensione superficiale",
+        "Una differenza di pressione tra estremità chiuse",
+        "La gravità lungo la pendenza"
+      ],
+      "ok": 3,
+      "why": "La superficie libera è ovunque a pressione atmosferica, quindi è la pendenza a fare il lavoro.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Un canale rettangolare largo 4.0 m scorre con 1.0 m di tirante. Il suo raggio idraulico è…",
+      "opts": [
+        "4.0 m",
+        "0.67 m",
+        "0.80 m",
+        "1.0 m"
+      ],
+      "ok": 1,
+      "why": "A = 4.0 m² e P = 4.0 + 2 × 1.0 = 6.0 m, quindi R<sub>h</sub> = 0.67 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Un fiume molto largo e poco profondo ha un raggio idraulico vicino…",
+      "opts": [
+        "alla sua profondità",
+        "alla sua larghezza",
+        "alla sua pendenza",
+        "alla sua lunghezza"
+      ],
+      "ok": 0,
+      "why": "Le sponde aggiungono poco al perimetro bagnato, quindi A/P è vicino a y.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Le increspature di un sasso non possono risalire verso monte quando la corrente è…",
+      "opts": [
+        "laminare",
+        "veloce (supercritica)",
+        "lenta (subcritica)",
+        "uniforme"
+      ],
+      "ok": 1,
+      "why": "L’acqua si muove più in fretta dell’onda, la cui velocità è √(gy<sub>h</sub>), dove y<sub>h</sub> = A/T è la profondità idraulica.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Acqua profonda 1.0 m si muove a 2.0 m/s in un canale rettangolare. Il numero di Froude è circa…",
+      "opts": [
+        "2.0",
+        "1.57",
+        "0.20",
+        "0.64"
+      ],
+      "ok": 3,
+      "why": "Fr = 2.0/√(9.81 × 1.0) = 0.64, cioè corrente lenta.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "La velocità di una piccola onda superficiale lunga in un canale rettangolare di profondità y è…",
+      "opts": [
+        "y/g",
+        "gy",
+        "√(gy)",
+        "√(2gy)"
+      ],
+      "ok": 2,
+      "why": "È la velocità con cui confronta il numero di Froude.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Per una data portata per unità di larghezza, due altezze con la stessa energia specifica si chiamano…",
+      "opts": [
+        "altezze alterne",
+        "altezze di moto uniforme",
+        "altezze coniugate",
+        "profondità idrauliche"
+      ],
+      "ok": 0,
+      "why": "Una è di corrente lenta e l’altra di corrente veloce.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Le altezze subito prima e subito dopo un risalto idraulico si chiamano…",
+      "opts": [
+        "altezze di moto uniforme",
+        "altezze alterne",
+        "altezze coniugate",
+        "altezze critiche"
+      ],
+      "ok": 2,
+      "why": "Hanno la stessa funzione di quantità di moto (spinta totale), non la stessa energia.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "All’altezza critica in un canale rettangolare, il carico cinetico è uguale…",
+      "opts": [
+        "alla profondità",
+        "a metà della profondità",
+        "a zero",
+        "al doppio della profondità"
+      ],
+      "ok": 1,
+      "why": "Fr = 1 dà V² = gy, quindi V²/(2g) = y/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "L’energia specifica minima in un canale rettangolare è…",
+      "opts": [
+        "0.5y<sub>c</sub>",
+        "2y<sub>c</sub>",
+        "1.5y<sub>c</sub>",
+        "y<sub>c</sub>"
+      ],
+      "ok": 2,
+      "why": "y<sub>c</sub> più un carico cinetico di y<sub>c</sub>/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Nel moto uniforme, altezza, area e velocità lungo il canale…",
+      "opts": [
+        "calano con regolarità",
+        "restano costanti",
+        "saltano su e giù",
+        "crescono con regolarità"
+      ],
+      "ok": 1,
+      "why": "La gravità lungo la pendenza equilibra esattamente l’attrito sul fondo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Nell’equazione di Manning la pendenza diventa quattro volte maggiore a parità di altezza. La velocità…",
+      "opts": [
+        "resta la stessa",
+        "diventa 16 volte più grande",
+        "raddoppia",
+        "diventa 4 volte più grande"
+      ],
+      "ok": 2,
+      "why": "V è proporzionale a S^(1/2).",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Un canale in calcestruzzo viene sostituito da uno con erbe e n doppio. A parità di altezza e pendenza, la portata…",
+      "opts": [
+        "raddoppia",
+        "si dimezza",
+        "resta la stessa",
+        "scende a un quarto"
+      ],
+      "ok": 1,
+      "why": "V è proporzionale a 1/n.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Il valore di n per un corso d’acqua naturale con erbe è di norma…",
+      "opts": [
+        "esattamente zero",
+        "più basso che per il calcestruzzo lisciato",
+        "più alto che per il calcestruzzo lisciato",
+        "uguale a quello del vetro"
+      ],
+      "ok": 2,
+      "why": "I letti più scabri e le piante rallentano di più l’acqua.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Un risalto idraulico porta sempre la corrente…",
+      "opts": [
+        "da veloce a lenta",
+        "da lenta a veloce",
+        "da critica a laminare",
+        "da laminare a turbolenta"
+      ],
+      "ok": 0,
+      "why": "Il contrario richiederebbe energia dal nulla.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Quale legge dà l’altezza dopo un risalto idraulico?",
+      "opts": [
+        "La conservazione della quantità di moto",
+        "Hagen–Poiseuille",
+        "Il principio di Archimede",
+        "L’equazione di Bernoulli"
+      ],
+      "ok": 0,
+      "why": "Nel risalto si perde energia meccanica, quindi Bernoulli non si può usare attraverso di esso.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Un risalto idraulico in un canale rettangolare orizzontale ha Fr₁ = 3.0. Il rapporto y₂/y₁ è circa…",
+      "opts": [
+        "1.5",
+        "3.0",
+        "9.0",
+        "3.8"
+      ],
+      "ok": 3,
+      "why": "½(√(1 + 8 × 9) − 1) = ½(8.54 − 1) = 3.8.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Uno stramazzo in parete sottile serve soprattutto a…",
+      "opts": [
+        "aumentare la viscosità",
+        "fermare tutti i sedimenti",
+        "scaldare l’acqua",
+        "misurare la portata in un canale"
+      ],
+      "ok": 3,
+      "why": "La portata si ricava dal livello dell’acqua sopra la soglia.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Il canale rettangolare più efficiente per una data area ha una profondità uguale…",
+      "opts": [
+        "a metà della sua larghezza",
+        "a un decimo della sua larghezza",
+        "alla sua larghezza",
+        "al doppio della sua larghezza"
+      ],
+      "ok": 0,
+      "why": "Quella forma ha il minimo perimetro bagnato per quell’area.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Correnti a pelo libero: fiumi, canali e risalti idraulici",
+      "q": "Raddoppiare il carico su uno stramazzo rettangolare moltiplica la portata per circa…",
+      "opts": [
+        "1.4",
+        "2.0",
+        "4.0",
+        "2.8"
+      ],
+      "ok": 3,
+      "why": "Q è proporzionale a H^(3/2), e 2^1.5 = 2.83.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Corrente a pelo libero",
+      "b": "Moto con una superficie libera a pressione atmosferica, mosso dalla gravità."
+    },
+    {
+      "f": "Raggio idraulico",
+      "b": "R<sub>h</sub> = A/P, area di flusso su perimetro bagnato. Si usa nell’equazione di Manning."
+    },
+    {
+      "f": "Numero di Froude in un canale a pelo libero",
+      "b": "Fr = V/√(gy<sub>h</sub>), con profondità idraulica y<sub>h</sub> = A/T. In un canale rettangolare y<sub>h</sub> = y."
+    },
+    {
+      "f": "Corrente lenta (subcritica)",
+      "b": "Fr sotto 1: lenta e profonda. Le onde possono risalire verso monte."
+    },
+    {
+      "f": "Corrente veloce (supercritica)",
+      "b": "Fr sopra 1: veloce e bassa. Le onde sono trascinate verso valle."
+    },
+    {
+      "f": "Energia specifica",
+      "b": "E = y + V²/(2g), misurata dal fondo del canale."
+    },
+    {
+      "f": "Altezza critica, canale rettangolare",
+      "b": "y<sub>c</sub> = (q²/g)^(1/3)"
+    },
+    {
+      "f": "Energia specifica minima, canale rettangolare",
+      "b": "E<sub>min</sub> = 1.5y<sub>c</sub>"
+    },
+    {
+      "f": "Portata per unità di larghezza",
+      "b": "q = Q/b = Vy"
+    },
+    {
+      "f": "Equazione di Manning in unità SI",
+      "b": "V = (1/n) R<sub>h</sub>^(2/3) S^(1/2)"
+    },
+    {
+      "f": "n di Manning per calcestruzzo lisciato",
+      "b": "Circa 0.013"
+    },
+    {
+      "f": "Moto uniforme",
+      "b": "Altezza e velocità restano le stesse lungo il canale."
+    },
+    {
+      "f": "Altezza di moto uniforme",
+      "b": "L’altezza del moto uniforme per Q, pendenza, forma e scabrezza date."
+    },
+    {
+      "f": "Rapporto delle altezze nel risalto idraulico, canale rettangolare",
+      "b": "y₂/y₁ = ½(√(1 + 8Fr₁²) − 1)"
+    },
+    {
+      "f": "Perdita di carico in un risalto idraulico, canale rettangolare",
+      "b": "h<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)"
+    },
+    {
+      "f": "Altezze alterne",
+      "b": "Due altezze con la stessa energia specifica per un dato q."
+    },
+    {
+      "f": "Altezze coniugate",
+      "b": "Le altezze prima e dopo un risalto idraulico."
+    },
+    {
+      "f": "Vasca di dissipazione",
+      "b": "Opera a valle di una diga che contiene un risalto idraulico e aiuta a proteggere l’alveo."
+    },
+    {
+      "f": "Portata di uno stramazzo rettangolare",
+      "b": "Q = (2/3)C<sub>d</sub> b√(2g) H^(3/2)"
+    },
+    {
+      "f": "Idroelettrico ad acqua fluente",
+      "b": "Impianto che invia parte di un fiume in un canale o in una condotta forzata, a volte senza diga."
+    }
+  ]
+}

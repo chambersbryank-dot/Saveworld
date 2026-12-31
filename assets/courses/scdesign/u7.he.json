@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "תקציב Δv מסכם…",
+      "opts": [
+        "את המסה של כל רכיב",
+        "את שינוי המהירות של כל תמרון מתוכנן",
+        "את העלות של כל ניסוי",
+        "את ההספק של כל עומס"
+      ],
+      "ok": 1,
+      "why": "אחר כך מוסיפים מרווח.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "מהירות הפליטה עבור ⁦Isp = 300 s⁩ היא בערך…",
+      "opts": [
+        "⁦9807 m/s⁩",
+        "⁦300 m/s⁩",
+        "⁦30.6 m/s⁩",
+        "⁦2942 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦300 × 9.80665 = 2942.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "לחלליות A ו־B אותה מסה התחלתית ואותו Δv. ל־A יש Isp כפול מזה של B. A זקוקה…",
+      "opts": [
+        "ליותר חומר הנעה",
+        "לשום חומר הנעה",
+        "לפחות חומר הנעה",
+        "לאותה כמות חומר הנעה"
+      ],
+      "ok": 2,
+      "why": "מהירות פליטה גבוהה יותר מנצלת טוב יותר כל קילוגרם.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "שריפת ⁦100 kg⁩ מחללית של ⁦1000 kg⁩ עם ⁦v<sub>e</sub> = 3000 m/s⁩ נותנת בערך…",
+      "opts": [
+        "⁦3000 m/s⁩",
+        "⁦300 m/s⁩",
+        "⁦30 m/s⁩",
+        "⁦316 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3000 × ln(1000/900) = 316.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "קלע כבידתי משנה את מהירות החללית ביחס לשמש באמצעות…",
+      "opts": [
+        "שימוש בלוחות סולאריים",
+        "חילופי תנע עם כוכב לכת",
+        "שריפת דלק באוויר של כוכב הלכת",
+        "מגנטיות"
+      ],
+      "ok": 1,
+      "why": "השינוי של כוכב הלכת עצמו קטן מכדי להבחין בו.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "ליד אילו שני כוכבי לכת חלפה Europa Clipper של NASA בדרכה לצדק?",
+      "opts": [
+        "שבתאי ומאדים",
+        "כדור הארץ ונוגה",
+        "מאדים וכדור הארץ",
+        "נוגה וכוכב חמה"
+      ],
+      "ok": 2,
+      "why": "היא חלפה ליד מאדים במרץ 2025 וליד כדור הארץ ב־3 בדצמבר 2026.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "שמירת מיקום פירושה…",
+      "opts": [
+        "שיחה עם תחנת קרקע",
+        "חניה על כן השיגור",
+        "הפעלות מנוע קטנות ששומרות על המסלול המתוכנן",
+        "עגינה בתחנת חלל"
+      ],
+      "ok": 2,
+      "why": "גרר וכבידה לא אחידה דוחפים לאט לוויינים מהמסלול שלהם.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "בוחרים מדחף חד־רכיבי ללוויינים קטנים בעיקר כי הוא…",
+      "opts": [
+        "פשוט",
+        "היעיל ביותר",
+        "חשמלי",
+        "החזק ביותר"
+      ],
+      "ok": 0,
+      "why": "נוזל אחד מתפרק על זרז, בלי ערבוב ובלי מערכת הצתה.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "מנוע דו־רכיבי שורף…",
+      "opts": [
+        "דלק ומחמצן",
+        "קסנון וחשמל",
+        "אור שמש",
+        "נוזל אחד בלבד"
+      ],
+      "ok": 0,
+      "why": "הוא נותן Isp גבוה יותר ממדחף חד־רכיבי אבל צריך יותר מכלים ושסתומים.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "להנעה חשמלית יש Isp גבוה מאוד, אבל…",
+      "opts": [
+        "חיים קצרים מאוד בכל מקרה",
+        "דחף נמוך מאוד",
+        "לשום חומר הנעה",
+        "אין צורך בהספק"
+      ],
+      "ok": 1,
+      "why": "תמרונים יכולים להימשך שבועות.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "תמרונים של 50, 30 ו־⁦20 m/s⁩ עם מרווח של ⁦10%⁩ נותנים תקציב של…",
+      "opts": [
+        "⁦100 m/s⁩",
+        "⁦130 m/s⁩",
+        "⁦90 m/s⁩",
+        "⁦110 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × 1.10 = 110.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "למה Δv לסילוק צריך להיות חלק מהתקציב מההתחלה?",
+      "opts": [
+        "כדי שהשיגור יהיה רועש יותר",
+        "כדי לחמם את הסוללות",
+        "כדי להעלות את קצב הנתונים",
+        "כדי שהלוויין יוכל לעזוב מסלול עמוס כשיסיים"
+      ],
+      "ok": 3,
+      "why": "לוויינים מתים שנשארים במסלול הם סכנת התנגשות.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "עבור מסה יבשה קבועה, חומר ההנעה גדל עם Δv…",
+      "opts": [
+        "בכלל לא",
+        "מהר יותר מאשר ביחס ישר",
+        "לאט יותר מאשר ביחס ישר",
+        "בדיוק ביחס ישר"
+      ],
+      "ok": 1,
+      "why": "⁦m<sub>p</sub> = m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "הפעלת מנוע צורכת 5% ממסת חללית ב־⁦v<sub>e</sub> = 2942 m/s⁩. ה־Δv הוא בערך…",
+      "opts": [
+        "⁦147 m/s⁩",
+        "⁦15 m/s⁩",
+        "⁦2795 m/s⁩",
+        "⁦151 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2942 × ln(1/0.95) = 151.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "איזה תמרון עולה בדרך כלל ללוויין במסלול נמוך הכי מעט Δv?",
+      "opts": [
+        "התחמקות מפסולת",
+        "העלאת המסלול לגאוסטציונרי",
+        "יציאה למאדים",
+        "שינוי המישור שלו ב־⁦10°⁩"
+      ],
+      "ok": 0,
+      "why": "הפעלות התחמקות הן לרוב הרבה פחות מ־⁦1 m/s⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "מדחף של ⁦0.080 N⁩ דוחף חללית של ⁦800 kg⁩. התאוצה שלה היא…",
+      "opts": [
+        "⁦64 m/s²⁩",
+        "⁦10⁴ m/s²⁩",
+        "⁦10⁻⁴ m/s²⁩",
+        "⁦0.08 m/s²⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.080/800 = 0.0001.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "חומר הנעה שנותר בסוף המשימה המתוכננת יכול…",
+      "opts": [
+        "להימכר במסלול",
+        "להאריך את המשימה",
+        "לטעון את הסוללה",
+        "לקצר את זמן המחזור לאפס"
+      ],
+      "ok": 1,
+      "why": "NASA אומרת שב־Landsat 9 יש דלק ל־10 שנים לפחות, פי שניים מחיי התכנון שלו.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "מכלי חומר הנעה צריכים מחממים בעיקר כדי…",
+      "opts": [
+        "להעלות את ה־Isp לאינסוף",
+        "להצית את המנוע",
+        "למנוע מחומר ההנעה לקפוא",
+        "להקל את משקל המכל"
+      ],
+      "ok": 2,
+      "why": "הידרזין, למשל, קופא סביב ⁦2 °C⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "תוכנית לפיצוי על גרר של ⁦12 m/s⁩ בשנה במשך 5 שנים צריכה…",
+      "opts": [
+        "⁦60 m/s⁩",
+        "⁦2.4 m/s⁩",
+        "⁦17 m/s⁩",
+        "⁦600 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦12 × 5 = 60⁩, לפני המרווח.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "הנעה ותקציב ה־delta-v",
+      "q": "כמה חליפות קרובות ליד אירופה מתוכננות ל־Europa Clipper?",
+      "opts": [
+        "⁦49⁩",
+        "⁦1⁩",
+        "⁦9⁩",
+        "⁦365⁩"
+      ],
+      "ok": 0,
+      "why": "היא מקיפה את צדק וחולפת ליד אירופה שוב ושוב.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "חומר הנעה מתוך Δv",
+      "b": "⁦m<sub>p</sub> = m₀(1 − e^(−Δv/v<sub>e</sub>)).⁩"
+    },
+    {
+      "f": "Δv מתוך חומר ההנעה",
+      "b": "⁦v<sub>e</sub> ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "מהירות פליטה אפקטיבית",
+      "b": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀.⁩"
+    },
+    {
+      "f": "תקציב Δv עם מרווח",
+      "b": "חברו את כל התמרונים, ואז הכפילו ב־⁦1 + M⁩."
+    },
+    {
+      "f": "חומר הנעה מתוך המסה היבשה",
+      "b": "⁦m<sub>dry</sub>(e^(Δv/v<sub>e</sub>) − 1).⁩"
+    },
+    {
+      "f": "שורות נפוצות בתקציב",
+      "b": "תיקון כניסה למסלול, פיצוי על גרר, התחמקות מהתנגשות, סילוק ומרווח."
+    },
+    {
+      "f": "הפעלה לשמירת מיקום",
+      "b": "הפעלת מנוע קטנה ששומרת על המסלול המתוכנן."
+    },
+    {
+      "f": "מדחף חד־רכיבי",
+      "b": "נוזל אחד מתפרק על זרז. פשוט; Isp בינוני."
+    },
+    {
+      "f": "מנוע דו־רכיבי",
+      "b": "שורף דלק עם מחמצן. Isp גבוה יותר, יותר חלקים."
+    },
+    {
+      "f": "מדחף חשמלי",
+      "b": "Isp גבוה מאוד ודחף נמוך מאוד."
+    },
+    {
+      "f": "מדחף גז קר",
+      "b": "משחרר גז אגור. פשוט מאוד, עם Isp נמוך."
+    },
+    {
+      "f": "קלע כבידתי בשורה אחת",
+      "b": "חליפה קרובה שמחליפה תנע עם כוכב לכת."
+    },
+    {
+      "f": "שני הקלעים הכבידתיים של Europa Clipper",
+      "b": "מאדים במרץ 2025 וכדור הארץ ב־3 בדצמבר 2026."
+    },
+    {
+      "f": "ההגעה של Europa Clipper לצדק",
+      "b": "אפריל 2030."
+    },
+    {
+      "f": "אפשרויות סילוק",
+      "b": "להנמיך את המסלול כך שהגרר יוריד אותו, להיכנס לאטמוספרה, או לעלות למסלול בית קברות."
+    },
+    {
+      "f": "⁦100 m/s⁩ עבור ⁦1000 kg⁩ ב־⁦300 s⁩",
+      "b": "⁦33.4 kg⁩ של חומר הנעה."
+    },
+    {
+      "f": "משך הפעלה בדחף נמוך",
+      "b": "בערך ⁦mΔv/F⁩."
+    },
+    {
+      "f": "מדחפי בקרת מצב",
+      "b": "מדחפים קטנים שמסובבים את החללית או פורקים את הגלגלים שלה."
+    },
+    {
+      "f": "למה לשמור מרווח של Δv?",
+      "b": "אי אפשר לחזות במדויק שגיאות שיגור, גרר נוסף והפעלות התחמקות."
+    },
+    {
+      "f": "גז דחיסה",
+      "b": "גז שדוחף את חומר ההנעה אל מחוץ למכל."
+    }
+  ]
+}

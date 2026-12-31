@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Por qué el dimensionamiento necesita varias vueltas?",
+      "opts": [
+        "Cada vuelta usa un dron distinto",
+        "La batería depende de la masa, y la masa de la batería",
+        "Las normas piden tres vueltas",
+        "El ordenador es demasiado lento para hacerlo de una vez"
+      ],
+      "ok": 1,
+      "why": "Entras en el círculo con una suposición y la corriges.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Un bucle de dimensionamiento da 5 kg, 7 kg, 10 kg, 14 kg… ¿Qué significa eso?",
+      "opts": [
+        "La batería es demasiado grande",
+        "El diseño no cierra",
+        "La respuesta es 14 kg",
+        "La primera suposición era perfecta"
+      ],
+      "ok": 1,
+      "why": "Cada vuelta añade más que la anterior, así que nunca se estabiliza.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Las partes fijas pesan 2.0 kg, y las partes que crecen ocupan el 60 % del total. El total es…",
+      "opts": [
+        "5.0 kg",
+        "1.2 kg",
+        "3.2 kg",
+        "3.3 kg"
+      ],
+      "ok": 0,
+      "why": "2.0/(1 − 0.60) = 5.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Por qué la fórmula de alcance de los aviones de pasajeros no sirve para un dron de batería?",
+      "opts": [
+        "Un dron no tiene alas",
+        "Una batería no se aligera al vaciarse",
+        "Los aviones de pasajeros vuelan de noche",
+        "Las baterías guardan más energía que el combustible"
+      ],
+      "ok": 1,
+      "why": "La fórmula se basa en el peso del combustible quemado.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Una batería de 2.0 kg da 120 Wh utilizables por kilogramo. ¿Cuánto tiempo puede alimentar una carga de 240 W?",
+      "opts": [
+        "1 hora",
+        "30 minutos",
+        "2 horas",
+        "4 horas"
+      ],
+      "ok": 0,
+      "why": "240 Wh/240 W = 1 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Un paquete está especificado en 150 Wh/kg, pero el equipo cuenta con 120 Wh/kg. ¿Por qué?",
+      "opts": [
+        "La etiqueta siempre es falsa",
+        "Las baterías viejas y frías dan menos",
+        "El cargador usa el resto",
+        "Hace más rápido el dron"
+      ],
+      "ok": 1,
+      "why": "Un diseño también debe funcionar en un día frío del segundo año.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "La relación sustentación-resistencia de un dron se duplica. Con la misma masa y velocidad, la potencia contra la resistencia…",
+      "opts": [
+        "baja a una cuarta parte",
+        "sigue igual",
+        "se duplica",
+        "se reduce a la mitad"
+      ],
+      "ok": 3,
+      "why": "La mitad de resistencia necesita la mitad de potencia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Qué pasa con el píxel en el suelo de una cámara cuando la órbita sube un 10 %?",
+      "opts": [
+        "No cambia",
+        "Se reduce un 10 %",
+        "Crece un 21 %",
+        "Crece un 10 %"
+      ],
+      "ok": 3,
+      "why": "El tamaño del píxel es proporcional a la altura.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Qué frena a un satélite a 500 km?",
+      "opts": [
+        "Las ondas de radio desde el suelo",
+        "La atracción de la Luna",
+        "Un aire muy tenue",
+        "La luz del Sol en la cámara"
+      ],
+      "ok": 2,
+      "why": "Hay poco aire, pero el satélite lo encuentra a más de 7 km/s.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "El Sol se vuelve más activo. Un satélite en órbita baja…",
+      "opts": [
+        "vuela más rápido y sube",
+        "permanece arriba más tiempo",
+        "no se ve afectado",
+        "desciende antes"
+      ],
+      "ok": 3,
+      "why": "El aire superior se expande, así que hay más resistencia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Dos satélites tienen la misma forma y órbita. Uno pesa el doble. ¿Cuál permanece arriba más tiempo?",
+      "opts": [
+        "El ligero",
+        "El pesado",
+        "El que se lanzó primero",
+        "Los dos igual"
+      ],
+      "ok": 1,
+      "why": "La resistencia es la misma, pero frena la mitad al pesado.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Por qué podría un satélite girar sus paneles hacia el flujo al final de su misión?",
+      "opts": [
+        "Para cargar su batería",
+        "Para tomar mejores imágenes",
+        "Para evitar la Luna",
+        "Para descender antes"
+      ],
+      "ok": 3,
+      "why": "Más área significa más resistencia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "De tres opciones, un satélite a 550 km permanecería arriba más tiempo. ¿Por qué se descartó?",
+      "opts": [
+        "Sus píxeles eran demasiado grandes",
+        "Su masa era demasiado baja",
+        "No se podía llegar a él",
+        "Volaría demasiado rápido"
+      ],
+      "ok": 0,
+      "why": "A 550 km un píxel cubre 61.1 m, y el límite es de 60 m.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Las piezas ocupan 2.4U de un satélite 3U. El margen de espacio, (3 − 2.4)/2.4, es…",
+      "opts": [
+        "80 %",
+        "20 %",
+        "60 %",
+        "25 %"
+      ],
+      "ok": 3,
+      "why": "0.6/2.4 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Qué es una versión de referencia?",
+      "opts": [
+        "La parte inferior del ala",
+        "La órbita más baja permitida",
+        "La única versión actual del diseño",
+        "La primera idea, que nunca cambia"
+      ],
+      "ok": 2,
+      "why": "Puede cambiar, pero solo en un sitio y con una nota.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Qué parte de un dron de estudio NO crece cuando se duplica el tiempo de vuelo?",
+      "opts": [
+        "La batería",
+        "La masa total",
+        "La cámara",
+        "La estructura"
+      ],
+      "ok": 2,
+      "why": "La cámara toma las mismas fotos. El resto tiene que cargar con más batería.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Una órbita dura 90 minutos. ¿Cuántas órbitas caben en un día?",
+      "opts": [
+        "16",
+        "15",
+        "24",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1 440/90 = 16.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "En la fórmula de la órbita T = 2π√(r³/μ), r se mide desde…",
+      "opts": [
+        "la estación terrestre",
+        "la parte superior del aire",
+        "el centro de la Tierra",
+        "la superficie de la Tierra"
+      ],
+      "ok": 2,
+      "why": "Suma el radio de la Tierra a la altura.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "¿Por qué comprobar un bucle de dimensionamiento con una fórmula directa?",
+      "opts": [
+        "Dos caminos hacia una misma respuesta descubren errores",
+        "La fórmula siempre está mal",
+        "Cambia el resultado",
+        "Sustituye a las suposiciones"
+      ],
+      "ok": 0,
+      "why": "Un desliz en un camino rara vez aparece en el otro.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Primer dimensionamiento",
+      "q": "Un diseño cumple por poco un límite con aire medio. ¿Qué debe comprobar después el equipo?",
+      "opts": [
+        "El mismo caso otra vez",
+        "El color de los paneles",
+        "Un caso malo y un caso bueno",
+        "Solo el mejor caso"
+      ],
+      "ok": 2,
+      "why": "El valor real no será el medio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Círculo del dimensionamiento",
+      "b": "Más masa necesita más batería, y más batería añade masa."
+    },
+    {
+      "f": "«El diseño cierra»",
+      "b": "El bucle se estabiliza y el resultado cumple el límite."
+    },
+    {
+      "f": "«El diseño se dispara»",
+      "b": "Cada vuelta añade más. Las partes que crecen se acercan al 100 %."
+    },
+    {
+      "f": "Masa total a partir de las partes",
+      "b": "Masa fija/(1 − suma de las partes)."
+    },
+    {
+      "f": "Parte k de la batería",
+      "b": "k = g V t/((L/D) η e)."
+    },
+    {
+      "f": "Batería y avión de pasajeros",
+      "b": "El combustible se quema. Una batería conserva su peso."
+    },
+    {
+      "f": "Energía utilizable",
+      "b": "Lo que aún da una batería vieja y fría."
+    },
+    {
+      "f": "Qué fija el tamaño del dron",
+      "b": "El tiempo de vuelo a la velocidad de estudio."
+    },
+    {
+      "f": "Qué fija la altura de la órbita",
+      "b": "Tamaño del píxel, duración de la órbita, sombra y tiempo en órbita."
+    },
+    {
+      "f": "Duración de la órbita",
+      "b": "T = 2π √(r³/μ), con r desde el centro de la Tierra."
+    },
+    {
+      "f": "Una órbita a 520 km",
+      "b": "95.0 minutos, unas 15 órbitas al día."
+    },
+    {
+      "f": "Más tiempo en órbita",
+      "b": "Más masa, menos área o aire más tenue."
+    },
+    {
+      "f": "Sol activo",
+      "b": "Expande el aire superior y hace descender antes a los satélites."
+    },
+    {
+      "f": "Demasiado bajo, demasiado alto",
+      "b": "Demasiado bajo: cae pronto. Demasiado alto: píxeles grandes y desechos durante años."
+    },
+    {
+      "f": "Versión de referencia",
+      "b": "Una sola versión actual, cambiada en un solo sitio, con una nota."
+    },
+    {
+      "f": "Margen de espacio",
+      "b": "(disponible − usado)/usado, igual que la masa."
+    },
+    {
+      "f": "Tres casos",
+      "b": "Medio, malo y bueno. Comprueba un límite en los tres."
+    },
+    {
+      "f": "Tiempo de vuelo y masa",
+      "b": "En nuestro ejemplo, 1.5 veces el tiempo da más del doble de masa."
+    },
+    {
+      "f": "Debris Assessment Software",
+      "b": "Una herramienta de la NASA que comprueba un satélite frente a los límites de desechos."
+    },
+    {
+      "f": "Un bucle estabilizado prueba…",
+      "b": "…solo que los números concuerdan con las suposiciones."
+    }
+  ]
+}

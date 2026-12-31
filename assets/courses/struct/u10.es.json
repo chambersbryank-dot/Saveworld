@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Con alcance, velocidad, L/D y consumo específico fijos, el combustible de crucero es proporcional…",
+      "opts": [
+        "al cuadrado del alcance",
+        "a la masa al aterrizar",
+        "al número de costillas",
+        "al ancho de la cabina"
+      ],
+      "ok": 1,
+      "why": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), y x es fijo.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Un factor de combustible e^x − 1 de 0.40 significa que cada kilogramo quitado ahorra…",
+      "opts": [
+        "1.40 kg de combustible por vuelo",
+        "0.60 kg de combustible por vuelo",
+        "4.0 kg de combustible por vuelo",
+        "0.40 kg de combustible por vuelo"
+      ],
+      "ok": 3,
+      "why": "El combustible ahorrado es la masa quitada por el factor.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "El efecto bola de nieve del peso significa que…",
+      "opts": [
+        "los aviones pesados vuelan más lejos",
+        "el peso nunca se puede reducir",
+        "un cambio de peso lleva a otros en el mismo sentido",
+        "siempre se forma hielo en las alas"
+      ],
+      "ok": 2,
+      "why": "Una estructura más ligera permite alas, motores y cargas de combustible menores.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "¿Cuándo es más fuerte el efecto bola de nieve del peso?",
+      "opts": [
+        "Después de que el avión entra en servicio",
+        "Solo durante el aterrizaje",
+        "Solo en aviones de acero",
+        "Al principio del diseño, mientras las piezas aún se pueden redimensionar"
+      ],
+      "ok": 3,
+      "why": "En un avión terminado, las demás piezas quedan como están.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "El índice de material del tirante más ligero para una rigidez dada es…",
+      "opts": [
+        "E/ρ",
+        "ρ/E",
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ"
+      ],
+      "ok": 0,
+      "why": "Su masa va como ρ/E.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "El índice de material de la viga cuadrada maciza más ligera para una rigidez a flexión dada es…",
+      "opts": [
+        "E/ρ",
+        "E²/ρ",
+        "E^(1/2)/ρ",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 2,
+      "why": "I va como A², así que A va como E^(−1/2).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "El índice de material del panel plano más ligero para una rigidez a flexión dada, con longitud y ancho fijos, es…",
+      "opts": [
+        "E^(1/3)/ρ",
+        "E^(1/2)/ρ",
+        "E/ρ",
+        "E³/ρ"
+      ],
+      "ok": 0,
+      "why": "La rigidez va como Et³.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Un larguero tiene una altura fija y solo puede cambiar el área de sus alas. Para la rigidez, el índice que se usa es…",
+      "opts": [
+        "E/ρ",
+        "E^(1/2)/ρ",
+        "solo 1/ρ",
+        "E^(1/3)/ρ"
+      ],
+      "ok": 0,
+      "why": "Entonces I va como A, así que las alas trabajan como tirantes y puntales.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Comparado con E/ρ, el índice de panel premia a los materiales que tienen…",
+      "opts": [
+        "un coste alto",
+        "poca rigidez",
+        "baja densidad",
+        "alta densidad"
+      ],
+      "ok": 2,
+      "why": "La raíz cúbica hace que la rigidez cuente menos.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "¿Cuánto combustible al año se ahorra ahorrando 150 kg por vuelo en 1200 vuelos al año?",
+      "opts": [
+        "180 toneladas",
+        "1800 toneladas",
+        "125 toneladas",
+        "18 toneladas"
+      ],
+      "ok": 0,
+      "why": "150 × 1200 = 180 000 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "¿Cuánto dióxido de carbono produce quemar 100 toneladas de combustible de aviación, a 3.16 kg por kg?",
+      "opts": [
+        "32 toneladas",
+        "100 toneladas",
+        "316 toneladas",
+        "3160 toneladas"
+      ],
+      "ok": 2,
+      "why": "3.16 × 100 = 316 toneladas.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "¿Por qué el combustible quemado puede producir más dióxido de carbono que su propia masa?",
+      "opts": [
+        "El agua se convierte en dióxido de carbono",
+        "El oxígeno del aire se une al carbono",
+        "El motor añade metal al gas",
+        "El combustible se dilata al calentarse"
+      ],
+      "ok": 1,
+      "why": "Cada átomo de carbono toma dos átomos de oxígeno, más pesados.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Una visión del ciclo de vida de un material incluye…",
+      "opts": [
+        "solo su precio actual",
+        "su fabricación, uso, reparación y reciclaje",
+        "solo su uso en vuelo",
+        "solo su resistencia"
+      ],
+      "ok": 1,
+      "why": "Cada etapa tiene su propio uso de energía y sus emisiones.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Las piezas de carbono/epoxi son más difíciles de reciclar que el aluminio sobre todo porque…",
+      "opts": [
+        "las piezas son demasiado ligeras",
+        "el aluminio nunca se desgasta",
+        "la fibra de carbono no tiene valor",
+        "la epoxi curada no puede simplemente fundirse"
+      ],
+      "ok": 3,
+      "why": "Primero hay que separar las fibras de la matriz.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Unir larguerillos y revestimiento en una sola pieza puede ahorrar peso porque…",
+      "opts": [
+        "aumenta el factor de carga",
+        "hace que el revestimiento pandee antes",
+        "elimina la necesidad de inspección",
+        "elimina muchos elementos de fijación y solapes"
+      ],
+      "ok": 3,
+      "why": "Los solapes y los remaches añaden masa.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Una estructura ahorra un 2 % de la masa al aterrizar con el mismo alcance y condiciones de vuelo. El combustible de crucero baja alrededor de un…",
+      "opts": [
+        "20 %",
+        "2 %",
+        "4 %",
+        "1 %"
+      ],
+      "ok": 1,
+      "why": "El combustible es proporcional a la masa al aterrizar.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Aumentar L/D un 10 % con alcance fijo multiplica el exponente de Breguet por…",
+      "opts": [
+        "1/1.21",
+        "1.21",
+        "1.1",
+        "1/1.1"
+      ],
+      "ok": 3,
+      "why": "x = Rc/(V × L/D).",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Conviene sustituir una pieza de avión por otra más ligera cuando…",
+      "opts": [
+        "cuesta más que las demás",
+        "es más ligera, sea cual sea su resistencia",
+        "aún cumple los requisitos de resistencia, rigidez, fatiga e inspección",
+        "está hecha del material más nuevo"
+      ],
+      "ok": 2,
+      "why": "El peso es solo uno de los requisitos.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Un factor de crecimiento de 1.5 significa que 200 kg ahorrados al principio del diseño pueden convertirse en…",
+      "opts": [
+        "200 kg",
+        "300 kg",
+        "133 kg",
+        "450 kg"
+      ],
+      "ok": 1,
+      "why": "200 × 1.5 = 300 kg.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    },
+    {
+      "type": "mc",
+      "topic": "Diseño ligero y estructuras sostenibles",
+      "q": "Usar materiales distintos en lugares distintos de una misma célula es útil porque…",
+      "opts": [
+        "cada pieza puede usar el mejor índice para su función",
+        "elimina la necesidad de análisis",
+        "las uniones no llevan entonces ninguna carga",
+        "todos los materiales tienen el mismo E/ρ"
+      ],
+      "ok": 0,
+      "why": "Las uniones entre materiales distintos siguen necesitando cuidado, por ejemplo contra la corrosión.",
+      "src": "https://www.nasa.gov/directorates/armd/sustainable-aviation/",
+      "srcName": "NASA: Sustainable aviation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Combustible de crucero con alcance fijo",
+      "b": "m<sub>fuel</sub> = m<sub>land</sub> (e^x − 1), con x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Combustible ahorrado con una estructura más ligera",
+      "b": "Δm × (e^x − 1) por vuelo."
+    },
+    {
+      "f": "Exponente de Breguet",
+      "b": "x = Rc/(V × L/D)."
+    },
+    {
+      "f": "Efecto bola de nieve del peso",
+      "b": "Un cambio de peso lleva a otros en el mismo sentido."
+    },
+    {
+      "f": "Factor de crecimiento",
+      "b": "Cambio total de peso dividido por el primer cambio de peso."
+    },
+    {
+      "f": "Índice de un tirante rígido y ligero",
+      "b": "E/ρ."
+    },
+    {
+      "f": "Índice de una viga maciza rígida y ligera",
+      "b": "E^(1/2)/ρ."
+    },
+    {
+      "f": "Índice de un panel rígido y ligero",
+      "b": "E^(1/3)/ρ."
+    },
+    {
+      "f": "Índice de las alas con altura fija",
+      "b": "E/ρ."
+    },
+    {
+      "f": "CO₂ del combustible de aviación",
+      "b": "Unos 3.16 kg por kg de combustible (valor de libro de texto)."
+    },
+    {
+      "f": "Ciclo de vida",
+      "b": "Fabricación, uso, reparación y reciclaje."
+    },
+    {
+      "f": "Estructura integrada",
+      "b": "Varias piezas hechas como una sola, con menos elementos de fijación."
+    },
+    {
+      "f": "Diseño multimaterial",
+      "b": "Cada pieza usa el material adecuado para su función."
+    },
+    {
+      "f": "Mejor material para paneles en este curso",
+      "b": "El laminado de carbono de ejemplo, según E^(1/3)/ρ."
+    },
+    {
+      "f": "Reciclaje del aluminio",
+      "b": "Se puede fundir y volver a usar."
+    },
+    {
+      "f": "Reciclaje de carbono/epoxi",
+      "b": "Más difícil, porque la epoxi curada no se funde."
+    },
+    {
+      "f": "L/D un 10 % mejor",
+      "b": "Baja el exponente de Breguet por un factor de 1/1.1."
+    },
+    {
+      "f": "La estructura como parte del peso al despegue",
+      "b": "Entre un cuarto y un tercio en muchos aviones comerciales (intervalo de libro de texto)."
+    },
+    {
+      "f": "Cuándo ayuda más redimensionar",
+      "b": "Al principio del diseño."
+    },
+    {
+      "f": "Más ligero no basta",
+      "b": "Los requisitos de resistencia, rigidez, fatiga e inspección deben seguir cumpliéndose."
+    }
+  ]
+}

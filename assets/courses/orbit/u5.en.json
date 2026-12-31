@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "A pure plane change costs Δv = 2v sin(Δi/2). At v = 8 km/s, a 60° change costs…",
+      "opts": [
+        "16 km/s",
+        "8 km/s",
+        "4 km/s",
+        "6.9 km/s"
+      ],
+      "ok": 1,
+      "why": "2 × 8 × sin 30° = 8.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Plane changes are cheapest where the spacecraft is…",
+      "opts": [
+        "slowest",
+        "lowest",
+        "over a pole",
+        "fastest"
+      ],
+      "ok": 0,
+      "why": "The cost is proportional to speed.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "On an elliptical orbit, the slowest point is…",
+      "opts": [
+        "the node",
+        "ν = 90°",
+        "periapsis",
+        "apoapsis"
+      ],
+      "ok": 3,
+      "why": "It is the farthest point.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "A burn that changes only the inclination should be made at…",
+      "opts": [
+        "a node",
+        "perigee only",
+        "the highest latitude",
+        "any point"
+      ],
+      "ok": 0,
+      "why": "There the old and new planes cross at the equator.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Which law gives the Δv of a combined burn?",
+      "opts": [
+        "The law of sines",
+        "Ohm’s law",
+        "The law of cosines",
+        "Kepler’s third law"
+      ],
+      "ok": 2,
+      "why": "Two velocities and the angle between them form a triangle.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "With Δi = 0, the combined-burn formula gives…",
+      "opts": [
+        "0",
+        "√(v₁² + v₂²)",
+        "v₁ + v₂",
+        "v₂ − v₁"
+      ],
+      "ok": 3,
+      "why": "cos 0 = 1 makes it a perfect square.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Why combine a plane change with a speed change?",
+      "opts": [
+        "It avoids the node",
+        "It needs no guidance",
+        "Gravity does the turning",
+        "One side of a triangle is shorter than the other two together"
+      ],
+      "ok": 3,
+      "why": "Two separate burns walk along both other sides.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "A due-east launch from latitude 35° gives an inclination of about…",
+      "opts": [
+        "0°",
+        "35°",
+        "55°",
+        "90°"
+      ],
+      "ok": 1,
+      "why": "That is the lowest inclination a direct launch can reach from there.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "A direct launch from latitude 28.5° cannot reach…",
+      "opts": [
+        "51.6°",
+        "98.2°",
+        "10°",
+        "28.5°"
+      ],
+      "ok": 2,
+      "why": "10° is below the launch latitude.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Launching from the equator helps GEO missions because…",
+      "opts": [
+        "the air is thinner",
+        "GEO is closer",
+        "gravity is zero there",
+        "less plane change is needed later"
+      ],
+      "ok": 3,
+      "why": "Earth’s spin also gives the largest boost there.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "cos i = cos φ sin β. A launch due north (β = 0) from any latitude gives i =…",
+      "opts": [
+        "0°",
+        "90°",
+        "45°",
+        "φ"
+      ],
+      "ok": 1,
+      "why": "cos i = 0 for β = 0.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Removing 28.5° at GEO in a separate burn costs 1.51 km/s. Combined with the 1.46 km/s circularization, the burn costs…",
+      "opts": [
+        "1.82 km/s",
+        "1.46 km/s",
+        "0.05 km/s",
+        "2.97 km/s"
+      ],
+      "ok": 0,
+      "why": "√(1.618² + 3.075² − 2 × 1.618 × 3.075 × cos 28.5°) = 1.82.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "A 10° plane change in a 400 km orbit costs about…",
+      "opts": [
+        "0.13 km/s",
+        "10 km/s",
+        "1.34 km/s",
+        "7.67 km/s"
+      ],
+      "ok": 2,
+      "why": "2 × 7.669 × sin 5° = 1.34.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Halving the speed at which a plane change is made changes its Δv by a factor of…",
+      "opts": [
+        "1/2",
+        "1",
+        "2",
+        "1/4"
+      ],
+      "ok": 0,
+      "why": "Δv is proportional to v.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "For small angles, Δv ≈ v × Δi with Δi in…",
+      "opts": [
+        "radians",
+        "hours",
+        "revolutions",
+        "degrees"
+      ],
+      "ok": 0,
+      "why": "sin x ≈ x only holds in radians.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Why do two satellites that share one orbit plane save propellant?",
+      "opts": [
+        "They never need burns",
+        "They share a fuel tank",
+        "Moving between them needs phasing only",
+        "They have no drag"
+      ],
+      "ok": 2,
+      "why": "Phasing costs metres per second. Plane changes cost hundreds.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Which element does a burn at the highest latitude, perpendicular to the plane, mostly change?",
+      "opts": [
+        "The eccentricity e",
+        "The semi-major axis a",
+        "The inclination i",
+        "The node Ω"
+      ],
+      "ok": 3,
+      "why": "At a node, the same burn would change the inclination.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Which can move an orbit’s node without propellant?",
+      "opts": [
+        "Drag, within one orbit",
+        "Earth’s bulge, by waiting",
+        "A solar eclipse",
+        "The Moon’s phase"
+      ],
+      "ok": 1,
+      "why": "Orbits at different altitudes drift at different rates, as Unit 7 shows.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "NASA says Landsat 9 carries propellant for at least…",
+      "opts": [
+        "5 years",
+        "10 years",
+        "1 year",
+        "50 years"
+      ],
+      "ok": 1,
+      "why": "Its design life is 5 years.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Plane Changes and Combined Maneuvers",
+      "q": "Landsat 9 was launched into Landsat 7’s orbit so that, together with Landsat 8, it repeats every…",
+      "opts": [
+        "16 days",
+        "99 minutes",
+        "8 days",
+        "1 day"
+      ],
+      "ok": 2,
+      "why": "Each satellite alone repeats every 16 days.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Simple plane change",
+      "b": "Δv = 2v sin(Δi/2), with no change in speed."
+    },
+    {
+      "f": "Combined plane and speed change",
+      "b": "√(v₁² + v₂² − 2v₁v₂ cos Δi)."
+    },
+    {
+      "f": "Best place for a plane change",
+      "b": "Where the speed is lowest, such as apoapsis."
+    },
+    {
+      "f": "Where to burn to change only inclination",
+      "b": "At a node."
+    },
+    {
+      "f": "Lowest inclination from a direct launch",
+      "b": "The latitude of the launch site."
+    },
+    {
+      "f": "Launch azimuth β",
+      "b": "sin β = cos i/cos φ, ignoring Earth’s rotation."
+    },
+    {
+      "f": "Azimuth from 28.5° to a 51.6° orbit",
+      "b": "45.0° from north."
+    },
+    {
+      "f": "Launch due east",
+      "b": "Gives the lowest inclination and the largest boost from Earth’s spin."
+    },
+    {
+      "f": "Cost of 28.5° at GEO speed",
+      "b": "1.51 km/s."
+    },
+    {
+      "f": "Combined GEO burn from 28.5°",
+      "b": "1.82 km/s."
+    },
+    {
+      "f": "Total from 400 km at 28.5° to GEO",
+      "b": "4.22 km/s, or 4.20 with a small plane change in the first burn."
+    },
+    {
+      "f": "A 60° plane change",
+      "b": "Costs as much as the orbital speed itself."
+    },
+    {
+      "f": "Small-angle rule",
+      "b": "Δv ≈ v × Δi, with Δi in radians."
+    },
+    {
+      "f": "10° in a 400 km orbit",
+      "b": "1.34 km/s."
+    },
+    {
+      "f": "Velocity triangle",
+      "b": "Old velocity, new velocity and Δv drawn as three sides."
+    },
+    {
+      "f": "Node change",
+      "b": "A turn of the orbit plane about Earth’s axis."
+    },
+    {
+      "f": "Why equatorial launch sites suit GEO",
+      "b": "Little or no inclination to remove."
+    },
+    {
+      "f": "Landsat 9’s orbit",
+      "b": "It took Landsat 7’s place, eight days from Landsat 8."
+    },
+    {
+      "f": "Design life of Landsat 9",
+      "b": "5 years, with propellant for at least 10."
+    },
+    {
+      "f": "Saved Δv",
+      "b": "Becomes extra years of station-keeping."
+    }
+  ]
+}

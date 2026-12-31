@@ -12,6 +12,7 @@ sheets) keeps working unchanged.
 Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every file in data/teacher-sheets/en)
 Idempotent."""
 import json, re, sys, os, html, glob
+from teacher_sheet_release import pdf_release_state
 E = lambda s: html.escape(str(s), quote=True)
 _CITE = re.compile(r'\s*((?:\[\d+\])+)')
 _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
@@ -74,6 +75,14 @@ LBL['ar']['Before release, the sheet is reviewed for classroom use and curriculu
     'يراجعون المنهج ويساعدون في بنائه، وليسوا مؤلفي المادة العلمية.')
 LBL['ar']['Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'] = (
     'قبل النشر، يدقّق شخص كل معلومة مقابل مصدرها المرقّم، ويوافق المؤسس على الورقة.')
+LBL['ar'].update({
+    'Checked against the named sources by SI and approved under the Founder’s release checklist, {0}. Teacher feedback is welcome.':
+        'دُقّقت مقابل المصادر المذكورة بأدوات الذكاء الاصطناعي، واعتُمدت وفق قائمة النشر التي وضعها المؤسس، {0}. نرحّب بملاحظات المعلمين.',
+    'Reviewed by the Founder, {0}.': 'راجعها المؤسس، {0}.', 'Reviewed by the Founder.': 'راجعها المؤسس.',
+    'Release check': 'تدقيق ما قبل النشر', 'Approved under the Founder’s release checklist.': 'معتمدة وفق قائمة النشر التي وضعها المؤسس.',
+    'Founder review': 'مراجعة المؤسس', 'Founder': 'المؤسس', 'Date not recorded.': 'لم يُسجَّل التاريخ.',
+    'Version 2.1. Later corrections were checked by SI.': 'الإصدار 2.1. دُقّقت التصحيحات اللاحقة بأدوات الذكاء الاصطناعي.',
+})
 def url_vis(u):
     """Line-break hints after "/" and "-" in a URL, but not inside "://" or after its last character."""
     return re.sub(r'(?<!:)(?<!:/)([/-])(?!/)(?=.)', r'\1<wbr>', u)
@@ -204,9 +213,24 @@ def curriculum_review(d): return 'curriculum' in required(d)
 REVIEW_TEXT_STAFF = ('Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
                      'They review and assist with curriculum buildout. They are not the authors of the science.')
 REVIEW_TEXT_FOUNDER = 'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'
-def review_text(d): return tl(REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER)
+def review_text(d): return '' if by_rule(d) else tl(REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER)
 REVIEW_NAMES = {'fact_check': 'fact check', 'curriculum': 'curriculum review', 'founder': 'Founder approval'}
+# Dec 29, 2026 (Bryan): a sheet released under the Tes-checklist rule was checked by SI, so it must never say "Reviewed by a
+# person". A real founder read-through goes in review["founder_review"]: {"who": "Founder", "date": optional, "notes": optional}.
+def by_rule(d):
+    r = d.get('review') or {}
+    return any('checklist rule' in ((r.get(k) or {}).get('who') or '') for k in REQUIRED_REVIEW)
+def local_date(s):
+    m = re.fullmatch(r'December (\d{1,2}), (\d{4})', s or '')
+    return f'{m.group(1)} ديسمبر {m.group(2)}' if m and _LANG[0] == 'ar' else (s or '')
+def rule_status(d):
+    r = d['review']; f = r.get('founder_review')
+    out = tl('Checked against the named sources by SI and approved under the Founder’s release checklist, {0}. Teacher feedback is welcome.').format(local_date(r['founder']['date']))
+    if f:
+        out = (tl('Reviewed by the Founder, {0}.').format(local_date(f['date'])) if f.get('date') else tl('Reviewed by the Founder.')) + ' ' + out
+    return out
 def review_status(d):
+    if by_rule(d): return rule_status(d)
     r = d.get('review') or {}
     req = required(d)
     done = [k for k in req if (r.get(k) or {}).get('date')]
@@ -219,7 +243,14 @@ def review_status(d):
     left = [tl(REVIEW_NAMES[k]) for k in req if k not in done]
     parts = tl('; ').join(f"{tl(REVIEW_NAMES[k])} {r[k]['date']}" for k in done)
     return tl('Reviewed by a person: {0}. In progress: {1}.').format(parts, tl(' and ').join(left))
+def rule_rows(d):
+    r = d['review']; f = r.get('founder_review')
+    rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
+            [tl('Release check'), tl('SI tools'), local_date(r['founder']['date']), tl('Approved under the Founder’s release checklist.')]]
+    if f: rows.append([tl('Founder review'), tl(f['who']), local_date(f.get('date')), tl(f.get('notes', ''))])
+    return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
+    if by_rule(d): return rule_rows(d)
     r = d.get('review') or {}
     checked = bool(r.get('fact_check', {}).get('date'))
     rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'],
@@ -354,8 +385,8 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
     if teach_html: del o[teach_start:]
     if d.get('further'):
         o.append(f'<p>{refs(d["further"])}</p>')
-    o.append('<div class="ts-review" role="note"><h3>' + tl('Curriculum review' if curriculum_review(d) else 'Review log') + '</h3>'
-             '<p>' + review_text(d) + '</p>'
+    o.append('<div class="ts-review" role="note"><h3>' + tl('Curriculum review' if curriculum_review(d) and not by_rule(d) else 'Review log') + '</h3>'
+             + (f'<p>{review_text(d)}</p>' if review_text(d) else '')
              + table([tl('Step'), tl('Who'), tl('Date:').rstrip(':'), tl('Notes')], review_rows(d), 'ts-table ts-log')
              + ('<p>' + tl('Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.') + '</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
     o.append(teach_html)
@@ -395,7 +426,7 @@ def sync_css(path='batchb.css'):
 
 # ---- SEO (Dec 6, 2026): LearningResource JSON-LD, PDF alternate link, Teachers hub index ----
 SITE = 'https://www.savingplanets.com/'
-CC_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
+CC_URL = 'https://creativecommons.org/licenses/by-sa/4.0/'
 LR_RX = re.compile(r'<script type="application/ld\+json">((?:(?!</script>).)*?"@type": ?"LearningResource"(?:(?!</script>).)*?)</script>\n?', re.S)
 def _plain(s):
     return re.sub(r'\s*\[\d+\]', '', str(s)).strip()
@@ -451,11 +482,15 @@ def hub_block():
     for f in sorted(glob.glob('data/teacher-sheets/en/*.json')):
         d = json.load(open(f, encoding='utf8')); pg = d['page']
         if not os.path.exists(pg): continue
-        items.append((d['title'], pg, pdf_path(pg) if os.path.exists(pdf_path(pg)) else None))
+        pdf = pdf_path(pg)
+        if not os.path.exists(pdf): continue  # only actual full-PDF editions in this collection
+        items.append((d['title'], pg, pdf, pdf_release_state(pdf)))
     items.sort(key=lambda x: x[0].lower())
-    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a>' + (f' <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span>' if pdf else '') + '</li>' for t, pg, pdf in items)
+    labels = {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition'}
+    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
+    drafts = sum(state == 'draft' for _, _, _, state in items)
     return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
-            f'<h2 id="ts-hub-h">New teacher sheets</h2><p>{len(items)} sheets so far. Each is a 60-minute lesson for grades 6 to 8 with a numbered source list, an Answer Key and a downloadable PDF. More are added regularly.</p>'
+            f'<h2 id="ts-hub-h">Full teacher sheets</h2><p>{len(items)} 60-minute lessons for grades 6 to 8, with numbered sources, an Answer Key and PDF. {drafts} draft lessons remain available for review, not as approved classroom editions. Check each review status before classroom use.</p>'
             f'<ul>{lis}</ul></section><!-- TS-INDEX:END -->')
 def update_hub(path='Teachers.html'):
     s = open(path, encoding='utf8').read()

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Un valor exacto es 50 y una aproximación es 49. El error relativo es…",
+      "opts": [
+        "0.05",
+        "0.98",
+        "1",
+        "0.02"
+      ],
+      "ok": 3,
+      "why": "|49 − 50|/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "El épsilon de máquina en doble precisión es…",
+      "opts": [
+        "2⁻⁵²",
+        "2⁻²³",
+        "2⁻⁶⁴",
+        "10⁻³²"
+      ],
+      "ok": 0,
+      "why": "Vale unos 2.22 × 10⁻¹⁶, la distancia entre 1 y el siguiente número mayor.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Cuántas cifras significativas guarda aproximadamente la precisión simple?",
+      "opts": [
+        "16",
+        "7",
+        "32",
+        "3"
+      ],
+      "ok": 1,
+      "why": "Su épsilon de máquina es 1.19 × 10⁻⁷.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Por qué una computadora no puede guardar 0.1 exactamente en punto flotante binario?",
+      "opts": [
+        "Es menor que el épsilon de máquina",
+        "Es una potencia negativa de diez",
+        "Su desarrollo binario nunca termina",
+        "Su valor desborda la memoria"
+      ],
+      "ok": 2,
+      "why": "Solo las fracciones cuyo denominador es una potencia de 2 terminan en binario.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "La cancelación catastrófica ocurre cuando…",
+      "opts": [
+        "restas dos números casi iguales",
+        "divides entre una potencia de dos",
+        "multiplicas dos números pequeños",
+        "sumas dos números positivos grandes"
+      ],
+      "ok": 0,
+      "why": "Las primeras cifras se cancelan y solo quedan las cifras redondeadas.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Qué forma reescrita evita la cancelación en √(x + 1) − √x para x grande?",
+      "opts": [
+        "1/(√(x + 1) − √x)",
+        "√(2x + 1)",
+        "1/(√(x + 1) + √x)",
+        "√(x + 1) × √x"
+      ],
+      "ok": 2,
+      "why": "Multiplica y divide por la suma; la nueva forma solo suma.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "El error de truncamiento proviene de…",
+      "opts": [
+        "guardar los números en binario",
+        "usar las unidades equivocadas",
+        "cortar antes de tiempo un proceso infinito",
+        "leer mal un instrumento"
+      ],
+      "ok": 2,
+      "why": "Cortar una serie de Taylor es el caso clásico.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "El error de e^x ≈ 1 + x para x pequeño es de unos…",
+      "opts": [
+        "x",
+        "1/x",
+        "x³",
+        "x²/2"
+      ],
+      "ok": 3,
+      "why": "Es el primer término omitido de la serie de Taylor.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Con e^x ≈ 1 + x en x = 0.01, el error es de unos…",
+      "opts": [
+        "1 × 10⁻²",
+        "1 × 10⁻⁶",
+        "5 × 10⁻⁵",
+        "5 × 10⁻³"
+      ],
+      "ok": 2,
+      "why": "0.01²/2 = 5 × 10⁻⁵.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Una aproximación tiene un error relativo de 3 × 10⁻⁵. ¿En cuántas cifras significativas puedes confiar, aproximadamente?",
+      "opts": [
+        "1 a 2",
+        "9 a 10",
+        "15 a 16",
+        "4 a 5"
+      ],
+      "ok": 3,
+      "why": "Un error relativo de 10⁻⁵ equivale a unas 5 cifras.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Cuándo no está definido el error relativo?",
+      "opts": [
+        "Cuando los números son muy grandes",
+        "Cuando el valor exacto es 0",
+        "Cuando el valor exacto es negativo",
+        "Cuando las unidades no son del SI"
+      ],
+      "ok": 1,
+      "why": "Divide entre el tamaño del valor exacto.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Qué da 0.1 + 0.2 − 0.3 en doble precisión?",
+      "opts": [
+        "Exactamente 0.1",
+        "Exactamente 0",
+        "Un mensaje de error",
+        "Un número diminuto pero no nulo"
+      ],
+      "ok": 3,
+      "why": "Es de unos 5.55 × 10⁻¹⁷, porque los datos ya estaban redondeados.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Pasar de doble a simple precisión multiplica la memoria de cada número por…",
+      "opts": [
+        "1",
+        "1/2",
+        "1/4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "La doble usa 64 bits y la simple 32 bits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "En doble precisión, ¿cuánto es 1 + 10⁻²⁰?",
+      "opts": [
+        "0",
+        "Exactamente 1",
+        "10⁻²⁰",
+        "1.00000000000000000001"
+      ],
+      "ok": 1,
+      "why": "10⁻²⁰ está muy por debajo del épsilon de máquina, así que la suma se redondea a 1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Una suma de los n primeros términos de una serie tiene un error de 10⁻⁴ por truncamiento y de 10⁻¹⁵ por redondeo. ¿Qué ayuda más?",
+      "opts": [
+        "Usar menos términos",
+        "Redondear primero cada término",
+        "Añadir más términos",
+        "Usar mayor precisión"
+      ],
+      "ok": 2,
+      "why": "El error de truncamiento es el mayor, así que redúcelo primero.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "La serie de Taylor de f alrededor de x usa los valores de…",
+      "opts": [
+        "f y sus derivadas en x",
+        "f en muchos puntos sueltos",
+        "las integrales de f de 0 a x",
+        "las raíces de f cerca de x"
+      ],
+      "ok": 0,
+      "why": "Cada término es una derivada en x por una potencia de h.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Una longitud exacta es 2.000 m y la calculada es 2.004 m. El error absoluto es…",
+      "opts": [
+        "0.004 m",
+        "0.002 m",
+        "2.002 m",
+        "0.4 m"
+      ],
+      "ok": 0,
+      "why": "Es |2.004 − 2.000|, en las unidades de la cantidad.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "Dos números coinciden en 12 cifras. Los restas en aritmética de 16 cifras. ¿Cuántas cifras correctas quedan, aproximadamente?",
+      "opts": [
+        "4",
+        "12",
+        "16",
+        "28"
+      ],
+      "ok": 0,
+      "why": "16 − 12 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "La ejecución de prueba de 3 km de NOAA usó números de 32 bits para la dinámica atmosférica. ¿Cuál es la ventaja principal?",
+      "opts": [
+        "Una serie de Taylor más larga",
+        "Menos memoria y cálculos normalmente más rápidos",
+        "Ningún error de redondeo",
+        "Más cifras correctas en cada resultado"
+      ],
+      "ok": 1,
+      "why": "Cada número de 32 bits ocupa la mitad que uno de 64 bits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errores, números de punto flotante y series de Taylor",
+      "q": "¿Cuántas veces mayor es el épsilon de precisión simple que el de doble precisión?",
+      "opts": [
+        "2²³",
+        "10³",
+        "2",
+        "2²⁹"
+      ],
+      "ok": 3,
+      "why": "2⁻²³/2⁻⁵² = 2²⁹, unos 540 millones.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del error absoluto",
+      "b": "|aproximado − exacto|."
+    },
+    {
+      "f": "Fórmula del error relativo",
+      "b": "|aproximado − exacto|/|exacto|, cuando el valor exacto no es 0."
+    },
+    {
+      "f": "Épsilon de máquina, doble precisión",
+      "b": "2⁻⁵² ≈ 2.22 × 10⁻¹⁶."
+    },
+    {
+      "f": "Épsilon de máquina, precisión simple",
+      "b": "2⁻²³ ≈ 1.19 × 10⁻⁷."
+    },
+    {
+      "f": "Cifras en doble precisión",
+      "b": "Unas 16."
+    },
+    {
+      "f": "Cifras en precisión simple",
+      "b": "Unas 7."
+    },
+    {
+      "f": "Cancelación catastrófica",
+      "b": "Pérdida de cifras al restar dos números casi iguales."
+    },
+    {
+      "f": "Remedio para la cancelación",
+      "b": "Reescribir la fórmula para que sume en lugar de restar."
+    },
+    {
+      "f": "Error de truncamiento",
+      "b": "Error por cortar antes de tiempo un proceso infinito."
+    },
+    {
+      "f": "Error de redondeo",
+      "b": "Error por guardar un número con cifras limitadas."
+    },
+    {
+      "f": "Serie de Taylor, tres primeros términos",
+      "b": "f(x) + h f′(x) + (h²/2) f″(x)."
+    },
+    {
+      "f": "Primer término omitido",
+      "b": "Buena estimación del error cuando los términos disminuyen rápido."
+    },
+    {
+      "f": "Por qué 0.1 no es exacto",
+      "b": "Su desarrollo binario nunca termina."
+    },
+    {
+      "f": "0.1 + 0.2 − 0.3 en doble precisión",
+      "b": "Unos 5.55 × 10⁻¹⁷."
+    },
+    {
+      "f": "IEEE 754",
+      "b": "El estándar de los números de punto flotante."
+    },
+    {
+      "f": "Bits de un número en doble precisión",
+      "b": "64."
+    },
+    {
+      "f": "Bits de un número en precisión simple",
+      "b": "32."
+    },
+    {
+      "f": "Error de e^0.1 ≈ 1.1",
+      "b": "0.00517."
+    },
+    {
+      "f": "Error relativo de 22/7 para π",
+      "b": "4.02 × 10⁻⁴."
+    },
+    {
+      "f": "Qué significa un error relativo de 10⁻⁵",
+      "b": "Unas 5 cifras significativas son correctas."
+    }
+  ]
+}

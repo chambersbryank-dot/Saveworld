@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Stall speed in level flight is…",
+      "opts": [
+        "W/(ρSC<sub>Lmax</sub>)",
+        "2W/(ρSC<sub>Lmax</sub>)",
+        "√(2W/(ρSC<sub>Lmax</sub>))",
+        "√(ρSC<sub>Lmax</sub>/(2W))"
+      ],
+      "ok": 2,
+      "why": "It is L = W solved for V at the greatest lift coefficient.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "With W = 80 kN, S = 40 m², C<sub>Lmax</sub> = 2.0 and ρ = 1.225 kg/m³, V<sub>s</sub> is about…",
+      "opts": [
+        "80 m/s",
+        "40 m/s",
+        "57 m/s",
+        "29 m/s"
+      ],
+      "ok": 1,
+      "why": "√(2 × 80,000/(1.225 × 40 × 2.0)) = 40.4 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "In this course, liftoff speed is taken as about…",
+      "opts": [
+        "2.0V<sub>s</sub>",
+        "1.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>",
+        "1.2V<sub>s</sub>"
+      ],
+      "ok": 3,
+      "why": "It leaves a margin above the stall.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "With thrust fixed and much larger than drag, takeoff ground roll grows with weight as…",
+      "opts": [
+        "W³",
+        "W",
+        "√W",
+        "W²"
+      ],
+      "ok": 3,
+      "why": "More weight raises the liftoff speed and lowers the acceleration.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "A 10% heavier aircraft at the same thrust needs a ground roll that is longer by about…",
+      "opts": [
+        "5%",
+        "21%",
+        "10%",
+        "33%"
+      ],
+      "ok": 1,
+      "why": "1.10² = 1.21.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "A higher C<sub>Lmax</sub> from flaps shortens the ground roll because…",
+      "opts": [
+        "liftoff speed is lower",
+        "weight is lower",
+        "the air is denser",
+        "thrust is higher"
+      ],
+      "ok": 0,
+      "why": "s<sub>g</sub> goes as 1/C<sub>Lmax</sub> in the simple estimate.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Why not always use full landing flaps for takeoff?",
+      "opts": [
+        "Their extra drag hurts acceleration and climb",
+        "They lower the greatest lift coefficient",
+        "They make the aircraft too heavy",
+        "They raise the stall speed"
+      ],
+      "ok": 0,
+      "why": "Takeoff flap is a compromise between lift and drag.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Doubling the average thrust in the simple estimate changes ground roll by a factor of…",
+      "opts": [
+        "1/√2",
+        "1/4",
+        "2",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "s<sub>g</sub> goes as 1/T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "If density falls to 90% and thrust is unchanged, ground roll becomes about…",
+      "opts": [
+        "1.23 times as long",
+        "1.05 times as long",
+        "0.90 times as long",
+        "1.11 times as long"
+      ],
+      "ok": 3,
+      "why": "1/0.90 = 1.11.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "For a jet whose thrust falls with density, a high airport lengthens takeoff…",
+      "opts": [
+        "only through the higher liftoff speed",
+        "not at all, because weight is the same",
+        "only through the lower thrust",
+        "twice over: higher speed and less thrust"
+      ],
+      "ok": 3,
+      "why": "Density acts through V<sub>LOF</sub>² and through T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "A tailwind on takeoff means that at liftoff the ground speed is…",
+      "opts": [
+        "lower than the airspeed",
+        "equal to the airspeed",
+        "higher than the airspeed",
+        "zero"
+      ],
+      "ok": 2,
+      "why": "The wing needs the same airspeed, so the wheels must roll faster.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "V₁ is the speed…",
+      "opts": [
+        "by which the first action to stop must be taken",
+        "at which the wheels leave the ground",
+        "at which the wing stalls with flaps up",
+        "for the best rate of climb"
+      ],
+      "ok": 0,
+      "why": "After V₁ the takeoff is continued even if an engine fails.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "At balanced field length, the distance to stop after an engine failure at V₁ equals…",
+      "opts": [
+        "the ordinary landing distance",
+        "half of the runway",
+        "the distance to continue to the obstacle height",
+        "the distance to climb to cruise"
+      ],
+      "ok": 2,
+      "why": "Accelerate–stop and accelerate–go are equal.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "An uphill runway makes the ground roll…",
+      "opts": [
+        "the same",
+        "zero",
+        "longer",
+        "shorter"
+      ],
+      "ok": 2,
+      "why": "Part of the thrust works against gravity.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Takeoff distance in a flight manual usually includes…",
+      "opts": [
+        "the taxi to the runway",
+        "the ground roll and the climb to an obstacle height",
+        "only the ground roll",
+        "the climb to cruise altitude"
+      ],
+      "ok": 1,
+      "why": "The airborne part over the obstacle can be a large share.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "An aircraft lifts off at 60 m/s with an average acceleration of 2.4 m/s². Its roll is…",
+      "opts": [
+        "25 m",
+        "750 m",
+        "144 m",
+        "1500 m"
+      ],
+      "ok": 1,
+      "why": "60²/(2 × 2.4) = 750 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "What does the estimate 1.44W²/(gρSC<sub>Lmax</sub>T) leave out?",
+      "opts": [
+        "The weight of the aircraft",
+        "The density of the air",
+        "Drag and rolling friction",
+        "The wing area"
+      ],
+      "ok": 2,
+      "why": "It therefore gives a roll that is too short.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Slats and flaps are called high-lift devices because they…",
+      "opts": [
+        "raise the aspect ratio",
+        "raise C<sub>Lmax</sub>",
+        "raise thrust",
+        "lower C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "They let the wing reach a greater lift coefficient before stalling.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Where does the factor 1.44 in the ground-roll estimate come from?",
+      "opts": [
+        "1.2 squared",
+        "The ratio of specific heats",
+        "Half of 2.88 kN",
+        "The density at 1500 m"
+      ],
+      "ok": 0,
+      "why": "V<sub>LOF</sub> = 1.2V<sub>s</sub>, and distance goes as speed squared.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Takeoff Performance",
+      "q": "Which condition gives the longest takeoff roll?",
+      "opts": [
+        "Heavy, hot, high and with a tailwind",
+        "Light, cold, low and with a headwind",
+        "Heavy, cold, low and with a headwind",
+        "Light, hot, low and with a headwind"
+      ],
+      "ok": 0,
+      "why": "Each of the four raises ground speed at liftoff or lowers acceleration.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Stall speed formula",
+      "b": "V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>))."
+    },
+    {
+      "f": "Liftoff speed in this course",
+      "b": "V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>."
+    },
+    {
+      "f": "Ground-roll estimate",
+      "b": "s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T)."
+    },
+    {
+      "f": "What the ground-roll estimate assumes",
+      "b": "Thrust much larger than drag and friction, level runway, no wind."
+    },
+    {
+      "f": "Ground roll and weight",
+      "b": "Grows as W² at fixed thrust."
+    },
+    {
+      "f": "Ground roll and density, fixed thrust",
+      "b": "Goes as 1/ρ."
+    },
+    {
+      "f": "Ground roll and density, thrust falling with ρ",
+      "b": "Goes as 1/ρ²."
+    },
+    {
+      "f": "Flaps on takeoff",
+      "b": "Raise C<sub>Lmax</sub> and lower liftoff speed, with extra drag."
+    },
+    {
+      "f": "Headwind on takeoff",
+      "b": "Lowers ground speed at liftoff, so the roll is shorter."
+    },
+    {
+      "f": "Tailwind on takeoff",
+      "b": "Raises ground speed at liftoff, so the roll is longer."
+    },
+    {
+      "f": "V₁",
+      "b": "Decision speed: the last speed at which stopping may begin."
+    },
+    {
+      "f": "Balanced field",
+      "b": "Accelerate–stop distance equals accelerate–go distance."
+    },
+    {
+      "f": "Uphill runway",
+      "b": "Longer takeoff roll."
+    },
+    {
+      "f": "Airborne segment",
+      "b": "From liftoff to the obstacle height."
+    },
+    {
+      "f": "Slats",
+      "b": "Movable parts at the leading edge that delay stall."
+    },
+    {
+      "f": "Average acceleration in the simple estimate",
+      "b": "gT/W."
+    },
+    {
+      "f": "Stall speed and weight",
+      "b": "Goes as √W."
+    },
+    {
+      "f": "Stall speed and flaps",
+      "b": "Goes as 1/√C<sub>Lmax</sub>."
+    },
+    {
+      "f": "Sample airliner ground roll at sea level",
+      "b": "801 m with 180 kN and C<sub>Lmax</sub> = 2.4."
+    },
+    {
+      "f": "Worst case for takeoff",
+      "b": "Heavy, hot, high, uphill and with a tailwind."
+    }
+  ]
+}

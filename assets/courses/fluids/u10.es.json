@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "¿Qué impulsa el flujo en un canal abierto?",
+      "opts": [
+        "Solo el viento",
+        "La tensión superficial",
+        "Una diferencia de presión entre extremos cerrados",
+        "La gravedad a lo largo de la pendiente"
+      ],
+      "ok": 3,
+      "why": "La superficie libre está a presión atmosférica en todas partes, así que es la pendiente la que hace el trabajo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Un canal rectangular de 4.0 m de ancho lleva 1.0 m de profundidad. Su radio hidráulico es de…",
+      "opts": [
+        "4.0 m",
+        "0.67 m",
+        "0.80 m",
+        "1.0 m"
+      ],
+      "ok": 1,
+      "why": "A = 4.0 m² y P = 4.0 + 2 × 1.0 = 6.0 m, así que R<sub>h</sub> = 0.67 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "El radio hidráulico de un río muy ancho y poco profundo se acerca a…",
+      "opts": [
+        "su profundidad",
+        "su ancho",
+        "su pendiente",
+        "su longitud"
+      ],
+      "ok": 0,
+      "why": "Las orillas añaden poco al perímetro mojado, así que A/P se acerca a y.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Las ondas de una piedra no pueden viajar aguas arriba cuando el flujo es…",
+      "opts": [
+        "laminar",
+        "supercrítico",
+        "subcrítico",
+        "uniforme"
+      ],
+      "ok": 1,
+      "why": "El agua va más rápido que la onda, cuya velocidad es √(gy<sub>h</sub>), donde y<sub>h</sub> = A/T es la profundidad hidráulica.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Agua de 1.0 m de profundidad se mueve a 2.0 m/s en un canal rectangular. El número de Froude es de aproximadamente…",
+      "opts": [
+        "2.0",
+        "1.57",
+        "0.20",
+        "0.64"
+      ],
+      "ok": 3,
+      "why": "Fr = 2.0/√(9.81 × 1.0) = 0.64, es decir, subcrítico.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "La velocidad de una onda superficial larga y pequeña en un canal rectangular de profundidad y es…",
+      "opts": [
+        "y/g",
+        "gy",
+        "√(gy)",
+        "√(2gy)"
+      ],
+      "ok": 2,
+      "why": "Es la velocidad con la que compara el número de Froude.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Para un caudal por unidad de ancho dado, dos profundidades con la misma energía específica se llaman…",
+      "opts": [
+        "profundidades alternas",
+        "profundidades normales",
+        "profundidades conjugadas",
+        "profundidades hidráulicas"
+      ],
+      "ok": 0,
+      "why": "Una es subcrítica y la otra supercrítica.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Las profundidades justo antes y justo después de un resalto hidráulico se llaman…",
+      "opts": [
+        "profundidades normales",
+        "profundidades alternas",
+        "profundidades conjugadas",
+        "profundidades críticas"
+      ],
+      "ok": 2,
+      "why": "Comparten la misma función de cantidad de movimiento, no la misma energía.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "A la profundidad crítica en un canal rectangular, la altura de velocidad es igual…",
+      "opts": [
+        "a la profundidad",
+        "a la mitad de la profundidad",
+        "a cero",
+        "al doble de la profundidad"
+      ],
+      "ok": 1,
+      "why": "Fr = 1 da V² = gy, así que V²/(2g) = y/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "La energía específica mínima en un canal rectangular es…",
+      "opts": [
+        "0.5y<sub>c</sub>",
+        "2y<sub>c</sub>",
+        "1.5y<sub>c</sub>",
+        "y<sub>c</sub>"
+      ],
+      "ok": 2,
+      "why": "y<sub>c</sub> más una altura de velocidad de y<sub>c</sub>/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "En flujo uniforme, la profundidad, el área y la velocidad a lo largo del canal…",
+      "opts": [
+        "disminuyen de forma continua",
+        "se mantienen constantes",
+        "suben y bajan a saltos",
+        "crecen de forma continua"
+      ],
+      "ok": 1,
+      "why": "La gravedad a lo largo de la pendiente equilibra exactamente la fricción en el fondo.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "En la ecuación de Manning, la pendiente se hace cuatro veces mayor con la misma profundidad. La velocidad…",
+      "opts": [
+        "no cambia",
+        "se hace 16 veces mayor",
+        "se duplica",
+        "se hace 4 veces mayor"
+      ],
+      "ok": 2,
+      "why": "V es proporcional a S^(1/2).",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Un canal de concreto se sustituye por uno con maleza cuya n es el doble. Con la misma profundidad y pendiente, el caudal…",
+      "opts": [
+        "se duplica",
+        "se reduce a la mitad",
+        "no cambia",
+        "baja a la cuarta parte"
+      ],
+      "ok": 1,
+      "why": "V es proporcional a 1/n.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "El valor de n para un cauce natural con maleza es normalmente…",
+      "opts": [
+        "exactamente cero",
+        "menor que para el concreto acabado",
+        "mayor que para el concreto acabado",
+        "igual que para el vidrio"
+      ],
+      "ok": 2,
+      "why": "Los lechos más rugosos y las plantas frenan más el agua.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Un resalto hidráulico siempre lleva el flujo…",
+      "opts": [
+        "de supercrítico a subcrítico",
+        "de subcrítico a supercrítico",
+        "de crítico a laminar",
+        "de laminar a turbulento"
+      ],
+      "ok": 0,
+      "why": "Lo contrario necesitaría energía salida de la nada.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "¿Qué ley da la profundidad después de un resalto hidráulico?",
+      "opts": [
+        "Conservación de la cantidad de movimiento",
+        "Hagen–Poiseuille",
+        "Principio de Arquímedes",
+        "Ecuación de Bernoulli"
+      ],
+      "ok": 0,
+      "why": "En el resalto se pierde energía mecánica, así que no se puede aplicar Bernoulli a través de él.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Un resalto hidráulico en un canal rectangular horizontal tiene Fr₁ = 3.0. La relación y₂/y₁ es de aproximadamente…",
+      "opts": [
+        "1.5",
+        "3.0",
+        "9.0",
+        "3.8"
+      ],
+      "ok": 3,
+      "why": "½(√(1 + 8 × 9) − 1) = ½(8.54 − 1) = 3.8.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Un vertedero de cresta delgada se usa sobre todo para…",
+      "opts": [
+        "aumentar la viscosidad",
+        "detener todo el sedimento",
+        "calentar el agua",
+        "medir el caudal en un canal"
+      ],
+      "ok": 3,
+      "why": "El caudal se deduce del nivel del agua sobre la cresta.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "El canal rectangular más eficiente para un área dada tiene una profundidad igual…",
+      "opts": [
+        "a la mitad de su ancho",
+        "a la décima parte de su ancho",
+        "a su ancho",
+        "al doble de su ancho"
+      ],
+      "ok": 0,
+      "why": "Esa forma tiene el menor perímetro mojado para esa área.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo en canales abiertos: ríos, canales y resaltos hidráulicos",
+      "q": "Duplicar la carga sobre un vertedero rectangular multiplica el caudal por aproximadamente…",
+      "opts": [
+        "1.4",
+        "2.0",
+        "4.0",
+        "2.8"
+      ],
+      "ok": 3,
+      "why": "Q es proporcional a H^(3/2), y 2^1.5 = 2.83.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flujo en canales abiertos",
+      "b": "Flujo con una superficie libre a presión atmosférica, impulsado por la gravedad."
+    },
+    {
+      "f": "Radio hidráulico",
+      "b": "R<sub>h</sub> = A/P, área de flujo entre perímetro mojado. Se usa en la ecuación de Manning."
+    },
+    {
+      "f": "Número de Froude en un canal abierto",
+      "b": "Fr = V/√(gy<sub>h</sub>), con la profundidad hidráulica y<sub>h</sub> = A/T. En un canal rectangular, y<sub>h</sub> = y."
+    },
+    {
+      "f": "Flujo subcrítico",
+      "b": "Fr por debajo de 1: lento y profundo. Las ondas pueden viajar aguas arriba."
+    },
+    {
+      "f": "Flujo supercrítico",
+      "b": "Fr por encima de 1: rápido y poco profundo. Las ondas son arrastradas aguas abajo."
+    },
+    {
+      "f": "Energía específica",
+      "b": "E = y + V²/(2g), medida desde el fondo del canal."
+    },
+    {
+      "f": "Profundidad crítica, canal rectangular",
+      "b": "y<sub>c</sub> = (q²/g)^(1/3)"
+    },
+    {
+      "f": "Energía específica mínima, canal rectangular",
+      "b": "E<sub>min</sub> = 1.5y<sub>c</sub>"
+    },
+    {
+      "f": "Caudal por unidad de ancho",
+      "b": "q = Q/b = Vy"
+    },
+    {
+      "f": "Ecuación de Manning en unidades SI",
+      "b": "V = (1/n) R<sub>h</sub>^(2/3) S^(1/2)"
+    },
+    {
+      "f": "n de Manning para concreto acabado",
+      "b": "Aproximadamente 0.013"
+    },
+    {
+      "f": "Flujo uniforme",
+      "b": "La profundidad y la velocidad se mantienen iguales a lo largo del canal."
+    },
+    {
+      "f": "Profundidad normal",
+      "b": "La profundidad del flujo uniforme para Q, pendiente, forma y rugosidad dados."
+    },
+    {
+      "f": "Relación de profundidades del resalto hidráulico, canal rectangular",
+      "b": "y₂/y₁ = ½(√(1 + 8Fr₁²) − 1)"
+    },
+    {
+      "f": "Pérdida de carga en un resalto hidráulico, canal rectangular",
+      "b": "h<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)"
+    },
+    {
+      "f": "Profundidades alternas",
+      "b": "Dos profundidades con la misma energía específica para un q dado."
+    },
+    {
+      "f": "Profundidades conjugadas",
+      "b": "Las profundidades antes y después de un resalto hidráulico."
+    },
+    {
+      "f": "Tanque amortiguador",
+      "b": "Estructura al pie de una presa que contiene un resalto hidráulico y ayuda a proteger el lecho."
+    },
+    {
+      "f": "Caudal de un vertedero rectangular",
+      "b": "Q = (2/3)C<sub>d</sub> b√(2g) H^(3/2)"
+    },
+    {
+      "f": "Hidroelectricidad de pasada (filo de agua)",
+      "b": "Central que envía parte de un río por un canal o una tubería forzada, a veces sin presa."
+    }
+  ]
+}

@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "V_e varie comme…",
-   "opts": [
-    "√(T₀/M)",
-    "M",
-    "T₀²",
-    "1/T₀"
-   ],
-   "ok": 0,
-   "why": "Formule.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Meilleur Isp chimique…",
-   "opts": [
-    "la poudre noire",
-    "l’eau",
-    "le kérosène seul",
-    "H₂/O₂"
-   ],
-   "ok": 3,
-   "why": "Gaz d’échappement légers.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Un p_e/p₀ plus faible donne…",
-   "opts": [
-    "reste la même",
-    "zéro",
-    "un V_e plus élevé",
-    "un V_e plus faible"
-   ],
-   "ok": 2,
-   "why": "Plus de détente.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Les essais du RS-25 ont atteint…",
-   "opts": [
-    "200%",
-    "113%",
-    "50%",
-    "150%"
-   ],
-   "ok": 1,
-   "why": "NASA.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Des gaz d’échappement plus lourds sont meilleurs.",
-   "ok": false,
-   "why": "Des gaz plus légers donnent un V_e plus élevé.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Des tuyères plus grandes aident toujours.",
-   "ok": false,
-   "why": "Pas au niveau de la mer.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "La régulation ne change que le débit.",
-   "ok": false,
-   "why": "La pression de chambre change aussi.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Vitesse d’éjection idéale : V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), avec R la constante du gaz par kg de gaz d’échappement.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Des gaz chauds et légers (T₀/M élevé) donnent un V_e élevé : les moteurs hydrogène–oxygène ont le meilleur Isp chimique.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Des rapports de détente plus grands abaissent p_e et augmentent V_e, mais une tuyère dimensionnée pour le vide est en surdétente au niveau de la mer.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "Le coefficient de poussée et la pression de chambre relient la taille de la tuyère à la poussée.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "tf",
-   "q": "La régulation fait varier le débit d’ergols et la pression de chambre ; la NASA exprime les niveaux de puissance du RS-25 en pourcentage de la poussée nominale.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Rapport de détente » ?",
-   "opts": [
-    "A_e/A*.",
-    "p_e < p_a.",
-    "p_e > p_a.",
-    "Gaz plus légers, jet plus rapide."
-   ],
-   "ok": 0,
-   "why": "Rapport de détente: A_e/A*.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « En surdétente » ?",
-   "opts": [
-    "p_e > p_a.",
-    "Gaz plus légers, jet plus rapide.",
-    "Pourcentage de la poussée nominale.",
-    "p_e < p_a."
-   ],
-   "ok": 3,
-   "why": "En surdétente: p_e < p_a.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « En sous-détente » ?",
-   "opts": [
-    "Gaz plus légers, jet plus rapide.",
-    "Pourcentage de la poussée nominale.",
-    "p_e > p_a.",
-    "Fixe la poussée pour une taille de tuyère."
-   ],
-   "ok": 2,
-   "why": "En sous-détente: p_e > p_a.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Masse molaire » ?",
-   "opts": [
-    "Pourcentage de la poussée nominale.",
-    "Gaz plus légers, jet plus rapide.",
-    "Fixe la poussée pour une taille de tuyère.",
-    "A_e/A*."
-   ],
-   "ok": 1,
-   "why": "Masse molaire: Gaz plus légers, jet plus rapide.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Niveau de puissance » ?",
-   "opts": [
-    "Pourcentage de la poussée nominale.",
-    "Fixe la poussée pour une taille de tuyère.",
-    "A_e/A*.",
-    "p_e < p_a."
-   ],
-   "ok": 0,
-   "why": "Niveau de puissance: Pourcentage de la poussée nominale.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Pression de chambre » ?",
-   "opts": [
-    "A_e/A*.",
-    "p_e < p_a.",
-    "p_e > p_a.",
-    "Fixe la poussée pour une taille de tuyère."
-   ],
-   "ok": 3,
-   "why": "Pression de chambre: Fixe la poussée pour une taille de tuyère.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « A_e/A*. » ?",
-   "opts": [
-    "En surdétente",
-    "Rapport de détente",
-    "En sous-détente",
-    "Masse molaire"
-   ],
-   "ok": 1,
-   "why": "Rapport de détente: A_e/A*.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « p_e < p_a. » ?",
-   "opts": [
-    "En surdétente",
-    "En sous-détente",
-    "Masse molaire",
-    "Niveau de puissance"
-   ],
-   "ok": 0,
-   "why": "En surdétente: p_e < p_a.",
-   "topic": "Tuyères de fusée, ergols et régulation de poussée",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
-   "srcName": "NASA Glenn Beginner’s Guide: Rocket thrust summary"
-  }
- ],
- "cards": [
-  {
-   "f": "Rapport de détente",
-   "b": "A_e/A*."
-  },
-  {
-   "f": "En surdétente",
-   "b": "p_e < p_a."
-  },
-  {
-   "f": "En sous-détente",
-   "b": "p_e > p_a."
-  },
-  {
-   "f": "Masse molaire",
-   "b": "Gaz plus légers, jet plus rapide."
-  },
-  {
-   "f": "Niveau de puissance",
-   "b": "Pourcentage de la poussée nominale."
-  },
-  {
-   "f": "Pression de chambre",
-   "b": "Fixe la poussée pour une taille de tuyère."
-  },
-  {
-   "f": "Des gaz d’échappement plus lourds sont meilleurs.",
-   "b": "Des gaz plus légers donnent un V_e plus élevé."
-  },
-  {
-   "f": "Des tuyères plus grandes aident toujours.",
-   "b": "Pas au niveau de la mer."
-  },
-  {
-   "f": "La régulation ne change que le débit.",
-   "b": "La pression de chambre change aussi."
-  },
-  {
-   "f": "V_e varie comme…",
-   "b": "√(T₀/M)"
-  },
-  {
-   "f": "Meilleur Isp chimique…",
-   "b": "H₂/O₂"
-  },
-  {
-   "f": "Un p_e/p₀ plus faible donne…",
-   "b": "un V_e plus élevé"
-  },
-  {
-   "f": "Les essais du RS-25 ont atteint…",
-   "b": "113%"
-  },
-  {
-   "f": "Des gaz avec γ = 1.2, une masse molaire de 13 g/mol et T₀ = 3500 K (valeurs d’exemple) se détendent jusqu’à p_e/p₀ = 0.001. Trouvez V_e et l’Isp.",
-   "b": "V_e = 4286 m/s; Isp = 437 s."
-  },
-  {
-   "f": "La NASA indique que les nouveaux RS-25 fonctionnent à 111% et ont été testés jusqu’à 113%. Trouvez 113% en lbf à partir de 469856 lbf nominales.",
-   "b": "530937 lbf."
-  },
-  {
-   "f": "Pourquoi T₀/M compte-t-il ?",
-   "b": "V_e varie comme √(T₀/M)."
-  },
-  {
-   "f": "Que devient une tuyère pour le vide au niveau de la mer ?",
-   "b": "Surdétente ; poussée réduite et risque de décollement."
-  },
-  {
-   "f": "Des gaz avec γ = 1.2, une masse molaire de 13 g/mol et T₀ = 3500 K (valeurs d’exemple) se détendent jusqu’à p_e/p₀ = 0.001. Trouvez V_e et l’Isp. Recommencez pour p_e/p₀ = 0.01.",
-   "b": "V_e = 3794 m/s."
-  },
-  {
-   "f": "Vitesse d’éjection idéale",
-   "b": "V_e = √(2γRT₀/(γ − 1) × (1 − (p_e/p₀)^((γ−1)/γ))), avec R la constante du gaz par kg de gaz d’échappement."
-  },
-  {
-   "f": "Des gaz chauds et légers (T₀/M élevé) donnent un V_e élevé",
-   "b": "les moteurs hydrogène–oxygène ont le meilleur Isp chimique."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "La vitesse d’éjection idéale croît avec…",
+      "opts": [
+        "la masse molaire",
+        "√(T₀/masse molaire)",
+        "1/T₀",
+        "la section du col"
+      ],
+      "ok": 1,
+      "why": "Un gaz chaud et léger va le plus vite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Les moteurs hydrogène–oxygène ont un I<sub>sp</sub> élevé surtout parce que…",
+      "opts": [
+        "leurs gaz d’échappement sont légers",
+        "ils fonctionnent à froid",
+        "ils utilisent de petits réservoirs",
+        "l’hydrogène est dense"
+      ],
+      "ok": 0,
+      "why": "L’hydrogène en excès abaisse la masse molaire moyenne.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Une tuyère en surdétente a une p<sub>e</sub>…",
+      "opts": [
+        "inférieure à la pression extérieure",
+        "égale à zéro",
+        "supérieure à la pression extérieure",
+        "égale à p₀"
+      ],
+      "ok": 0,
+      "why": "L’écoulement s’est trop détendu pour cette altitude.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Une tuyère en sous-détente gagnerait de la poussée avec…",
+      "opts": [
+        "un rapport de sections plus petit",
+        "la suppression de la tuyère",
+        "un col plus large seulement",
+        "un rapport de sections plus grand"
+      ],
+      "ok": 3,
+      "why": "Le gaz a encore de la pression à transformer en vitesse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Les tuyères des étages supérieurs sont grandes parce que…",
+      "opts": [
+        "la pesanteur est plus faible",
+        "elles portent une partie de la charge utile à l’intérieur",
+        "la pression extérieure est presque nulle",
+        "elles demandent plus de carburant"
+      ],
+      "ok": 2,
+      "why": "Une détente plus poussée continue d’ajouter de la vitesse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Au niveau de la mer, une tuyère conçue pour le vide risque…",
+      "opts": [
+        "le gel",
+        "une poussée excessive",
+        "un décollement de l’écoulement à l’intérieur",
+        "un blocage à la sortie"
+      ],
+      "ok": 2,
+      "why": "Un écoulement décollé secoue la tuyère sur les côtés.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Le coefficient de poussée est…",
+      "opts": [
+        "p₀/F",
+        "F/ṁ",
+        "F/(p₀A*)",
+        "V<sub>e</sub>/c"
+      ],
+      "ok": 2,
+      "why": "Il montre ce qu’apporte la tuyère.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "La vitesse caractéristique c* est…",
+      "opts": [
+        "p<sub>e</sub>A<sub>e</sub>/ṁ",
+        "ṁ/(p₀A*)",
+        "p₀A*/ṁ",
+        "F/ṁ"
+      ],
+      "ok": 2,
+      "why": "Elle évalue la chambre et les ergols, sans la tuyère.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "La vitesse d’éjection équivalente est égale à…",
+      "opts": [
+        "C<sub>F</sub> × c*",
+        "C<sub>F</sub>/c*",
+        "C<sub>F</sub> + c*",
+        "c* − C<sub>F</sub>"
+      ],
+      "ok": 0,
+      "why": "F/ṁ = (F/(p₀A*)) × (p₀A*/ṁ).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Diviser la masse molaire par deux, aux mêmes T₀ et γ, multiplie V<sub>e</sub> par…",
+      "opts": [
+        "2.00",
+        "1.41",
+        "4.00",
+        "0.71"
+      ],
+      "ok": 1,
+      "why": "√2 = 1.41.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Augmenter la pression de chambre avec le même col…",
+      "opts": [
+        "arrête l’écoulement",
+        "augmente le débit et la poussée",
+        "ne change rien",
+        "réduit le débit mais augmente la section de sortie"
+      ],
+      "ok": 1,
+      "why": "Les deux sont proportionnels à p₀.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Le kérosène est utilisé dans beaucoup de premiers étages parce qu’il est…",
+      "opts": [
+        "un oxydant",
+        "dense et facile à stocker",
+        "plus léger que l’hydrogène",
+        "le meilleur en I<sub>sp</sub>"
+      ],
+      "ok": 1,
+      "why": "De petits réservoirs allègent le bas de la fusée, là où la poussée compte le plus.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Une forte réduction de régime abaisse p₀. Au niveau de la mer, cela peut…",
+      "opts": [
+        "porter la poussée au-dessus de son niveau nominal",
+        "refroidir l’air extérieur",
+        "augmenter l’I<sub>sp</sub>",
+        "provoquer un décollement dans la tuyère"
+      ],
+      "ok": 3,
+      "why": "p<sub>e</sub> baisse avec p₀, donc la tuyère passe davantage en surdétente.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "La NASA indique que les moteurs RS-25 de nouvelle production fonctionneront à…",
+      "opts": [
+        "150 %",
+        "104.5 %",
+        "111 %",
+        "100 %"
+      ],
+      "ok": 2,
+      "why": "Les essais ont atteint 113 % pour montrer la marge.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Un niveau de puissance de 109 % de 469 856 lbf vaut environ…",
+      "opts": [
+        "512 000 lbf",
+        "431 000 lbf",
+        "558 000 lbf",
+        "470 000 lbf"
+      ],
+      "ok": 0,
+      "why": "469 856 × 1.09 = 512 143.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Les ergols cryogéniques sont…",
+      "opts": [
+        "solides à température ambiante",
+        "brûlés sans oxygène",
+        "des gaz stockés tièdes",
+        "des liquides maintenus très froids"
+      ],
+      "ok": 3,
+      "why": "L’hydrogène liquide et l’oxygène liquide en sont deux exemples.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Une tuyère en cloche surpasse un long cône parce qu’elle…",
+      "opts": [
+        "ne fonctionne qu’au niveau de la mer, où l’air est dense",
+        "n’a pas besoin de col",
+        "n’a pas de parois",
+        "est plus courte pour presque la même poussée"
+      ],
+      "ok": 3,
+      "why": "Sa paroi courbe ramène l’écoulement vers l’axe.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Quand p<sub>e</sub>/p₀ passe de 0.01 à 0.001 avec le gaz d’exemple, V<sub>e</sub> passe de 3794 m/s à…",
+      "opts": [
+        "4286 m/s",
+        "3800 m/s",
+        "7588 m/s",
+        "37 940 m/s"
+      ],
+      "ok": 0,
+      "why": "Une détente plus grande, mais avec un gain décroissant.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "Une tuyère adaptée donne…",
+      "opts": [
+        "une poussée nulle",
+        "la même poussée à toute altitude",
+        "la plus faible poussée",
+        "la plus forte poussée pour cette chambre à cette altitude"
+      ],
+      "ok": 3,
+      "why": "Cela ne vaut que pour une seule pression extérieure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    },
+    {
+      "type": "mc",
+      "topic": "Tuyères de fusée, ergols et régulation de poussée",
+      "q": "La partie la plus chaude et la plus sollicitée de la paroi d’une tuyère est près…",
+      "opts": [
+        "de la sortie",
+        "du col",
+        "de la jupe extérieure",
+        "des boulons de l’injecteur"
+      ],
+      "ok": 1,
+      "why": "Le flux de chaleur est maximal là où le débit massique par unité de section est le plus grand.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-equations-summary/",
+      "srcName": "NASA Glenn: Thrust equations summary"
+    }
+  ],
+  "cards": [
+    {
+      "f": "V<sub>e</sub> idéale d’une fusée",
+      "b": "√((2γ/(γ−1))(R<sub>u</sub>T₀/M)(1 − (p<sub>e</sub>/p₀)^((γ−1)/γ)))."
+    },
+    {
+      "f": "Ce que dit T₀/M",
+      "b": "Chaud et léger veut dire rapide."
+    },
+    {
+      "f": "Surdétente",
+      "b": "p<sub>e</sub> inférieure à la pression extérieure."
+    },
+    {
+      "f": "Sous-détente",
+      "b": "p<sub>e</sub> supérieure à la pression extérieure."
+    },
+    {
+      "f": "Rapport de détente",
+      "b": "A<sub>e</sub>/A*, section de sortie sur section du col."
+    },
+    {
+      "f": "Coefficient de poussée",
+      "b": "C<sub>F</sub> = F/(p₀A*)."
+    },
+    {
+      "f": "Vitesse caractéristique",
+      "b": "c* = p₀A*/ṁ."
+    },
+    {
+      "f": "F/ṁ à partir de C<sub>F</sub> et c*",
+      "b": "C<sub>F</sub> × c*."
+    },
+    {
+      "f": "Débit au col",
+      "b": "p₀A*/c*."
+    },
+    {
+      "f": "Tuyère pour le vide",
+      "b": "Très grand rapport de sections, pour un usage au-dessus de l’air."
+    },
+    {
+      "f": "Tuyère pour le niveau de la mer",
+      "b": "Rapport de sections plus petit, pour éviter le décollement."
+    },
+    {
+      "f": "Hydrogène : pour et contre",
+      "b": "L’I<sub>sp</sub> chimique le plus élevé. Très faible masse volumique, donc de gros réservoirs."
+    },
+    {
+      "f": "Kérosène : pour et contre",
+      "b": "Dense et simple à stocker. I<sub>sp</sub> plus faible."
+    },
+    {
+      "f": "Méthane : pour et contre",
+      "b": "Entre les deux, et il brûle plus proprement que le kérosène."
+    },
+    {
+      "f": "Gaz d’exemple à p<sub>e</sub>/p₀ = 0.001",
+      "b": "4286 m/s et 437 s."
+    },
+    {
+      "f": "Gaz d’exemple à p<sub>e</sub>/p₀ = 0.01",
+      "b": "3794 m/s et 387 s."
+    },
+    {
+      "f": "Régulation de poussée",
+      "b": "Débit d’ergols, pression de chambre et poussée plus faibles."
+    },
+    {
+      "f": "111 % de la poussée nominale du RS-25",
+      "b": "Environ 522 000 lbf."
+    },
+    {
+      "f": "Tuyère en cloche",
+      "b": "Une tuyère courbe, plus courte qu’un cône."
+    },
+    {
+      "f": "Injecteur",
+      "b": "La plaque qui pulvérise et mélange les ergols dans la chambre."
+    }
+  ]
 }

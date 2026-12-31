@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "L’écoulement dans un tuyau rond est en général laminaire quand son nombre de Reynolds est inférieur à environ…",
+      "opts": [
+        "100 000",
+        "5 × 10⁵",
+        "2300",
+        "10⁹"
+      ],
+      "ok": 2,
+      "why": "La valeur plus grande correspond à une plaque plane.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un tube a Nu = 100, D = 0.02 m et k = 0.6 W/(m·K). Son h est de…",
+      "opts": [
+        "12 W/(m²·K)",
+        "1200 W/(m²·K)",
+        "3000 W/(m²·K)",
+        "300 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "100 × 0.6/0.02 = 3000.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Quelle disposition donne la plus grande DTLM pour les mêmes quatre températures ?",
+      "opts": [
+        "Co-courant",
+        "Les deux sont égales",
+        "Contre-courant",
+        "Aucune n’a de DTLM"
+      ],
+      "ok": 2,
+      "why": "L’écart entre les courants reste plus régulier.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Aux deux extrémités d’un échangeur, ΔT vaut 40 K et 10 K. Sa DTLM est de…",
+      "opts": [
+        "30 K",
+        "4 K",
+        "21.6 K",
+        "25 K"
+      ],
+      "ok": 2,
+      "why": "30/ln 4 = 21.6. La moyenne simple, 25 K, est toujours trop élevée.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un échangeur a U = 400 W/(m²·K), A = 5 m² et une DTLM de 20 K. Il transfère…",
+      "opts": [
+        "40 kW",
+        "100 kW",
+        "4 kW",
+        "2 kW"
+      ],
+      "ok": 0,
+      "why": "400 × 5 × 20 = 40 000 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "L’efficacité est la chaleur réellement transférée divisée par…",
+      "opts": [
+        "le maximum transférable",
+        "la surface",
+        "le débit",
+        "la chaleur perdue vers la pièce"
+      ],
+      "ok": 0,
+      "why": "Le maximum possible est C<sub>min</sub> fois l’écart entre les températures d’entrée.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un courant a ṁ = 0.5 kg/s et c = 4000 J/(kg·K). Son débit de capacité thermique est de…",
+      "opts": [
+        "4000 W/K",
+        "800 W/K",
+        "8000 W/K",
+        "2000 W/K"
+      ],
+      "ok": 3,
+      "why": "0.5 × 4000 = 2000.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un échangeur a UA = 3000 W/K et C<sub>min</sub> = 1500 W/K. Son NUT est de…",
+      "opts": [
+        "0.5",
+        "2",
+        "1.5",
+        "4500"
+      ],
+      "ok": 1,
+      "why": "3000/1500 = 2.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "L’encrassement d’un échangeur de chaleur…",
+      "opts": [
+        "réduit la puissance de pompage",
+        "ajoute une résistance thermique",
+        "ajoute de la surface utile",
+        "augmente U"
+      ],
+      "ok": 1,
+      "why": "Le tartre et la saleté conduisent mal.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Quelle méthode convient le mieux quand les deux températures de sortie sont inconnues ?",
+      "opts": [
+        "Le rendement d’ailette",
+        "La capacité localisée",
+        "DTLM",
+        "Efficacité–NUT"
+      ],
+      "ok": 3,
+      "why": "Elle ne demande que les entrées, les débits et UA.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un condenseur de vapeur a NTU = 1 et C<sub>r</sub> = 0. Son efficacité est de…",
+      "opts": [
+        "100 %",
+        "37 %",
+        "63 %",
+        "50 %"
+      ],
+      "ok": 2,
+      "why": "1 − e⁻¹ = 0.632.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "De l’eau entre dans un tube chaud à 20 °C et en sort à 40 °C, à 0.1 kg/s avec c = 4180 J/(kg·K). Elle reçoit…",
+      "opts": [
+        "8.36 kW",
+        "16.7 kW",
+        "83.6 kW",
+        "4.18 kW"
+      ],
+      "ok": 0,
+      "why": "0.1 × 4180 × 20 = 8360 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "En écoulement laminaire établi dans un tuyau, doubler la vitesse (toujours laminaire) multiplie h par…",
+      "opts": [
+        "1",
+        "1.41",
+        "0.5",
+        "2"
+      ],
+      "ok": 0,
+      "why": "Nu y est une constante.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "En écoulement turbulent dans un tuyau, doubler la vitesse multiplie h par environ…",
+      "opts": [
+        "1.19",
+        "1.41",
+        "2",
+        "1.74"
+      ],
+      "ok": 3,
+      "why": "2^0.8 = 1.74. La puissance de pompage augmente bien plus vite.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Le radiateur d’une voiture est un échangeur de chaleur entre…",
+      "opts": [
+        "l’échappement et les sièges",
+        "le liquide de refroidissement et l’air",
+        "le carburant et l’huile",
+        "deux courants d’eau"
+      ],
+      "ok": 1,
+      "why": "Les ailettes sont côté air, où h est faible.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Le courant froid peut-il sortir plus chaud que le courant chaud à sa sortie ?",
+      "opts": [
+        "Seulement dans le vide",
+        "Jamais",
+        "Oui, à co-courant",
+        "Oui, à contre-courant"
+      ],
+      "ok": 3,
+      "why": "À contre-courant, la sortie froide rencontre l’entrée chaude.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Dans q = UA ΔT<sub>lm</sub>, U comprend…",
+      "opts": [
+        "seulement le côté chaud",
+        "seulement le rayonnement",
+        "seulement la paroi",
+        "les deux films de convection et la paroi qui les sépare"
+      ],
+      "ok": 3,
+      "why": "C’est le coefficient global : l’inverse de la résistance totale par unité de surface.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Un échangeur propre a 1/U = 0.0020 m²·K/W. La saleté ajoute 0.0005 m²·K/W. Le nouveau U est de…",
+      "opts": [
+        "400 W/(m²·K)",
+        "2500 W/(m²·K)",
+        "667 W/(m²·K)",
+        "500 W/(m²·K)"
+      ],
+      "ok": 0,
+      "why": "1/0.0025 = 400.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "Qu’est-ce que la température de mélange d’un fluide dans un tuyau ?",
+      "opts": [
+        "La température la plus élevée",
+        "La température moyenne qui porte son énergie",
+        "La température de la paroi",
+        "La température extérieure"
+      ],
+      "ok": 1,
+      "why": "On la mesurerait en recueillant l’écoulement dans une tasse et en le remuant.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement interne et échangeurs de chaleur",
+      "q": "En climat froid, une ventilation à récupération de chaleur économise l’énergie en…",
+      "opts": [
+        "refroidissant avec de la glace l’air sortant",
+        "réchauffant l’air neuf avec l’air vicié sortant",
+        "fermant toutes les fenêtres",
+        "brûlant l’air vicié"
+      ],
+      "ok": 1,
+      "why": "C’est un échangeur de chaleur entre deux courants d’air.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 3 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tuyau laminaire, température de paroi constante",
+      "b": "Nu = 3.66."
+    },
+    {
+      "f": "Dittus–Boelter pour le chauffage",
+      "b": "Nu = 0.023 Re^0.8 Pr^0.4."
+    },
+    {
+      "f": "Domaine de Dittus–Boelter",
+      "b": "Écoulement turbulent, Re au-dessus d’environ 10 000 et Pr de 0.6 à 160."
+    },
+    {
+      "f": "Limite laminaire dans un tuyau",
+      "b": "Re d’environ 2300."
+    },
+    {
+      "f": "Différence de température logarithmique moyenne",
+      "b": "(ΔT₁ − ΔT₂)/ln(ΔT₁/ΔT₂)."
+    },
+    {
+      "f": "Chaleur transférée par un échangeur",
+      "b": "q = UA ΔT<sub>lm</sub>."
+    },
+    {
+      "f": "Débit de capacité thermique",
+      "b": "C = ṁc, en W/K."
+    },
+    {
+      "f": "Formule du NUT",
+      "b": "UA/C<sub>min</sub>."
+    },
+    {
+      "f": "Formule de l’efficacité",
+      "b": "ε = q/(C<sub>min</sub>(T<sub>h</sub>,in − T<sub>c</sub>,in))."
+    },
+    {
+      "f": "Condenseur ou évaporateur",
+      "b": "C<sub>r</sub> = 0 et ε = 1 − e^(−NTU)."
+    },
+    {
+      "f": "Le contre-courant en une phrase",
+      "b": "Les courants vont en sens opposés et demandent moins de surface."
+    },
+    {
+      "f": "Le co-courant en une phrase",
+      "b": "Les courants vont dans le même sens ; l’écart se réduit vite."
+    },
+    {
+      "f": "L’encrassement en une phrase",
+      "b": "De la saleté qui ajoute de la résistance ; nettoyez-la ou tenez-en compte."
+    },
+    {
+      "f": "DTLM ou ε–NUT ?",
+      "b": "Dimensionner : DTLM. Prévoir les sorties : ε–NUT."
+    },
+    {
+      "f": "90 → 50 °C contre 20 → 40 °C, à contre-courant",
+      "b": "DTLM = 39.15 K."
+    },
+    {
+      "f": "Eau à Re = 20 000 dans un tube de 20 mm",
+      "b": "h vaut environ 4150 W/(m²·K)."
+    },
+    {
+      "f": "Coefficient global U",
+      "b": "L’inverse de la somme des résistances par unité de surface."
+    },
+    {
+      "f": "ε pour NTU = 2, C<sub>r</sub> = 0",
+      "b": "0.865."
+    },
+    {
+      "f": "Température de mélange",
+      "b": "La température moyenne d’un écoulement une fois mélangé."
+    },
+    {
+      "f": "Tube à température de paroi constante",
+      "b": "L’écart avec la paroi diminue exponentiellement."
+    }
+  ]
+}

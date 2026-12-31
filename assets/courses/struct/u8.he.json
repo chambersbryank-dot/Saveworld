@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "בשכבה של חומר מרוכב סיבי, את רוב העומס לאורך הסיבים נושאים…",
+      "opts": [
+        "המטריצה",
+        "הצבע",
+        "הסיבים",
+        "האוויר שבין השכבות"
+      ],
+      "ok": 2,
+      "why": "הסיבים קשיחים בהרבה, ושניהם מתארכים באותו עיבור.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "המטריצה של חומר מרוכב…",
+      "opts": [
+        "היא תמיד מתכת",
+        "מקשיחה את הסיבים",
+        "נושאת את רוב העומס לאורך הסיבים",
+        "מחזיקה את הסיבים ומעבירה עומס ביניהם"
+      ],
+      "ok": 3,
+      "why": "היא גם מגינה על הסיבים ושומרת עליהם ישרים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "כלל התערובות עבור E₁ מניח שלסיבים ולמטריצה יש אותו ערך של…",
+      "opts": [
+        "חוזק",
+        "מאמץ לאורך הסיבים",
+        "עיבור לאורך הסיבים",
+        "צפיפות"
+      ],
+      "ok": 2,
+      "why": "הם מודבקים זה לצד זה, כמו קפיצים במקביל.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "עם ⁦E<sub>f</sub> = 200 GPa⁩, ‏⁦E<sub>m</sub> = 4 GPa⁩ ו־⁦V<sub>f</sub> = 0.5⁩, ‏E₁ הוא…",
+      "opts": [
+        "⁦204 GPa⁩",
+        "⁦7.8 GPa⁩",
+        "⁦50 GPa⁩",
+        "⁦102 GPa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦200 × 0.5 + 4 × 0.5 = 102 GPa.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "עם ⁦E<sub>f</sub> = 200 GPa⁩, ‏⁦E<sub>m</sub> = 4 GPa⁩ ו־⁦V<sub>f</sub> = 0.5⁩, הכלל ההפוך נותן ל־E₂ בערך…",
+      "opts": [
+        "⁦50 GPa⁩",
+        "⁦102 GPa⁩",
+        "⁦4.0 GPa⁩",
+        "⁦7.8 GPa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/(0.5/200 + 0.5/4) = 7.84 GPa.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "את קשיחות השכבה בניצב לסיבים קובעים בעיקר…",
+      "opts": [
+        "המטריצה",
+        "הסיבים",
+        "עובי השכבה",
+        "סדר הערימה"
+      ],
+      "ok": 0,
+      "why": "הסיבים והמטריצה פועלים כקפיצים בטור, והרך ביניהם שולט.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "התיאור הטוב ביותר לכלל ההפוך עבור E₂ הוא…",
+      "opts": [
+        "חוק מדויק",
+        "כלל לצפיפות",
+        "קריטריון כשל",
+        "אומדן ראשון פשוט"
+      ],
+      "ok": 3,
+      "why": "הערכים הנמדדים גבוהים לעתים קרובות במקצת.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "למינט עם שכבות ב־0°, ‏⁦±45°⁩ ו־⁦90°⁩ בחלקים שווים נקרא…",
+      "opts": [
+        "אורתוטרופי רק ב־⁦45°⁩",
+        "חד־כיווני",
+        "כמעט איזוטרופי",
+        "הומוגני"
+      ],
+      "ok": 2,
+      "why": "הקשיחות שלו במישור זהה בכל כיוון.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "שכבות ב־⁦±45°⁩ מתווספות בעיקר כדי לשאת…",
+      "opts": [
+        "גזירה במישור",
+        "עומס לאורך 0° בלבד",
+        "חום",
+        "לחץ דרך העובי"
+      ],
+      "ok": 0,
+      "why": "גזירה היא מתיחה ולחיצה לאורך הכיוונים ⁦±45°⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "מדוע ערימה של שכבות 0° בלבד היא בחירה גרועה לרוב הציפויים?",
+      "opts": [
+        "הצפיפות שלה גבוהה",
+        "אי אפשר להקשות אותה",
+        "היא קשיחה מדי לאורך הסיבים",
+        "היא חלשה וגמישה בניצב לסיבים"
+      ],
+      "ok": 3,
+      "why": "ציפויים אמיתיים עמוסים ביותר מכיוון אחד.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "לשכבה ⁦V<sub>f</sub> = 0.6⁩. בלי חללים, שבר הנפח של המטריצה הוא…",
+      "opts": [
+        "⁦0.4⁩",
+        "⁦1.6⁩",
+        "⁦0.6⁩",
+        "⁦0.24⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 − 0.6 = 0.4.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "סיבים בצפיפות ⁦1800 kg/m³⁩ ממלאים מחצית מנפח השכבה; המטריצה היא ⁦1200 kg/m³⁩. צפיפות השכבה היא…",
+      "opts": [
+        "⁦1440 kg/m³⁩",
+        "⁦1500 kg/m³⁩",
+        "⁦1200 kg/m³⁩",
+        "⁦3000 kg/m³⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1800 × 0.5 + 1200 × 0.5 = 1500 kg/m³.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "בקשיחות כפיפה שווה, המסה של לוח שטוח משתנה כמו…",
+      "opts": [
+        "⁦E/ρ⁩",
+        "⁦ρE⁩",
+        "⁦ρ/E^(1/3)⁩",
+        "⁦ρ/E⁩"
+      ],
+      "ok": 2,
+      "why": "קשיחות הכפיפה משתנה כמו ⁦Et³⁩, ולכן t משתנה כמו ⁦E^(−1/3)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "לשני חומרים אותו E, ולשני חצי מהצפיפות. איזה חלק מהמסה יש ללוח מהחומר השני בקשיחות כפיפה שווה?",
+      "opts": [
+        "⁦25%⁩",
+        "⁦50%⁩",
+        "⁦100%⁩",
+        "⁦71%⁩"
+      ],
+      "ok": 1,
+      "why": "העובי זהה, ולכן המסה עוקבת אחר הצפיפות.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "דלמינציה היא…",
+      "opts": [
+        "התרככות המטריצה מקור",
+        "היפרדות השכבות זו מזו",
+        "אובדן צבע",
+        "שבירת כל הסיבים בבת אחת"
+      ],
+      "ok": 1,
+      "why": "היא יכולה להתחיל בקצוות או אחרי פגיעה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "חללים בלמינט שהתקשה בדרך כלל…",
+      "opts": [
+        "מקטינים את חוזקו",
+        "אינם משפיעים",
+        "מגדילים את קשיחותו",
+        "מגדילים את צפיפותו"
+      ],
+      "ok": 0,
+      "why": "אלה מקומות שבהם סדקים ודלמינציות יכולים להתחיל.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "שכבה חד־כיוונית נקראת אניזוטרופית כי…",
+      "opts": [
+        "צפיפותה משתנה עם העומס",
+        "תכונותיה תלויות בכיוון",
+        "היא עשויה מחומר אחד",
+        "אין לה חוזק"
+      ],
+      "ok": 1,
+      "why": "היא קשיחה לאורך הסיבים ורכה בניצב להם.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "הגדלת V<sub>f</sub> מ־0.5 ל־0.6 כאשר E<sub>f</sub> גדול בהרבה מ־E<sub>m</sub> מגדילה את E₁ בערך ב…",
+      "opts": [
+        "⁦60%⁩",
+        "⁦20%⁩",
+        "⁦2%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 1,
+      "why": "E₁ הוא כמעט E<sub>f</sub> V<sub>f</sub>, ו־⁦0.6/0.5 = 1.2⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "הקשיה של מטריצת אפוקסי…",
+      "opts": [
+        "מקשה אותה בתגובה כימית",
+        "מסירה את הסיבים",
+        "הופכת אותה למתכת",
+        "ממיסה את הסיבים"
+      ],
+      "ok": 0,
+      "why": "לעתים קרובות משתמשים בחום ובלחץ, למשל באוטוקלב.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "חומרים מרוכבים ולמינטים",
+      "q": "מטריצה תרמופלסטית שונה מאפוקסי כי היא יכולה להיות…",
+      "opts": [
+        "קשיחה יותר מסיבי פחמן",
+        "מוקשית פעם אחת בלבד",
+        "מותכת שוב ומרותכת",
+        "משמשת רק עם סיבי זכוכית"
+      ],
+      "ok": 2,
+      "why": "לכן יש בה עניין לחיבור מהיר.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "כלל התערובות עבור E₁",
+      "b": "⁦E₁ = E<sub>f</sub> V<sub>f</sub> + E<sub>m</sub> V<sub>m</sub>.⁩"
+    },
+    {
+      "f": "הכלל ההפוך עבור E₂",
+      "b": "⁦1/E₂ = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>.⁩"
+    },
+    {
+      "f": "צפיפות השכבה",
+      "b": "⁦ρ = ρ<sub>f</sub> V<sub>f</sub> + ρ<sub>m</sub> V<sub>m</sub>.⁩"
+    },
+    {
+      "f": "שברי נפח",
+      "b": "⁦V<sub>f</sub> + V<sub>m</sub> = 1⁩, בלי חללים."
+    },
+    {
+      "f": "סיב",
+      "b": "החלק הקשיח והחזק של שכבה, שנושא את רוב העומס לאורכו."
+    },
+    {
+      "f": "מטריצה",
+      "b": "החלק שמחזיק סיבים ומעביר עומס ביניהם."
+    },
+    {
+      "f": "שכבה חד־כיוונית",
+      "b": "שכבה שכל סיביה בכיוון אחד."
+    },
+    {
+      "f": "למינט",
+      "b": "שכבות ערומות ומודבקות בזוויות נבחרות."
+    },
+    {
+      "f": "סידור כמעט איזוטרופי",
+      "b": "חלקים שווים של שכבות ב־0°, ‏⁦±45°⁩ ו־⁦90°⁩."
+    },
+    {
+      "f": "שכבות 0°",
+      "b": "נושאות עומס לאורך הכיוון הראשי."
+    },
+    {
+      "f": "שכבות ⁦±45°⁩",
+      "b": "נושאות גזירה במישור."
+    },
+    {
+      "f": "שכבות ⁦90°⁩",
+      "b": "נושאות עומס בניצב לכיוון הראשי."
+    },
+    {
+      "f": "מסת לוח בקשיחות כפיפה שווה",
+      "b": "משתנה כמו ⁦ρ/E^(1/3)⁩."
+    },
+    {
+      "f": "אניזוטרופי",
+      "b": "בעל תכונות התלויות בכיוון."
+    },
+    {
+      "f": "דלמינציה",
+      "b": "היפרדות של שכבות."
+    },
+    {
+      "f": "תרמוסטי",
+      "b": "פולימר שמתקשה בתגובה כימית ואינו ניתך שוב."
+    },
+    {
+      "f": "תרמופלסטי",
+      "b": "פולימר שאפשר להתיך שוב ולרתך."
+    },
+    {
+      "f": "אוטוקלב",
+      "b": "מכל לחץ מחומם המשמש להקשיית למינטים."
+    },
+    {
+      "f": "E₁ של שכבת הפחמן לדוגמה",
+      "b": "⁦139.4 GPa⁩ ב־⁦V<sub>f</sub> = 0.6⁩."
+    },
+    {
+      "f": "E₂ של שכבת הפחמן לדוגמה",
+      "b": "⁦8.55 GPa⁩ ב־⁦V<sub>f</sub> = 0.6⁩."
+    }
+  ]
+}

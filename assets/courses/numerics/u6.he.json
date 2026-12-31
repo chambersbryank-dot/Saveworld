@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "לפונקציה חלקה, השגיאה של ההפרש המרכזי פרופורציונלית ל…",
+      "opts": [
+        "⁦h²⁩",
+        "⁦√h⁩",
+        "⁦1/h⁩",
+        "⁦h⁩"
+      ],
+      "ok": 0,
+      "why": "איברי הסדר הראשון מתבטלים מסימטריה.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "חציית h בהפרש קדמי כופלת את שגיאת הקטיעה בערך ב…",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦1/16⁩"
+      ],
+      "ok": 2,
+      "why": "הוא מסדר ראשון.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "הקטנת h פי 10 בהפרש מרכזי כופלת את שגיאת הקטיעה בערך ב…",
+      "opts": [
+        "⁦1/1000⁩",
+        "⁦1/10⁩",
+        "⁦1/2⁩",
+        "⁦1/100⁩"
+      ],
+      "ok": 3,
+      "why": "הוא מסדר שני: ‏⁦(1/10)²⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "⁦f(1) = 4⁩, ‏⁦f(2) = 7⁩ ו־⁦f(3) = 12⁩. ההפרש המרכזי עבור ⁦f′(2)⁩ הוא…",
+      "opts": [
+        "⁦3⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦5⁩"
+      ],
+      "ok": 2,
+      "why": "⁦(12 − 4)/2 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "לפונקציה ⁦f(1) = 4⁩, ‏⁦f(2) = 7⁩ ו־⁦f(3) = 12⁩. ההפרש השני עבור ⁦f″(2)⁩ הוא…",
+      "opts": [
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦1⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦12 − 14 + 4 = 2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "מדוע השגיאה של נוסחת הפרשים גדלה כאשר h קטן מאוד?",
+      "opts": [
+        "שגיאת העיגול מחולקת ב־h",
+        "הפונקציה מפסיקה להיות חלקה",
+        "סדר הנוסחה יורד לאפס",
+        "טור טיילור מפסיק להתכנס"
+      ],
+      "ok": 0,
+      "why": "מונה השבר הוא הפרש קטן של מספרים מעוגלים.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "בדיוק כפול, הצעד הטוב ביותר להפרש קדמי עם f ו־x ליד 1 הוא בערך…",
+      "opts": [
+        "⁦10⁻²⁩",
+        "⁦10⁻⁸⁩",
+        "⁦1⁩",
+        "⁦10⁻¹⁶⁩"
+      ],
+      "ok": 1,
+      "why": "ערכו כ־⁦√ε = 1.49 × 10⁻⁸⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "בדיוק כפול, הצעד הטוב ביותר להפרש ראשון מרכזי עם f ו־x ליד 1 הוא בערך…",
+      "opts": [
+        "⁦6 × 10⁻²⁩",
+        "⁦6 × 10⁻¹²⁩",
+        "⁦6 × 10⁻⁶⁩",
+        "⁦6 × 10⁻¹⁶⁩"
+      ],
+      "ok": 2,
+      "why": "ערכו בערך השורש השלישי של ε.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "איזו נוסחה מדויקת לכל פונקציה ריבועית, מלבד עיגול?",
+      "opts": [
+        "ההפרש המרכזי",
+        "אף אחת מהשלוש",
+        "ההפרש הקדמי",
+        "ההפרש האחורי"
+      ],
+      "ok": 0,
+      "why": "השגיאה שלו תלויה בנגזרת השלישית, שהיא 0 בפונקציה ריבועית.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "מה עושה אקסטרפולציית ריצ׳רדסון?",
+      "opts": [
+        "חוזה מעבר לנתונים",
+        "מסירה את כל שגיאת העיגול",
+        "מבטלת את איבר השגיאה המוביל",
+        "מחליקה מדידות רועשות"
+      ],
+      "ok": 2,
+      "why": "היא משלבת תוצאות בשני גדלי צעד.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "הפרשים מרכזיים נותנים ⁦D(h) = 2.04⁩ ו־⁦D(h/2) = 2.01⁩. אקסטרפולציית ריצ׳רדסון נותנת…",
+      "opts": [
+        "⁦2.02⁩",
+        "⁦2.00⁩",
+        "⁦2.03⁩",
+        "⁦1.98⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(4 × 2.01 − 2.04)/3 = 2.00.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "קריאות מיקום רועשות. מה עוזר לפני שגוזרים אותן?",
+      "opts": [
+        "לעגל את הנתונים למספרים שלמים",
+        "להתאים או להחליק קודם את הנתונים",
+        "לגזור פעמיים",
+        "להשתמש בצעד הקטן ביותר האפשרי"
+      ],
+      "ok": 1,
+      "why": "הפרשים מגבירים רעש, ולכן הקטינו אותו קודם.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "ההפרש המרכזי צריך ערכים ב…",
+      "opts": [
+        "x ו־⁦x + h⁩",
+        "⁦x + h⁩ ו־⁦x − h⁩",
+        "x ו־⁦x − h⁩",
+        "x בלבד"
+      ],
+      "ok": 1,
+      "why": "הוא משתמש בנקודות משני הצדדים.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "מפלס מכל הוא ⁦3.00 m⁩ בצהריים ו־⁦2.40 m⁩ ב־2 אחר הצהריים. קצב השינוי הממוצע הוא…",
+      "opts": [
+        "⁦−0.60 m/h⁩",
+        "⁦−1.20 m/h⁩",
+        "⁦0.30 m/h⁩",
+        "⁦−0.30 m/h⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(2.40 − 3.00)/2 = −0.30.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "השגיאה של נוסחה יורדת מ־0.08 ל־0.005 כש־h נחצה. מהו הסדר שלה?",
+      "opts": [
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦4⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.08/0.005 = 16 = 2⁴.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "השגיאה של נוסחה יורדת מ־0.12 ל־0.03 כש־h נחצה. מהו הסדר שלה?",
+      "opts": [
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦3⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.12/0.03 = 4 = 2².⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "בסוף רישום נתונים עדיין אפשר לקבל דיוק מסדר שני עם…",
+      "opts": [
+        "הממוצע של כל הנתונים",
+        "הפרש אחורי פשוט",
+        "ההפרש המרכזי הפשוט",
+        "נוסחה חד־צדדית בת שלוש נקודות"
+      ],
+      "ok": 3,
+      "why": "היא משתמשת בשלוש נקודות בצד שבו יש נתונים.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "פלט ה־GFS נשמר בכל 3 שעות לימים 5 עד 16. ההפרש המרכזי משתרע אז על…",
+      "opts": [
+        "3 שעות",
+        "6 שעות",
+        "12 שעות",
+        "1 שעה"
+      ],
+      "ok": 1,
+      "why": "הוא משתמש בערכים 3 שעות לפני ו־3 שעות אחרי.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "הלחץ יורד מ־1012 ל־⁦1006 hPa⁩ ב־3 שעות. המגמה המוערכת היא…",
+      "opts": [
+        "⁦−2 hPa⁩ לשעה",
+        "⁦−6 hPa⁩ לשעה",
+        "⁦2 hPa⁩ לשעה",
+        "⁦−3 hPa⁩ לשעה"
+      ],
+      "ok": 0,
+      "why": "⁦(1006 − 1012)/3 = −2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "גזירה נומרית",
+      "q": "עבור sin x ב־⁦x = 1⁩ עם ⁦h = 0.1⁩, ההפרש המרכזי טוב מההפרש הקדמי בערך פי…",
+      "opts": [
+        "⁦2⁩",
+        "⁦10⁩",
+        "⁦4⁩",
+        "⁦48⁩"
+      ],
+      "ok": 3,
+      "why": "השגיאות הן ⁦−0.0429⁩ ו־⁦−0.00090⁩.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "נוסחת ההפרש הקדמי",
+      "b": "⁦(f(x + h) − f(x))/h.⁩"
+    },
+    {
+      "f": "נוסחת ההפרש המרכזי",
+      "b": "⁦(f(x + h) − f(x − h))/(2h).⁩"
+    },
+    {
+      "f": "נוסחת ההפרש השני",
+      "b": "⁦(f(x + h) − 2f(x) + f(x − h))/h².⁩"
+    },
+    {
+      "f": "סדר ההפרש הקדמי",
+      "b": "ראשון: שגיאה ∝ h."
+    },
+    {
+      "f": "סדר ההפרש המרכזי",
+      "b": "שני: שגיאה ∝ h²."
+    },
+    {
+      "f": "שגיאת עיגול בהפרש",
+      "b": "גדלה כמו ⁦ε/h⁩ כש־h קטן."
+    },
+    {
+      "f": "הצעד הקדמי הטוב ביותר בדיוק כפול",
+      "b": "כ־⁦1.49 × 10⁻⁸⁩, עבור f ו־x ליד 1."
+    },
+    {
+      "f": "הצעד המרכזי הטוב ביותר בדיוק כפול",
+      "b": "כ־⁦6.06 × 10⁻⁶⁩, עבור f ו־x ליד 1."
+    },
+    {
+      "f": "נוסחת ריצ׳רדסון להפרשים מרכזיים",
+      "b": "⁦(4D(h/2) − D(h))/3.⁩"
+    },
+    {
+      "f": "איך מודדים את הסדר של נוסחה",
+      "b": "חצו את h: יחס שגיאות של 2ᵖ פירושו סדר p."
+    },
+    {
+      "f": "הפרשים של נתונים רועשים",
+      "b": "מגבירים את הרעש, ועוד יותר בנגזרות שניות."
+    },
+    {
+      "f": "לפני שגוזרים נתונים רועשים",
+      "b": "להחליק אותם או להתאים עקומה."
+    },
+    {
+      "f": "הפרש אחורי",
+      "b": "⁦(f(x) − f(x − h))/h.⁩"
+    },
+    {
+      "f": "נוסחה חד־צדדית מסדר שני",
+      "b": "⁦(3f₀ − 4f₋₁ + f₋₂)/(2h).⁩"
+    },
+    {
+      "f": "חציית h בהפרש מרכזי",
+      "b": "שגיאת הקטיעה יורדת לכ־⁦1/4⁩."
+    },
+    {
+      "f": "חציית h בהפרש קדמי",
+      "b": "שגיאת הקטיעה יורדת לכ־⁦1/2⁩."
+    },
+    {
+      "f": "אומדן קדמי לשיפוע של sin x ב־1, ‏⁦h = 0.1⁩",
+      "b": "0.4974, לעומת ⁦cos 1 = 0.5403⁩."
+    },
+    {
+      "f": "אומדן מרכזי לשיפוע של sin x ב־1, ‏⁦h = 0.1⁩",
+      "b": "0.5394, לעומת ⁦cos 1 = 0.5403⁩."
+    },
+    {
+      "f": "מדוע הפרש מרכזי טוב מהפרש חד־צדדי",
+      "b": "איברי השגיאה מסדר ראשון מתבטלים."
+    },
+    {
+      "f": "מרווח הפלט של GFS, ימים 5 עד 16",
+      "b": "3 שעות."
+    }
+  ]
+}

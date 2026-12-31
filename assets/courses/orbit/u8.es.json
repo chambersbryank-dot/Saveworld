@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Una traza terrestre es…",
+      "opts": [
+        "el camino al lugar de lanzamiento",
+        "el recorrido del punto que está justo debajo del satélite",
+        "la señal hacia una antena",
+        "la sombra del satélite"
+      ],
+      "ok": 1,
+      "why": "Se dibuja sobre un mapa de la Tierra en rotación.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Las trazas sucesivas de un satélite prógrado bajo caen cada vez más…",
+      "opts": [
+        "al este",
+        "al norte",
+        "al oeste",
+        "al sur"
+      ],
+      "ok": 2,
+      "why": "La Tierra gira hacia el este bajo la órbita.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Un satélite tiene un periodo de 90 min. ¿Cuánto se desplazan aproximadamente sus trazas en cada órbita?",
+      "opts": [
+        "15°",
+        "90°",
+        "4°",
+        "22.6°"
+      ],
+      "ok": 3,
+      "why": "360 × 5400/86 164.1 = 22.6.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "La latitud más alta que alcanza una traza terrestre, con i = 51.6°, es…",
+      "opts": [
+        "38.4°",
+        "90°",
+        "23.4°",
+        "51.6°"
+      ],
+      "ok": 3,
+      "why": "En una órbita prógrada es igual a la inclinación.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "La latitud más alta con i = 98.2° es…",
+      "opts": [
+        "90°",
+        "98.2°",
+        "81.8°",
+        "8.2°"
+      ],
+      "ok": 2,
+      "why": "180 − 98.2 = 81.8.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Una órbita de traza repetida hace…",
+      "opts": [
+        "exactamente una órbita al día",
+        "un círculo sobre el polo",
+        "un número entero de órbitas en un número entero de días",
+        "ningún desplazamiento por órbita"
+      ],
+      "ok": 2,
+      "why": "Entonces el patrón de trazas se cierra sobre sí mismo.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Landsat 9 repite su patrón cada…",
+      "opts": [
+        "99 minutos",
+        "16 días",
+        "1 día",
+        "8 días"
+      ],
+      "ok": 1,
+      "why": "Con Landsat 8, un mismo lugar se fotografía cada 8 días.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "233 órbitas en 16 días, ¿cuántas órbitas al día son?",
+      "opts": [
+        "16",
+        "233",
+        "14.56",
+        "3728"
+      ],
+      "ok": 2,
+      "why": "233/16 = 14.5625.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Cuatro satélites idénticos, espaciados uniformemente, comparten una órbita que se repite cada 16 días. El tiempo de revisita es de…",
+      "opts": [
+        "64 días",
+        "4 días",
+        "8 días",
+        "16 días"
+      ],
+      "ok": 1,
+      "why": "16/4 = 4.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Un ancho de barrido mayor, con la misma órbita, da…",
+      "opts": [
+        "una inclinación mayor",
+        "más pasadas para cubrir el ecuador",
+        "un periodo más largo",
+        "menos pasadas para cubrir el ecuador"
+      ],
+      "ok": 3,
+      "why": "Pasadas necesarias ≈ circunferencia/ancho de barrido.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "La traza terrestre de un satélite geoestacionario perfecto es…",
+      "opts": [
+        "un círculo alrededor del polo",
+        "un punto",
+        "una onda sinusoidal",
+        "una línea recta"
+      ],
+      "ok": 1,
+      "why": "Va al mismo ritmo que el suelo.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Un satélite geosíncrono inclinado 5° traza…",
+      "opts": [
+        "un cuadrado",
+        "todo el ecuador",
+        "un punto",
+        "un pequeño ocho"
+      ],
+      "ok": 3,
+      "why": "Se mueve 5° al norte y al sur una vez al día.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "¿Qué parte de la Tierra puede ver como máximo un satélite GEO, aproximadamente?",
+      "opts": [
+        "10 %",
+        "42 %",
+        "50 %",
+        "100 %"
+      ],
+      "ok": 1,
+      "why": "(1 − 6378/42 164)/2 = 0.424.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "¿Por qué un solo satélite nunca puede ver exactamente la mitad de la Tierra?",
+      "opts": [
+        "Tendría que estar infinitamente lejos",
+        "La Luna estorba",
+        "Las nubes tapan la vista",
+        "La Tierra no es redonda"
+      ],
+      "ok": 0,
+      "why": "(1 − R/r)/2 solo se acerca a 1/2.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "¿Qué regiones no ve un anillo de satélites GEO?",
+      "opts": [
+        "Los polos",
+        "El ecuador",
+        "Los océanos",
+        "Los trópicos"
+      ],
+      "ok": 0,
+      "why": "Quedan por debajo del horizonte.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Una constelación es…",
+      "opts": [
+        "un grupo de satélites que trabajan juntos",
+        "una estación terrena",
+        "un tipo de cohete",
+        "un solo satélite muy grande"
+      ],
+      "ok": 0,
+      "why": "Las usan los sistemas de navegación, internet e imágenes.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "La cobertura en latitudes altas es más densa para un satélite polar porque…",
+      "opts": [
+        "sus trazas se juntan cerca de los polos",
+        "la Tierra es plana allí",
+        "el ancho de barrido crece",
+        "allí va más lento"
+      ],
+      "ok": 0,
+      "why": "Los meridianos convergen hacia los polos.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "La separación real entre trazas de Landsat, 360° × 16/233, es de…",
+      "opts": [
+        "22.5°",
+        "14.6°",
+        "24.7°",
+        "1.55°"
+      ],
+      "ok": 2,
+      "why": "Es un poco menos que los 24.8° de un plano fijo en el espacio.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "Según la NASA, ¿cuántas escenas recoge Landsat 9 al día, aproximadamente?",
+      "opts": [
+        "16",
+        "40",
+        "185",
+        "740"
+      ],
+      "ok": 3,
+      "why": "El requisito era de al menos 400.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    },
+    {
+      "type": "mc",
+      "topic": "Trazas terrestres, cobertura y constelaciones",
+      "q": "¿Qué pareja da a la vez mapas nítidos y vigilancia constante?",
+      "opts": [
+        "Satélites polares bajos y satélites GEO",
+        "Un telescopio y un globo",
+        "Dos orbitadores lunares",
+        "Dos satélites GEO"
+      ],
+      "ok": 0,
+      "why": "Las órbitas bajas dan detalle. GEO da una vista que nunca se interrumpe.",
+      "src": "https://science.nasa.gov/mission/landsat-9/",
+      "srcName": "NASA Science: Landsat 9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Desplazamiento de la traza terrestre por órbita",
+      "b": "360° × T/86 164.1 s, hacia el oeste, con un plano fijo en el espacio."
+    },
+    {
+      "f": "Desplazamiento con una órbita de 98.87 min",
+      "b": "24.8°, o unos 2760 km en el ecuador."
+    },
+    {
+      "f": "Latitud más alta de una traza",
+      "b": "i en órbitas prógradas, 180° − i en las retrógradas."
+    },
+    {
+      "f": "Traza terrestre repetida",
+      "b": "Un número entero de órbitas en un número entero de días."
+    },
+    {
+      "f": "Ciclo de repetición de Landsat 9",
+      "b": "233 órbitas en 16 días."
+    },
+    {
+      "f": "Ancho de barrido",
+      "b": "El ancho de la franja que un sensor capta en una pasada."
+    },
+    {
+      "f": "Pasadas para cubrir el ecuador",
+      "b": "Unos 40 075 km/ancho de barrido."
+    },
+    {
+      "f": "Ancho de barrido de Landsat 9",
+      "b": "185 km."
+    },
+    {
+      "f": "Tiempo de revisita",
+      "b": "Cuánto pasa hasta ver de nuevo el mismo lugar."
+    },
+    {
+      "f": "Revisita con N satélites",
+      "b": "Tiempo de repetición/N, si están espaciados uniformemente."
+    },
+    {
+      "f": "Parte de la Tierra a la vista",
+      "b": "(1 − R/r)/2."
+    },
+    {
+      "f": "Vista desde 705 km",
+      "b": "Alrededor del 5 % de la Tierra, hasta el horizonte."
+    },
+    {
+      "f": "Vista desde GEO",
+      "b": "Como máximo el 42 % de la Tierra."
+    },
+    {
+      "f": "Traza terrestre de una órbita inclinada de 24 horas",
+      "b": "Un ocho."
+    },
+    {
+      "f": "Longitud del ecuador",
+      "b": "Unos 40 075 km."
+    },
+    {
+      "f": "Contrapartida de una órbita más alta",
+      "b": "Una vista más amplia pero menos detalle con el mismo instrumento."
+    },
+    {
+      "f": "Landsat 8 y 9 juntos",
+      "b": "El mismo lugar cada 8 días."
+    },
+    {
+      "f": "GOES East y West juntos",
+      "b": "Más de la mitad del globo, sin interrupción."
+    },
+    {
+      "f": "Por qué las trazas se juntan cerca de los polos",
+      "b": "Todos los meridianos se encuentran allí."
+    },
+    {
+      "f": "Constelación de satélites",
+      "b": "Varios satélites colocados para compartir una tarea."
+    }
+  ]
+}

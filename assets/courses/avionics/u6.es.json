@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Qué mide un giroscopio en una unidad de medición inercial?",
+      "opts": [
+        "La velocidad de rotación",
+        "La temperatura",
+        "La altitud",
+        "La velocidad respecto al aire"
+      ],
+      "ok": 0,
+      "why": "Los acelerómetros miden la fuerza específica.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un acelerómetro está quieto sobre una mesa. Marca unos…",
+      "opts": [
+        "2 g",
+        "1 g",
+        "−9.8 g",
+        "0 g"
+      ],
+      "ok": 1,
+      "why": "Siente el empuje de la mesa, no la gravedad en sí.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un sesgo constante del acelerómetro queda sin corregir. Tras el triple de tiempo, el error de posición es…",
+      "opts": [
+        "3 veces mayor",
+        "9 veces mayor",
+        "igual",
+        "6 veces mayor"
+      ],
+      "ok": 1,
+      "why": "e = ½bt², así que 3² = 9.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un sesgo del acelerómetro de 0.02 m/s² dura 100 s. El error de posición es…",
+      "opts": [
+        "2 m",
+        "200 m",
+        "100 m",
+        "1 m"
+      ],
+      "ok": 2,
+      "why": "½ × 0.02 × 100² = 100.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un sesgo de giroscopio de 0.2° por hora dura 5 h. El error de rumbo es…",
+      "opts": [
+        "5.2°",
+        "25°",
+        "0.04°",
+        "1.0°"
+      ],
+      "ok": 3,
+      "why": "0.2 × 5 = 1.0.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un error de reloj de 10 ns da un error de distancia de unos…",
+      "opts": [
+        "3 m",
+        "0.3 m",
+        "30 m",
+        "300 m"
+      ],
+      "ok": 0,
+      "why": "299 792 458 × 10 × 10⁻⁹ = 3.0.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Cuántos satélites necesita como mínimo un receptor para hallar su posición en tres dimensiones y su error de reloj?",
+      "opts": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "ok": 2,
+      "why": "Hay cuatro incógnitas: x, y, z y el tiempo.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Se llama «pseudo» distancia porque aún contiene…",
+      "opts": [
+        "el nombre del piloto",
+        "el error de reloj del receptor",
+        "la velocidad del viento",
+        "un satélite falso"
+      ],
+      "ok": 1,
+      "why": "El mismo error de reloj está en todas las distancias, así que se puede despejar.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un pulso de lidar vuelve tras 1.0 µs. ¿A qué distancia aproximada está el objetivo?",
+      "opts": [
+        "300 m",
+        "1500 m",
+        "15 m",
+        "150 m"
+      ],
+      "ok": 3,
+      "why": "La luz va y vuelve: 300/2.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Qué sensor funciona en Titán sin satélites alrededor?",
+      "opts": [
+        "Un teléfono móvil",
+        "Un receptor ADS-B",
+        "Una unidad de medición inercial",
+        "Un receptor GPS"
+      ],
+      "ok": 2,
+      "why": "No necesita señal externa, pero sus errores crecen.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Por qué se usan juntas la navegación inercial y la navegación por satélite?",
+      "opts": [
+        "Una sustituye a las alas",
+        "Ambas necesitan luz",
+        "Ambas derivan de la misma manera",
+        "Una es suave y rápida, la otra no deriva"
+      ],
+      "ok": 3,
+      "why": "Cada una cubre la debilidad de la otra.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Dónde es menos útil la navegación por satélite?",
+      "opts": [
+        "A 10 km de altitud",
+        "Dentro de un túnel",
+        "Sobre un desierto",
+        "Sobre un océano"
+      ],
+      "ok": 1,
+      "why": "Las señales son débiles y no atraviesan la roca.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Qué usa el lidar para medir distancias?",
+      "opts": [
+        "El tiempo de viaje de la luz láser",
+        "La fuerza de un imán",
+        "La presión del aire",
+        "El sonido del motor"
+      ],
+      "ok": 0,
+      "why": "La distancia es la mitad de c por el tiempo de viaje.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Hallar tu posición solo a partir de la velocidad, el rumbo y el tiempo se llama…",
+      "opts": [
+        "navegación a estima",
+        "muestreo",
+        "calibración",
+        "triangulación"
+      ],
+      "ok": 0,
+      "why": "Todos los errores se acumulan por el camino.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "La NASA dice que el lidar de Dragonfly mide la altitud y la pendiente del terreno y además…",
+      "opts": [
+        "envía datos al Hubble",
+        "mide su propio combustible",
+        "identifica peligros",
+        "cuenta nubes"
+      ],
+      "ok": 2,
+      "why": "Ayuda al giroavión a elegir un lugar de aterrizaje seguro.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Una cámara no ve nada en niebla espesa. Para la navegación, ¿qué conviene hacer?",
+      "opts": [
+        "subir la tasa de fotogramas",
+        "usar dos cámaras idénticas",
+        "volar más rápido",
+        "combinarla con otras clases de sensores"
+      ],
+      "ok": 3,
+      "why": "Sensores distintos fallan en condiciones distintas.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Antes del vuelo, se mide un acelerómetro en posiciones conocidas para hallar su sesgo. Esto es…",
+      "opts": [
+        "calibración",
+        "la validación de la misión",
+        "la integración del bus",
+        "el cifrado"
+      ],
+      "ok": 0,
+      "why": "Después el software resta el sesgo conocido.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Un rumbo está desviado 1.0°. Tras 100 km, la aeronave está fuera de su ruta unos…",
+      "opts": [
+        "0.17 km",
+        "17 km",
+        "10 km",
+        "1.7 km"
+      ],
+      "ok": 3,
+      "why": "100 × sin 1.0° = 1.75.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "Una pendiente sube 1.5 m en 10 m. Su ángulo es de unos…",
+      "opts": [
+        "45°",
+        "1.5°",
+        "8.5°",
+        "15°"
+      ],
+      "ok": 2,
+      "why": "arctan 0.15 = 8.5°.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Sensores de navegación: IMU, GNSS, cámaras y lidar",
+      "q": "¿Qué distancia aproximada recorre la luz en un nanosegundo?",
+      "opts": [
+        "3 mm",
+        "30 cm",
+        "300 m",
+        "3 m"
+      ],
+      "ok": 1,
+      "why": "3 × 10⁸ × 10⁻⁹ = 0.30 m.",
+      "src": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+      "srcName": "NASA Science: Dragonfly completes first simulated flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Lo que mide una IMU",
+      "b": "Velocidad de rotación y fuerza específica."
+    },
+    {
+      "f": "Error de posición por un sesgo del acelerómetro",
+      "b": "½bt²."
+    },
+    {
+      "f": "Error de rumbo por un sesgo del giroscopio",
+      "b": "Sesgo × tiempo."
+    },
+    {
+      "f": "Distancia a partir del tiempo de viaje, solo ida",
+      "b": "c × Δt."
+    },
+    {
+      "f": "Distancia lidar",
+      "b": "c × Δt/2, porque la luz va y vuelve."
+    },
+    {
+      "f": "1 µs de error de reloj",
+      "b": "Unos 300 m de distancia."
+    },
+    {
+      "f": "Satélites necesarios para una posición completa",
+      "b": "Al menos cuatro."
+    },
+    {
+      "f": "Punto fuerte de una IMU",
+      "b": "Rápida, suave y sin necesidad de señal externa."
+    },
+    {
+      "f": "Punto débil de una IMU",
+      "b": "Sus errores crecen con el tiempo."
+    },
+    {
+      "f": "Punto fuerte de la navegación por satélite",
+      "b": "Su error no crece con el tiempo."
+    },
+    {
+      "f": "Punto débil de la navegación por satélite",
+      "b": "Señales débiles que pueden bloquearse o interferirse."
+    },
+    {
+      "f": "Lectura de un acelerómetro en reposo",
+      "b": "1 g hacia arriba."
+    },
+    {
+      "f": "Navegación a estima",
+      "b": "Posición a partir de velocidad, rumbo y tiempo."
+    },
+    {
+      "f": "Calibración",
+      "b": "Comparar un sensor con una referencia conocida."
+    },
+    {
+      "f": "1 mili-g durante 60 s",
+      "b": "17.7 m de error de posición."
+    },
+    {
+      "f": "1 mili-g durante 600 s",
+      "b": "Unos 1.8 km de error de posición."
+    },
+    {
+      "f": "Los sensores de navegación de Dragonfly",
+      "b": "Cámaras, unidades de medición inercial y lidar."
+    },
+    {
+      "f": "Pendiente a partir de dos alturas",
+      "b": "arctan(subida/avance)."
+    },
+    {
+      "f": "84 minutos",
+      "b": "El periodo de la lenta oscilación de los errores inerciales cerca de la Tierra."
+    },
+    {
+      "f": "¿Sesgo o ruido?",
+      "b": "El sesgo no cambia; el ruido varía de una muestra a otra."
+    }
+  ]
+}

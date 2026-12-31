@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "تدفق القص q في جدار رقيق هو…",
+      "opts": [
+        "إجهاد القص مضروبًا في سماكة الجدار",
+        "الإجهاد المباشر مضروبًا في المساحة",
+        "عزم الالتواء مقسومًا على الطول",
+        "إجهاد القص مقسومًا على السماكة"
+      ],
+      "ok": 0,
+      "why": "⁦q = τt⁩، بالنيوتن لكل متر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "جدار سماكته ⁦2 mm⁩ يحمل إجهاد قص ⁦40 MPa⁩. تدفق القص فيه…",
+      "opts": [
+        "⁦8 kN/m⁩",
+        "⁦80 kN/m⁩",
+        "⁦20 kN/m⁩",
+        "⁦80 N/m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦40 × 10⁶ × 0.002 = 80,000 N/m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "في الالتواء الخالص لخلية مغلقة واحدة، يكون تدفق القص حول الجدار…",
+      "opts": [
+        "صفرًا عند الأركان",
+        "أكبر حيث الجدار سميك",
+        "ثابتًا",
+        "أكبر في الأعلى"
+      ],
+      "ok": 2,
+      "why": "يقتضي ذلك اتزان أي قطعة من الجدار.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "في الالتواء الخالص لخلية مغلقة واحدة، يكون إجهاد القص أكبر حيث يكون الجدار…",
+      "opts": [
+        "أرق ما يكون",
+        "أطول ما يكون",
+        "أسمك ما يكون",
+        "منحنيًا"
+      ],
+      "ok": 0,
+      "why": "⁦τ = q/t⁩، وq نفسه في كل مكان.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "مقطع مغلق يحصر ⁦0.10 m²⁩ ويحمل ⁦30 kN·m⁩. تدفق القص فيه…",
+      "opts": [
+        "⁦150 kN/m⁩",
+        "⁦600 kN/m⁩",
+        "⁦300 kN/m⁩",
+        "⁦3 kN/m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦30,000/(2 × 0.10) = 150,000 N/m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "في صيغة Bredt–Batho، A<sub>e</sub> هي…",
+      "opts": [
+        "مساحة لوح كسوة واحد",
+        "مساحة مقطع الجدار نفسه",
+        "مساحة السطح الخارجي",
+        "المساحة التي يحصرها الخط الأوسط للجدار"
+      ],
+      "ok": 3,
+      "why": "هي المساحة داخل الحلقة المغلقة لا مساحة المعدن.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "عند عزم الالتواء وسماكة الجدار نفسيهما، مضاعفة المساحة المحصورة تضرب إجهاد القص في الكسوة في…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦τ = T/(2A<sub>e</sub> t).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "شق أنبوب رقيق مغلق على امتداد طوله يجعل جساءة التوائه…",
+      "opts": [
+        "ترتفع قليلًا",
+        "تبقى كما هي",
+        "تنخفض بمعامل كبير جدًا",
+        "تنخفض إلى النصف تمامًا"
+      ],
+      "ok": 2,
+      "why": "يصبح مقطعًا مفتوحًا بلا تدفق قص حول حلقة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "لماذا تُبنى الأجنحة حول صندوق مغلق؟",
+      "opts": [
+        "لا يمكن أن ينبعج",
+        "ليس فيه إجهاد قص",
+        "يولد أكبر رفع",
+        "يقاوم الالتواء أفضل بكثير من المقطع المفتوح"
+      ],
+      "ok": 3,
+      "why": "المساحة المحصورة تعطي جساءة الالتواء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "معدل التواء ⁦0.01 rad/m⁩ ثابت على مقطع جناح طوله ⁦6 m⁩ يعطي التواءً كليًا قدره…",
+      "opts": [
+        "⁦0.6°⁩",
+        "⁦3.4°⁩",
+        "⁦6.0°⁩",
+        "⁦34°⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.06 rad = 3.44°.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "في صندوق متعدد الخلايا، يجب أن تشترك كل الخلايا في قيمة واحدة من…",
+      "opts": [
+        "تدفق القص",
+        "سماكة الجدار",
+        "المساحة المحصورة",
+        "معدل الالتواء"
+      ],
+      "ok": 3,
+      "why": "يلتوي المقطع كقطعة واحدة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "في عصب مشترك بين خليتين، تدفق القص هو…",
+      "opts": [
+        "ضعف التدفق الأكبر",
+        "الفرق بين تدفقي الخليتين",
+        "صفر دائمًا",
+        "مجموع تدفقي الخليتين"
+      ],
+      "ok": 1,
+      "why": "يسير تدفقا الخليتين هناك في اتجاهين متعاكسين.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "رفع G مع ثبات الشكل الهندسي يجعل معدل الالتواء…",
+      "opts": [
+        "سالبًا",
+        "دون تغيير",
+        "أصغر",
+        "أكبر"
+      ],
+      "ok": 2,
+      "why": "يتناسب ⁦dθ/dz⁩ مع ⁦1/G⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "أنبوب رقيق له ⁦r = 50 mm⁩ و⁦t = 2 mm⁩ و⁦T = 1 kN·m⁩. إجهاد القص فيه نحو…",
+      "opts": [
+        "⁦63.7 MPa⁩",
+        "⁦15.9 MPa⁩",
+        "⁦31.8 MPa⁩",
+        "⁦3.2 MPa⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1000/(2π × 0.05² × 0.002) = 31.8 × 10⁶ Pa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "ينشأ التواء الجناح عندما يؤثر الرفع…",
+      "opts": [
+        "بعيدًا عن مركز القص",
+        "عند مركز القص تمامًا",
+        "عند طرف الجناح فقط",
+        "عند معامل حمل صفر فقط"
+      ],
+      "ok": 0,
+      "why": "القوة مضروبة في الإزاحة عزم التواء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "الرفرفة هي…",
+      "opts": [
+        "اهتزاز متزايد يغذيه جريان الهواء",
+        "نمو بطيء لشق كلال",
+        "انبعاج في عجلات الهبوط",
+        "نوع من تآكل الطلاء"
+      ],
+      "ok": 0,
+      "why": "تساعد جساءة الالتواء الكافية على إبقائها خارج مجال الطيران.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "يمكن أن يحدث انعكاس تأثير الجنيح عندما…",
+      "opts": [
+        "يكون للجناح أضلاع كثيرة جدًا",
+        "يكون تدفق القص ثابتًا",
+        "يلتوي الجناح كثيرًا حتى يفقد الجنيح تأثيره",
+        "يكون الجنيح أشد جساءة من أن يتحرك"
+      ],
+      "ok": 2,
+      "why": "يلغي الالتواء تغير الرفع الناتج عن الجنيح.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "التكامل ∮⁦ds/t⁩ لصندوق مربع ضلعه ⁦0.5 m⁩ وجداره ⁦5 mm⁩ هو…",
+      "opts": [
+        "⁦4⁩",
+        "⁦400⁩",
+        "⁦200⁩",
+        "⁦100⁩"
+      ],
+      "ok": 1,
+      "why": "⁦4 × 0.5/0.005 = 400.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "يزداد J لأنبوب دائري رقيق مغلق مع نصف القطر المتوسط مثل…",
+      "opts": [
+        "⁦r²⁩",
+        "⁦1/r⁩",
+        "⁦r⁩",
+        "⁦r³⁩"
+      ],
+      "ok": 3,
+      "why": "⁦J = 2πr³t.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "الالتواء وتدفق القص في المقاطع المغلقة",
+      "q": "صندوقان لهما المحيط والجدار وعزم الالتواء نفسها. ذو إجهاد القص الأقل هو الذي له…",
+      "opts": [
+        "العصب الأطول",
+        "المساحة المحصورة الأصغر",
+        "الأركان الأشد حدة",
+        "المساحة المحصورة الأكبر"
+      ],
+      "ok": 3,
+      "why": "⁦τ = T/(2A<sub>e</sub> t).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "تدفق القص",
+      "b": "⁦q = τt⁩، بوحدة ⁦N/m⁩."
+    },
+    {
+      "f": "صيغة Bredt–Batho",
+      "b": "⁦T = 2A<sub>e</sub> q⁩ لخلية مغلقة واحدة."
+    },
+    {
+      "f": "معدل الالتواء، خلية واحدة",
+      "b": "⁦dθ/dz = T ∮ds/t/(4A<sub>e</sub>²G).⁩"
+    },
+    {
+      "f": "إجهاد القص في جدار مغلق",
+      "b": "⁦τ = T/(2A<sub>e</sub> t).⁩"
+    },
+    {
+      "f": "معنى A<sub>e</sub>",
+      "b": "المساحة التي يحصرها الخط الأوسط للجدار."
+    },
+    {
+      "f": "تدفق القص في الالتواء الخالص، خلية واحدة",
+      "b": "ثابت حول الجدار."
+    },
+    {
+      "f": "أعلى إجهاد قص في خلية مغلقة",
+      "b": "حيث الجدار أرق ما يكون."
+    },
+    {
+      "f": "J لأنبوب دائري رقيق",
+      "b": "⁦2πr³t.⁩"
+    },
+    {
+      "f": "J لأنبوب دائري مشقوق",
+      "b": "⁦2πrt³/3.⁩"
+    },
+    {
+      "f": "نسبة الجساءة، المغلق إلى المشقوق",
+      "b": "⁦3(r/t)².⁩"
+    },
+    {
+      "f": "عزم الالتواء لعدة خلايا",
+      "b": "⁦T = 2 Σ A<sub>i</sub> q<sub>i</sub>.⁩"
+    },
+    {
+      "f": "شرط تعدد الخلايا",
+      "b": "لكل الخلايا معدل الالتواء نفسه."
+    },
+    {
+      "f": "عصب مشترك بين خليتين",
+      "b": "يحمل الفرق بين تدفقي القص."
+    },
+    {
+      "f": "صندوق الالتواء",
+      "b": "عوارض وكسوة موصولة في مقطع مغلق."
+    },
+    {
+      "f": "مصدر التواء الجناح",
+      "b": "الرفع المؤثر بعيدًا عن مركز القص."
+    },
+    {
+      "f": "الرفرفة",
+      "b": "اهتزاز متزايد يغذيه جريان الهواء."
+    },
+    {
+      "f": "انعكاس تأثير الجنيح",
+      "b": "التواء الجناح يلغي تأثير الجنيح."
+    },
+    {
+      "f": "تدفق القص لصندوق الجناح المثال",
+      "b": "⁦208.3 kN/m⁩ عند ⁦500 kN·m⁩."
+    },
+    {
+      "f": "معامل القص لألومنيوم 7075",
+      "b": "⁦27 GPa⁩ (قيمة من الكتب المقررة)."
+    },
+    {
+      "f": "وحدة ⁦dθ/dz⁩",
+      "b": "⁦rad/m.⁩"
+    }
+  ]
+}

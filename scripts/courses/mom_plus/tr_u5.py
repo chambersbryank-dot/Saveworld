@@ -54,12 +54,12 @@ TR = {
 'A simply supported 6 m beam carries 4 kN/m. M_max is…': (
  'Une poutre de 6 m sur deux appuis porte 4 kN/m. M_max vaut…', 'Una viga simplemente apoyada de 6 m soporta 4 kN/m. M_max es…', 'عارضة بسيطة الارتكاز طولها 6 m تحمل 4 kN/m. ‏M_max…',
  'Una trave appoggiata di 6 m porta 4 kN/m. M_max vale…', 'קורה פשוטה בתמיכה באורך 6 m נושאת 4 kN/m. ‏M_max…'),
-'…and the largest shear in that beam is…': ('…et le plus grand effort tranchant dans cette poutre est…', '…y el mayor cortante en esa viga es…', '…وأكبر قص في تلك العارضة…', '…e il taglio massimo in quella trave è…', '…וכוח הגזירה הגדול ביותר בקורה הזו…'),
+'…and the largest shear in that beam is…': ('Une poutre de 6 m sur deux appuis porte 4 kN/m. Son plus grand effort tranchant vaut…', 'Una viga de 6 m simplemente apoyada soporta 4 kN/m. Su mayor cortante es…', 'عارضة طولها 6 m بسيطة الارتكاز تحمل 4 kN/m. أكبر قص فيها…', 'Una trave di 6 m semplicemente appoggiata porta 4 kN/m. Il suo taglio massimo è…', 'קורה באורך 6 m על שני סמכים נושאת 4 kN/m. כוח הגזירה הגדול ביותר בה הוא…'),
 'V_max = wL/2 at each support': ('V_max = wL/2 à chaque appui', 'V_max = wL/2 en cada apoyo', 'V_max = wL/2 عند كل مسند', 'V_max = wL/2 a ogni appoggio', 'V_max = wL/2 בכל תמיכה'),
 'A 100 × 300 mm rectangle on edge has a section modulus of…': (
  'Un rectangle de 100 × 300 mm sur chant a un module de flexion de…', 'Un rectángulo de 100 × 300 mm de canto tiene un módulo resistente de…', 'مستطيل 100 × 300 mm على حافته معامل مقطعه…',
  'Un rettangolo di 100 × 300 mm di coltello ha un modulo di resistenza di…', 'למלבן 100 × 300 mm על צדו הצר מודול חתך של…'),
-'That beam with M = 18 kN·m has σ_max of…': ('Cette poutre avec M = 18 kN·m a un σ_max de…', 'Esa viga con M = 18 kN·m tiene un σ_max de…', 'تلك العارضة مع M = 18 kN·m قيمة σ_max فيها…', 'Quella trave con M = 18 kN·m ha σ_max di…', 'לקורה הזו עם M = 18 kN·m ‏σ_max של…'),
+'A beam with a section modulus of 1.5 × 10⁶ mm³ carries M = 18 kN·m. Its σ_max is…': ('Une poutre de module de flexion 1,5 × 10⁶ mm³ porte M = 18 kN·m. Son σ_max vaut…', 'Una viga con módulo resistente de 1,5 × 10⁶ mm³ soporta M = 18 kN·m. Su σ_max es…', 'عارضة معامل مقطعها 1.5 × 10⁶ mm³ تحمل M = 18 kN·m. قيمة σ_max فيها…', 'Una trave con modulo di resistenza di 1,5 × 10⁶ mm³ porta M = 18 kN·m. Il suo σ_max è…', 'קורה עם מודול חתך של 1.5 × 10⁶ mm³ נושאת M = 18 kN·m. ה־σ_max שלה הוא…'),
 'A 3 m cantilever carries 5 kN at its tip. The largest moment is…': (
  'Une console de 3 m porte 5 kN à son extrémité. Le moment maximal est…', 'Un voladizo de 3 m soporta 5 kN en su extremo. El momento máximo es…', 'كابولي طوله 3 m يحمل 5 kN عند طرفه. أكبر عزم…',
  'Una mensola di 3 m porta 5 kN all’estremità. Il momento massimo è…', 'זיז באורך 3 m נושא 5 kN בקצהו. המומנט הגדול ביותר…'),

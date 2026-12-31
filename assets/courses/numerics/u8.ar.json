@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تتقدم طريقة أويلر على امتداد…",
+      "opts": [
+        "الميل عند بداية الخطوة",
+        "قطع مكافئ يمر بثلاث نقاط",
+        "الميل عند نهاية الخطوة",
+        "متوسط أربعة ميول"
+      ],
+      "ok": 0,
+      "why": "⁦y + h f(t, y)⁩ تستخدم الميل الابتدائي فقط.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تنصيف الخطوة في طريقة أويلر يقسم الخطأ الكلي على نحو…",
+      "opts": [
+        "⁦16⁩",
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦8⁩"
+      ],
+      "ok": 1,
+      "why": "هي من الرتبة الأولى.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تنصيف الخطوة في RK4 يقسم الخطأ الكلي على نحو…",
+      "opts": [
+        "⁦64⁩",
+        "⁦2⁩",
+        "⁦16⁩",
+        "⁦4⁩"
+      ],
+      "ok": 2,
+      "why": "هي من الرتبة الرابعة: ⁦2⁴ = 16⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تنصيف الخطوة في طريقة هيون يقسم الخطأ الكلي على نحو…",
+      "opts": [
+        "⁦2⁩",
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦4⁩"
+      ],
+      "ok": 3,
+      "why": "هي من الرتبة الثانية: ⁦2² = 4⁩.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "⁦y′ = 2t⁩، ⁦y(0) = 1⁩. خطوة أويلر واحدة بحجم ⁦h = 0.5⁩ تعطي…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1.25⁩",
+        "⁦1.5⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "الميل عند ⁦t = 0⁩ يساوي 0، فلا تتغير y.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "⁦y′ = −3y⁩، ⁦y(0) = 2⁩. خطوة أويلر واحدة بحجم ⁦h = 0.1⁩ تعطي…",
+      "opts": [
+        "⁦2.6⁩",
+        "⁦1.7⁩",
+        "⁦1.4⁩",
+        "⁦0.6⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2 + 0.1 × (−6) = 1.4.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "للمعادلة ⁦y′ = −10y⁩، تكون أويلر الصريحة مستقرة عندما تكون h أقل من…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦2⁩",
+        "⁦10⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2/λ = 2/10.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تعطي أويلر الصريحة على ⁦y′ = −λy⁩ قيمًا تتبدل إشارتها لكنها تصغر. حجم الخطوة…",
+      "opts": [
+        "أكبر من ⁦2/λ⁩",
+        "بين ⁦1/λ⁩ و⁦2/λ⁩",
+        "يساوي 0 بالضبط",
+        "أقل من ⁦1/λ⁩"
+      ],
+      "ok": 1,
+      "why": "يكون المعامل ⁦1 − hλ⁩ عندئذ بين ⁦−1⁩ و0.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "ما الذي يجعل المسألة صلبة؟",
+      "opts": [
+        "أكثر من مجهول واحد",
+        "تغيرات سريعة جدًا وبطيئة جدًا معًا",
+        "قيمة ابتدائية كبيرة",
+        "مدة زمنية طويلة جدًا"
+      ],
+      "ok": 1,
+      "why": "يقيّد الجزء السريع الخطوة الصريحة بعد وقت طويل من تلاشيه.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "للمسائل الصلبة، الاختيار المعتاد هو…",
+      "opts": [
+        "قاعدة شبه المنحرف للبيانات",
+        "أويلر الصريحة بخطوة كبيرة",
+        "طريقة ضمنية",
+        "التنصيف"
+      ],
+      "ok": 2,
+      "why": "تبقى مستقرة مع الخطوات الكبيرة.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "ما ثمن الخطوة الضمنية؟",
+      "opts": [
+        "يجب أن تكون الخطوة أصغر",
+        "يجب حل معادلة في كل مرة",
+        "النتيجة ليست دقيقة أبدًا",
+        "يجب أن يسير الزمن إلى الوراء"
+      ],
+      "ok": 1,
+      "why": "تظهر القيمة الجديدة في الطرفين.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "خطوة أويلر الخلفية واحدة على ⁦y′ = −4y⁩، ⁦y(0) = 1⁩ مع ⁦h = 0.25⁩ تعطي…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.75⁩",
+        "⁦0⁩",
+        "⁦2⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/(1 + 0.25 × 4) = 0.5.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "لحل ⁦y″ = −9y⁩ بأويلر أو RK4، اكتب أولًا…",
+      "opts": [
+        "⁦y = −9v⁩",
+        "⁦v = y²⁩ و⁦v′ = y⁩",
+        "⁦y′ = v⁩ و⁦v′ = −9y⁩",
+        "⁦y′ = −9y⁩"
+      ],
+      "ok": 2,
+      "why": "تصبح معادلة من الرتبة الثانية معادلتين من الرتبة الأولى.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "في RK4، أوزان k₁ وk₂ وk₃ وk₄ هي…",
+      "opts": [
+        "1, 4, 2, 4، مقسومة على 11",
+        "1, 1, 1, 1، مقسومة على 4",
+        "1, 4, 1, 4، مقسومة على 10",
+        "1, 2, 2, 1، مقسومة على 6"
+      ],
+      "ok": 3,
+      "why": "يُحسب ميلا المنتصف مرتين.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "يتناسب الخطأ الموضعي لخطوة أويلر واحدة مع h². لماذا يتناسب الخطأ الكلي مع h؟",
+      "opts": [
+        "الميل يساوي 1 دائمًا",
+        "يلغي التقريب قوة واحدة",
+        "يزداد عدد الخطوات مثل ⁦1/h⁩",
+        "الخطوة الأولى دقيقة دائمًا"
+      ],
+      "ok": 2,
+      "why": "نحو ⁦1/h⁩ خطوة، لكل منها خطأ مثل h²، تتجمع إلى h.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "محاكاة كمية متناقصة تكبر بلا حد. ماذا ينبغي أن تجرب أولًا؟",
+      "opts": [
+        "خطوة أكبر",
+        "خطوة أصغر أو طريقة ضمنية",
+        "زمن بداية مختلف",
+        "أرقام أكثر في المخرجات"
+      ],
+      "ok": 1,
+      "why": "النمو حيث تتناقص القيمة الحقيقية علامة على خطوة غير مستقرة.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "كم مرة في الخطوة تحسب RK4 الميل؟",
+      "opts": [
+        "⁦4⁩",
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦6⁩"
+      ],
+      "ok": 0,
+      "why": "k₁ وk₂ وk₃ وk₄.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "تبرد قهوة وفق ⁦T′ = −0.1(T − 20)⁩ من ⁦90 °C⁩، مع t بالدقائق. خطوة أويلر الأولى بمقدار ⁦1 min⁩ تعطي…",
+      "opts": [
+        "⁦81 °C⁩",
+        "⁦63 °C⁩",
+        "⁦89 °C⁩",
+        "⁦83 °C⁩"
+      ],
+      "ok": 3,
+      "why": "⁦90 − 0.1 × 70 = 83.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "يحتاج نموذج إلى 6 ساعات حساب لكل يوم توقع. بكم مرة يعمل أسرع من الزمن الحقيقي؟",
+      "opts": [
+        "⁦4⁩",
+        "⁦0.25⁩",
+        "⁦24⁩",
+        "⁦6⁩"
+      ],
+      "ok": 0,
+      "why": "⁦24/6 = 4.⁩",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "المعادلات التفاضلية العادية: أويلر ورونغه–كوتا والاستقرار",
+      "q": "كيف تتحقق من حجم الخطوة عندما يكون الجواب الدقيق مجهولًا؟",
+      "opts": [
+        "تنصيف الخطوة ومقارنة النتائج",
+        "إعادة التشغيل بالخطوة نفسها",
+        "رسم القيمة الأولى فقط",
+        "مضاعفة القيمة الابتدائية"
+      ],
+      "ok": 0,
+      "why": "إذا لم تكد النتائج تتغير، فالخطوة صغيرة بما يكفي.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "خطوة أويلر",
+      "b": "⁦y + h f(t, y).⁩"
+    },
+    {
+      "f": "الخطأ الكلي لأويلر",
+      "b": "يتناسب مع h."
+    },
+    {
+      "f": "الخطأ الكلي لطريقة هيون",
+      "b": "يتناسب مع h²."
+    },
+    {
+      "f": "الخطأ الكلي لـRK4",
+      "b": "يتناسب مع h⁴."
+    },
+    {
+      "f": "خطوة RK4",
+      "b": "⁦y + (h/6)(k₁ + 2k₂ + 2k₃ + k₄).⁩"
+    },
+    {
+      "f": "معامل أويلر للمعادلة ⁦y′ = −λy⁩",
+      "b": "⁦1 − hλ.⁩"
+    },
+    {
+      "f": "معامل أويلر الخلفية للمعادلة ⁦y′ = −λy⁩",
+      "b": "⁦1/(1 + hλ).⁩"
+    },
+    {
+      "f": "حد استقرار أويلر الصريحة",
+      "b": "⁦h < 2/λ⁩، للمعادلة ⁦y′ = −λy⁩ مع ⁦λ > 0⁩."
+    },
+    {
+      "f": "أويلر الصريحة دون تبدل الإشارة",
+      "b": "⁦h < 1/λ⁩، للمعادلة ⁦y′ = −λy⁩."
+    },
+    {
+      "f": "مسألة صلبة",
+      "b": "تغيرات سريعة جدًا وبطيئة جدًا في مسألة واحدة."
+    },
+    {
+      "f": "طريقة ضمنية",
+      "b": "تظهر القيمة الجديدة في الطرفين، فتحل كل خطوة معادلة."
+    },
+    {
+      "f": "معادلة تفاضلية عادية من رتبة أعلى",
+      "b": "أعد كتابتها نظامًا من معادلات تفاضلية عادية من الرتبة الأولى."
+    },
+    {
+      "f": "أويلر للمعادلة ⁦y′ = −y⁩ حتى ⁦t = 1⁩، ⁦h = 0.1⁩",
+      "b": "0.34868، مقابل 0.36788."
+    },
+    {
+      "f": "الخطأ الموضعي",
+      "b": "الخطأ المرتكب في خطوة واحدة."
+    },
+    {
+      "f": "الخطأ الكلي",
+      "b": "الخطأ المتراكم على كامل الحساب."
+    },
+    {
+      "f": "طريقة هيون",
+      "b": "متوسط الميلين عند البداية وعند نقطة نهاية أويلر."
+    },
+    {
+      "f": "التحقق من حجم الخطوة",
+      "b": "نصّفه وانظر هل يتغير الجواب."
+    },
+    {
+      "f": "مسألة القيمة الابتدائية",
+      "b": "معادلة تفاضلية عادية معلومة الحالة الابتدائية."
+    },
+    {
+      "f": "مدة توقعات GFS",
+      "b": "حتى 16 يومًا، بأربع عمليات تشغيل في اليوم."
+    },
+    {
+      "f": "حد استقرار أويلر للمعادلة ⁦y′ = −50y⁩",
+      "b": "⁦h < 0.04.⁩"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "¿Cuántos niveles tiene un conversor de 10 bits?",
+      "opts": [
+        "1024",
+        "2048",
+        "100",
+        "512"
+      ],
+      "ok": 0,
+      "why": "2¹⁰ = 1024.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un conversor de 8 bits abarca 5.12 V. Un paso es…",
+      "opts": [
+        "40 mV",
+        "2 mV",
+        "0.64 V",
+        "20 mV"
+      ],
+      "ok": 3,
+      "why": "5.12/256 = 0.020 V.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Cada bit adicional mejora la relación señal-ruido ideal de cuantificación en unos…",
+      "opts": [
+        "6 dB",
+        "10 dB",
+        "20 dB",
+        "1 dB"
+      ],
+      "ok": 0,
+      "why": "SNR = 6.02N + 1.76.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Añade un bit a un conversor y mantén el mismo rango de entrada. El paso…",
+      "opts": [
+        "se duplica",
+        "no cambia",
+        "se reduce a la mitad",
+        "baja a una décima parte"
+      ],
+      "ok": 2,
+      "why": "Hay el doble de niveles.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un mensaje de 480 bits se envía a 1 Mbit/s. Tarda…",
+      "opts": [
+        "48 ms",
+        "0.48 ms",
+        "4.8 ms",
+        "0.048 ms"
+      ],
+      "ok": 1,
+      "why": "480/1 000 000 s.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "En ARINC 429, cada bus tiene…",
+      "opts": [
+        "ningún receptor",
+        "solo dos cajas",
+        "un transmisor y muchos receptores",
+        "muchos transmisores y un receptor"
+      ],
+      "ok": 2,
+      "why": "Una caja que responde lo hace por su propio bus separado.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "En MIL-STD-1553, ¿quién decide cuándo puede hablar un terminal?",
+      "opts": [
+        "El controlador de bus",
+        "Nadie",
+        "El piloto",
+        "Cualquier terminal"
+      ],
+      "ok": 0,
+      "why": "Es un bus de comando y respuesta.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Una señal llega hasta 1 kHz. Para evitar el aliasing, muestréala…",
+      "opts": [
+        "una vez por segundo",
+        "exactamente a 1 kHz",
+        "a más de 2 kHz",
+        "a 500 Hz"
+      ],
+      "ok": 2,
+      "why": "El teorema de muestreo exige más del doble de la frecuencia más alta.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Una vibración de 60 Hz se muestrea 50 veces por segundo. La frecuencia falsa que aparece es…",
+      "opts": [
+        "10 Hz",
+        "25 Hz",
+        "110 Hz",
+        "60 Hz"
+      ],
+      "ok": 0,
+      "why": "60 − 50 = 10.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "¿Qué hace un filtro delante de un conversor?",
+      "opts": [
+        "Convierte números en palabras",
+        "Añade más bits",
+        "Enfría el conversor",
+        "Elimina señales demasiado rápidas para muestrearlas bien"
+      ],
+      "ok": 3,
+      "why": "Una vez que hay un alias en los datos, ningún software puede quitarlo.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "El número binario 1101 es…",
+      "opts": [
+        "1101",
+        "13",
+        "11",
+        "14"
+      ],
+      "ok": 1,
+      "why": "8 + 4 + 1 = 13.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un bit de paridad permite al receptor…",
+      "opts": [
+        "duplicar la tasa de datos",
+        "notar que un solo bit ha cambiado",
+        "saltarse el mensaje",
+        "corregir cualquier número de errores"
+      ],
+      "ok": 1,
+      "why": "Si cambian dos bits, la paridad no lo ve.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un mensaje tiene 1000 bits, de los que 250 son sobrecarga. ¿Qué parte son datos útiles?",
+      "opts": [
+        "25 %",
+        "100 %",
+        "75 %",
+        "80 %"
+      ],
+      "ok": 2,
+      "why": "750/1000 = 0.75.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "¿Qué resolución radiométrica indica la NASA para Landsat 9?",
+      "opts": [
+        "14 bits",
+        "10 bits",
+        "8 bits",
+        "24 bits"
+      ],
+      "ok": 0,
+      "why": "Son 16 384 niveles de brillo.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "¿Cuántas veces más niveles de brillo tiene una imagen de 14 bits que una de 12 bits?",
+      "opts": [
+        "1.17",
+        "16",
+        "2",
+        "4"
+      ],
+      "ok": 3,
+      "why": "2¹⁴/2¹² = 4.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "El bit menos significativo de un conversor te dice…",
+      "opts": [
+        "su velocidad",
+        "el paso más pequeño que puede mostrar",
+        "su voltaje más alto",
+        "su precio"
+      ],
+      "ok": 1,
+      "why": "Los cambios menores que este se pierden.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Una foto de 20 millones de píxeles usa 12 bits para cada uno. Su tamaño en bruto es…",
+      "opts": [
+        "2.4 MB",
+        "30 MB",
+        "240 MB",
+        "20 MB"
+      ],
+      "ok": 1,
+      "why": "20 × 10⁶ × 12/8 = 30 × 10⁶ bytes.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un conversor de 16 bits tiene un ruido eléctrico de 4 pasos. Los dos últimos bits son entonces…",
+      "opts": [
+        "los más exactos",
+        "siempre cero",
+        "el signo",
+        "sobre todo ruido"
+      ],
+      "ok": 3,
+      "why": "Más bits no dan más exactitud cuando el ruido es mayor que un paso.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "¿Por qué se añade una comprobación de redundancia cíclica a un mensaje de datos?",
+      "opts": [
+        "Para ocultar su contenido",
+        "Para acortar el mensaje",
+        "Para detectar errores ocurridos por el camino",
+        "Para darle mayor prioridad"
+      ],
+      "ok": 2,
+      "why": "El receptor repite el cálculo y compara.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    },
+    {
+      "type": "mc",
+      "topic": "Aviónica digital y buses de datos",
+      "q": "Un bus lleva 64 kbit/s y cada mensaje tiene 128 bits. ¿Cuántos mensajes caben en un segundo?",
+      "opts": [
+        "64",
+        "50",
+        "8192",
+        "500"
+      ],
+      "ok": 3,
+      "why": "64 000/128 = 500.",
+      "src": "https://nptel.ac.in/courses/108105132/lesson/45678",
+      "srcName": "NPTEL: Lecture 53 : Analog to Digital Conversion - I"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Niveles de un conversor de N bits",
+      "b": "2 elevado a N."
+    },
+    {
+      "f": "Paso de un conversor",
+      "b": "El fondo de escala dividido entre 2 elevado a N."
+    },
+    {
+      "f": "SNR de cuantificación ideal",
+      "b": "6.02N + 1.76 dB, para una onda sinusoidal a fondo de escala."
+    },
+    {
+      "f": "Tiempo de transmisión",
+      "b": "Los bits divididos entre la tasa de bits."
+    },
+    {
+      "f": "Teorema de muestreo",
+      "b": "Muestrea a más del doble de la frecuencia más alta."
+    },
+    {
+      "f": "Alias",
+      "b": "Una falsa señal lenta creada al muestrear demasiado despacio."
+    },
+    {
+      "f": "Remedio contra el aliasing",
+      "b": "Un filtro antes del conversor."
+    },
+    {
+      "f": "ARINC 429 en una frase",
+      "b": "Un transmisor, muchos receptores, palabras de 32 bits."
+    },
+    {
+      "f": "MIL-STD-1553 en una frase",
+      "b": "Un controlador de bus manda y los terminales responden."
+    },
+    {
+      "f": "Velocidad de MIL-STD-1553",
+      "b": "1 Mbit/s."
+    },
+    {
+      "f": "ARINC 429 rápido",
+      "b": "100 kbit/s."
+    },
+    {
+      "f": "Bit de paridad",
+      "b": "Muestra que un solo bit ha cambiado."
+    },
+    {
+      "f": "CRC",
+      "b": "Comprobación de redundancia cíclica: encuentra errores en un mensaje."
+    },
+    {
+      "f": "Sobrecarga",
+      "b": "Bits que llevan direcciones, comprobaciones y pausas, no datos."
+    },
+    {
+      "f": "12 bits sobre 10 V",
+      "b": "Pasos de 2.44 mV."
+    },
+    {
+      "f": "Una palabra ARINC 429 a alta velocidad",
+      "b": "0.32 ms."
+    },
+    {
+      "f": "Un bit más",
+      "b": "La mitad del paso, 6 dB más de SNR."
+    },
+    {
+      "f": "Resolución radiométrica de Landsat 9",
+      "b": "14 bits, es decir, 16 384 niveles."
+    },
+    {
+      "f": "Resolución frente a exactitud",
+      "b": "Los pasos finos no ayudan si el ruido o el sesgo es mayor."
+    },
+    {
+      "f": "Una banda de Landsat 9 de 14 bits, píxeles de 30 m",
+      "b": "Unos 65 MB antes de comprimir."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "El Δv ideal de una etapa depende de su velocidad de escape de gases y de…",
+      "opts": [
+        "su longitud",
+        "su tiempo de encendido",
+        "su relación de masas",
+        "su empuje"
+      ],
+      "ok": 2,
+      "why": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>). El tiempo de encendido solo importa para las pérdidas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Una relación de masas de e = 2.718 da un Δv cuyo valor es…",
+      "opts": [
+        "la velocidad de escape de gases",
+        "cero",
+        "la velocidad del sonido",
+        "el doble de la velocidad de escape de gases"
+      ],
+      "ok": 0,
+      "why": "ln e = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "La velocidad de escape de gases para I<sub>sp</sub> = 300 s es de unos…",
+      "opts": [
+        "30.6 km/s",
+        "300 m/s",
+        "9.81 km/s",
+        "2.94 km/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "El impulso específico en segundos significa…",
+      "opts": [
+        "el retardo antes de la ignición",
+        "el tiempo para llegar a la órbita",
+        "el empuje por unidad de caudal en peso de propulsante",
+        "cuánto tiempo puede funcionar el motor"
+      ],
+      "ok": 2,
+      "why": "Dividir por g₀ es lo que deja segundos.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Una etapa tiene m₀ = 100 t y m<sub>f</sub> = 20 t. Su relación de masas es…",
+      "opts": [
+        "80",
+        "120",
+        "5",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "¿Qué proporción de propulsante tiene una etapa con una relación de masas de 5?",
+      "opts": [
+        "50 %",
+        "80 %",
+        "20 %",
+        "95 %"
+      ],
+      "ok": 1,
+      "why": "1 − 1/5 = 0.8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Para duplicar Δv con el mismo I<sub>sp</sub>, la relación de masas debe…",
+      "opts": [
+        "reducirse a la mitad",
+        "aumentar en uno",
+        "elevarse al cuadrado",
+        "duplicarse"
+      ],
+      "ok": 2,
+      "why": "ln(x²) = 2 ln x.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "El escalonamiento ayuda sobre todo porque…",
+      "opts": [
+        "suelta depósitos y motores vacíos",
+        "aumenta la velocidad de escape de gases",
+        "enfría los motores",
+        "anula la gravedad"
+      ],
+      "ok": 0,
+      "why": "Las etapas siguientes empujan entonces menos masa muerta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "La pérdida por gravedad es menor cuando el cohete…",
+      "opts": [
+        "pasa menos tiempo subiendo en vertical",
+        "despega de noche",
+        "lleva más carga útil",
+        "quema más despacio"
+      ],
+      "ok": 0,
+      "why": "Se acumula durante el tiempo que se lucha contra la gravedad.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "La mayor parte de la pérdida por resistencia viene de…",
+      "opts": [
+        "la inserción en órbita",
+        "la fase de inercia en el espacio",
+        "la separación de etapas",
+        "la atmósfera baja y densa"
+      ],
+      "ok": 3,
+      "why": "La resistencia crece con la densidad del aire y con el cuadrado de la velocidad.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Llegar a la órbita terrestre baja requiere un Δv de más o menos…",
+      "opts": [
+        "3 km/s",
+        "7.7 km/s exactos",
+        "11.2 km/s",
+        "9.3–10 km/s"
+      ],
+      "ok": 3,
+      "why": "Unos 7.7–7.8 km/s de velocidad, más las pérdidas, menos el impulso del giro de la Tierra.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Un motor tiene ṁ = 200 kg/s y v<sub>e</sub> = 3000 m/s. Su empuje es…",
+      "opts": [
+        "15 kN",
+        "6 MN",
+        "600 kN",
+        "60 kN"
+      ],
+      "ok": 2,
+      "why": "200 × 3000 = 600 000 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Dos etapas dan 3.5 y 4.6 km/s. El Δv ideal total es…",
+      "opts": [
+        "4.05 km/s",
+        "16.1 km/s",
+        "1.1 km/s",
+        "8.1 km/s"
+      ],
+      "ok": 3,
+      "why": "Los valores de Δv se suman. Las relaciones de masas se multiplican.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Un propulsor eléctrico tiene I<sub>sp</sub> = 3000 s y un empuje minúsculo. Es adecuado para…",
+      "opts": [
+        "transferencias lentas en el espacio",
+        "el despegue desde la Tierra",
+        "la primera etapa de un cohete",
+        "un aterrizaje de emergencia"
+      ],
+      "ok": 0,
+      "why": "Usa poco propulsante pero no puede levantar su propio peso.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "¿Por qué la ecuación del cohete usa g₀ incluso en el espacio profundo?",
+      "opts": [
+        "La gravedad es igual en todas partes",
+        "Solo convierte las unidades de I<sub>sp</sub>",
+        "Representa la gravedad local",
+        "Tiene en cuenta la resistencia"
+      ],
+      "ok": 1,
+      "why": "v<sub>e</sub> = I<sub>sp</sub> g₀ es una definición.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Un presupuesto de Δv debe incluir…",
+      "opts": [
+        "cada encendido previsto más un margen",
+        "el coste de la carga útil",
+        "solo el encendido más grande",
+        "solo el lanzamiento"
+      ],
+      "ok": 0,
+      "why": "El mantenimiento de posición y la retirada se olvidan con facilidad.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Lanzar hacia el este ayuda porque…",
+      "opts": [
+        "el viento siempre sopla hacia el este",
+        "la superficie de la Tierra ya se mueve hacia el este",
+        "allí sale el Sol",
+        "allí la gravedad es menor"
+      ],
+      "ok": 1,
+      "why": "El impulso es de unos 465 m/s en el ecuador.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "Añadir carga útil a un cohete, con el mismo propulsante…",
+      "opts": [
+        "aumenta el I<sub>sp</sub>",
+        "aumenta el Δv",
+        "deja el Δv sin cambios",
+        "reduce el Δv"
+      ],
+      "ok": 3,
+      "why": "Las dos masas crecen en la misma cantidad, así que su cociente baja.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "La nave DART de la NASA se lanzó el 24 de noviembre de 2021 (hora del este de EE. UU.) en un…",
+      "opts": [
+        "Saturn V",
+        "SpaceX Falcon 9",
+        "Space Shuttle",
+        "Atlas V"
+      ],
+      "ok": 1,
+      "why": "Salió de la base Vandenberg Space Force Base, en California.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Cohetes, presupuestos de Δv y etapas",
+      "q": "La NASA da unos 22 530 km/h como velocidad de choque de DART. En km/s son unos…",
+      "opts": [
+        "0.63",
+        "6.26",
+        "81.1",
+        "22.5"
+      ],
+      "ok": 1,
+      "why": "22 530/3600 = 6.26.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ecuación del cohete de Tsiolkovski",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Velocidad de escape de gases a partir de I<sub>sp</sub>",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Empuje a partir del caudal másico",
+      "b": "F = ṁ v<sub>e</sub>, con el término de presión incluido en v<sub>e</sub>."
+    },
+    {
+      "f": "Relación de masas",
+      "b": "Masa al encender/masa al agotarse."
+    },
+    {
+      "f": "Fracción de propulsante",
+      "b": "1 − m<sub>f</sub>/m₀."
+    },
+    {
+      "f": "Relación de masas para un Δv requerido",
+      "b": "e^(Δv/(I<sub>sp</sub> g₀))."
+    },
+    {
+      "f": "g₀ en la ecuación del cohete",
+      "b": "9.80665 m/s², una constante fija en todas partes."
+    },
+    {
+      "f": "Δv para I<sub>sp</sub> = 300 s y relación 4",
+      "b": "4.08 km/s."
+    },
+    {
+      "f": "Relación para 9.4 km/s a 350 s",
+      "b": "15.5, es decir, 93.5 % de propulsante."
+    },
+    {
+      "f": "Motivo del escalonamiento",
+      "b": "Dejar de cargar depósitos y motores vacíos."
+    },
+    {
+      "f": "Δv total de un cohete por etapas",
+      "b": "La suma del Δv de cada etapa."
+    },
+    {
+      "f": "Pérdida por gravedad",
+      "b": "Δv gastado en sostener el cohete mientras sube."
+    },
+    {
+      "f": "Pérdida por resistencia",
+      "b": "Δv gastado en atravesar el aire."
+    },
+    {
+      "f": "Δv típico a la órbita baja",
+      "b": "Unos 9.3–10 km/s, pérdidas incluidas."
+    },
+    {
+      "f": "Impulso del giro de la Tierra en el ecuador",
+      "b": "Unos 465 m/s en un lanzamiento hacia el este exacto."
+    },
+    {
+      "f": "Presupuesto de Δv de una misión",
+      "b": "Todas las maniobras sumadas, más un margen."
+    },
+    {
+      "f": "I<sub>sp</sub> alto, empuje bajo",
+      "b": "Propulsión eléctrica. Eficiente pero lenta."
+    },
+    {
+      "f": "I<sub>sp</sub> bajo, empuje alto",
+      "b": "Cohetes químicos. Necesarios para el lanzamiento."
+    },
+    {
+      "f": "Duplicar la relación de masas",
+      "b": "Suma v<sub>e</sub> ln 2 al Δv. No lo duplica."
+    },
+    {
+      "f": "El lanzador de DART",
+      "b": "SpaceX Falcon 9, 24 de noviembre de 2021 (hora del este de EE. UU.)."
+    }
+  ]
+}

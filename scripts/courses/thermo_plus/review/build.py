@@ -3,6 +3,8 @@
 
 Usage from Saveworld: python3 scripts/courses/thermo_plus/review/build.py
 No shared CSS, scripts, other page, or language file is written.
+
+After a rebuild, commit, set BASE in ../wrapup.py to that commit and run it: it adds the films, captions and refreshers.
 """
 from collections import Counter
 from html import escape, unescape
@@ -21,11 +23,6 @@ REMOVE = re.compile(r'<!-- SP-THERMO:([A-Z]+):START -->.*?<!-- SP-THERMO:\1:END 
 SUB = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_([A-Z]/[A-Z](?![A-Za-z])|[A-Z][a-z0-9]*|[a-z0-9]+)')
 PROVIDER = "Jayant K. Singh · IIT Kanpur / NPTEL"
 NPTEL = "https://nptel.ac.in/courses/101104067/lesson/"
-PRINT = {"unit":"Print this unit","course":"Print whole course","answers":"Answers",
-         "practice":"Practice problems","tryit_sol":"Try it: full solution","key":"Quiz answer key",
-         "quiz":"Self-check quiz","cards":"Flashcards","hint":"Hint","watch":"Watch online:",
-         "sources":"Sources","reviewed":"Reviewed","licence":"Free self-study course by Saving Planets · CC BY-NC-SA 4.0",
-         "truth":"True","fals":"False"}
 
 def mark(label, contents):
     return f'<!-- SP-THERMO:{label}:START -->{contents}<!-- SP-THERMO:{label}:END -->'
@@ -162,11 +159,9 @@ def main():
     bank_spec=importlib.util.spec_from_file_location("bank_style",ROOT/"scripts/courses/aero101_bank.py")
     bank_style=importlib.util.module_from_spec(bank_spec)
     bank_spec.loader.exec_module(bank_style)
-    styles=('<link rel="stylesheet" href="assets/courses/print-unit.css?v=20261216d">'
-            '<style id="thermo-check-style">' + bank_style.CHECK_CSS + '</style>')
-    scripts=('<script type="application/json" id="crs-pu-i18n">'+json.dumps(PRINT,ensure_ascii=False)+'</script>'
-             '<script src="assets/courses/print-unit.js?v=20261216d" defer></script>'
-             '<script src="assets/courses/check.js?v=20261216d" defer></script>')
+    # print-unit.css, print-unit.js and their labels come from course_ux.add_print_unit; a second copy here loaded them twice
+    styles=('<style id="thermo-check-style">' + bank_style.CHECK_CSS + '</style>')
+    scripts=('<script src="assets/courses/check.js?v=20261228a" defer></script>')
     head_at='<!-- SPFB:START -->' if '<!-- SPFB:START -->' in s else '</head>'
     body_at='<!-- SPFB-JS:START -->' if '<!-- SPFB-JS:START -->' in s else '</body>'
     s=s.replace(head_at,mark("STYLES",styles)+head_at,1)
@@ -179,6 +174,8 @@ def main():
     BANK.mkdir(parents=True,exist_ok=True)
     for n,bank in banks.items():
         (BANK/f'u{n}.en.json').write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    gl=importlib.util.spec_from_file_location("gl",ROOT/"scripts/glossary_dl.py");g=importlib.util.module_from_spec(gl);gl.loader.exec_module(g)
+    s=g.regroup(s)
     PAGE.write_text(s,encoding='utf-8')
     print("10 units · 30 Try-its · 200 four-choice questions · 200 distinct flashcards · 20 verified video links")
 if __name__=="__main__":main()

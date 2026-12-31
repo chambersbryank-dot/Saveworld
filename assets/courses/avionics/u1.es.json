@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Qué hace verificable un requisito?",
+      "opts": [
+        "Un número, una unidad y una forma de comprobarlo",
+        "Un texto largo y detallado",
+        "Un dibujo del diseño",
+        "El nombre de un proveedor"
+      ],
+      "ok": 0,
+      "why": "Sin eso, nadie puede decir si se cumplió.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Una caja se estima en 8 kg y se le asigna un margen del 25 %. Su asignación es…",
+      "opts": [
+        "6 kg",
+        "8.25 kg",
+        "10 kg",
+        "33 kg"
+      ],
+      "ok": 2,
+      "why": "8 × 1.25 = 10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Una radio debe enviar 200 Mbit/s y puede enviar 260 Mbit/s. Su margen sobre la necesidad es…",
+      "opts": [
+        "60 %",
+        "130 %",
+        "30 %",
+        "23 %"
+      ],
+      "ok": 2,
+      "why": "(260 − 200)/200 = 0.30.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "El lado izquierdo del modelo en V va de…",
+      "opts": [
+        "las operaciones a la retirada",
+        "las pruebas a las operaciones",
+        "las piezas al sistema terminado",
+        "las necesidades al diseño detallado"
+      ],
+      "ok": 3,
+      "why": "Descompone el problema; el lado derecho lo vuelve a armar.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿A qué pregunta responde la validación?",
+      "opts": [
+        "¿Construimos lo correcto?",
+        "¿Escribimos suficientes documentos?",
+        "¿Lo construimos bien?",
+        "¿Nos mantuvimos dentro del presupuesto?"
+      ],
+      "ok": 0,
+      "why": "La verificación comprueba los requisitos; la validación comprueba lo que los usuarios necesitan de verdad.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Qué enunciado es un requisito y no una decisión de diseño?",
+      "opts": [
+        "La antena deberá fabricarla nuestro proveedor",
+        "El software deberá escribirse en C",
+        "El sistema deberá usar una placa de circuito azul",
+        "El sistema deberá medir la altitud con un error de hasta 5 m"
+      ],
+      "ok": 3,
+      "why": "Dice qué se necesita y deja abierto cómo hacerlo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Un estudio de compromiso da al coste un peso de 0.4 y a la seguridad un peso de 0.6. Una opción obtiene 5 en coste y 10 en seguridad. Su total es…",
+      "opts": [
+        "8.0",
+        "15",
+        "6.0",
+        "7.5"
+      ],
+      "ok": 0,
+      "why": "0.4 × 5 + 0.6 × 10 = 8.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "En un estudio de compromiso con cuatro criterios, tres pesos son 0.3, 0.3 y 0.2. El cuarto debe ser…",
+      "opts": [
+        "1.0",
+        "0.2",
+        "0.3",
+        "0.8"
+      ],
+      "ok": 1,
+      "why": "Los pesos deben sumar 1.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Una medida de desempeño técnico es…",
+      "opts": [
+        "un valor clave que se sigue frente a su asignación",
+        "el salario del equipo de pruebas",
+        "una lista de planos terminados",
+        "la fecha del lanzamiento"
+      ],
+      "ok": 0,
+      "why": "La masa, la potencia y la tasa de datos son las típicas.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Tres errores aleatorios independientes son 2, 3 y 6 m. Combinados como raíz de la suma de cuadrados dan…",
+      "opts": [
+        "11 m",
+        "3.7 m",
+        "7 m",
+        "49 m"
+      ],
+      "ok": 2,
+      "why": "√(4 + 9 + 36) = √49 = 7.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Por qué el margen es mayor al principio de un proyecto?",
+      "opts": [
+        "Las primeras piezas son las más pesadas",
+        "Las revisiones prohíben márgenes pequeños",
+        "Las primeras estimaciones son las menos seguras",
+        "Al principio falta dinero"
+      ],
+      "ok": 2,
+      "why": "A medida que el diseño se define, menos puede fallar la estimación.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Cuatro pasos de una cadena tardan 10, 20, 5 y 15 ms, uno tras otro. El retardo total es…",
+      "opts": [
+        "20 ms",
+        "27 ms",
+        "50 ms",
+        "12.5 ms"
+      ],
+      "ok": 2,
+      "why": "10 + 20 + 5 + 15 = 50.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Quién es parte interesada de un satélite meteorológico?",
+      "opts": [
+        "Solo sus dueños",
+        "Solo el equipo de lanzamiento",
+        "Solo la empresa que lo construye",
+        "Cualquiera que lo use, lo pague o se vea afectado por él"
+      ],
+      "ok": 3,
+      "why": "Los meteorólogos y el público también tienen necesidades.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "La NASA indica al menos 400 escenas al día como requisito de Landsat 9. Recoge unas 740. ¿Cuántas veces el requisito es eso aproximadamente?",
+      "opts": [
+        "0.54",
+        "1.35",
+        "3.4",
+        "1.85"
+      ],
+      "ok": 3,
+      "why": "740/400 = 1.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Una asignación de potencia es de 300 W y la estimación sube de 200 W a 240 W. El margen sobre la estimación baja del 50 % al…",
+      "opts": [
+        "40 %",
+        "25 %",
+        "20 %",
+        "10 %"
+      ],
+      "ok": 1,
+      "why": "(300 − 240)/240 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Qué revisión muestra que un diseño detallado está listo para construirse?",
+      "opts": [
+        "La revisión de concepto",
+        "La revisión de diseño crítico",
+        "La revisión de preparación para el lanzamiento",
+        "La revisión anual del presupuesto"
+      ],
+      "ok": 1,
+      "why": "La revisión de diseño preliminar viene antes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Un requisito dice «al menos 0.99». ¿Qué fiabilidad medida no lo cumple?",
+      "opts": [
+        "0.985",
+        "0.999",
+        "0.995",
+        "0.990"
+      ],
+      "ok": 0,
+      "why": "0.985 es menor que 0.99.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "¿Por qué todo requisito debe poder remitirse a una necesidad?",
+      "opts": [
+        "Para que los documentos sean más largos",
+        "Para poder saltarse pruebas",
+        "Para que los costes sigan en secreto",
+        "Para que nada se construya sin una razón"
+      ],
+      "ok": 3,
+      "why": "Un requisito sin una necesidad de origen añade coste y no ayuda a nadie.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "Un pequeño cambio en los pesos invierte al ganador de un estudio de compromiso. ¿Qué debe hacer el equipo?",
+      "opts": [
+        "Quitar los pesos",
+        "Buscar mejores datos y acordar los pesos",
+        "Ignorar el cambio",
+        "Elegir de inmediato la opción más barata"
+      ],
+      "ok": 1,
+      "why": "Las opciones están demasiado cerca para que decidan solo las puntuaciones.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "El ciclo de vida de la ingeniería de sistemas y los requisitos",
+      "q": "A una asignación de masa le queda un 0 % de margen y el hardware aún no se ha construido. ¿Cuál es el riesgo principal?",
+      "opts": [
+        "Las pruebas se vuelven imposibles",
+        "Cualquier aumento incumple el requisito",
+        "La revisión será demasiado corta",
+        "El hardware será demasiado ligero"
+      ],
+      "ok": 1,
+      "why": "Las estimaciones suelen crecer antes de terminar el hardware.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Margen sobre la necesidad",
+      "b": "(Capacidad − necesidad)/necesidad."
+    },
+    {
+      "f": "Asignación con margen",
+      "b": "Estimación × (1 + margen)."
+    },
+    {
+      "f": "Modelo en V, lado izquierdo",
+      "b": "Necesidades, requisitos, arquitectura, diseño."
+    },
+    {
+      "f": "Modelo en V, lado derecho",
+      "b": "Integración, verificación, validación."
+    },
+    {
+      "f": "Un buen requisito",
+      "b": "Necesario, claro, factible y verificable."
+    },
+    {
+      "f": "La verificación en una frase",
+      "b": "¿Se construyó bien?"
+    },
+    {
+      "f": "La validación en una frase",
+      "b": "¿Se construyó lo correcto?"
+    },
+    {
+      "f": "Medida de desempeño técnico (TPM)",
+      "b": "Un valor clave que se sigue frente a su asignación."
+    },
+    {
+      "f": "Puntuación ponderada",
+      "b": "Suma de peso × puntuación."
+    },
+    {
+      "f": "Pesos en un estudio de compromiso",
+      "b": "Deben sumar 1."
+    },
+    {
+      "f": "PDR",
+      "b": "Revisión de diseño preliminar: el diseño puede cumplir los requisitos."
+    },
+    {
+      "f": "CDR",
+      "b": "Revisión de diseño crítico: el diseño está listo para construirse."
+    },
+    {
+      "f": "Errores aleatorios independientes",
+      "b": "Se combinan como raíz de la suma de cuadrados."
+    },
+    {
+      "f": "Retardos en una cadena",
+      "b": "Súmalos."
+    },
+    {
+      "f": "«Deberá»",
+      "b": "La palabra que marca un requisito obligatorio."
+    },
+    {
+      "f": "Trazabilidad",
+      "b": "Cada requisito se vincula a una necesidad y a su comprobación."
+    },
+    {
+      "f": "Requisito y resultado de Landsat 9",
+      "b": "Al menos 400 escenas al día; unas 740 recogidas."
+    },
+    {
+      "f": "Por qué se reducen los márgenes",
+      "b": "Las estimaciones crecen mientras la asignación sigue fija."
+    },
+    {
+      "f": "Parte interesada",
+      "b": "Cualquiera con una necesidad o voz en el sistema."
+    },
+    {
+      "f": "Primer paso de un estudio de compromiso",
+      "b": "Acordar los criterios y sus pesos."
+    }
+  ]
+}

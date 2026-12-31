@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un échantillon immobile est à l’équilibre avec un environnement donné en température, pression et composition. Qu’est-ce qui est nul par convention d’état mort ?",
+      "opts": [
+        "Sa masse",
+        "Son énergie interne absolue",
+        "Son entropie absolue",
+        "Son exergie par rapport à cet environnement"
+      ],
+      "ok": 3,
+      "why": "L’échantillon n’a plus aucun potentiel de travail utile par rapport à cet environnement. Cela ne veut pas dire que son énergie ou son entropie est nulle.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un réservoir à 500 K fournit 250 kJ de chaleur. L’environnement de référence est à 300 K. Quelle exergie accompagne cette chaleur ?",
+      "opts": [
+        "250 kJ",
+        "100 kJ",
+        "150 kJ",
+        "400 kJ"
+      ],
+      "ok": 1,
+      "why": "L’exergie de la chaleur est 250(1 − 300/500) = 100 kJ. Les 250 kJ entiers sont de l’énergie, pas du travail entièrement disponible.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Deux sources à température constante fournissent chacune 100 kJ, l’une à 400 K, l’autre à 600 K. Pour un environnement à 300 K, quel est le rapport entre l’exergie de la chaleur de la source la plus chaude et celle de la plus froide ?",
+      "opts": [
+        "2.0",
+        "1.0",
+        "1.5",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "Leurs exergies sont 100(1 − 300/600) = 50 kJ et 100(1 − 300/400) = 25 kJ. Le rapport est 2.0.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Quelle exergie accompagne 150 kJ de chaleur échangés de façon réversible à la température de l’environnement, 300 K ?",
+      "opts": [
+        "300 kJ",
+        "0 kJ",
+        "75 kJ",
+        "150 kJ"
+      ],
+      "ok": 1,
+      "why": "Le facteur est 1 − 300/300 = 0. De la chaleur à la température de référence ne peut pas fournir de travail, faute d’écart de température avec ce même environnement.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un moteur fournit 12 kJ de travail d’arbre hors d’une frontière d’analyse. Quelle exergie sort avec ce travail ?",
+      "opts": [
+        "0 kJ",
+        "12 kJ",
+        "Moins de 12 kJ, car de la chaleur est toujours perdue en aval.",
+        "Plus de 12 kJ, car une machine peut amplifier le travail."
+      ],
+      "ok": 1,
+      "why": "Le travail d’arbre est déjà du travail utile ; il transporte donc une exergie égale quand il traverse la frontière. Toute dégradation ultérieure a lieu en aval.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un processus produit 0.080 kJ/K d’entropie sur un site dont l’environnement de référence est à 310 K. Quelle exergie détruit-il ?",
+      "opts": [
+        "3 875 kJ",
+        "310 kJ",
+        "24.8 kJ",
+        "0.000258 kJ"
+      ],
+      "ok": 2,
+      "why": "Gouy–Stodola donne l’exergie détruite : T₀ fois la production d’entropie, 310(0.080) = 24.8 kJ.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "De l’entropie est produite dans un appareil en régime permanent à raison de 0.040 kW/K. L’environnement de référence est à 295 K. À quel rythme l’exergie est-elle détruite ?",
+      "opts": [
+        "11.8 kW",
+        "0.040 kW",
+        "7 375 kW",
+        "0.000136 kW"
+      ],
+      "ok": 0,
+      "why": "Multipliez la température de référence par le taux de production d’entropie : 295(0.040) = 11.8 kW. C’est une puissance, pas une quantité d’énergie.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Une boîte isolée contient un petit bloc chaud et un bloc plus froid. Ils échangent de la chaleur à l’intérieur. Par rapport à un environnement extérieur fixe, que se passe-t-il globalement ?",
+      "opts": [
+        "L’énergie se conserve, mais l’exergie baisse, car l’échange irréversible produit de l’entropie.",
+        "L’énergie baisse, tandis que l’exergie augmente, car le bloc froid se réchauffe.",
+        "L’exergie se conserve, car aucune chaleur ne traverse la paroi extérieure de la boîte.",
+        "L’énergie et l’exergie baissent toutes deux de l’énergie qui quitte le bloc chaud."
+      ],
+      "ok": 0,
+      "why": "La frontière extérieure isolée ne transmet ni énergie ni exergie. À l’intérieur, le passage de chaleur sous un écart de température fini produit de l’entropie et détruit de l’exergie.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un écoulement a h = 175 kJ/kg et s = 0.600 kJ/(kg·K). À l’état de l’environnement, ses valeurs de référence sont h₀ = 80 kJ/kg et s₀ = 0.400 kJ/(kg·K), avec T₀ = 300 K. Négligez vitesse et hauteur. Quelle est son exergie physique massique d’écoulement ?",
+      "opts": [
+        "155 kJ/kg",
+        "−35 kJ/kg",
+        "95 kJ/kg",
+        "35 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "Retranchez la pénalité d’entropie de l’écart d’enthalpie : (175 − 80) − 300(0.600 − 0.400) = 95 − 60 = 35 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un écoulement à la température, la pression et la composition de l’environnement se déplace encore à 40 m/s par rapport à lui. À l’altitude de référence, quelle exergie cinétique massique ce mouvement apporte-t-il ?",
+      "opts": [
+        "0.80 kJ/kg",
+        "0 kJ/kg",
+        "1.60 kJ/kg",
+        "800 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "Le terme cinétique dirigé est V²/2 = 800 J/kg = 0.80 kJ/kg. L’état thermodynamique n’efface pas le mouvement par rapport au milieu extérieur.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Une portion d’eau est maintenue immobile à 20.0 m au-dessus de l’altitude de référence. Avec g = 9.81 m/s², quelle est la contribution massique positive de la pesanteur à son exergie ?",
+      "opts": [
+        "0.981 kJ/kg",
+        "196 kJ/kg",
+        "0.196 kJ/kg",
+        "20.0 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Le terme direct d’énergie potentielle est gΔz = 196.2 J/kg, soit 0.1962 kJ/kg par rapport au niveau choisi.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un appareil idéal en régime permanent reçoit 2.0 kg/s à 34 kJ/kg d’exergie d’écoulement et les rejette à 14 kJ/kg. Aucune exergie n’entre ni ne sort avec de la chaleur. Quelle puissance d’arbre maximale peut-on extraire entre ces états ?",
+      "opts": [
+        "96 kW",
+        "20 kW",
+        "40 kW",
+        "68 kW"
+      ],
+      "ok": 2,
+      "why": "Sans destruction, toute la baisse d’exergie de l’écoulement peut devenir du travail d’arbre : 2.0(34 − 14) = 40 kW.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Dans un appareil adiabatique en régime permanent, l’exergie de l’écoulement baisse de 45 kW et le travail d’arbre fourni est de 34 kW. Il n’y a pas d’autre transfert d’exergie. À quel rythme l’exergie est-elle détruite ?",
+      "opts": [
+        "34 kW",
+        "11 kW",
+        "79 kW",
+        "45 kW"
+      ],
+      "ok": 1,
+      "why": "L’écoulement perd 45 kW de potentiel de travail récupérable. Le produit est de 34 kW ; il reste 45 − 34 = 11 kW détruits.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Si l’environnement se réchauffe tout en restant sous la température fixe d’une source chaude, que devient le potentiel de travail d’une quantité fixe de chaleur fournie à cette température ?",
+      "opts": [
+        "Il augmente.",
+        "Il dépasse la chaleur fournie.",
+        "Il reste le même, car la quantité de chaleur ne change pas.",
+        "Il diminue."
+      ],
+      "ok": 3,
+      "why": "Avec un T₀ plus grand et une source à température fixe, le facteur 1 − T₀/T diminue, alors que l’énergie transférée reste la même.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un moteur a un rendement thermique réel de 22%. Le rendement réversible pour les réservoirs et l’usage indiqués est de 40%. Quel est son rendement exergétique par rapport à cette référence ?",
+      "opts": [
+        "55%",
+        "182%",
+        "18%",
+        "62%"
+      ],
+      "ok": 0,
+      "why": "Le rapport de la performance réelle à la performance réversible est 0.22/0.40 = 0.55. L’écart de 18 points de pourcentage n’est pas ce rapport.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Une pompe à chaleur a un COP de chauffage réel de 2.8, contre un COP réversible de 7.0 pour le même usage et les mêmes réservoirs. Quel est son rendement exergétique ?",
+      "opts": [
+        "28%",
+        "42%",
+        "40%",
+        "250%"
+      ],
+      "ok": 2,
+      "why": "Le rapport du COP réel au COP réversible est 2.8/7.0 = 0.40 ; on prend le COP de chauffage dans les deux cas.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Pourquoi une pompe à chaleur peut-elle utiliser moins de travail électrique, énergie de haute qualité, qu’un radiateur à résistance pour chauffer la même pièce ?",
+      "opts": [
+        "Elle n’augmente l’entropie extérieure qu’en rendant le travail électrique négatif.",
+        "Son produit utile est du travail électrique et non de la chaleur intérieure.",
+        "Elle convertit chaque joule de travail électrique en plus d’un joule d’énergie sans autre apport.",
+        "Elle déplace une partie de l’énergie depuis une source plus froide et n’a besoin de travail que pour assurer ce transfert."
+      ],
+      "ok": 3,
+      "why": "La chaleur fournie vient à la fois du travail électrique et de la chaleur prise à la source plus froide. L’énergie se conserve toujours.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Quand la chaleur rejetée par la production d’électricité, utilisée pour le chauffage, compte-t-elle comme un produit utile supplémentaire ?",
+      "opts": [
+        "Seulement si la chaleur rejetée peut être entièrement reconvertie en travail d’arbre.",
+        "Quand un besoin de chaleur proche peut utiliser ce niveau de température et que le système la lui fournit réellement.",
+        "Seulement si la chaleur est fournie exactement à la température extérieure.",
+        "Chaque fois que de la chaleur est rejetée dans l’air ambiant."
+      ],
+      "ok": 1,
+      "why": "La cogénération compte la chaleur utile fournie, pas un rejet non maîtrisé. Un besoin adapté peut profiter d’une chaleur trop tiède pour produire beaucoup de travail.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Une chaleur signée de +100 kJ entre à travers une frontière maintenue à 250 K. L’environnement de référence est à 300 K. Selon le terme signé Q(1 − T₀/T), quel est le transfert d’exergie associé vers le système ?",
+      "opts": [
+        "+100 kJ",
+        "+20 kJ",
+        "−120 kJ",
+        "−20 kJ"
+      ],
+      "ok": 3,
+      "why": "Le facteur est 1 − 300/250 = −0.20. Le signe décrit le transfert d’exergie avec cette convention ; il ne s’agit ni d’une production d’exergie négative ni du signe du transfert d’énergie.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergie : quelle part de l’énergie est utile",
+      "q": "Un gaz entre dans un appareil à vitesse négligeable et à l’altitude de référence. Sa température est celle de l’environnement, mais sa pression est plus élevée. Que conclure de son exergie physique d’écoulement ?",
+      "opts": [
+        "Son exergie est négative, car sa pression est plus élevée.",
+        "L’égalité des températures annule toujours l’exergie d’écoulement.",
+        "Il peut encore fournir du travail utile grâce à son écart de pression.",
+        "Seules des réactions chimiques peuvent fournir du travail utile à la température de l’environnement."
+      ],
+      "ok": 2,
+      "why": "L’égalité thermique supprime l’écart de température, pas l’écart mécanique. Une détente réversible maîtrisée jusqu’à la pression de l’environnement peut fournir du travail.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Environnement de référence",
+      "b": "Milieu fixe servant à juger le travail qu’un système pourrait fournir ; on le définit en général par sa température, sa pression, sa composition et une référence de mouvement."
+    },
+    {
+      "f": "Potentiel de travail à l’état mort",
+      "b": "Un système en équilibre complet avec son milieu de référence n’a plus de potentiel de travail utile, même s’il garde de l’énergie."
+    },
+    {
+      "f": "Qualité de l’énergie",
+      "b": "Des quantités d’énergie égales peuvent avoir des potentiels de travail différents ; pour de la chaleur au-dessus de l’ambiante, tout dépend de sa température par rapport à l’environnement."
+    },
+    {
+      "f": "Facteur d’exergie de la chaleur",
+      "b": "À une frontière de température constante T, la chaleur transporte de l’exergie dans la proportion signée 1 − T₀/T."
+    },
+    {
+      "f": "Transfert de chaleur à la température ambiante",
+      "b": "La chaleur échangée à la température de référence ne transporte aucune exergie, même si elle transporte de l’énergie."
+    },
+    {
+      "f": "Facteur signé de la chaleur sous l’ambiante",
+      "b": "Pour T inférieure à T₀, le facteur de la chaleur est négatif ; son signe n’est pas celui de la production d’entropie."
+    },
+    {
+      "f": "Exergie du travail d’arbre et du travail électrique",
+      "b": "Le travail utile a déjà la qualité du travail ; son transfert d’exergie est donc égal au travail transféré, dans le même sens."
+    },
+    {
+      "f": "Exergie détruite et exergie rejetée",
+      "b": "La destruction vient de l’irréversibilité. L’exergie qui sort avec un écoulement ou du travail est un transfert ; elle n’est pas d’office détruite à l’intérieur."
+    },
+    {
+      "f": "Relation de Gouy–Stodola",
+      "b": "L’exergie détruite est la température de l’environnement de référence multipliée par l’entropie produite dans la frontière indiquée."
+    },
+    {
+      "f": "Termes mécaniques de l’exergie d’écoulement",
+      "b": "L’énergie cinétique dirigée et l’énergie de pesanteur comptent directement, V²/2 et gΔz par rapport à leurs références."
+    },
+    {
+      "f": "Partie non mécanique de l’exergie physique d’écoulement",
+      "b": "Le terme (h − h₀) − T₀(s − s₀) représente l’écart de température et de pression d’un écoulement de même composition."
+    },
+    {
+      "f": "Écart de pression seul",
+      "b": "Un système à la température ambiante mais pas à la pression ambiante peut garder un potentiel de travail ; une seule propriété commune ne suffit pas à l’équilibre complet."
+    },
+    {
+      "f": "Référence du travail réversible",
+      "b": "Le plus grand travail utile fourni, ou le plus petit travail utile à fournir, pour des états, des conditions et une tâche donnés, quand les irréversibilités disparaissent."
+    },
+    {
+      "f": "Bilan exergétique produit–ressource",
+      "b": "Classez l’exergie utile recherchée comme produit, et l’exergie dépensée pour l’obtenir comme ressource. Il faut préciser les frontières et le produit visé."
+    },
+    {
+      "f": "Rendement exergétique d’un moteur",
+      "b": "Comparez les rendements thermiques réel et réversible pour les mêmes conditions de chaleur reçue et de réservoirs : on situe ainsi la performance par rapport à la limite."
+    },
+    {
+      "f": "Rendement exergétique d’une pompe à chaleur",
+      "b": "Comparez les COP de chauffage réel et réversible pour la même tâche et les mêmes températures ; les deux doivent compter le même produit."
+    },
+    {
+      "f": "Récupérer une chaleur utile à basse température",
+      "b": "Une chaleur au potentiel de travail modeste peut répondre à un vrai besoin à plus basse température et réduire ainsi le recours à une énergie de plus haute qualité."
+    },
+    {
+      "f": "Intérêt de la cogénération",
+      "b": "Une installation peut fournir du travail et de la chaleur utile à partir d’un même apport si un utilisateur proche peut vraiment recevoir la chaleur à sa température de livraison."
+    },
+    {
+      "f": "Pourquoi le refroidissement d’une source finie exige une intégrale",
+      "b": "L’exergie par unité de chaleur baisse à mesure que la source refroidit ; un facteur unique à la température de départ surestime le travail disponible."
+    },
+    {
+      "f": "Changement de référence d’exergie",
+      "b": "Un même écoulement peut avoir un potentiel de travail calculé différent si l’environnement de référence change ; les comparaisons exigent des références cohérentes."
+    }
+  ]
+}

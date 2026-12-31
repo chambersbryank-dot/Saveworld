@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "מה מבדיל זורם ממוצק?",
+      "opts": [
+        "הוא תמיד ממלא את כל הכלי.",
+        "הוא ממשיך להתעוות תחת כל מאמץ גזירה, קטן ככל שיהיה.",
+        "הוא אינו יכול לשאת שום מאמץ לחיצה.",
+        "אין לו מסה ליחידת נפח במנוחה."
+      ],
+      "ok": 1,
+      "why": "מוצק יכול לשאת מאמץ גזירה במנוחה. זורם ממשיך להתעוות כל עוד הגזירה פועלת.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "בזורם ניוטוני מאמץ הגזירה פרופורציוני…",
+      "opts": [
+        "לעיבור הגזירה עצמו",
+        "לקצב עיבור הגזירה, ⁦du/dy⁩",
+        "ללחץ הסטטי",
+        "לריבוע המהירות"
+      ],
+      "ok": 1,
+      "why": "חוק הצמיגות של ניוטון הוא ⁦τ = μ du/dy⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "זורם עם ⁦μ = 0.020 kg/(m·s)⁩ ממלא מרווח של ⁦1.0 mm⁩. קיר אחד קבוע והאחר נע במהירות ⁦3.0 m/s⁩. מהו מאמץ הגזירה?",
+      "opts": [
+        "⁦60 Pa⁩",
+        "⁦6.0 Pa⁩",
+        "⁦0.060 Pa⁩",
+        "⁦600 Pa⁩"
+      ],
+      "ok": 0,
+      "why": "⁦du/dy = 3.0/0.0010 = 3000 s⁻¹⁩, ולכן ⁦τ = 0.020 × 3000 = 60 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "מהן יחידות ה־SI של הצמיגות הקינמטית?",
+      "opts": [
+        "⁦kg/(m·s)⁩",
+        "⁦m²/s⁩",
+        "⁦N·s/m²⁩",
+        "⁦kg/m³⁩"
+      ],
+      "ok": 1,
+      "why": "ν ⁦=⁩ μ/ρ, ומתקיים ⁦[kg/(m·s)] ÷ [kg/m³] = m²/s⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "לשמן כובד סגולי ⁦SG = 0.85⁩, ביחס למים בצפיפות ⁦998 kg/m³⁩. צפיפותו היא בערך…",
+      "opts": [
+        "⁦848 kg/m³⁩",
+        "⁦850 g/m³⁩",
+        "⁦998 kg/m³⁩",
+        "⁦1174 kg/m³⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ρ = SG × ρ<sub>water</sub> = 0.85 × 998 = 848 kg/m³.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "מקטינים בחצי את הקוטר הפנימי של צינור. העלייה הנימית של אותו נוזל תהיה…",
+      "opts": [
+        "ללא שינוי",
+        "מחצית",
+        "פי שניים",
+        "פי ארבעה"
+      ],
+      "ok": 2,
+      "why": "⁦h = 4σ cos θ/(ρgD)⁩, ולכן h פרופורציוני ל־⁦1/D⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "נוזל שזווית המגע שלו גדולה מ־⁦90°⁩…",
+      "opts": [
+        "רותח בדופן הצינור",
+        "נשאר בדיוק באותו מפלס בכל צינור",
+        "עולה מעל המפלס החיצוני בצינור דק",
+        "יורד מתחת למפלס החיצוני בצינור דק"
+      ],
+      "ok": 3,
+      "why": "cos θ שלילי, ולכן h שלילי: שקיעה נימית, כמו כספית בזכוכית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "קוויטציה מתחילה כשהלחץ המוחלט המקומי יורד בערך אל…",
+      "opts": [
+        "הלחץ הדינמי של הזרימה",
+        "הלחץ האטמוספרי",
+        "לחץ מדיד אפס",
+        "לחץ האדים של הנוזל"
+      ],
+      "ok": 3,
+      "why": "בלחץ האדים הנוזל רותח בלי שום חימום, ונוצרות בועות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "כשהטמפרטורה עולה, הצמיגות של נוזל כמו מים בדרך כלל…",
+      "opts": [
+        "נשארת קבועה",
+        "עולה",
+        "מתאפסת ב־⁦50 °C⁩",
+        "יורדת"
+      ],
+      "ok": 3,
+      "why": "מולקולות חמות יותר מחליקות זו על פני זו בקלות רבה יותר, ולכן נוזלים נעשים פחות צמיגים בחימום.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "כשהטמפרטורה עולה, הצמיגות של גז כמו אוויר בדרך כלל…",
+      "opts": [
+        "משנה סימן",
+        "נשארת קבועה",
+        "עולה",
+        "יורדת"
+      ],
+      "ok": 2,
+      "why": "בגז הצמיגות נובעת ממולקולות שמעבירות תנע בין שכבות, ומולקולות מהירות יותר מעבירות יותר.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "צבע נעשה דליל יותר ככל שמורחים אותו מהר יותר. להתנהגות הזאת קוראים…",
+      "opts": [
+        "הידללות בגזירה",
+        "חסרת צמיגות",
+        "ניוטונית",
+        "התעבות בגזירה"
+      ],
+      "ok": 0,
+      "why": "הצמיגות הנראית שלו יורדת כשקצב הגזירה עולה, ולכן זהו זורם לא־ניוטוני המידלל בגזירה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "הנחת הרצף סבירה כאשר…",
+      "opts": [
+        "הזרימה גדולה בהרבה מהמרווח בין המולקולות",
+        "הלחץ זהה בכל מקום",
+        "הזרימה למינרית ולא טורבולנטית",
+        "הזורם הוא נוזל ולא גז"
+      ],
+      "ok": 0,
+      "why": "אז התכונות בנקודה הן ממוצע על מספר עצום של מולקולות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "למים μ גדול משל האוויר אך ν קטן יותר. מדוע?",
+      "opts": [
+        "למים אין מתח פנים.",
+        "המים צפופים הרבה פחות מהאוויר.",
+        "המים צפופים בהרבה מהאוויר.",
+        "אוויר הוא זורם לא־ניוטוני."
+      ],
+      "ok": 2,
+      "why": "ν ⁦=⁩ μ/ρ. צפיפות המים גדולה בערך פי 800 מזו של האוויר, וזה גובר על ה־μ הגדול יותר שלהם.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "תנאי אי־ההחלקה אומר שבקיר מוצק יש לזורם…",
+      "opts": [
+        "המהירות הגבוהה ביותר שלו",
+        "מאמץ גזירה אפס",
+        "אותה מהירות כמו לקיר",
+        "לחץ אפס"
+      ],
+      "ok": 2,
+      "why": "הזורם הנוגע בקיר נע יחד איתו. זה מה שיוצר שם את מפל המהירות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "מקטינים בחצי את עובי השכבה בין שני לוחות באותה מהירות לוח. מאמץ הגזירה יהיה…",
+      "opts": [
+        "מחצית",
+        "ללא שינוי",
+        "פי שניים",
+        "רבע"
+      ],
+      "ok": 2,
+      "why": "⁦τ = μU/h⁩, ולכן הוא פרופורציוני ל־⁦1/h⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "מהי קפיצת הלחץ על פני השטח של טיפת מים כדורית בקוטר ⁦1.0 mm (σ = 0.0728 N/m)⁩?",
+      "opts": [
+        "⁦72.8 Pa⁩",
+        "⁦0.291 Pa⁩",
+        "⁦29.1 kPa⁩",
+        "⁦291 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "בטיפה ⁦Δp = 4σ/D = 4 × 0.0728/0.0010 = 291 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "איזה נוזל צפוף אך לא צמיג במיוחד?",
+      "opts": [
+        "דבש",
+        "כספית",
+        "שמן מנוע",
+        "גליצרין"
+      ],
+      "ok": 1,
+      "why": "צפיפות וצמיגות הן תכונות נפרדות. כספית צפופה פי 13.6 ממים, ובכל זאת זורמת בקלות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "באזורי הקטבים מי הים שעל פני השטח שוקעים בעיקר משום שהם נעשים…",
+      "opts": [
+        "קרים ומלוחים יותר, ולכן צפופים יותר",
+        "רוויים באוויר",
+        "צמיגים יותר ממי העומק",
+        "חמים ומתוקים יותר, ולכן קלים יותר"
+      ],
+      "ok": 0,
+      "why": "קרח ים משאיר את המלח מאחור. המים הקרים והמלוחים שנותרים צפופים יותר ושוקעים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "למאמץ גזירה אותן יחידות כמו…",
+      "opts": [
+        "לצמיגות דינמית",
+        "ללחץ",
+        "לכוח",
+        "למפל מהירות"
+      ],
+      "ok": 1,
+      "why": "שניהם כוח ליחידת שטח, ⁦N/m² = Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "תכונות זורמים: צפיפות, צמיגות ומתח פנים",
+      "q": "חרק קטן יכול לעמוד על בריכה בעיקר בזכות…",
+      "opts": [
+        "ציפה",
+        "לחץ אדים",
+        "צמיגות",
+        "מתח פנים"
+      ],
+      "ok": 3,
+      "why": "פני המים שוקעים מעט אך אינם נפרצים, והמתח שלהם מספק כוח כלפי מעלה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מהו זורם?",
+      "b": "חומר המתעוות ברציפות תחת כל מאמץ גזירה, קטן ככל שיהיה."
+    },
+    {
+      "f": "הנחת הרצף",
+      "b": "מתייחסים לזורם כרציף, כך שצפיפות, מהירות ולחץ קיימים בכל נקודה."
+    },
+    {
+      "f": "חוק הצמיגות של ניוטון",
+      "b": "⁦τ = μ du/dy⁩"
+    },
+    {
+      "f": "צמיגות דינמית: סימון ויחידות SI",
+      "b": "μ, ביחידות ⁦kg/(m·s)⁩, זהה ל־Pa·s."
+    },
+    {
+      "f": "צמיגות קינמטית: נוסחה ויחידות SI",
+      "b": "ν ⁦=⁩ μ/ρ, ביחידות ⁦m²/s⁩."
+    },
+    {
+      "f": "כובד סגולי",
+      "b": "⁦SG = ρ/ρ<sub>water</sub>⁩. אין לו יחידות."
+    },
+    {
+      "f": "צפיפות המים ב־⁦20 °C⁩",
+      "b": "⁦998 kg/m³⁩"
+    },
+    {
+      "f": "צפיפות האוויר ב־⁦15 °C⁩ ובלחץ של פני הים",
+      "b": "⁦1.225 kg/m³⁩"
+    },
+    {
+      "f": "עלייה נימית בצינור עגול",
+      "b": "⁦h = 4σ cos θ/(ρgD)⁩"
+    },
+    {
+      "f": "מתי העלייה הנימית שלילית?",
+      "b": "כשזווית המגע גדולה מ־⁦90°⁩, כמו כספית על זכוכית."
+    },
+    {
+      "f": "קפיצת הלחץ על פני טיפה",
+      "b": "⁦Δp = 4σ/D⁩: הלחץ הפנימי גבוה יותר."
+    },
+    {
+      "f": "לחץ אדים",
+      "b": "הלחץ המוחלט שבו נוזל רותח בטמפרטורה הנוכחית שלו."
+    },
+    {
+      "f": "קוויטציה במשפט אחד",
+      "b": "בועות אדים נוצרות במקום שבו הלחץ יורד ללחץ האדים, ואז קורסות ועלולות לפגוע במתכת."
+    },
+    {
+      "f": "תנאי אי־החלקה",
+      "b": "זורם הנוגע בקיר נע במהירות הקיר."
+    },
+    {
+      "f": "זורם מידלל בגזירה",
+      "b": "הצמיגות הנראית שלו יורדת כשקצב הגזירה עולה, כמו בצבעים רבים."
+    },
+    {
+      "f": "זורם מתעבה בגזירה",
+      "b": "הצמיגות הנראית שלו עולה עם קצב הגזירה, כמו בתערובת סמיכה של קורנפלור ומים."
+    },
+    {
+      "f": "איך חימום משנה את הצמיגות של נוזל?",
+      "b": "הוא מוריד אותה."
+    },
+    {
+      "f": "איך חימום משנה את הצמיגות של גז?",
+      "b": "הוא מעלה אותה."
+    },
+    {
+      "f": "מאמץ הגזירה בשכבה דקה בין לוחות",
+      "b": "⁦τ = μU/h⁩, עבור פרופיל מהירות לינארי."
+    },
+    {
+      "f": "מה מניע את המסוע האוקייני העמוק?",
+      "b": "הפרשי צפיפות הנקבעים על ידי טמפרטורה ומליחות."
+    }
+  ]
+}

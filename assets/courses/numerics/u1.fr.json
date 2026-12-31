@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Une valeur exacte est 50 et une approximation est 49. L’erreur relative est…",
+      "opts": [
+        "0.05",
+        "0.98",
+        "1",
+        "0.02"
+      ],
+      "ok": 3,
+      "why": "|49 − 50|/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "L’epsilon machine en double précision est…",
+      "opts": [
+        "2⁻⁵²",
+        "2⁻²³",
+        "2⁻⁶⁴",
+        "10⁻³²"
+      ],
+      "ok": 0,
+      "why": "Il vaut environ 2.22 × 10⁻¹⁶, l’écart entre 1 et le nombre juste au-dessus.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Combien de chiffres significatifs, environ, la simple précision stocke-t-elle ?",
+      "opts": [
+        "16",
+        "7",
+        "32",
+        "3"
+      ],
+      "ok": 1,
+      "why": "Son epsilon machine est 1.19 × 10⁻⁷.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Pourquoi un ordinateur ne peut-il pas stocker 0.1 exactement en virgule flottante binaire ?",
+      "opts": [
+        "Il est plus petit que l’epsilon machine",
+        "C’est une puissance négative de dix",
+        "Son écriture binaire ne finit jamais",
+        "Sa valeur déborde de la mémoire"
+      ],
+      "ok": 2,
+      "why": "Seules les fractions dont le dénominateur est une puissance de 2 se terminent en binaire.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "L’annulation catastrophique se produit quand on…",
+      "opts": [
+        "soustrait deux nombres presque égaux",
+        "divise par une puissance de deux",
+        "multiplie deux petits nombres",
+        "additionne deux grands nombres positifs"
+      ],
+      "ok": 0,
+      "why": "Les premiers chiffres s’annulent et il ne reste que les chiffres arrondis.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Quelle réécriture évite l’annulation dans √(x + 1) − √x pour x grand ?",
+      "opts": [
+        "1/(√(x + 1) − √x)",
+        "√(2x + 1)",
+        "1/(√(x + 1) + √x)",
+        "√(x + 1) × √x"
+      ],
+      "ok": 2,
+      "why": "Multipliez et divisez par la somme ; la nouvelle forme ne fait qu’additionner.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "L’erreur de troncature vient…",
+      "opts": [
+        "du stockage binaire des nombres",
+        "d’unités mal choisies",
+        "de l’arrêt trop tôt d’un processus infini",
+        "d’une mauvaise lecture d’un instrument"
+      ],
+      "ok": 2,
+      "why": "Couper une série de Taylor en est le cas classique.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "L’erreur de e^x ≈ 1 + x pour x petit est d’environ…",
+      "opts": [
+        "x",
+        "1/x",
+        "x³",
+        "x²/2"
+      ],
+      "ok": 3,
+      "why": "C’est le premier terme omis de la série de Taylor.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Avec e^x ≈ 1 + x en x = 0.01, l’erreur est d’environ…",
+      "opts": [
+        "1 × 10⁻²",
+        "1 × 10⁻⁶",
+        "5 × 10⁻⁵",
+        "5 × 10⁻³"
+      ],
+      "ok": 2,
+      "why": "0.01²/2 = 5 × 10⁻⁵.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Une approximation a une erreur relative de 3 × 10⁻⁵. À combien de chiffres significatifs, environ, peut-on se fier ?",
+      "opts": [
+        "1 à 2",
+        "9 à 10",
+        "15 à 16",
+        "4 à 5"
+      ],
+      "ok": 3,
+      "why": "Une erreur relative de 10⁻⁵ correspond à environ 5 chiffres.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Quand l’erreur relative n’est-elle pas définie ?",
+      "opts": [
+        "Quand les nombres sont très grands",
+        "Quand la valeur exacte est 0",
+        "Quand la valeur exacte est négative",
+        "Quand les unités ne sont pas SI"
+      ],
+      "ok": 1,
+      "why": "Elle divise par la taille de la valeur exacte.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Que donne 0.1 + 0.2 − 0.3 en double précision ?",
+      "opts": [
+        "Exactement 0.1",
+        "Exactement 0",
+        "Un message d’erreur",
+        "Un nombre minuscule mais non nul"
+      ],
+      "ok": 3,
+      "why": "Le résultat vaut environ 5.55 × 10⁻¹⁷, car les données étaient déjà arrondies.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Passer de la double à la simple précision multiplie la mémoire de chaque nombre par…",
+      "opts": [
+        "1",
+        "1/2",
+        "1/4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "La double précision utilise 64 bits et la simple 32 bits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "En double précision, combien vaut 1 + 10⁻²⁰ ?",
+      "opts": [
+        "0",
+        "Exactement 1",
+        "10⁻²⁰",
+        "1.00000000000000000001"
+      ],
+      "ok": 1,
+      "why": "10⁻²⁰ est bien en dessous de l’epsilon machine, donc la somme est arrondie à 1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Une somme des n premiers termes d’une série a une erreur de 10⁻⁴ due à la troncature et de 10⁻¹⁵ due à l’arrondi. Qu’est-ce qui aide le plus ?",
+      "opts": [
+        "Prendre moins de termes",
+        "Arrondir d’abord chaque terme",
+        "Ajouter des termes",
+        "Utiliser une précision plus élevée"
+      ],
+      "ok": 2,
+      "why": "L’erreur de troncature est la plus grande, donc réduisez-la d’abord.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "La série de Taylor de f autour de x utilise les valeurs…",
+      "opts": [
+        "de f et de ses dérivées en x",
+        "de f en beaucoup de points dispersés",
+        "des intégrales de f de 0 à x",
+        "des racines de f près de x"
+      ],
+      "ok": 0,
+      "why": "Chaque terme est une dérivée en x multipliée par une puissance de h.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Une longueur exacte est 2.000 m et la longueur calculée est 2.004 m. L’erreur absolue est…",
+      "opts": [
+        "0.004 m",
+        "0.002 m",
+        "2.002 m",
+        "0.4 m"
+      ],
+      "ok": 0,
+      "why": "C’est |2.004 − 2.000|, dans l’unité de la grandeur.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Deux nombres coïncident sur 12 chiffres. On les soustrait en arithmétique à 16 chiffres. Combien de chiffres corrects reste-t-il, environ ?",
+      "opts": [
+        "4",
+        "12",
+        "16",
+        "28"
+      ],
+      "ok": 0,
+      "why": "16 − 12 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Le calcul d’essai à 3 km de la NOAA utilisait des nombres de 32 bits pour la dynamique atmosphérique. Quel en est le principal avantage ?",
+      "opts": [
+        "Une série de Taylor plus longue",
+        "Moins de mémoire et, en général, des calculs plus rapides",
+        "Aucune erreur d’arrondi",
+        "Plus de chiffres corrects dans chaque résultat"
+      ],
+      "ok": 1,
+      "why": "Chaque nombre de 32 bits prend la moitié de la place d’un nombre de 64 bits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Erreurs, nombres à virgule flottante et séries de Taylor",
+      "q": "Combien de fois l’epsilon de la simple précision est-il plus grand que celui de la double précision ?",
+      "opts": [
+        "2²³",
+        "10³",
+        "2",
+        "2²⁹"
+      ],
+      "ok": 3,
+      "why": "2⁻²³/2⁻⁵² = 2²⁹, environ 540 millions.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de l’erreur absolue",
+      "b": "|approché − exact|."
+    },
+    {
+      "f": "Formule de l’erreur relative",
+      "b": "|approché − exact|/|exact|, quand la valeur exacte n’est pas 0."
+    },
+    {
+      "f": "Epsilon machine, double précision",
+      "b": "2⁻⁵² ≈ 2.22 × 10⁻¹⁶."
+    },
+    {
+      "f": "Epsilon machine, simple précision",
+      "b": "2⁻²³ ≈ 1.19 × 10⁻⁷."
+    },
+    {
+      "f": "Chiffres en double précision",
+      "b": "Environ 16."
+    },
+    {
+      "f": "Chiffres en simple précision",
+      "b": "Environ 7."
+    },
+    {
+      "f": "Annulation catastrophique",
+      "b": "Perte de chiffres quand on soustrait deux nombres presque égaux."
+    },
+    {
+      "f": "Remède à l’annulation",
+      "b": "Récrire la formule pour qu’elle additionne au lieu de soustraire."
+    },
+    {
+      "f": "Erreur de troncature",
+      "b": "Erreur due à l’arrêt anticipé d’un processus infini."
+    },
+    {
+      "f": "Erreur d’arrondi",
+      "b": "Erreur due au stockage d’un nombre avec peu de chiffres."
+    },
+    {
+      "f": "Série de Taylor, trois premiers termes",
+      "b": "f(x) + h f′(x) + (h²/2) f″(x)."
+    },
+    {
+      "f": "Premier terme omis",
+      "b": "Une bonne estimation de l’erreur quand les termes diminuent vite."
+    },
+    {
+      "f": "Pourquoi 0.1 n’est pas exact",
+      "b": "Son écriture binaire ne finit jamais."
+    },
+    {
+      "f": "0.1 + 0.2 − 0.3 en double précision",
+      "b": "Environ 5.55 × 10⁻¹⁷."
+    },
+    {
+      "f": "IEEE 754",
+      "b": "La norme des nombres à virgule flottante."
+    },
+    {
+      "f": "Bits d’un nombre en double précision",
+      "b": "64."
+    },
+    {
+      "f": "Bits d’un nombre en simple précision",
+      "b": "32."
+    },
+    {
+      "f": "Erreur de e^0.1 ≈ 1.1",
+      "b": "0.00517."
+    },
+    {
+      "f": "Erreur relative de 22/7 pour π",
+      "b": "4.02 × 10⁻⁴."
+    },
+    {
+      "f": "Ce que signifie une erreur relative de 10⁻⁵",
+      "b": "Environ 5 chiffres significatifs sont justes."
+    }
+  ]
+}

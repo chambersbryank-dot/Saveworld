@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "η_p = …",
-   "opts": [
-    "2/(1 + V_e/V₀)",
-    "V_e/V₀",
-    "1 − V₀/V_e",
-    "FV_e"
-   ],
-   "ok": 0,
-   "why": "Froude.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Unités de la poussée spécifique…",
-   "opts": [
-    "N",
-    "kg/s",
-    "s",
-    "N·s/kg"
-   ],
-   "ok": 3,
-   "why": "F/ṁ.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Les moteurs efficaces déplacent…",
-   "opts": [
-    "pas d’air",
-    "seulement du carburant",
-    "beaucoup d’air lentement",
-    "peu d’air rapidement"
-   ],
-   "ok": 2,
-   "why": "Low V_e/V₀.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "La puissance de poussée est…",
-   "opts": [
-    "F/ṁ",
-    "FV₀",
-    "FV_e",
-    "ṁV_e²"
-   ],
-   "ok": 1,
-   "why": "Puissance utile.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Une vitesse d’éjection plus grande signifie toujours plus de rendement.",
-   "ok": false,
-   "why": "Le rendement propulsif baisse quand V_e/V₀ augmente.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La poussée s’appuie sur l’air situé derrière.",
-   "ok": false,
-   "why": "C’est la réaction à l’accélération de l’écoulement.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La poussée de pression est toujours nulle.",
-   "ok": false,
-   "why": "Seulement pour une tuyère parfaitement adaptée.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La poussée est le flux net de quantité de mouvement sortant du moteur plus un terme de pression : F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Pour un moteur aérobie à faible débit de carburant et tuyère adaptée, F ≈ ṁ(V_e − V_0).",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La poussée spécifique F/ṁ (N·s/kg) indique la poussée fournie par chaque kilogramme par seconde d’air.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Le rendement propulsif η_p = 2/(1 + V_e/V_0) est la part de la puissance cinétique du jet qui devient puissance de poussée utile F·V_0.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Accélérer beaucoup d’air un peu (V_e proche de V_0) est efficace mais exige un gros moteur : c’est le compromis de la turbosoufflante.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Poussée » ?",
-   "opts": [
-    "Flux net de quantité de mouvement + terme de pression.",
-    "F/ṁ.",
-    "2/(1 + V_e/V₀).",
-    "F·V₀."
-   ],
-   "ok": 0,
-   "why": "Poussée: Flux net de quantité de mouvement + terme de pression.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Poussée spécifique » ?",
-   "opts": [
-    "2/(1 + V_e/V₀).",
-    "F·V₀.",
-    "½ṁ(V_e² − V₀²).",
-    "F/ṁ."
-   ],
-   "ok": 3,
-   "why": "Poussée spécifique: F/ṁ.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « η_p » ?",
-   "opts": [
-    "F·V₀.",
-    "½ṁ(V_e² − V₀²).",
-    "2/(1 + V_e/V₀).",
-    "p_e = p₀."
-   ],
-   "ok": 2,
-   "why": "η_p: 2/(1 + V_e/V₀).",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Puissance de poussée » ?",
-   "opts": [
-    "½ṁ(V_e² − V₀²).",
-    "F·V₀.",
-    "p_e = p₀.",
-    "Flux net de quantité de mouvement + terme de pression."
-   ],
-   "ok": 1,
-   "why": "Puissance de poussée: F·V₀.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Puissance du jet » ?",
-   "opts": [
-    "½ṁ(V_e² − V₀²).",
-    "p_e = p₀.",
-    "Flux net de quantité de mouvement + terme de pression.",
-    "F/ṁ."
-   ],
-   "ok": 0,
-   "why": "Puissance du jet: ½ṁ(V_e² − V₀²).",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Tuyère adaptée » ?",
-   "opts": [
-    "Flux net de quantité de mouvement + terme de pression.",
-    "F/ṁ.",
-    "2/(1 + V_e/V₀).",
-    "p_e = p₀."
-   ],
-   "ok": 3,
-   "why": "Tuyère adaptée: p_e = p₀.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « Flux net de quantité de mouvement + terme de pression. » ?",
-   "opts": [
-    "Poussée spécifique",
-    "Poussée",
-    "η_p",
-    "Puissance de poussée"
-   ],
-   "ok": 1,
-   "why": "Poussée: Flux net de quantité de mouvement + terme de pression.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « F/ṁ. » ?",
-   "opts": [
-    "Poussée spécifique",
-    "η_p",
-    "Puissance de poussée",
-    "Puissance du jet"
-   ],
-   "ok": 0,
-   "why": "Poussée spécifique: F/ṁ.",
-   "topic": "Poussée, quantité de mouvement et rendement propulsif",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  }
- ],
- "cards": [
-  {
-   "f": "Poussée",
-   "b": "Flux net de quantité de mouvement + terme de pression."
-  },
-  {
-   "f": "Poussée spécifique",
-   "b": "F/ṁ."
-  },
-  {
-   "f": "η_p",
-   "b": "2/(1 + V_e/V₀)."
-  },
-  {
-   "f": "Puissance de poussée",
-   "b": "F·V₀."
-  },
-  {
-   "f": "Puissance du jet",
-   "b": "½ṁ(V_e² − V₀²)."
-  },
-  {
-   "f": "Tuyère adaptée",
-   "b": "p_e = p₀."
-  },
-  {
-   "f": "Une vitesse d’éjection plus grande signifie toujours plus de rendement.",
-   "b": "Le rendement propulsif baisse quand V_e/V₀ augmente."
-  },
-  {
-   "f": "La poussée s’appuie sur l’air situé derrière.",
-   "b": "C’est la réaction à l’accélération de l’écoulement."
-  },
-  {
-   "f": "La poussée de pression est toujours nulle.",
-   "b": "Seulement pour une tuyère parfaitement adaptée."
-  },
-  {
-   "f": "η_p = …",
-   "b": "2/(1 + V_e/V₀)"
-  },
-  {
-   "f": "Unités de la poussée spécifique…",
-   "b": "N·s/kg"
-  },
-  {
-   "f": "Les moteurs efficaces déplacent…",
-   "b": "beaucoup d’air lentement"
-  },
-  {
-   "f": "La puissance de poussée est…",
-   "b": "FV₀"
-  },
-  {
-   "f": "Un moteur fait passer 100 kg/s d’air de 250 m/s à 600 m/s (valeurs d’exemple). Trouvez la poussée.",
-   "b": "F = 35 kN."
-  },
-  {
-   "f": "η_p si V_e = 300 m/s à V₀ = 250 m/s ?",
-   "b": "0.909."
-  },
-  {
-   "f": "Pourquoi les avions de chasse utilisent-ils des jets fins et rapides ?",
-   "b": "Forte poussée spécifique au prix du rendement."
-  },
-  {
-   "f": "Quand la poussée de pression compte-t-elle ?",
-   "b": "Quand la pression de sortie de tuyère diffère de la pression ambiante, comme pour beaucoup de fusées."
-  },
-  {
-   "f": "Un moteur fait passer 100 kg/s d’air de 250 m/s à 600 m/s (valeurs d’exemple). Trouvez la poussée. Trouvez son rendement propulsif.",
-   "b": "η_p = 0.588."
-  },
-  {
-   "f": "Un moteur fait passer 100 kg/s d’air de 250 m/s à 600 m/s (valeurs d’exemple). Trouvez la poussée. Vérifiez ce rendement avec les puissances.",
-   "b": "8.75/14.875 = 0.588."
-  },
-  {
-   "f": "La poussée est le flux net de quantité de mouvement sortant du moteur plus un terme de pression",
-   "b": "F = ṁ_eV_e − ṁ_0V_0 + (p_e − p_0)A_e."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "La poussée vient surtout…",
+      "opts": [
+        "du poids du carburant",
+        "de l’appui sur le sol",
+        "du chauffage de l’aile",
+        "de l’accélération de l’écoulement"
+      ],
+      "ok": 3,
+      "why": "C’est la réaction à la variation de quantité de mouvement de l’écoulement.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Un moteur fait passer 50 kg/s d’air de 200 à 500 m/s. Avec une tuyère adaptée et peu de carburant, sa poussée est…",
+      "opts": [
+        "25 kN",
+        "10 kN",
+        "35 kN",
+        "15 kN"
+      ],
+      "ok": 3,
+      "why": "50 × 300 = 15 000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "La poussée spécifique se mesure en…",
+      "opts": [
+        "N/kg",
+        "N·s/kg",
+        "kg/s",
+        "W/kg"
+      ],
+      "ok": 1,
+      "why": "C’est la poussée divisée par le débit d’air, F/ṁ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Quand V<sub>e</sub> = V₀, un moteur à tuyère adaptée et à faible débit de carburant produit…",
+      "opts": [
+        "sa poussée maximale",
+        "la moitié de sa poussée",
+        "aucune poussée",
+        "une poussée inversée"
+      ],
+      "ok": 2,
+      "why": "L’écoulement n’est pas accéléré. Le rendement vaudrait 1, mais le moteur ne fait rien.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Quand V<sub>e</sub> = 3V₀, le rendement propulsif vaut…",
+      "opts": [
+        "0.67",
+        "0.50",
+        "0.33",
+        "0.25"
+      ],
+      "ok": 1,
+      "why": "2/(1 + 3) = 0.50.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Un jet de 100 kg/s à 600 m/s, en vol à 250 m/s, apporte à l’air quelle puissance cinétique ?",
+      "opts": [
+        "18.0 MW",
+        "14.9 MW",
+        "35.0 MW",
+        "8.75 MW"
+      ],
+      "ok": 1,
+      "why": "0.5 × 100 × (600² − 250²) = 14.875 MW.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Un terme de pression apparaît dans l’équation de poussée quand…",
+      "opts": [
+        "le débit de carburant est nul",
+        "le moteur est froid",
+        "l’avion monte",
+        "la pression de sortie diffère de la pression extérieure"
+      ],
+      "ok": 3,
+      "why": "Ce terme est (p<sub>e</sub> − p₀)A<sub>e</sub>.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Deux moteurs produisent la même poussée à la même vitesse de vol. Celui qui demande le moins de puissance de jet…",
+      "opts": [
+        "accélère moins d’air à une vitesse plus grande",
+        "a une entrée d’air plus petite",
+        "accélère plus d’air à une vitesse plus faible",
+        "a des gaz d’échappement plus chauds"
+      ],
+      "ok": 2,
+      "why": "La quantité de mouvement croît comme V, mais l’énergie croît comme V².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "La puissance de poussée est la poussée multipliée par…",
+      "opts": [
+        "la vitesse de vol",
+        "le débit de carburant",
+        "la vitesse d’éjection",
+        "la vitesse du son"
+      ],
+      "ok": 0,
+      "why": "C’est le rythme auquel la poussée travaille sur l’avion.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "F₁ = 20 kN à 200 m/s. La puissance de poussée est…",
+      "opts": [
+        "4 MW",
+        "0.4 MW",
+        "40 MW",
+        "100 kW"
+      ],
+      "ok": 0,
+      "why": "20 000 × 200 = 4 000 000 W.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "L’énergie qui ne devient pas puissance de poussée part sous forme de…",
+      "opts": [
+        "portance supplémentaire",
+        "son uniquement",
+        "vapeur de carburant",
+        "énergie cinétique du sillage"
+      ],
+      "ok": 3,
+      "why": "L’air derrière l’avion reste en mouvement.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Sur un banc d’essai, le rendement propulsif est…",
+      "opts": [
+        "nul",
+        "égal à un",
+        "négatif",
+        "à son maximum"
+      ],
+      "ok": 0,
+      "why": "La vitesse de vol est nulle, donc la puissance de poussée est nulle.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Doubler le débit d’air aux mêmes vitesses multiplie la poussée par…",
+      "opts": [
+        "1",
+        "4",
+        "2",
+        "1.41"
+      ],
+      "ok": 2,
+      "why": "F = ṁ(V<sub>e</sub> − V₀) est proportionnelle à ṁ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "La traînée de captation est…",
+      "opts": [
+        "le frottement dans la tuyère",
+        "la quantité de mouvement de l’air entrant, ṁ₀V₀",
+        "la traînée de l’aile",
+        "le poids du moteur"
+      ],
+      "ok": 1,
+      "why": "La poussée nette est la poussée brute moins la traînée de captation.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Pourquoi les avions de ligne utilisent-ils de grandes soufflantes ?",
+      "opts": [
+        "Elles n’ont pas besoin de carburant",
+        "Elles refroidissent l’aile",
+        "Elles ont l’air équilibrées",
+        "Plus d’air à plus faible vitesse gaspille moins d’énergie"
+      ],
+      "ok": 3,
+      "why": "Le rendement propulsif augmente quand V<sub>e</sub> se rapproche de V₀.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Un moteur de chasseur, au jet fin et rapide, a…",
+      "opts": [
+        "une forte poussée spécifique",
+        "une très grande entrée d’air",
+        "aucun terme de pression",
+        "un rendement propulsif élevé"
+      ],
+      "ok": 0,
+      "why": "Il produit beaucoup de poussée par kilogramme d’air, mais gaspille plus d’énergie.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "η<sub>p</sub> = 2/(1 + V<sub>e</sub>/V₀) suppose…",
+      "opts": [
+        "l’absence d’entrée d’air",
+        "un vide à l’extérieur",
+        "une tuyère adaptée et un faible débit de carburant",
+        "un vol supersonique"
+      ],
+      "ok": 2,
+      "why": "Le terme de pression et la masse de carburant sont tous deux négligés.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Selon NASA Glenn, les turbosoufflantes à fort taux de dilution consomment presque aussi peu que…",
+      "opts": [
+        "les planeurs",
+        "les fusées",
+        "les turbopropulseurs",
+        "les turboréacteurs"
+      ],
+      "ok": 2,
+      "why": "Tous deux accélèrent un peu une grande quantité d’air.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "Les gaz d’échappement d’un moteur sortent à 60 kPa alors que l’air extérieur est à 50 kPa. Le terme de pression…",
+      "opts": [
+        "ajoute de la poussée",
+        "est nul",
+        "retire de la poussée",
+        "dépend du type de carburant"
+      ],
+      "ok": 0,
+      "why": "p<sub>e</sub> est supérieure à p₀, donc (p<sub>e</sub> − p₀)A<sub>e</sub> est positif.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    },
+    {
+      "type": "mc",
+      "topic": "Poussée, quantité de mouvement et rendement propulsif",
+      "q": "1 N·s/kg équivaut à…",
+      "opts": [
+        "1 kg/s",
+        "1 m/s",
+        "1 W",
+        "1 m/s²"
+      ],
+      "ok": 1,
+      "why": "N = kg·m/s², donc N·s/kg = m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "srcName": "NASA Glenn: Turbofan thrust"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équation de poussée complète",
+      "b": "F = ṁ<sub>e</sub>V<sub>e</sub> − ṁ₀V₀ + (p<sub>e</sub> − p₀)A<sub>e</sub>."
+    },
+    {
+      "f": "Poussée avec tuyère adaptée et peu de carburant",
+      "b": "F ≈ ṁ(V<sub>e</sub> − V₀)."
+    },
+    {
+      "f": "Poussée spécifique, en formule",
+      "b": "F/ṁ₀, en N·s/kg ou en m/s."
+    },
+    {
+      "f": "Puissance de poussée",
+      "b": "F × V₀, en watts."
+    },
+    {
+      "f": "Puissance du jet",
+      "b": "½ṁ(V<sub>e</sub>² − V₀²)."
+    },
+    {
+      "f": "Rendement de Froude",
+      "b": "2/(1 + V<sub>e</sub>/V₀)."
+    },
+    {
+      "f": "Poussée brute",
+      "b": "ṁ<sub>e</sub>V<sub>e</sub> + (p<sub>e</sub> − p₀)A<sub>e</sub>."
+    },
+    {
+      "f": "Traînée de captation, en formule",
+      "b": "ṁ₀V₀."
+    },
+    {
+      "f": "Tuyère adaptée",
+      "b": "p<sub>e</sub> = p₀, donc le terme de pression est nul."
+    },
+    {
+      "f": "Pourquoi les gros jets lents économisent du carburant",
+      "b": "L’énergie croît comme le carré de la vitesse, la quantité de mouvement seulement comme la vitesse."
+    },
+    {
+      "f": "η<sub>p</sub> quand V<sub>e</sub> = V₀",
+      "b": "1, mais la poussée est nulle."
+    },
+    {
+      "f": "η<sub>p</sub> sur le banc d’essai",
+      "b": "0, parce que le moteur ne se déplace pas."
+    },
+    {
+      "f": "100 kg/s de 250 à 600 m/s",
+      "b": "35 kN et η<sub>p</sub> = 0.588."
+    },
+    {
+      "f": "Volume de contrôle",
+      "b": "Une région de l’espace choisie pour suivre la masse, la quantité de mouvement et l’énergie."
+    },
+    {
+      "f": "Les lois de Newton derrière la poussée",
+      "b": "Le moteur pousse le gaz vers l’arrière, et le gaz pousse le moteur vers l’avant."
+    },
+    {
+      "f": "Vitesse d’éjection pour un η<sub>p</sub> choisi",
+      "b": "V<sub>e</sub> = V₀(2/η<sub>p</sub> − 1)."
+    },
+    {
+      "f": "Effet de la vitesse de vol sur la poussée",
+      "b": "À V<sub>e</sub> fixe, la poussée baisse quand V₀ augmente, car la traînée de captation grandit."
+    },
+    {
+      "f": "Débit des gaz d’échappement",
+      "b": "Débit d’air plus débit de carburant."
+    },
+    {
+      "f": "Poussée spécifique d’un moteur de chasseur",
+      "b": "Élevée, donc le moteur est petit pour sa poussée."
+    },
+    {
+      "f": "Vérification des unités de ṁV",
+      "b": "(kg/s)(m/s) = kg·m/s² = N."
+    }
+  ]
 }

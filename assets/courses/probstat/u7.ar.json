@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "يصف مستوى ثقة ⁦95%⁩…",
+      "opts": [
+        "احتمال أن تكون العينة عشوائية",
+        "مدى تكرار التقاط الطريقة للقيمة الحقيقية",
+        "نسبة البيانات داخل الفترة",
+        "احتمال أن تكون هذه الفترة صحيحة"
+      ],
+      "ok": 1,
+      "why": "القيمة الحقيقية ثابتة. وتتغير الفترات من عينة إلى أخرى.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "فترة هي ⁦40 ± 3⁩. تمتد من…",
+      "opts": [
+        "40 إلى 43",
+        "37 إلى 43",
+        "34 إلى 46",
+        "38.5 إلى 41.5"
+      ],
+      "ok": 1,
+      "why": "اطرح الهامش ثم أضفه.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "بالبيانات نفسها، فترة ⁦99%⁩ مقارنةً بفترة ⁦95%⁩ تكون…",
+      "opts": [
+        "مساوية لها",
+        "أضيق",
+        "ذات مركز مختلف",
+        "أوسع"
+      ],
+      "ok": 3,
+      "why": "تحتاج الثقة الأكبر إلى قيمة حرجة أكبر.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "لمتوسط، تُستخدم t بدل z عندما…",
+      "opts": [
+        "تكون σ معلومة تمامًا",
+        "تكون n أكبر من 1000",
+        "تكون البيانات نسبًا",
+        "تُقدَّر σ بـs"
+      ],
+      "ok": 3,
+      "why": "يكون الفرق أهم عندما تكون n صغيرة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "لعينة ⁦n = 15⁩. كم درجة حرية تستخدم فترة t لمتوسطها؟",
+      "opts": [
+        "⁦13⁩",
+        "⁦15⁩",
+        "⁦16⁩",
+        "⁦14⁩"
+      ],
+      "ok": 3,
+      "why": "⁦n − 1 = 14.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "كلما كبرت n، فإن قيمة t الحرجة عند ⁦95%⁩…",
+      "opts": [
+        "ترتفع نحو 2.776",
+        "تنخفض نحو 0",
+        "تنخفض نحو 1.96",
+        "تبقى كما هي"
+      ],
+      "ok": 2,
+      "why": "تصبح s تقديرًا أفضل لـσ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "قيمة t عند ⁦95%⁩ لـ4 درجات حرية هي 2.776. إذا كانت ⁦s = 2⁩ و⁦n = 5⁩، فالهامش نحو…",
+      "opts": [
+        "⁦5.55⁩",
+        "⁦1.11⁩",
+        "⁦2.48⁩",
+        "⁦1.75⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2.776 × 2/√5 = 2.48.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "لتنصيف هامش الخطأ، خذ…",
+      "opts": [
+        "أربعة أمثال البيانات",
+        "نصف البيانات",
+        "عشرة أمثال البيانات",
+        "ضعف البيانات"
+      ],
+      "ok": 0,
+      "why": "ينخفض الهامش مثل ⁦1/√n⁩.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "يجد استطلاع ⁦52% ± 3% (95%)⁩. ما أفضل قراءة؟",
+      "opts": [
+        "الاستطلاع متحيز بمقدار 3%",
+        "الأغلبية مؤكدة",
+        "قد تكون النسبة الحقيقية أقل من ⁦50%⁩",
+        "سُئل ⁦95%⁩ من الناس"
+      ],
+      "ok": 2,
+      "why": "من ⁦49%⁩ إلى ⁦55%⁩ توجد قيم أقل من النصف.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "ما الذي لا يغطيه هامش الخطأ في الاستطلاع؟",
+      "opts": [
+        "عينة سيئة الاختيار",
+        "حجم العينة",
+        "خطأ المعاينة العشوائي",
+        "مستوى الثقة"
+      ],
+      "ok": 0,
+      "why": "يفترض عينة عشوائية وإجابات صادقة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "أي قيمة لـp تحتاج إلى أكبر عينة لهامش معين؟",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.01⁩",
+        "⁦0.1⁩",
+        "⁦0.9⁩"
+      ],
+      "ok": 0,
+      "why": "يبلغ ⁦p(1 − p)⁩ أكبر قيمة عند 0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "تعطي صيغة حجم العينة ⁦n = 384.2⁩. ينبغي استخدام…",
+      "opts": [
+        "⁦384⁩",
+        "⁦384.2⁩",
+        "⁦385⁩",
+        "⁦380⁩"
+      ],
+      "ok": 2,
+      "why": "التقريب إلى أسفل يترك الهامش أوسع قليلًا من اللازم.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "فترة النسبة البسيطة p̂ ⁦± z√⁩(⁦p⁩̂(⁦1 − p⁩̂)/⁦n⁩) غير موثوقة عندما…",
+      "opts": [
+        "تكون n كبيرة",
+        "تكون p̂ قريبة من 0.5",
+        "تكون العينة عشوائية",
+        "تكون النجاحات أو الإخفاقات قليلة جدًا"
+      ],
+      "ok": 3,
+      "why": "من الإرشادات الشائعة 10 على الأقل من كل منهما.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "تعطي NOAA احتمال ⁦70%⁩ لأن يقع عدد الموسم ضمن مدى. في مواسم مشابهة، كم مرة ينبغي أن يقع خارجه؟",
+      "opts": [
+        "أبدًا",
+        "1 من كل 20 مرة",
+        "7 من كل 10 مرات",
+        "3 من كل 10 مرات"
+      ],
+      "ok": 3,
+      "why": "⁦1 − 0.70 = 0.30.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "تُبنى فترة ⁦95%⁩ من كل من 200 عينة مستقلة. كم فترة تقريبًا تخطئ القيمة الحقيقية؟",
+      "opts": [
+        "⁦190⁩",
+        "⁦10⁩",
+        "⁦5⁩",
+        "⁦95⁩"
+      ],
+      "ok": 1,
+      "why": "5% من 200 هي 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "فترة ⁦95%⁩ لمتوسط زيادة ⁦CO₂⁩ هي من 1.93 إلى ⁦3.33 ppm⁩ في السنة. نقطة المنتصف هي…",
+      "opts": [
+        "⁦1.40⁩",
+        "⁦2.63⁩",
+        "⁦0.70⁩",
+        "⁦3.33⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(1.93 + 3.33)/2 = 2.63⁩، وهو متوسط العينة.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "أي تغيير يضيّق الفترة عند الثقة نفسها؟",
+      "opts": [
+        "قيمة حرجة أعلى",
+        "قياسات أقل تغيرًا",
+        "قراءات أقل",
+        "s أكبر"
+      ],
+      "ok": 1,
+      "why": "يتناسب الهامش مع s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "مع بيانات سنوية يتبع بعضها بعضًا عن قرب، يكون ⁦σ/√n⁩…",
+      "opts": [
+        "أصغر من اللازم",
+        "أكبر من اللازم",
+        "صحيحًا تمامًا",
+        "سالبًا"
+      ],
+      "ok": 0,
+      "why": "تحمل القيم المترابطة معلومات أقل مما يوحي به عددها.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "القيمة الحرجة لفترة z عند ⁦90%⁩ هي…",
+      "opts": [
+        "⁦0.90⁩",
+        "⁦2.576⁩",
+        "⁦1.645⁩",
+        "⁦1.96⁩"
+      ],
+      "ok": 2,
+      "why": "5% تقع فوق 1.645 و5% تحت ⁦−1.645⁩.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "فترات الثقة",
+      "q": "فترة الثقة لمتوسط لا تخبرك…",
+      "opts": [
+        "أين تقع معظم القيم المفردة",
+        "مدى دقة التقدير",
+        "أثر حجم العينة",
+        "مدى معقولًا للمتوسط"
+      ],
+      "ok": 0,
+      "why": "يحتاج تشتت القيم المفردة إلى s لا إلى الخطأ المعياري.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صورة فترة الثقة",
+      "b": "التقدير ± القيمة الحرجة × الخطأ المعياري."
+    },
+    {
+      "f": "معنى الثقة ⁦95%⁩",
+      "b": "نحو ⁦95%⁩ من الفترات المبنية بهذه الطريقة تحتوي على القيمة الحقيقية."
+    },
+    {
+      "f": "هامش الخطأ",
+      "b": "القيمة الحرجة × الخطأ المعياري، أي نصف عرض الفترة."
+    },
+    {
+      "f": "فترة t لمتوسط",
+      "b": "x̄ ⁦± t s/√n⁩ مع ⁦n − 1⁩ درجة حرية."
+    },
+    {
+      "f": "z عند ⁦95%⁩",
+      "b": "⁦1.96.⁩"
+    },
+    {
+      "f": "z عند ⁦90%⁩",
+      "b": "⁦1.645.⁩"
+    },
+    {
+      "f": "z عند ⁦99%⁩",
+      "b": "⁦2.576.⁩"
+    },
+    {
+      "f": "t عند ⁦95%⁩ مع 4 درجات حرية",
+      "b": "⁦2.776.⁩"
+    },
+    {
+      "f": "t عند ⁦95%⁩ مع 9 درجات حرية",
+      "b": "⁦2.262.⁩"
+    },
+    {
+      "f": "فترة النسبة",
+      "b": "⁦p̂ ± z√(p̂(1 − p̂)/n).⁩"
+    },
+    {
+      "f": "حجم العينة لمتوسط",
+      "b": "⁦(zσ/E)²⁩، مقرَّبًا إلى أعلى."
+    },
+    {
+      "f": "حجم العينة لنسبة",
+      "b": "⁦z²p(1 − p)/E²⁩، مقرَّبًا إلى أعلى."
+    },
+    {
+      "f": "أأمن تخمين لـp عند التخطيط",
+      "b": "0.5، التي تعطي أكبر عينة."
+    },
+    {
+      "f": "افتراضات فترة t",
+      "b": "بيانات مستقلة، وطبيعية تقريبًا عندما تكون n صغيرة."
+    },
+    {
+      "f": "ثقة أكبر بالبيانات نفسها",
+      "b": "فترة أوسع."
+    },
+    {
+      "f": "ما لا تغطيه فترة الثقة",
+      "b": "التحيز أو القياسات السيئة أو العينة الرديئة."
+    },
+    {
+      "f": "فترة متوسط زيادة ⁦CO₂⁩",
+      "b": "⁦2.63 ± 0.70 ppm⁩ في السنة عند ⁦95%⁩، من خمس سنوات."
+    },
+    {
+      "f": "درجات الحرية لمتوسط واحد",
+      "b": "⁦n − 1.⁩"
+    },
+    {
+      "f": "العينة لـ⁦±5%⁩ عند ⁦95%⁩ دون معرفة p",
+      "b": "⁦385.⁩"
+    },
+    {
+      "f": "قراءة مدى ⁦70%⁩",
+      "b": "ينبغي أن يصح في نحو 7 من 10 حالات مشابهة."
+    }
+  ]
+}

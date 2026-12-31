@@ -1,5 +1,5 @@
 """Unit 4: Work, Energy and Power. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -33,11 +33,11 @@ U = {
    ['25 J', '50 J', '43.3 J', '2.5 J'], 0, T('U = Fd cos θ = 10 × 5.0 × 0.5 = 25 J'), '7.1'),
  Q(T('A 1,500 kg car moving at 20 m/s has a kinetic energy of…'),
    ['300 kJ', '30 kJ', '600 kJ', '15 kJ'], 0, T('T = ½ × 1,500 × 20² = 300,000 J'), '7.2'),
- Q(T('How much work do the brakes do to stop that car?'),
+ Q(T('A 1,500 kg car moves at 20 m/s. How much work do the brakes do to stop it?'),
    ['−300 kJ', '+300 kJ', '0', '−600 kJ'], 0, T('U = ΔT = 0 − 300 kJ; the brakes take the energy out.'), '7.3'),
  Q(T('A spring with k = 400 N/m is squeezed 0.10 m. It stores…'),
    ['2.0 J', '4.0 J', '20 J', '40 J'], 0, T('V_e = ½kx² = ½ × 400 × 0.01 = 2.0 J'), '8.1'),
- Q(T('That spring launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…'),
+ Q(T('A spring that stores 2.0 J launches a 0.10 kg ball on a smooth level surface. The ball’s speed is…'),
    ['6.32 m/s', '20 m/s', '4.47 m/s', '2.0 m/s'], 0, T('½mv² = 2.0 J: v = √(40) = 6.32 m/s'), '8.3'),
  TF(T('The normal force on a block sliding along a level floor does no work.'), True,
     T('It is at right angles to the motion, so cos 90° = 0.'), '7.1'),
@@ -84,3 +84,5 @@ U = {
  ('MIT OpenCourseWare: 2.003SC Engineering Dynamics', 'https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/', T('Lecture notes and problem sets with work and energy methods.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)

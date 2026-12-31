@@ -1,0 +1,29 @@
+{
+ "sheet": "Cabo_Pulmo",
+ "source": "data/teacher-sheets/en/Cabo_Pulmo.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "CABO-MEAN",
+   "ledger_id": "AMD-CABO-001",
+   "inputs": {
+    "gross": 538800,
+    "businesses": 5
+   },
+   "formula": "gross / businesses",
+   "units": "USD gross revenue per business",
+   "expected": 107760,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 107760,
+   "wrong_patterns": [
+    "538,?800\\s*÷\\s*30"
+   ],
+   "correct_patterns": [
+    "107,?760"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}

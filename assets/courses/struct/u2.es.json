@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "En el modelo más sencillo, una semiala es…",
+      "opts": [
+        "un voladizo empotrado en el fuselaje",
+        "una viga articulada en ambos extremos",
+        "un cable en tracción pura",
+        "una columna cargada a lo largo"
+      ],
+      "ok": 0,
+      "why": "Está fija en el encastre y libre en la punta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "¿Dónde es mayor el momento flector a lo largo de un ala simple en voladizo en vuelo estable?",
+      "opts": [
+        "En el medio",
+        "Es el mismo en todas partes",
+        "En la punta",
+        "En el encastre"
+      ],
+      "ok": 3,
+      "why": "Toda la sustentación hacia la punta suma momento allí.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Una sustentación uniforme de 3 kN/m actúa en una semienvergadura de 6 m. El momento en el encastre es…",
+      "opts": [
+        "9 kN·m",
+        "54 kN·m",
+        "18 kN·m",
+        "108 kN·m"
+      ],
+      "ok": 1,
+      "why": "3 × 6²/2 = 54 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Una sustentación uniforme de 4 kN/m actúa en una semienvergadura de 5 m. El cortante en el encastre es…",
+      "opts": [
+        "10 kN",
+        "20 kN",
+        "0.8 kN",
+        "50 kN"
+      ],
+      "ok": 1,
+      "why": "4 × 5 = 20 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "En la punta del ala, la fuerza cortante y el momento flector debidos a la sustentación distribuida son…",
+      "opts": [
+        "ambos en su máximo",
+        "ambos nulos",
+        "iguales a los valores del encastre",
+        "iguales al peso"
+      ],
+      "ok": 1,
+      "why": "No hay sustentación más allá de la punta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "¿A qué fracción de la semienvergadura desde el encastre está el centroide de una distribución elíptica de sustentación en la semiala?",
+      "opts": [
+        "0.785",
+        "0.500",
+        "0.333",
+        "0.424"
+      ],
+      "ok": 3,
+      "why": "4/(3π) = 0.424.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Con la misma semisustentación, ¿qué fracción del valor con sustentación uniforme es el momento en el encastre con sustentación elíptica?",
+      "opts": [
+        "0.849",
+        "1.178",
+        "0.667",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "8/(3π) = 0.849.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "El combustible en las alas reduce el momento flector en el encastre en vuelo porque…",
+      "opts": [
+        "reduce la densidad del aire",
+        "hace más gruesos los revestimientos del ala",
+        "su peso actúa contra la sustentación",
+        "desplaza la sustentación hacia la punta"
+      ],
+      "ok": 2,
+      "why": "Esto se llama alivio de flexión.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Un avión comercial tiene combustible en las alas y en un tanque central dentro del fuselaje. Para el menor momento flector en el encastre, ¿cuál debe quemarse primero?",
+      "opts": [
+        "No hay ninguna diferencia",
+        "Todo el combustible de las alas",
+        "El combustible de las alas más cercano a las puntas",
+        "El combustible del tanque central"
+      ],
+      "ok": 3,
+      "why": "El combustible que queda en las alas sigue aliviando el encastre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Con un factor de carga de 2 y la misma forma de sustentación y masa, el momento en el encastre comparado con 1 g es…",
+      "opts": [
+        "el mismo",
+        "cuatro veces mayor",
+        "el doble",
+        "la mitad"
+      ],
+      "ok": 2,
+      "why": "Tanto la sustentación como el alivio escalan con n.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Con la sustentación por metro fija, duplicar la semienvergadura multiplica el momento en el encastre por…",
+      "opts": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "M = ws²/2 crece con el cuadrado de s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Con la sustentación total fija, duplicar la semienvergadura de un ala con carga uniforme multiplica el momento en el encastre por…",
+      "opts": [
+        "2",
+        "1",
+        "8",
+        "4"
+      ],
+      "ok": 0,
+      "why": "La semisustentación es la misma y su brazo s/2 se duplica.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "La pendiente del diagrama de cortante en un punto del ala es igual, en valor absoluto, …",
+      "opts": [
+        "al peso total",
+        "al momento flector en ese punto",
+        "a la sustentación por metro en ese punto",
+        "al espesor del revestimiento"
+      ],
+      "ok": 2,
+      "why": "dV/dy = −w cuando y va del encastre hacia la punta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "La pendiente del diagrama de momento flector es igual, en valor absoluto, …",
+      "opts": [
+        "a la sustentación por metro",
+        "al factor de carga",
+        "a la fuerza cortante",
+        "a la superficie alar"
+      ],
+      "ok": 2,
+      "why": "dM/dy = −V cuando y va del encastre hacia la punta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Un motor de 20 kN cuelga del ala a 4 m del encastre. En vuelo a 1 g, su peso reduce el momento en el encastre en…",
+      "opts": [
+        "20 kN·m",
+        "5 kN·m",
+        "40 kN·m",
+        "80 kN·m"
+      ],
+      "ok": 3,
+      "why": "20 × 4 = 80 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "A media semienvergadura de un ala con carga uniforme, ¿qué fracción del valor en el encastre es el momento flector?",
+      "opts": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "3/4"
+      ],
+      "ok": 0,
+      "why": "M va como el cuadrado de la distancia a la punta.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Un puntal del fuselaje a la mitad del ala principalmente…",
+      "opts": [
+        "aumenta la sustentación en la punta",
+        "reduce el momento flector en el encastre",
+        "duplica el peso del ala",
+        "elimina el cortante en la punta"
+      ],
+      "ok": 1,
+      "why": "Da al ala un segundo apoyo, así que se lleva menos carga en flexión.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Una semisustentación de 60 kN actúa a 4 m del encastre. El momento en el encastre es…",
+      "opts": [
+        "240 kN·m",
+        "120 kN·m",
+        "64 kN·m",
+        "15 kN·m"
+      ],
+      "ok": 0,
+      "why": "60 × 4 = 240 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "¿Por qué una distribución elíptica da un momento en el encastre menor que una uniforme con la misma sustentación?",
+      "opts": [
+        "El ala es más corta",
+        "La sustentación total es menor",
+        "Más parte de la sustentación actúa cerca del encastre",
+        "La sustentación actúa hacia abajo en la punta"
+      ],
+      "ok": 2,
+      "why": "La resultante se acerca al fuselaje, así que su brazo es más corto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Cargas de cortante y flexión en el ala",
+      "q": "Un ala está en tierra con los tanques llenos y sin sustentación. Entonces, el peso del ala y del combustible…",
+      "opts": [
+        "flexiona el ala hacia arriba",
+        "flexiona el ala hacia abajo",
+        "solo tuerce el ala",
+        "no causa flexión"
+      ],
+      "ok": 1,
+      "why": "Sin sustentación no hay nada que aliviar, así que el propio peso carga el ala.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "El ala como viga",
+      "b": "Un voladizo empotrado en el encastre."
+    },
+    {
+      "f": "Cortante en el encastre en vuelo nivelado",
+      "b": "La mitad de la sustentación, antes del alivio."
+    },
+    {
+      "f": "Momento en el encastre, sustentación uniforme",
+      "b": "M = ws²/2."
+    },
+    {
+      "f": "Momento en el encastre, sustentación elíptica",
+      "b": "M = (L/2) × 4s/(3π)."
+    },
+    {
+      "f": "Centroide de una semisustentación uniforme",
+      "b": "s/2 desde el encastre."
+    },
+    {
+      "f": "Centroide de una semisustentación elíptica",
+      "b": "4s/(3π) = 0.424s desde el encastre."
+    },
+    {
+      "f": "Centroide de una semisustentación triangular",
+      "b": "s/3 desde el encastre, si es máxima en el encastre."
+    },
+    {
+      "f": "Razón de momentos, elíptica a uniforme",
+      "b": "8/(3π) = 0.849."
+    },
+    {
+      "f": "Alivio de flexión",
+      "b": "El peso en el ala actúa contra la sustentación y reduce el momento en el encastre."
+    },
+    {
+      "f": "Primero el combustible del tanque central",
+      "b": "Mantiene combustible en las alas, donde alivia el encastre."
+    },
+    {
+      "f": "Cargas del ala y factor de carga",
+      "b": "La sustentación y el alivio por inercia escalan ambos con n."
+    },
+    {
+      "f": "Cortante en un corte",
+      "b": "La carga total desde el corte hacia la punta."
+    },
+    {
+      "f": "Momento en un corte",
+      "b": "El momento de todas las cargas desde el corte hacia la punta."
+    },
+    {
+      "f": "Cortante en la punta",
+      "b": "Cero."
+    },
+    {
+      "f": "Momento a la mitad, sustentación uniforme",
+      "b": "Una cuarta parte del valor en el encastre."
+    },
+    {
+      "f": "w fijo, ala más larga",
+      "b": "M crece como s²."
+    },
+    {
+      "f": "Sustentación fija, ala más larga",
+      "b": "M crece como s."
+    },
+    {
+      "f": "Ala arriostrada con puntal",
+      "b": "Un puntal reduce el momento flector en el encastre."
+    },
+    {
+      "f": "Momento en el encastre del avión comercial de ejemplo a 1 g",
+      "b": "2.50 MN·m con sustentación uniforme."
+    },
+    {
+      "f": "Momento último en el encastre del avión comercial de ejemplo",
+      "b": "9.38 MN·m con sustentación uniforme."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "La solution Leontief est...",
+      "q": "La solution du modèle de Leontief est…",
       "opts": [
         "x = Ad",
         "x = (I − A)⁻¹d",
@@ -18,15 +18,15 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "La colonne j de A décrit...",
+      "q": "La colonne j de A décrit…",
       "opts": [
-        "ce que le secteur j vend",
-        "Quel secteur j achète par dollar de production",
-        "Demande finale",
-        "émissions"
+        "ce que vend le secteur j",
+        "ce que le secteur j achète par dollar de production",
+        "la demande finale",
+        "les émissions"
       ],
       "ok": 1,
-      "why": "Entrées par unité de sortie.",
+      "why": "Ce sont les intrants par unité de production.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
     },
@@ -48,7 +48,7 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Équilibrer une équation chimique est un...",
+      "q": "Équilibrer une équation chimique revient à résoudre un…",
       "opts": [
         "problème non linéaire",
         "système linéaire homogène",
@@ -63,7 +63,7 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Dans un modèle à deux secteurs, a₂₁ = 0.3. Que mesure-t-il?",
+      "q": "Dans un modèle à deux secteurs, a₂₁ = 0.3. Que mesure ce coefficient ?",
       "ok": 2,
       "why": "L’indice de ligne désigne le secteur fournisseur ; l’indice de colonne désigne le secteur producteur.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
@@ -78,9 +78,9 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Quel vecteur donne la demande en dehors des industries modélisées en x = Ax + d ?",
+      "q": "Quel vecteur donne la demande extérieure aux secteurs modélisés dans x = Ax + d ?",
       "ok": 3,
-      "why": "d indique la demande finale; Ax représente l'utilisation interne.",
+      "why": "d est la demande finale ; Ax représente la consommation interne.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
@@ -95,7 +95,7 @@
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
       "q": "Si A = 0 dans ce modèle, que vaut la production brute x ?",
       "ok": 2,
-      "why": "Il n'y a pas de demande intermédiaire à ajouter.",
+      "why": "Il n’y a pas de demande intermédiaire à ajouter.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
@@ -110,14 +110,14 @@
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
       "q": "Un secteur consomme 1/5 de sa production pour produire. Si la demande finale vaut 40, quelle production brute faut-il ?",
       "ok": 3,
-      "why": "Résolvez (1 − 1/5) x = 40.",
+      "why": "Résolvez (1 − 1/5)x = 40.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
-        "Unités 32",
-        "Unités 40",
-        "Unités 48",
-        "Unités 50"
+        "32 unités",
+        "40 unités",
+        "48 unités",
+        "50 unités"
       ]
     },
     {
@@ -125,20 +125,20 @@
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
       "q": "Un secteur produit 80 unités et en consomme 25% en interne. Que reste-t-il pour la demande finale ?",
       "ok": 0,
-      "why": "L'utilisation interne est de 20 unités, laissant 60.",
+      "why": "La consommation interne est de 20 unités ; il en reste 60.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
-        "Unités 60",
-        "Unités 20",
-        "Unités 80",
-        "Unités 100"
+        "60 unités",
+        "20 unités",
+        "80 unités",
+        "100 unités"
       ]
     },
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Pour un vecteur de sortie d'échantillon (10, 30) tonnes et des intensités d'empreinte correspondantes (1, 2) kg par tonne, quelle est l'empreinte?",
+      "q": "Pour un vecteur de production d’exemple (10, 30) tonnes et des intensités correspondantes de (1, 2) kg par tonne, quelle est l’empreinte ?",
       "ok": 2,
       "why": "On pondère les productions sectorielles : 10 × 1 + 30 × 2 = 70.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
@@ -153,15 +153,15 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Quelle opération transforme un vecteur de sortie modèle en une empreinte scalaire avec deux intensités sectorielles différentes ?",
+      "q": "Quelle opération transforme un vecteur de production en une empreinte scalaire lorsque les intensités des deux secteurs sont différentes ?",
       "ok": 3,
-      "why": "Chaque quantité de chaque secteur est multipliée par sa propre intensité.",
+      "why": "La production de chaque secteur est multipliée par sa propre intensité.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
-        "Ajouter les deux vecteurs",
-        "Diviser par la somme de la production",
-        "Prendre le déterminant du vecteur de sortie",
+        "Additionner les deux vecteurs",
+        "Diviser par la production totale",
+        "Prendre le déterminant du vecteur de production",
         "Calculer son produit scalaire avec le vecteur des intensités"
       ]
     },
@@ -183,7 +183,7 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "La jonction A reçoit 10 L/s et envoie 11 L/s. Ignorant les pertes, quel est son taux de stockage instantané?",
+      "q": "Une jonction reçoit 10 L/s et en évacue 11 L/s. Si l’on néglige les pertes, quel est le taux instantané de variation du stock ?",
       "ok": 0,
       "why": "La variation du volume stocké par unité de temps vaut le débit entrant moins le débit sortant.",
       "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
@@ -198,9 +198,9 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Combien d'atomes d'oxygène sont dans 3CO₂ ?",
+      "q": "Combien d’atomes d’oxygène y a-t-il dans 3CO₂ ?",
       "ok": 1,
-      "why": "Trois molécules contiennent chacune deux atomes d'oxygène.",
+      "why": "Chacune des trois molécules contient deux atomes d’oxygène.",
       "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
       "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
       "opts": [
@@ -215,7 +215,7 @@
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
       "q": "Quels coefficients entiers équilibrent N₂ + H₂ → NH₃ dans l’ordre indiqué ?",
       "ok": 2,
-      "why": "Deux atomes d'azote nécessitent 2NH₃, qui a six atomes d'hydrogène.",
+      "why": "Deux atomes d’azote donnent 2NH₃, qui contiennent six atomes d’hydrogène.",
       "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
       "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
       "opts": [
@@ -228,16 +228,16 @@
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Lorsque vous équilibrez une réaction chimique, que pouvez-vous changer?",
+      "q": "Lorsqu’on équilibre une réaction chimique, que peut-on modifier ?",
       "ok": 3,
-      "why": "Les coefficients changent les quantités, et non la formule chimique d'une espèce.",
+      "why": "Les coefficients changent les quantités, et non la formule chimique des espèces.",
       "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
       "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
       "opts": [
-        "Subscrits atomiques à l'intérieur d'une espèce",
-        "L'identité des éléments",
-        "Le nombre d'atomes représentés par un subscript",
-        "Les coefficients devant les espèces"
+        "Les indices à l’intérieur d’une formule",
+        "L’identité des éléments",
+        "Le nombre d’atomes que représente un indice",
+        "Les coefficients placés devant les espèces"
       ]
     },
     {
@@ -250,9 +250,9 @@
       "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
       "opts": [
         "Chaque arc apparaît une fois comme flux entrant et une fois comme flux sortant",
-        "Tous les flux sont individuels zéro",
-        "Chaque bord est compté deux fois plus que l'entrée",
-        "Le réseau A ne peut pas faire une équation"
+        "Tous les flux sont nuls",
+        "Chaque arc est compté deux fois comme flux entrant",
+        "Un réseau ne peut pas donner d’équation"
       ]
     },
     {
@@ -267,20 +267,20 @@
         "A = I",
         "Son rayon spectral est inférieur à 1",
         "Son déterminant est négatif",
-        "Il doit être symétrique."
+        "Elle est nécessairement symétrique"
       ]
     },
     {
       "type": "mc",
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
-      "q": "Si les coefficients directs restent fixes et que x résout (I − A) x = d, quelle production brute résout le modèle de demande 2d?",
+      "q": "Si les coefficients directs restent fixes et que x vérifie (I − A)x = d, quelle production brute répond à une demande 2d ?",
       "ok": 2,
-      "why": "Les équations d'équilibre sont linéaires dans la production et la demande.",
+      "why": "Les équations d’équilibre sont linéaires par rapport à la production et à la demande.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
         "x/2",
-        "x² dans le sens d'entrée",
+        "x² composante par composante",
         "2x",
         "x + d"
       ]
@@ -290,21 +290,21 @@
       "topic": "Modèles linéaires : entrées-sorties (Leontief), réseaux et équilibres",
       "q": "Quelle observation rendrait un modèle à coefficients fixes moins crédible à des niveaux de production élevés ?",
       "ok": 3,
-      "why": "Le modèle suppose les mêmes entrées par unité dans la gamme utilisée.",
+      "why": "Le modèle suppose les mêmes intrants par unité dans tout l’intervalle étudié.",
       "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
       "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
       "opts": [
         "La demande et la production utilisent les mêmes unités",
         "Les ratios mesurés restent stables",
-        "Solde total des entrées et sorties",
-        "Les proportions d'entrées changent fortement lorsque la capacité est atteinte"
+        "Les totaux des entrées et des sorties s’équilibrent",
+        "Les proportions d’intrants changent fortement lorsque la capacité est atteinte"
       ]
     }
   ],
   "cards": [
     {
       "f": "Matrice des coefficients de consommation",
-      "b": "Entrées par dollar de production."
+      "b": "Intrants par dollar de production."
     },
     {
       "f": "Modèle de Leontief",
@@ -320,7 +320,7 @@
     },
     {
       "f": "Bilan des flux",
-      "b": "In = out dans chaque nœud."
+      "b": "À chaque nœud, flux entrant = flux sortant."
     },
     {
       "f": "Système homogène",
@@ -332,55 +332,55 @@
     },
     {
       "f": "Production brute",
-      "b": "Production nécessaire à la fois pour la demande finale et pour l'utilisation intermédiaire modélisée."
+      "b": "Production nécessaire pour couvrir à la fois la demande finale et la consommation intermédiaire modélisée."
     },
     {
       "f": "Demande intermédiaire",
-      "b": "Les intrants consommés par la production dans le système modélisé, représentés par Ax."
+      "b": "Les intrants consommés par la production à l’intérieur du système modélisé, représentés par Ax."
     },
     {
       "f": "Nomenclature physique des intrants",
-      "b": "A liste des quantités d'intrants directs nécessaires pour une quantité déterminée de production."
+      "b": "Liste des quantités d’intrants directs nécessaires pour une quantité donnée de produit."
     },
     {
       "f": "Indice du secteur fournisseur",
-      "b": "L'indice de ligne d'un coefficient aᵢⱼ."
+      "b": "L’indice de ligne d’un coefficient aᵢⱼ."
     },
     {
       "f": "Indice du secteur producteur",
-      "b": "L'indice de colonne d'un coefficient aᵢⱼ."
+      "b": "L’indice de colonne d’un coefficient aᵢⱼ."
     },
     {
       "f": "Intensité de l’empreinte",
-      "b": "Impact modélisé par unité de production d'un secteur, par exemple kg CO₂ par dollar."
+      "b": "Impact modélisé par unité de production d’un secteur, par exemple en kg de CO₂ par dollar."
     },
     {
       "f": "Besoins directs et besoins totaux",
-      "b": "Les besoins directs comptent les intrants immédiats; les besoins totaux comprennent les intrants en amont."
+      "b": "Les besoins directs comptent les intrants immédiats ; les besoins totaux y ajoutent les intrants en amont."
     },
     {
       "f": "Bilan de conservation avec stockage",
-      "b": "L'entrée moins la sortie est égale au taux d'accumulation lorsque d'autres gains ou pertes sont absents."
+      "b": "Le flux entrant moins le flux sortant est égal au taux d’accumulation, en l’absence d’autres gains ou pertes."
     },
     {
       "f": "Matrice d’incidence",
-      "b": "Enregistrement matriciel A signé qui dirige le bord entre ou quitte chaque noeud."
+      "b": "Matrice signée qui indique quel arc orienté entre dans chaque nœud ou en sort."
     },
     {
       "f": "Flux à la frontière du système",
-      "b": "A transfert à travers le bord du système modelé plutôt qu'entre deux nœuds modelés."
+      "b": "Transfert à travers la frontière du système modélisé, et non entre deux nœuds du modèle."
     },
     {
       "f": "Coefficients d’équilibrage",
-      "b": "Nombres multipliant les formules inchangées d'espèces pour conserver chaque type d'atome."
+      "b": "Nombres placés devant les formules chimiques, qui restent inchangées, pour conserver chaque type d’atome."
     },
     {
       "f": "Hypothèse de coefficients fixes",
-      "b": "Les rapports d'entrée sont traités comme des constantes dans l'intervalle d'exploitation étudié."
+      "b": "Les rapports entre intrants et production sont considérés comme constants dans l’intervalle étudié."
     },
     {
       "f": "Production brute réalisable",
-      "b": "Solution A compatible avec des contraintes telles que la production non négative et la capacité lors de la modélisation."
+      "b": "Solution qui respecte les contraintes, par exemple une production positive ou nulle et la capacité lorsqu’elle est modélisée."
     }
   ]
 }

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "سرعة الانهيار في الطيران الأفقي هي…",
+      "opts": [
+        "⁦W/(ρSC<sub>Lmax</sub>)⁩",
+        "⁦2W/(ρSC<sub>Lmax</sub>)⁩",
+        "⁦√(2W/(ρSC<sub>Lmax</sub>))⁩",
+        "⁦√(ρSC<sub>Lmax</sub>/(2W))⁩"
+      ],
+      "ok": 2,
+      "why": "هي ⁦L = W⁩ محلولة لإيجاد V عند أكبر معامل رفع.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "مع ⁦W = 80 kN⁩ و⁦S = 40 m²⁩ و⁦C<sub>Lmax</sub> = 2.0⁩ و⁦ρ = 1.225 kg/m³⁩، تكون V<sub>s</sub> نحو…",
+      "opts": [
+        "⁦80 m/s⁩",
+        "⁦40 m/s⁩",
+        "⁦57 m/s⁩",
+        "⁦29 m/s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦√(2 × 80,000/(1.225 × 40 × 2.0)) = 40.4 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "في هذا المقرر تؤخذ سرعة الإقلاع عن الأرض على أنها نحو…",
+      "opts": [
+        "⁦2.0V<sub>s</sub>⁩",
+        "⁦1.5V<sub>s</sub>⁩",
+        "⁦1.0V<sub>s</sub>⁩",
+        "⁦1.2V<sub>s</sub>⁩"
+      ],
+      "ok": 3,
+      "why": "وهي تترك هامشًا فوق الانهيار.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "عند دفع ثابت أكبر بكثير من السحب، تزداد مسافة جري الإقلاع مع الوزن بحسب…",
+      "opts": [
+        "⁦W³⁩",
+        "⁦W⁩",
+        "⁦√W⁩",
+        "⁦W²⁩"
+      ],
+      "ok": 3,
+      "why": "الوزن الأكبر يرفع سرعة الإقلاع ويخفض التسارع.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "طائرة أثقل بنسبة ⁦10%⁩ عند الدفع نفسه تحتاج إلى مسافة جري أطول بنحو…",
+      "opts": [
+        "⁦5%⁩",
+        "⁦21%⁩",
+        "⁦10%⁩",
+        "⁦33%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.10² = 1.21.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "ارتفاع C<sub>Lmax</sub> بفعل القلابات يقصّر مسافة الجري لأن…",
+      "opts": [
+        "سرعة الإقلاع أقل",
+        "الوزن أقل",
+        "الهواء أكثف",
+        "الدفع أكبر"
+      ],
+      "ok": 0,
+      "why": "تتناسب s<sub>g</sub> مع ⁦1/C<sub>Lmax</sub>⁩ في التقدير البسيط.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "لماذا لا تُستخدم قلابات الهبوط الكاملة دائمًا للإقلاع؟",
+      "opts": [
+        "سحبها الإضافي يضر بالتسارع والصعود",
+        "تخفض أكبر معامل رفع",
+        "تجعل الطائرة ثقيلة جدًا",
+        "ترفع سرعة الانهيار"
+      ],
+      "ok": 0,
+      "why": "وضع القلابات للإقلاع حل وسط بين الرفع والسحب.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "في التقدير البسيط، مضاعفة متوسط الدفع تضرب مسافة الجري في…",
+      "opts": [
+        "⁦1/√2⁩",
+        "⁦1/4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩"
+      ],
+      "ok": 3,
+      "why": "تتناسب s<sub>g</sub> مع ⁦1/T⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "إذا انخفضت الكثافة إلى ⁦90%⁩ ولم يتغير الدفع، تصبح مسافة الجري نحو…",
+      "opts": [
+        "1.23 مرة قدر ما كان",
+        "1.05 مرة قدر ما كان",
+        "0.90 مرة قدر ما كان",
+        "1.11 مرة قدر ما كان"
+      ],
+      "ok": 3,
+      "why": "⁦1/0.90 = 1.11.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "لنفاثة يقل دفعها مع الكثافة، يطيل المطار المرتفع الإقلاع…",
+      "opts": [
+        "فقط بسبب سرعة الإقلاع الأعلى",
+        "لا على الإطلاق، لأن الوزن هو نفسه",
+        "فقط بسبب الدفع الأقل",
+        "مرتين: سرعة أعلى ودفع أقل"
+      ],
+      "ok": 3,
+      "why": "تؤثر الكثافة من خلال ⁦V<sub>LOF</sub>²⁩ ومن خلال T.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "مع رياح خلفية عند الإقلاع، تكون السرعة الأرضية لحظة مغادرة الأرض…",
+      "opts": [
+        "أقل من السرعة الجوية",
+        "مساوية للسرعة الجوية",
+        "أعلى من السرعة الجوية",
+        "صفرًا"
+      ],
+      "ok": 2,
+      "why": "يحتاج الجناح إلى السرعة الجوية نفسها، فيجب أن تدور العجلات أسرع.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "V₁ هي السرعة…",
+      "opts": [
+        "التي يجب قبلها اتخاذ أول إجراء للتوقف",
+        "التي تغادر عندها العجلات الأرض",
+        "التي ينهار عندها الجناح والقلابات مرفوعة",
+        "لأفضل معدل صعود"
+      ],
+      "ok": 0,
+      "why": "بعد V₁ يستمر الإقلاع حتى لو تعطل محرك.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "عند طول المدرج المتوازن، تساوي مسافة التوقف بعد تعطل محرك عند V₁…",
+      "opts": [
+        "مسافة الهبوط العادية",
+        "نصف المدرج",
+        "مسافة المتابعة حتى ارتفاع العائق",
+        "مسافة الصعود إلى الطيران الطوافي"
+      ],
+      "ok": 2,
+      "why": "تتساوى مسافتا التسارع ثم التوقف والتسارع ثم المتابعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "يجعل المدرج الصاعد مسافة الجري…",
+      "opts": [
+        "مساوية",
+        "صفرًا",
+        "أطول",
+        "أقصر"
+      ],
+      "ok": 2,
+      "why": "يعمل جزء من الدفع ضد الجاذبية.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "تشمل مسافة الإقلاع في دليل الطيران عادةً…",
+      "opts": [
+        "التدرج حتى المدرج",
+        "الجري على المدرج والصعود إلى ارتفاع عائق",
+        "الجري على المدرج فقط",
+        "الصعود إلى ارتفاع الطيران الطوافي"
+      ],
+      "ok": 1,
+      "why": "قد يكون الجزء الجوي فوق العائق نسبة كبيرة منها.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "تغادر طائرة الأرض بسرعة ⁦60 m/s⁩ بتسارع متوسط ⁦2.4 m/s²⁩. مسافة جريها…",
+      "opts": [
+        "⁦25 m⁩",
+        "⁦750 m⁩",
+        "⁦144 m⁩",
+        "⁦1500 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦60²/(2 × 2.4) = 750 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "ما الذي يهمله التقدير ⁦1.44W²/(gρSC<sub>Lmax</sub>T)⁩؟",
+      "opts": [
+        "وزن الطائرة",
+        "كثافة الهواء",
+        "السحب واحتكاك التدحرج",
+        "مساحة الجناح"
+      ],
+      "ok": 2,
+      "why": "لذلك يعطي مسافة جري أقصر من اللازم.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "تسمى الشرائح الأمامية والقلابات أجهزة الرفع العالي لأنها…",
+      "opts": [
+        "ترفع نسبة الباع",
+        "ترفع C<sub>Lmax</sub>",
+        "ترفع الدفع",
+        "تخفض C<sub>D0</sub>"
+      ],
+      "ok": 1,
+      "why": "تتيح للجناح بلوغ معامل رفع أكبر قبل الانهيار.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "من أين يأتي المعامل 1.44 في تقدير مسافة الجري؟",
+      "opts": [
+        "من مربع 1.2",
+        "من نسبة الحرارتين النوعيتين",
+        "من نصف ⁦2.88 kN⁩",
+        "من الكثافة عند ⁦1500 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V<sub>LOF</sub> = 1.2V<sub>s</sub>⁩، والمسافة تتناسب مع مربع السرعة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الإقلاع",
+      "q": "أي ظرف يعطي أطول مسافة جري للإقلاع؟",
+      "opts": [
+        "ثقيلة، وجو حار، ومطار مرتفع، ورياح خلفية",
+        "خفيفة، وجو بارد، ومطار منخفض، ورياح معاكسة",
+        "ثقيلة، وجو بارد، ومطار منخفض، ورياح معاكسة",
+        "خفيفة، وجو حار، ومطار منخفض، ورياح معاكسة"
+      ],
+      "ok": 0,
+      "why": "كل من العوامل الأربعة يرفع السرعة الأرضية عند الإقلاع أو يخفض التسارع.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة سرعة الانهيار",
+      "b": "⁦V<sub>s</sub> = √(2W/(ρSC<sub>Lmax</sub>)).⁩"
+    },
+    {
+      "f": "سرعة الإقلاع في هذا المقرر",
+      "b": "⁦V<sub>LOF</sub> ≈ 1.2V<sub>s</sub>.⁩"
+    },
+    {
+      "f": "تقدير مسافة جري الإقلاع",
+      "b": "⁦s<sub>g</sub> ≈ 1.44W²/(gρSC<sub>Lmax</sub>T).⁩"
+    },
+    {
+      "f": "ما يفترضه تقدير مسافة الجري",
+      "b": "دفع أكبر بكثير من السحب والاحتكاك، ومدرج أفقي، بلا رياح."
+    },
+    {
+      "f": "مسافة الجري والوزن",
+      "b": "تزداد مع W² عند دفع ثابت."
+    },
+    {
+      "f": "مسافة الجري والكثافة، دفع ثابت",
+      "b": "تتناسب مع ⁦1/ρ⁩."
+    },
+    {
+      "f": "مسافة الجري والكثافة، دفع يقل مع ρ",
+      "b": "تتناسب مع ⁦1/ρ²⁩."
+    },
+    {
+      "f": "القلابات عند الإقلاع",
+      "b": "ترفع C<sub>Lmax</sub> وتخفض سرعة الإقلاع، مع سحب إضافي."
+    },
+    {
+      "f": "رياح معاكسة عند الإقلاع",
+      "b": "تخفض السرعة الأرضية عند الإقلاع، فتقصر مسافة الجري."
+    },
+    {
+      "f": "رياح خلفية عند الإقلاع",
+      "b": "ترفع السرعة الأرضية عند الإقلاع، فتطول مسافة الجري."
+    },
+    {
+      "f": "⁦V₁⁩",
+      "b": "سرعة القرار: آخر سرعة يجوز عندها بدء التوقف."
+    },
+    {
+      "f": "مدرج متوازن",
+      "b": "تساوي مسافة التسارع ثم التوقف مسافة التسارع ثم المتابعة."
+    },
+    {
+      "f": "مدرج صاعد",
+      "b": "مسافة جري أطول للإقلاع."
+    },
+    {
+      "f": "المقطع الجوي",
+      "b": "من مغادرة الأرض إلى ارتفاع العائق."
+    },
+    {
+      "f": "الشرائح الأمامية",
+      "b": "أجزاء متحركة عند الحافة الأمامية تؤخر الانهيار."
+    },
+    {
+      "f": "التسارع المتوسط في التقدير البسيط",
+      "b": "⁦gT/W.⁩"
+    },
+    {
+      "f": "سرعة الانهيار والوزن",
+      "b": "تتناسب مع ⁦√W⁩."
+    },
+    {
+      "f": "سرعة الانهيار والقلابات",
+      "b": "تتناسب مع ⁦1/√C<sub>Lmax</sub>⁩."
+    },
+    {
+      "f": "مسافة جري طائرة الركاب المثال عند مستوى سطح البحر",
+      "b": "⁦801 m⁩ مع ⁦180 kN⁩ و⁦C<sub>Lmax</sub> = 2.4⁩."
+    },
+    {
+      "f": "أسوأ حالة للإقلاع",
+      "b": "ثقيلة، وجو حار، ومطار مرتفع، ومدرج صاعد، ورياح خلفية."
+    }
+  ]
+}

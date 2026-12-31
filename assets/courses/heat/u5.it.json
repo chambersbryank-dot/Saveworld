@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Il numero di Reynolds confronta…",
+      "opts": [
+        "la conduzione con l’irraggiamento",
+        "la pressione con la gravità",
+        "l’inerzia con la viscosità",
+        "il galleggiamento con la viscosità"
+      ],
+      "ok": 2,
+      "why": "Un Re alto significa che la viscosità non riesce a mantenere regolare il flusso.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Aria a 3 m/s con ν = 1.5 × 10⁻⁵ m²/s scorre su una lastra di 1 m. Il suo numero di Reynolds è…",
+      "opts": [
+        "20 000",
+        "200 000",
+        "5 × 10⁵",
+        "45 000"
+      ],
+      "ok": 1,
+      "why": "3 × 1/(1.5 × 10⁻⁵) = 2 × 10⁵.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Una lastra ha Nu = 200, L = 0.4 m e k = 0.026 W/(m·K). Il suo h è…",
+      "opts": [
+        "80 W/(m²·K)",
+        "130 W/(m²·K)",
+        "13 W/(m²·K)",
+        "3.1 W/(m²·K)"
+      ],
+      "ok": 2,
+      "why": "200 × 0.026/0.4 = 13.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Il numero di Nusselt usa la conduttività termica…",
+      "opts": [
+        "dell’isolante",
+        "dell’intercapedine d’aria",
+        "del solido",
+        "del fluido"
+      ],
+      "ok": 3,
+      "why": "Il calore attraversa per conduzione lo strato lento di fluido alla parete.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "In flusso laminare su una lastra, raddoppiare la velocità moltiplica l’h medio per…",
+      "opts": [
+        "4",
+        "1.41",
+        "2",
+        "1.15"
+      ],
+      "ok": 1,
+      "why": "h cresce con la radice quadrata della velocità.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "L’aria ha un numero di Prandtl di circa…",
+      "opts": [
+        "0.7",
+        "70",
+        "7",
+        "0.007"
+      ],
+      "ok": 0,
+      "why": "Nell’aria calore e quantità di moto si diffondono quasi allo stesso ritmo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Perché h è massimo al bordo anteriore di una lastra in flusso laminare?",
+      "opts": [
+        "Lì l’aria è più veloce",
+        "Lì l’irraggiamento è più forte",
+        "Lì lo strato limite è più sottile",
+        "Lì la lastra è più spessa"
+      ],
+      "ok": 2,
+      "why": "Uno strato sottile è una piccola resistenza.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Su una lastra piana liscia, il flusso di solito diventa turbolento vicino a un numero di Reynolds di…",
+      "opts": [
+        "5 × 10⁵",
+        "10⁹",
+        "100",
+        "2300"
+      ],
+      "ok": 0,
+      "why": "2300 è il valore per il flusso in un tubo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "La turbolenza aumenta lo scambio termico perché…",
+      "opts": [
+        "raffredda il solido da sola",
+        "rende il fluido più denso",
+        "ferma il flusso",
+        "mescola fluido veloce e fresco verso la parete"
+      ],
+      "ok": 3,
+      "why": "I vortici trasportano il calore attraverso gran parte dello strato.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Che cosa accade proprio alla parete in un flusso viscoso?",
+      "opts": [
+        "Il fluido si muove più veloce",
+        "La pressione è zero",
+        "Il fluido bolle",
+        "Il fluido aderisce e ha velocità nulla rispetto alla parete"
+      ],
+      "ok": 3,
+      "why": "È la condizione di aderenza.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Una lastra di 0.5 m² è 40 K sopra l’aria e h = 15 W/(m²·K). Perde…",
+      "opts": [
+        "30 W",
+        "1200 W",
+        "600 W",
+        "300 W"
+      ],
+      "ok": 3,
+      "why": "15 × 0.5 × 40 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Un fluido con numero di Prandtl alto, come l’olio, ha uno strato limite termico…",
+      "opts": [
+        "più spesso del suo strato di velocità",
+        "assente",
+        "più sottile del suo strato di velocità",
+        "spesso esattamente quanto il suo strato di velocità"
+      ],
+      "ok": 2,
+      "why": "Nell’olio il calore si diffonde più lentamente della quantità di moto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Una correlazione dichiara di valere per Re da 40 a 4000. A Re = 50 000 conviene…",
+      "opts": [
+        "trovare un’altra correlazione",
+        "raddoppiare la risposta",
+        "usarla comunque",
+        "porre Re uguale a 4000"
+      ],
+      "ok": 0,
+      "why": "Fuori dal suo intervallo, un adattamento può sbagliare di molto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Nella maggior parte delle correlazioni, le proprietà del fluido si prendono a questa temperatura:",
+      "opts": [
+        "temperatura ambiente, sempre",
+        "temperatura di film, a metà tra la superficie e la corrente",
+        "temperatura di fusione",
+        "temperatura della superficie"
+      ],
+      "ok": 1,
+      "why": "È una media ragionevole attraverso lo strato.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Una superficie è a 80 °C e l’aria a 20 °C. La temperatura di film è…",
+      "opts": [
+        "30 °C",
+        "60 °C",
+        "100 °C",
+        "50 °C"
+      ],
+      "ok": 3,
+      "why": "(80 + 20)/2 = 50.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "A parità di velocità e dimensioni, l’acqua raffredda una lastra molto meglio dell’aria soprattutto grazie a…",
+      "opts": [
+        "k più alto e al ν più basso",
+        "densità più bassa",
+        "capacità termica più bassa",
+        "colore"
+      ],
+      "ok": 0,
+      "why": "Entrambi aumentano h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Secondo la NASA, quale quota circa dell’energia solare in arrivo la convezione porta dalla superficie terrestre all’aria?",
+      "opts": [
+        "25%",
+        "5%",
+        "90%",
+        "48%"
+      ],
+      "ok": 1,
+      "why": "L’evaporazione ne porta circa cinque volte tanto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "L’effetto del vento fa sentire più freddo perché il vento…",
+      "opts": [
+        "aumenta h, quindi la pelle perde calore più in fretta",
+        "aumenta l’irraggiamento",
+        "abbassa la temperatura dell’aria",
+        "toglie l’ossigeno"
+      ],
+      "ok": 0,
+      "why": "Un termometro nello stesso vento segna la semplice temperatura dell’aria.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "In flusso turbolento su una lastra, l’h medio cresce con la velocità elevata a…",
+      "opts": [
+        "0.5",
+        "0.25",
+        "0.8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Nu ∝ Re^0.8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    },
+    {
+      "type": "mc",
+      "topic": "Convezione forzata esterna",
+      "q": "Quale di queste è lo strato limite termico?",
+      "opts": [
+        "Lo spazio tra due lastre",
+        "La regione sottile in cui la temperatura del fluido passa da quella della parete a quella della corrente",
+        "Il primo strato di isolante",
+        "La vernice sulla parete"
+      ],
+      "ok": 1,
+      "why": "Lì si trova quasi tutta la resistenza termica del fluido.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 6 and 7"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Numero di Reynolds, lastra piana",
+      "b": "Re = VL/ν."
+    },
+    {
+      "f": "Numero di Nusselt, lastra piana",
+      "b": "Nu = hL/k, con il k del fluido."
+    },
+    {
+      "f": "Il numero di Prandtl in simboli",
+      "b": "Pr = ν/α."
+    },
+    {
+      "f": "Lastra laminare, media",
+      "b": "Nu = 0.664 Re^(1/2) Pr^(1/3)."
+    },
+    {
+      "f": "Lastra turbolenta, media",
+      "b": "Nu = 0.037 Re^(4/5) Pr^(1/3)."
+    },
+    {
+      "f": "Transizione su una lastra piana",
+      "b": "Re ≈ 5 × 10⁵."
+    },
+    {
+      "f": "Pr dell’aria e dell’acqua",
+      "b": "Circa 0.7 e circa 7 vicino alla temperatura ambiente."
+    },
+    {
+      "f": "h laminare e velocità",
+      "b": "h ∝ √V."
+    },
+    {
+      "f": "h turbolento e velocità",
+      "b": "h ∝ V^0.8."
+    },
+    {
+      "f": "Temperatura di film",
+      "b": "(T<sub>s</sub> + T<sub>∞</sub>)/2."
+    },
+    {
+      "f": "Condizione di aderenza",
+      "b": "Il fluido alla parete si muove con la parete."
+    },
+    {
+      "f": "h locale lungo una lastra",
+      "b": "Massimo al bordo anteriore, poi cala man mano che lo strato cresce."
+    },
+    {
+      "f": "La correlazione in una riga",
+      "b": "Una formula adattata alla teoria o alle prove, valida solo nel suo intervallo."
+    },
+    {
+      "f": "Passi per trovare h",
+      "b": "Re, poi tipo di flusso, poi Nu, poi h = Nu k/L."
+    },
+    {
+      "f": "Aria a 5 m/s su 0.5 m",
+      "b": "Re = 166 667 e h = 12.6 W/(m²·K)."
+    },
+    {
+      "f": "Aria a 10 m/s su 0.5 m",
+      "b": "h = 17.8 W/(m²·K)."
+    },
+    {
+      "f": "Tubo di traverso a un flusso",
+      "b": "Usa il diametro in Re e Nu."
+    },
+    {
+      "f": "Perché il vento sembra freddo",
+      "b": "Aumenta h sulla pelle."
+    },
+    {
+      "f": "Raffreddamento ad aria o ad acqua?",
+      "b": "Acqua: k più alto e ν più basso, quindi un h molto più alto."
+    },
+    {
+      "f": "Calore che lascia la superficie terrestre per convezione",
+      "b": "Circa il 5% dell’energia solare in arrivo, dice la NASA."
+    }
+  ]
+}

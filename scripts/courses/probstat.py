@@ -16,7 +16,7 @@ _MIT = ('MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Sp
 _MIT6 = ('MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)', 'https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/')
 _OS = ('OpenStax Introductory Statistics 2e', 'https://openstax.org/books/introductory-statistics-2e/pages/1-introduction')
 _NIST = ('NIST/SEMATECH e-Handbook of Statistical Methods', 'https://www.itl.nist.gov/div898/handbook/')
-_FL = ('USGS Water Science School: The 100-Year Flood', 'https://www.usgs.gov/special-topics/water-science-school/science/100-year-flood')
+_FL = ('USGS Water Science School: The 100-Year Flood', 'https://www.usgs.gov/water-science-school/science/100-year-flood')
 _EQ = ('USGS FAQ: What is the probability that an earthquake will occur in the Los Angeles area? In the San Francisco Bay area?', 'https://www.usgs.gov/faqs/what-probability-earthquake-will-occur-los-angeles-area-san-francisco-bay-area')
 _NHC = ('NOAA National Hurricane Center: Definition of the NHC Track Forecast Cone', 'https://www.nhc.noaa.gov/aboutcone.shtml')
 _CPC = ('NOAA Climate Prediction Center: Atlantic Hurricane Outlook (updated Aug. 6, 2026)', 'https://cpc.ncep.noaa.gov/products/outlooks/hurricane.shtml')
@@ -47,7 +47,7 @@ CONSTANTS = [('Standard normal (textbook values)', 'Φ(1) = 0.8413, Φ(1.96) = 0
              ('e', '2.718281828'), ('68–95–99.7 rule', 'share of a normal within 1, 2 and 3 standard deviations'), ('1 ppm', 'one part per million by mole fraction'), ('Annual exceedance probability', '1/(recurrence interval)')]
 REF_TITLE = 'Free texts and simulations'
 REF_INTRO = 'Use these free lectures, textbooks, handbooks and simulations alongside the course.'
-PTABLE = [(_MIT[0], _MIT[1], 'Free MIT lectures, readings and problem sets.'), (_MIT6[0], _MIT6[1], 'Free MIT applied probability course.'), (_OS[0], _OS[1], 'Free textbook.'),
+PTABLE = [(_MIT[0], _MIT[1], 'Free MIT readings, slides and problem sets.'), (_MIT6[0], _MIT6[1], 'Free MIT applied probability course.'), (_OS[0], _OS[1], 'Free textbook.'),
           (_NIST[0], _NIST[1], 'Free engineering statistics handbook.'), ('PhET: Plinko Probability', _PH + 'plinko-probability', 'Binomial and normal distributions interactively.'), ('PhET: Center and Variability', _PH + 'center-and-variability', 'Mean, median and spread interactively.')]
 UNITS = []
 def _q(q, opts, ok, why):
@@ -59,7 +59,7 @@ UNITS.append(
  'summary': 'Types of data, histograms and box plots, mean and median, range, variance and standard deviation, quartiles and outliers, and why the sample standard deviation divides by n − 1.',
  'objectives': ['Compute mean, median, range and sample standard deviation.', 'Choose between mean and median.', 'Read a histogram and box plot.', 'Flag outliers with the 1.5 IQR rule.'],
  'concepts': ['The mean x̄ = Σx/n is the balance point; the median is the middle value and resists outliers.',
-              'The sample variance s² = Σ(x − x̄)²/(n − 1) measures spread; s, its square root, has the data’s units. Dividing by n − 1 corrects for using x̄ instead of the true mean.',
+              'The sample variance s² = Σ(x − x̄)²/(n − 1) measures spread; s, its square root, has the data’s units. Dividing by n − 1 corrects for using x̄ instead of the true mean, so that s² is right on average for independent samples.',
               'The range is max − min; the interquartile range IQR = Q3 − Q1 holds the middle half of the data.',
               'Points more than 1.5 IQR beyond the quartiles are flagged as possible outliers: check them, do not just delete them.',
               'Always plot first: a histogram or box plot shows skew, gaps and outliers that a single number hides.'],
@@ -67,8 +67,9 @@ UNITS.append(
  'worked': [
   _w('NOAA’s Mauna Loa annual means give yearly CO₂ increases for 2021–2025 of 2.20, 2.12, 2.55, 3.53 and 2.74 ppm. Find the mean and median.', ['Sum = 13.14; divide by 5.', 'Sort: 2.12, 2.20, 2.55, 2.74, 3.53.'], 'Mean 2.628 ppm/yr; median 2.55 ppm/yr.'),
   _w('Find the range and sample standard deviation.', ['Range = 3.53 − 2.12.', 's = √(Σ(x − 2.628)²/4).'], 'Range 1.41 ppm/yr; s = 0.564 ppm/yr.'),
-  _w('Find the z-score of the 3.53 ppm increase (2024).', ['z = (3.53 − 2.628)/0.564.'], 'z = 1.60.')],
- 'practice': [('Which is pulled more by the 3.53 value, mean or median?', 'The mean (2.628 vs 2.55).'), ('Why divide by n − 1?', 'The deviations from x̄ are slightly too small; n − 1 corrects the bias.'),
+  _w('Find the z-score of the 3.53 ppm increase (2024).', ['z = (3.53 − 2.628)/0.564.'], 'z = 1.60.'),
+  _w('Find the quartiles of 11, 12, 12, 13, 13, 14, 15, 16, 29 and apply the 1.5 IQR rule (sample data).', ['The median is 13. Lower half: 11, 12, 12, 13, so Q1 = 12. Upper half: 14, 15, 16, 29, so Q3 = 15.5.', 'IQR = 15.5 − 12 = 3.5, and 1.5 × 3.5 = 5.25.', 'Fences: 12 − 5.25 = 6.75 and 15.5 + 5.25 = 20.75.'], '29 lies above 20.75, so it is flagged. Software may use a slightly different quartile rule.')],
+ 'practice': [('Which is pulled more by the 3.53 value, mean or median?', 'The mean (2.628 vs 2.55).'), ('Why divide by n − 1?', 'Deviations from x̄ are a little smaller than deviations from the true mean; n − 1 corrects the bias.'),
               ('Units of s for CO₂ increases?', 'ppm per year.'), ('What does a long right tail do to mean vs median?', 'Mean > median.')],
  'misc': [('The mean is always typical.', 'Skew or outliers can pull it away.'), ('Outliers are mistakes.', 'They may be real events; investigate.'), ('Standard deviation can be negative.', 'It is a square root, never negative.')],
  'quiz': [_q('Resists outliers…', ['median', 'mean', 'range', 'variance'], 0, 'Middle value.'), _q('Sample variance divides by…', ['n − 1', 'n', 'n + 1', '2n'], 0, 'Bias correction.'),
@@ -85,25 +86,26 @@ UNITS.append(
  'objectives': ['Apply the complement, addition and multiplication rules.', 'Test independence.', 'Count with permutations and combinations.', 'Solve “at least one” problems.'],
  'concepts': ['Probabilities lie between 0 and 1 and the whole sample space has probability 1. P(not A) = 1 − P(A).',
               'Addition rule: P(A or B) = P(A) + P(B) − P(A and B).',
-              'A and B are independent if P(A and B) = P(A)P(B); then knowing one tells you nothing about the other.',
+              'A and B are independent if P(A and B) = P(A)P(B); then knowing that one happened tells you nothing about the other.',
               'For “at least one” in n independent trials, use the complement: 1 − (1 − p)ⁿ.',
               'Combinations C(n, k) = n!/(k!(n − k)!) count unordered selections; permutations count ordered ones.'],
- 'eqs': [('P(A^c)=1-P(A)', 'Complement'), ('P(A\\cup B)=P(A)+P(B)-P(A\\cap B)', 'Addition rule'), ('P(A\\cap B)=P(A)P(B)', 'Independence'), ('P(\\ge1)=1-(1-p)^n', 'At least one')],
+ 'eqs': [('P(A^c)=1-P(A)', 'Complement'), ('P(A\\cup B)=P(A)+P(B)-P(A\\cap B)', 'Addition rule'), ('P(A\\cap B)=P(A)P(B)', 'Independent events'), ('P(\\ge1)=1-(1-p)^n', 'At least one, n independent trials')],
  'worked': [
   _w('A 100-year flood has a 1% chance each year. Find the chance of at least one in a 30-year mortgage.', ['P(none) = 0.99³⁰ = 0.740.', 'P(at least one) = 1 − 0.740.'], '26.0%.'),
   _w('Find the chance of at least one 100-year flood in 100 years.', ['1 − 0.99¹⁰⁰.'], '63.4%, not 100%.'),
-  _w('Find the chance of at least one 50-year flood (2% a year) in 30 years.', ['1 − 0.98³⁰.'], '45.5%.')],
+  _w('Find the chance of at least one 50-year flood (2% a year) in 30 years.', ['1 − 0.98³⁰.'], '45.5%.'),
+  _w('Eight test sites are available. In how many ways can you pick 3 of them, and in how many ways can you visit 3 of them in order?', ['Unordered: C(8, 3) = 8!/(3! × 5!) = 56.', 'Ordered: 8 × 7 × 6 = 336, which is 56 × 3!.'], '56 selections and 336 ordered visits.')],
  'practice': [('At least one 250-year flood (0.4% a year) in 30 years?', '1 − 0.996³⁰ = 11.3%.'), ('How many ways to choose 6 of 9 items?', 'C(9, 6) = 84.'),
               ('Can two 100-year floods happen in back-to-back years?', 'Yes: each year starts with the same 1% chance.'), ('Are yearly floods treated as independent here?', 'Yes; the USGS notes a rare flood does not reduce the chance of another soon after.')],
- 'misc': [('A 100-year flood happens once every 100 years.', 'It has a 1% chance every year.'), ('After a flood, the next is less likely.', 'Each year is independent.'), ('P(A or B) = P(A) + P(B) always.', 'Only if A and B cannot both happen.')],
+ 'misc': [('A 100-year flood happens once every 100 years.', 'It has a 1% chance every year.'), ('After a flood, the next is less likely.', 'In this model each year has the same chance, whatever happened before.'), ('P(A or B) = P(A) + P(B) always.', 'Only if A and B cannot both happen.')],
  'quiz': [_q('P(at least one in n)…', ['1 − (1 − p)ⁿ', 'np', 'pⁿ', '1 − pⁿ'], 0, 'Complement.'), _q('Independent means…', ['P(A∩B) = P(A)P(B)', 'disjoint', 'equal', 'P = 0'], 0, 'Definition.'),
           _q('100-year flood annual chance…', ['1%', '100%', '10%', '0.1%'], 0, 'USGS.'), _q('C(n, k) counts…', ['unordered choices', 'orders', 'outcomes always', 'pairs only'], 0, 'Combinations.')],
  'cards': [('Complement', '1 − P(A).'), ('Addition rule', 'Subtract the overlap.'), ('Independence', 'P(A∩B) = P(A)P(B).'), ('At least one', '1 − (1 − p)ⁿ.'), ('Combination', 'n!/(k!(n − k)!).'), ('AEP', 'Annual exceedance probability.')],
  'planet': {'text': ['The USGS explains that a “100-year flood” is a flood with a 1 percent chance of happening in any year, and that 100-year floods can happen two years in a row. Its table pairs each recurrence interval with an annual exceedance probability: 2 years with 50%, 10 years with 10%, 100 years with 1% and 500 years with 0.2%.',
-                     'The USGS notes that in the 1960s the United States chose the 1-percent annual exceedance probability flood as the basis for the National Flood Insurance Program. This unit’s complement rule shows that a 30-year home in that zone has a 26% chance of seeing at least one such flood.'],
+                     'The USGS notes that in the 1960s the United States chose the 1-percent annual exceedance probability flood as the basis for the National Flood Insurance Program. This unit’s complement rule shows that a home exactly at the edge of that zone has about a 26% chance of at least one such flood in 30 years, if the years are independent and the chance stays the same. Homes lower down face more.'],
             'site': [('Oceans', 'Oceans.html'), ('Solutions', 'Solutions.html')],
             'src': [_FL]},
- 'res': [(_MIT[0], _MIT[1], 'Free MIT lectures.'), (_OS[0], _OS[1], 'Free textbook.')]})
+ 'res': [(_MIT[0], _MIT[1], 'Free MIT readings and problem sets.'), (_OS[0], _OS[1], 'Free textbook.')]})
 UNITS.append(
 {'id': 'u3', 'title': 'Conditional Probability and Bayes’ Theorem', 'weeks': 'Week 3',
  'summary': 'Conditional probability, the multiplication rule, tree diagrams, the law of total probability, Bayes’ theorem, base rates, and turning a 30-year probability into a yearly rate.',
@@ -116,7 +118,7 @@ UNITS.append(
  'eqs': [('P(A|B)=\\frac{P(A\\cap B)}{P(B)}', 'Conditional probability'), ('P(A)=\\sum_i P(A|B_i)P(B_i)', 'Total probability'), ('P(B|A)=\\frac{P(A|B)P(B)}{P(A)}', 'Bayes’ theorem'), ('\\lambda=-\\frac{\\ln(1-P)}{t}', 'Rate from a t-year probability')],
  'worked': [
   _w('A sensor flags a fault 95% of the time when one exists and falsely 5% of the time otherwise; 2% of units have the fault (sample values). Find P(fault | flag).', ['P(flag) = 0.95 × 0.02 + 0.05 × 0.98 = 0.068.', 'Bayes: 0.019/0.068.'], '27.9%: most flags are false alarms.'),
-  _w('USGS gives a 72% chance of at least one M ≥ 6.7 earthquake in the San Francisco Bay region in 30 years. Find the yearly rate, assuming a constant rate.', ['λ = −ln(0.28)/30.'], 'λ = 0.0424 per year.'),
+  _w('USGS gives a 72% chance of at least one M ≥ 6.7 earthquake in the San Francisco Bay region in 30 years. Find the yearly rate, assuming a constant rate.', ['λ = −ln(1 − 0.72)/30 = −ln(0.28)/30.'], 'λ = 0.0424 per year.'),
   _w('Find the chance of at least one such earthquake in a single year.', ['1 − e^(−0.0424).'], '4.15% per year.')],
  'practice': [('Chance of one in the next 10 years at that rate?', '1 − e^(−0.424) = 34.6%.'), ('Yearly rate for the Los Angeles region’s 60% in 30 years?', '−ln(0.4)/30 = 0.0305 per year.'),
               ('Why is P(fault | flag) so low?', 'The base rate (2%) is small.'), ('Is P(A | B) equal to P(B | A)?', 'Generally no.')],
@@ -124,11 +126,11 @@ UNITS.append(
  'quiz': [_q('Bayes reverses…', ['a condition', 'a sum', 'a mean', 'a sample'], 0, 'P(B|A) from P(A|B).'), _q('Low base rates cause…', ['false alarms', 'more accuracy', 'nothing', 'bias in s'], 0, 'Few true positives.'),
           _q('P(A|B) is…', ['P(A∩B)/P(B)', 'P(A)P(B)', 'P(A) + P(B)', 'P(B)/P(A)'], 0, 'Definition.'), _q('Bay Area 30-year M ≥ 6.7 chance…', ['72%', '7%', '99%', '20%'], 0, 'USGS.')],
  'cards': [('Conditional', 'P(A∩B)/P(B).'), ('Total probability', 'Sum over branches.'), ('Bayes', 'P(A|B)P(B)/P(A).'), ('Base rate', 'Prior frequency.'), ('Rate', 'λ = −ln(1 − P)/t.'), ('Tree diagram', 'Branches multiply, paths add.')],
- 'planet': {'text': ['The USGS, using the Uniform California Earthquake Rupture Forecast 3, gives 30-year probabilities of 72% for a magnitude 6.7 earthquake in the San Francisco Bay region and 60% in the Los Angeles region. It also notes that around the world, the chance an earthquake is followed by a larger one nearby within a week is about 5%.',
-                     'Turning those 30-year numbers into a yearly rate of about 4% is how engineers and emergency planners compare earthquake risk with other hazards.'],
+ 'planet': {'text': ['The USGS, using the Uniform California Earthquake Rupture Forecast 3, gives 30-year probabilities of 72% for a magnitude 6.7 earthquake in the San Francisco Bay region and 60% in the Los Angeles region. For magnitude 7 the figures are 51% and 46%.',
+                     'Turned into yearly chances, the magnitude 6.7 figures are about 4% for the Bay region and 3% for the Los Angeles region. On that scale, earthquakes can be compared with other hazards such as floods.'],
             'site': [('Solutions', 'Solutions.html'), ('Earth Observation', 'Earth_Observation.html')],
             'src': [_EQ]},
- 'res': [(_MIT6[0], _MIT6[1], 'Free MIT course.'), (_MIT[0], _MIT[1], 'Free MIT lectures.')]})
+ 'res': [(_MIT6[0], _MIT6[1], 'Free MIT course.'), (_MIT[0], _MIT[1], 'Free MIT readings and problem sets.')]})
 UNITS.append(
 {'id': 'u4', 'title': 'Discrete Random Variables: Binomial and Poisson', 'weeks': 'Weeks 4–5',
  'summary': 'Random variables, probability mass functions, expected value and variance, the Bernoulli and binomial distributions, the Poisson distribution for rare events, and the geometric distribution.',
@@ -136,11 +138,11 @@ UNITS.append(
  'concepts': ['A random variable assigns a number to each outcome. Its expected value E[X] = Σx p(x) is the long-run average.',
               'Var(X) = E[(X − μ)²]; the standard deviation is its square root.',
               'Binomial: the number of successes in n independent trials with probability p. P(X = k) = C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ, mean np, variance np(1 − p).',
-              'Poisson: counts of rare events at rate λ per interval. P(X = k) = e^(−λ)λᵏ/k!, mean and variance both λ.',
+              'Poisson: counts of independent events at an average of λ per interval. P(X = k) = e^(−λ)λᵏ/k!, mean and variance both λ.',
               'Geometric: the number of trials until the first success, mean 1/p, which is where “recurrence interval” comes from.'],
  'eqs': [('E[X]=\\sum x\\,p(x)', 'Expected value'), ('P(X=k)=\\binom nk p^k(1-p)^{n-k}', 'Binomial'), ('P(X=k)=\\frac{e^{-\\lambda}\\lambda^k}{k!}', 'Poisson'), ('E[T]=1/p', 'Geometric mean wait')],
  'worked': [
-  _w('NOAA sizes its hurricane forecast cone so two-thirds of historical track errors fall inside. Over 9 independent forecasts, find the expected number inside and P(all 9 inside).', ['E = 9 × 2/3.', 'P = (2/3)⁹.'], 'E = 6; P(all 9) = 2.60%.'),
+  _w('NOAA sizes its hurricane forecast cone so two-thirds of historical track errors fall inside. Over 9 independent forecasts for the same lead time, find the expected number inside and P(all 9 inside).', ['E = 9 × 2/3.', 'P = (2/3)⁹.'], 'E = 6; P(all 9) = 2.60%.'),
   _w('Find P(exactly 6 of 9 inside).', ['C(9, 6)(2/3)⁶(1/3)³ = 84 × 0.0878 × 0.0370.'], '27.3%.'),
   _w('Model 100-year floods over 100 years as Poisson with λ = 1. Find P(none) and P(2 or more).', ['P(0) = e⁻¹.', 'P(≥2) = 1 − 2e⁻¹.'], 'P(0) = 36.8%; P(≥2) = 26.4%.')],
  'practice': [('Standard deviation of the number inside the cone, n = 9?', '√(9 × 2/3 × 1/3) = 1.414.'), ('Mean wait for a 1%-per-year event (geometric)?', '1/0.01 = 100 years.'),
@@ -150,15 +152,15 @@ UNITS.append(
           _q('NHC cone circles contain…', ['two-thirds of errors', 'all errors', 'half', '95%'], 0, 'NOAA definition.'), _q('Geometric mean wait…', ['1/p', 'p', 'np', 'p²'], 0, 'Recurrence interval.')],
  'cards': [('Random variable', 'A number per outcome.'), ('E[X]', 'Long-run average.'), ('Binomial', 'Successes in n trials.'), ('Poisson', 'Rare-event counts.'), ('Geometric', 'Trials to first success.'), ('Variance', 'E[(X − μ)²].')],
  'planet': {'text': ['NOAA’s National Hurricane Center builds its track forecast cone from circles sized so that two-thirds of historical official forecast errors over a 5-year sample fall inside. For 2026 in the Atlantic, based on 2021–2025 errors, the circle radius grows from 25 nautical miles at 12 hours to 95 at 72 hours and 200 at 120 hours.',
-                     'So the center of a storm will be outside the cone about one time in three, a binomial fact worth knowing before deciding the cone means “safe” or “not safe.”'],
+                     'So at any one of those forecast times, the storm’s center should fall outside its circle about one time in three. The cone also says nothing about the size of the storm, so being outside it does not mean being safe.'],
             'site': [('GOES-19', 'GOES-19.html'), ('Oceans', 'Oceans.html')],
             'src': [_NHC]},
- 'res': [(_MIT[0], _MIT[1], 'Free MIT lectures.'), ('PhET: Plinko Probability', _PH + 'plinko-probability', 'Binomial interactively.')]})
+ 'res': [(_MIT[0], _MIT[1], 'Free MIT readings and problem sets.'), ('PhET: Plinko Probability', _PH + 'plinko-probability', 'Binomial interactively.')]})
 UNITS.append(
 {'id': 'u5', 'title': 'Continuous Distributions: Normal, Exponential and Extremes', 'weeks': 'Week 6',
  'summary': 'Probability density and cumulative distribution functions, the uniform, normal and exponential distributions, standardizing with z, the memoryless property, and return periods for extremes.',
  'objectives': ['Use a PDF and CDF.', 'Find normal probabilities with z-scores.', 'Apply the exponential distribution to waiting times.', 'Relate return period and annual exceedance probability.'],
- 'concepts': ['For a continuous variable, probabilities are areas under the density f(x); the CDF F(x) = P(X ≤ x).',
+ 'concepts': ['For a continuous variable, probabilities are areas under the density f(x); the CDF F(x) = P(X ≤ x). The simplest case is the uniform distribution on [a, b]: density 1/(b − a) and mean (a + b)/2.',
               'The normal distribution is bell-shaped with mean μ and standard deviation σ. About 68%, 95% and 99.7% of values fall within 1, 2 and 3σ.',
               'Standardize with z = (x − μ)/σ and read Φ(z) from a table or NORM.S.DIST.',
               'Waiting times between events at constant rate λ are exponential: P(T > t) = e^(−λt), mean 1/λ. The process has no memory: past waiting does not change future odds.',
@@ -167,7 +169,8 @@ UNITS.append(
  'worked': [
   _w('Find P(Z < 1) and the share within ±1σ of a normal.', ['Φ(1) = 0.8413.', 'Φ(1) − Φ(−1).'], '0.8413; 68.3% within ±1σ.'),
   _w('With the Bay Area rate λ = 0.0424 per year from Unit 3, find the mean and median wait for an M ≥ 6.7 earthquake.', ['Mean = 1/λ.', 'Median = ln 2/λ.'], 'Mean 23.6 years; median 16.3 years.'),
-  _w('What return period matches a 0.2 annual exceedance probability, and a 0.002 one?', ['T = 1/AEP.'], '5 years and 500 years, matching the USGS table.')],
+  _w('What return period matches a 0.2 annual exceedance probability, and a 0.002 one?', ['T = 1/AEP.'], '5 years and 500 years, matching the USGS table.'),
+  _w('Concrete strengths are normal with mean 40 MPa and standard deviation 4 MPa (sample values). What share falls below 35 MPa?', ['z = (35 − 40)/4 = −1.25.', 'Φ(−1.25) = 0.1056.'], 'About 10.6%.')],
  'practice': [('P(Z < −1.5)?', '0.0668.'), ('Share within ±2σ?', '95.4%.'),
               ('Φ(1.96)?', '0.975.'), ('A quake has not happened for 20 years. Does the exponential model raise the odds next year?', 'No: it is memoryless (real faults may differ).')],
  'misc': [('P(X = x) > 0 for continuous X.', 'Single points have probability 0.'), ('All data are normal.', 'Check with a plot; extremes are often skewed.'), ('Memoryless means events are scheduled.', 'It means the opposite.')],
@@ -184,15 +187,15 @@ UNITS.append(
  'summary': 'Populations and samples, bias and random sampling, the sampling distribution of the mean, standard error, the central limit theorem, the law of large numbers, and Monte Carlo simulation.',
  'objectives': ['Distinguish population and sample quantities.', 'Compute a standard error.', 'State and apply the central limit theorem.', 'Estimate a probability by Monte Carlo simulation.'],
  'concepts': ['A statistic computed from a sample varies from sample to sample; its distribution is the sampling distribution.',
-              'The standard error of the mean is σ/√n: four times the data halves it.',
-              'Central limit theorem: for large n, the sample mean is approximately normal whatever the shape of the data.',
+              'For independent values, the standard error of the mean is σ/√n: four times the data halves it.',
+              'Central limit theorem: for large n, the mean of independent values with a finite standard deviation is approximately normal, whatever the shape of the data.',
               'Law of large numbers: sample averages and frequencies settle toward their true values as n grows.',
               'Monte Carlo simulation repeats a random experiment many times on a computer; its error also falls like 1/√n.'],
- 'eqs': [('SE=\\frac{\\sigma}{\\sqrt n}', 'Standard error'), ('\\bar X\\approx N\\!\\left(\\mu,\\frac{\\sigma^2}{n}\\right)', 'Central limit theorem'), ('\\hat p=\\frac{\\#\\text{hits}}{N}', 'Monte Carlo estimate'), ('SE_{\\hat p}=\\sqrt{\\frac{p(1-p)}{N}}', 'Proportion standard error')],
+ 'eqs': [('SE=\\frac{\\sigma}{\\sqrt n}', 'Standard error, independent values'), ('\\bar X\\approx N\\!\\left(\\mu,\\frac{\\sigma^2}{n}\\right)', 'Central limit theorem, large n'), ('\\hat p=\\frac{\\#\\text{hits}}{N}', 'Monte Carlo estimate'), ('SE_{\\hat p}=\\sqrt{\\frac{p(1-p)}{N}}', 'Proportion standard error')],
  'worked': [
   _w('Measurements have σ = 10 (sample value). Find the standard error of the mean of 25.', ['10/√25.'], 'SE = 2.'),
   _w('A fair die has mean 3.5 and σ = 1.708. Find the standard error of the average of 25 rolls.', ['1.708/5.'], 'SE = 0.342.'),
-  _w('How many Monte Carlo runs estimate a probability near 0.5 to ±0.05 (95%)?', ['n = 1.96² × 0.25/0.05².'], 'About 384 runs.')],
+  _w('How many Monte Carlo runs estimate a probability near 0.5 to ±0.05 (95%)?', ['n = 1.96² × 0.25/0.05² = 384.2. Round up.'], '385 runs.')],
  'practice': [('SE of a die average over 100 rolls?', '0.171.'), ('Double the sample size. SE?', 'Divided by √2.'),
               ('Does the CLT make the data normal?', 'No, only the sample mean.'), ('95% margin for the σ = 10, n = 25 mean?', '1.96 × 2 = 3.92.')],
  'misc': [('A big sample fixes bias.', 'It reduces random error only.'), ('n = 30 always suffices.', 'Skewed data may need more.'), ('Simulation is exact.', 'It has its own sampling error.')],
@@ -203,7 +206,7 @@ UNITS.append(
                      'An uncertainty ensemble is this unit’s Monte Carlo idea at planetary scale: many plausible versions of the record, whose spread shows how sure we are of each year’s value.'],
             'site': [('Earth Observation', 'Earth_Observation.html'), ('Solutions', 'Solutions.html')],
             'src': [_GT]},
- 'res': [(_MIT[0], _MIT[1], 'Free MIT lectures.'), ('PhET: Plinko Probability', _PH + 'plinko-probability', 'Watch sums become normal.')]})
+ 'res': [(_MIT[0], _MIT[1], 'Free MIT readings and problem sets.'), ('PhET: Plinko Probability', _PH + 'plinko-probability', 'Watch sums become normal.')]})
 UNITS.append(
 {'id': 'u7', 'title': 'Confidence Intervals', 'weeks': 'Weeks 8–9',
  'summary': 'Point and interval estimates, z and t intervals for a mean, intervals for a proportion, margin of error and sample size, and what a confidence level does and does not mean.',
@@ -211,24 +214,24 @@ UNITS.append(
  'concepts': ['A confidence interval is estimate ± critical value × standard error.',
               'With σ unknown and small n, use Student’s t with n − 1 degrees of freedom; t has fatter tails than z.',
               'For a proportion, p̂ ± z√(p̂(1 − p̂)/n).',
-              'A 95% level means 95% of intervals built this way would contain the true value; it is not a 95% chance for one computed interval.',
+              'A 95% level means that about 95% of intervals built this way contain the true value; it is not a 95% chance for one computed interval.',
               'Halving the margin needs four times the sample size.'],
  'eqs': [('\\bar x\\pm t_{n-1}\\frac{s}{\\sqrt n}', 't interval'), ('\\hat p\\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}', 'Proportion interval'), ('n=\\frac{z^2p(1-p)}{E^2}', 'Sample size'), ('E=z\\frac{\\sigma}{\\sqrt n}', 'Margin of error')],
  'worked': [
-  _w('Build a 95% interval for the mean yearly CO₂ increase from Unit 1 (x̄ = 2.628, s = 0.564, n = 5, t = 2.776).', ['Margin = 2.776 × 0.564/√5.'], '2.628 ± 0.700: from 1.93 to 3.33 ppm/yr.'),
-  _w('NOAA says 22 of the 31 Atlantic seasons since 1995 were above normal. Give a 95% interval for that proportion.', ['p̂ = 0.710; SE = √(0.710 × 0.290/31).'], '0.710 ± 0.160: from 0.55 to 0.87.'),
+  _w('Build a 95% interval for the mean yearly CO₂ increase from Unit 1 (x̄ = 2.628, s = 0.564, n = 5, t = 2.776).', ['Treat the five increases as independent and roughly normal.', 'Margin = 2.776 × 0.564/√5 = 0.70.'], '2.628 ± 0.70: from 1.93 to 3.33 ppm/yr.'),
+  _w('NOAA says 22 of the 31 Atlantic seasons since 1995 were above normal. Give a 95% interval for the chance of an above-normal season, treating the seasons as independent with the same chance.', ['p̂ = 22/31 = 0.710.', 'SE = √(0.710 × 0.290/31) = 0.0815, and 1.96 × 0.0815 = 0.160.'], '0.710 ± 0.160: from 0.55 to 0.87.'),
   _w('How large a sample gives a ±0.05 margin for a proportion near 0.5?', ['1.96² × 0.25/0.05².'], 'About 385 (384.2, rounded up).')],
- 'practice': [('Why t instead of z for n = 5?', 'σ is estimated from few points.'), ('Effect of 99% instead of 95%?', 'Wider interval.'),
+ 'practice': [('Why t instead of z for n = 5?', 'σ is estimated from only a few values, so the interval must be wider.'), ('Effect of 99% instead of 95%?', 'Wider interval.'),
               ('Does NOAA’s 70% range for named storms mean 70% of storms?', 'No: the season total falls in the range in 7 of 10 similar seasons.'), ('Margin for the proportion with n = 124?', 'About half (0.080).')],
  'misc': [('95% chance the true value is in this interval.', 'The procedure captures it 95% of the time.'), ('Wider is worse.', 'Wider is honest when data are few.'), ('Intervals fix bias.', 'They describe random error only.')],
  'quiz': [_q('Small n, σ unknown: use…', ['t', 'z', 'Poisson', 'none'], 0, 'Student.'), _q('Halve the margin…', ['4× the data', '2× the data', 'same data', '½ the data'], 0, '√n.'),
           _q('NOAA likely ranges hold in…', ['7 of 10 similar seasons', 'every season', 'half', '95%'], 0, 'CPC.'), _q('CI = estimate ± …', ['critical value × SE', 'mean', 'range', 'σ²'], 0, 'Structure.')],
  'cards': [('Confidence interval', 'Estimate ± margin.'), ('t distribution', 'Fatter tails, n − 1 df.'), ('Margin of error', 'Critical value × SE.'), ('Confidence level', 'Long-run capture rate.'), ('Proportion interval', 'p̂ ± z√(p̂(1−p̂)/n).'), ('Sample size', 'z²p(1−p)/E².')],
- 'planet': {'text': ['NOAA’s Climate Prediction Center outlook for 2026, updated August 6, gives a 75% chance of a below-normal Atlantic season, 20% near-normal and 5% above-normal, and a 70% probability for each range, including 7–13 named storms and 2–6 hurricanes.',
-                     'NOAA explains that the season is expected to fall within these ranges in 7 out of 10 seasons with similar conditions, which is exactly how a 70% interval should be read. It also stresses that it only takes one hurricane to cause a disaster.'],
+ 'planet': {'text': ['NOAA’s Climate Prediction Center outlook for the 2026 Atlantic season, updated August 6, gave a 75% chance of a below-normal season, 20% near-normal and 5% above-normal, and a 70% probability for each range, including 7–13 named storms and 2–6 hurricanes.',
+                     'NOAA explained that the season was expected to fall within these ranges in 7 out of 10 seasons with similar conditions, which is exactly how a 70% interval should be read. It also stresses that it only takes one hurricane to cause a disaster.'],
             'site': [('GOES-19', 'GOES-19.html'), ('Oceans', 'Oceans.html')],
             'src': [_CPC]},
- 'res': [(_OS[0], _OS[1], 'Free textbook.'), (_MIT[0], _MIT[1], 'Free MIT lectures.')]})
+ 'res': [(_OS[0], _OS[1], 'Free textbook.'), (_MIT[0], _MIT[1], 'Free MIT readings and problem sets.')]})
 UNITS.append(
 {'id': 'u8', 'title': 'Hypothesis Tests and p-Values', 'weeks': 'Week 10',
  'summary': 'Null and alternative hypotheses, test statistics, p-values, one- and two-sided tests, t tests and proportion tests, Type I and Type II errors, power, and statistical versus practical significance.',
@@ -240,30 +243,30 @@ UNITS.append(
               'Decide α and the test before looking at the data.'],
  'eqs': [('t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}', 't statistic'), ('z=\\frac{\\hat p-p_0}{\\sqrt{p_0(1-p_0)/n}}', 'Proportion z'), ('\\text{power}=1-\\beta', 'Power'), ('p=P(\\text{as extreme}\\mid H_0)', 'p-value')],
  'worked': [
-  _w('Test H₀: μ = 2 ppm/yr against μ > 2 for the five CO₂ increases (x̄ = 2.628, s = 0.564).', ['t = (2.628 − 2)/(0.564/√5).'], 't = 2.49 with 4 df, above the one-sided 5% cutoff of 2.132: reject H₀.'),
+  _w('Test H₀: μ = 2 ppm/yr against μ > 2 for the five CO₂ increases (x̄ = 2.628, s = 0.564), treating them as independent and roughly normal.', ['t = (2.628 − 2)/(0.564/√5) = 2.49.', 'With 4 degrees of freedom the one-sided p-value is 0.034.'], 't = 2.49 is above the one-sided 5% cutoff of 2.132: reject H₀. With only five values, treat this as moderate evidence.'),
   _w('If each Atlantic season had a 1/3 chance of being above normal, how many of 31 would we expect?', ['31/3.'], 'About 10.3; NOAA reports 22.'),
-  _w('Find the exact binomial P(22 or more of 31) under p = 1/3.', ['Sum C(31, k)(1/3)ᵏ(2/3)³¹⁻ᵏ for k ≥ 22.'], 'p ≈ 2.06 × 10⁻⁵: strong evidence the high-activity era is real.')],
+  _w('Find the exact binomial P(22 or more of 31) under p = 1/3.', ['Sum C(31, k)(1/3)ᵏ(2/3)³¹⁻ᵏ for k ≥ 22.'], 'p ≈ 2.06 × 10⁻⁵, so chance alone is a poor explanation. The evidence is weaker than it looks, because 1995 was chosen as the start after seeing the data and neighbouring seasons are not fully independent.')],
  'practice': [('Proportion z for 22 of 31 vs p₀ = 1/3?', 'z = 4.45.'), ('Is p = 0.03 the chance H₀ is true?', 'No.'),
-              ('Type I error in a flood-warning test?', 'A false alarm.'), ('How do you raise power?', 'More data, larger effect, or larger α.')],
+              ('Type I error in a flood-warning test?', 'A false alarm.'), ('Name two ways to raise the power of a test for a given effect.', 'Collect more data, or accept a larger α. Less noisy measurements also help.')],
  'misc': [('p > 0.05 proves H₀.', 'It only fails to reject.'), ('Significant means important.', 'Check the effect size.'), ('Test many things, report the winner.', 'That inflates false positives.')],
  'quiz': [_q('p-value is…', ['P(data this extreme | H₀)', 'P(H₀)', 'α', 'power'], 0, 'Definition.'), _q('Type I error…', ['reject true H₀', 'miss false H₀', 'bad data', 'none'], 0, 'False alarm.'),
           _q('Power is…', ['1 − β', 'α', 'p', '1 − α'], 0, 'Detect a real effect.'), _q('More data…', ['raise power', 'lower power', 'no change', 'raise α'], 0, 'Smaller SE.')],
  'cards': [('H₀', 'Null hypothesis.'), ('p-value', 'Surprise under H₀.'), ('α', 'Type I rate.'), ('β', 'Type II rate.'), ('Power', '1 − β.'), ('Effect size', 'How big, not just whether.')],
- 'planet': {'text': ['NOAA’s Climate Prediction Center reports that since the current Atlantic high-activity era began in 1995, 22 of 31 seasons (71%) were above normal, 5 (16%) near normal and 4 (13%) below normal.',
-                     'NOAA also notes that every hurricane season coinciding with a strong El Niño since 1950 has had below-normal activity. Testing claims like these against chance is how forecasters decide which signals belong in an outlook.'],
+ 'planet': {'text': ['NOAA’s Climate Prediction Center reported in August 2026 that since the current Atlantic high-activity era began in 1995, 22 of 31 seasons (71%) were above normal, 5 (16%) near normal and 4 (13%) below normal.',
+                     'NOAA also links strong El Niño events with quiet Atlantic seasons: in its records since 1950 almost all of them came with below-normal activity, and the exception it names, 1965, was near normal. Testing patterns like these against chance helps forecasters decide which signals belong in an outlook.'],
             'site': [('GOES-19', 'GOES-19.html'), ('Solutions', 'Solutions.html')],
             'src': [_CPC]},
- 'res': [(_MIT[0], _MIT[1], 'Free MIT lectures.'), (_NIST[0], _NIST[1], 'Free handbook.')]})
+ 'res': [(_MIT[0], _MIT[1], 'Free MIT readings and problem sets.'), (_NIST[0], _NIST[1], 'Free handbook.')]})
 UNITS.append(
 {'id': 'u9', 'title': 'Correlation and Linear Regression', 'weeks': 'Weeks 11–12',
  'summary': 'Scatter plots, correlation r, least-squares regression, slope interpretation, R², residuals, prediction versus extrapolation, and correlation versus causation.',
  'objectives': ['Compute and interpret r and R².', 'Fit and interpret a least-squares line.', 'Use residual plots to check a model.', 'Separate correlation from causation.'],
  'concepts': ['Correlation r measures linear association from −1 to 1; it has no units.',
               'The least-squares line ŷ = b₀ + b₁x has slope b₁ = Sxy/Sxx and passes through (x̄, ȳ).',
-              'R² = r² is the share of variation in y explained by the line.',
+              'For a straight-line fit, R² = r² is the share of the variation in y that the line accounts for.',
               'Residual plots reveal curvature or changing spread that r hides.',
               'Correlation is not causation; physical mechanisms and designed studies are needed for that. Extrapolation beyond the data is risky.'],
- 'eqs': [('b_1=\\frac{S_{xy}}{S_{xx}}', 'Slope'), ('b_0=\\bar y-b_1\\bar x', 'Intercept'), ('r=\\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}', 'Correlation'), ('R^2=r^2', 'Explained share')],
+ 'eqs': [('b_1=\\frac{S_{xy}}{S_{xx}}', 'Slope'), ('b_0=\\bar y-b_1\\bar x', 'Intercept'), ('r=\\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}', 'Correlation'), ('R^2=r^2', 'Share accounted for, straight-line fit')],
  'worked': [
   _w('Fit a line to NOAA’s Mauna Loa decade means 1960–2020 (316.91, 325.68, 338.76, 354.45, 369.71, 390.10, 414.21 ppm), with x in years since 1960.', ['x̄ = 30, ȳ = 358.55.', 'b₁ = Sxy/Sxx.'], 'ŷ = 310.15 + 1.613x ppm.'),
   _w('Find r and R².', ['r = Sxy/√(SxxSyy).'], 'r = 0.990; R² = 0.979.'),
@@ -274,7 +277,7 @@ UNITS.append(
  'quiz': [_q('R² is…', ['share of variation explained', 'slope', 'p-value', 'residual'], 0, 'Definition.'), _q('The line passes through…', ['(x̄, ȳ)', 'origin', '(0, ȳ)', 'max point'], 0, 'Property.'),
           _q('Curved residuals mean…', ['wrong model form', 'perfect fit', 'no data', 'bias in x'], 0, 'Pattern.'), _q('Correlation shows…', ['association', 'causation', 'nothing', 'error'], 0, 'Caution.')],
  'cards': [('Correlation', '−1 to 1, unitless.'), ('Slope', 'Sxy/Sxx.'), ('R²', 'Share explained.'), ('Residual', 'y − ŷ.'), ('Extrapolation', 'Predicting outside the data.'), ('Causation', 'Needs mechanism or design.')],
- 'planet': {'text': ['NOAA notes that the Mauna Loa data are taken at an altitude of 3400 m and may differ from the global average, and that during the 2022 Mauna Loa eruption measurements moved to Maunakea, about 21 miles north, until July 2023.',
+ 'planet': {'text': ['NOAA notes that the Mauna Loa data are taken at an altitude of 3400 m and may differ from the global average at the surface. When the volcano erupted in late November 2022, measurements stopped there; from December 2022 until early July 2023 the data come from Maunakea, about 21 miles to the north.',
                      'Knowing where and how data were collected is part of regression too: a fit is only as good as the record behind it, and NOAA documents its gaps and site changes openly.'],
             'site': [('Solutions', 'Solutions.html'), ('Linear Algebra', 'Linear_Algebra.html')],
             'src': [_MLO]},
@@ -284,22 +287,24 @@ UNITS.append(
  'summary': 'Reliability functions, failure rates and MTBF, series and parallel systems, redundancy, the exponential and Weibull life models, and combining probability with consequences into risk.',
  'objectives': ['Compute reliability of series and parallel systems.', 'Use the exponential life model with MTBF.', 'Explain the bathtub curve and Weibull shapes.', 'Combine likelihood and consequence into risk.'],
  'concepts': ['Reliability R(t) is the probability a part survives to time t. With constant failure rate λ, R(t) = e^(−λt) and MTBF = 1/λ.',
-              'Series systems need every part: R = R₁R₂…Rₙ, always worse than the weakest part.',
-              'Parallel (redundant) systems need only one: R = 1 − (1 − R₁)(1 − R₂)….',
+              'Series systems need every part: R = R₁R₂…Rₙ for independent parts, which is never better than the weakest part.',
+              'Parallel (redundant) systems need only one: R = 1 − (1 − R₁)(1 − R₂)…, for independent parts.',
               'The Weibull model covers early failures (shape < 1), random failures (shape = 1, exponential) and wear-out (shape > 1), the three parts of the bathtub curve.',
-              'Risk combines probability and consequence; redundancy and warnings reduce it, but only if failures are independent.'],
- 'eqs': [('R(t)=e^{-\\lambda t},\\ MTBF=1/\\lambda', 'Exponential reliability'), ('R_s=\\prod R_i', 'Series system'), ('R_p=1-\\prod(1-R_i)', 'Parallel system'), ('R(t)=e^{-(t/\\eta)^\\beta}', 'Weibull')],
+              'Risk combines probability and consequence, for example as an expected yearly loss. Redundancy lowers the probability, but far less when one common cause can stop every unit.'],
+ 'eqs': [('R(t)=e^{-\\lambda t},\\ MTBF=1/\\lambda', 'Exponential reliability'), ('R_s=\\prod R_i', 'Series system, independent parts'), ('R_p=1-\\prod(1-R_i)', 'Parallel system, independent parts'), ('R(t)=e^{-(t/\\eta)^\\beta}', 'Weibull')],
  'worked': [
   _w('Three parts in series each have R = 0.99 (sample values). Find the system reliability.', ['0.99³.'], 'R = 0.9703.'),
   _w('Two redundant pumps each have R = 0.9. Find the system reliability.', ['1 − 0.1².'], 'R = 0.99.'),
-  _w('A sensor has MTBF 50,000 h. Find its reliability over a 1000-hour mission.', ['e^(−1000/50,000).'], 'R = 0.980.')],
+  _w('A sensor has MTBF 50,000 h. Find its reliability over a 1000-hour mission.', ['e^(−1000/50,000).'], 'R = 0.980.'),
+  _w('A bearing follows a Weibull model with shape β = 2 and scale η = 10,000 h (sample values). Find its reliability at 2000 h.', ['(2000/10,000)² = 0.04.', 'R = e^(−0.04).'], 'R = 0.961. The shape is above 1, so wear-out makes failure more likely with age.'),
+  _w('A building faces a 1% yearly chance of a flood that would cost $80,000 (sample values). Find the expected yearly loss, and the saving from a warning system that cuts the damage by 25%.', ['Expected loss = 0.01 × 80,000 = $800 per year.', 'Saving = 0.25 × 800 = $200 per year.'], '$800 per year, with a saving of $200 per year.')],
  'practice': [('Three redundant units of 0.9?', '1 − 0.1³ = 0.999.'), ('A 0.9 part in series with a redundant pair of 0.9?', '0.9 × 0.99 = 0.891.'),
               ('Reliability over a year (8760 h) at MTBF 100,000 h?', 'e^(−0.0876) = 0.916.'), ('Two 0.95 units in parallel?', '0.9975.')],
- 'misc': [('Redundancy always helps.', 'Not against common-cause failures.'), ('MTBF is how long every unit lasts.', 'It is an average; many fail sooner.'), ('A series system is as reliable as its best part.', 'It is worse than its weakest.')],
+ 'misc': [('Redundancy always helps.', 'Not against common-cause failures.'), ('MTBF is how long every unit lasts.', 'It is an average; many fail sooner.'), ('A series system is as reliable as its best part.', 'It is never better than its weakest part.')],
  'quiz': [_q('Series reliability…', ['product', 'sum', 'max', 'min'], 0, 'All must work.'), _q('Exponential MTBF…', ['1/λ', 'λ', 'e^λ', 'ln λ'], 0, 'Mean life.'),
           _q('Weibull shape > 1 means…', ['wear-out', 'infant mortality', 'random', 'none'], 0, 'Rising hazard.'), _q('Redundancy fails against…', ['common causes', 'random failures', 'nothing', 'small λ'], 0, 'Shared failure.')],
  'cards': [('Reliability', 'P(survive to t).'), ('MTBF', '1/λ.'), ('Series', 'Multiply R.'), ('Parallel', '1 − Π(1 − R).'), ('Weibull', 'Bathtub shapes.'), ('Risk', 'Probability × consequence.')],
- 'planet': {'text': ['NOAA’s 2026 hurricane outlook reminds residents, businesses and governments that hurricane-related disasters can occur in any season, even one with low activity, and that coastal communities should prepare every year regardless of the outlook.',
+ 'planet': {'text': ['NOAA’s 2026 hurricane outlook reminded residents, businesses and governments that hurricane-related disasters can occur in any season, even one with low activity, and that coastal communities should prepare every year regardless of the outlook.',
                      'That is reliability thinking: a low probability is not zero, so warning systems, backups and plans are designed to work in the rare bad year, not just the average one.'],
             'site': [('GOES-19', 'GOES-19.html'), ('Solutions', 'Solutions.html')],
             'src': [_CPC]},
@@ -315,7 +320,7 @@ LABS.append(
  'calc': ['Increases: 2.20, 2.12, 2.55, 3.53, 2.74.', 's = √(1.2735/4) = 0.564.'],
  'safety': ['Computer only.'], 'home': ['Any spreadsheet works.'],
  'sims': [('PhET: Center and Variability', _PH + 'center-and-variability'), (_MLOD[0], _MLOD[1])],
- 'planet': 'NOAA’s Mauna Loa monthly mean was 426.07 ppm in September 2026.', 'planet_src': [_MLO]})
+ 'planet': 'NOAA’s Mauna Loa monthly mean was 429.18 ppm in November 2026.', 'planet_src': [_MLO]})
 LABS.append(
 {'id': 'labB', 'title': 'Lab B: Plinko and the binomial distribution', 'week': 'Week 4',
  'goal': 'Drop balls in PhET Plinko Probability and compare the histogram with the binomial model.',
@@ -326,15 +331,15 @@ LABS.append(
  'calc': ['σ = √(12 × 0.25) = 1.732.', 'P(6) = C(12, 6)/2¹² = 924/4096 = 0.2256.'],
  'safety': ['Computer only.'], 'home': ['Any browser works.'],
  'sims': [('PhET: Plinko Probability', _PH + 'plinko-probability')],
- 'planet': 'NOAA sizes its hurricane cone so two-thirds of past track errors fall inside.', 'planet_src': [_NHC]})
+ 'planet': 'NOAA sizes its hurricane cone so that two-thirds of past track errors fall inside.', 'planet_src': [_NHC]})
 LABS.append(
 {'id': 'labC', 'title': 'Lab C: Simulating 100-year floods', 'week': 'Week 6',
  'goal': 'Use a spreadsheet Monte Carlo to estimate the chance of at least one 1%-per-year flood in 30 years.',
  'eq': ('P=1-0.99^{30}', 'Exact answer'),
  'steps': ['Make 30 columns of =RAND()<0.01 (one per year).', 'In each row, test whether any year flooded.', 'Copy to 1000 rows and average the result.', 'Compare with the exact answer and the expected Monte Carlo error.'],
- 'table': (['Quantity', 'Value'], [['Exact probability', '0.260'], ['Monte Carlo SE, N = 1000', '0.0139'], ['Expected range (±2 SE)', '0.232 to 0.288']]),
+ 'table': (['Quantity', 'Value'], [['Exact probability', '0.260'], ['Monte Carlo SE, N = 1000', '0.0139'], ['Expected range (±2 SE)', '0.233 to 0.288']]),
  'note': 'Computed values; your estimate will vary each recalculation.',
- 'calc': ['SE = √(0.26 × 0.74/1000) = 0.0139.', '0.260 ± 0.0278.'],
+ 'calc': ['SE = √(0.26 × 0.74/1000) = 0.0139.', '0.2603 − 0.0278 = 0.2325 and 0.2603 + 0.0278 = 0.2881.'],
  'safety': ['Computer only.'], 'home': ['Any spreadsheet works.'],
  'sims': [(_MIT[0], _MIT[1])],
  'planet': 'The USGS stresses that 100-year floods can happen two years in a row.', 'planet_src': [_FL]})
@@ -356,10 +361,10 @@ LABS.append(
  'steps': ['In PhET, place points and compare your line with the best fit.', 'Enter the 1960–2020 decade means with x = years since 1960.', 'Use LINEST or a trendline to get b₀, b₁ and r.', 'Plot the residuals and describe the pattern.'],
  'table': (['Quantity', 'Value'], [['Slope', '1.613 ppm/yr'], ['Intercept', '310.15 ppm'], ['r', '0.990'], ['Residuals 1960 / 2000 / 2020', '+6.76 / −4.97 / +7.27 ppm']]),
  'note': 'Data from NOAA GML; fit computed. The U-shaped residuals show upward curvature.',
- 'calc': ['b₁ = Sxy/Sxx = 1.613.', 'Residual 2020 = 414.21 − (310.15 + 1.613 × 60) = 7.27.'],
+ 'calc': ['b₁ = Sxy/Sxx = 4516.9/2800 = 1.6132.', 'Residual 2020 = 414.21 − (310.150 + 1.6132 × 60) = 7.27.'],
  'safety': ['Computer only.'], 'home': ['Any spreadsheet works.'],
  'sims': [('PhET: Least-Squares Regression', _PH + 'least-squares-regression'), (_MLOD[0], _MLOD[1])],
- 'planet': 'NOAA notes Mauna Loa samples air at 3400 m, which may differ from the global average.', 'planet_src': [_MLO]})
+ 'planet': 'NOAA notes that Mauna Loa samples air at 3400 m, which may differ from the global average at the surface.', 'planet_src': [_MLO]})
 LABS.append(
 {'id': 'labF', 'title': 'Lab F: Reliability of a warning system', 'week': 'Week 14',
  'goal': 'Build a spreadsheet for series and parallel reliability and test how redundancy changes a sample flood-warning chain.',
@@ -392,13 +397,86 @@ EXAMS = [('Midterm practice set (Units 1–5)', [
   ('Test H₀: μ = 50 with x̄ = 52, s = 4, n = 16.', ['t = 2/(4/4).'], 't = 2.0, just below 2.131: do not reject at 5% (two-sided).'),
   ('Find the reliability of four 0.95 parts in series.', ['0.95⁴.'], '0.815.'),
   ('A part has MTBF 2000 h. Find P(it survives 500 h).', ['e^(−0.25).'], '0.779.')])]
-FORMULAS = ['\\bar x=\\sum x/n,\\ s^2=\\sum(x-\\bar x)^2/(n-1)', 'P(\\ge1)=1-(1-p)^n,\\ P(A\\cup B)=P(A)+P(B)-P(A\\cap B)', 'P(B|A)=P(A|B)P(B)/P(A),\\ \\lambda=-\\ln(1-P)/t',
-            'P(X=k)=\\binom nk p^k(1-p)^{n-k},\\ P(X=k)=e^{-\\lambda}\\lambda^k/k!', 'z=(x-\\mu)/\\sigma,\\ P(T>t)=e^{-\\lambda t},\\ T=1/AEP', 'SE=\\sigma/\\sqrt n',
-            '\\bar x\\pm t\\,s/\\sqrt n,\\ \\hat p\\pm z\\sqrt{\\hat p(1-\\hat p)/n}', 't=(\\bar x-\\mu_0)/(s/\\sqrt n)', 'b_1=S_{xy}/S_{xx},\\ r=S_{xy}/\\sqrt{S_{xx}S_{yy}}', 'R_s=\\prod R_i,\\ R_p=1-\\prod(1-R_i),\\ MTBF=1/\\lambda']
-GLOSSARY = sorted([('Annual exceedance probability', 'Chance an event is equalled or exceeded in a year.'), ('Bayes’ theorem', 'Reverses a conditional probability.'), ('Binomial distribution', 'Successes in n independent trials.'), ('Central limit theorem', 'Sample means become normal.'),
+# formula sheet: (formula, name and condition)
+FSHEET = [
+ ('\\bar x=\\frac1n\\sum x_i', 'Sample mean'),
+ ('s^2=\\frac{1}{n-1}\\sum(x_i-\\bar x)^2', 'Sample variance'),
+ ('z=\\frac{x-\\bar x}{s}', 'Standard score'),
+ ('P(A^c)=1-P(A)', 'Complement'),
+ ('P(A\\cup B)=P(A)+P(B)-P(AB)', 'Addition rule; AB means both happen'),
+ ('P(\\ge1)=1-(1-p)^n', 'At least one, n independent trials'),
+ ('P(A|B)=\\frac{P(A\\cap B)}{P(B)}', 'Conditional probability'),
+ ('P(B|A)=\\frac{P(A|B)P(B)}{P(A)}', 'Bayes’ theorem'),
+ ('\\lambda=-\\frac{\\ln(1-P)}{t}', 'Constant rate from a t-year probability'),
+ ('P(X=k)=\\binom nk p^k(1-p)^{n-k}', 'Binomial'),
+ ('P(X=k)=\\frac{e^{-\\lambda}\\lambda^k}{k!}', 'Poisson'),
+ ('P(T>t)=e^{-\\lambda t}', 'Exponential, constant rate'),
+ ('T=\\frac{1}{AEP}', 'Return period'),
+ ('SE=\\frac{\\sigma}{\\sqrt n}', 'Standard error, independent values'),
+ ('\\bar x\\pm t_{n-1}\\frac{s}{\\sqrt n}', 't interval, roughly normal data'),
+ ('\\hat p\\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}', 'Proportion interval, large n'),
+ ('n=\\frac{z^2p(1-p)}{E^2}', 'Sample size, round up'),
+ ('t=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}', 't statistic'),
+ ('b_1=\\frac{S_{xy}}{S_{xx}}', 'Slope'),
+ ('r=\\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}', 'Correlation'),
+ ('R_s=\\prod R_i', 'Series system, independent parts'),
+ ('R_p=1-\\prod(1-R_i)', 'Parallel system, independent parts'),
+]
+FORMULAS = [f for f, _ in FSHEET]
+# the plain-text line under each formula
+EQTEXT = {
+ '\\bar x=\\frac1n\\sum x_i': 'x̄ = (1/n) Σ x_i',
+ 's^2=\\frac{1}{n-1}\\sum(x_i-\\bar x)^2': 's² = Σ(x_i − x̄)²/(n − 1)',
+ 'IQR=Q_3-Q_1': 'IQR = Q₃ − Q₁',
+ 'z=\\frac{x-\\bar x}{s}': 'z = (x − x̄)/s',
+ 'P(A^c)=1-P(A)': 'P(Aᶜ) = 1 − P(A)',
+ 'P(A\\cup B)=P(A)+P(B)-P(A\\cap B)': 'P(A ∪ B) = P(A) + P(B) − P(A ∩ B)',
+ 'P(A\\cup B)=P(A)+P(B)-P(AB)': 'P(A ∪ B) = P(A) + P(B) − P(AB)',
+ 'P(A\\cap B)=P(A)P(B)': 'P(A ∩ B) = P(A)P(B)',
+ 'P(\\ge1)=1-(1-p)^n': 'P(≥1) = 1 − (1 − p)ⁿ',
+ 'P(A|B)=\\frac{P(A\\cap B)}{P(B)}': 'P(A | B) = P(A ∩ B)/P(B)',
+ 'P(A)=\\sum_i P(A|B_i)P(B_i)': 'P(A) = Σ P(A | B_i)P(B_i)',
+ 'P(B|A)=\\frac{P(A|B)P(B)}{P(A)}': 'P(B | A) = P(A | B)P(B)/P(A)',
+ '\\lambda=-\\frac{\\ln(1-P)}{t}': 'λ = −ln(1 − P)/t',
+ 'E[X]=\\sum x\\,p(x)': 'E[X] = Σ x p(x)',
+ 'P(X=k)=\\binom nk p^k(1-p)^{n-k}': 'P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ',
+ 'P(X=k)=\\frac{e^{-\\lambda}\\lambda^k}{k!}': 'P(X = k) = e^(−λ) λᵏ/k!',
+ 'E[T]=1/p': 'E[T] = 1/p',
+ 'P(a<X<b)=\\int_a^b f(x)\\,dx': 'P(a < X < b) = ∫ f(x) dx, from a to b',
+ 'z=\\frac{x-\\mu}{\\sigma}': 'z = (x − μ)/σ',
+ 'P(T>t)=e^{-\\lambda t}': 'P(T > t) = e^(−λt)',
+ 'T=\\frac{1}{AEP}': 'T = 1/AEP',
+ 'SE=\\frac{\\sigma}{\\sqrt n}': 'SE = σ/√n',
+ '\\bar X\\approx N\\!\\left(\\mu,\\frac{\\sigma^2}{n}\\right)': 'X̄ ≈ N(μ, σ²/n)',
+ '\\hat p=\\frac{\\#\\text{hits}}{N}': 'p̂ = number of hits/N',
+ 'SE_{\\hat p}=\\sqrt{\\frac{p(1-p)}{N}}': 'SE of p̂ = √(p(1 − p)/N)',
+ '\\bar x\\pm t_{n-1}\\frac{s}{\\sqrt n}': 'x̄ ± t s/√n, with n − 1 degrees of freedom',
+ '\\hat p\\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}': 'p̂ ± z√(p̂(1 − p̂)/n)',
+ 'n=\\frac{z^2p(1-p)}{E^2}': 'n = z²p(1 − p)/E²',
+ 'E=z\\frac{\\sigma}{\\sqrt n}': 'E = zσ/√n',
+ 't=\\frac{\\bar x-\\mu_0}{s/\\sqrt n}': 't = (x̄ − μ₀)/(s/√n)',
+ 'z=\\frac{\\hat p-p_0}{\\sqrt{p_0(1-p_0)/n}}': 'z = (p̂ − p₀)/√(p₀(1 − p₀)/n)',
+ '\\text{power}=1-\\beta': 'power = 1 − β',
+ 'p=P(\\text{as extreme}\\mid H_0)': 'p = P(a result at least as extreme, if H₀ is true)',
+ 'b_1=\\frac{S_{xy}}{S_{xx}}': 'b₁ = Sxy/Sxx',
+ 'b_0=\\bar y-b_1\\bar x': 'b₀ = ȳ − b₁x̄',
+ 'r=\\frac{S_{xy}}{\\sqrt{S_{xx}S_{yy}}}': 'r = Sxy/√(Sxx Syy)',
+ 'R^2=r^2': 'R² = r²',
+ 'R(t)=e^{-\\lambda t},\\ MTBF=1/\\lambda': 'R(t) = e^(−λt), MTBF = 1/λ',
+ 'R_s=\\prod R_i': 'R_s = Π R_i',
+ 'R_p=1-\\prod(1-R_i)': 'R_p = 1 − Π(1 − R_i)',
+ 'R(t)=e^{-(t/\\eta)^\\beta}': 'R(t) = e^(−(t/η)^β)',
+ 's=\\sqrt{\\frac{\\sum(x-\\bar x)^2}{n-1}}': 's = √(Σ(x − x̄)²/(n − 1))',
+ '\\mu=np,\\ \\sigma=\\sqrt{np(1-p)}': 'μ = np, σ = √(np(1 − p))',
+ 'P=1-0.99^{30}': 'P = 1 − 0.99³⁰',
+ '\\hat y=b_0+b_1x': 'ŷ = b₀ + b₁x',
+ 'R_s=\\prod R_i,\\ R_p=1-\\prod(1-R_i)': 'R_s = Π R_i, R_p = 1 − Π(1 − R_i)',
+}
+assert all(f in EQTEXT for f in [t for u in UNITS for t, _ in u['eqs']] + [k['eq'][0] for k in LABS] + FORMULAS), [f for f in [t for u in UNITS for t, _ in u['eqs']] + [k['eq'][0] for k in LABS] + FORMULAS if f not in EQTEXT]
+GLOSSARY = sorted([('Annual exceedance probability', 'Chance an event is equalled or exceeded in a year.'), ('Bayes’ theorem', 'Reverses a conditional probability.'), ('Binomial distribution', 'Successes in n independent trials.'), ('Central limit theorem', 'Means of large independent samples are approximately normal.'),
     ('Conditional probability', 'Probability given that another event occurred.'), ('Confidence interval', 'Range from a procedure that captures the truth at a set rate.'), ('Correlation', 'Strength of linear association.'), ('Expected value', 'Long-run average.'),
     ('Exponential distribution', 'Memoryless waiting time.'), ('Independence', 'One event does not change another’s probability.'), ('MTBF', 'Mean time between failures.'), ('Median', 'Middle value.'),
-    ('Monte Carlo', 'Estimating by repeated random simulation.'), ('Normal distribution', 'Bell-shaped distribution.'), ('p-value', 'Chance of data this extreme if H₀ holds.'), ('Poisson distribution', 'Counts of rare events.'),
+    ('Monte Carlo', 'Estimating by repeated random simulation.'), ('Normal distribution', 'Bell-shaped distribution.'), ('p-value', 'Chance of data this extreme if H₀ holds.'), ('Poisson distribution', 'Counts of independent events in an interval.'),
     ('Recurrence interval', 'Average years between events of a given size.'), ('Reliability', 'Probability of surviving to a given time.'), ('Standard error', 'Standard deviation of a statistic.'), ('Type I error', 'Rejecting a true null hypothesis.')])
 RUBRIC = [('4 · Mastery', 'Names the random variable, states assumptions, picks the right model, reports uncertainty and interprets results in plain words.'), ('3 · Proficient', 'Solves the practice problems with occasional slips in assumptions or units.'),
           ('2 · Developing', 'Follows worked examples but misreads p-values or confidence levels.'), ('1 · Beginning', 'Plugs numbers into formulas without checking assumptions; needs to revisit the unit.')]

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Le terme J₂ de la Terre décrit…",
+      "opts": [
+        "son atmosphère",
+        "son champ magnétique",
+        "son renflement à l’équateur",
+        "son orbite autour du Soleil"
+      ],
+      "ok": 2,
+      "why": "L’équateur est environ 21 km plus loin du centre que les pôles.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Sous l’effet de J₂, le plan orbital de la plupart des satellites…",
+      "opts": [
+        "tourne lentement autour de l’axe de la Terre",
+        "bascule au-dessus des pôles",
+        "s’agrandit",
+        "s’arrête"
+      ],
+      "ok": 0,
+      "why": "L’inclinaison reste presque la même en moyenne.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Pour une orbite prograde, le nœud se déplace…",
+      "opts": [
+        "vers le nord",
+        "vers l’ouest",
+        "vers l’est",
+        "pas du tout"
+      ],
+      "ok": 1,
+      "why": "cos i est positif, donc le taux est négatif.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "À i = 90°, le taux de dérive du nœud dû à J₂ est…",
+      "opts": [
+        "−5° par jour",
+        "le plus grand possible",
+        "0.9856° par jour",
+        "0"
+      ],
+      "ok": 3,
+      "why": "cos 90° = 0.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Un plan héliosynchrone tourne de 360° en un…",
+      "opts": [
+        "mois",
+        "an",
+        "tour d’orbite",
+        "jour"
+      ],
+      "ok": 1,
+      "why": "Cela fait environ 0.9856° par jour, vers l’est.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Autour de la Terre, les orbites héliosynchrones demandent une inclinaison…",
+      "opts": [
+        "inférieure à 30°",
+        "de 63.4°",
+        "supérieure à 90°",
+        "d’exactement 90°"
+      ],
+      "ok": 2,
+      "why": "Le nœud doit aller vers l’est : cos i doit donc être négatif.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Un satellite héliosynchrone franchit l’équateur dans le même sens à presque la même…",
+      "opts": [
+        "longitude",
+        "heure solaire locale",
+        "distance à la Lune",
+        "heure sidérale"
+      ],
+      "ok": 1,
+      "why": "L’éclairage reste ainsi semblable d’une image à l’autre.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "De 500 km à 800 km, l’inclinaison héliosynchrone…",
+      "opts": [
+        "devient prograde",
+        "reste la même",
+        "augmente",
+        "diminue"
+      ],
+      "ok": 2,
+      "why": "L’effet de J₂ faiblit avec l’altitude : il faut s’écarter davantage de 90°.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Qu’est-ce qui est vrai de la traînée sur une orbite basse circulaire ?",
+      "opts": [
+        "L’orbite grandit et la vitesse baisse",
+        "La période s’allonge",
+        "L’orbite rétrécit et la vitesse augmente",
+        "Seule l’inclinaison change"
+      ],
+      "ok": 2,
+      "why": "Perdre de l’énergie donne un a plus petit, et v = √(μ/r) augmente.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Sur une orbite allongée, la traînée abaisse d’abord…",
+      "opts": [
+        "l’apogée",
+        "l’inclinaison",
+        "le nœud",
+        "le périgée"
+      ],
+      "ok": 0,
+      "why": "Le satellite ralentit au périgée, ce qui abaisse le côté opposé.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "À une altitude donnée, la traînée augmente quand…",
+      "opts": [
+        "le satellite survole l’océan",
+        "le Soleil est plus actif",
+        "la saison change",
+        "la Lune est pleine"
+      ],
+      "ok": 1,
+      "why": "L’activité solaire chauffe et dilate la haute atmosphère.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "À l’inclinaison critique de 63.4°, ce que J₂ cesse de faire, c’est…",
+      "opts": [
+        "causer de la traînée",
+        "déplacer le nœud",
+        "agir du tout",
+        "faire tourner la droite du périgée à l’apogée"
+      ],
+      "ok": 3,
+      "why": "Les orbites de haute latitude s’en servent pour garder l’apogée en place.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Une orbite gelée est choisie de sorte que, dans la pratique,…",
+      "opts": [
+        "ses instruments restent froids",
+        "son nœud est fixe",
+        "elle ne bouge jamais",
+        "sa forme et la position de son périgée restent presque stables"
+      ],
+      "ok": 3,
+      "why": "Elle équilibre les termes de pesanteur pour garder une altitude stable au-dessus de chaque lieu.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "La cause principale de la lente croissance de l’inclinaison en GEO est…",
+      "opts": [
+        "la traînée de l’air",
+        "les panneaux solaires",
+        "l’attraction de la Lune et du Soleil",
+        "J₂ seul"
+      ],
+      "ok": 2,
+      "why": "Les satellites GEO y consacrent la plus grande part de leur maintien à poste.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "La pression de radiation solaire compte le plus pour les satellites qui ont…",
+      "opts": [
+        "une grande surface et une petite masse",
+        "une petite surface et une grande masse",
+        "des orbites basses",
+        "aucun panneau solaire"
+      ],
+      "ok": 0,
+      "why": "La poussée de la lumière agit par unité de surface, et l’effet est par unité de masse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Le taux de dérive du nœud dépend de l’altitude parce que…",
+      "opts": [
+        "le Soleil est plus proche",
+        "n et (R/r)² diminuent tous deux avec l’altitude",
+        "la masse de la Terre change",
+        "J₂ augmente avec l’altitude"
+      ],
+      "ok": 1,
+      "why": "Les orbites basses dérivent le plus vite.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Deux satellites à des altitudes différentes ont la même inclinaison. Au fil des mois, leurs plans…",
+      "opts": [
+        "s’écartent l’un de l’autre",
+        "deviennent polaires",
+        "restent alignés",
+        "entrent en collision"
+      ],
+      "ok": 0,
+      "why": "Chacun a son propre taux de dérive du nœud.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Près de 400 km, un satellite doit gagner environ 1.1 m/s pour remonter de 2 km. Le faire 50 fois coûte environ…",
+      "opts": [
+        "1.1 m/s",
+        "550 m/s",
+        "2.2 m/s",
+        "55 m/s"
+      ],
+      "ok": 3,
+      "why": "50 × 1.1 = 55.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "La NASA indique que l’heure nominale de passage de Landsat 9 à l’équateur est…",
+      "opts": [
+        "10:12 du matin, heure locale",
+        "midi, heure locale",
+        "10:12 du soir, heure locale",
+        "une heure différente chaque jour"
+      ],
+      "ok": 0,
+      "why": "Il le franchit en allant vers le sud, à environ 5 minutes près.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations : renflement terrestre, traînée et orbites héliosynchrones",
+      "q": "Le taux héliosynchrone de 0.9856° par jour vient de…",
+      "opts": [
+        "15 × 24",
+        "365.2422/360",
+        "360/24",
+        "360/365.2422"
+      ],
+      "ok": 3,
+      "why": "Un tour complet par an.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    }
+  ],
+  "cards": [
+    {
+      "f": "J₂ de la Terre",
+      "b": "1.0826 × 10⁻³."
+    },
+    {
+      "f": "Taux de dérive du nœud dû à J₂",
+      "b": "−1.5nJ₂(R/p)² cos i."
+    },
+    {
+      "f": "Sens du nœud, i inférieure à 90°",
+      "b": "Vers l’ouest."
+    },
+    {
+      "f": "Sens du nœud, i supérieure à 90°",
+      "b": "Vers l’est."
+    },
+    {
+      "f": "Taux héliosynchrone",
+      "b": "360° par an, soit 0.9856° par jour, vers l’est."
+    },
+    {
+      "f": "Inclinaison héliosynchrone à 500 km",
+      "b": "97.4°."
+    },
+    {
+      "f": "Inclinaison héliosynchrone à 705 km",
+      "b": "98.2°."
+    },
+    {
+      "f": "Inclinaison héliosynchrone à 800 km",
+      "b": "98.6°."
+    },
+    {
+      "f": "Taux de dérive du nœud à 400 km et 51.6°",
+      "b": "−5.00° par jour."
+    },
+    {
+      "f": "Avantage d’une orbite héliosynchrone",
+      "b": "Un éclairage semblable à chaque passage au-dessus d’un lieu."
+    },
+    {
+      "f": "Traînée et taille de l’orbite",
+      "b": "La traînée abaisse l’orbite."
+    },
+    {
+      "f": "Traînée et vitesse sur une orbite circulaire",
+      "b": "Le satellite accélère en descendant."
+    },
+    {
+      "f": "Ce qui renforce la traînée",
+      "b": "Une altitude plus basse, un Soleil plus actif et une plus grande surface pour la masse."
+    },
+    {
+      "f": "Inclinaison critique",
+      "b": "63.4°, où J₂ ne fait pas tourner la ligne des apsides."
+    },
+    {
+      "f": "Orbite gelée",
+      "b": "Une orbite dont la forme et la position du périgée restent presque stables."
+    },
+    {
+      "f": "Effet de troisième corps",
+      "b": "L’attraction de la Lune et du Soleil. Elle incline lentement les orbites GEO."
+    },
+    {
+      "f": "Pression de radiation solaire",
+      "b": "La légère poussée de la lumière du Soleil."
+    },
+    {
+      "f": "Maintien à poste",
+      "b": "De petites poussées qui maintiennent une orbite malgré les perturbations."
+    },
+    {
+      "f": "Petite montée : Δv",
+      "b": "Environ (n/2)Δr pour une orbite presque circulaire."
+    },
+    {
+      "f": "Se servir de J₂ pour changer de plan",
+      "b": "Attendre à une autre altitude pendant que les nœuds s’écartent."
+    }
+  ]
+}

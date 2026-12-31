@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "في أبسط نموذج، نصف الجناح هو…",
+      "opts": [
+        "كابولي مثبت عند جسم الطائرة",
+        "عتبة مفصلية عند الطرفين",
+        "كابل في شد خالص",
+        "عمود محمّل على امتداد طوله"
+      ],
+      "ok": 0,
+      "why": "هو مثبت عند الجذر وحر عند الطرف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "أين يكون عزم الانحناء أكبر على امتداد جناح كابولي بسيط في طيران مستقر؟",
+      "opts": [
+        "في المنتصف",
+        "هو نفسه في كل مكان",
+        "عند الطرف",
+        "عند الجذر"
+      ],
+      "ok": 3,
+      "why": "كل الرفع الواقع نحو الطرف يضيف إلى العزم هناك.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "رفع منتظم ⁦3 kN/m⁩ يؤثر على نصف باع ⁦6 m⁩. عزم الجذر…",
+      "opts": [
+        "⁦9 kN·m⁩",
+        "⁦54 kN·m⁩",
+        "⁦18 kN·m⁩",
+        "⁦108 kN·m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦3 × 6²/2 = 54 kN·m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "رفع منتظم ⁦4 kN/m⁩ يؤثر على نصف باع ⁦5 m⁩. قوة القص عند الجذر…",
+      "opts": [
+        "⁦10 kN⁩",
+        "⁦20 kN⁩",
+        "⁦0.8 kN⁩",
+        "⁦50 kN⁩"
+      ],
+      "ok": 1,
+      "why": "⁦4 × 5 = 20 kN.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "عند طرف الجناح، قوة القص وعزم الانحناء من الرفع الموزع يكونان…",
+      "opts": [
+        "كلاهما في أقصاه",
+        "كلاهما صفر",
+        "مساويين لقيمتيهما عند الجذر",
+        "مساويين للوزن"
+      ],
+      "ok": 1,
+      "why": "لا رفع بعد الطرف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "على أي كسر من نصف الباع من الجذر يقع مركز توزيع الرفع الإهليلجي على نصف الجناح؟",
+      "opts": [
+        "⁦0.785⁩",
+        "⁦0.500⁩",
+        "⁦0.333⁩",
+        "⁦0.424⁩"
+      ],
+      "ok": 3,
+      "why": "⁦4/(3π) = 0.424.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "عند نصف الرفع نفسه، أي كسر من قيمة الرفع المنتظم يكون عزم الجذر مع الرفع الإهليلجي؟",
+      "opts": [
+        "⁦0.849⁩",
+        "⁦1.178⁩",
+        "⁦0.667⁩",
+        "⁦1.000⁩"
+      ],
+      "ok": 0,
+      "why": "⁦8/(3π) = 0.849.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "الوقود في الجناحين يخفض عزم الانحناء عند الجذر أثناء الطيران لأنه…",
+      "opts": [
+        "يخفض كثافة الهواء",
+        "يجعل كسوة الجناح أسمك",
+        "وزنه يعمل عكس الرفع",
+        "ينقل الرفع نحو الطرف"
+      ],
+      "ok": 2,
+      "why": "يسمى هذا تخفيف الانحناء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "لدى طائرة ركاب وقود في الجناحين وفي خزان مركزي داخل الجسم. لأقل عزم انحناء عند الجذر، أي وقود يُحرق أولًا؟",
+      "opts": [
+        "لا فرق",
+        "كل وقود الجناحين",
+        "وقود الجناحين الأقرب إلى الطرفين",
+        "وقود الخزان المركزي"
+      ],
+      "ok": 3,
+      "why": "الوقود الباقي في الجناحين يستمر في التخفيف عن الجذر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "عند معامل حمل 2 وشكل الرفع والكتلة نفسيهما، يكون عزم الجذر مقارنةً بـ⁦1 g⁩…",
+      "opts": [
+        "نفسه",
+        "أكبر بأربع مرات",
+        "ضعف ذلك",
+        "نصف ذلك"
+      ],
+      "ok": 2,
+      "why": "يتناسب كل من الرفع والتخفيف مع n.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "عند ثبات الرفع لكل متر، مضاعفة نصف الباع تضرب عزم الجذر في…",
+      "opts": [
+        "⁦8⁩",
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦4⁩"
+      ],
+      "ok": 3,
+      "why": "⁦M = ws²/2⁩ يزداد مع مربع s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "عند ثبات الرفع الكلي، مضاعفة نصف باع جناح منتظم التحميل تضرب عزم الجذر في…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦8⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "نصف الرفع هو نفسه وذراعه ⁦s/2⁩ تتضاعف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "ميل مخطط القص عند نقطة على الجناح يساوي في المقدار…",
+      "opts": [
+        "الوزن الكلي",
+        "عزم الانحناء هناك",
+        "الرفع لكل متر هناك",
+        "سماكة الكسوة"
+      ],
+      "ok": 2,
+      "why": "⁦dV/dy = −w⁩ عندما تمتد y من الجذر نحو الخارج.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "ميل مخطط عزم الانحناء يساوي في المقدار…",
+      "opts": [
+        "الرفع لكل متر",
+        "معامل الحمل",
+        "قوة القص",
+        "مساحة الجناح"
+      ],
+      "ok": 2,
+      "why": "⁦dM/dy = −V⁩ عندما تمتد y من الجذر نحو الخارج.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "محرك وزنه ⁦20 kN⁩ معلق بالجناح على بعد ⁦4 m⁩ من الجذر. في طيران عند ⁦1 g⁩ يخفض وزنه عزم الجذر بمقدار…",
+      "opts": [
+        "⁦20 kN·m⁩",
+        "⁦5 kN·m⁩",
+        "⁦40 kN·m⁩",
+        "⁦80 kN·m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦20 × 4 = 80 kN·m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "في منتصف نصف الباع لجناح منتظم التحميل، أي كسر من قيمة الجذر يكون عزم الانحناء؟",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦1/8⁩",
+        "⁦1/2⁩",
+        "⁦3/4⁩"
+      ],
+      "ok": 0,
+      "why": "يتناسب M مع مربع البعد عن الطرف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "الدعامة الممتدة من الجسم إلى منتصف الجناح أساسًا…",
+      "opts": [
+        "ترفع الرفع عند الطرف",
+        "تخفض عزم الانحناء عند الجذر",
+        "تضاعف وزن الجناح",
+        "تزيل القص عند الطرف"
+      ],
+      "ok": 1,
+      "why": "تعطي الجناح مسندًا ثانيًا، فيُحمل قدر أقل بالانحناء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "نصف رفع قدره ⁦60 kN⁩ يؤثر على بعد ⁦4 m⁩ من الجذر. عزم الجذر…",
+      "opts": [
+        "⁦240 kN·m⁩",
+        "⁦120 kN·m⁩",
+        "⁦64 kN·m⁩",
+        "⁦15 kN·m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦60 × 4 = 240 kN·m.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "لماذا يعطي التوزيع الإهليلجي عزم جذر أقل من التوزيع المنتظم عند الرفع نفسه؟",
+      "opts": [
+        "الجناح أقصر",
+        "الرفع الكلي أصغر",
+        "جزء أكبر من الرفع يؤثر قرب الجذر",
+        "الرفع يؤثر إلى الأسفل عند الطرف"
+      ],
+      "ok": 2,
+      "why": "تنتقل المحصلة نحو الداخل، فتقصر ذراعها.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "أحمال القص والانحناء في الجناح",
+      "q": "جناح على الأرض خزاناته ممتلئة ولا يولد رفعًا. عندئذ فإن وزن الجناح والوقود…",
+      "opts": [
+        "يثني الجناح إلى الأعلى",
+        "يثني الجناح إلى الأسفل",
+        "يلوي الجناح فقط",
+        "لا يسبب أي انحناء"
+      ],
+      "ok": 1,
+      "why": "بلا رفع لا يوجد ما يُخفَّف، فالوزن نفسه يحمّل الجناح.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الجناح بوصفه عتبة",
+      "b": "كابولي مثبت عند الجذر."
+    },
+    {
+      "f": "القص عند الجذر في الطيران الأفقي",
+      "b": "نصف الرفع، قبل التخفيف."
+    },
+    {
+      "f": "عزم الجذر، رفع منتظم",
+      "b": "⁦M = ws²/2.⁩"
+    },
+    {
+      "f": "عزم الجذر، رفع إهليلجي",
+      "b": "⁦M = (L/2) × 4s/(3π).⁩"
+    },
+    {
+      "f": "مركز نصف الرفع المنتظم",
+      "b": "⁦s/2⁩ من الجذر."
+    },
+    {
+      "f": "مركز نصف الرفع الإهليلجي",
+      "b": "⁦4s/(3π) = 0.424s⁩ من الجذر."
+    },
+    {
+      "f": "مركز نصف الرفع المثلثي",
+      "b": "⁦s/3⁩ من الجذر، إذا كان أكبر عند الجذر."
+    },
+    {
+      "f": "نسبة العزمين، الإهليلجي إلى المنتظم",
+      "b": "⁦8/(3π) = 0.849.⁩"
+    },
+    {
+      "f": "تخفيف الانحناء",
+      "b": "الوزن داخل الجناح يعمل عكس الرفع ويخفض عزم الجذر."
+    },
+    {
+      "f": "وقود الخزان المركزي أولًا",
+      "b": "يُبقي الوقود في الجناحين حيث يخفف عن الجذر."
+    },
+    {
+      "f": "أحمال الجناح ومعامل الحمل",
+      "b": "يتناسب كل من الرفع والتخفيف بالقصور الذاتي مع n."
+    },
+    {
+      "f": "القص عند مقطع",
+      "b": "الحمل الكلي الواقع خارج المقطع نحو الطرف."
+    },
+    {
+      "f": "العزم عند مقطع",
+      "b": "عزم كل الأحمال الواقعة خارج المقطع نحو الطرف."
+    },
+    {
+      "f": "القص عند الطرف",
+      "b": "صفر."
+    },
+    {
+      "f": "العزم في المنتصف، رفع منتظم",
+      "b": "ربع قيمة الجذر."
+    },
+    {
+      "f": "w ثابتة، جناح أطول",
+      "b": "يزداد M مع s²."
+    },
+    {
+      "f": "رفع ثابت، جناح أطول",
+      "b": "يزداد M مع s."
+    },
+    {
+      "f": "جناح مدعم بدعامة",
+      "b": "الدعامة تخفض عزم الانحناء عند الجذر."
+    },
+    {
+      "f": "عزم الجذر لطائرة الركاب المثال عند ⁦1 g⁩",
+      "b": "⁦2.50 MN·m⁩ مع رفع منتظم."
+    },
+    {
+      "f": "عزم الجذر الأقصى لطائرة الركاب المثال",
+      "b": "⁦9.38 MN·m⁩ مع رفع منتظم."
+    }
+  ]
+}

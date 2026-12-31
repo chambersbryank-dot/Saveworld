@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "ما الذي يجب أن يتحقق لبدء التنصيف على [a, b]؟",
+      "opts": [
+        "f كثيرة حدود",
+        "للدالة f مشتقة معروفة",
+        "f متصلة وتغيّر إشارتها",
+        "a وb كلاهما موجب"
+      ],
+      "ok": 2,
+      "why": "تغير إشارة دالة متصلة يعني وجود جذر في الداخل.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "كل خطوة تنصيف تضرب عرض الفترة في…",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦1/2⁩",
+        "⁦1/10⁩",
+        "⁦0.618⁩"
+      ],
+      "ok": 1,
+      "why": "تحتفظ بالنصف الذي تتغير فيه الإشارة.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "كم خطوة تنصيف تحتاج فترة عرضها 1 لتصبح أقل من ⁦10⁻³⁩؟",
+      "opts": [
+        "⁦3⁩",
+        "⁦30⁩",
+        "⁦10⁩",
+        "⁦7⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2¹⁰ = 1024⁩ هي أول قوة للعدد 2 تتجاوز 1000.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "تجد طريقة نيوتن التخمين التالي حيث…",
+      "opts": [
+        "يكون المنحنى أعلى ما يكون",
+        "يقطع خط المماس الصفر",
+        "تنقسم الفترة إلى نصفين",
+        "تكون المشتقة الثانية صفرًا"
+      ],
+      "ok": 1,
+      "why": "وهذا يعطي ⁦x − f(x)/f′(x)⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "خطوة نيوتن واحدة على ⁦x² − 9⁩ بدءًا من ⁦x₀ = 4⁩ تعطي…",
+      "opts": [
+        "⁦3.000⁩",
+        "⁦2.875⁩",
+        "⁦3.5⁩",
+        "⁦3.125⁩"
+      ],
+      "ok": 3,
+      "why": "⁦4 − 7/8 = 3.125.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "قرب جذر بسيط، ينتقل خطأ نيوتن من ⁦10⁻³⁩ إلى نحو ⁦10⁻⁶⁩ ثم إلى نحو…",
+      "opts": [
+        "⁦10⁻⁸⁩",
+        "⁦10⁻⁷⁩",
+        "⁦10⁻⁹⁩",
+        "⁦10⁻¹²⁩"
+      ],
+      "ok": 3,
+      "why": "التقارب التربيعي يربّع الخطأ تقريبًا في كل خطوة.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "ما الميزة الرئيسية لطريقة القاطع على طريقة نيوتن؟",
+      "opts": [
+        "تستخدم قيمة بداية واحدة فقط",
+        "تتقارب دائمًا",
+        "لا تحتاج إلى المشتقة",
+        "لها رتبة أعلى"
+      ],
+      "ok": 2,
+      "why": "تستخدم الميل المار بآخر نقطتين.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "قرب جذر بسيط، رتبة تقارب طريقة القاطع نحو…",
+      "opts": [
+        "⁦1.618⁩",
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦3⁩"
+      ],
+      "ok": 0,
+      "why": "تقع بين الخطية والتربيعية.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "تتعطل طريقة نيوتن عند نقطة حيث…",
+      "opts": [
+        "⁦x = 1⁩",
+        "⁦f″(x) = 0⁩",
+        "⁦f(x) = 1⁩",
+        "⁦f′(x) = 0⁩"
+      ],
+      "ok": 3,
+      "why": "الخطوة تقسم على ⁦f′(x)⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "يتقارب تكرار النقطة الثابتة ⁦x = g(x)⁩ قرب الجذر عندما…",
+      "opts": [
+        "⁦|g′| > 1⁩ هناك",
+        "⁦|g′| < 1⁩ هناك",
+        "⁦g(0) = 0⁩",
+        "g خط مستقيم"
+      ],
+      "ok": 1,
+      "why": "يُضرب الخطأ في نحو ⁦|g′|⁩ في كل خطوة.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "لتكرار نقطة ثابتة ⁦|g′| = 0.5⁩ عند الجذر. بعد 3 خطوات أخرى، ما كسر الخطأ من مقداره الحالي تقريبًا؟",
+      "opts": [
+        "⁦1/3⁩",
+        "⁦1/16⁩",
+        "⁦1/8⁩",
+        "⁦1/2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.5³ = 1/8.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "أي قاعدة توقف هي الأكثر أمانًا؟",
+      "opts": [
+        "التوقف عند أول تغير في الإشارة",
+        "خطوة صغيرة و|f| صغيرة وحد أقصى للخطوات",
+        "عدد ثابت من 5 خطوات",
+        "|f| صغيرة فقط"
+      ],
+      "ok": 1,
+      "why": "يمكن خداع كل اختبار وحده، والحد الأقصى ينهي حسابًا لا يستقر أبدًا.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "⁦|f(x)|⁩ ضئيلة، لكن x بعيدة عن الجذر. ما السبب المرجح؟",
+      "opts": [
+        "f مسطحة جدًا هناك",
+        "f شديدة الانحدار هناك",
+        "الحاسوب يعمل بالدقة المفردة",
+        "الفترة واسعة أكثر من اللازم"
+      ],
+      "ok": 0,
+      "why": "مع ميل صغير، قد تخفي قيمة صغيرة لـf خطأً كبيرًا في x.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "يجمع حلّال آمن مستخدم عمليًا غالبًا بين…",
+      "opts": [
+        "قاعدة سيمبسون مع خطوات أويلر",
+        "خطوات نيوتن مع الرجوع إلى التنصيف",
+        "جدولي بيانات مختلفين",
+        "تخمينات عشوائية مع التقريب"
+      ],
+      "ok": 1,
+      "why": "يأخذ خطوات سريعة ويحتفظ بفترة حصر تحسبًا لفشلها.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "خطوة قاطع واحدة على ⁦f(x) = x² − 4⁩ بدءًا من ⁦x₀ = 1⁩ و⁦x₁ = 3⁩ تعطي…",
+      "opts": [
+        "⁦1.75⁩",
+        "⁦1.50⁩",
+        "⁦2.00⁩",
+        "⁦2.50⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3 − 5 × (3 − 1)/(5 + 3) = 1.75.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "دالة متصلة لها ⁦f(2) = −1⁩ و⁦f(5) = 6⁩. ماذا نعرف عنها؟",
+      "opts": [
+        "ليس لها جذر أقل من 2",
+        "جذرها عند 3.5",
+        "لها جذر واحد بالضبط",
+        "لها جذر بين 2 و5"
+      ],
+      "ok": 3,
+      "why": "يثبت تغير الإشارة وجود جذر واحد على الأقل بينهما.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "كم خطوة نيوتن بدءًا من ⁦x₀ = 1⁩ تجعل الخطأ في ⁦√2⁩ أقل من ⁦10⁻⁵⁩؟",
+      "opts": [
+        "⁦3⁩",
+        "⁦1⁩",
+        "⁦10⁩",
+        "⁦20⁩"
+      ],
+      "ok": 0,
+      "why": "الخطوات هي 1.5 و1.41667 و1.414216.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "يستخدم MODFLOW-NWT صياغة Newton-Raphson أساسًا لأجل…",
+      "opts": [
+        "مدارات الأقمار الصناعية",
+        "سجلات درجة حرارة الهواء",
+        "جريان المياه الجوفية الحر",
+        "أمواج المحيط"
+      ],
+      "ok": 2,
+      "why": "يعتمد السُّمك المشبع على مستوى الماء، فالمعادلات غير خطية.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "للمعادلة ⁦cos x = x⁩، ما أول تصحيح لنيوتن بدءًا من ⁦x₀ = 1⁩؟",
+      "opts": [
+        "نحو ⁦−1.00⁩",
+        "0 بالضبط",
+        "نحو ⁦+0.25⁩",
+        "نحو ⁦−0.25⁩"
+      ],
+      "ok": 3,
+      "why": "⁦x₁ = 0.750364⁩، إذن الخطوة ⁦−0.249636⁩.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "جذور المعادلات: التنصيف ونيوتن والقاطع",
+      "q": "فترة عرضها 8 تُنصَّف 4 مرات. عرضها الآن…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦0.25⁩"
+      ],
+      "ok": 0,
+      "why": "⁦8/2⁴ = 0.5.⁩",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    }
+  ],
+  "cards": [
+    {
+      "f": "صيغة خطوات التنصيف",
+      "b": "⁦n ≥ log₂((b − a)/tol).⁩"
+    },
+    {
+      "f": "ما يحتاجه التنصيف",
+      "b": "دالة f متصلة تغيّر إشارتها على [a, b]."
+    },
+    {
+      "f": "صيغة طريقة نيوتن",
+      "b": "⁦x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>).⁩"
+    },
+    {
+      "f": "التقارب التربيعي",
+      "b": "يتربّع الخطأ تقريبًا في كل خطوة."
+    },
+    {
+      "f": "رتبة طريقة القاطع",
+      "b": "نحو 1.618، قرب جذر بسيط."
+    },
+    {
+      "f": "فكرة طريقة القاطع",
+      "b": "طريقة نيوتن بالميل المار بآخر نقطتين."
+    },
+    {
+      "f": "تكرار النقطة الثابتة",
+      "b": "تكرار ⁦x<sub>n+1</sub> = g(x<sub>n</sub>)⁩."
+    },
+    {
+      "f": "متى يتقارب تكرار النقطة الثابتة",
+      "b": "عندما ⁦|g′| < 1⁩ قرب الجذر."
+    },
+    {
+      "f": "متى قد تفشل طريقة نيوتن",
+      "b": "عندما تكون f′ قريبة من 0 أو تكون البداية بعيدة عن الجذر."
+    },
+    {
+      "f": "حلّال نيوتن الآمن",
+      "b": "خطوات نيوتن، مع الرجوع إلى التنصيف."
+    },
+    {
+      "f": "قاعدة توقف جيدة",
+      "b": "خطوة صغيرة و⁦|f(x)|⁩ صغيرة وحد أقصى لعدد الخطوات."
+    },
+    {
+      "f": "خطوات التنصيف من عرض 1 إلى ⁦10⁻⁶⁩",
+      "b": "⁦20.⁩"
+    },
+    {
+      "f": "فترة الحصر",
+      "b": "فترة تتغير فيها إشارة f."
+    },
+    {
+      "f": "جذر ⁦x³ − x − 2⁩",
+      "b": "⁦1.5214.⁩"
+    },
+    {
+      "f": "جذر ⁦cos x = x⁩",
+      "b": "0.7391 (راديان)."
+    },
+    {
+      "f": "نيوتن لـ⁦√2⁩ بدءًا من 1",
+      "b": "⁦1.5, 1.41667, 1.414216.⁩"
+    },
+    {
+      "f": "التقارب الخطي",
+      "b": "يتقلص الخطأ بالمعامل نفسه تقريبًا في كل خطوة."
+    },
+    {
+      "f": "جذر بسيط",
+      "b": "جذر لا تساوي f′ عنده 0."
+    },
+    {
+      "f": "المكسب في كل خطوة تنصيف",
+      "b": "رقم ثنائي واحد."
+    },
+    {
+      "f": "⁦MODFLOW-NWT⁩",
+      "b": "برنامج المياه الجوفية لدى USGS بصياغة Newton-Raphson."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Una capa límite es la región donde…",
+      "opts": [
+        "el flujo siempre es turbulento",
+        "la presión es cero",
+        "el fluido abandona la superficie",
+        "los efectos viscosos cerca de una pared importan"
+      ],
+      "ok": 3,
+      "why": "La velocidad sube de cero en la pared a casi la velocidad exterior.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Según la definición habitual, el borde de una capa límite está donde u alcanza…",
+      "opts": [
+        "la velocidad del sonido",
+        "cero",
+        "el 99 % de la velocidad exterior",
+        "el 50 % de la velocidad exterior"
+      ],
+      "ok": 2,
+      "why": "u se acerca poco a poco a la velocidad exterior, así que el 99 % es un límite convenido.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Una capa límite laminar sobre una placa plana crece con la distancia x desde el borde de ataque como…",
+      "opts": [
+        "x",
+        "√x",
+        "1/x",
+        "x²"
+      ],
+      "ok": 1,
+      "why": "δ = 5x/√Re<sub>x</sub>, y Re<sub>x</sub> es proporcional a x.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Una capa límite sobre una placa plana lisa suele volverse turbulenta cerca de un Re<sub>x</sub> de aproximadamente…",
+      "opts": [
+        "5 × 10⁹",
+        "2300",
+        "1",
+        "5 × 10⁵"
+      ],
+      "ok": 3,
+      "why": "2300 es para tuberías. Para placas, el valor de ingeniería habitual es de unos 5 × 10⁵.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "La separación del flujo se debe a…",
+      "opts": [
+        "una viscosidad nula",
+        "una superficie perfectamente lisa",
+        "una presión que sube en el sentido del flujo",
+        "una presión que baja en el sentido del flujo"
+      ],
+      "ok": 2,
+      "why": "El fluido lento cerca de la pared no puede avanzar mucho contra un gradiente de presión adverso.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "El arrastre de una placa plana colocada perpendicular al flujo es casi todo…",
+      "opts": [
+        "flotación",
+        "arrastre por presión",
+        "arrastre por olas",
+        "arrastre por fricción"
+      ],
+      "ok": 1,
+      "why": "Lo causa la estela de baja presión detrás de la placa.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "El arrastre de una placa plana delgada alineada con el flujo es casi todo…",
+      "opts": [
+        "arrastre por olas",
+        "arrastre por presión",
+        "arrastre por fricción",
+        "arrastre inducido"
+      ],
+      "ok": 2,
+      "why": "Apenas hay área frontal, así que solo queda el esfuerzo cortante en la pared.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Los hoyuelos de una pelota de golf reducen el arrastre porque…",
+      "opts": [
+        "vuelven turbulenta la capa límite, que así se separa más tarde",
+        "aumentan la presión delante de la pelota",
+        "hacen más ligera la pelota en vuelo",
+        "mantienen laminar la capa límite"
+      ],
+      "ok": 0,
+      "why": "Una separación más tardía da una estela más estrecha y menos arrastre por presión.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "La velocidad de un cuerpo se duplica con C<sub>D</sub> constante. La potencia necesaria para vencer el arrastre se hace…",
+      "opts": [
+        "4 veces mayor",
+        "16 veces mayor",
+        "8 veces mayor",
+        "2 veces mayor"
+      ],
+      "ok": 2,
+      "why": "P = F<sub>D</sub> V es proporcional a V³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "El coeficiente de sustentación C<sub>L</sub> es la sustentación dividida por…",
+      "opts": [
+        "μVL",
+        "½ρV²A",
+        "ρgV",
+        "el arrastre"
+      ],
+      "ok": 1,
+      "why": "Tiene la misma forma que el coeficiente de arrastre.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "La velocidad terminal se alcanza cuando…",
+      "opts": [
+        "el cuerpo deja de caer",
+        "el arrastre es cero",
+        "el número de Reynolds es 1",
+        "el arrastre y la flotación juntos equilibran el peso"
+      ],
+      "ok": 3,
+      "why": "La fuerza neta es entonces cero, así que la velocidad se mantiene constante.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Para el flujo de Stokes alrededor de una esfera, el coeficiente de arrastre es…",
+      "opts": [
+        "64/Re",
+        "24/Re",
+        "1.328/√Re",
+        "0.47"
+      ],
+      "ok": 1,
+      "why": "Al escribir F = 3πμVD en términos de ½ρV²A se obtiene C<sub>D</sub> = 24/Re.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "El diámetro de una partícula se triplica. Su velocidad de sedimentación de Stokes se hace…",
+      "opts": [
+        "9 veces mayor",
+        "igual",
+        "3 veces mayor",
+        "27 veces mayor"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> es proporcional a D².",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "La velocidad del viento sube de 6 m/s a 9 m/s. La potencia del viento se hace unas…",
+      "opts": [
+        "2.25 veces mayor",
+        "5.1 veces mayor",
+        "3.4 veces mayor",
+        "1.5 veces mayor"
+      ],
+      "ok": 2,
+      "why": "(9/6)³ = 3.375.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Un aerogenerador no puede tomar toda la energía del viento porque…",
+      "opts": [
+        "la dirección del viento siempre cambia",
+        "el aire no tiene viscosidad",
+        "las palas siempre son demasiado pesadas",
+        "el aire aún debe alejarse detrás del rotor"
+      ],
+      "ok": 3,
+      "why": "Si el aire se detuviera, no podría pasar más. En el mejor caso, un rotor ideal en una corriente libre y sin confinar obtiene 16/27 de la potencia.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "En el límite de Betz, ¿qué fracción de la velocidad del viento tiene el aire muy por detrás del rotor?",
+      "opts": [
+        "1/3",
+        "1/2",
+        "0",
+        "2/3"
+      ],
+      "ok": 0,
+      "why": "La velocidad es 2/3 en el rotor y 1/3 muy aguas abajo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Un ala «entra en pérdida» cuando…",
+      "opts": [
+        "el flujo se separa de su superficie superior",
+        "su velocidad supera Mach 1",
+        "el motor pierde potencia",
+        "su capa límite es laminar"
+      ],
+      "ok": 0,
+      "why": "Más allá de cierto ángulo de ataque, la sustentación cae y el arrastre se dispara.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Los remolinos regulares que se desprenden de lados alternos de un cilindro forman…",
+      "opts": [
+        "una calle de vórtices de von Kármán",
+        "un flujo de Couette",
+        "un resalto hidráulico",
+        "una capa límite"
+      ],
+      "ok": 0,
+      "why": "Pueden hacer zumbar los cables y oscilar las chimeneas.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "Dar forma aerodinámica a un cuerpo reduce sobre todo…",
+      "opts": [
+        "su peso",
+        "arrastre por fricción",
+        "la viscosidad del fluido",
+        "arrastre por presión"
+      ],
+      "ok": 3,
+      "why": "Un afinamiento suave en la parte trasera retrasa la separación, a cambio de un poco más de fricción superficial.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo externo: capas límite, arrastre y sustentación",
+      "q": "El diámetro del rotor de un aerogenerador pasa de 100 m a 150 m. Con la misma velocidad del viento, la potencia disponible se hace…",
+      "opts": [
+        "5.1 veces mayor",
+        "2.25 veces mayor",
+        "1.5 veces mayor",
+        "3.4 veces mayor"
+      ],
+      "ok": 1,
+      "why": "El área es proporcional a D², y 1.5² = 2.25.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/boundlay.html",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fuerza de arrastre",
+      "b": "F<sub>D</sub> = C<sub>D</sub> ½ρV²A"
+    },
+    {
+      "f": "Fuerza de sustentación",
+      "b": "F<sub>L</sub> = C<sub>L</sub> ½ρV²A"
+    },
+    {
+      "f": "Presión dinámica",
+      "b": "½ρV²"
+    },
+    {
+      "f": "Arrastre por fricción",
+      "b": "Arrastre debido al esfuerzo cortante a lo largo de la superficie."
+    },
+    {
+      "f": "Arrastre por presión",
+      "b": "Arrastre debido a la presión alta delante y baja en la estela."
+    },
+    {
+      "f": "Espesor de la capa límite laminar en una placa plana",
+      "b": "δ = 5x/√Re<sub>x</sub>"
+    },
+    {
+      "f": "Coeficiente de fricción medio, placa plana laminar",
+      "b": "C<sub>f</sub> = 1.328/√Re<sub>L</sub>"
+    },
+    {
+      "f": "Transición en una placa plana lisa",
+      "b": "Cerca de Re<sub>x</sub> = 5 × 10⁵."
+    },
+    {
+      "f": "Gradiente de presión adverso",
+      "b": "Presión que sube en el sentido del flujo y puede causar separación."
+    },
+    {
+      "f": "Separación del flujo",
+      "b": "La capa límite abandona la superficie y se forma una estela."
+    },
+    {
+      "f": "Crisis del arrastre",
+      "b": "Caída brusca del C<sub>D</sub> de una esfera cerca de Re = 3 × 10⁵, cuando su capa límite se vuelve turbulenta."
+    },
+    {
+      "f": "C<sub>D</sub> de una esfera lisa para Re de 10³ a 2 × 10⁵",
+      "b": "Aproximadamente 0.47"
+    },
+    {
+      "f": "Ley de Stokes para el arrastre de una esfera",
+      "b": "F = 3πμVD, para flujo reptante: Re muy por debajo de 1. Cerca de Re = 1 es solo una estimación aproximada."
+    },
+    {
+      "f": "Velocidad de sedimentación de Stokes",
+      "b": "V<sub>s</sub> = (ρ<sub>p</sub> − ρ)gD²/(18μ)"
+    },
+    {
+      "f": "Velocidad terminal",
+      "b": "La velocidad constante a la que el arrastre y la flotación equilibran el peso."
+    },
+    {
+      "f": "Potencia de una corriente de viento o de agua",
+      "b": "P = ½ρAV³"
+    },
+    {
+      "f": "Límite de Betz",
+      "b": "Para un rotor ideal en una corriente libre y sin confinar, C<sub>P</sub> puede ser como máximo 16/27, es decir, el 59.3 %."
+    },
+    {
+      "f": "Coeficiente de potencia de una turbina",
+      "b": "C<sub>P</sub> = potencia extraída dividida por ½ρAV³."
+    },
+    {
+      "f": "Entrada en pérdida",
+      "b": "Pérdida de sustentación cuando el flujo se separa de la superficie superior de un ala."
+    },
+    {
+      "f": "Desprendimiento de vórtices",
+      "b": "Remolinos que salen de lados alternos de un cuerpo romo con frecuencia regular."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Nel volo livellato stazionario, con la spinta lungo la traiettoria…",
+      "opts": [
+        "L = T e W = D",
+        "L = W e T = D",
+        "L = 2W e T = 2D",
+        "L = D e T = W"
+      ],
+      "ok": 1,
+      "why": "Nulla accelera, quindi le forze si equilibrano in ogni direzione.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "In C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>², il termine KC<sub>L</sub>² è…",
+      "opts": [
+        "la resistenza indotta",
+        "la resistenza a portanza nulla",
+        "l’attrito superficiale",
+        "la resistenza d’onda"
+      ],
+      "ok": 0,
+      "why": "È la parte che cresce con il quadrato della portanza.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Con una polare parabolica, (L/D)max si ha dove…",
+      "opts": [
+        "KC<sub>L</sub>² = 3C<sub>D0</sub>",
+        "C<sub>L</sub> = C<sub>Lmax</sub>",
+        "C<sub>L</sub> = 0",
+        "KC<sub>L</sub>² = C<sub>D0</sub>"
+      ],
+      "ok": 3,
+      "why": "Annullando la derivata di C<sub>D</sub>/C<sub>L</sub>, le due parti risultano uguali.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "A (L/D)max, il coefficiente di resistenza totale è uguale a…",
+      "opts": [
+        "C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "2C<sub>D0</sub>",
+        "3C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "Lì le parti parassita e indotta sono uguali.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Con C<sub>D0</sub> = 0.025 e K = 0.04, (L/D)max è circa…",
+      "opts": [
+        "31.6",
+        "7.9",
+        "15.8",
+        "25.0"
+      ],
+      "ok": 2,
+      "why": "1/(2 × √(0.04 × 0.025)) = 15.81.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Con C<sub>D0</sub> = 0.018 e K = 0.05, il C<sub>L</sub> di massima efficienza è…",
+      "opts": [
+        "0.36",
+        "0.90",
+        "0.60",
+        "1.67"
+      ],
+      "ok": 2,
+      "why": "√(0.018/0.05) = 0.60.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Un velivolo di peso 300 kN ha (L/D)max = 15. La sua resistenza minima in volo livellato è…",
+      "opts": [
+        "20 kN",
+        "4500 kN",
+        "45 kN",
+        "15 kN"
+      ],
+      "ok": 0,
+      "why": "D = W/(L/D) = 300/15 = 20 kN.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Raddoppiare l’allungamento con e invariato moltiplica K per…",
+      "opts": [
+        "1/2",
+        "2",
+        "1/4",
+        "4"
+      ],
+      "ok": 0,
+      "why": "K = 1/(πeAR).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Perché le ali degli alianti sono lunghe e sottili?",
+      "opts": [
+        "Un grande allungamento riduce il peso",
+        "Un’ala sottile non può stallare",
+        "Un’ala lunga elimina l’attrito superficiale",
+        "Un grande allungamento riduce la resistenza indotta"
+      ],
+      "ok": 3,
+      "why": "Gli alianti volano a C<sub>L</sub> piuttosto alto, dove la resistenza indotta conta di più.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "A peso, quota e superficie alare dati, volare più lentamente richiede…",
+      "opts": [
+        "un C<sub>L</sub> nullo",
+        "un C<sub>L</sub> più basso",
+        "lo stesso C<sub>L</sub>",
+        "un C<sub>L</sub> più alto"
+      ],
+      "ok": 3,
+      "why": "C<sub>L</sub> = W/(qS), e q cala con V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Un velivolo ha W = 200 kN, S = 50 m² e q = 8 kPa. In volo livellato il suo C<sub>L</sub> è…",
+      "opts": [
+        "2.00",
+        "0.50",
+        "0.80",
+        "0.25"
+      ],
+      "ok": 1,
+      "why": "200 000/(8000 × 50) = 0.50.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Quale modifica riduce C<sub>D0</sub>?",
+      "opts": [
+        "Più carburante nei serbatoi",
+        "Un angolo d’attacco maggiore",
+        "Superfici più lisce e carenature",
+        "Un coefficiente di portanza più alto"
+      ],
+      "ok": 2,
+      "why": "C<sub>D0</sub> è il coefficiente di resistenza a portanza nulla, soprattutto attrito e resistenza di forma.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Il fattore di Oswald e in una polare di resistenza è di solito…",
+      "opts": [
+        "negativo",
+        "minore di 1",
+        "maggiore di AR",
+        "esattamente 2"
+      ],
+      "ok": 1,
+      "why": "Le ali e le fusoliere reali aggiungono più resistenza dipendente dalla portanza rispetto al caso ideale.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Un velivolo vola a metà del coefficiente di portanza della sua massima efficienza. Rispetto alla resistenza parassita, la sua resistenza indotta è…",
+      "opts": [
+        "un quarto",
+        "la metà",
+        "quattro volte tanto",
+        "il doppio"
+      ],
+      "ok": 0,
+      "why": "La resistenza indotta va come C<sub>L</sub>², e le due sono uguali a C<sub>L</sub>*.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Con C<sub>L</sub> = 0.4 e C<sub>D</sub> = 0.025, L/D è…",
+      "opts": [
+        "16",
+        "0.01",
+        "62.5",
+        "10"
+      ],
+      "ok": 0,
+      "why": "0.4/0.025 = 16.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "La polare parabolica è meno affidabile…",
+      "opts": [
+        "alla velocità di massima efficienza",
+        "vicino allo stallo e vicino a Mach 1",
+        "in crociera, lontano dallo stallo",
+        "in un flusso regolare e aderente"
+      ],
+      "ok": 1,
+      "why": "La separazione vicino allo stallo e la resistenza d’onda vicino a Mach 1 non sono nel modello.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Per un dato velivolo in volo livellato, L/D dipende soprattutto…",
+      "opts": [
+        "dal tempo in volo",
+        "dal suo colore",
+        "dal costruttore del motore",
+        "dal suo coefficiente di portanza"
+      ],
+      "ok": 3,
+      "why": "Velocità, peso e quota agiscono tutti attraverso C<sub>L</sub>, a parte gli effetti di Mach e di Reynolds.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Dimezzare sia C<sub>D0</sub> sia K moltiplica (L/D)max per…",
+      "opts": [
+        "1/2",
+        "2",
+        "√2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "(L/D)max va come 1/√(KC<sub>D0</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Un’ala controventata mira ad aumentare (L/D)max soprattutto…",
+      "opts": [
+        "aumentando la velocità di stallo",
+        "aumentando il peso dell’ala",
+        "eliminando il bisogno di portanza",
+        "riducendo K con un’apertura maggiore"
+      ],
+      "ok": 3,
+      "why": "Il puntone porta carico, quindi un’ala più lunga e sottile diventa realizzabile.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Le forze in volo e la polare di resistenza",
+      "q": "Un’ala ha e = 0.8 e AR = 10. K è circa…",
+      "opts": [
+        "0.127",
+        "0.080",
+        "0.040",
+        "0.400"
+      ],
+      "ok": 2,
+      "why": "1/(π × 0.8 × 10) = 0.0398.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Equilibrio in volo livellato",
+      "b": "L = W e T = D."
+    },
+    {
+      "f": "C<sub>L</sub> in volo livellato",
+      "b": "C<sub>L</sub> = W/(qS)."
+    },
+    {
+      "f": "Polare di resistenza parabolica",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "C<sub>D0</sub>",
+      "b": "Coefficiente di resistenza a portanza nulla: attrito e resistenza di forma."
+    },
+    {
+      "f": "Fattore di resistenza indotta K",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Condizione per (L/D)max",
+      "b": "La resistenza indotta è uguale a quella parassita."
+    },
+    {
+      "f": "C<sub>L</sub> di massima efficienza",
+      "b": "C<sub>L</sub>* = √(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> alla massima efficienza",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "Formula di (L/D)max",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "Resistenza minima in volo livellato",
+      "b": "D<sub>min</sub> = W/(L/D)max."
+    },
+    {
+      "f": "Pressione dinamica",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Efficienza di Oswald e",
+      "b": "Un fattore, di solito minore di 1, che dice quanto la resistenza dipendente dalla portanza è vicina all’ideale."
+    },
+    {
+      "f": "Allungamento",
+      "b": "Apertura al quadrato divisa per la superficie alare."
+    },
+    {
+      "f": "Raddoppiare AR con e fisso",
+      "b": "Dimezza K e moltiplica (L/D)max per √2."
+    },
+    {
+      "f": "Dove la polare parabolica non vale",
+      "b": "Vicino allo stallo e nell’aumento di resistenza transonico."
+    },
+    {
+      "f": "(L/D)max dell’aereo di linea di esempio",
+      "b": "16.67 a C<sub>L</sub> = 0.667."
+    },
+    {
+      "f": "Resistenza minima dell’aereo di linea di esempio",
+      "b": "35.3 kN."
+    },
+    {
+      "f": "Che cosa misura L/D",
+      "b": "Il rendimento aerodinamico."
+    },
+    {
+      "f": "Più veloce della massima efficienza",
+      "b": "Domina la resistenza parassita."
+    },
+    {
+      "f": "Più lento della massima efficienza",
+      "b": "Domina la resistenza indotta."
+    }
+  ]
+}

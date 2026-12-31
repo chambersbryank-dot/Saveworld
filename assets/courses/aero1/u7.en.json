@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "The induced drag coefficient of a wing is…",
+      "opts": [
+        "C<sub>L</sub>²/(πeAR)",
+        "πeAR/C<sub>L</sub>²",
+        "C<sub>L</sub>/(πeAR)",
+        "C<sub>L</sub>²AR"
+      ],
+      "ok": 0,
+      "why": "It grows with the square of the lift coefficient.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "At the same C<sub>L</sub> and e, doubling aspect ratio changes C<sub>Di</sub> by a factor of…",
+      "opts": [
+        "4",
+        "2",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "C<sub>Di</sub> is proportional to 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "For a planar wing of given span and lift, minimum induced drag comes from a lift distribution that is…",
+      "opts": [
+        "rectangular",
+        "triangular",
+        "loaded at the tips",
+        "elliptic"
+      ],
+      "ok": 3,
+      "why": "Elliptic loading gives the same downwash all along the span.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Aspect ratio is defined as…",
+      "opts": [
+        "S/b",
+        "c/b",
+        "b/S",
+        "b²/S"
+      ],
+      "ok": 3,
+      "why": "Span squared divided by wing area.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Downwash behind a lifting wing comes from…",
+      "opts": [
+        "the engine exhaust",
+        "the weight of the air",
+        "the trailing vortices",
+        "skin friction"
+      ],
+      "ok": 2,
+      "why": "The vortices push the air between the tips downward.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "A wing has a span of 20 m and an area of 40 m². Its aspect ratio is…",
+      "opts": [
+        "2",
+        "10",
+        "20",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "20²/40 = 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Compared with its airfoil section, a finite wing has a lift slope that is…",
+      "opts": [
+        "lower",
+        "higher",
+        "negative",
+        "the same"
+      ],
+      "ok": 0,
+      "why": "Downwash cuts the effective angle of attack.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "A wing with elliptic loading, AR = 10 and C<sub>L</sub> = 1.0 has C<sub>Di</sub> of about…",
+      "opts": [
+        "0.32",
+        "0.0032",
+        "0.10",
+        "0.032"
+      ],
+      "ok": 3,
+      "why": "1/(π × 10) = 0.0318.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "For one wing in steady level flight at fixed weight and air density, induced drag is largest at…",
+      "opts": [
+        "high speed",
+        "low speed",
+        "the speed of sound",
+        "any speed, as it is constant"
+      ],
+      "ok": 1,
+      "why": "Slower flight needs a higher C<sub>L</sub>, and D<sub>i</sub> goes as 1/V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Span efficiency e for a planar wing with elliptic loading equals…",
+      "opts": [
+        "1",
+        "0",
+        "π",
+        "AR"
+      ],
+      "ok": 0,
+      "why": "Other planar loadings give e below 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "The Oswald factor in a drag polar is usually lower than span efficiency because it also includes…",
+      "opts": [
+        "the weight of the wing",
+        "the speed of sound",
+        "the thrust of the engines",
+        "viscous drag that grows with lift"
+      ],
+      "ok": 3,
+      "why": "Both are written as e, so check which one a source means.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Lifting-line theory works best for…",
+      "opts": [
+        "stalled wings",
+        "very short, stubby wings",
+        "wings at supersonic speed",
+        "straight wings of moderate to high aspect ratio"
+      ],
+      "ok": 3,
+      "why": "It treats each section as nearly two-dimensional.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Induced drag appears even without viscosity because…",
+      "opts": [
+        "air sticks to the wing",
+        "the wing surface is rough",
+        "downwash tilts the lift backward",
+        "a shock wave forms"
+      ],
+      "ok": 2,
+      "why": "The tilt gives the force a component along the flight path.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "For elliptic loading, the induced angle is…",
+      "opts": [
+        "C<sub>L</sub>/(πAR)",
+        "πAR/C<sub>L</sub>",
+        "C<sub>L</sub> AR",
+        "C<sub>L</sub>²/(πAR)"
+      ],
+      "ok": 0,
+      "why": "In radians, and the same all along the span.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Winglets can cut induced drag. What is a cost of adding them?",
+      "opts": [
+        "A smaller lift slope",
+        "Extra weight and friction drag",
+        "Loss of all wing vortices",
+        "A lower speed of sound"
+      ],
+      "ok": 1,
+      "why": "The gain must be larger than these costs in the flights the airplane makes.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "With lift, span and e fixed, flying at twice the dynamic pressure changes the induced drag force by a factor of…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "D<sub>i</sub> = L²/(qπeb²), so it goes as 1/q.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Trailing vortices form at the tips because air flows…",
+      "opts": [
+        "from the trailing to the leading edge",
+        "from the lower to the upper surface around the tip",
+        "from the upper to the lower surface",
+        "straight back only"
+      ],
+      "ok": 1,
+      "why": "Pressure below the wing is higher than above it.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Raising C<sub>L</sub> from 0.4 to 0.8 at the same AR and e multiplies C<sub>Di</sub> by…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "C<sub>Di</sub> goes as C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "To see how much induced drag a longer span saves, compare two wings that have the same…",
+      "opts": [
+        "lift, dynamic pressure and e",
+        "stall speed only",
+        "number of engines",
+        "color and surface finish"
+      ],
+      "ok": 0,
+      "why": "Then D<sub>i</sub> = L²/(qπeb²) changes only with the span b. Total drag also depends on friction, form drag and the extra weight of the longer wing.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Finite Wings and Induced Drag",
+      "q": "Truss-braced wings use struts mainly so that the wing can be…",
+      "opts": [
+        "shorter and thicker",
+        "swept forward",
+        "longer and thinner",
+        "heavier"
+      ],
+      "ok": 2,
+      "why": "The strut carries part of the bending load.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Induced drag coefficient",
+      "b": "C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Wing aspect ratio",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Induced angle, elliptic loading",
+      "b": "α<sub>i</sub> = C<sub>L</sub>/(πAR), in radians."
+    },
+    {
+      "f": "Finite-wing lift slope",
+      "b": "About a₀/(1 + a₀/(πeAR))."
+    },
+    {
+      "f": "Elliptic loading",
+      "b": "Uniform downwash and e = 1."
+    },
+    {
+      "f": "Span efficiency",
+      "b": "e ≤ 1 for a planar wing."
+    },
+    {
+      "f": "Oswald factor",
+      "b": "The e in a drag polar; includes viscous drag that grows with lift."
+    },
+    {
+      "f": "Cause of downwash",
+      "b": "Trailing vortices."
+    },
+    {
+      "f": "Trailing vortices",
+      "b": "Air curling from below the wing to above it at the tips."
+    },
+    {
+      "f": "Doubling AR",
+      "b": "Halves C<sub>Di</sub> at the same C<sub>L</sub> and e."
+    },
+    {
+      "f": "Induced drag and speed",
+      "b": "For one wing at fixed lift and air density, D<sub>i</sub> goes as 1/V²."
+    },
+    {
+      "f": "Induced drag force",
+      "b": "D<sub>i</sub> = L²/(qπeb²), with b the span."
+    },
+    {
+      "f": "Lifting-line model",
+      "b": "A bound vortex with a sheet of trailing vortices."
+    },
+    {
+      "f": "Where lifting-line theory applies",
+      "b": "Straight wings, moderate to high AR, low speed, attached flow."
+    },
+    {
+      "f": "What winglets trade",
+      "b": "Less induced drag for more weight and friction drag."
+    },
+    {
+      "f": "Truss-braced wing",
+      "b": "A long, thin wing held by struts."
+    },
+    {
+      "f": "Bound vortex",
+      "b": "The vortex that stands in for the wing itself."
+    },
+    {
+      "f": "Effective angle of attack",
+      "b": "α − α<sub>i</sub>."
+    },
+    {
+      "f": "Is induced drag viscous?",
+      "b": "No. It comes from tilting the lift."
+    },
+    {
+      "f": "2D and 3D lift slope",
+      "b": "A finite wing has the lower one."
+    }
+  ]
+}

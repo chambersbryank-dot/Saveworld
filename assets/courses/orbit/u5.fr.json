@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Un changement de plan pur coûte Δv = 2v sin(Δi/2). À v = 8 km/s, un changement de 60° coûte…",
+      "opts": [
+        "16 km/s",
+        "8 km/s",
+        "4 km/s",
+        "6.9 km/s"
+      ],
+      "ok": 1,
+      "why": "2 × 8 × sin 30° = 8.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Les changements de plan coûtent le moins là où l’engin…",
+      "opts": [
+        "est le plus lent",
+        "est le plus bas",
+        "survole un pôle",
+        "est le plus rapide"
+      ],
+      "ok": 0,
+      "why": "Le coût est proportionnel à la vitesse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Sur une orbite elliptique, le point le plus lent est…",
+      "opts": [
+        "le nœud",
+        "ν = 90°",
+        "le périapside",
+        "l’apoapside"
+      ],
+      "ok": 3,
+      "why": "C’est le point le plus éloigné.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Pour changer seulement l’inclinaison, le point où pousser est…",
+      "opts": [
+        "un nœud",
+        "le périgée seulement",
+        "la latitude la plus haute",
+        "n’importe quel point"
+      ],
+      "ok": 0,
+      "why": "Là, l’ancien et le nouveau plan se croisent à l’équateur.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Quelle loi donne le Δv d’une poussée combinée ?",
+      "opts": [
+        "La loi des sinus",
+        "La loi d’Ohm",
+        "La loi des cosinus",
+        "La troisième loi de Kepler"
+      ],
+      "ok": 2,
+      "why": "Deux vitesses et l’angle entre elles forment un triangle.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Avec Δi = 0, la formule de la poussée combinée donne…",
+      "opts": [
+        "0",
+        "√(v₁² + v₂²)",
+        "v₁ + v₂",
+        "v₂ − v₁"
+      ],
+      "ok": 3,
+      "why": "cos 0 = 1 en fait un carré parfait.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Pourquoi combiner un changement de plan avec un changement de vitesse ?",
+      "opts": [
+        "Cela évite le nœud",
+        "Cela ne demande aucun guidage",
+        "C’est la pesanteur qui fait tourner",
+        "Un côté d’un triangle est plus court que les deux autres réunis"
+      ],
+      "ok": 3,
+      "why": "Deux poussées séparées parcourent les deux autres côtés.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Un lancement plein est depuis la latitude 35° donne une inclinaison d’environ…",
+      "opts": [
+        "0°",
+        "35°",
+        "55°",
+        "90°"
+      ],
+      "ok": 1,
+      "why": "C’est l’inclinaison la plus faible qu’un lancement direct puisse atteindre de là.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Un lancement direct depuis la latitude 28.5° ne peut pas atteindre…",
+      "opts": [
+        "51.6°",
+        "98.2°",
+        "10°",
+        "28.5°"
+      ],
+      "ok": 2,
+      "why": "10° est en dessous de la latitude de lancement.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Lancer depuis l’équateur aide les missions GEO parce que…",
+      "opts": [
+        "l’air y est moins dense",
+        "la GEO est plus proche",
+        "la pesanteur y est nulle",
+        "il faut ensuite moins changer de plan"
+      ],
+      "ok": 3,
+      "why": "La rotation de la Terre y donne aussi le plus grand coup de pouce.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "cos i = cos φ sin β. Un lancement plein nord (β = 0) depuis n’importe quelle latitude donne i =…",
+      "opts": [
+        "0°",
+        "90°",
+        "45°",
+        "φ"
+      ],
+      "ok": 1,
+      "why": "cos i = 0 pour β = 0.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Supprimer 28.5° à la GEO dans une poussée séparée coûte 1.51 km/s. Combinée avec la circularisation de 1.46 km/s, la poussée coûte…",
+      "opts": [
+        "1.82 km/s",
+        "1.46 km/s",
+        "0.05 km/s",
+        "2.97 km/s"
+      ],
+      "ok": 0,
+      "why": "√(1.618² + 3.075² − 2 × 1.618 × 3.075 × cos 28.5°) = 1.82.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Un changement de plan de 10° sur une orbite à 400 km coûte environ…",
+      "opts": [
+        "0.13 km/s",
+        "10 km/s",
+        "1.34 km/s",
+        "7.67 km/s"
+      ],
+      "ok": 2,
+      "why": "2 × 7.669 × sin 5° = 1.34.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Diviser par deux la vitesse à laquelle on change de plan multiplie son Δv par…",
+      "opts": [
+        "1/2",
+        "1",
+        "2",
+        "1/4"
+      ],
+      "ok": 0,
+      "why": "Δv est proportionnel à v.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Pour de petits angles, Δv ≈ v × Δi avec Δi en…",
+      "opts": [
+        "radians",
+        "heures",
+        "tours",
+        "degrés"
+      ],
+      "ok": 0,
+      "why": "sin x ≈ x n’est vrai qu’en radians.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Pourquoi deux satellites qui partagent un même plan orbital économisent-ils des ergols ?",
+      "opts": [
+        "Ils n’ont jamais besoin de poussées",
+        "Ils partagent un réservoir",
+        "Passer de l’un à l’autre ne demande qu’un phasage",
+        "Ils n’ont pas de traînée"
+      ],
+      "ok": 2,
+      "why": "Le phasage coûte des mètres par seconde. Les changements de plan en coûtent des centaines.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Quel élément une poussée à la latitude la plus haute, perpendiculaire au plan, change-t-elle surtout ?",
+      "opts": [
+        "L’excentricité e",
+        "Le demi-grand axe a",
+        "L’inclinaison i",
+        "Le nœud Ω"
+      ],
+      "ok": 3,
+      "why": "À un nœud, la même poussée changerait l’inclinaison.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Qu’est-ce qui peut déplacer le nœud d’une orbite sans ergols ?",
+      "opts": [
+        "La traînée, en une seule orbite",
+        "Le renflement de la Terre, en attendant",
+        "Une éclipse de Soleil",
+        "La phase de la Lune"
+      ],
+      "ok": 1,
+      "why": "Des orbites d’altitudes différentes dérivent à des rythmes différents, comme le montre l’Unité 7.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Selon la NASA, Landsat 9 emporte des ergols pour au moins…",
+      "opts": [
+        "5 ans",
+        "10 ans",
+        "1 an",
+        "50 ans"
+      ],
+      "ok": 1,
+      "why": "Sa durée de vie nominale est de 5 ans.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Changements de plan et manœuvres combinées",
+      "q": "Landsat 9 a été lancé sur l’orbite de Landsat 7 : avec Landsat 8, il repasse ainsi tous les…",
+      "opts": [
+        "16 jours",
+        "99 minutes",
+        "8 jours",
+        "1 jour"
+      ],
+      "ok": 2,
+      "why": "Chaque satellite seul repasse tous les 16 jours.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Changement de plan simple",
+      "b": "Δv = 2v sin(Δi/2), sans changement de vitesse."
+    },
+    {
+      "f": "Changement combiné de plan et de vitesse",
+      "b": "√(v₁² + v₂² − 2v₁v₂ cos Δi)."
+    },
+    {
+      "f": "Meilleur endroit pour changer de plan",
+      "b": "Là où la vitesse est la plus faible, comme à l’apoapside."
+    },
+    {
+      "f": "Où pousser pour changer seulement l’inclinaison",
+      "b": "À un nœud."
+    },
+    {
+      "f": "Plus faible inclinaison d’un lancement direct",
+      "b": "La latitude du site de lancement."
+    },
+    {
+      "f": "Azimut de lancement β",
+      "b": "sin β = cos i/cos φ, sans compter la rotation de la Terre."
+    },
+    {
+      "f": "Azimut depuis 28.5° vers une orbite à 51.6°",
+      "b": "45.0° à partir du nord."
+    },
+    {
+      "f": "Lancement plein est",
+      "b": "Donne la plus faible inclinaison et le plus grand coup de pouce de la rotation terrestre."
+    },
+    {
+      "f": "Coût de 28.5° à la vitesse GEO",
+      "b": "1.51 km/s."
+    },
+    {
+      "f": "Poussée GEO combinée depuis 28.5°",
+      "b": "1.82 km/s."
+    },
+    {
+      "f": "Total de 400 km à 28.5° jusqu’à la GEO",
+      "b": "4.22 km/s, ou 4.20 avec un petit changement de plan dans la première poussée."
+    },
+    {
+      "f": "Un changement de plan de 60°",
+      "b": "Coûte autant que la vitesse orbitale elle-même."
+    },
+    {
+      "f": "Règle des petits angles",
+      "b": "Δv ≈ v × Δi, avec Δi en radians."
+    },
+    {
+      "f": "10° sur une orbite à 400 km",
+      "b": "1.34 km/s."
+    },
+    {
+      "f": "Triangle des vitesses",
+      "b": "Ancienne vitesse, nouvelle vitesse et Δv tracés comme trois côtés."
+    },
+    {
+      "f": "Changement de nœud",
+      "b": "Une rotation du plan orbital autour de l’axe de la Terre."
+    },
+    {
+      "f": "Pourquoi les sites équatoriaux conviennent à la GEO",
+      "b": "Peu ou pas d’inclinaison à supprimer."
+    },
+    {
+      "f": "L’orbite de Landsat 9",
+      "b": "Il a pris la place de Landsat 7, à huit jours de Landsat 8."
+    },
+    {
+      "f": "Durée de vie nominale de Landsat 9",
+      "b": "5 ans, avec des ergols pour au moins 10."
+    },
+    {
+      "f": "Δv économisé",
+      "b": "Devient des années de maintien à poste en plus."
+    }
+  ]
+}

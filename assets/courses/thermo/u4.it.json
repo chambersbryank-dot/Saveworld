@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Una camera sigillata piena di gas riceve 150 kJ di calore e fornisce 45 kJ di lavoro netto. Velocità e quota non cambiano. Quanto vale ΔU?",
+      "opts": [
+        "−195 kJ",
+        "105 kJ",
+        "195 kJ",
+        "−105 kJ"
+      ],
+      "ok": 1,
+      "why": "Con calore in ingresso e lavoro in uscita positivi, ΔU = 150 − 45 = 105 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Una camera sigillata ferma cede 30 kJ di calore mentre una ruota a pale compie 95 kJ di lavoro sul contenuto. Quanto vale ΔU?",
+      "opts": [
+        "65 kJ",
+        "−125 kJ",
+        "125 kJ",
+        "−65 kJ"
+      ],
+      "ok": 0,
+      "why": "Il calore è Q = −30 kJ e il lavoro è W = −95 kJ, quindi Q − W = 65 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un recipiente rigido fermo riceve 12 kJ di calore e 28 kJ di lavoro elettrico. Quanto vale ΔU?",
+      "opts": [
+        "12 kJ",
+        "40 kJ",
+        "−16 kJ",
+        "16 kJ"
+      ],
+      "ok": 1,
+      "why": "La rigidità elimina il lavoro di contorno mobile, non quello elettrico. Entrambi i trasferimenti aggiungono energia.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso e isolato contiene un volano in rotazione che rallenta per attrito interno. Che cosa può accadere?",
+      "opts": [
+        "Aumentano sia l’energia interna sia quella totale.",
+        "L’energia interna deve restare costante perché Q = 0.",
+        "L’energia interna aumenta mentre l’energia totale resta costante.",
+        "L’energia totale cala dell’energia persa dal volano."
+      ],
+      "ok": 2,
+      "why": "L’attrito converte energia meccanica in energia interna dentro il contorno; nessuna energia lo attraversa.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Quale grandezza può differire tra due trasformazioni di un sistema chiuso con gli stessi stati iniziale e finale?",
+      "opts": [
+        "La variazione di energia totale",
+        "La variazione di energia potenziale gravitazionale",
+        "La variazione di energia interna",
+        "Il trasferimento netto di calore"
+      ],
+      "ok": 3,
+      "why": "Calore e lavoro dipendono dal percorso, mentre le variazioni di energia immagazzinata dipendono dagli estremi.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso fermo torna allo stato iniziale dopo aver fornito 90 kJ di lavoro netto. Qual è il suo scambio netto di calore?",
+      "opts": [
+        "180 kJ verso il sistema",
+        "90 kJ verso il sistema",
+        "90 kJ dal sistema verso l’esterno",
+        "Zero"
+      ],
+      "ok": 1,
+      "why": "L’energia immagazzinata non ha variazione netta in un ciclo, quindi Qnet = Wnet.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un gas ideale è compresso isotermicamente in un sistema cilindro–pistone chiuso. Che cosa deve accadere se KE e PE d’insieme non cambiano?",
+      "opts": [
+        "Il gas cede calore di modulo uguale al lavoro ricevuto.",
+        "Il gas immagazzina il lavoro come aumento di U.",
+        "Non può esserci trasferimento di lavoro.",
+        "Il gas assorbe calore pari al lavoro ricevuto."
+      ],
+      "ok": 0,
+      "why": "Per un gas ideale ΔT = 0 dà ΔU = 0, e la compressione ha W < 0, quindi Q = W < 0.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un gas ideale fermo di massa 2.0 kg si riscalda da 290 a 340 K. Se cᵥ = 0.72 kJ/(kg·K), quanto vale ΔU?",
+      "opts": [
+        "680 kJ",
+        "72 kJ",
+        "36 kJ",
+        "−72 kJ"
+      ],
+      "ok": 1,
+      "why": "Con cᵥ costante, ΔU = m cᵥ ΔT = 2.0 × 0.72 × 50 = 72 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Quale espressione dà ΔU per una massa fissa di gas ideale quando il calore specifico varia sensibilmente nell’intervallo di temperatura?",
+      "opts": [
+        "m R (T₂ − T₁) per ogni gas ideale",
+        "m per l’integrale di cₚ(T) da T₁ a T₂",
+        "m per l’integrale di cᵥ(T) da T₁ a T₂",
+        "m cᵥ(T₂) T₂ senza termine iniziale"
+      ],
+      "ok": 2,
+      "why": "Per un gas ideale, du = cᵥ(T) dT, qualunque sia il percorso meccanico.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso di gas ideale è riscaldato a pressione costante. Quale variazione di proprietà è m cₚ ΔT, con cₚ costante?",
+      "opts": [
+        "La variazione di entalpia",
+        "La variazione di energia interna",
+        "La variazione di energia cinetica",
+        "La variazione di energia potenziale gravitazionale"
+      ],
+      "ok": 0,
+      "why": "Per un gas ideale, cₚ lega la temperatura all’entalpia, mentre cᵥ la lega all’energia interna.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un’espansione quasi statica a pressione costante va da 0.08 a 0.13 m³ a 200 kPa. Quale lavoro compie il gas?",
+      "opts": [
+        "1 kJ",
+        "26 kJ",
+        "−10 kJ",
+        "10 kJ"
+      ],
+      "ok": 3,
+      "why": "W = pΔV = 200 × 0.05 = 10 kPa·m³ = 10 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Perché due espansioni quasi statiche tra gli stessi stati di equilibrio possono dare lavori di contorno diversi?",
+      "opts": [
+        "L’energia interna diventa dipendente dal percorso durante l’espansione.",
+        "I loro percorsi pressione–volume possono avere aree diverse sotto la curva.",
+        "Il lavoro è fissato solo dalla pressione iniziale.",
+        "Il lavoro è fissato solo dal volume finale."
+      ],
+      "ok": 1,
+      "why": "Il lavoro di contorno in una trasformazione quasi statica semplice è l’integrale della pressione rispetto al volume.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un gas ideale si espande adiabaticamente e compie 32 kJ di lavoro senza variazioni di KE o PE d’insieme. Quanto vale ΔU?",
+      "opts": [
+        "32 kJ",
+        "64 kJ",
+        "0 kJ",
+        "−32 kJ"
+      ],
+      "ok": 3,
+      "why": "Adiabatico significa Q = 0, non W = 0. ΔU = 0 − 32 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema cilindro–pistone riscaldato lentamente contiene 3.0 kg d’acqua che resta liquida. Usa c = 4.18 kJ/(kg·K), variazione di volume trascurabile e nessun altro lavoro. Quanto calore ne alza la temperatura di 10 K?",
+      "opts": [
+        "41.8 kJ",
+        "−125.4 kJ",
+        "125.4 kJ",
+        "12.54 kJ"
+      ],
+      "ok": 2,
+      "why": "Con lavoro trascurabile, Q ≈ m c ΔT = 3.0 × 4.18 × 10.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "In un sistema cilindro–pistone sigillato, 0.50 kg di ghiaccio fondono a pressione costante al punto di fusione. Con solo lavoro di contorno e variazioni trascurabili di KE e PE d’insieme, usa un calore latente di fusione di 334 kJ/kg. Quanto calore entra?",
+      "opts": [
+        "0 kJ",
+        "334 kJ",
+        "167 kJ",
+        "668 kJ"
+      ],
+      "ok": 2,
+      "why": "A pressione costante con solo lavoro di contorno, Q = ΔH = m per il calore latente di fusione; la temperatura non sale durante la fusione.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso di 10 kg accelera da 2 a 6 m/s senza cambiare quota. Quanto vale ΔKE?",
+      "opts": [
+        "40 J",
+        "180 J",
+        "80 J",
+        "160 J"
+      ],
+      "ok": 3,
+      "why": "ΔKE = ½ × 10 × (6² − 2²) = 160 J; sottrai i quadrati delle velocità, non il quadrato della loro differenza.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso di 50 kg è sollevato di 4.0 m. Quanto vale ΔPE con g = 9.81 m/s²?",
+      "opts": [
+        "1.962 kJ",
+        "19.62 kJ",
+        "0.1962 kJ",
+        "−1.962 kJ"
+      ],
+      "ok": 0,
+      "why": "ΔPE = 50 × 9.81 × 4.0 = 1 962 J, cioè 1.962 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un sistema chiuso riceve 8 kJ di calore e fornisce 3 kJ di lavoro. La sua energia cinetica aumenta di 1 kJ e la quota non cambia. Quanto vale ΔU?",
+      "opts": [
+        "5 kJ",
+        "10 kJ",
+        "4 kJ",
+        "6 kJ"
+      ],
+      "ok": 2,
+      "why": "L’energia totale immagazzinata sale di 5 kJ. Sottrai l’aumento di 1 kJ di energia cinetica per trovare quello dell’energia interna.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Un ciclo assorbe 210 kJ di calore in un tratto e ne cede 160 kJ in un altro. Qual è il lavoro netto fornito?",
+      "opts": [
+        "50 kJ",
+        "−50 kJ",
+        "370 kJ",
+        "0 kJ"
+      ],
+      "ok": 0,
+      "why": "Il calore netto ricevuto è 210 − 160 = 50 kJ. La variazione netta di energia immagazzinata è zero in un ciclo.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Il primo principio per i sistemi chiusi",
+      "q": "Parte dell’acqua evapora dentro un serbatoio rigido sigillato e vi resta. Quale affermazione classifica correttamente il contenuto del serbatoio?",
+      "opts": [
+        "Acquista massa quando cresce la fase vapore.",
+        "È un volume di controllo con ingresso netto di massa perché si forma vapore.",
+        "È isolato solo perché il recipiente è rigido.",
+        "È un sistema chiuso anche se parte dell’acqua cambia fase."
+      ],
+      "ok": 3,
+      "why": "La massa di ciascuna fase può cambiare, ma nessuna massa attraversa il contorno esterno.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "srcName": "3.3 First Law of Thermodynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Flusso di massa nullo non significa calore nullo",
+      "b": "Un cilindro sigillato può scambiare energia attraverso la parete conservando la stessa materia."
+    },
+    {
+      "f": "Adiabatico e isolato a confronto",
+      "b": "Un sistema coibentato può ancora scambiare lavoro; un sistema isolato non scambia né lavoro né calore."
+    },
+    {
+      "f": "Primo principio per un sistema chiuso, con calore in ingresso e lavoro in uscita positivi",
+      "b": "Q − W = ΔU + ΔKE + ΔPE."
+    },
+    {
+      "f": "Verso dell’energia dal bilancio finale",
+      "b": "Una variazione di energia negativa significa che l’energia immagazzinata è calata; i singoli trasferimenti con segno possono comunque avere versi diversi."
+    },
+    {
+      "f": "Lavoro in ingresso nel bilancio di un ciclo",
+      "b": "Il lavoro di compressione si sottrae a quello di espansione nel lavoro netto, anche se il ciclo cede calore nel complesso."
+    },
+    {
+      "f": "Perché disegnare il contorno prima di classificare i trasferimenti di energia?",
+      "b": "Il contorno indica quali processi sono interni e quali trasferimenti avvengono tra sistema e ambiente esterno."
+    },
+    {
+      "f": "Perché l’energia interna può aumentare mentre esce calore",
+      "b": "Il lavoro ricevuto può superare il calore perso, dando ΔU positivo quando KE e PE non cambiano."
+    },
+    {
+      "f": "Qual è la differenza tra energia totale E ed energia interna U in questa unità?",
+      "b": "E comprende anche l’energia cinetica d’insieme e quella potenziale gravitazionale."
+    },
+    {
+      "f": "Quali termini possono annullarsi nel bilancio di un sistema chiuso fermo?",
+      "b": "ΔKE e ΔPE si annullano se velocità d’insieme e quota non cambiano."
+    },
+    {
+      "f": "Che cosa elimina un contorno rigido?",
+      "b": "Elimina il lavoro di contorno mobile, ma restano possibili altre forme di lavoro o scambi di calore."
+    },
+    {
+      "f": "Che cosa elimina un contorno adiabatico?",
+      "b": "Lo scambio di calore, ma non necessariamente il lavoro o le variazioni di energia immagazzinata."
+    },
+    {
+      "f": "Che cosa può far aumentare l’energia interna in un sistema isolato?",
+      "b": "La conversione in energia interna di un’altra forma di energia immagazzinata, come l’energia meccanica d’insieme."
+    },
+    {
+      "f": "Volumi delle tabelle e lavoro di pressione",
+      "b": "Converti o tratta i kPa·m³ come kJ e metti un segno negativo se il volume diminuisce."
+    },
+    {
+      "f": "Confrontare i bilanci di energia tra gli estremi",
+      "b": "Due percorsi di un sistema chiuso con gli stessi estremi danno lo stesso ΔE e quindi lo stesso Q − W, non necessariamente lo stesso Q o W."
+    },
+    {
+      "f": "Quale calore specifico si usa per Δu di un gas ideale?",
+      "b": "Usa cᵥ, anche se la trasformazione reale non è a volume costante."
+    },
+    {
+      "f": "Quale calore specifico si usa per Δh di un gas ideale?",
+      "b": "Usa cₚ, anche se la trasformazione reale non è a pressione costante."
+    },
+    {
+      "f": "Qual è un’approssimazione comune per il riscaldamento sensibile di liquidi e solidi?",
+      "b": "Per un intervallo di temperatura modesto senza cambiamento di fase, ΔU ≈ m c ΔT."
+    },
+    {
+      "f": "Che cos’è il calore latente in una transizione di fase?",
+      "b": "L’energia trasferita per unità di massa durante il cambiamento di fase nelle condizioni date; la temperatura può restare costante."
+    },
+    {
+      "f": "Che cosa chiude il bilancio del primo principio su un ciclo completo di un sistema chiuso?",
+      "b": "Gli stati iniziale e finale coincidono, quindi il calore netto è uguale al lavoro netto."
+    },
+    {
+      "f": "Ciclo con ingresso netto invece di uscita",
+      "b": "Quando Wnet è negativo con il lavoro in uscita positivo, il ciclo completo richiede un ingresso netto di lavoro e cede calore netto."
+    }
+  ]
+}

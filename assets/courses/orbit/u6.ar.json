@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "يعتمد Δv المثالي لمرحلة على سرعة عادمها و…",
+      "opts": [
+        "طولها",
+        "زمن احتراقها",
+        "نسبة كتلتها",
+        "دفعها"
+      ],
+      "ok": 2,
+      "why": "⁦Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>)⁩. زمن الاحتراق مهم للفواقد فقط.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "نسبة كتلة مقدارها ⁦e = 2.718⁩ تعطي Δv يساوي…",
+      "opts": [
+        "سرعة العادم",
+        "الصفر",
+        "سرعة الصوت",
+        "ضعف سرعة العادم"
+      ],
+      "ok": 0,
+      "why": "⁦ln e = 1.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "سرعة العادم عند ⁦I<sub>sp</sub> = 300 s⁩ نحو…",
+      "opts": [
+        "⁦30.6 km/s⁩",
+        "⁦300 m/s⁩",
+        "⁦9.81 km/s⁩",
+        "⁦2.94 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦300 × 9.80665 = 2942 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "الدفع النوعي بالثواني يعني…",
+      "opts": [
+        "التأخير قبل الإشعال",
+        "زمن بلوغ المدار",
+        "الدفع لكل وحدة تدفق وزني من الوقود الدافع",
+        "المدة التي يستطيع المحرك الاحتراق خلالها"
+      ],
+      "ok": 2,
+      "why": "القسمة على g₀ هي ما يترك الثواني.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "مرحلة لها ⁦m₀ = 100 t⁩ و⁦m<sub>f</sub> = 20 t⁩. نسبة كتلتها…",
+      "opts": [
+        "⁦80⁩",
+        "⁦120⁩",
+        "⁦5⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦100/20 = 5.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "ما حصة الوقود الدافع في مرحلة نسبة كتلتها 5؟",
+      "opts": [
+        "⁦50%⁩",
+        "⁦80%⁩",
+        "⁦20%⁩",
+        "⁦95%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1 − 1/5 = 0.8.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "لمضاعفة Δv عند I<sub>sp</sub> نفسه، على نسبة الكتلة أن…",
+      "opts": [
+        "تُنصَّف",
+        "تزيد واحدًا",
+        "تُربَّع",
+        "تتضاعف"
+      ],
+      "ok": 2,
+      "why": "⁦ln(x²) = 2 ln x.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "يفيد تعدد المراحل أساسًا لأنه…",
+      "opts": [
+        "يتخلص من الخزانات والمحركات الفارغة",
+        "يرفع سرعة العادم",
+        "يبرد المحركات",
+        "يلغي الجاذبية"
+      ],
+      "ok": 0,
+      "why": "عندئذ تدفع المراحل اللاحقة كتلة ميتة أقل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "يكون فقد الجاذبية أصغر عندما الصاروخ…",
+      "opts": [
+        "يقضي وقتًا أقل في الصعود عموديًا",
+        "ينطلق ليلًا",
+        "يحمل حمولة أكبر",
+        "يحترق ببطء أكبر"
+      ],
+      "ok": 0,
+      "why": "يتراكم على مدى الزمن الذي يُقضى في مقاومة الجاذبية.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "يأتي فقد السحب في معظمه من…",
+      "opts": [
+        "الإدخال في المدار",
+        "الانسياب في الفضاء",
+        "انفصال المراحل",
+        "الغلاف الجوي السفلي الكثيف"
+      ],
+      "ok": 3,
+      "why": "يزداد السحب مع كثافة الهواء ومع مربع السرعة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "بلوغ المدار الأرضي المنخفض يحتاج إلى Δv يقارب…",
+      "opts": [
+        "⁦3 km/s⁩",
+        "⁦7.7 km/s⁩ بالضبط",
+        "⁦11.2 km/s⁩",
+        "⁦9.3–10 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "نحو ⁦7.7–7.8 km/s⁩ من السرعة، زائد الفواقد، ناقص مساعدة دوران الأرض.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "محرك له ⁦ṁ = 200 kg/s⁩ و⁦v<sub>e</sub> = 3000 m/s⁩. دفعه…",
+      "opts": [
+        "⁦15 kN⁩",
+        "⁦6 MN⁩",
+        "⁦600 kN⁩",
+        "⁦60 kN⁩"
+      ],
+      "ok": 2,
+      "why": "⁦200 × 3000 = 600,000 N.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "مرحلتان تعطيان 3.5 و⁦4.6 km/s⁩. ‏Δv المثالي الكلي…",
+      "opts": [
+        "⁦4.05 km/s⁩",
+        "⁦16.1 km/s⁩",
+        "⁦1.1 km/s⁩",
+        "⁦8.1 km/s⁩"
+      ],
+      "ok": 3,
+      "why": "قيم Δv تُجمع. أما نسب الكتلة فتُضرب.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "لدافع كهربائي ⁦I<sub>sp</sub> = 3000 s⁩ ودفع ضئيل. وهو يناسب…",
+      "opts": [
+        "انتقالات بطيئة في الفضاء",
+        "الإقلاع من الأرض",
+        "المرحلة الأولى من صاروخ",
+        "هبوط اضطراري"
+      ],
+      "ok": 0,
+      "why": "يستهلك وقودًا دافعًا قليلًا لكنه لا يستطيع رفع وزنه.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "لماذا تستخدم معادلة الصاروخ g₀ حتى في الفضاء البعيد؟",
+      "opts": [
+        "الجاذبية واحدة في كل مكان",
+        "هو يحول وحدات I<sub>sp</sub> فقط",
+        "هو يمثل الجاذبية المحلية",
+        "هو يأخذ السحب في الحسبان"
+      ],
+      "ok": 1,
+      "why": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀⁩ تعريف.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "ينبغي أن تشمل ميزانية Δv…",
+      "opts": [
+        "كل احتراق مخطط مع هامش",
+        "تكلفة الحمولة",
+        "أكبر احتراق فقط",
+        "الإطلاق فقط"
+      ],
+      "ok": 0,
+      "why": "من السهل نسيان حفظ الموقع والتخلص.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "يساعد الإطلاق نحو الشرق لأن…",
+      "opts": [
+        "الرياح تهب شرقًا دائمًا",
+        "سطح الأرض يتحرك شرقًا أصلًا",
+        "الشمس تشرق من هناك",
+        "الجاذبية هناك أضعف"
+      ],
+      "ok": 1,
+      "why": "المساعدة نحو ⁦465 m/s⁩ عند خط الاستواء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "إضافة حمولة إلى صاروخ بالوقود الدافع نفسه…",
+      "opts": [
+        "ترفع I<sub>sp</sub>",
+        "ترفع Δv",
+        "تترك Δv دون تغيير",
+        "تخفض Δv"
+      ],
+      "ok": 3,
+      "why": "تزداد الكتلتان بالمقدار نفسه، فتنخفض نسبتهما.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "أُطلقت DART التابعة لـNASA في 24 نوفمبر 2021 (بتوقيت شرق الولايات المتحدة) على متن…",
+      "opts": [
+        "⁦Saturn V⁩",
+        "⁦SpaceX Falcon 9⁩",
+        "⁦Space Shuttle⁩",
+        "⁦Atlas V⁩"
+      ],
+      "ok": 1,
+      "why": "انطلقت من قاعدة Vandenberg Space Force Base في كاليفورنيا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "الصواريخ وميزانيات Δv والمراحل",
+      "q": "تذكر NASA أن سرعة اصطدام DART نحو ⁦22,530 km/h⁩. وبوحدة ⁦km/s⁩ هي نحو…",
+      "opts": [
+        "⁦0.63⁩",
+        "⁦6.26⁩",
+        "⁦81.1⁩",
+        "⁦22.5⁩"
+      ],
+      "ok": 1,
+      "why": "⁦22,530/3600 = 6.26.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "معادلة تسيولكوفسكي للصاروخ",
+      "b": "⁦Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>).⁩"
+    },
+    {
+      "f": "سرعة العادم من I<sub>sp</sub>",
+      "b": "⁦v<sub>e</sub> = I<sub>sp</sub> g₀.⁩"
+    },
+    {
+      "f": "الدفع من التدفق الكتلي",
+      "b": "⁦F = ṁ v<sub>e</sub>⁩، وحد الضغط مشمول في v<sub>e</sub>."
+    },
+    {
+      "f": "نسبة الكتلة",
+      "b": "الكتلة عند الإشعال/الكتلة عند نهاية الاحتراق."
+    },
+    {
+      "f": "نسبة الوقود الدافع",
+      "b": "⁦1 − m<sub>f</sub>/m₀.⁩"
+    },
+    {
+      "f": "نسبة الكتلة اللازمة لـΔv مطلوب",
+      "b": "⁦e^(Δv/(I<sub>sp</sub> g₀)).⁩"
+    },
+    {
+      "f": "g₀ في معادلة الصاروخ",
+      "b": "⁦9.80665 m/s²⁩، ثابت لا يتغير في أي مكان."
+    },
+    {
+      "f": "Δv عند ⁦I<sub>sp</sub> = 300 s⁩ ونسبة 4",
+      "b": "⁦4.08 km/s.⁩"
+    },
+    {
+      "f": "النسبة اللازمة لـ⁦9.4 km/s⁩ عند ⁦350 s⁩",
+      "b": "15.5، أي ⁦93.5%⁩ وقود دافع."
+    },
+    {
+      "f": "سبب تعدد المراحل",
+      "b": "الكف عن حمل خزانات ومحركات فارغة."
+    },
+    {
+      "f": "Δv الكلي لصاروخ متعدد المراحل",
+      "b": "مجموع Δv لكل مرحلة."
+    },
+    {
+      "f": "فقد الجاذبية",
+      "b": "Δv المستهلك في حمل الصاروخ أثناء صعوده."
+    },
+    {
+      "f": "فقد السحب",
+      "b": "Δv المستهلك في اختراق الهواء."
+    },
+    {
+      "f": "Δv النموذجي إلى المدار المنخفض",
+      "b": "نحو ⁦9.3–10 km/s⁩ شاملًا الفواقد."
+    },
+    {
+      "f": "مساعدة دوران الأرض عند خط الاستواء",
+      "b": "نحو ⁦465 m/s⁩ للإطلاق شرقًا تمامًا."
+    },
+    {
+      "f": "ميزانية Δv للمهمة",
+      "b": "مجموع كل المناورات مع هامش."
+    },
+    {
+      "f": "I<sub>sp</sub> عالٍ ودفع منخفض",
+      "b": "الدفع الكهربائي. كفء لكنه بطيء."
+    },
+    {
+      "f": "I<sub>sp</sub> منخفض ودفع عالٍ",
+      "b": "الصواريخ الكيميائية. لازمة للإطلاق."
+    },
+    {
+      "f": "مضاعفة نسبة الكتلة",
+      "b": "تضيف v<sub>e</sub> ln 2 إلى Δv، ولا تضاعفه."
+    },
+    {
+      "f": "مركبة إطلاق DART",
+      "b": "SpaceX Falcon 9، ‏24 نوفمبر 2021 (بتوقيت شرق الولايات المتحدة)."
+    }
+  ]
+}

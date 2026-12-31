@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un gas pasa del mismo estado de equilibrio inicial al mismo final por dos trayectorias distintas. ¿Qué debe ser idéntico en ambas?",
+      "opts": [
+        "El calor intercambiado",
+        "La entropía generada en el gas",
+        "El cambio de entropía del gas",
+        "El trabajo intercambiado"
+      ],
+      "ok": 2,
+      "why": "La entropía es una propiedad de estado. El calor, el trabajo y la generación de entropía pueden depender de la trayectoria y de cómo se trace la frontera.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un sistema cerrado recibe 60 kJ de calor por una frontera a 400 K constantes. Su entropía aumenta 0.200 kJ/K. ¿Cuánta entropía se genera dentro de la frontera elegida?",
+      "opts": [
+        "0.200 kJ/K",
+        "0.150 kJ/K",
+        "0.350 kJ/K",
+        "0.050 kJ/K"
+      ],
+      "ok": 3,
+      "why": "El calor aporta 60/400 = 0.150 kJ/K de entropía. La generación es el cambio medido menos esa transferencia, 0.200 − 0.150 = 0.050 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Se afirma que un proceso adiabático de un cuerpo cerrado reduce su entropía en 0.030 kJ/K. ¿Qué se deduce?",
+      "opts": [
+        "El proceso es reversible porque es adiabático.",
+        "El proceso es imposible tal como se describe.",
+        "El resultado es posible si sale trabajo.",
+        "La entropía generada debe ser +0.030 kJ/K."
+      ],
+      "ok": 1,
+      "why": "Ninguna entropía cruza la frontera cerrada y adiabática. La afirmación exigiría una generación de entropía negativa, que el trabajo no puede aportar.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Dos depósitos a 400 K y 300 K intercambian 200 kJ directamente del caliente al frío; juntos están aislados de todo lo demás. ¿Cuál es la generación total de entropía?",
+      "opts": [
+        "−0.167 kJ/K",
+        "0.167 kJ/K",
+        "0.500 kJ/K",
+        "1.167 kJ/K"
+      ],
+      "ok": 1,
+      "why": "El depósito caliente pierde 200/400 = 0.500 kJ/K y el frío gana 200/300 = 0.667 kJ/K. El total aislado aumenta 0.167 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un conjunto cerrado y bien aislado incluye un bloque caliente y uno frío en contacto. ¿Qué puede ocurrir con la entropía del bloque caliente mientras se equilibran?",
+      "opts": [
+        "Debe permanecer constante aunque pierda calor.",
+        "No puede disminuir porque el conjunto está aislado.",
+        "Puede disminuir mientras aumenta la del conjunto.",
+        "Debe aumentar exactamente lo que pierde el bloque más frío."
+      ],
+      "ok": 2,
+      "why": "El aislamiento se refiere a la frontera exterior, no a cada bloque. El bloque caliente puede ceder entropía al frío mientras el total crece.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un sólido de 2.00 kg se calienta de 300 K a 360 K con un calor específico casi constante de 1.20 kJ/(kg·K). ¿Cuál es su cambio de entropía?",
+      "opts": [
+        "0.438 kJ/K",
+        "144 kJ/K",
+        "−0.438 kJ/K",
+        "0.219 kJ/K"
+      ],
+      "ok": 0,
+      "why": "En este modelo sencillo de calor específico constante, ΔS = mc ln(T₂/T₁) = 2.00(1.20) ln(360/300) ≈ 0.438 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un gas ideal se comprime isotérmicamente hasta duplicar su presión absoluta, con R = 0.287 kJ/(kg·K). ¿Cuál es su cambio de entropía específica?",
+      "opts": [
+        "0 kJ/(kg·K)",
+        "−0.199 kJ/(kg·K)",
+        "−0.574 kJ/(kg·K)",
+        "+0.199 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "El término de temperatura se anula y queda −R ln(p₂/p₁) = −0.287 ln 2 ≈ −0.199 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un gas ideal con cₚ = 1.00 kJ/(kg·K) constante se calienta a presión constante de 300 K a 450 K. ¿Cuánto aumenta su entropía específica?",
+      "opts": [
+        "0.405 kJ/(kg·K)",
+        "0.667 kJ/(kg·K)",
+        "0.150 kJ/(kg·K)",
+        "−0.405 kJ/(kg·K)"
+      ],
+      "ok": 0,
+      "why": "El término de presión es cero. Integrar cₚ dT/T da 1.00 ln(1.50) = 0.405 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "¿A qué se reduce la relación de gas ideal T ds = dh − v dp en una trayectoria a presión constante?",
+      "opts": [
+        "T ds = −dh",
+        "T ds = v dp",
+        "ds = 0 para cualquier cambio de temperatura",
+        "T ds = dh"
+      ],
+      "ok": 3,
+      "why": "Como dp = 0, desaparece el término de presión. La entropía aún puede cambiar al cambiar la entalpía.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Para un gas ideal de calores específicos constantes con k = 1.25, un modelo adiabático reversible parte de 300 K y multiplica la presión absoluta por 32. ¿Cuál es la temperatura final?",
+      "opts": [
+        "9 600 K",
+        "600 K",
+        "300 K",
+        "1 500 K"
+      ],
+      "ok": 1,
+      "why": "El exponente es (k − 1)/k = 0.20, y 32 elevado a 0.20 es 2. El modelo isentrópico da 600 K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "¿Qué proceso de un sistema cerrado basta para garantizar entropía constante?",
+      "opts": [
+        "Cualquier proceso a temperatura constante.",
+        "Cualquier proceso adiabático.",
+        "Un proceso adiabático internamente reversible.",
+        "Cualquier proceso a presión constante."
+      ],
+      "ok": 2,
+      "why": "Adiabático significa sin transferencia de entropía por calor; internamente reversible significa sin generación de entropía. Juntas, ambas condiciones garantizan un cambio nulo.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "En un diagrama T–s, una trayectoria internamente reversible discurre a 300 K constantes mientras s aumenta 0.200 kJ/(kg·K). ¿Cuánto calor por kilogramo entra?",
+      "opts": [
+        "0 kJ/kg",
+        "0.667 kJ/kg",
+        "60.0 kJ/kg",
+        "1 500 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Para esta trayectoria internamente reversible, q = ∫T ds. El área rectangular en T–s es 300(0.200) = 60.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "La entalpía de entrada de una turbina adiabática es 700 kJ/kg. La de salida es 500 kJ/kg en realidad y 450 kJ/kg en una expansión isentrópica hasta la misma presión. Desprecia los cambios de velocidad y altura. ¿Cuál es su eficiencia isentrópica?",
+      "opts": [
+        "20.0%",
+        "71.4%",
+        "125.0%",
+        "80.0%"
+      ],
+      "ok": 3,
+      "why": "El trabajo real por kilogramo es 700 − 500 = 200 kJ/kg y la referencia isentrópica es 700 − 450 = 250. Su cociente es 0.800.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un compresor adiabático parte de 280 kJ/kg. Hasta la misma presión de descarga, su entalpía de salida isentrópica sería 330 kJ/kg y la real es 345 kJ/kg. Desprecia los cambios de velocidad y altura. ¿Cuál es su eficiencia isentrópica?",
+      "opts": [
+        "76.9%",
+        "23.1%",
+        "95.7%",
+        "130.0%"
+      ],
+      "ok": 0,
+      "why": "El trabajo mínimo de referencia es 330 − 280 = 50 kJ/kg; la entrada real es 345 − 280 = 65 kJ/kg. La eficiencia es 50/65 ≈ 0.769.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Una tobera adiabática de demostración tiene velocidad de entrada despreciable. A una presión de salida fija, su velocidad de salida isentrópica ideal es 200 m/s y la real es 180 m/s. ¿Cuál es su eficiencia isentrópica?",
+      "opts": [
+        "81%",
+        "90%",
+        "111%",
+        "19%"
+      ],
+      "ok": 0,
+      "why": "Con velocidad de entrada despreciable, se comparan energías cinéticas de salida. El cociente es (180/200)² = 0.81, no el de velocidades.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un gas se expande libremente en el vacío dentro de un sistema rígido aislado. Sigue siendo ideal y acaba a su temperatura inicial. ¿Qué ocurre con su entropía?",
+      "opts": [
+        "Disminuye porque baja la presión.",
+        "Permanece fija porque la temperatura no cambia.",
+        "Aumenta porque hay más volumen accesible, aunque no entre calor.",
+        "Aumenta solo si el entorno le transfiere calor."
+      ],
+      "ok": 2,
+      "why": "Para la masa fija, la entropía aumenta R ln(v₂/v₁) por unidad de masa, con un cociente de volúmenes mayor que uno. El aumento se genera internamente, no se transfiere.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "¿Qué signo permite la segunda ley para la generación de entropía en un sistema?",
+      "opts": [
+        "Siempre estrictamente positivo, incluso en el límite reversible.",
+        "Siempre cero en condiciones estacionarias.",
+        "Positivo o negativo, según entre calor o no.",
+        "No negativo, incluido cero en un proceso internamente reversible."
+      ],
+      "ok": 3,
+      "why": "La entropía puede entrar o salir, pero ningún proceso físico la destruye. La generación es cero solo si no hay irreversibilidad interna en la frontera modelada.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Para un ciclo, ¿qué dice la desigualdad de Clausius sobre la integral del calor recibido dividido entre la temperatura absoluta local de la frontera?",
+      "opts": [
+        "La integral cíclica es siempre positiva.",
+        "La integral cíclica es como máximo cero.",
+        "La integral debe ser exactamente cero para cualquier ciclo.",
+        "La integral cíclica es siempre igual al trabajo máximo de salida."
+      ],
+      "ok": 1,
+      "why": "El cambio de entropía en un ciclo es cero. Al restar una generación no negativa, la integral cíclica del calor no puede superar cero.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un dispositivo adiabático estacionario transporta 0.50 kg/s de una entrada a una salida. La entropía específica de salida es 0.120 kJ/(kg·K) mayor que la de entrada. ¿Cuál es la tasa de generación de entropía?",
+      "opts": [
+        "0.240 kW/K",
+        "0.120 kW/K",
+        "0 kW/K",
+        "0.060 kW/K"
+      ],
+      "ok": 3,
+      "why": "No hay acumulación interna ni flujo de entropía por calor, así que la generación es el aumento de la tasa de entropía de la corriente: 0.50(0.120) = 0.060 kW/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropía y eficiencia isentrópica",
+      "q": "Un compresor aislado funciona en régimen estacionario. Comparado con una salida adiabática reversible a la misma presión y con el mismo estado de entrada, ¿qué distingue su salida real si hay fricción interna?",
+      "opts": [
+        "Su entropía específica es mayor.",
+        "Su entropía específica es cero porque está en régimen estacionario.",
+        "Su entropía específica es menor.",
+        "Su entropía específica es la misma porque está aislado."
+      ],
+      "ok": 0,
+      "why": "Sin transferencia de entropía por calor ni acumulación, la generación interna eleva la entropía de salida por encima de la de entrada. La salida isentrópica de referencia iguala la entropía de entrada.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Qué fija un cambio de entropía",
+      "b": "Los dos estados de equilibrio del sistema fijan su cambio de entropía; el mecanismo o la trayectoria real no tiene por qué ser reversible."
+    },
+    {
+      "f": "Entropía por unidad de masa frente a total",
+      "b": "La entropía específica es por kilogramo. Multiplica por la masa fija para pasar de un cambio específico a un total en kJ/K."
+    },
+    {
+      "f": "Transferencia de entropía en una frontera con calor",
+      "b": "Divide el elemento de calor con signo entre la temperatura absoluta local de la frontera; no uses sin más la temperatura media del sistema."
+    },
+    {
+      "f": "Entropía que transporta una corriente",
+      "b": "Una corriente de masa aporta el flujo másico por la entropía específica en la sección de entrada o de salida."
+    },
+    {
+      "f": "Generación de entropía",
+      "b": "Da cuenta de los procesos irreversibles dentro de la frontera elegida y no puede ser negativa."
+    },
+    {
+      "f": "Acumulación de entropía en régimen estacionario",
+      "b": "La entropía almacenada del volumen de control es constante, aunque cruce entropía continuamente su frontera o se genere dentro."
+    },
+    {
+      "f": "Adiabático no es automáticamente isentrópico",
+      "b": "El aislamiento detiene la transferencia de entropía por calor, pero la fricción o la mezcla pueden generar entropía internamente."
+    },
+    {
+      "f": "La entropía de un sistema aislado",
+      "b": "Sin intercambio de masa ni de calor, no puede disminuir. Puede permanecer constante en el límite reversible."
+    },
+    {
+      "f": "Entropía en un subsistema que se enfría",
+      "b": "El subsistema puede perder entropía por calor mientras el conjunto de sistema y entorno mantiene un cambio de entropía no negativo."
+    },
+    {
+      "f": "Cambio de entropía de un sólido o líquido con c constante",
+      "b": "Usa c ln(T₂/T₁) por kilogramo cuando vale la aproximación de calor específico constante y no cambia la fase."
+    },
+    {
+      "f": "Contribución de la presión al cambio de entropía de un gas ideal",
+      "b": "En la forma temperatura–presión con cₚ constante, el término de presión es −R ln(p₂/p₁)."
+    },
+    {
+      "f": "Uso de las relaciones T ds",
+      "b": "Relacionan cambios de propiedades de equilibrio aunque la trayectoria real sea irreversible; no afirman que el calor real sea T ds."
+    },
+    {
+      "f": "Por qué solo el área T–s internamente reversible da calor",
+      "b": "En cada punto de esa trayectoria, δq = T ds. Un proceso irreversible también crea entropía y en general no cumple esa igualdad."
+    },
+    {
+      "f": "Aspecto de una trayectoria isentrópica en ejes T–s",
+      "b": "La entropía es la coordenada horizontal, así que una trayectoria de entropía constante es vertical."
+    },
+    {
+      "f": "Salida de referencia para la eficiencia isentrópica",
+      "b": "Usa el mismo estado de entrada y la misma presión de salida, pero sin cambio de entropía específica en el proceso ideal de referencia."
+    },
+    {
+      "f": "Trabajo real y de referencia de una turbina adiabática",
+      "b": "A igualdad de lo demás, la irreversibilidad reduce el trabajo por debajo de la referencia de expansión isentrópica."
+    },
+    {
+      "f": "Trabajo real y de referencia de un compresor adiabático",
+      "b": "La entrada real de trabajo supera el trabajo isentrópico de referencia con el mismo aumento de presión y el mismo estado de entrada."
+    },
+    {
+      "f": "Magnitud útil en la eficiencia de una tobera",
+      "b": "Compara los aumentos real e ideal de energía cinética específica, no las propias velocidades de salida."
+    },
+    {
+      "f": "Qué demuestra la expansión libre",
+      "b": "Un gas ideal aislado puede ganar entropía al extenderse en el vacío sin cambio de energía interna ni entrada de calor."
+    },
+    {
+      "f": "Comprobar el signo de la integral cíclica",
+      "b": "La integral de Clausius de δQ/T en un ciclo es no positiva; la igualdad exige que no se genere entropía dentro de la frontera elegida."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 """Unit 1: Kinematics of Particles in a Straight Line. English first (Dec 16 2026); every answer worked by hand and re-computed in check.py."""
-from .common import T, Q, TF, C
+from .common import T, Q, TF, C, tr_unit
 
 PH = 'https://phet.colorado.edu/en/simulations/'
 U = {
@@ -31,11 +31,11 @@ U = {
 'quiz_add': [
  Q(T('A particle moves with x(t) = 4t² − 3t (x in m, t in s). Its velocity at t = 2 s is…'),
    ['13 m/s', '10 m/s', '16 m/s', '8 m/s'], 0, T('v = dx/dt = 8t − 3 = 8(2) − 3 = 13 m/s'), '3.2'),
- Q(T('For the same x(t) = 4t² − 3t, the acceleration is…'),
+ Q(T('A particle moves with x(t) = 4t² − 3t (x in m, t in s). Its acceleration is…'),
    ['8 m/s², constant', '4 m/s², constant', '8t m/s²', '−3 m/s²'], 0, T('a = dv/dt = d(8t − 3)/dt = 8 m/s²'), '3.3'),
  Q(T('A train speeds up from rest at 1.2 m/s² for 20 s. Its speed is then…'),
    ['24 m/s', '12 m/s', '240 m/s', '1.2 m/s'], 0, T('v = v₀ + at = 0 + 1.2 × 20 = 24 m/s')),
- Q(T('How far does that train travel in the 20 s?'),
+ Q(T('A train speeds up from rest at 1.2 m/s² for 20 s. How far does it travel in that time?'),
    ['240 m', '480 m', '24 m', '120 m'], 0, T('x = ½at² = ½ × 1.2 × 20² = 240 m')),
  Q(T('A ball is dropped from rest. Its speed after falling 20 m is about…'),
    ['19.8 m/s', '14.0 m/s', '39.2 m/s', '9.81 m/s'], 0, T('v = √(2gh) = √(2 × 9.81 × 20) = 19.8 m/s'), '3.5'),
@@ -53,7 +53,7 @@ U = {
    ['the same', 'twice as long', 'half as long', 'four times as long'], 0, T('Kinematics alone: Δx = v₀²/(2a) has no mass in it.')),
  Q(T('A particle’s acceleration is a = 6t m/s², starting from rest at t = 0. Its velocity at t = 2 s is…'),
    ['12 m/s', '6 m/s', '24 m/s', '3 m/s'], 0, T('v = ∫₀² 6t dt = 3t² from 0 to 2 = 12 m/s'), '3.6'),
- Q(T('With that same a = 6t from rest at x = 0, the position at t = 2 s is…'),
+ Q(T('A particle has a = 6t (m/s², t in s) and starts from rest at x = 0. Its position at t = 2 s is…'),
    ['8 m', '12 m', '4 m', '24 m'], 0, T('x = ∫ 3t² dt = t³ = 2³ = 8 m'), '3.6'),
  Q(T('A ball is thrown up at 20 m/s. It comes back to the thrower’s hand after about…'),
    ['4.08 s', '2.04 s', '20.4 m', '1.02 s'], 0, T('Up and down take the same time: t = 2v₀/g = 40/9.81 = 4.08 s'), '3.5'),
@@ -84,3 +84,5 @@ U = {
  ('MIT OpenCourseWare: 8.01SC Classical Mechanics', 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/', T('Short lessons and worked problems on one-dimensional kinematics.')),
 ],
 }
+
+U = tr_unit(U)  # translation pass (owner OK on the English, Dec 20 2026 10:13 HST)
