@@ -14,9 +14,14 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]; out = src[:-5] + '.docx'
-html = open(src, encoding='utf8').read().replace('file://' + ROOT + '/', ROOT + '/')
+html = open(src, encoding='utf8').read()
+html = html.replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
 AR = bool(re.search(r'<html lang="ar"', html))
+IT = bool(re.search(r'<html lang="it"', html))   # Dec 18, 2026: Italian editions, A4 paper
+ES = bool(re.search(r'<html lang="es"', html))   # Dec 18, 2026: Spanish editions, A4 paper
+A4 = IT or ES
+if A4: html = re.sub(r'file://[^"\']+/(?=assets/)', ROOT + '/', html)   # the HTML may come from another checkout
 m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
 if AR:
@@ -35,7 +40,7 @@ subprocess.run(['pandoc', tmp, '-f', 'html', '-t', 'docx', '-o', raw, '--resourc
 D = docx.Document(raw)
 for p in [p for p in D.paragraphs if p.style.name in ('Title', 'Author', 'Subtitle', 'Date')]: p._p.getparent().remove(p._p)
 for s in D.sections:
-    s.page_width, s.page_height = Inches(8.5), Inches(11)
+    s.page_width, s.page_height = (Inches(8.27), Inches(11.69)) if A4 else (Inches(8.5), Inches(11))
     s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Inches(0.75)
 def style(name):
     try: return D.styles[name]
@@ -60,7 +65,9 @@ if AR:
 for p in D.paragraphs:
     if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True
-TOTAL, MIN = 10080, 1150
+TOTAL, MIN = (9746 if A4 else 10080), 1150
+def _word_lens(text):
+    return [len(wd) for wd in text.replace('\u00a0', ' ').split()] or [1]
 for t in D.tables:
     rows = t.rows; n = len(t.columns)
     lens = [max(8, min(60, max((len(r.cells[i].text) for r in rows if i < len(r.cells)), default=8))) for i in range(n)]
@@ -69,7 +76,28 @@ for t in D.tables:
     mins = [max(MIN, min(2600, 130 * wl + 260)) for wl in words]
     w = [max(mins[i], int(TOTAL * l / sum(lens))) for i, l in enumerate(lens)]
     extra = sum(w) - TOTAL; big = [i for i, x in enumerate(w) if x > mins[i]]; bs = sum(w[i] - mins[i] for i in big) or 1
-    for i in big: w[i] -= int(extra * (w[i] - mins[i]) / bs)
+    if not A4 or (extra > 0 and big and extra <= bs):
+        for i in big: w[i] -= int(extra * (w[i] - mins[i]) / bs)
+    # Dec 18, 2026: a row of short number columns (Coral's 13 weeks, Sargassum's 11 pixels) cannot all keep the
+    # 1150-twip floor. That floor made the grid wider than the page, Word squeezed every column, and the label
+    # broke mid-word ("Semana", "HotSpot", "Reflectancia"). Size each column to its longest word and give the
+    # spare width to the label, which is the column with the most text.
+    if A4 and (extra > bs or any(x <= 0 for x in w) or sum(w) > TOTAL + n):
+        need = []
+        for i in range(n):
+            hw = max(_word_lens(rows[0].cells[i].text)) if rows and i < len(rows[0].cells) else 1
+            bw = max((max(_word_lens(r.cells[i].text)) for r in rows[1:] if i < len(r.cells)), default=1)
+            need.append(max(145 * hw, 125 * bw) + 296)   # bold header / regular body, plus cell margins and air
+        if sum(need) > TOTAL:
+            scale = TOTAL / sum(need)
+            need = [max(400, int(x * scale)) for x in need]
+        w = need[:]
+        left = TOTAL - sum(w)
+        if left and sum(lens):
+            w[max(range(n), key=lambda i: (lens[i], -i))] += left
+        if any(x < 400 for x in w) or sum(w) != TOTAL:
+            raise SystemExit(f'table columns do not fit the page: {w}')
+        print('table refit', rows[0].cells[0].text[:24], 'widths', w)
     pr = t._tbl.tblPr
     for tag in ('w:tblW', 'w:tblBorders', 'w:tblLayout'):
         for el in pr.findall(qn(tag)): pr.remove(el)
@@ -105,7 +133,7 @@ for t in D.tables:
     if prev is not None and prev.tag == qn('w:p'):
         ppr = prev.get_or_add_pPr()
         if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
-WIDTH = 10080   # text width in twips (8.5 in page, 0.75 in margins)
+WIDTH = TOTAL   # text width in twips (page width less 0.75 in margins)
 def _tab_stop(p, pos):
     ppr = p._p.get_or_add_pPr(); tabs = ppr.find(qn('w:tabs'))
     if tabs is None: tabs = OxmlElement('w:tabs'); ppr.append(tabs)
@@ -170,9 +198,15 @@ if AR:
             lang = rpr.find(qn('w:lang'))
             if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
             lang.set(qn('w:bidi'), 'ar-JO')
+if A4:   # Word spelling and grammar checks in Italian or Spanish
+    rpr = D.styles.element.find(qn('w:docDefaults') + '/' + qn('w:rPrDefault') + '/' + qn('w:rPr'))
+    if rpr is not None:
+        lang = rpr.find(qn('w:lang'))
+        if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+        lang.set(qn('w:val'), 'it-IT' if IT else 'es-ES')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'en-US'
-cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': scheda per l\u2019insegnante' if IT else ': ficha docente' if ES else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'it-IT' if IT else 'es-ES' if ES else 'en-US'
+cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Scheda per l\u2019insegnante di Saving Planets. CC BY-SA 4.0.' if IT else 'Ficha docente de Saving Planets. CC BY-SA 4.0.' if ES else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).

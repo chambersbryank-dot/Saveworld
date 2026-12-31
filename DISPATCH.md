@@ -1,12 +1,14 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Wednesday, Dec 30, 2026, HST (Tes status correction; Capstone approval and completion of Years 1–4; earlier summary items retain their own dates)
+**Last updated:** Thursday, Dec 31, 2026, HST (OER Commons: all 28 submitted courses public; earlier summary items retain their own dates)
 
 > **Live source: pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).** Claude and ChatGPT read that issue and its comments at the start of every run. It holds the current assignments, Bryan's decisions (posted as comments when he makes them) and the audit issue ledger. This file keeps the standing guardrails and the history; Chief of Staff maintains both.
 
 ## Current summary (Sunday, Dec 27, 2026, about 10:55 PM HST)
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
+
+- **OER Commons (Dec 31, 2026, 9:48 AM HST):** OER Commons published 21 courses; all 28 of 28 submitted courses are public, and none are pending (see `TRACKER_MIRROR.md`). Capstone Design (AERO 490) and Aerodynamics I are separate and have not been submitted.
 
 - **Tes and Capstone listings (Dec 30, 2026, evening HST):** corrected files replaced on Tes 13743418, 13730748, 13730837 and 13732075, and Phytoplankton ([13767266](https://www.tes.com/teaching-resource/resource-13767266)) and Argo ([13767272](https://www.tes.com/teaching-resource/resource-13767272)) added (Tes 6 of 100); Capstone Design is on [MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824243183) and the [Internet Archive](https://archive.org/details/saving-planets-capstone-design-aero-490), while OER Commons waits for a reply; Arab Educators replacements remain pending.
 
