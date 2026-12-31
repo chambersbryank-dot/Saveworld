@@ -214,8 +214,12 @@ def url_rtl(u, href=None):
     run that wraps only after "/" or "-" and never mixes with the Arabic around it."""
     vis = url_vis(E(u))
     return f'<br><span class="ts-url" dir="ltr"><a href="{E(href or u)}" target="_blank" rel="noopener">{vis}</a></span>'
+# Dec 31, 2026: Spanish and Italian labels and A4 apply only to a sheet whose JSON says "localized_edition": true. The other Spanish and Italian
+# sheets keep the output they have on main until each one is rebuilt and its layout is checked.
+_LOCAL = [True]
+def localized(d): return d.get('lang') not in ('es', 'it') or bool(d.get('localized_edition'))
 def tl(s):
-    return LBL.get(_LANG[0], {}).get(s, s)
+    return LBL.get(_LANG[0], {}).get(s, s) if _LOCAL[0] else s
 _LTR = re.compile(r"(?<![\w\[&#;/.\-])([A-Za-z0-9][A-Za-z0-9 .,:/×÷=+\-−–_%°²³⁻¹·~≈≤≥()|^]*[A-Za-z0-9%°²³¹)/])|(?<![\w\[&#;])([A-Za-z0-9])(?![\w])")
 def ltr(t):
     """In a right-to-left sheet, isolate already-escaped Latin, number, formula and URL runs as left-to-right."""
@@ -345,7 +349,7 @@ def by_rule(d):
     return any('checklist rule' in ((r.get(k) or {}).get('who') or '') for k in REQUIRED_REVIEW)
 def local_date(s):
     m = re.fullmatch(r'December (\d{1,2}), (\d{4})', s or '')
-    form = {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}'}.get(_LANG[0])
+    form = {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}'}.get(_LANG[0]) if _LOCAL[0] else None
     return form.format(m.group(1), m.group(2)) if m and form else (s or '')
 def rule_status(d):
     r = d['review']; f = r.get('founder_review')
@@ -386,7 +390,7 @@ def review_rows(d):
 
 def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', page='', img_base='', pdf_mode=False, variant='web'):
     _SEEN.clear()
-    _LANG[0] = sheet_lang(page, d)
+    _LANG[0] = sheet_lang(page, d); _LOCAL[0] = localized(d)
     o = [head_html]
     if not pdf_mode: o.append(f'<p class="ts-kicker">Teacher sheet</p><p class="ts-title"><strong>{E(d["title"])}</strong></p>')
     o.append(f'<p class="ts-lead">{refs(d["lead"])}</p>')
@@ -514,7 +518,7 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
              + table([tl('Step'), tl('Who'), tl('Date:').rstrip(':'), tl('Notes')], review_rows(d), 'ts-table ts-log')
              + ('<p>' + tl('Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.') + '</p>' if variant == 'tes' else '<p>Tried this in class? Tell us how it went, or what to fix, through the <a href="' + base + 'Contact.html#dept-teachers">Teachers and Schools section of the Contact page</a>' + (' (' + base + 'Contact.html#dept-teachers)' if base else '') + '. Corrections are credited.</p>') + '</div>')
     o.append(teach_html)
-    _LANG[0] = 'en'
+    _LANG[0] = 'en'; _LOCAL[0] = True
     return ''.join(o)
 
 def standards_block(page):

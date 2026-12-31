@@ -59,7 +59,7 @@ DOC_LBL['es'] = {'kicker': 'Saving Planets &middot; Ficha docente', 'title_suffi
                  'pdf_title': '{title}: ficha docente (11-14 años, clase de 60 minutos)', 'pdf_lang': 'es-ES', 'dir': ''}
 # Dec 18, 2026: Spanish editions (eduki Spain), from data/teacher-sheets/es/<Page>.json into docs/tes/es/, on A4 like the Italian ones.
 # Dec 18, 2026: Italian editions (eduki), from data/teacher-sheets/it/<Page>.json into docs/tes/it/. Left to right; Montserrat covers the accents.
-def lang_of(d): return d.get('lang') if d.get('lang') in ('ar', 'it', 'es') else 'en'
+def lang_of(d): return d.get('lang') if d.get('lang') in ('ar', 'it', 'es') and T.localized(d) else 'en'
 # Italian editions print on A4 (the paper Italian schools use); the others stay on US Letter.
 def paper(d): return ('A4', 210, 297, 595, 842) if lang_of(d) in ('it', 'es') else ('Letter', 215.9, 279.4, 612, 792)
 # Dec 16, 2026 (owner, 23:25 HST): English Tes editions use only the sheet's own fonts too, so rebuilds match on any machine.
@@ -111,7 +111,7 @@ def doc(page, d, variant='web'):
     body = T.render(d, f'<p class="ts-kicker">{L["kicker"]}</p><h1>{T.E(d["title"])}</h1>', '', '', None, 'https://www.savingplanets.com/', page=page, img_base=IMG_BASE, pdf_mode=True, variant=variant)
     # Printing must load every figure, including answer keys below the initial viewport.
     # The site renderer still uses lazy loading for its interactive web page.
-    body = body.replace(' loading="lazy"', ' loading="eager"')
+    if lang_of(d) in ('es', 'it'): body = body.replace(' loading="lazy"', ' loading="eager"')
     url = 'https://www.savingplanets.com/' + page
     imgs = (L['imgs_yes'] if d.get('image_cards') else L['imgs_no'])
     if variant == 'tes':
@@ -240,6 +240,7 @@ async def build(pages, variant='web'):
         for page in pages:
             if variant in ('ar', 'it', 'es'):
                 d = json.load(open(f'data/teacher-sheets/{variant}/{page.replace(".html", "")}.json', encoding='utf8'))
+                if not T.localized(d): raise SystemExit(f'{variant}/{page}: not converted yet. Add "localized_edition": true to its JSON, rebuild it and check the layout.')
                 slug = d['slug']; out = f'docs/tes/{variant}/{slug}.pdf'; os.makedirs(f'docs/tes/{variant}', exist_ok=True)
             else:
                 d = json.load(open(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', encoding='utf8'))

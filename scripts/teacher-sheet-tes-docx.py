@@ -15,14 +15,13 @@ from docx.oxml import OxmlElement
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]; out = src[:-5] + '.docx'
 html = open(src, encoding='utf8').read()
-# The committed HTML carries the file:// path of the machine that built it. Point every asset at this checkout.
-html = re.sub(r'file://[^"\']+/(?=assets/)', ROOT + '/', html)
 html = html.replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
 AR = bool(re.search(r'<html lang="ar"', html))
 IT = bool(re.search(r'<html lang="it"', html))   # Dec 18, 2026: Italian editions, A4 paper
 ES = bool(re.search(r'<html lang="es"', html))   # Dec 18, 2026: Spanish editions, A4 paper
 A4 = IT or ES
+if A4: html = re.sub(r'file://[^"\']+/(?=assets/)', ROOT + '/', html)   # the HTML may come from another checkout
 m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
 if AR:
@@ -145,9 +144,7 @@ for p in D.paragraphs:
     txt = p.text
     if txt.strip() == '\u27e6LINE\u27e7':
         for r in list(p.runs): r._r.getparent().remove(r._r)
-        # Spanish only, 8 pt (English and Italian stay at 12): still a clear writing line, and the Sargassum
-        # student page no longer leaves its last line alone on the next page.
-        p.paragraph_format.space_before = Pt(8 if ES else 12); p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.space_before = Pt(12); p.paragraph_format.space_after = Pt(0)
         p.paragraph_format.left_indent = p.paragraph_format.right_indent = p.paragraph_format.first_line_indent = Pt(0)
         p.paragraph_format.keep_together = True
         _tab_stop(p, WIDTH - 20); _uline_tab(p)

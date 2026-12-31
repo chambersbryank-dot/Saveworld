@@ -301,5 +301,61 @@ class NumbersCheckFalsePositives(unittest.TestCase):
             self.assertTrue(ok, f"expected pass for {lang}, got {got}")
 
 
+class LocalizedEditions(unittest.TestCase):
+    """Spanish and Italian editions marked "localized_edition": the finished PDF and Word files, not only their source."""
+    ENGLISH = ("At a glance", "Sources and further reading", "Review log", "How this sheet is designed", "Lesson plan:", "Answer Key", "Release check")
+    LOCAL = {"es": ("De un vistazo", "Fuentes y lecturas complementarias", "Registro de revisiones", "Clave de respuestas"),
+             "it": ("In breve", "Fonti e letture di approfondimento", "Registro delle revisioni", "Chiave delle risposte")}
+
+    def editions(self):
+        for lang in ("es", "it"):
+            for p in sorted((ROOT / "data/teacher-sheets" / lang).glob("*.json")):
+                d = json.loads(p.read_text(encoding="utf-8"))
+                if d.get("localized_edition"):
+                    yield lang, p.stem, d, ROOT / "docs/tes" / lang / d["slug"]
+
+    def problems(self, lang, text):
+        return [f"English heading: {x}" for x in self.ENGLISH if x in text] + [f"missing: {x}" for x in self.LOCAL[lang] if x not in text]
+
+    def test_headings_paper_figures_and_source(self):
+        import hashlib
+        import re
+        import zipfile
+        if not shutil.which("pdftotext"):
+            self.skipTest("pdftotext not installed")
+        seen = 0
+        for lang, sheet, d, stem in self.editions():
+            with self.subTest(edition=f"{lang}/{sheet}"):
+                seen += 1
+                text = " ".join(subprocess.run(["pdftotext", "-raw", f"{stem}.pdf", "-"], capture_output=True, text=True).stdout.split())
+                self.assertEqual(self.problems(lang, text), [])
+                size = re.search(r"Page size:\s+([\d.]+) x ([\d.]+)", subprocess.run(["pdfinfo", f"{stem}.pdf"], capture_output=True, text=True).stdout)
+                for got, want in ((size[1], 595.3), (size[2], 841.9)):   # Letter is 612 x 792
+                    self.assertAlmostEqual(float(got), want, delta=2, msg="PDF is not A4")
+                with zipfile.ZipFile(f"{stem}.docx") as z:
+                    xml = z.read("word/document.xml").decode("utf-8")
+                    media = {hashlib.sha256(z.read(n)).hexdigest() for n in z.namelist() if n.startswith("word/media/")}
+                w = re.search(r'<w:pgSz[^>]*w:w="(\d+)"', xml)
+                self.assertAlmostEqual(int(w[1]), 11909, delta=5, msg="Word file is not A4")
+                figs = set(re.findall(r"assets/teacher-sheets/img/[^\"]+\.png", json.dumps(d)))
+                for f in figs:
+                    self.assertIn(f"/{lang}/", f, "figure is not the localized one")
+                    self.assertIn(hashlib.sha256((ROOT / f).read_bytes()).hexdigest(), media, f)
+                en = (ROOT / "data/teacher-sheets/en" / f"{sheet}.json").read_bytes()
+                self.assertEqual(d["translated_from_source_sha256"], hashlib.sha256(en).hexdigest(), "source changed since translation")
+        self.assertGreaterEqual(seen, 2)
+
+    def test_an_english_heading_is_caught(self):
+        self.assertTrue(self.problems("es", "De un vistazo Fuentes y lecturas complementarias Registro de revisiones Clave de respuestas Review log"))
+
+    def test_argo_cycle_cites_the_page_that_supports_it(self):
+        """about 9 days near 1,000 m is on 'How do floats work', not in the FAQ (reviews of PR #1017)"""
+        for lang in ("en", "es", "it"):
+            d = json.loads((ROOT / "data/teacher-sheets" / lang / "Argo.json").read_text(encoding="utf-8"))
+            sentence = next(x for x in d["background"][1][1].split("]") if " 9 " in x) + "]"
+            n = int(sentence[sentence.rindex("[") + 1:-1])
+            self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
+
+
 if __name__ == "__main__":
     unittest.main()
