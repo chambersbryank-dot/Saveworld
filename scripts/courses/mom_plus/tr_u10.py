@@ -40,7 +40,7 @@ TR = {
 '438.6 kN pinned–pinned; 109.7 kN fixed–free': ('438.6 kN articulé–articulé ; 109.7 kN encastré–libre', '438.6 kN articulada–articulada; 109.7 kN empotrada–libre', '438.6 kN مفصلي–مفصلي؛ 109.7 kN مثبّت–حر', '438.6 kN cerniera–cerniera; 109.7 kN incastro–libero', '438.6 kN ציר–ציר; 109.7 kN מרותק–חופשי'),
 'P_cr is proportional to 1/L².': ('P_cr est proportionnelle à 1/L².', 'P_cr es proporcional a 1/L².', 'يتناسب P_cr مع 1/L².', 'P_cr è proporzionale a 1/L².', 'P_cr פרופורציונלי ל-1/L².'),
 'K = 0.5 for fixed–fixed: (KL)² is a quarter.': ('K = 0.5 pour encastré–encastré : (KL)² est divisé par quatre.', 'K = 0.5 para empotrada–empotrada: (KL)² es la cuarta parte.', 'K = 0.5 لمثبّت–مثبّت: ‏(KL)² ربع القيمة.', 'K = 0.5 per incastro–incastro: (KL)² è un quarto.', 'K = 0.5 למרותק–מרותק: ‏(KL)² הוא רבע.'),
-'1 lbf = 4.448222 N.': ('same',) * 5,
+'1 lbf = 4.448222 N.': ('1 lbf = 4,448222 N.', '1 lbf = 4,448222 N.', '1 lbf = 4.448222 N.', '1 lbf = 4,448222 N.', '1 lbf = 4.448222 N.'),
 'Multiply by 1.28.': ('Multipliez par 1.28.', 'Multiplica por 1.28.', 'اضرب في 1.28.', 'Moltiplica per 1.28.', 'הכפילו ב-1.28.'),
 'A pinned–pinned steel column, 3 m long, with I = 2 × 10⁶ mm⁴ (E = 200 GPa) buckles at about…': (
  'Un poteau en acier articulé–articulé de 3 m, avec I = 2 × 10⁶ mm⁴ (E = 200 GPa), flambe à environ…', 'Una columna de acero articulada–articulada de 3 m, con I = 2 × 10⁶ mm⁴ (E = 200 GPa), pandea a unos…',
@@ -97,7 +97,7 @@ TR = {
 'Buckling mode': ('Mode de flambement', 'Modo de pandeo', 'نمط الانبعاج', 'Modo di instabilità', 'אופן קריסה'),
 'Half a sine wave for a pinned column': ('Une demi-sinusoïde pour un poteau articulé', 'Media onda senoidal para una columna articulada', 'نصف موجة جيبية لعمود مفصلي', 'Mezza sinusoide per un’asta incernierata', 'חצי גל סינוס לעמוד עם צירים'),
 'Buckling design': ('Dimensionnement au flambement', 'Diseño frente al pandeo', 'التصميم ضد الانبعاج', 'Progetto all’instabilità', 'תכנון נגד קריסה'),
-'P_allow = P_cr/FS': ('same',) * 5,
+'P_allow = P_cr/FS': ('P_allow = P_cr/FS', 'P_allow = P_cr/FS', 'P_allow = P_cr/FS', 'P_allow = P_cr/FS', 'P_allow = P_cr/FS'),
 'Tubes for columns': ('Tubes pour poteaux', 'Tubos para columnas', 'الأنابيب للأعمدة', 'Tubi per aste compresse', 'צינורות לעמודים'),
 'Large r for their weight: efficient in compression': ('Grand r pour leur poids : efficaces en compression', 'Gran r para su peso: eficientes a compresión', 'r كبير بالنسبة إلى وزنها: فعّالة في الضغط', 'Grande r per il loro peso: efficienti a compressione', 'r גדול ביחס למשקלם: יעילים בלחיצה'),
 'Euler’s formula and the effect of supports, with worked examples (free open textbook).': ('La formule d’Euler et l’effet des appuis, avec exemples corrigés (manuel ouvert et gratuit).', 'La fórmula de Euler y el efecto de los apoyos, con ejemplos resueltos (libro de texto abierto y gratuito).', 'صيغة أويلر وأثر المساند، مع أمثلة محلولة (كتاب مدرسي مفتوح ومجاني).', 'La formula di Eulero e l’effetto dei vincoli, con esempi svolti (libro di testo aperto e gratuito).', 'נוסחת אוילר והשפעת התמיכות, עם דוגמאות פתורות (ספר לימוד פתוח וחינמי).'),
