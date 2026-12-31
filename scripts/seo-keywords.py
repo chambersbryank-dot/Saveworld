@@ -93,7 +93,16 @@ def upsert_meta(head, name, content):
     tag = f'<meta name="{name}" content="{esc(content)}">'
     rx = re.compile(rf'<meta[^>]*name="{name}"[^>]*>', re.I)
     if rx.search(head):
-        return rx.sub(tag, head, count=1)
+        head = rx.sub(tag, head, count=1)
+        if name == 'keywords':
+            # A translated page can keep a second, older keywords tag after the first is rewritten.
+            found = list(rx.finditer(head))
+            for m in reversed(found[1:]):
+                start = m.start()
+                if start and head[start - 1] == '\n':
+                    start -= 1
+                head = head[:start] + head[m.end():]
+        return head
     # place after description, else after title
     m = re.search(r'<meta[^>]*name="description"[^>]*>', head, re.I)
     if not m:

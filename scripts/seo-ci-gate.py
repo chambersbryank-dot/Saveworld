@@ -26,7 +26,10 @@ Teacher_Guide.html, Lesson_Plan.html, Lesson_Builder.html) must carry their own
 meta keywords. A course or teacher page fails when keywords are missing, when a
 course page's keywords omit the course name, or when any keywords tag matches
 another page's keywords (the Kids Planet Map shell leftover is the usual case).
-World_Map.html is not in this check.
+World_Map.html is not in that course/teacher keyword check.
+
+Every public page must carry at most one meta keywords tag. A second, older
+keywords tag is an error.
 
 Homepage hub teasers must not list the same solution twice. Each "additional N"
 link and each domain "see all N" link must match the cards on Solutions.html.
@@ -192,16 +195,24 @@ def course_pages():
     return pages
 
 
-def keyword_values(head):
+def keyword_tags(head):
     found = []
     seen = set()
     for rx in (KW_TAG, KW_TAG_REV):
         for m in rx.finditer(head):
-            if m.group(0) in seen:
+            if m.span() in seen:
                 continue
-            seen.add(m.group(0))
-            c = KW_CONTENT.search(m.group(0))
-            found.append(html.unescape((c.group(1) if c and c.group(1) is not None else (c.group(2) if c else '')) or '').strip())
+            seen.add(m.span())
+            found.append(m)
+    found.sort(key=lambda m: m.start())
+    return found
+
+
+def keyword_values(head):
+    found = []
+    for m in keyword_tags(head):
+        c = KW_CONTENT.search(m.group(0))
+        found.append(html.unescape((c.group(1) if c and c.group(1) is not None else (c.group(2) if c else '')) or '').strip())
     return found
 
 
@@ -441,6 +452,12 @@ def main():
                 real = len(hubs.get(hid, []))
                 if int(num) != real:
                     add(errors, 'teasers', f'{home} hub-{hid} chip {num} != {real} cards')
+
+    # A page may carry only one meta keywords tag.
+    for p, raw in parsed.items():
+        nkw = len(keyword_tags(head_of(raw)))
+        if nkw > 1:
+            add(errors, 'keywords', f'{p} has {nkw} keywords tags')
 
     # Course and teacher pages must keep their own keywords, never another page's.
     owned = {}
