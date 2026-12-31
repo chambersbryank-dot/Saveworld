@@ -95,6 +95,15 @@ def slots(x):
     return out
 
 
+def frame(x):
+    """everything in a published panel that is not one of the slots: title, headings, buttons, "Common mistake:", the textbook line, the markup.
+    The number of the textbook in the page's Sources list differs from page to page; it must be the same in all its places."""
+    for name, a, b in reversed(slots(x)):
+        x = x[:a] + '\x01' + ('explain' if name.startswith('explain') else name) + '\x02' + x[b:]
+    x = re.sub('(<p>\x01explain\x02</p>)+', '<p>\x01explain\x02</p>', x)   # how many there are is checked with the slots
+    return re.sub(r'<a href="#src-(\d+)" id="ref-\1((?:-\d+)?)" role="doc-noteref" aria-label="([^"\d]*)\1([^"\d]*)">(<bdi dir="ltr">)?\1(</bdi>)?</a>', r'<a SOURCE "\3#\4">\5#\6</a>', x)
+
+
 def texts(p, own):
     """the same names, from the source panel; `own` is ready HTML and is marked as such"""
     t = {}
@@ -152,6 +161,7 @@ def same(x, y):
 def norm(x):
     """what a reader sees of a piece of HTML, without its marks. Tags go first and signs are decoded afterwards: the other way round, "q &lt; 0</bdi>"
     turned into "q " and any other limit read the same (found by ChatGPT in 6ad86d8a). Plain source text must go through plain_norm."""
+    x = re.sub(r'<sup>(?=[^<])', '^', x)   # a power is not a small letter: V<sup>e</sup> must not read like V<sub>e</sub>
     x = H.unescape(re.sub(r'</?[A-Za-z][^<>]*>', '', x))
     return re.sub(r'\s+', ' ', x.replace('\u00a0', ' ').replace('\u200f', '').replace('\u200e', '').replace('\u2066', '').replace('\u2069', '')).strip()
 

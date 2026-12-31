@@ -123,7 +123,7 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | tk-prop | turbine: quantities that must be named as fixed | rho, v, cp | each one is in the law and changes the answer | Pass | None |
 | tk-prop | spring: quantities that must be named as fixed | k | each one is in the law and changes the answer | Pass | None |
 | tk-prop | gravity: quantities that must be named as fixed | GM | each one is in the law and changes the answer | Pass | None |
-| reviewed.json | wording of every panel and course paragraph since its last scientific reading | 187 texts | 187 texts, unchanged | Pass | None |
+| reviewed.json | exact text, markup, title and labels of every panel and course paragraph since the last scientific reading | 217 texts | 217 texts, unchanged | Pass | None |
 | inventory.json | pages that hold a general panel | 127 pages, 22 courses | 127 pages, 22 courses | Pass | None |
 | Aerodynamics_I, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
 | Aerodynamics_I, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
@@ -403,4 +403,4 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | chem1 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | all published panels | each visible character changed in turn: does the comparison see it? | 341151 changes | all seen | Pass | None |
 | builders | every course with a panel has its builder in this gate | none left out | none left out | Pass | None |
-399 rows, 273 published panels, 0 problems; 40 of 40 planted errors caught
+399 rows, 273 published panels, 0 problems; 53 of 53 planted errors caught

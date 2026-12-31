@@ -4,7 +4,7 @@
     NODE_PATH=<folder with katex 0.18.2> python3 scripts/courses/toolkit_core/gate.py            check, exit 1 on any problem
     ... gate.py --table            the same, with the six-column table
     ... gate.py --write-inventory  after a page or language is added on purpose
-    ... gate.py --accept           after a person or reviewer has read a changed text against the law; records it in reviewed.json
+    ... gate.py --accept NAME ...  after a reviewer has read the named changed texts against the law; records them in reviewed.json, and nothing else
 
 1 science    each statement, number and condition of the four source panels, and each number in a course's own paragraph, is worked out again here
 2 pages      every published panel, in every language, is the source plus this course's own paragraph, compared as HTML without decoding; formula, text line under it, and
@@ -12,7 +12,12 @@
 3 builders   the panels each course builder really hands to the page, after its own changes
 4 old lines  none of the withdrawn statements stands anywhere in a course page
 5 words      claims.py reads each proportion on each published page: factors, powers, the quantities said to be fixed, and what is measured
-6 plants     damaged copies must be caught"""
+6 reviewed   reviewed.json holds the SHA-256 of every text that was read against the law, exactly as stored: shared panels (title and formula too), course paragraphs, and
+             the titles, headings and labels around them on the pages. Any change, in the source, on the pages or in both together, needs a new reading
+7 plants     damaged copies must be caught
+
+Fingerprints, 31 December 2026: until 1c418c41 they were made from text without its tags, cut to 16 digits, and V<sub>e</sub> to V<sup>e</sup> went unseen. They were
+made again once from the exact texts, after all 187 old ones had matched and with no source text or page changed; the entries under "frame/" are new."""
 import json
 import math
 import re
@@ -102,13 +107,38 @@ def shared_text(x, key):
     return ' '.join((t[f'exq{j + 1}'], t[f'exa{j + 1}']) if k == 'ex' else (t[f'prac{j}.0'], t[f'prac{j}.2']) if k == 'pr' else (t['good'],))
 
 
-def fingerprints(src, extras):
-    """a short mark of every reviewed text: change one word and it changes"""
+def mark(x):
+    """the fingerprint of a reviewed text: SHA-256 of the text exactly as it is stored, tags, signs, spaces and all. Nothing is normalised first, because
+    whatever is normalised away can be changed unseen (V<sub>e</sub> to V<sup>e</sup>, found by ChatGPT in 1c418c41)."""
     import hashlib
-    h = lambda x: hashlib.sha256(x.encode()).hexdigest()[:16]  # noqa: E731
-    out = {f'shared/{i}/{g}': h(K.plain_norm(text(src[i], g)) + src[i]['tex']) for i in K.IDS for g in K.LANGS}
-    out.update({f'{p}/{i}/{g}': h(K.norm(t)) for p, v in extras.items() for i, d in v.items() for g, t in d.items()})
+    return hashlib.sha256(x.encode('utf-8')).hexdigest()
+
+
+def reviewed_texts(src, extras):
+    """{name: exact text} of all that a scientific reviewer has read: the shared panels with title and formula, and each course's own paragraph"""
+    out = {f'shared/{i}/{g}': json.dumps({'title': K.L(src[i]['title'], g), 'tex': src[i]['tex'], **{k: K.L(v, g) for k, v in K.texts(src[i], None).items()}}, ensure_ascii=False) for i in K.IDS for g in K.LANGS}
+    out.update({f'{p}/{i}/{g}': t for p, v in extras.items() for i, d in v.items() for g, t in d.items()})
     return out
+
+
+def frames(pg):
+    """{name: frame}: the usual one of each panel and language, and one under the page's own name wherever a page differs from it (Statics has its own
+    button and heading words). Only the kind of space is made equal, as in K.same. A page that starts to differ gets a new name, which nobody has read yet."""
+    import collections
+    got, out = collections.defaultdict(dict), {}
+    for page, langs in pg.items():
+        for g, ids in langs.items():
+            s = K.inline(K.path(page, g).read_text(encoding='utf-8'))
+            for i in ids:
+                got[i, g][page] = K.frame(s[slice(*K.span(s, i))]).replace('&nbsp;', ' ').replace('\u00a0', ' ')
+    for (i, g), fs in got.items():
+        usual = collections.Counter(fs.values()).most_common(1)[0][0]; out[f'frame/{i}/{g}'] = usual
+        out.update({f'frame/{page}/{i}/{g}': f for page, f in fs.items() if f != usual})
+    return out
+
+
+def fingerprints(src, extras, fr):
+    return {k: mark(v) for k, v in {**reviewed_texts(src, extras), **fr}.items()}
 
 
 def laws():
@@ -188,6 +218,11 @@ def page_problems(s, page, lang, src):
     """problems of one inlined page"""
     import tplus
     out = [f'{pid} {n}: {(a or "")[:90]!r} / {(b or "")[:90]!r}' for pid in K.IDS if (page, pid) not in K.OTHER and K.span(s, pid) for n, a, b in K.compare(s, page, lang, pid, src)]
+    for pid in K.IDS:
+        if (page, pid) not in K.OTHER and (z := K.span(s, pid)):
+            h = re.search(r'<summary class="btn"><h3>(.*?)</h3></summary>', s[z[0]:z[1]])
+            if not h or not K.same(h[1], K.render(src[pid]['title'], lang, 'point')):
+                out.append(f'{pid} title: {h and h[1]!r}')
     own = K.norm(' '.join(s[slice(*K.span(s, i))] for i in K.IDS if (page, i) not in K.OTHER and K.span(s, i)))
     out += [f'withdrawn line: {x}' for x in OLD if x in own] + [f'withdrawn line elsewhere on the page: {x}' for x in OLD[:2] if x in K.norm(s[s.index('<main'):]) and x not in own]
     if lang in K.RTL:
@@ -243,11 +278,15 @@ def run():
     science(src)
     own_numbers(K.EXTRAS)
     laws()
-    now = fingerprints(src, K.EXTRAS)
-    if '--accept' in sys.argv:
-        REVIEWED.write_text(json.dumps(now, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    fr = frames(K.pages()); now = fingerprints(src, K.EXTRAS, fr)
     seen = json.loads(REVIEWED.read_text(encoding='utf-8')); new = sorted(k for k in now.keys() | seen.keys() if now.get(k) != seen.get(k))
-    row('reviewed.json', 'wording of every panel and course paragraph since its last scientific reading', f'{len(seen)} texts', f'{len(now)} texts, unchanged' if not new else 'changed: ' + ', '.join(new[:6]), not new)
+    if '--accept' in sys.argv:   # by name only, and only what has changed, so that a second change cannot slip in with the first
+        names = [a for a in sys.argv[sys.argv.index('--accept') + 1:] if not a.startswith('--')]
+        assert names and set(names) <= set(new), f'name the texts that were read again. Changed: {", ".join(new) or "none"}'
+        for k in names:
+            seen.pop(k, None); seen.update({k: now[k]} if k in now else {})
+        REVIEWED.write_text(json.dumps(dict(sorted(seen.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); new = [k for k in new if k not in names]
+    row('reviewed.json', 'exact text, markup, title and labels of every panel and course paragraph since the last scientific reading', f'{len(seen)} texts', f'{len(now)} texts, unchanged' if not new else 'changed: ' + ', '.join(new[:6]), not new)
     pg = K.pages(); inv = inventory(pg)
     if '--write-inventory' in sys.argv:
         INV.write_text(json.dumps(inv, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -370,7 +409,45 @@ def plants(src):
     c = dict(C.CLAIMS['Heat_Transfer', 'tk-prop'][0], law=lambda k, A, dT, L, contact: k * A * dT / (L + contact)); C.BASE['contact'] = .01
     got += bool(C.law_problems(c)); C.BASE.pop('contact'); assert inspect.signature(keep)
     e = copy.deepcopy(K.EXTRAS); e['Aircraft_Performance']['tk-prop']['fr'] += ' '; e['Aircraft_Performance']['tk-prop']['es'] = e['Aircraft_Performance']['tk-prop']['es'].replace('solo', 'casi'); names.append('a changed word that nobody has read again')
-    a, b = fingerprints(src, e), json.loads(REVIEWED.read_text(encoding='utf-8')); got += [k for k in a if a[k] != b[k]] == ['Aircraft_Performance/tk-prop/es']
+    fr = frames(K.pages()); b = json.loads(REVIEWED.read_text(encoding='utf-8'))
+    differ = lambda ex, f=fr: [k for k, v in fingerprints(src, ex, f).items() if v != b.get(k)]  # noqa: E731
+    def tell(name, hit):
+        nonlocal got
+        got += bool(hit)
+        if not hit:
+            bad.append('planted error not caught: ' + name)
+    tell(names[-1], set(differ(e)) == {'Aircraft_Performance/tk-prop/es', 'Aircraft_Performance/tk-prop/fr'})
+    # the same change made in the source and on the page: the page still matches its source, so only the fingerprint of the reviewed text can object
+    def paired(name, page, lang, pid, old, new, back=False):
+        """back: the changed text is taken as the reviewed one, and the change leads back to today's text"""
+        ex = copy.deepcopy(K.EXTRAS); t = ex[page][pid][lang]; assert old in t, (name, old); ex[page][pid][lang] = t.replace(old, new, 1); names.append('source and page changed together, ' + name)
+        s = K.inline(K.path(page, lang).read_text(encoding='utf-8')); x = s[slice(*K.span(s, pid))]
+        a, z = next((u, v) for n, u, v in K.slots(x) if n.startswith('explain') and K.same(x[u:v], K.render(('html', t), lang, 'point')))
+        parity = K.same(x[a:z], t) if back else K.same(x[a:z].replace(old, new, 1), ex[page][pid][lang])
+        read, now = fingerprints(src, ex, fr), fingerprints(src, K.EXTRAS, fr)
+        tell(names[-1] + ('' if parity else ' (page and source differ, so the test proves nothing)'), parity and ([k for k in now if now[k] != read[k]] if back else differ(ex)) == [f'{page}/{pid}/{lang}'])
+    paired('ar: small letter to power', 'Propulsion', 'ar', 'tk-prop', 'V<sub>e</sub>', 'V<sup>e</sup>')
+    paired('ar: power to small letter', 'Propulsion', 'ar', 'tk-prop', 'V<sub>e</sub>', 'V<sup>e</sup>', back=True)
+    paired('he: power to small letter', 'Sustainable_Aviation', 'he', 'tk-prop', 'C<sub>L</sub>', 'C<sup>L</sup>', back=True)
+    paired('he: small letter to power', 'Sustainable_Aviation', 'he', 'tk-prop', 'C<sub>L</sub>', 'C<sup>L</sup>')
+    paired('en: small letter to power in a line without proportions', 'Propulsion', 'en', 'tk-explog', 'm<sub>f</sub>', 'm<sup>f</sup>')
+    paired('fr: small letter made plain', 'Aircraft_Performance', 'fr', 'tk-prop', 'C<sub>D</sub>', 'CD')
+    paired('es: a power moved', 'Heat_Transfer', 'es', 'tk-prop', 'εσAT⁴', 'εσA⁴T')
+    paired('he: a hidden right-to-left mark', 'Heat_Transfer', 'he', 'tk-prop', 'q = kAΔT/L', 'q = kAΔT\u200f/L')
+    names.append('V to the e and V sub e read differently'); tell(names[-1], K.norm('V<sup>e</sup>') != K.norm('V<sub>e</sub>'))
+    names.append('a changed limit in the shared source itself'); c = copy.deepcopy(src); q = json.dumps(c['tk-heat'], ensure_ascii=False); assert 'q < 0' in q or 'q &lt; 0' in q, 'q < 0'
+    c['tk-heat'] = json.loads(q.replace('q < 0', 'q < 9')); tell(names[-1], any(v != b.get(k) for k, v in fingerprints(c, K.EXTRAS, fr).items()))
+    # labels: "Common mistake:" and "Instead:" changed places on every page at once
+    f2 = {k: v.replace('Common mistake:', '\x03').replace('Instead:', 'Common mistake:').replace('\x03', 'Instead:') for k, v in fr.items()}; names.append('labels exchanged on all pages together'); tell(names[-1], set(differ(K.EXTRAS, f2)) == {f'frame/{i}/en' for i in K.IDS})
+    page_plant('a changed title', 'Statics', 'it', K.L(src['tk-prop']['title'], 'it'), 'Altro titolo')
+    # every character and tag of every reviewed text, one at a time: each must change the fingerprint
+    n = miss = 0
+    for k, t in reviewed_texts(src, K.EXTRAS).items():
+        p, m = pieces(t), mark(t)
+        for i, ch in enumerate(p):
+            swap = {'<sub>': '<sup>', '</sub>': '</sup>', '<sup>': '<sub>', '</sup>': '</sub>', '<bdi dir="ltr">': '<bdi dir="rtl">'}.get(ch, '' if ch.startswith('<') else '9' if ch != '9' else '8')
+            n += 1; miss += mark(''.join(p[:i] + [swap] + p[i + 1:])) == m
+    names.append(f'each of {n} characters and tags of the reviewed texts changed in turn'); tell(names[-1], n > 50000 and not miss)
     known = json.loads(INV.read_text(encoding='utf-8')); known.pop('Circuits'); names.append('a course that is not in the inventory')
     got += known != inventory(K.pages())
     return got, len(names)
