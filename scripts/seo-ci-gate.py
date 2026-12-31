@@ -407,6 +407,14 @@ def main():
         add(errors, 'papa-001', 'scripts/papa-001-check.py failed')
         if papa.stderr.strip():
             print(papa.stderr.strip())
+    # AMD-ARGO-001 (Dec 31, 2026): 'drifts for 10 days' must not return; the cycle is 10 days, about 9 of them drifting
+    argo = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'argo-cycle-check.py')],
+                          capture_output=True, text=True)
+    print(argo.stdout.strip())
+    if argo.returncode != 0:
+        add(errors, 'argo-cycle', 'scripts/argo-cycle-check.py failed')
+        if argo.stderr.strip():
+            print(argo.stderr.strip())
     if not errors:
         print('SEO gate: pass')
         return 0
