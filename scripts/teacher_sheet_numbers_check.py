@@ -596,6 +596,124 @@ def check_posidonia_items(root):
     return problems
 
 
+def check_pipa_items(root):
+    """PIPA-002 date check. The 2015 closure was lifted in November 2021; commercial
+    fishing was back by 2022. A copy that dates the reversal to 2022 alone, or that
+    still says the area has been closed since 2015, must fail."""
+    problems = []
+    stale = (
+        "reopened most of it in 2022",
+        "mostly reopened in 2022",
+        "protection reduced in 2022",
+        "In 2022, Kiribati removed protection",
+        "In 2022 it reopened most of it",
+        "as of 2022 Kiribati removed protection",
+        "reversed in 2022",
+        "reversed the closure in 2022",
+        "reopened in 2022",
+        "has been closed to all commercial fishing",
+        "rouvert la majeure partie en 2022",
+        "en ont rouvert la majeure partie en 2022",
+        "protection réduite en 2022",
+        "En 2022, les Kiribati ont retiré la protection",
+        "En 2022, le pays en a rouvert la majeure partie",
+        "reabrió la mayor parte en 2022",
+        "reabiertos en su mayor parte en 2022",
+        "protección reducida en 2022",
+        "En 2022, Kiribati retiró la protección",
+        "riaperto la maggior parte",
+        "in gran parte riaperti nel 2022",
+        "protezione ridotta nel 2022",
+        "Nel 2022 Kiribati ha tolto la protezione",
+        "Nel 2022 ne ha riaperto la maggior parte",
+        "أعادت فتح معظمها عام 2022",
+        "أُعيد فتح معظمها عام 2022",
+        "في عام 2022 رفعت كيريباتي الحماية",
+        "قُلّصت الحماية عام 2022",
+        "وفتحت مجددا معظمها عام 2022",
+        "ופתחה מחדש את רובם ב-2022",
+        "ונפתחו מחדש ברובם ב-2022",
+        "ב-2022 הסירה קיריבטי את ההגנה",
+        "ההגנה צומצמה ב-2022",
+        "ב-2022 היא פתחה מחדש את רובו",
+        "ב-2022 היא פתחה מחדש",
+    )
+    lifted = {
+        "en": ("November 2021", "closure lifted 2021"),
+        "fr": ("novembre 2021",),
+        "es": ("noviembre de 2021",),
+        "ar": ("نوفمبر 2021",),
+        "it": ("novembre 2021",),
+        "he": ("נובמבר 2021", "ב-2021"),
+    }
+    langs = ("fr", "es", "ar", "it", "he")
+    pages = ["Phoenix_Islands_Protected_Area.html"] + [f"{lang}/Phoenix_Islands_Protected_Area.html" for lang in langs]
+    copies = list(pages)
+    for name in ("Ways_to_Help.html", "Solutions.html", "Oceans.html", "Search.html", "World_Map.html"):
+        copies.append(name)
+        copies.extend(f"{lang}/{name}" for lang in langs)
+    copies.extend([
+        "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
+        "assets/data/map.en.json", "assets/data/map.he.json",
+        "assets/data/match.en.json",
+        "search/semantic-index.json",
+    ])
+    for rel in copies:
+        path = root / rel
+        if not path.exists():
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in langs and not (root / parent).exists():
+                continue
+            if rel.startswith(("assets/data/", "search/")) and not path.exists():
+                if (Path(__file__).resolve().parent.parent / rel).exists() and root.resolve() != Path(__file__).resolve().parent.parent:
+                    problems.append(f"PIPA-ITEM: check copy missing from this checkout: {rel}")
+                continue
+            if rel in pages:
+                problems.append(f"PIPA-ITEM: missing public page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in stale:
+            if phrase in text:
+                problems.append(f"PIPA-ITEM: {rel} still dates the PIPA reversal to 2022 alone or says the area is still closed ({phrase})")
+                break
+        if rel in pages:
+            lang = "en" if "/" not in rel else rel.split("/", 1)[0]
+            if not any(token in text for token in lifted[lang]):
+                problems.append(f"PIPA-ITEM: {rel} does not say the closure was lifted in 2021")
+            if "3.12" not in text and "3,12" not in text:
+                problems.append(f"PIPA-ITEM: {rel} lost the 3.12 percent no-fishing share")
+    for lang in langs:
+        path = root / "i18n" / f"{lang}.json"
+        if not path.exists():
+            if (root / "i18n").exists():
+                problems.append(f"PIPA-ITEM: missing translation file i18n/{lang}.json")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            problems.append(f"PIPA-ITEM: i18n/{lang}.json is not valid JSON")
+            continue
+        for key, val in data.items():
+            blob = f"{key}\n{val}" if isinstance(val, str) else str(key)
+            for phrase in stale:
+                if phrase in blob:
+                    problems.append(f"PIPA-ITEM: i18n/{lang}.json still dates the PIPA reversal to 2022 alone ({phrase})")
+                    break
+            else:
+                continue
+            break
+    src = root / "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json"
+    if src.exists():
+        raw = src.read_text(encoding="utf-8")
+        if "https://whc.unesco.org/en/news/2370" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet is missing the UNESCO 2021 lifting source")
+        if "https://worldheritageoutlook.iucn.org/node/1160" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet is missing the IUCN 2025 source")
+        if "November 2021" not in raw and "November 15, 2021" not in raw:
+            problems.append("PIPA-ITEM: teacher sheet does not say the closure was lifted in November 2021")
+    return problems
+
+
 def run(root, args):
     ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
@@ -966,6 +1084,19 @@ def run(root, args):
                 problems.append(msg)
         else:
             P("  Pass: table, Task 1 key and rubric agree; citation destinations match the claim; published copies use the basal-core age.")
+
+    # (i) Phoenix Islands date check. A 2022-only reversal date, or a present-tense
+    # "closed since 2015" claim, must fail in every language copy.
+    if not wanted or "Phoenix_Islands_Protected_Area" in wanted:
+        P("")
+        P("== (i) Phoenix Islands closure-lifted date (November 2021; fishing back by 2022) ==")
+        pipa_problems = check_pipa_items(root)
+        if pipa_problems:
+            for msg in pipa_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: published copies say the closure was lifted in November 2021 and commercial fishing was back by 2022.")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")

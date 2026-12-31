@@ -1,6 +1,6 @@
 {
  "title": "Saving Planets teacher-sheet corrections ledger",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "baseline": "origin/main ff75a14548",
  "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
  "status_values": {
@@ -2476,11 +2476,12 @@
    "id": "PIPA-002",
    "sheet": "Phoenix_Islands_Protected_Area",
    "type": "currency",
-   "title": "Sheet presents the January 1, 2015 full closure to commercial fishing as current; Kiribati reopened most of PIPA",
-   "wrong_value": "\"As of January 1, 2015, the entire area of PIPA has been closed to all commercial fishing\" (present perfect, no mention of the later reversal); source [3] was the archived 2017 IUCN assessment.",
-   "correct_value": "The full closure began on January 1, 2015 and was later lifted. IUCN World Heritage Outlook, 2025 Conservation Outlook (finalized October 11, 2025): \"As of 2022, The Republic of Kiribati degazetted the majority of the protected area and opened it to commercial fishing, reverting the no-fishing zone from 100% of the protected area back to 3.12% of the protected area (the 12 nm surrounding islands).\" Satellite data indicate commercial fishing resumed since at least March 2023; outlook \"significant concern\". UNESCO decision 47 COM 7B.10 (2025) reiterates deep regret about lifting the 2015 closure. The 2014/2015 Oceana figures stay correct as history. No printed calculation changes; 408,250 x 0.0312 = 12,737.4 -> 12,737 km2 is now also the no-fishing area as of 2022.",
-   "source_url": "https://worldheritageoutlook.iucn.org/node/1160",
+   "title": "Closure lifted in November 2021; commercial fishing back by 2022; sheet and topic pages must not date the reversal to 2022 alone",
+   "wrong_value": "Copy that dates the reversal only to 2022 (for example \"reopened most of it in 2022\" or \"protection reduced in 2022\"), or that still says the whole area has been closed since 2015.",
+   "correct_value": "Kiribati lifted the 2015 commercial-fishing closure of the Phoenix Islands Protected Area in November 2021 (announced 15 November 2021 by the Office of the President of Kiribati; UNESCO World Heritage Centre news, 2 December 2021, https://whc.unesco.org/en/news/2370). Commercial fishing was back by 2022, when most of the area was degazetted and the no-take zone reverted to 3.12% (the 12 nm around the islands), per IUCN World Heritage Outlook 2025 (https://worldheritageoutlook.iucn.org/node/1160). Satellite data indicate commercial fishing resumed since at least March 2023. No printed calculation changes; 408,250 × 0.0312 = 12,737.4 → 12,737 km².",
+   "source_url": "https://whc.unesco.org/en/news/2370",
    "source_urls": [
+    "https://whc.unesco.org/en/news/2370",
     "https://worldheritageoutlook.iucn.org/node/1160",
     "https://whc.unesco.org/en/decisions/8734/"
    ],
@@ -2496,14 +2497,21 @@
      48990,
      3.846
     ],
-    "source_checked": "IUCN 2025 Conservation Outlook (finalized Oct 11, 2025) and UNESCO 47 COM 7B.10 (2025), read Dec 29, 2026"
+    "source_checked": "UNESCO news 2370 (2 Dec 2021; Kiribati announcement 15 Nov 2021) and IUCN 2025 Conservation Outlook (finalized Oct 11, 2025), read Dec 31, 2026. Bryan decision Dec 30, 2026, 7:33 PM HST."
    },
    "wrong_patterns": [
     "has been closed to all commercial fishing",
-    "archived 2017 version was read\""
+    "archived 2017 version was read\"",
+    "reopened most of it in 2022",
+    "mostly reopened in 2022",
+    "protection reduced in 2022",
+    "In 2022, Kiribati removed protection",
+    "In 2022 it reopened most of it",
+    "as of 2022 Kiribati removed protection"
    ],
    "fixed_patterns": [
     "What changed later",
+    "November 2021",
     "as of 2022"
    ],
    "first_reported": "Claude, third independent check on PR #970 (PIPA-002: the closure was reversed), Dec 29, 2026, 11:49 AM HST",
@@ -2511,18 +2519,163 @@
    "copies": [
     {
      "path": "data/teacher-sheets/en/Phoenix_Islands_Protected_Area.json",
-     "edition": "English source (v2.1 -> v2.2)",
-     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+     "edition": "English source (v2.2 -> v2.3)",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
     },
     {
      "path": "Phoenix_Islands_Protected_Area.html",
-     "edition": "English site page, For Teachers block",
-     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+     "edition": "English site page, topic text and For Teachers block",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
     },
     {
      "path": "assets/teacher-sheets/Phoenix_Islands_Protected_Area-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)"
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "fr/Phoenix_Islands_Protected_Area.html",
+     "edition": "French topic page",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "es/Phoenix_Islands_Protected_Area.html",
+     "edition": "Spanish topic page",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "ar/Phoenix_Islands_Protected_Area.html",
+     "edition": "Arabic topic page",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "it/Phoenix_Islands_Protected_Area.html",
+     "edition": "Italian topic page",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "he/Phoenix_Islands_Protected_Area.html",
+     "edition": "Hebrew topic page",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "Oceans.html",
+     "edition": "English Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "fr/Oceans.html",
+     "edition": "French Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "es/Oceans.html",
+     "edition": "Spanish Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "ar/Oceans.html",
+     "edition": "Arabic Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "it/Oceans.html",
+     "edition": "Italian Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "he/Oceans.html",
+     "edition": "Hebrew Ocean hub card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "Solutions.html",
+     "edition": "English Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "fr/Solutions.html",
+     "edition": "French Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "es/Solutions.html",
+     "edition": "Spanish Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "ar/Solutions.html",
+     "edition": "Arabic Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "it/Solutions.html",
+     "edition": "Italian Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "he/Solutions.html",
+     "edition": "Hebrew Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "he/World_Map.html",
+     "edition": "Hebrew World Map / Solutions card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "Ways_to_Help.html",
+     "edition": "English Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "fr/Ways_to_Help.html",
+     "edition": "French Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "es/Ways_to_Help.html",
+     "edition": "Spanish Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "ar/Ways_to_Help.html",
+     "edition": "Arabic Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "it/Ways_to_Help.html",
+     "edition": "Italian Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "he/Ways_to_Help.html",
+     "edition": "Hebrew Ways to Help UNESCO card",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "Search.html",
+     "edition": "English Search index text",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "assets/data/map.en.json",
+     "edition": "English map summary",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "assets/data/map.he.json",
+     "edition": "Hebrew map summary",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "assets/data/match.en.json",
+     "edition": "English match blurb",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
+    },
+    {
+     "path": "i18n/{fr,es,ar,it,he}.json",
+     "edition": "translation memory for the corrected English strings",
+     "status": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com"
     },
     {
      "path": "docs/tes/",
@@ -2532,17 +2685,12 @@
     {
      "path": "data/teacher-sheets/{ar,es,it,fr,he}/Phoenix_Islands_Protected_Area.json",
      "edition": "teacher-sheet translations",
-     "status": "no copy exists: the teacher sheet has no translation files"
-    },
-    {
-     "path": "{ar,es,it,fr,he}/Phoenix_Islands_Protected_Area.html",
-     "edition": "translated topic pages",
-     "status": "carry no teacher-sheet text; topic-page wording (\"active\", \"protects\") not changed in this PR"
+     "status": "no copy exists: the teacher sheet has no translation files; translated topic pages carry no full teacher-sheet text"
     }
    ],
    "hosts": {
-    "source": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)",
-    "site": "fixed in this PR (cos/phoenix-islands-correction, pending merge & deploy)",
+    "source": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com",
+    "site": "corrected on claude/pipa-status (PR #986); open until live-verified on savingplanets.com",
     "OER Commons": "not listed in TRACKER_MIRROR.md",
     "MERLOT": "not listed in TRACKER_MIRROR.md",
     "Zenodo": "not listed in TRACKER_MIRROR.md",
@@ -2551,10 +2699,10 @@
     "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
     "Tes": "not listed in TRACKER_MIRROR.md"
    },
-   "review_line": "Unchanged: founder_review stays {who: Founder, notes: Date not recorded.}; no new founder_review entry or date until Bryan re-reads the corrected sheet.",
+   "review_line": "Unchanged: founder_review stays {who: Founder, notes: Date not recorded.}; no new Founder review stamp.",
    "status": "open",
    "caught": true,
-   "fixed": false,
+   "fixed": true,
    "replaced": false
   },
   {
