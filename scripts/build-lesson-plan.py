@@ -224,6 +224,14 @@ def shell():
     s = s.replace('href="Teachers.html" hreflang="en"', f'href="{PAGE}" hreflang="en"')
     s = s.replace(' aria-current="page"', '')
     s = s.replace('teachers-page', 'lesson-plan-page')
+    # Teachers.html is the shell, so its keywords would otherwise stay on Lesson_Plan.html.
+    spec_kw = importlib.util.spec_from_file_location('seo_keywords_lp', 'scripts/seo-keywords.py')
+    seo_kw = importlib.util.module_from_spec(spec_kw); spec_kw.loader.exec_module(seo_kw)
+    lp_kw = seo_kw.keywords_from('Printable Lesson Plan | Saving Planets', 'Printable Lesson Plan', META, 'en')
+    if lp_kw:
+        s = re.sub(r'<meta\b[^>]*\bname=["\']keywords["\'][^>]*>', '', s, flags=re.I)
+        s = re.sub(r'<meta\b[^>]*\bcontent=["\'][^"\']*["\'][^>]*\bname=["\']keywords["\'][^>]*>', '', s, flags=re.I)
+        s = s.replace('</title>', '</title>\n<meta name="keywords" content="' + esc(lp_kw) + '">', 1)
     s = GA.sub('', s)
     if 'lesson-plan.css' not in s:
         s = s.replace('</head>', f'<link rel="stylesheet" href="lesson-plan.css?v={ASSETV}">\n</head>', 1)

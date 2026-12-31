@@ -1,7 +1,8 @@
 name: SEO gate
 # Blocking check on every pull request: canonical URLs, six-language hreflang,
 # title and description length on the key pages, JSON-LD syntax, one solution count
-# on every public page, hub intros, and noindex on draft teacher-sheet banners.
+# on every public page, hub intros, noindex on draft teacher-sheet banners, and
+# course/teacher pages that must not carry another page's meta keywords.
 on:
   pull_request:
   workflow_dispatch:
