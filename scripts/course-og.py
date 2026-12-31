@@ -706,6 +706,40 @@ AERO1 = {
  'es': ('Aerodinámica I', 'AERO 310 · Perfiles, alas y flujo',
         ['Bernoulli, flujo potencial y perfiles', 'Teoría de perfiles delgados', 'Alas finitas y resistencia inducida', 'Capas límite y ondas de choque']),
 }
+def capstone(p):
+    # Capstone design cycle: an aircraft and a 3U CubeSat inside an iterative design loop.
+    f,a=begin()
+    for start,end,c in [(105,255,GR),(285,435,VIOLET)]:
+        t=np.linspace(np.deg2rad(start),np.deg2rad(end-12),100)
+        a.plot(5+4.65*np.cos(t),5+4.65*np.sin(t),color=c,lw=2.2)
+        t1=np.deg2rad(end-12);t2=np.deg2rad(end)
+        arrow(a,(5+4.65*np.cos(t1),5+4.65*np.sin(t1)),(5+4.65*np.cos(t2),5+4.65*np.sin(t2)),c,2.2)
+    # Aircraft, top view.
+    plane=[(5,9.0),(5.3,8.6),(5.4,7.5),(8.0,6.1),(8.0,5.65),(5.4,6.25),(5.3,5.0),
+           (6.3,4.45),(6.3,4.1),(5,4.4),(3.7,4.1),(3.7,4.45),(4.7,5.0),
+           (4.6,6.25),(2.0,5.65),(2.0,6.1),(4.6,7.5),(4.7,8.6)]
+    a.add_patch(Polygon(plane,closed=True,facecolor=BLUE,edgecolor=CY,lw=2.8,joinstyle='round'))
+    line(a,(5,8.2),(5,7.6),WHITE,3)
+    # CubeSat, isometric three-unit body.
+    A=(5,3.95);B=(7.6,3.0);C=(5,2.05);D=(2.4,3.0)
+    E=(2.4,1.85);F=(5,.85);G=(7.6,1.85)
+    a.add_patch(Polygon([A,B,C,D],closed=True,facecolor='#1e3a8a',edgecolor=GOLD,lw=2.6,joinstyle='round'))
+    a.add_patch(Polygon([D,C,F,E],closed=True,facecolor=BLUE,edgecolor=GOLD,lw=2.6,joinstyle='round'))
+    a.add_patch(Polygon([C,B,G,F],closed=True,facecolor='#1e3a8a',edgecolor=GOLD,lw=2.6,joinstyle='round'))
+    def mix(u,v,k):return (u[0]+(v[0]-u[0])*k,u[1]+(v[1]-u[1])*k)
+    for k in [1/3,2/3]:line(a,mix(D,C,k),mix(E,F,k),GOLD,1.8)
+    dot(a,(6.2,1.95),.25,CY)
+    line(a,(6.5,3.45),(7.5,4.35),WHITE,2)
+    dot(a,(7.55,4.4),.12,WHITE)
+    save(f,p)
+
+CAPSTONE = {
+ 'en': ('Capstone Design', 'AERO 490 · Aircraft or CubeSat design',
+        ['Mission requirements and concepts', 'Sizing, performance and energy', 'Safety, cost, schedule and risk', 'Testing, design reviews and portfolio']),
+ 'es': ('Proyecto final', 'AERO 490 · Diseño de avión o CubeSat',
+        ['Requisitos de la misión y conceptos', 'Dimensionamiento, rendimiento y energía', 'Seguridad, costo, cronograma y riesgos', 'Pruebas, revisiones de diseño y portafolio']),
+}
+
 NEW_COURSES = {
     'physics-ii': (physics2, PHYS2, '20261229'),
     'thermodynamics': (thermo, THERMO, '20261229'),
@@ -722,6 +756,7 @@ NEW_COURSES = {
     'avionics-systems-engineering': (avionics, AVS, '20261229'),
     'sustainable-aviation': (sustainable, SUST, '20261229'),
     'aerodynamics-i': (aero1, AERO1, '20261229'),
+    'capstone-design': (capstone, CAPSTONE, '20261230'),
 }
 
 COURSES = {  # key: (visual, text per language, date in the file name)
