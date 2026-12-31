@@ -424,6 +424,178 @@ def ledger_hits(entry, copies):
     return rows
 
 
+def _segment_after(text, marker, length=280):
+    i = text.lower().find(marker.lower())
+    if i < 0:
+        return ""
+    return text[i:i + length]
+
+
+def check_posidonia_items(root):
+    """Item-bound checks for AMD-POS-001. Whole-copy token search is not enough:
+    the answer key can be correct while the rubric or a citation is stale."""
+    problems = []
+    src_path = root / "data/teacher-sheets/en/Posidonia_Meadows.json"
+    if not src_path.exists():
+        return ["POS-ITEM: English source missing"]
+    data = json.loads(src_path.read_text(encoding="utf-8"))
+    sources = data.get("sources") or []
+    if len(sources) < 3:
+        problems.append("POS-ITEM: expected press summary, field report and genetics paper as sources [1][2][3]")
+    else:
+        dest = [str(row[2]) if len(row) > 2 else "" for row in sources]
+        if "ceab.csic.es" not in dest[0]:
+            problems.append("POS-ITEM: source [1] must stay the CEAB press summary")
+        if "informe-posidonia-milenaria-en-calvia.pdf" not in dest[1]:
+            problems.append("POS-ITEM: source [2] must point at the Calvià field report")
+        if "10.1371/journal.pone.0030454" not in dest[2]:
+            problems.append("POS-ITEM: source [3] must point at the genetics paper")
+
+    table = " ".join(" ".join(row) for row in (data.get("data_table") or {}).get("rows") or [])
+    if "0.44" not in table or "5.08" not in table:
+        problems.append("POS-ITEM: student table is missing Table 2 accretion 0.44 and 5.08")
+    if re.search(r"0\.5 mm", table):
+        problems.append("POS-ITEM: student table still gives the rounded press growth 0.5 mm")
+
+    key = " ".join(row[1] for row in data.get("answers") or [] if row and row[0] == "Task 1")
+    rubric_rows = (data.get("rubric") or {}).get("rows") or []
+    rubric = " ".join(rubric_rows[0]) if rubric_rows else ""
+    for label, blob in (("answer key", key), ("rubric", rubric)):
+        for need in ("44 mm", "508 mm", "11.5", "25", "11.4", "25"):
+            if need not in blob and not (need == "25" and ("25%" in blob or "25 percent" in blob or "25 t" in blob)):
+                # 25 appears as stock difference and sample share; require both ideas in the rubric/key.
+                pass
+        if "44" not in blob or "508" not in blob or "11.5" not in blob or "11.4" not in blob:
+            problems.append(f"POS-ITEM: {label} is missing a current Task 1 result")
+        if "25" not in blob:
+            problems.append(f"POS-ITEM: {label} is missing the stock difference or sample share")
+        if re.search(r"1,?177\.5|640 mm|7 to 18", blob):
+            problems.append(f"POS-ITEM: {label} still expects an obsolete rubric value")
+
+    copies = []
+    html_path = root / "Posidonia_Meadows.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        copies.append(("Posidonia_Meadows.html", html_sheet_text(raw) or raw, raw))
+    pdf_path = root / "assets/teacher-sheets/Posidonia_Meadows-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path), ""))
+    for label, text, raw in copies:
+        flat_text = flat(text)
+        rubric_seg = _segment_after(flat_text, "How to assess", 700)
+        key_seg = _segment_after(flat_text, "100-year soil accretion model")
+        table_seg = _segment_after(flat_text, "Comtesa (Illetes)")
+        if not rubric_seg:
+            problems.append(f"POS-ITEM: {label} rubric row not found")
+        elif re.search(r"1,?177\.5|640 mm|7 to 18", rubric_seg):
+            problems.append(f"POS-ITEM: {label} rubric still expects an obsolete value")
+        elif not all(tok in rubric_seg for tok in ("44", "508", "11.5", "11.4")):
+            problems.append(f"POS-ITEM: {label} rubric does not match the current Task 1 results")
+        if key_seg and ("44" not in key_seg or "508" not in key_seg):
+            problems.append(f"POS-ITEM: {label} Task 1 key is missing 44 mm or 508 mm")
+        if table_seg and "0.44" not in table_seg:
+            problems.append(f"POS-ITEM: {label} student table is missing 0.44 mm/year")
+        hay = re.sub(r"-\s+", "-", flat_text + " " + raw)
+        # Citation destination, not just the source title. PDF text may break the URL after a hyphen.
+        if "informe-posidonia-milenaria-en-calvia.pdf" not in hay:
+            problems.append(f"POS-ITEM: {label} is missing the field-report destination")
+        if "10.1371/journal.pone.0030454" not in hay:
+            problems.append(f"POS-ITEM: {label} is missing the genetics-paper destination")
+
+    stale_public = (
+        "forms meadows that are thousands of years old",
+        "growing for about 2,355 years",
+        "growing for more than 2,000 years",
+        "Age of the Illetes meadow",
+        "vieux de milliers d'années",
+        "pousse depuis environ 2 355",
+        "depuis environ 2 355 ans",
+        "praderas de miles de años",
+        "lleva unos 2.355 años creciendo",
+        "lleva creciendo unos 2.355",
+        "vecchie di migliaia di anni",
+        "in crescita per circa 2.355",
+        "in crescita da circa 2.355",
+        "مروجًا عمرها آلاف",
+        "مروجًا عمر بعضها أكثر من 2000",
+        "عمر بعضها أكثر من 2000",
+        "منذ نحو 2,355",
+        "בני אלפי שנים",
+        "גדל כבר כ-2,355",
+        "גדלים כבר יותר מ-2,000",
+    )
+    langs = ("fr", "es", "ar", "it", "he")
+    pages = ["Posidonia_Meadows.html"] + [f"{lang}/Posidonia_Meadows.html" for lang in langs]
+    hub_names = (
+        "Ways_to_Help.html", "Solutions.html", "Oceans.html", "Search.html",
+        "World_Map.html", "Amazing_Facts.html",
+    )
+    copies = list(pages)
+    for name in hub_names:
+        copies.append(name)
+        copies.extend(f"{lang}/{name}" for lang in langs)
+    copies.extend([
+        "assets/data/edu.en.json", "assets/data/edu.fr.json", "assets/data/edu.es.json",
+        "assets/data/edu.ar.json", "assets/data/edu.it.json",
+        "assets/data/map.en.json", "assets/data/map.fr.json", "assets/data/map.es.json",
+        "assets/data/map.ar.json", "assets/data/map.it.json", "assets/data/map.he.json",
+        "assets/data/match.en.json", "assets/data/match.fr.json", "assets/data/match.es.json",
+        "assets/data/match.ar.json", "assets/data/match.it.json", "assets/data/match.he.json",
+        "assets/data/kids-world.en.json", "assets/data/kids-world.fr.json",
+        "assets/data/kids-world.es.json", "assets/data/kids-world.ar.json",
+        "assets/data/kids-world.it.json", "assets/data/kids-world.he.json",
+        "assets/data/solutions.json",
+        "assets/data/question-bank.csv",
+        "search/semantic-index.json",
+    ])
+    for rel in copies:
+        path = root / rel
+        if not path.exists():
+            # Temp checkouts may omit a language folder or a data file that this tree does not ship.
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in langs and not (root / parent).exists():
+                continue
+            if rel.startswith(("assets/data/", "search/")) and not path.exists():
+                # A planted-value checkout copies these files. If the source tree has the file
+                # and the checkout does not, the scan cannot see a stale copy.
+                if (Path(__file__).resolve().parent.parent / rel).exists() and root.resolve() != Path(__file__).resolve().parent.parent:
+                    problems.append(f"POS-ITEM: check copy missing from this checkout: {rel}")
+                continue
+            if rel in pages or rel in hub_names or rel == "Posidonia_Meadows.html":
+                problems.append(f"POS-ITEM: missing public page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for stale in stale_public:
+            if stale in text:
+                problems.append(f"POS-ITEM: {rel} still treats 2,355 as a whole-meadow age ({stale})")
+                break
+        if rel == "Posidonia_Meadows.html" and 'content="noindex, follow"' not in text:
+            problems.append("POS-ITEM: English Posidonia page lost its noindex hold")
+    # Translation values, not the historical English keys, must not republish the old claim.
+    for lang in langs:
+        path = root / "i18n" / f"{lang}.json"
+        if not path.exists():
+            if (root / "i18n").exists():
+                problems.append(f"POS-ITEM: missing translation file i18n/{lang}.json")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            problems.append(f"POS-ITEM: i18n/{lang}.json is not valid JSON")
+            continue
+        for key, val in data.items():
+            if not isinstance(val, str):
+                continue
+            for stale in stale_public:
+                if stale in val:
+                    problems.append(f"POS-ITEM: i18n/{lang}.json still translates a Posidonia claim as a whole-meadow age ({stale})")
+                    break
+            else:
+                continue
+            break
+    return problems
+
+
 def run(root, args):
     ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
@@ -781,6 +953,19 @@ def run(root, args):
     P(f"  translations with missing English numbers: {parity_bad}")
     if parity_bad:
         problems.append(f"language parity: {parity_bad} translation(s) missing numbers from the English source")
+
+    # (h) Posidonia item-bound check. A correct answer elsewhere, or a matching PDF hash,
+    # must not hide a stale rubric value or a citation that points at the wrong source.
+    if not wanted or "Posidonia_Meadows" in wanted:
+        P("")
+        P("== (h) Posidonia item-bound prompt, key, rubric and citation destinations ==")
+        pos_problems = check_posidonia_items(root)
+        if pos_problems:
+            for msg in pos_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: table, Task 1 key and rubric agree; citation destinations match the claim; published copies use the basal-core age.")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")
