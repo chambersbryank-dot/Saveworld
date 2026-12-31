@@ -32,7 +32,7 @@ ISRO_3DSI = ('https://www.isro.gov.in/INSAT-3DS_imaging_Earth.html', 'ISRO, INSA
 PIB_3DS = ('https://pib.gov.in/PressReleasePage.aspx?PRID=2006794', 'Press Information Bureau (Ministry of Earth Sciences), INSAT-3DS launch')
 ESA_GAL = ('https://www.esa.int/Applications/Satellite_navigation/Two_new_Galileo_satellites_enter_service', 'ESA, Two new Galileo satellites enter service')
 ESA_GALS = ('https://www.esa.int/Applications/Satellite_navigation/Galileo/Galileo_satellites', 'ESA, Galileo satellites')
-ESA_ARIEL = ('https://www.esa.int/Science_Exploration/Space_Science/Ariel', 'ESA, Ariel')
+ESA_ARIEL = ('https://www.esa.int/missions/about-us/directorates/science/ariel/ariel', 'ESA, Ariel')
 NGEO = ('https://www.nature.com/articles/s41561-019-0395-6', 'Berzaghi et al., Nature Geoscience (2019)')
 WCS_FE = ('https://congo.wcs.org/Wildlife/Forest-Elephant.aspx', 'WCS Congo, Forest Elephant')
 NPS_W = ('https://www.nps.gov/yell/learn/management/wolf.htm', 'National Park Service, Wolf management in Yellowstone')
