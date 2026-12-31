@@ -239,6 +239,15 @@ def apply_world_map_meta(head, l, u):
         head = re.sub(
             r'(<meta name="keywords" content=")[^"]*"',
             lambda m, kw=esc(kw): m.group(1) + kw + '"', head, count=1)
+    # The Kids Map shell can carry a second, older keywords tag (content= before name=).
+    # Keep the first localized tag and drop every later keywords tag.
+    kw_rx = re.compile(r'<meta\b[^>]*\bname=["\']keywords["\'][^>]*>', re.I)
+    found = list(kw_rx.finditer(head))
+    for m in reversed(found[1:]):
+        start = m.start()
+        if start and head[start - 1] == '\n':
+            start -= 1
+        head = head[:start] + head[m.end():]
     return head
 
 def _world_map_keywords(l, u):
