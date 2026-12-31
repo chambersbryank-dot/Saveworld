@@ -1,7 +1,7 @@
 {
  "sheet": "Posidonia_Meadows",
  "source": "data/teacher-sheets/en/Posidonia_Meadows.json",
- "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations. Item-bound checks look at the table, Task 1 key and rubric separately so a correct key cannot hide a stale rubric.",
  "answers": [
   {
    "id": "POS-ACCR",
@@ -18,9 +18,54 @@
     "decimals": 1
    },
    "rounded_expected": 11.5,
-   "wrong_patterns": [],
+   "wrong_patterns": [
+    "0\\.5 mm a year",
+    "1,?177\\.5",
+    "640 mm",
+    "7 to 18 units"
+   ],
    "correct_patterns": [
     "11[.,]5"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "POS-100YR-LOW",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "low_mm_yr": 0.44,
+    "years": 100
+   },
+   "formula": "low_mm_yr * years",
+   "units": "mm",
+   "expected": 44,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 44,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "44 mm"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "POS-100YR-HIGH",
+   "ledger_id": "AMD-POS-001",
+   "inputs": {
+    "high_mm_yr": 5.08,
+    "years": 100
+   },
+   "formula": "high_mm_yr * years",
+   "units": "mm",
+   "expected": 508,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 508,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "508 mm"
    ],
    "require_correct_in_english": true
   },
@@ -39,8 +84,10 @@
    },
    "rounded_expected": 0.25,
    "wrong_patterns": [],
-   "correct_patterns": [],
-   "require_correct_in_english": false
+   "correct_patterns": [
+    "25%"
+   ],
+   "require_correct_in_english": true
   },
   {
    "id": "POS-STOCK",
@@ -57,8 +104,10 @@
    },
    "rounded_expected": 25,
    "wrong_patterns": [],
-   "correct_patterns": [],
-   "require_correct_in_english": false
+   "correct_patterns": [
+    "25 t CO"
+   ],
+   "require_correct_in_english": true
   },
   {
    "id": "POS-ACCUM",
@@ -75,8 +124,24 @@
    },
    "rounded_expected": 11.4,
    "wrong_patterns": [],
-   "correct_patterns": [],
-   "require_correct_in_english": false
+   "correct_patterns": [
+    "11[.,]4"
+   ],
+   "require_correct_in_english": true
+  }
+ ],
+ "citations": [
+  {
+   "id": "posidonia-field-report",
+   "patterns": [
+    "informe-posidonia-?\\s*milenaria-en-calvia\\.pdf"
+   ]
+  },
+  {
+   "id": "posidonia-genetics",
+   "patterns": [
+    "10\\.1371/journal\\.pone\\.0030454"
+   ]
   }
  ]
 }

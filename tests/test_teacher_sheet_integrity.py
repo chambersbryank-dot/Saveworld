@@ -148,6 +148,41 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_stale_posidonia_rubric_fails_even_when_key_is_correct(self):
+        """A correct Task 1 key must not hide an obsolete rubric value, and a matching
+        artifact hash is not a scientific pass. Reuses the narrow Copernicus planted-value pattern."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Posidonia_Meadows.json"
+            before = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            self.assertIn("Posidonia item-bound", before.stdout)
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            # Keep the corrected key. Plant the obsolete Strong criterion only.
+            data["rubric"]["rows"][0][1] = "1,177.5 mm, 640 mm, 7 to 18 units, 616.9 million and 53 percent correct."
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("obsolete", after.stdout)
+            self.assertIn("44 mm", json.dumps(data["answers"]))
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_wrong_posidonia_citation_fails_even_when_title_remains(self):
+        """Changing source [3] to the press-summary URL must fail even if the genetics title stays."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Posidonia_Meadows.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["sources"][2][2] = "https://www.ceab.csic.es/en/the-illetes-posidonia-meadow-is-over-2000-years-old/"
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Posidonia_Meadows")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("genetics paper", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
     def test_sheet_filter_runs_one_sheet(self):
         td = self._checkout()
         try:

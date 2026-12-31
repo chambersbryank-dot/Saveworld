@@ -1740,33 +1740,62 @@
    },
    "wrong_patterns": [
     "2,355 years old",
-    "128 years old"
+    "128 years old",
+    "0\\.5 mm a year",
+    "1,?177\\.5",
+    "640 mm",
+    "7 to 18 units"
    ],
    "fixed_patterns": [
     "basal"
    ],
-   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
+   "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0; published-artifact regression confirmed Dec 30, 2026 HST",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Posidonia_Meadows.json",
      "edition": "json-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "corrected in this PR; pending merge, deploy and host verification"
     },
     {
      "path": "assets/teacher-sheets/Posidonia_Meadows-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "corrected in this PR; pending merge, deploy and host verification"
     },
     {
      "path": "Posidonia_Meadows.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #977 (pending merge & deploy)"
+     "status": "corrected in this PR; pending merge, deploy and host verification; noindex hold kept"
+    },
+    {
+     "path": "fr/Posidonia_Meadows.html",
+     "edition": "site-html-fr",
+     "status": "corrected in this PR; pending merge, deploy and host verification"
+    },
+    {
+     "path": "es/Posidonia_Meadows.html",
+     "edition": "site-html-es",
+     "status": "corrected in this PR; pending merge, deploy and host verification"
+    },
+    {
+     "path": "ar/Posidonia_Meadows.html",
+     "edition": "site-html-ar",
+     "status": "corrected in this PR; pending merge, deploy and host verification"
+    },
+    {
+     "path": "it/Posidonia_Meadows.html",
+     "edition": "site-html-it",
+     "status": "corrected in this PR; pending merge, deploy and host verification"
+    },
+    {
+     "path": "he/Posidonia_Meadows.html",
+     "edition": "site-html-he",
+     "status": "corrected in this PR; pending merge, deploy and host verification"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #977",
-    "site": "fixed in PR #977 (pending merge & deploy)",
+    "source": "corrected in this PR; pending merge",
+    "site": "corrected in this PR; pending merge, deploy and live verification",
     "OER Commons": "not listed in TRACKER_MIRROR.md",
     "MERLOT": "not listed in TRACKER_MIRROR.md",
     "Zenodo": "not listed in TRACKER_MIRROR.md",
@@ -1778,7 +1807,8 @@
    "status": "open",
    "caught": true,
    "fixed": false,
-   "replaced": false
+   "replaced": false,
+   "note": "PR #977 corrected part of the English sheet, but the released PDF and HTML still disagreed on 0.5 vs 0.44, the rubric still expected obsolete answers, and citations were not remapped by claim. This entry stays open until deployment and any host replacement are verified. No Tes or other external edition of this sheet is listed."
   },
   {
    "id": "AMD-PAPA-002",
