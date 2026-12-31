@@ -13,8 +13,8 @@ def src(url, name):
 
 NASA_PSP = ('https://science.nasa.gov/mission/parker-solar-probe/', 'NASA, Parker Solar Probe')
 NASA_SOHO = ('https://science.nasa.gov/mission/soho/', 'NASA, SOHO')
-ESA_SOHO = ('https://www.esa.int/Science_Exploration/Space_Science/SOHO_overview2', 'ESA, SOHO overview')
-ESA_CS = ('https://www.esa.int/Applications/Observing_the_Earth/FutureEO/CryoSat', 'ESA, CryoSat')
+ESA_SOHO = ('https://www.esa.int/articles/about-us/directorates/science/soho-overview', 'ESA, SOHO overview')
+ESA_CS = ('https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/cryosat', 'ESA, CryoSat')
 ESA_CSF = ('https://www.esa.int/Applications/Observing_the_Earth/FutureEO/CryoSat/Facts_and_figures', 'ESA, CryoSat facts and figures')
 ESA_CSL = ('https://www.esa.int/Applications/Observing_the_Earth/FutureEO/CryoSat/85_new_subglacial_lakes_detected_below_Antarctica', 'ESA, 85 new subglacial lakes detected below Antarctica')
 OC_ICC = ('https://oceanconservancy.org/trash-free-seas/international-coastal-cleanup/', 'Ocean Conservancy, International Coastal Cleanup')
