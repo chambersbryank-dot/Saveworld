@@ -4,13 +4,15 @@
     NODE_PATH=<folder with katex 0.18.2> python3 scripts/courses/toolkit_core/gate.py            check, exit 1 on any problem
     ... gate.py --table            the same, with the six-column table
     ... gate.py --write-inventory  after a page or language is added on purpose
+    ... gate.py --accept           after a person or reviewer has read a changed text against the law; records it in reviewed.json
 
 1 science    each statement, number and condition of the four source panels, and each number in a course's own paragraph, is worked out again here
 2 pages      every published panel, in every language, reads as the source plus this course's own paragraph; formula, text line under it, and
              left-to-right marks included; pages are found by reading them, and one that is not in inventory.json is a failure
 3 builders   the panels each course builder really hands to the page, after its own changes
 4 old lines  none of the withdrawn statements stands anywhere in a course page
-5 plants     damaged copies must be caught"""
+5 words      claims.py reads each proportion on each published page: factors, powers, the quantities said to be fixed, and what is measured
+6 plants     damaged copies must be caught"""
 import json
 import math
 import re
@@ -20,6 +22,7 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 import toolkit_core as K  # noqa: E402
+import toolkit_core.claims as C  # noqa: E402
 
 INV = K.HERE / 'inventory.json'
 rows, bad = [], []
@@ -73,10 +76,6 @@ OWN = [('Aerospace_Structures', 'tk-explog', 't = 8^(1/3) = 2', 8 ** (1 / 3), 0)
        ('Spacecraft_Design', 'tk-explog', '10 log₁₀ 100 = 20', 10 * math.log10(100), 0), ('Spacecraft_Design', 'tk-prop', '16', 2 ** 4, 0), ('Sustainable_Aviation', 'tk-explog', 'r = 8^(1/3) = 2', 8 ** (1 / 3), 0),
        ('Sustainable_Aviation', 'tk-explog', 'n = ln 2/ln 1.03 = 0.69315', math.log(2), 5), ('Sustainable_Aviation', 'tk-explog', '0.69315/0.029559', math.log(1.03), 6),
        ('Sustainable_Aviation', 'tk-explog', '= 23.4', math.log(2) / math.log(1.03), 1), ('Sustainable_Aviation', 'tk-explog', '10 log₁₀ 2 = 3.01', 10 * math.log10(2), 2)]
-# proportions said in words in those paragraphs
-OWN_WORDS = [('Orbital_Mechanics', 'tk-prop', 'a made four times larger, T eight times longer', 4 ** 1.5, 8), ('Heat_Transfer', 'tk-prop', 'twice the insulation, half the heat', 1 / 2, .5), ('Probability_Statistics', 'tk-prop', 'four times the data, half the standard error', 1 / math.sqrt(4), .5),
-             ('Spacecraft_Design', 'tk-prop', 'twice as far, a quarter of the sunlight', 1 / 2 ** 2, .25), ('Sustainable_Aviation', 'tk-prop', 'twice the aspect ratio, half the induced drag', 1 / 2, .5)]
-
 
 def own_numbers(extras):
     clean = lambda x: K.norm(x).replace('٫', '.')  # noqa: E731
@@ -84,10 +83,56 @@ def own_numbers(extras):
     for page, pid, pub, val, dec in OWN:
         shown = re.findall(r'\d+(?:\.\d+)?', pub)[-1]; there = [g for g, t in extras[page][pid].items() if pub.replace(' ', '') in clean(t).replace(',', '.').replace(' ', '')]
         row(f'{page} {pid}, course paragraph', pub, shown, f'{val:.{dec}f}', f'{val:.{dec}f}' == shown and len(there) == len(extras[page][pid]))
-    for page, pid, item, val, want in OWN_WORDS:
-        row(f'{page} {pid}, course paragraph', item, f'{want:g}', f'{val:g}', abs(val - want) < 1e-9 and pid in extras[page])
     diff = [f'{p} {i} {g}' for p, v in extras.items() for i, t in v.items() for g in t if nums(t[g]) != nums(t['en'])]
     row('extras.json', 'numbers of every course paragraph, each translation against the English', 'the same', '; '.join(diff) or 'the same', not diff)
+
+
+REVIEWED = K.HERE / 'reviewed.json'
+
+
+def paragraph(x, page, pid):
+    """the course's own paragraph of a published panel, as the reader sees it"""
+    e = [K.norm(x[a:b]) for n, a, b in K.slots(x) if n.startswith('explain')]
+    return e[min(K.AFTER.get(pid, len(e) - 1), len(e) - 1)] if e else ''
+
+
+def shared_text(x, key):
+    """question and answer of one item of a published tk-prop panel"""
+    t = {n: K.norm(x[a:b]) for n, a, b in K.slots(x)}; k, j = key
+    return ' '.join((t[f'exq{j + 1}'], t[f'exa{j + 1}']) if k == 'ex' else (t[f'prac{j}.0'], t[f'prac{j}.2']) if k == 'pr' else (t['good'],))
+
+
+def fingerprints(src, extras):
+    """a short mark of every reviewed text: change one word and it changes"""
+    import hashlib
+    h = lambda x: hashlib.sha256(K.norm(x).encode()).hexdigest()[:16]  # noqa: E731
+    out = {f'shared/{i}/{g}': h(text(src[i], g) + src[i]['tex']) for i in K.IDS for g in K.LANGS}
+    out.update({f'{p}/{i}/{g}': h(t) for p, v in extras.items() for i, d in v.items() for g, t in d.items()})
+    return out
+
+
+def laws():
+    """the physics behind each statement, before any page is read"""
+    for (page, pid), cl in C.CLAIMS.items():
+        for c in cl:
+            pr = C.law_problems(c); fixed = [v for d in (c['fixed'], c.get('page_fixed', {})) for k in d for v in k]
+            row(f'{page} {pid}', f'{c["law"].__name__}: quantities that must be named as fixed when {c["vary"]} changes', ', '.join(fixed) or 'none', 'each one is in the law and changes the answer' if not pr else '; '.join(pr), not pr)
+            for name, val, right in C.counter(c):
+                row(f'{page} {pid}', f'left out by the wording: {name}', f'not {right:g}', f'{val:.4g}', abs(val / right - 1) > .01)
+    for key, c in C.SHARED:
+        pr = C.law_problems(c); row('tk-prop', f'{c["law"].__name__}: quantities that must be named as fixed', ', '.join(v for k in c['fixed'] for v in k), 'each one is in the law and changes the answer' if not pr else '; '.join(pr), not pr)
+
+
+def said(page, lang, x, pid):
+    """problems with what one published panel says"""
+    out = []
+    if pid in K.EXTRAS.get(page, {}):
+        t = paragraph(x, page, pid); cl = C.CLAIMS.get((page, pid))
+        out += C.problems(t, lang, cl) if cl else C.plain_problems(t, lang, page, pid)
+    if pid == 'tk-prop':
+        for key, c in C.SHARED:
+            out += C.problems(shared_text(x, key), lang, [c], True)
+    return out
 
 
 def science(src):
@@ -197,6 +242,12 @@ def run():
     src = K.canon()
     science(src)
     own_numbers(K.EXTRAS)
+    laws()
+    now = fingerprints(src, K.EXTRAS)
+    if '--accept' in sys.argv:
+        REVIEWED.write_text(json.dumps(now, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    seen = json.loads(REVIEWED.read_text(encoding='utf-8')); new = sorted(k for k in now.keys() | seen.keys() if now.get(k) != seen.get(k))
+    row('reviewed.json', 'wording of every panel and course paragraph since its last scientific reading', f'{len(seen)} texts', f'{len(now)} texts, unchanged' if not new else 'changed: ' + ', '.join(new[:6]), not new)
     pg = K.pages(); inv = inventory(pg)
     if '--write-inventory' in sys.argv:
         INV.write_text(json.dumps(inv, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -206,7 +257,9 @@ def run():
     for page, langs in pg.items():
         for lang, ids in langs.items():
             s = K.inline(K.path(page, lang).read_text(encoding='utf-8')); pr = page_problems(s, page, lang, src); total += len(ids)
+            say = [f'{i}: {q}' for i in ids for q in said(page, lang, s[slice(*K.span(s, i))], i)]
             row(f'{page}, {lang}', ', '.join(ids), 'as the source', 'as the source' if not pr else ' | '.join(pr[:4]), not pr)
+            row(f'{page}, {lang}', 'what the published words claim, put into the law', 'factors, powers and conditions', 'agree with the law' if not say else ' | '.join(say[:4]), not say)
     for kind, group in (('build', BUILDERS), ('thermo', {'thermo': 'Thermodynamics'}), ('tool', TOOLS)):
         for cid, page in group.items():
             pr, n = builder_problems(kind, cid, page, src, ['en'] if kind == 'build' else K.LANGS)
@@ -248,6 +301,37 @@ def plants(src):
     own_numbers(c); hit = len(bad) > len(keep[1]); rows[:], bad[:] = keep; got += hit
     if not hit:
         bad.append('planted error not caught: ' + names[-1])
+    def said_plant(name, page, lang, old, new, pid='tk-prop'):
+        # the page in memory, one phrase changed; only the reading of the words may catch it (not the comparison with the source, not reviewed.json)
+        nonlocal got
+        s = K.inline(K.path(page, lang).read_text(encoding='utf-8')); x = s[slice(*K.span(s, pid))]
+        y = x.replace(old, new); assert y != x, (name, old); names.append(name); hit = bool(said(page, lang, y, pid)) and not said(page, lang, x, pid); got += hit
+        if not hit:
+            bad.append('planted error not caught: ' + name)
+    said_plant('wrong factor in words, en: half to a quarter', 'Sustainable_Aviation', 'en', 'half the coefficient', 'a quarter the coefficient')
+    said_plant('wrong factor in words, ar: half to a quarter', 'Heat_Transfer', 'ar', 'نصف تدفق', 'ربع تدفق')
+    said_plant('wrong factor in words, he: 16 to 8', 'Spacecraft_Design', 'he', 'פי 16', 'פי 8')
+    said_plant('wrong change in words, it: four times to twice the data', 'Probability_Statistics', 'it', 'quattro volte', 'il doppio del')
+    said_plant('a fixed quantity left out, fr: the area of the wall', 'Heat_Transfer', 'fr', 'à k, A et ΔT fixes', 'à k et ΔT fixes')
+    said_plant('a fixed quantity left out, es: airspeed', 'Sustainable_Aviation', 'es', 'la velocidad y ', '')
+    said_plant('the statement of 839663c2: drag force without its conditions', 'Sustainable_Aviation', 'en', ' only if air density, speed and wing area also stay fixed', '')
+    said_plant('emitted power turned into net exchange, en', 'Heat_Transfer', 'en', '16 times the emitted power', '16 times the net exchange')
+    said_plant('emitted power turned into net exchange, it', 'Spacecraft_Design', 'it', '16 volte la potenza emessa', '16 volte lo scambio netto')
+    said_plant('unequal variances let in, en', 'Probability_Statistics', 'en', ' from one population with a finite variance σ²', '')
+    said_plant('dependent observations let in, he', 'Probability_Statistics', 'he', 'בלתי תלויות', '')
+    said_plant('pressure thrust left out, ar', 'Propulsion', 'ar', 'فقط عندما يكون حدّ الضغط صفرًا', '')
+    said_plant('a wrong power, fr: 1/r² to 1/r', 'Spacecraft_Design', 'fr', '1/r²', '1/r')
+    said_plant('a wrong power, es: V⁸ to V⁶', 'Propulsion', 'es', 'V⁸', 'V⁶')
+    said_plant('a new claim nobody has checked, en', 'Orbital_Mechanics', 'en', 'eight times longer.', 'eight times longer. Twice the mass gives half the speed.')
+    said_plant('a new proportion nobody has checked, it', 'Numerical_Methods', 'it', 'circa 1/4.', 'circa 1/4. Il tempo di calcolo ∝ 1/h.')
+    said_plant('the shared panel: wrong factor for the turbine, fr', 'Statics', 'fr', 'multipliée par 4', 'multipliée par 8')
+    said_plant('the shared panel: air density no longer fixed, he', 'Dynamics', 'he', 'וצפיפות האוויר והשטח אינם משתנים', 'והשטח אינו משתנה')
+    import inspect
+    keep = C.slab; names.append('a law with a quantity that no condition names')
+    c = dict(C.CLAIMS['Heat_Transfer', 'tk-prop'][0], law=lambda k, A, dT, L, contact: k * A * dT / (L + contact)); C.BASE['contact'] = .01
+    got += bool(C.law_problems(c)); C.BASE.pop('contact'); assert inspect.signature(keep)
+    e = copy.deepcopy(K.EXTRAS); e['Aircraft_Performance']['tk-prop']['fr'] += ' '; e['Aircraft_Performance']['tk-prop']['es'] = e['Aircraft_Performance']['tk-prop']['es'].replace('solo', 'casi'); names.append('a changed word that nobody has read again')
+    a, b = fingerprints(src, e), json.loads(REVIEWED.read_text(encoding='utf-8')); got += [k for k in a if a[k] != b[k]] == ['Aircraft_Performance/tk-prop/es']
     known = json.loads(INV.read_text(encoding='utf-8')); known.pop('Circuits'); names.append('a course that is not in the inventory')
     got += known != inventory(K.pages())
     return got, len(names)
@@ -256,6 +340,8 @@ def plants(src):
 if __name__ == '__main__':
     src, total = run()
     got, n = plants(src) if not bad else (0, 0)
+    if n and got != n:
+        bad.append(f'{n - got} planted errors not caught')
     if '--table' in sys.argv:
         print('| File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required |\n|---|---|---|---|---|---|')
         for a, b, c, d, ok in rows:

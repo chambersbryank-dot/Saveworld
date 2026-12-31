@@ -85,140 +85,300 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | Sustainable_Aviation tk-explog, course paragraph | 0.69315/0.029559 | 0.029559 | 0.029559 | Pass | None |
 | Sustainable_Aviation tk-explog, course paragraph | = 23.4 | 23.4 | 23.4 | Pass | None |
 | Sustainable_Aviation tk-explog, course paragraph | 10 log₁₀ 2 = 3.01 | 3.01 | 3.01 | Pass | None |
-| Orbital_Mechanics tk-prop, course paragraph | a made four times larger, T eight times longer | 8 | 8 | Pass | None |
-| Heat_Transfer tk-prop, course paragraph | twice the insulation, half the heat | 0.5 | 0.5 | Pass | None |
-| Probability_Statistics tk-prop, course paragraph | four times the data, half the standard error | 0.5 | 0.5 | Pass | None |
-| Spacecraft_Design tk-prop, course paragraph | twice as far, a quarter of the sunlight | 0.25 | 0.25 | Pass | None |
-| Sustainable_Aviation tk-prop, course paragraph | twice the aspect ratio, half the induced drag | 0.5 | 0.5 | Pass | None |
 | extras.json | numbers of every course paragraph, each translation against the English | the same | the same | Pass | None |
+| Heat_Transfer tk-prop | slab: quantities that must be named as fixed when L changes | k, A, dT | each one is in the law and changes the answer | Pass | None |
+| Heat_Transfer tk-prop | left out by the wording: a second layer with the same resistance stays | not 0.5 | 0.6667 | Pass | None |
+| Heat_Transfer tk-prop | emitted: quantities that must be named as fixed when T changes | eps, A | each one is in the law and changes the answer | Pass | None |
+| Heat_Transfer tk-prop | left out by the wording: net exchange with surroundings at 280 K | not 16 | 63.2 | Pass | None |
+| Heat_Transfer tk-prop | left out by the wording: degrees Celsius doubled, 27 to 54 °C | not 16 | 1.411 | Pass | None |
+| Spacecraft_Design tk-prop | flux: quantities that must be named as fixed when r changes | P | each one is in the law and changes the answer | Pass | None |
+| Spacecraft_Design tk-prop | left out by the wording: power on a panel turned from 0° to 60° as well | not 0.25 | 0.125 | Pass | None |
+| Spacecraft_Design tk-prop | emitted: quantities that must be named as fixed when T changes | eps, A | each one is in the law and changes the answer | Pass | None |
+| Spacecraft_Design tk-prop | left out by the wording: net exchange with surroundings at 280 K | not 16 | 63.2 | Pass | None |
+| Spacecraft_Design tk-prop | left out by the wording: degrees Celsius doubled, 27 to 54 °C | not 16 | 1.411 | Pass | None |
+| Probability_Statistics tk-prop | sem: quantities that must be named as fixed when n changes | sigma | each one is in the law and changes the answer | Pass | None |
+| Probability_Statistics tk-prop | left out by the wording: variances 1, then 1, 9, 9, 9 | not 0.5 | 1.323 | Pass | None |
+| Probability_Statistics tk-prop | left out by the wording: observations with correlation 0.5, 1 then 4 | not 0.5 | 0.7906 | Pass | None |
+| Propulsion tk-prop | thrust: quantities that must be named as fixed when mdot changes | Ve, V0, dp, Ae | each one is in the law and changes the answer | Pass | None |
+| Propulsion tk-prop | left out by the wording: a pressure term of 20 kN that stays, flow doubled | not 2 | 1.556 | Pass | None |
+| Propulsion tk-prop | exhaust: quantities that must be named as fixed when T0 changes | gam, pr | each one is in the law and changes the answer | Pass | None |
+| Propulsion tk-prop | jetnoise: quantities that must be named as fixed when V changes | A, rho, air | each one is in the law and changes the answer | Pass | None |
+| Sustainable_Aviation tk-prop | co2: quantities that must be named as fixed when m changes | ef | each one is in the law and changes the answer | Pass | None |
+| Sustainable_Aviation tk-prop | cdi: quantities that must be named as fixed when AR changes | CL, e | each one is in the law and changes the answer | Pass | None |
+| Sustainable_Aviation tk-prop | induced: quantities that must be named as fixed when AR changes | rho, V, S, CL, e | each one is in the law and changes the answer | Pass | None |
+| Sustainable_Aviation tk-prop | left out by the wording: airspeed doubled as well | not 0.5 | 2 | Pass | None |
+| Avionics_Systems_Engineering tk-prop | drift: quantities that must be named as fixed when t changes | b | each one is in the law and changes the answer | Pass | None |
+| Avionics_Systems_Engineering tk-prop | left out by the wording: a starting speed error of 0.05 m/s | not 100 | 55 | Pass | None |
+| Avionics_Systems_Engineering tk-prop | pairs: quantities that must be named as fixed when n changes | none | each one is in the law and changes the answer | Pass | None |
+| Avionics_Systems_Engineering tk-prop | left out by the wording: 2 parts, then 4 | not 4 | 6 | Pass | None |
+| Numerical_Methods tk-prop | second: quantities that must be named as fixed when h changes | c | each one is in the law and changes the answer | Pass | None |
+| Numerical_Methods tk-prop | left out by the wording: rounding error 1e-6/h | not 0.25 | 0.8333 | Pass | None |
+| Orbital_Mechanics tk-prop | period: quantities that must be named as fixed when a changes | GM | each one is in the law and changes the answer | Pass | None |
+| Aerospace_Structures tk-prop | euler: quantities that must be named as fixed when L changes | E, I, K | each one is in the law and changes the answer | Pass | None |
+| Aircraft_Performance tk-prop | drag: quantities that must be named as fixed when V changes | CD, rho, S | each one is in the law and changes the answer | Pass | None |
+| Aircraft_Performance tk-prop | left out by the wording: speed doubled while CD rises by two thirds | not 4 | 6.667 | Pass | None |
+| tk-prop | wind: quantities that must be named as fixed | rho, A, cp | each one is in the law and changes the answer | Pass | None |
+| tk-prop | gravity: quantities that must be named as fixed | GM | each one is in the law and changes the answer | Pass | None |
+| tk-prop | pendulum: quantities that must be named as fixed | g | each one is in the law and changes the answer | Pass | None |
+| tk-prop | turbine: quantities that must be named as fixed | rho, v, cp | each one is in the law and changes the answer | Pass | None |
+| tk-prop | spring: quantities that must be named as fixed | k | each one is in the law and changes the answer | Pass | None |
+| tk-prop | gravity: quantities that must be named as fixed | GM | each one is in the law and changes the answer | Pass | None |
+| reviewed.json | wording of every panel and course paragraph since its last scientific reading | 187 texts | 187 texts, unchanged | Pass | None |
 | inventory.json | pages that hold a general panel | 127 pages, 22 courses | 127 pages, 22 courses | Pass | None |
 | Aerodynamics_I, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerodynamics_I, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, es | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, ar | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aerospace_Structures, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aerospace_Structures, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, es | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, ar | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Aircraft_Performance, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Aircraft_Performance, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Avionics_Systems_Engineering, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Avionics_Systems_Engineering, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, en | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, fr | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, es | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, ar | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, it | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Calculus_II, he | tk-explog | as the source | as the source | Pass | None |
+| Calculus_II, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, en | tk-explog | as the source | as the source | Pass | None |
+| Circuits, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, fr | tk-explog | as the source | as the source | Pass | None |
+| Circuits, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, es | tk-explog | as the source | as the source | Pass | None |
+| Circuits, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, ar | tk-explog | as the source | as the source | Pass | None |
+| Circuits, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, it | tk-explog | as the source | as the source | Pass | None |
+| Circuits, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Circuits, he | tk-explog | as the source | as the source | Pass | None |
+| Circuits, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, en | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, fr | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, es | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, ar | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, it | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Dynamics, he | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Dynamics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, en | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, fr | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, es | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, ar | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, it | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Flight_Dynamics_Controls, he | tk-explog | as the source | as the source | Pass | None |
+| Flight_Dynamics_Controls, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, es | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, ar | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Fluid_Mechanics, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Fluid_Mechanics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, en | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, fr | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, es | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, ar | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, it | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | General_Chemistry_I, he | tk-heat | as the source | as the source | Pass | None |
+| General_Chemistry_I, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Heat_Transfer, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Heat_Transfer, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, en | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, fr | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, es | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, ar | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, it | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Mechanics_of_Materials, he | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Mechanics_of_Materials, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, es | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, ar | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Numerical_Methods, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Numerical_Methods, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Orbital_Mechanics, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Orbital_Mechanics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, en | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, fr | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, es | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, ar | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, it | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_I, he | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_I, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, en | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, fr | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, es | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, ar | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, it | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Physics_II, he | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Physics_II, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, en | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, fr | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, es | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, ar | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, it | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Probability_Statistics, he | tk-explog, tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Probability_Statistics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Propulsion, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Propulsion, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Spacecraft_Design, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Spacecraft_Design, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, en | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, fr | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, es | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, ar | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, it | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Statics, he | tk-prop, tk-antideriv | as the source | as the source | Pass | None |
+| Statics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, en | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, fr | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, es | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, ar | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, it | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Sustainable_Aviation, he | tk-explog, tk-prop | as the source | as the source | Pass | None |
+| Sustainable_Aviation, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, en | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, en | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, fr | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, fr | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, es | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, es | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, ar | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, ar | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, it | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, it | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | Thermodynamics, he | tk-explog, tk-prop, tk-antideriv, tk-heat | as the source | as the source | Pass | None |
+| Thermodynamics, he | what the published words claim, put into the law | factors, powers and conditions | agree with the law | Pass | None |
 | struct builder | 3 panels after all course changes | as the source | as the source | Pass | None |
 | perf builder | 3 panels after all course changes | as the source | as the source | Pass | None |
 | fluids builder | 3 panels after all course changes | as the source | as the source | Pass | None |
@@ -242,4 +402,4 @@ Written by `gate.py --table`. Run the gate before review of every course build o
 | calc2 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | chem1 builder | 1 panels after all course changes | as the source | as the source | Pass | None |
 | builders | every course with a panel has its builder in this gate | none left out | none left out | Pass | None |
-238 rows, 273 published panels, 0 problems; 12 of 12 planted errors caught
+398 rows, 273 published panels, 0 problems; 32 of 32 planted errors caught
