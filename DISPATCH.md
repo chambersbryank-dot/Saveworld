@@ -8,6 +8,8 @@
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
 
+- **Toolkit gate in CI (Dec 31, 2026, 11:50 AM HST):** #1022 merged at `e85fa2d150`; every pull request now runs `scripts/courses/toolkit_core/gate.py` as the read-only `toolkit` check, which must be green before merging. GitHub required-check settings are unchanged.
+
 - **Argo (Dec 31, 2026, 11:01 AM HST):** #1017 (Spanish and Italian teacher sheets v2.2, merge `c7a55eea5b`) and #1019 (AMD-ARGO-001 topic pages and Teachers cards, six languages, merge `a1d6d97163`) are merged and verified live; #810 closed unmerged as superseded. AMD-ARGO-001 stays open only until the English Argo sheet on Tes (13767272) is replaced with v2.2, which needs Bryan's go-ahead. The Spanish and Italian Argo sheets are not listed on any partner.
 
 - **Shared toolkit panels (Dec 31, 2026, 10:58 AM HST):** TOOLKIT-001 merged in PR #962 at `14e0fdf8c1` after ChatGPT, Claude and Chief of Staff gave GO on `998deb0716`; all 132 changed course pages (22 courses, six languages) verified live. THERMO-003h is unblocked; other holds are unchanged.
