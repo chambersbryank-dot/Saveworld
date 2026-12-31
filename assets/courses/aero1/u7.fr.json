@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Le coefficient de traînée induite d’une aile est…",
+      "opts": [
+        "C<sub>L</sub>²/(πeAR)",
+        "πeAR/C<sub>L</sub>²",
+        "C<sub>L</sub>/(πeAR)",
+        "C<sub>L</sub>²AR"
+      ],
+      "ok": 0,
+      "why": "Il croît avec le carré du coefficient de portance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "À C<sub>L</sub> et e égaux, doubler l’allongement change C<sub>Di</sub> d’un facteur…",
+      "opts": [
+        "4",
+        "2",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "C<sub>Di</sub> est proportionnel à 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Pour une aile plane d’envergure et de portance données, la traînée induite minimale vient d’une répartition de portance…",
+      "opts": [
+        "rectangulaire",
+        "triangulaire",
+        "chargée aux extrémités",
+        "elliptique"
+      ],
+      "ok": 3,
+      "why": "Une charge elliptique donne la même déflexion vers le bas tout le long de l’envergure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "L’allongement se définit par…",
+      "opts": [
+        "S/b",
+        "c/b",
+        "b/S",
+        "b²/S"
+      ],
+      "ok": 3,
+      "why": "Envergure au carré divisée par la surface alaire.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "La déflexion vers le bas derrière une aile portante vient…",
+      "opts": [
+        "les gaz d’échappement des moteurs",
+        "le poids de l’air",
+        "les tourbillons de fuite",
+        "le frottement de surface"
+      ],
+      "ok": 2,
+      "why": "Les tourbillons poussent l’air entre les extrémités vers le bas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Une aile a une envergure de 20 m et une surface de 40 m². Son allongement est…",
+      "opts": [
+        "2",
+        "10",
+        "20",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "20²/40 = 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Par rapport à son profil, une aile finie a une pente de portance…",
+      "opts": [
+        "plus faible",
+        "plus élevée",
+        "négative",
+        "la même"
+      ],
+      "ok": 0,
+      "why": "La déflexion vers le bas réduit l’angle d’attaque effectif.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Une aile à charge elliptique, AR = 10 et C<sub>L</sub> = 1.0 a un C<sub>Di</sub> d’environ…",
+      "opts": [
+        "0.32",
+        "0.0032",
+        "0.10",
+        "0.032"
+      ],
+      "ok": 3,
+      "why": "1/(π × 10) = 0.0318.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Pour une aile en vol horizontal permanent à poids et masse volumique de l’air fixes, la traînée induite est la plus grande à…",
+      "opts": [
+        "grande vitesse",
+        "basse vitesse",
+        "la vitesse du son",
+        "n’importe quelle vitesse, car elle est constante"
+      ],
+      "ok": 1,
+      "why": "Un vol plus lent demande un C<sub>L</sub> plus élevé, et D<sub>i</sub> varie comme 1/V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "L’efficacité d’envergure e d’une aile plane à charge elliptique vaut…",
+      "opts": [
+        "1",
+        "0",
+        "π",
+        "AR"
+      ],
+      "ok": 0,
+      "why": "Les autres charges planes donnent e inférieur à 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Le facteur d’Oswald d’une polaire de traînée est en général plus bas que l’efficacité d’envergure parce qu’il comprend aussi…",
+      "opts": [
+        "le poids de l’aile",
+        "la vitesse du son",
+        "la poussée des moteurs",
+        "une traînée visqueuse qui croît avec la portance"
+      ],
+      "ok": 3,
+      "why": "Les deux s’écrivent e ; vérifiez donc lequel une source veut dire.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "La théorie de la ligne portante marche le mieux pour…",
+      "opts": [
+        "des ailes décrochées",
+        "des ailes très courtes et trapues",
+        "des ailes en vol supersonique",
+        "des ailes droites d’allongement moyen à élevé"
+      ],
+      "ok": 3,
+      "why": "Elle traite chaque profil comme presque bidimensionnel.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "La traînée induite apparaît même sans viscosité parce que…",
+      "opts": [
+        "l’air colle à l’aile",
+        "la surface de l’aile est rugueuse",
+        "la déflexion vers le bas incline la portance vers l’arrière",
+        "une onde de choc se forme"
+      ],
+      "ok": 2,
+      "why": "L’inclinaison donne à la force une composante le long de la trajectoire.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Pour une charge elliptique, l’angle induit est…",
+      "opts": [
+        "C<sub>L</sub>/(πAR)",
+        "πAR/C<sub>L</sub>",
+        "C<sub>L</sub> AR",
+        "C<sub>L</sub>²/(πAR)"
+      ],
+      "ok": 0,
+      "why": "En radians, et le même tout le long de l’envergure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Les winglets peuvent réduire la traînée induite. Quel est un coût de leur ajout ?",
+      "opts": [
+        "Une pente de portance plus faible",
+        "Un poids et une traînée de frottement supplémentaires",
+        "La perte de tous les tourbillons d’aile",
+        "Une vitesse du son plus basse"
+      ],
+      "ok": 1,
+      "why": "Le gain doit être plus grand que ces coûts dans les vols que fait l’avion.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "À portance, envergure et e fixes, voler à deux fois la pression dynamique change la force de traînée induite d’un facteur…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "D<sub>i</sub> = L²/(qπeb²), donc elle varie comme 1/q.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Les tourbillons de fuite se forment aux extrémités parce que l’air s’écoule…",
+      "opts": [
+        "du bord de fuite vers le bord d’attaque",
+        "de l’intrados vers l’extrados autour de l’extrémité",
+        "de l’extrados vers l’intrados",
+        "tout droit vers l’arrière seulement"
+      ],
+      "ok": 1,
+      "why": "La pression sous l’aile est plus forte qu’au-dessus.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Faire passer C<sub>L</sub> de 0.4 à 0.8 à AR et e égaux multiplie C<sub>Di</sub> par…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "C<sub>Di</sub> varie comme C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Pour voir combien de traînée induite une plus grande envergure économise, comparez deux ailes qui ont la même…",
+      "opts": [
+        "la portance, la pression dynamique et e",
+        "la vitesse de décrochage seulement",
+        "le nombre de moteurs",
+        "la couleur et l’état de surface"
+      ],
+      "ok": 0,
+      "why": "Alors D<sub>i</sub> = L²/(qπeb²) ne change qu’avec l’envergure b. La traînée totale dépend aussi du frottement, de la traînée de forme et du poids supplémentaire de l’aile plus longue.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ailes finies et traînée induite",
+      "q": "Les ailes à contrefiche utilisent des haubans surtout pour que l’aile puisse être…",
+      "opts": [
+        "plus courte et plus épaisse",
+        "en flèche avant",
+        "plus longue et plus mince",
+        "plus lourde"
+      ],
+      "ok": 2,
+      "why": "Le hauban porte une partie de la charge de flexion.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coefficient de traînée induite",
+      "b": "C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Allongement de l’aile",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Angle induit, charge elliptique",
+      "b": "α<sub>i</sub> = C<sub>L</sub>/(πAR), en radians."
+    },
+    {
+      "f": "Pente de portance de l’aile finie",
+      "b": "Environ a₀/(1 + a₀/(πeAR))."
+    },
+    {
+      "f": "Charge elliptique",
+      "b": "Déflexion uniforme vers le bas et e = 1."
+    },
+    {
+      "f": "Efficacité d’envergure",
+      "b": "e ≤ 1 pour une aile plane."
+    },
+    {
+      "f": "Facteur d’Oswald",
+      "b": "Le e d’une polaire de traînée ; il comprend la traînée visqueuse qui croît avec la portance."
+    },
+    {
+      "f": "Cause de la déflexion vers le bas",
+      "b": "Tourbillons de fuite."
+    },
+    {
+      "f": "Tourbillons de fuite",
+      "b": "L’air qui s’enroule du dessous de l’aile vers le dessus aux extrémités."
+    },
+    {
+      "f": "Doubler AR",
+      "b": "Divise C<sub>Di</sub> par deux à C<sub>L</sub> et e égaux."
+    },
+    {
+      "f": "Traînée induite et vitesse",
+      "b": "Pour une aile à portance et masse volumique de l’air fixes, D<sub>i</sub> varie comme 1/V²."
+    },
+    {
+      "f": "Force de traînée induite",
+      "b": "D<sub>i</sub> = L²/(qπeb²), avec b l’envergure."
+    },
+    {
+      "f": "Modèle de ligne portante",
+      "b": "Un tourbillon lié avec une nappe de tourbillons de fuite."
+    },
+    {
+      "f": "Où s’applique la théorie de la ligne portante",
+      "b": "Ailes droites, AR moyen à élevé, basse vitesse, écoulement attaché."
+    },
+    {
+      "f": "Ce que les winglets échangent",
+      "b": "Moins de traînée induite contre plus de poids et de traînée de frottement."
+    },
+    {
+      "f": "Aile à contrefiche",
+      "b": "Une aile longue et fine soutenue par des contrefiches."
+    },
+    {
+      "f": "Tourbillon lié",
+      "b": "Le tourbillon qui représente l’aile elle-même."
+    },
+    {
+      "f": "Angle d’attaque effectif",
+      "b": "α − α<sub>i</sub>."
+    },
+    {
+      "f": "La traînée induite est-elle visqueuse ?",
+      "b": "Non. Elle vient de l’inclinaison de la portance."
+    },
+    {
+      "f": "Pente de portance 2D et 3D",
+      "b": "Une aile finie a la plus faible."
+    }
+  ]
+}

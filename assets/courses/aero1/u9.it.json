@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Per l’aria (γ = 1.4), T₀/T a M = 1 è…",
+      "opts": [
+        "1.4",
+        "1.2",
+        "2.0",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 + 0.2 × 1² = 1.2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Un flusso supersonico senza perdite accelera in un condotto che è…",
+      "opts": [
+        "convergente",
+        "divergente",
+        "chiuso",
+        "a sezione costante"
+      ],
+      "ok": 1,
+      "why": "dA/A = (M² − 1)dV/V, e M² − 1 è positivo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Attraverso un urto normale a M₁ = 2 in aria, p₂/p₁ è…",
+      "opts": [
+        "1.7",
+        "4.5",
+        "2.0",
+        "7.8"
+      ],
+      "ok": 1,
+      "why": "1 + (2.8/2.4) × (4 − 1) = 4.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "I profili supercritici aiutano i jet a volare in crociera…",
+      "opts": [
+        "indebolendo l’urto sopra l’ala",
+        "eliminando tutta la portanza",
+        "impedendo all’aria di comprimersi",
+        "aumentando la velocità del suono"
+      ],
+      "ok": 0,
+      "why": "Un urto più debole ritarda l’aumento brusco della resistenza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Attraverso un urto normale, la temperatura totale…",
+      "opts": [
+        "diventa nulla",
+        "resta uguale",
+        "diminuisce",
+        "aumenta"
+      ],
+      "ok": 1,
+      "why": "Non si aggiungono calore né lavoro, quindi c<sub>p</sub>T + V²/2 resta invariato.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Attraverso un urto normale, la pressione totale…",
+      "opts": [
+        "diminuisce",
+        "raddoppia",
+        "aumenta",
+        "resta uguale"
+      ],
+      "ok": 0,
+      "why": "L’entropia aumenta, e questo abbassa la pressione totale.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Un urto obliquo con M₁ = 2.4 e β = 30° ha un numero di Mach normale di…",
+      "opts": [
+        "2.08",
+        "0.60",
+        "1.20",
+        "2.40"
+      ],
+      "ok": 2,
+      "why": "M<sub>n1</sub> = 2.4 × sin 30° = 1.20.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Dietro un urto obliquo debole, il flusso di solito è…",
+      "opts": [
+        "sempre subsonico",
+        "fermo",
+        "in moto all’indietro",
+        "ancora supersonico"
+      ],
+      "ok": 3,
+      "why": "Solo la componente perpendicolare all’urto diventa subsonica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Un’espansione di Prandtl–Meyer avviene quando un flusso supersonico…",
+      "opts": [
+        "gira verso sé stesso",
+        "rallenta sotto M = 1",
+        "gira allontanandosi da sé stesso",
+        "incontra un corpo tozzo"
+      ],
+      "ok": 2,
+      "why": "Girare verso sé stesso produce invece un urto.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Attraverso un’espansione di Prandtl–Meyer, la pressione totale…",
+      "opts": [
+        "aumenta bruscamente",
+        "diminuisce bruscamente",
+        "scende a zero",
+        "resta uguale"
+      ],
+      "ok": 3,
+      "why": "L’espansione è isentropica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Attraverso un’espansione di Prandtl–Meyer, il numero di Mach…",
+      "opts": [
+        "aumenta",
+        "resta uguale",
+        "scende a 1",
+        "diminuisce"
+      ],
+      "ok": 0,
+      "why": "La pressione statica, la temperatura e la densità calano quando il flusso accelera.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "La gola di un ugello raggiunge M = 1 solo quando…",
+      "opts": [
+        "la contropressione è abbastanza bassa da strozzarlo",
+        "l’ingresso è supersonico",
+        "l’ugello è molto lungo",
+        "il gas è riscaldato"
+      ],
+      "ok": 0,
+      "why": "Con una contropressione più alta, tutto l’ugello resta subsonico.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Un rapporto di aree A/A* = 1.5 in flusso isentropico corrisponde a…",
+      "opts": [
+        "un solo numero di Mach",
+        "un numero di Mach subsonico e uno supersonico",
+        "solo M = 1.5",
+        "nessun numero di Mach"
+      ],
+      "ok": 1,
+      "why": "Ogni A/A* maggiore di 1 ha due soluzioni.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "La regola secondo cui l’aria è incomprimibile sotto circa M = 0.3 si basa su variazioni di densità inferiori a circa…",
+      "opts": [
+        "0.05%",
+        "30%",
+        "50%",
+        "5%"
+      ],
+      "ok": 3,
+      "why": "1.018^2.5 = 1.046, una variazione di circa 4.6%.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Il numero di Mach critico è il numero di Mach della corrente libera al quale…",
+      "opts": [
+        "l’ala stalla",
+        "tutto il flusso è supersonico",
+        "la resistenza diventa zero",
+        "qualche punto sul corpo raggiunge per primo M = 1"
+      ],
+      "ok": 3,
+      "why": "Gli urti e l’aumento brusco di resistenza arrivano a valori un po’ più alti.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Rispetto al numero di Mach critico, il numero di Mach di divergenza di resistenza di solito è…",
+      "opts": [
+        "un po’ più alto",
+        "esattamente 1",
+        "zero",
+        "molto più basso"
+      ],
+      "ok": 0,
+      "why": "Un debole flusso supersonico locale aggiunge all’inizio poca resistenza.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Per l’aria a M = 2, p₀/p è circa…",
+      "opts": [
+        "4.5",
+        "1.7",
+        "7.8",
+        "1.8"
+      ],
+      "ok": 2,
+      "why": "1.8^3.5 = 7.82.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Per M₁ = 2 in aria, il numero di Mach dietro un urto normale è…",
+      "opts": [
+        "0.50",
+        "1.41",
+        "1.00",
+        "0.58"
+      ],
+      "ok": 3,
+      "why": "M₂ = √(1.8/5.4) = 0.577.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "Se un cuneo fa girare un flusso supersonico più del massimo angolo di attacco dell’urto, l’urto…",
+      "opts": [
+        "diventa un’espansione",
+        "scompare",
+        "si stacca e si pone davanti al cuneo",
+        "entra nel cuneo"
+      ],
+      "ok": 2,
+      "why": "Si forma allora davanti un urto a prua curvo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso comprimibile: relazioni isentropiche e onde d’urto",
+      "q": "L’aria scorre a M = 1.5 con ν = 11.9°. Dopo aver girato di 10° allontanandosi da sé stessa, ν è…",
+      "opts": [
+        "1.9°",
+        "119°",
+        "21.9°",
+        "10.0°"
+      ],
+      "ok": 2,
+      "why": "θ = ν(M₂) − ν(M₁), quindi ν(M₂) = 11.9 + 10 = 21.9°.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rapporto di temperatura totale",
+      "b": "T₀/T = 1 + 0.2M², per l’aria."
+    },
+    {
+      "f": "Rapporto di pressione totale",
+      "b": "p₀/p = (1 + 0.2M²)^3.5, aria isentropica."
+    },
+    {
+      "f": "Relazione area–velocità",
+      "b": "dA/A = (M² − 1)dV/V."
+    },
+    {
+      "f": "Ugello strozzato",
+      "b": "M = 1 nella gola; serve una contropressione abbastanza bassa."
+    },
+    {
+      "f": "A/A* maggiore di 1",
+      "b": "Due numeri di Mach: uno subsonico, uno supersonico."
+    },
+    {
+      "f": "A/A* a M = 2",
+      "b": "1.6875, per l’aria."
+    },
+    {
+      "f": "Urto normale a M₁ = 2",
+      "b": "M₂ = 0.577, p₂/p₁ = 4.5."
+    },
+    {
+      "f": "Urto normale: ciò che resta uguale",
+      "b": "La temperatura totale."
+    },
+    {
+      "f": "Urto normale: ciò che diminuisce",
+      "b": "Il numero di Mach e la pressione totale."
+    },
+    {
+      "f": "Urto obliquo",
+      "b": "Usa M₁ sin β nelle relazioni dell’urto normale."
+    },
+    {
+      "f": "M₂ dietro un urto obliquo",
+      "b": "M<sub>n2</sub>/sin(β − θ)."
+    },
+    {
+      "f": "Urto staccato",
+      "b": "Si forma quando la svolta è troppo grande per un urto attaccato."
+    },
+    {
+      "f": "Espansione di Prandtl–Meyer",
+      "b": "Svolta isentropica che si allontana dal flusso; M aumenta, p diminuisce."
+    },
+    {
+      "f": "Angolo di svolta in un’espansione",
+      "b": "θ = ν(M₂) − ν(M₁)."
+    },
+    {
+      "f": "ν a M = 1",
+      "b": "Zero."
+    },
+    {
+      "f": "ν a M = 2",
+      "b": "26.38°, per l’aria."
+    },
+    {
+      "f": "Regola pratica di incomprimibilità",
+      "b": "M inferiore a circa 0.3."
+    },
+    {
+      "f": "Numero di Mach critico, a parole",
+      "b": "Primo M = 1 locale sul corpo."
+    },
+    {
+      "f": "Numero di Mach di divergenza di resistenza",
+      "b": "Dove la resistenza inizia a salire bruscamente; un po’ sopra il critico."
+    },
+    {
+      "f": "Modi per ritardare l’aumento di resistenza",
+      "b": "La freccia dell’ala e i profili supercritici."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Un flusso è irrotazionale quando…",
+      "opts": [
+        "la sua densità è costante",
+        "la sua velocità è costante",
+        "non ha pressione",
+        "la sua vorticità è zero"
+      ],
+      "ok": 3,
+      "why": "ω = ∇ × V = 0 significa che le particelle di fluido non ruotano su sé stesse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Il teorema di Kutta–Joukowski dà la portanza per unità di apertura come…",
+      "opts": [
+        "½ρ∞V∞²",
+        "ρ∞V∞²Γ",
+        "ρ∞V∞Γ",
+        "Γ/(ρ∞V∞)"
+      ],
+      "ok": 2,
+      "why": "Vale per un flusso 2D stazionario, non viscoso e incomprimibile.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "In un flusso ideale, il C<sub>p</sub> più basso su un cilindro senza portanza è…",
+      "opts": [
+        "−3",
+        "−4",
+        "−1",
+        "0"
+      ],
+      "ok": 0,
+      "why": "A θ = 90° la velocità sulla superficie è 2V∞, quindi C<sub>p</sub> = 1 − 4 = −3.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Un flusso uniforme più una doppietta modellano il flusso attorno a…",
+      "opts": [
+        "una sfera",
+        "una lastra piana",
+        "un profilo con curvatura",
+        "un cilindro circolare"
+      ],
+      "ok": 3,
+      "why": "Con l’intensità giusta, un cerchio diventa una linea di corrente.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Questo corso percorre la curva in senso antiorario e scrive Γ = −∮V·ds. Un vortice orario ha allora un Γ…",
+      "opts": [
+        "che dipende da r",
+        "positivo",
+        "negativo",
+        "uguale a zero"
+      ],
+      "ok": 1,
+      "why": "V·ds è negativo lungo la curva, e il segno meno rende Γ positivo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Per un vortice con Γ = 12 m²/s, il valore di V<sub>θ</sub> con segno a r = 2 m (θ antiorario) è circa…",
+      "opts": [
+        "−6.0 m/s",
+        "−0.95 m/s",
+        "+0.95 m/s",
+        "+1.9 m/s"
+      ],
+      "ok": 1,
+      "why": "V<sub>θ</sub> = −Γ/(2πr) = −12/(4π) = −0.95 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Con la curva percorsa in senso antiorario, il teorema di Stokes rende Γ uguale…",
+      "opts": [
+        "al doppio della vorticità al suo centro",
+        "a zero in ogni flusso",
+        "al flusso di vorticità che la attraversa",
+        "al flusso di vorticità che la attraversa, cambiato di segno"
+      ],
+      "ok": 3,
+      "why": "Il segno meno viene dalla definizione Γ = −∮V·ds.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Perché si possono sommare i flussi potenziali elementari?",
+      "opts": [
+        "L’aria è viscosa",
+        "La pressione è lineare con la velocità",
+        "L’equazione di Laplace è lineare",
+        "I flussi non si sovrappongono mai"
+      ],
+      "ok": 2,
+      "why": "Anche la somma di due soluzioni di un’equazione lineare e omogenea è una soluzione.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Le linee in cui la funzione di corrente ψ è costante sono…",
+      "opts": [
+        "linee a pressione costante",
+        "onde d’urto",
+        "linee a velocità costante",
+        "linee di corrente"
+      ],
+      "ok": 3,
+      "why": "Nessun flusso attraversa una linea a ψ costante.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Il paradosso di d’Alembert è che il flusso ideale prevede…",
+      "opts": [
+        "resistenza nulla su un corpo chiuso",
+        "nessun flusso attorno al corpo",
+        "pressione negativa ovunque",
+        "portanza infinita ad angolo zero"
+      ],
+      "ok": 0,
+      "why": "La resistenza reale viene dalla viscosità, dalle scie, dai vortici di scia o dagli urti.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Un corpo al livello del mare (1.225 kg/m³), in una corrente di 40 m/s, ha Γ = 10 m²/s. La sua portanza per metro è…",
+      "opts": [
+        "490 N/m",
+        "980 N/m",
+        "49 N/m",
+        "400 N/m"
+      ],
+      "ok": 0,
+      "why": "L′ = 1.225 × 40 × 10 = 490 N/m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "φ = x² + y² è un potenziale valido per un flusso incomprimibile?",
+      "opts": [
+        "No, ∇²φ = 2",
+        "Sì, ∇²φ = 0",
+        "No, ∇²φ = 4",
+        "Sì, per qualsiasi flusso"
+      ],
+      "ok": 2,
+      "why": "2 + 2 = 4, che non è zero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "La velocità indotta da un vortice puntiforme varia con la distanza come…",
+      "opts": [
+        "r",
+        "resta costante",
+        "1/r²",
+        "1/r"
+      ],
+      "ok": 3,
+      "why": "Velocità = |Γ|/(2πr).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Su un cilindro senza portanza in un flusso ideale, C<sub>p</sub> nel punto di ristagno anteriore è…",
+      "opts": [
+        "−3",
+        "1",
+        "4",
+        "0"
+      ],
+      "ok": 1,
+      "why": "Lì sin θ = 0, quindi C<sub>p</sub> = 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Dove il flusso ideale attorno a un cilindro concorda meglio con quello reale?",
+      "opts": [
+        "nella scia",
+        "da nessuna parte",
+        "sulla parte anteriore, dove il flusso è attaccato",
+        "nel punto di ristagno posteriore"
+      ],
+      "ok": 2,
+      "why": "A valle del punto di separazione la pressione reale è molto diversa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "La vorticità è uguale…",
+      "opts": [
+        "alla velocità locale",
+        "alla metà della velocità di rotazione locale",
+        "al doppio della velocità di rotazione locale",
+        "alla pressione locale"
+      ],
+      "ok": 2,
+      "why": "Per una rotazione rigida con velocità Ω, |∇ × V| = 2Ω.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "In 2D, la funzione di corrente dà la velocità come…",
+      "opts": [
+        "u = ∂ψ/∂y, v = −∂ψ/∂x",
+        "u = ψ/y, v = ψ/x",
+        "u = ∂ψ/∂x, v = ∂ψ/∂y",
+        "u = −∂ψ/∂x, v = ∂ψ/∂y"
+      ],
+      "ok": 0,
+      "why": "Questa forma soddisfa automaticamente la continuità.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "La circolazione attorno a una sezione alare portante significa che…",
+      "opts": [
+        "l’ala stessa ruota",
+        "l’integrale di linea della velocità attorno a essa non è zero",
+        "le particelle d’aria girano attorno all’ala",
+        "il flusso è supersonico"
+      ],
+      "ok": 1,
+      "why": "È un valore netto. Ogni particella passa comunque da davanti a dietro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Raddoppiare la circolazione a parità di velocità e densità moltiplica la portanza per unità di apertura per…",
+      "opts": [
+        "2",
+        "√2",
+        "1/2",
+        "4"
+      ],
+      "ok": 0,
+      "why": "L′ = ρ∞V∞Γ è proporzionale a Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso potenziale e teorema di Kutta–Joukowski",
+      "q": "Il flusso da una sorgente di intensità Λ ha una velocità radiale di…",
+      "opts": [
+        "2πrΛ",
+        "Λ/(2πr)",
+        "Λ/r²",
+        "Λr"
+      ],
+      "ok": 1,
+      "why": "La stessa portata in volume Λ attraversa ogni cerchio di circonferenza 2πr.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foiltrn/",
+      "srcName": "NASA Glenn: Lift from flow turning"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vorticità",
+      "b": "ω = ∇ × V, il doppio della velocità di rotazione locale."
+    },
+    {
+      "f": "Circolazione",
+      "b": "Γ = −∮V·ds, curva in senso antiorario; il verso orario è positivo."
+    },
+    {
+      "f": "Il teorema di Stokes qui",
+      "b": "Γ = il flusso di vorticità attraverso la curva, cambiato di segno."
+    },
+    {
+      "f": "Potenziale di velocità",
+      "b": "V = ∇φ, quando ω = 0."
+    },
+    {
+      "f": "Equazione di Laplace",
+      "b": "∇²φ = 0 per un flusso irrotazionale e incomprimibile."
+    },
+    {
+      "f": "Sovrapposizione",
+      "b": "Le soluzioni di un’equazione lineare e omogenea si possono sommare."
+    },
+    {
+      "f": "Funzione di corrente",
+      "b": "u = ∂ψ/∂y, v = −∂ψ/∂x."
+    },
+    {
+      "f": "Flusso di una sorgente",
+      "b": "V<sub>r</sub> = Λ/(2πr)."
+    },
+    {
+      "f": "Vortice puntiforme, con segno",
+      "b": "V<sub>θ</sub> = −Γ/(2πr), θ antiorario."
+    },
+    {
+      "f": "Vortice puntiforme, modulo della velocità",
+      "b": "|Γ|/(2πr)."
+    },
+    {
+      "f": "Doppietta",
+      "b": "Una sorgente e un pozzo avvicinati mantenendo costante intensità × distanza."
+    },
+    {
+      "f": "Velocità sulla superficie di un cilindro",
+      "b": "2V∞|sin θ|, ideale e senza portanza."
+    },
+    {
+      "f": "Pressione su un cilindro",
+      "b": "C<sub>p</sub> = 1 − 4 sin²θ, ideale e senza portanza."
+    },
+    {
+      "f": "Dove C<sub>p</sub> = 0 su un cilindro",
+      "b": "θ = 30°, 150°, 210° e 330°."
+    },
+    {
+      "f": "Teorema di Kutta–Joukowski",
+      "b": "L′ = ρ∞V∞Γ, flusso ideale 2D stazionario."
+    },
+    {
+      "f": "Paradosso di d’Alembert",
+      "b": "Il flusso ideale non prevede alcuna resistenza."
+    },
+    {
+      "f": "Flusso irrotazionale",
+      "b": "Le particelle non ruotano su sé stesse: ω = 0."
+    },
+    {
+      "f": "Linea di corrente",
+      "b": "Una linea che in ogni punto segue la velocità."
+    },
+    {
+      "f": "Cilindro con un vortice",
+      "b": "Flusso uniforme + doppietta + vortice: genera portanza."
+    },
+    {
+      "f": "Limite del flusso potenziale",
+      "b": "Buono dove il flusso è attaccato; non ha resistenza d’attrito né stallo."
+    }
+  ]
+}

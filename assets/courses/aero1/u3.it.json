@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Per un flusso incomprimibile, l’equazione di continuità diventa…",
+      "opts": [
+        "∇×V = 0",
+        "∇·V = 0",
+        "dp/dx = 0",
+        "∇²p = 0"
+      ],
+      "ok": 1,
+      "why": "Con densità costante, da un punto esce tanto volume quanto ne entra.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Un rilievo della scia ricava la resistenza…",
+      "opts": [
+        "dalla perdita di quantità di moto nella scia",
+        "dalla portanza del corpo",
+        "dal peso del corpo",
+        "dalla temperatura della scia"
+      ],
+      "ok": 0,
+      "why": "La quantità di moto che l’aria perde ogni secondo è uguale alla resistenza, una volta recuperata la pressione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "A densità e area del disco fisse, la potenza ideale in volo a punto fisso cresce con la spinta come…",
+      "opts": [
+        "T²",
+        "T^1.5",
+        "√T",
+        "T"
+      ],
+      "ok": 1,
+      "why": "P = T^(3/2)/√(2ρA).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "L’equazione di Eulero applica la seconda legge di Newton a una particella di fluido che non ha…",
+      "opts": [
+        "massa",
+        "forze di pressione",
+        "accelerazione",
+        "forze viscose"
+      ],
+      "ok": 3,
+      "why": "Su di essa agiscono solo la pressione e la gravità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Aria a 1.2 kg/m³ scorre a 10 m/s attraverso 0.5 m². La portata in massa è…",
+      "opts": [
+        "0.6 kg/s",
+        "6.0 kg/s",
+        "12 kg/s",
+        "5.0 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1.2 × 0.5 × 10 = 6.0 kg/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Un volume di controllo è…",
+      "opts": [
+        "il volume dell’ala",
+        "una regione scelta che il fluido può attraversare",
+        "una regione in cui la pressione è zero",
+        "una porzione fissa dello stesso fluido"
+      ],
+      "ok": 1,
+      "why": "Sommiamo ciò che attraversa la sua superficie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Raddoppiare l’area del disco, a parità di spinta e densità, moltiplica la potenza ideale in volo a punto fisso per…",
+      "opts": [
+        "1.41",
+        "2.00",
+        "0.71",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "P varia come 1/√A, e 1/√2 = 0.707.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Un getto di 3 kg/s a 20 m/s colpisce perpendicolarmente una lastra piana e se ne va lungo la lastra. La forza sulla lastra è…",
+      "opts": [
+        "6.7 N",
+        "30 N",
+        "60 N",
+        "120 N"
+      ],
+      "ok": 2,
+      "why": "Tutta la quantità di moto in avanti del getto va persa: F = ṁV = 3 × 20 = 60 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Senza calore né lavoro in un flusso stazionario, quale grandezza resta costante lungo il flusso (orizzontale)?",
+      "opts": [
+        "solo V²/2",
+        "h − V²/2",
+        "p + V",
+        "h + V²/2"
+      ],
+      "ok": 3,
+      "why": "È l’equazione dell’energia per flusso stazionario.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "L’aria accelera senza calore né lavoro. La sua temperatura statica…",
+      "opts": [
+        "diminuisce",
+        "aumenta",
+        "raddoppia",
+        "resta uguale"
+      ],
+      "ok": 0,
+      "why": "T₀ = T + V²/(2c<sub>p</sub>) resta costante, quindi T cala quando V cresce.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Aria a 280 K si muove a 100 m/s (c<sub>p</sub> = 1004.5 J/(kg·K)). La sua temperatura totale è circa…",
+      "opts": [
+        "280 K",
+        "290 K",
+        "330 K",
+        "285 K"
+      ],
+      "ok": 3,
+      "why": "100²/(2 × 1004.5) = 4.98 K, quindi T₀ = 285 K.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "Il flusso 2D V = (2x, −2y) è incomprimibile?",
+      "opts": [
+        "No, ∇·V = 4",
+        "Solo nell’origine",
+        "Sì, ∇·V = 0",
+        "No, ∇·V = 2"
+      ],
+      "ok": 2,
+      "why": "∂(2x)/∂x + ∂(−2y)/∂y = 2 − 2 = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "La formula semplice della scia D′ = ρ∫u(V∞ − u)dy richiede una sezione di misura in cui…",
+      "opts": [
+        "il corpo tocca la sonda",
+        "il flusso è supersonico",
+        "la pressione è tornata a quella ambiente",
+        "la velocità nella scia è zero"
+      ],
+      "ok": 2,
+      "why": "Più vicino al corpo bisogna aggiungere le forze di pressione al bilancio di quantità di moto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "In un flusso stazionario, una particella di fluido…",
+      "opts": [
+        "può comunque accelerare mentre si muove",
+        "non cambia mai velocità",
+        "si muove sempre in linea retta",
+        "non ha quantità di moto"
+      ],
+      "ok": 0,
+      "why": "La velocità in ogni punto è fissa, ma può cambiare da un punto all’altro.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "La cifra di merito di un rotore confronta…",
+      "opts": [
+        "la velocità all’estremità della pala e quella del suono",
+        "la portanza e la resistenza in crociera",
+        "il peso della batteria e quello del motore",
+        "la potenza ideale e quella reale all’albero in volo a punto fisso"
+      ],
+      "ok": 3,
+      "why": "È la potenza ideale in volo a punto fisso divisa per la potenza reale all’albero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "La teoria ideale della quantità di moto per il volo a punto fisso suppone che il rotore sia…",
+      "opts": [
+        "isolato e lontano dal suolo",
+        "dentro un condotto",
+        "in salita rapida",
+        "molto vicino al suolo"
+      ],
+      "ok": 0,
+      "why": "L’effetto suolo e i rotori vicini cambiano il flusso indotto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "A parità di spinta e area del disco, la potenza ideale in volo a punto fisso in aria con 1/4 della densità è…",
+      "opts": [
+        "4 volte più grande",
+        "la stessa",
+        "pari alla metà",
+        "2 volte più grande"
+      ],
+      "ok": 3,
+      "why": "P varia come 1/√ρ, e √4 = 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "La velocità indotta ideale al disco di un rotore in volo a punto fisso è…",
+      "opts": [
+        "√(T/(2ρA))",
+        "√(2T/(ρA))",
+        "2T/(ρA)",
+        "T/(2ρA)"
+      ],
+      "ok": 0,
+      "why": "Segue da T = 2ρAv².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "In un flusso stazionario, la forza netta sul fluido in un volume di controllo è uguale…",
+      "opts": [
+        "all’energia che entra",
+        "alla quantità di moto netta che esce ogni secondo",
+        "alla massa al suo interno",
+        "alla pressione al suo centro"
+      ],
+      "ok": 1,
+      "why": "È l’equazione della quantità di moto in forma integrale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "Leggi di conservazione: massa, quantità di moto ed energia; volumi di controllo e teoria della quantità di moto",
+      "q": "La derivata sostanziale D/Dt dà il tasso di variazione…",
+      "opts": [
+        "come media su un anno",
+        "visto solo in un punto fisso",
+        "visto muovendosi con una particella di fluido",
+        "della posizione dell’ala"
+      ],
+      "ok": 2,
+      "why": "Somma la variazione in un punto a quella dovuta allo spostamento in un altro luogo.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Portata in massa",
+      "b": "ṁ = ρAV, per densità uniforme e V velocità media perpendicolare alla sezione. In generale ṁ = ∫ρV<sub>n</sub> dA."
+    },
+    {
+      "f": "Continuità incomprimibile",
+      "b": "∇·V = 0."
+    },
+    {
+      "f": "Equazione della quantità di moto per flusso stazionario",
+      "b": "ΣF = quantità di moto netta che esce ogni secondo."
+    },
+    {
+      "f": "Equazione di Eulero",
+      "b": "ρ DV/Dt = −∇p + ρg, senza viscosità."
+    },
+    {
+      "f": "Resistenza di scia per unità di apertura",
+      "b": "D′ = ρ∫u(V∞ − u)dy, per flusso 2D stazionario e incomprimibile, con la pressione della scia tornata a quella ambiente e nessuna forza netta sui lati lontani."
+    },
+    {
+      "f": "Equazione dell’energia per flusso stazionario",
+      "b": "q − w<sub>s</sub> = Δ(h + V²/2 + gz), per unità di massa."
+    },
+    {
+      "f": "Temperatura totale",
+      "b": "T₀ = T + V²/(2c<sub>p</sub>)."
+    },
+    {
+      "f": "c<sub>p</sub> dell’aria",
+      "b": "1004.5 J/(kg·K), da 3.5R."
+    },
+    {
+      "f": "Velocità indotta in volo a punto fisso",
+      "b": "v = √(T/(2ρA))."
+    },
+    {
+      "f": "Potenza ideale in volo a punto fisso",
+      "b": "P = T^(3/2)/√(2ρA)."
+    },
+    {
+      "f": "Spinta raddoppiata in volo a punto fisso",
+      "b": "La potenza ideale è 2.83 volte più grande."
+    },
+    {
+      "f": "Cifra di merito",
+      "b": "Potenza ideale in volo a punto fisso divisa per la potenza reale all’albero."
+    },
+    {
+      "f": "Volume di controllo",
+      "b": "Una regione scelta con flusso attraverso la sua superficie."
+    },
+    {
+      "f": "Descrizione euleriana",
+      "b": "Osservare ciò che accade in punti fissi."
+    },
+    {
+      "f": "Descrizione lagrangiana",
+      "b": "Seguire ogni particella."
+    },
+    {
+      "f": "Derivata sostanziale",
+      "b": "Tasso di variazione visto da una particella in moto."
+    },
+    {
+      "f": "Getto su una lastra piana",
+      "b": "F = ρAV², quando il getto se ne va lungo la lastra."
+    },
+    {
+      "f": "Accelerazione convettiva",
+      "b": "Variazione di velocità dovuta allo spostamento in un altro luogo, anche in un flusso stazionario."
+    },
+    {
+      "f": "Tubo di flusso",
+      "b": "Un tubo formato da linee di corrente; nessun flusso ne attraversa i lati."
+    },
+    {
+      "f": "Rotore più grande, stessa spinta",
+      "b": "Meno potenza indotta."
+    }
+  ]
+}

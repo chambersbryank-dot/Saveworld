@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Dans la théorie des profils minces, la pente de portance est…",
+      "opts": [
+        "2π par degré",
+        "π par radian",
+        "2π par radian",
+        "4π par radian"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), avec les angles en radians.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Une cambrure positive ordinaire rend l’angle de portance nulle…",
+      "opts": [
+        "négatif",
+        "nul",
+        "positif",
+        "45°"
+      ],
+      "ok": 0,
+      "why": "Le profil porte déjà à α = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Dans la théorie des profils minces, le centre aérodynamique est…",
+      "opts": [
+        "le quart de corde",
+        "la mi-corde",
+        "le bord d’attaque",
+        "le bord de fuite"
+      ],
+      "ok": 0,
+      "why": "Le moment autour de c/4 ne change pas avec α.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "La théorie des profils minces remplace le profil par…",
+      "opts": [
+        "une seule source",
+        "une couche limite épaisse",
+        "une nappe tourbillonnaire sur la ligne de cambrure",
+        "une rangée d’ondes de choc"
+      ],
+      "ok": 2,
+      "why": "La nappe est choisie pour que la ligne de cambrure soit une ligne de courant.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Pour un profil mince symétrique, c<sub>l</sub> à α = 3° vaut environ…",
+      "opts": [
+        "0.52",
+        "0.33",
+        "18.8",
+        "0.11"
+      ],
+      "ok": 1,
+      "why": "2π × 0.05236 = 0.329.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Une pente de portance de 2π par radian vaut environ…",
+      "opts": [
+        "0.01 par degré",
+        "6.28 par degré",
+        "0.11 par degré",
+        "0.57 par degré"
+      ],
+      "ok": 2,
+      "why": "2π × π/180 = 0.1097 par degré.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Dans un modèle à nappe tourbillonnaire, la condition de Kutta exige qu’au bord de fuite…",
+      "opts": [
+        "γ est infini",
+        "γ = 0",
+        "la corde est nulle",
+        "M = 1"
+      ],
+      "ok": 1,
+      "why": "Alors l’écoulement quitte les deux côtés de façon lisse, à la même vitesse.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Pour un profil mince symétrique qui porte, le moment autour du quart de corde est…",
+      "opts": [
+        "nul",
+        "+c<sub>l</sub>/4",
+        "−c<sub>l</sub>/4",
+        "2π"
+      ],
+      "ok": 0,
+      "why": "La portance agit en c/4, donc elle n’a pas de bras de levier autour de ce point.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Pour un profil mince symétrique avec c<sub>l</sub> = 0.8, c<sub>m</sub> autour du bord d’attaque est…",
+      "opts": [
+        "−0.20",
+        "−0.80",
+        "+0.20",
+        "0"
+      ],
+      "ok": 0,
+      "why": "c<sub>m,LE</sub> = −c<sub>l</sub>/4 = −0.20, à piquer.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Dans la théorie des profils minces, ajouter de la cambrure change la courbe de portance en…",
+      "opts": [
+        "doubler sa pente",
+        "la rendre courbe",
+        "supprimer le décrochage",
+        "la décaler vers un angle de portance nulle plus bas"
+      ],
+      "ok": 3,
+      "why": "La pente reste 2π par radian.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Que ne peut PAS prédire la théorie des profils minces ?",
+      "opts": [
+        "L’angle de portance nulle",
+        "L’effet de la cambrure",
+        "La pente de portance",
+        "L’angle de décrochage"
+      ],
+      "ok": 3,
+      "why": "Elle n’a pas de viscosité, donc l’écoulement ne se sépare jamais.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Un profil mince a α<sub>L=0</sub> = −2°. À α = 3°, son c<sub>l</sub> vaut environ…",
+      "opts": [
+        "0.33",
+        "0.11",
+        "0.22",
+        "0.55"
+      ],
+      "ok": 3,
+      "why": "2π × 5° en radians = 2π × 0.08727 = 0.548.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Quel α donne c<sub>l</sub> = 0.6 sur un profil mince symétrique ?",
+      "opts": [
+        "3.0°",
+        "5.5°",
+        "0.6°",
+        "10.9°"
+      ],
+      "ok": 1,
+      "why": "0.6/(2π) = 0.0955 rad = 5.47°.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Les méthodes de panneaux seules marchent le mieux pour…",
+      "opts": [
+        "un écoulement attaché avec des couches limites minces",
+        "de fortes ondes de choc",
+        "un écoulement dans un sillage",
+        "des ailes entièrement décrochées"
+      ],
+      "ok": 0,
+      "why": "Elles résolvent l’écoulement potentiel non visqueux et ont besoin de modèles supplémentaires pour le reste.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "La substitution x = c(1 − cos θ)/2 place le bord d’attaque à…",
+      "opts": [
+        "θ = 2π",
+        "θ = 0",
+        "θ = π",
+        "θ = π/2"
+      ],
+      "ok": 1,
+      "why": "cos 0 = 1 donne x = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "À travers une nappe tourbillonnaire, qu’est-ce qui saute ?",
+      "opts": [
+        "La masse volumique de l’air",
+        "La température de l’air",
+        "La vitesse à travers la nappe",
+        "La vitesse le long de la nappe"
+      ],
+      "ok": 3,
+      "why": "L’intensité γ égale le saut de vitesse tangentielle.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Quand le c<sub>l</sub> d’un profil à cambrure positive tend vers zéro, son centre de pression…",
+      "opts": [
+        "reste au quart de corde",
+        "s’arrête à mi-corde",
+        "recule loin vers l’arrière",
+        "va au bord d’attaque"
+      ],
+      "ok": 2,
+      "why": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub> croît sans limite quand c<sub>m,c/4</sub> est négatif.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "La théorie des profils minces suppose que l’écoulement est…",
+      "opts": [
+        "entièrement turbulent",
+        "séparé",
+        "non visqueux et incompressible",
+        "supersonique"
+      ],
+      "ok": 2,
+      "why": "Elle suppose aussi de petits angles, une petite cambrure et une faible épaisseur.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "La circulation totale d’une nappe tourbillonnaire le long de la corde est…",
+      "opts": [
+        "∫γ² ds",
+        "∫γ ds",
+        "γ/c",
+        "dγ/ds"
+      ],
+      "ok": 1,
+      "why": "Additionner l’intensité de la nappe donne Γ, et L′ = ρVΓ.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Théorie des profils minces",
+      "q": "Pour utiliser c<sub>l</sub> = 2πα avec α = 6°, d’abord…",
+      "opts": [
+        "multiplier 6 par 2π",
+        "prendre le sinus de 2π",
+        "changer 6° en 6 rad",
+        "changer 6° en 0.105 rad"
+      ],
+      "ok": 3,
+      "why": "6 × π/180 = 0.1047 rad.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coefficient de portance du profil mince",
+      "b": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), α en radians."
+    },
+    {
+      "f": "Pente de portance par degré",
+      "b": "0.1097."
+    },
+    {
+      "f": "Pente de portance par radian",
+      "b": "2π = 6.28."
+    },
+    {
+      "f": "Nappe tourbillonnaire",
+      "b": "Une ligne de tourbillons ; la vitesse tangentielle saute de γ à travers elle."
+    },
+    {
+      "f": "Condition de Kutta pour une nappe",
+      "b": "γ = 0 au bord de fuite."
+    },
+    {
+      "f": "Transformation de Glauert",
+      "b": "x = c(1 − cos θ)/2."
+    },
+    {
+      "f": "Profil symétrique, c<sub>m,c/4</sub>",
+      "b": "Zéro."
+    },
+    {
+      "f": "Profil symétrique, c<sub>m,LE</sub>",
+      "b": "−c<sub>l</sub>/4."
+    },
+    {
+      "f": "Centre aérodynamique dans cette théorie",
+      "b": "Quart de corde, avec ou sans cambrure."
+    },
+    {
+      "f": "Ce que fait la cambrure",
+      "b": "Décale l’angle de portance nulle et ajoute un moment constant autour de c/4."
+    },
+    {
+      "f": "c<sub>m,c/4</sub> d’après la série",
+      "b": "−(π/4)(A₁ − A₂)."
+    },
+    {
+      "f": "c<sub>l</sub> d’après la série",
+      "b": "π(2A₀ + A₁)."
+    },
+    {
+      "f": "Centre de pression à partir de c<sub>m</sub>",
+      "b": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub>, pour c<sub>l</sub> non nul."
+    },
+    {
+      "f": "Ce que suppose la théorie des profils minces",
+      "b": "Profil mince, petite cambrure et petit angle, non visqueux, incompressible, attaché, 2D."
+    },
+    {
+      "f": "Ce qu’elle ne peut pas prédire",
+      "b": "Le décrochage et la traînée visqueuse."
+    },
+    {
+      "f": "Méthode des panneaux",
+      "b": "Beaucoup de panneaux de sources ou de tourbillons sur la surface réelle, résolus numériquement."
+    },
+    {
+      "f": "Limites des méthodes de panneaux",
+      "b": "Pas de séparation, de frottement ni de chocs sans modèles ajoutés."
+    },
+    {
+      "f": "Circulation d’une nappe",
+      "b": "Γ = ∫γ ds."
+    },
+    {
+      "f": "5° en radians",
+      "b": "0.0873."
+    },
+    {
+      "f": "Cambrure positive, signes habituels",
+      "b": "α<sub>L=0</sub> négatif et c<sub>m,c/4</sub> à piquer."
+    }
+  ]
+}

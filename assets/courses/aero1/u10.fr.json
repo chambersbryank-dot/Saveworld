@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec une polaire de traînée parabolique et un poids fixe, la traînée en vol horizontal est la plus faible là où…",
+      "opts": [
+        "l’aile décroche",
+        "la traînée parasite est nulle",
+        "la traînée induite est nulle",
+        "la traînée parasite égale la traînée induite"
+      ],
+      "ok": 3,
+      "why": "L’une diminue avec la vitesse tandis que l’autre augmente, et la somme est minimale là où elles sont égales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "En plané permanent dans l’air immobile sans poussée, la finesse (rapport de plané) égale…",
+      "opts": [
+        "L/D",
+        "W/S",
+        "D/L",
+        "C<sub>L</sub>"
+      ],
+      "ok": 0,
+      "why": "tan γ = D/L, donc la distance sur la hauteur vaut L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec V, c et le rapport des poids fixes, la distance franchissable de Breguet pour un réacteur est proportionnelle à…",
+      "opts": [
+        "D/L",
+        "(L/D)²",
+        "L/D",
+        "C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Dans la polaire de traînée, K égale…",
+      "opts": [
+        "πeAR",
+        "1/(πeAR)",
+        "C<sub>D0</sub>/C<sub>L</sub>",
+        "e/(πAR)"
+      ],
+      "ok": 1,
+      "why": "Il multiplie C<sub>L</sub>² pour donner la traînée due à la portance.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec C<sub>D0</sub> = 0.02 et K = 0.05, C<sub>D</sub> à C<sub>L</sub> = 0.6 vaut…",
+      "opts": [
+        "0.020",
+        "0.038",
+        "0.032",
+        "0.050"
+      ],
+      "ok": 1,
+      "why": "0.02 + 0.05 × 0.36 = 0.038.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "À la vitesse de traînée minimale, C<sub>D</sub> égale…",
+      "opts": [
+        "2C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "C<sub>D0</sub>",
+        "C<sub>D0</sub>/2"
+      ],
+      "ok": 0,
+      "why": "La partie induite égale C<sub>D0</sub>, donc le total en est le double.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec C<sub>D0</sub> = 0.0225 et K = 0.04, (L/D)max vaut environ…",
+      "opts": [
+        "8.3",
+        "33.3",
+        "16.7",
+        "30.0"
+      ],
+      "ok": 2,
+      "why": "1/(2√(0.04 × 0.0225)) = 1/(2 × 0.03) = 16.7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Un planeur avec L/D = 30 part de 1000 m dans l’air immobile. Il peut atteindre…",
+      "opts": [
+        "33 km",
+        "30 km",
+        "3 km",
+        "300 km"
+      ],
+      "ok": 1,
+      "why": "1000 × 30 = 30 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec c constant, l’autonomie d’un réacteur est maximale quand il vole à…",
+      "opts": [
+        "C<sub>L</sub> maximal",
+        "la vitesse maximale",
+        "une portance nulle",
+        "L/D maximal"
+      ],
+      "ok": 3,
+      "why": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), si l’aile peut atteindre ce C<sub>L</sub> sans décrocher.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "En vol horizontal permanent, la puissance nécessaire égale…",
+      "opts": [
+        "le poids multiplié par la vitesse",
+        "la traînée multipliée par la vitesse",
+        "la traînée divisée par la vitesse",
+        "la portance multipliée par la vitesse"
+      ],
+      "ok": 1,
+      "why": "P = DV.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Pour un même avion à poids et masse volumique de l’air fixes, par rapport à la vitesse de traînée minimale, la vitesse de puissance minimale est…",
+      "opts": [
+        "supersonique",
+        "la même",
+        "plus élevée",
+        "plus faible"
+      ],
+      "ok": 3,
+      "why": "Elle est plus faible d’un facteur 3^(−1/4), environ 0.76.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Un réacteur vole à 200 m/s avec c = 2 × 10⁻⁴ s⁻¹, L/D = 15 et ln(W<sub>i</sub>/W<sub>f</sub>) = 0.2. Sa distance franchissable est…",
+      "opts": [
+        "3000 km",
+        "6000 km",
+        "300 km",
+        "1500 km"
+      ],
+      "ok": 0,
+      "why": "(200/(2 × 10⁻⁴)) × 15 × 0.2 = 3 000 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Dans l’équation de Breguet pour un réacteur, c est…",
+      "opts": [
+        "la corde de l’aile",
+        "le poids de carburant brûlé par seconde par newton de poussée",
+        "le poids total de carburant",
+        "la vitesse du son"
+      ],
+      "ok": 1,
+      "why": "Ses unités sont s⁻¹.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Porter L/D de 16 à 18 en gardant tout le reste fixe change la distance franchissable de Breguet d’environ…",
+      "opts": [
+        "+12.5 %",
+        "+2 %",
+        "+26.6 %",
+        "−12.5 %"
+      ],
+      "ok": 0,
+      "why": "18/16 = 1.125.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Réduire la traînée totale de 5 % à la même portance augmente L/D d’environ…",
+      "opts": [
+        "2.5 %",
+        "5.0 %",
+        "10 %",
+        "5.3 %"
+      ],
+      "ok": 3,
+      "why": "1/0.95 = 1.053.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Aux vitesses bien inférieures à la vitesse de traînée minimale, la plus grande partie de la traînée est…",
+      "opts": [
+        "la traînée parasite",
+        "la traînée du moteur",
+        "la traînée induite",
+        "la traînée d’onde"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> y est élevé, et C<sub>Di</sub> varie comme C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Un vent de face change la distance qu’un planeur parcourt au sol depuis une hauteur donnée. La distance est…",
+      "opts": [
+        "plus longue",
+        "la même",
+        "plus courte",
+        "nulle"
+      ],
+      "ok": 2,
+      "why": "La règle selon laquelle la distance = h × L/D vaut pour l’air immobile.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "En vol horizontal permanent, la poussée nécessaire égale…",
+      "opts": [
+        "au poids",
+        "à la portance divisée par la traînée",
+        "à la portance",
+        "à la traînée"
+      ],
+      "ok": 3,
+      "why": "Il n’y a pas d’accélération, donc les forces le long de la trajectoire s’équilibrent.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "La formule de distance franchissable de Breguet suppose que pendant la croisière…",
+      "opts": [
+        "V, c et L/D restent constants",
+        "le poids reste constant",
+        "la poussée est nulle",
+        "l’air n’a pas de masse volumique"
+      ],
+      "ok": 0,
+      "why": "Le poids baisse à mesure que le carburant brûle ; c’est ce dont le logarithme tient compte.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances des avions : polaire de traînée, plané, distance franchissable et endurance",
+      "q": "Avec W<sub>i</sub>/W<sub>f</sub> = 1.25, ln(W<sub>i</sub>/W<sub>f</sub>) vaut environ…",
+      "opts": [
+        "1.250",
+        "0.097",
+        "0.223",
+        "0.250"
+      ],
+      "ok": 2,
+      "why": "ln 1.25 = 0.2231. La valeur 0.097 est le logarithme en base 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Polaire de traînée parabolique",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "Facteur de traînée induite",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "L/D maximal",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "C<sub>L</sub> à la meilleure finesse",
+      "b": "√(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> à la meilleure finesse",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "C<sub>L</sub> à la puissance minimale",
+      "b": "√(3C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "Poussée nécessaire",
+      "b": "Égale la traînée en vol horizontal permanent."
+    },
+    {
+      "f": "Puissance nécessaire",
+      "b": "P = DV."
+    },
+    {
+      "f": "Distance de plané",
+      "b": "h × L/D, permanent et dans l’air immobile."
+    },
+    {
+      "f": "Angle de plané",
+      "b": "tan γ = D/L."
+    },
+    {
+      "f": "Distance de Breguet, réacteur",
+      "b": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomie de Breguet, réacteur",
+      "b": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), pour c et L/D constants."
+    },
+    {
+      "f": "c dans les équations de Breguet",
+      "b": "Poids de carburant par seconde par newton de poussée, en s⁻¹. Ce n’est pas le débit de carburant, qui baisse quand l’avion s’allège."
+    },
+    {
+      "f": "Ce que suppose la distance franchissable de Breguet",
+      "b": "V, c et L/D constants."
+    },
+    {
+      "f": "Puissance minimale et traînée minimale",
+      "b": "La vitesse de puissance minimale vaut 0.76 fois la vitesse de traînée minimale, pour les mêmes poids, masse volumique et polaire parabolique."
+    },
+    {
+      "f": "Traînée à basse vitesse",
+      "b": "Surtout induite."
+    },
+    {
+      "f": "Traînée à grande vitesse, sous les chocs",
+      "b": "Surtout parasite."
+    },
+    {
+      "f": "Traînée totale réduite de 7 %",
+      "b": "L/D augmente de 1/0.93 = 1.075."
+    },
+    {
+      "f": "Distance franchissable et L/D",
+      "b": "Proportionnels, si V, c et les poids sont fixes."
+    },
+    {
+      "f": "Meilleure autonomie pour un réacteur",
+      "b": "Volez à L/D maximal, si c est constant et si l’aile peut atteindre ce C<sub>L</sub>."
+    }
+  ]
+}

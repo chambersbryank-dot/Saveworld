@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Nella teoria del profilo sottile, la pendenza di portanza è…",
+      "opts": [
+        "2π per grado",
+        "π per radiante",
+        "2π per radiante",
+        "4π per radiante"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), con gli angoli in radianti.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Una curvatura positiva ordinaria rende l’angolo di portanza nulla…",
+      "opts": [
+        "negativo",
+        "zero",
+        "positivo",
+        "45°"
+      ],
+      "ok": 0,
+      "why": "Il profilo porta già a α = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Nella teoria del profilo sottile, il centro aerodinamico è…",
+      "opts": [
+        "il quarto di corda",
+        "la semicorda",
+        "il bordo d’attacco",
+        "il bordo d’uscita"
+      ],
+      "ok": 0,
+      "why": "Il momento intorno a c/4 non cambia con α.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "La teoria del profilo sottile sostituisce il profilo con…",
+      "opts": [
+        "una sola sorgente",
+        "uno strato limite spesso",
+        "uno strato vorticoso sulla linea di curvatura",
+        "una fila di onde d’urto"
+      ],
+      "ok": 2,
+      "why": "Lo strato è scelto in modo che la linea di curvatura sia una linea di corrente.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Per un profilo sottile simmetrico, c<sub>l</sub> a α = 3° è circa…",
+      "opts": [
+        "0.52",
+        "0.33",
+        "18.8",
+        "0.11"
+      ],
+      "ok": 1,
+      "why": "2π × 0.05236 = 0.329.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Una pendenza di portanza di 2π per radiante è circa…",
+      "opts": [
+        "0.01 per grado",
+        "6.28 per grado",
+        "0.11 per grado",
+        "0.57 per grado"
+      ],
+      "ok": 2,
+      "why": "2π × π/180 = 0.1097 per grado.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "In un modello a strato vorticoso, la condizione di Kutta richiede che al bordo d’uscita…",
+      "opts": [
+        "γ è infinito",
+        "γ = 0",
+        "la corda è zero",
+        "M = 1"
+      ],
+      "ok": 1,
+      "why": "Allora il flusso lascia entrambi i lati in modo regolare, alla stessa velocità.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Per un profilo sottile simmetrico che porta, il momento intorno al quarto di corda è…",
+      "opts": [
+        "zero",
+        "+c<sub>l</sub>/4",
+        "−c<sub>l</sub>/4",
+        "2π"
+      ],
+      "ok": 0,
+      "why": "La portanza agisce in c/4, quindi non ha braccio intorno a quel punto.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Per un profilo sottile simmetrico con c<sub>l</sub> = 0.8, c<sub>m</sub> intorno al bordo d’attacco è…",
+      "opts": [
+        "−0.20",
+        "−0.80",
+        "+0.20",
+        "0"
+      ],
+      "ok": 0,
+      "why": "c<sub>m,LE</sub> = −c<sub>l</sub>/4 = −0.20, a picchiare.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Nella teoria del profilo sottile, aggiungere curvatura cambia la curva di portanza…",
+      "opts": [
+        "raddoppiare la sua pendenza",
+        "renderla curva",
+        "togliere lo stallo",
+        "spostarla a un angolo di portanza nulla più basso"
+      ],
+      "ok": 3,
+      "why": "La pendenza resta 2π per radiante.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Che cosa NON può prevedere la teoria del profilo sottile?",
+      "opts": [
+        "L’angolo di portanza nulla",
+        "L’effetto della curvatura",
+        "La pendenza di portanza",
+        "L’angolo di stallo"
+      ],
+      "ok": 3,
+      "why": "Non ha viscosità, quindi il flusso non si separa mai.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Un profilo sottile ha α<sub>L=0</sub> = −2°. A α = 3° il suo c<sub>l</sub> è circa…",
+      "opts": [
+        "0.33",
+        "0.11",
+        "0.22",
+        "0.55"
+      ],
+      "ok": 3,
+      "why": "2π × 5° in radianti = 2π × 0.08727 = 0.548.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Quale α dà c<sub>l</sub> = 0.6 su un profilo sottile simmetrico?",
+      "opts": [
+        "3.0°",
+        "5.5°",
+        "0.6°",
+        "10.9°"
+      ],
+      "ok": 1,
+      "why": "0.6/(2π) = 0.0955 rad = 5.47°.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "I metodi a pannelli da soli funzionano meglio per…",
+      "opts": [
+        "flusso attaccato con strati limite sottili",
+        "forti onde d’urto",
+        "flusso dentro una scia",
+        "ali completamente in stallo"
+      ],
+      "ok": 0,
+      "why": "Risolvono il flusso potenziale non viscoso e servono modelli extra per il resto.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "La sostituzione x = c(1 − cos θ)/2 mette il bordo d’attacco a…",
+      "opts": [
+        "θ = 2π",
+        "θ = 0",
+        "θ = π",
+        "θ = π/2"
+      ],
+      "ok": 1,
+      "why": "cos 0 = 1 dà x = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Attraverso uno strato vorticoso, che cosa salta?",
+      "opts": [
+        "La densità dell’aria",
+        "La temperatura dell’aria",
+        "La velocità attraverso lo strato",
+        "La velocità lungo lo strato"
+      ],
+      "ok": 3,
+      "why": "L’intensità γ è uguale al salto di velocità tangenziale.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Quando il c<sub>l</sub> di un profilo con curvatura positiva tende a zero, il suo centro di pressione…",
+      "opts": [
+        "resta al quarto di corda",
+        "si ferma a semicorda",
+        "si sposta molto indietro",
+        "va al bordo d’attacco"
+      ],
+      "ok": 2,
+      "why": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub> cresce senza limite quando c<sub>m,c/4</sub> è negativo.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "La teoria del profilo sottile assume che il flusso sia…",
+      "opts": [
+        "completamente turbolento",
+        "separato",
+        "non viscoso e incomprimibile",
+        "supersonico"
+      ],
+      "ok": 2,
+      "why": "Assume anche angoli piccoli, poca curvatura e poco spessore.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "La circuitazione totale di uno strato vorticoso lungo la corda è…",
+      "opts": [
+        "∫γ² ds",
+        "∫γ ds",
+        "γ/c",
+        "dγ/ds"
+      ],
+      "ok": 1,
+      "why": "Sommare l’intensità dello strato dà Γ, e L′ = ρVΓ.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoria dei profili sottili",
+      "q": "Per usare c<sub>l</sub> = 2πα con α = 6°, prima…",
+      "opts": [
+        "moltiplicare 6 per 2π",
+        "prendere il seno di 2π",
+        "cambiare 6° in 6 rad",
+        "cambiare 6° in 0.105 rad"
+      ],
+      "ok": 3,
+      "why": "6 × π/180 = 0.1047 rad.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coefficiente di portanza del profilo sottile",
+      "b": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), α in radianti."
+    },
+    {
+      "f": "Pendenza di portanza per grado",
+      "b": "0.1097."
+    },
+    {
+      "f": "Pendenza di portanza per radiante",
+      "b": "2π = 6.28."
+    },
+    {
+      "f": "Strato vorticoso",
+      "b": "Una linea di vortici; la velocità tangenziale salta di γ attraverso di essa."
+    },
+    {
+      "f": "Condizione di Kutta per uno strato",
+      "b": "γ = 0 al bordo d’uscita."
+    },
+    {
+      "f": "Trasformazione di Glauert",
+      "b": "x = c(1 − cos θ)/2."
+    },
+    {
+      "f": "Profilo simmetrico, c<sub>m,c/4</sub>",
+      "b": "Zero."
+    },
+    {
+      "f": "Profilo simmetrico, c<sub>m,LE</sub>",
+      "b": "−c<sub>l</sub>/4."
+    },
+    {
+      "f": "Centro aerodinamico in questa teoria",
+      "b": "Quarto di corda, con o senza curvatura."
+    },
+    {
+      "f": "Che cosa fa la curvatura",
+      "b": "Sposta l’angolo di portanza nulla e aggiunge un momento costante intorno a c/4."
+    },
+    {
+      "f": "c<sub>m,c/4</sub> dalla serie",
+      "b": "−(π/4)(A₁ − A₂)."
+    },
+    {
+      "f": "c<sub>l</sub> dalla serie",
+      "b": "π(2A₀ + A₁)."
+    },
+    {
+      "f": "Centro di pressione da c<sub>m</sub>",
+      "b": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub>, per c<sub>l</sub> diverso da zero."
+    },
+    {
+      "f": "Che cosa assume la teoria del profilo sottile",
+      "b": "Profilo sottile, poca curvatura e angolo piccolo, non viscoso, incomprimibile, attaccato, 2D."
+    },
+    {
+      "f": "Che cosa non può prevedere",
+      "b": "Lo stallo e la resistenza viscosa."
+    },
+    {
+      "f": "Metodo a pannelli",
+      "b": "Molti pannelli di sorgenti o vortici sulla superficie reale, risolti numericamente."
+    },
+    {
+      "f": "Limiti dei metodi a pannelli",
+      "b": "Niente separazione, attrito o urti senza modelli aggiunti."
+    },
+    {
+      "f": "Circuitazione di uno strato",
+      "b": "Γ = ∫γ ds."
+    },
+    {
+      "f": "5° in radianti",
+      "b": "0.0873."
+    },
+    {
+      "f": "Curvatura positiva, segni usuali",
+      "b": "α<sub>L=0</sub> negativo e c<sub>m,c/4</sub> a picchiare."
+    }
+  ]
+}

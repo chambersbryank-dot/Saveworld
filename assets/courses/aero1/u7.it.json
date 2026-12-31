@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Il coefficiente di resistenza indotta di un’ala è…",
+      "opts": [
+        "C<sub>L</sub>²/(πeAR)",
+        "πeAR/C<sub>L</sub>²",
+        "C<sub>L</sub>/(πeAR)",
+        "C<sub>L</sub>²AR"
+      ],
+      "ok": 0,
+      "why": "Cresce con il quadrato del coefficiente di portanza.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "A parità di C<sub>L</sub> ed e, raddoppiare l’allungamento cambia C<sub>Di</sub> di un fattore…",
+      "opts": [
+        "4",
+        "2",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "C<sub>Di</sub> è proporzionale a 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Per un’ala piana di apertura e portanza date, la resistenza indotta minima viene da una distribuzione di portanza…",
+      "opts": [
+        "rettangolare",
+        "triangolare",
+        "caricata alle estremità",
+        "ellittica"
+      ],
+      "ok": 3,
+      "why": "Un carico ellittico dà la stessa deflessione verso il basso lungo tutta l’apertura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "L’allungamento è definito come…",
+      "opts": [
+        "S/b",
+        "c/b",
+        "b/S",
+        "b²/S"
+      ],
+      "ok": 3,
+      "why": "Apertura al quadrato divisa per la superficie alare.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "La deflessione verso il basso dietro un’ala portante viene…",
+      "opts": [
+        "i gas di scarico dei motori",
+        "il peso dell’aria",
+        "i vortici di scia",
+        "l’attrito superficiale"
+      ],
+      "ok": 2,
+      "why": "I vortici spingono verso il basso l’aria tra le estremità.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Un’ala ha un’apertura di 20 m e un’area di 40 m². Il suo allungamento è…",
+      "opts": [
+        "2",
+        "10",
+        "20",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "20²/40 = 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Rispetto al suo profilo, un’ala finita ha una pendenza di portanza…",
+      "opts": [
+        "minore",
+        "più alta",
+        "negativa",
+        "la stessa"
+      ],
+      "ok": 0,
+      "why": "La deflessione verso il basso riduce l’angolo di attacco effettivo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Un’ala con carico ellittico, AR = 10 e C<sub>L</sub> = 1.0 ha un C<sub>Di</sub> di circa…",
+      "opts": [
+        "0.32",
+        "0.0032",
+        "0.10",
+        "0.032"
+      ],
+      "ok": 3,
+      "why": "1/(π × 10) = 0.0318.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Per un’ala in volo livellato stazionario a peso e densità dell’aria fissi, la resistenza indotta è massima a…",
+      "opts": [
+        "alta velocità",
+        "bassa velocità",
+        "la velocità del suono",
+        "qualsiasi velocità, perché è costante"
+      ],
+      "ok": 1,
+      "why": "Un volo più lento richiede un C<sub>L</sub> più alto, e D<sub>i</sub> va come 1/V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "L’efficienza di apertura e di un’ala piana con carico ellittico vale…",
+      "opts": [
+        "1",
+        "0",
+        "π",
+        "AR"
+      ],
+      "ok": 0,
+      "why": "Gli altri carichi piani danno e minore di 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Il fattore di Oswald in una polare di resistenza è di solito più basso dell’efficienza di apertura perché include anche…",
+      "opts": [
+        "il peso dell’ala",
+        "la velocità del suono",
+        "la spinta dei motori",
+        "resistenza viscosa che cresce con la portanza"
+      ],
+      "ok": 3,
+      "why": "Entrambi si scrivono e, quindi controlla quale intende una fonte.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "La teoria della linea portante funziona meglio per…",
+      "opts": [
+        "ali in stallo",
+        "ali molto corte e tozze",
+        "ali a velocità supersonica",
+        "ali dritte di allungamento medio-alto"
+      ],
+      "ok": 3,
+      "why": "Tratta ogni profilo come quasi bidimensionale.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "La resistenza indotta compare anche senza viscosità perché…",
+      "opts": [
+        "l’aria aderisce all’ala",
+        "la superficie dell’ala è ruvida",
+        "la deflessione verso il basso inclina la portanza all’indietro",
+        "si forma un’onda d’urto"
+      ],
+      "ok": 2,
+      "why": "L’inclinazione dà alla forza una componente lungo la traiettoria.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Per un carico ellittico, l’angolo indotto è…",
+      "opts": [
+        "C<sub>L</sub>/(πAR)",
+        "πAR/C<sub>L</sub>",
+        "C<sub>L</sub> AR",
+        "C<sub>L</sub>²/(πAR)"
+      ],
+      "ok": 0,
+      "why": "In radianti, e lo stesso lungo tutta l’apertura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "I winglet possono ridurre la resistenza indotta. Qual è un costo dell’aggiungerli?",
+      "opts": [
+        "Una pendenza di portanza minore",
+        "Peso extra e resistenza d’attrito",
+        "La perdita di tutti i vortici dell’ala",
+        "Una velocità del suono più bassa"
+      ],
+      "ok": 1,
+      "why": "Il guadagno deve essere maggiore di questi costi nei voli che l’aereo compie.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "A portanza, apertura ed e fissi, volare al doppio della pressione dinamica cambia la forza di resistenza indotta di un fattore…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "D<sub>i</sub> = L²/(qπeb²), quindi va come 1/q.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "I vortici di scia si formano alle estremità perché l’aria scorre…",
+      "opts": [
+        "dal bordo d’uscita al bordo d’attacco",
+        "dal ventre al dorso intorno all’estremità",
+        "dal dorso al ventre",
+        "solo dritto all’indietro"
+      ],
+      "ok": 1,
+      "why": "La pressione sotto l’ala è più alta che sopra.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Portare C<sub>L</sub> da 0.4 a 0.8 a parità di AR ed e moltiplica C<sub>Di</sub> per…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "C<sub>Di</sub> va come C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Per vedere quanta resistenza indotta risparmia un’apertura maggiore, confronta due ali che hanno la stessa…",
+      "opts": [
+        "la portanza, la pressione dinamica ed e",
+        "solo la velocità di stallo",
+        "il numero di motori",
+        "il colore e la finitura della superficie"
+      ],
+      "ok": 0,
+      "why": "Allora D<sub>i</sub> = L²/(qπeb²) cambia solo con l’apertura b. La resistenza totale dipende anche dall’attrito, dalla resistenza di forma e dal peso extra dell’ala più lunga.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Ali finite e resistenza indotta",
+      "q": "Le ali controventate usano puntoni soprattutto perché l’ala possa essere…",
+      "opts": [
+        "più corta e più spessa",
+        "a freccia in avanti",
+        "più lunga e più sottile",
+        "più pesante"
+      ],
+      "ok": 2,
+      "why": "Il montante porta parte del carico di flessione.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coefficiente di resistenza indotta",
+      "b": "C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Allungamento dell’ala",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Angolo indotto, carico ellittico",
+      "b": "α<sub>i</sub> = C<sub>L</sub>/(πAR), in radianti."
+    },
+    {
+      "f": "Pendenza di portanza dell’ala finita",
+      "b": "Circa a₀/(1 + a₀/(πeAR))."
+    },
+    {
+      "f": "Carico ellittico",
+      "b": "Deflessione uniforme verso il basso ed e = 1."
+    },
+    {
+      "f": "Efficienza di apertura",
+      "b": "e ≤ 1 per un’ala piana."
+    },
+    {
+      "f": "Fattore di Oswald",
+      "b": "L’e di una polare di resistenza; include la resistenza viscosa che cresce con la portanza."
+    },
+    {
+      "f": "Causa della deflessione verso il basso",
+      "b": "Vortici di scia."
+    },
+    {
+      "f": "Vortici di scia",
+      "b": "Aria che si arrotola da sotto l’ala verso sopra alle estremità."
+    },
+    {
+      "f": "Raddoppiare AR",
+      "b": "Dimezza C<sub>Di</sub> a parità di C<sub>L</sub> ed e."
+    },
+    {
+      "f": "Resistenza indotta e velocità",
+      "b": "Per un’ala a portanza e densità dell’aria fisse, D<sub>i</sub> va come 1/V²."
+    },
+    {
+      "f": "Forza di resistenza indotta",
+      "b": "D<sub>i</sub> = L²/(qπeb²), con b l’apertura."
+    },
+    {
+      "f": "Modello a linea portante",
+      "b": "Un vortice legato con uno strato di vortici di scia."
+    },
+    {
+      "f": "Dove si applica la teoria della linea portante",
+      "b": "Ali dritte, AR medio-alto, bassa velocità, flusso attaccato."
+    },
+    {
+      "f": "Che cosa scambiano i winglet",
+      "b": "Meno resistenza indotta in cambio di più peso e resistenza d’attrito."
+    },
+    {
+      "f": "Ala controventata",
+      "b": "Un’ala lunga e sottile sostenuta da puntoni."
+    },
+    {
+      "f": "Vortice legato",
+      "b": "Il vortice che rappresenta l’ala stessa."
+    },
+    {
+      "f": "Angolo di attacco effettivo",
+      "b": "α − α<sub>i</sub>."
+    },
+    {
+      "f": "La resistenza indotta è viscosa?",
+      "b": "No. Viene dall’inclinazione della portanza."
+    },
+    {
+      "f": "Pendenza di portanza 2D e 3D",
+      "b": "Un’ala finita ha quella più bassa."
+    }
+  ]
+}
