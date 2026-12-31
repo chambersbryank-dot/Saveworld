@@ -1,0 +1,140 @@
+2π per degree
+π per radian
+2π per radian
+4π per radian
+In thin airfoil theory the lift slope is…
+c_l = 2π(α − α_L=0), with angles in radians.
+negative
+zero
+positive
+Ordinary positive camber makes the zero-lift angle…
+The section already lifts at α = 0.
+quarter chord
+half chord
+the leading edge
+the trailing edge
+In thin airfoil theory the aerodynamic center is at…
+The moment about c/4 does not change with α.
+a single source
+a thick boundary layer
+a vortex sheet on the camber line
+a row of shock waves
+Thin airfoil theory replaces the airfoil with…
+The sheet is chosen so that the camber line is a streamline.
+For a symmetric thin airfoil, c_l at α = 3° is about…
+0.01 per degree
+6.28 per degree
+0.11 per degree
+0.57 per degree
+A lift slope of 2π per radian is about…
+2π × π/180 = 0.1097 per degree.
+γ is infinite
+the chord is zero
+In a vortex-sheet model, the Kutta condition requires that at the trailing edge…
+Then the flow leaves both sides smoothly at the same speed.
+For a symmetric thin airfoil making lift, the moment about quarter chord is…
+The lift acts at c/4, so it has no arm about that point.
+For a symmetric thin airfoil with c_l = 0.8, c_m about the leading edge is…
+c_m,LE = −c_l/4 = −0.20, nose-down.
+doubling its slope
+making it curved
+removing stall
+shifting it to a lower zero-lift angle
+In thin airfoil theory, adding camber changes the lift curve by…
+The slope stays 2π per radian.
+The zero-lift angle
+The effect of camber
+The lift slope
+The stall angle
+Which can thin airfoil theory NOT predict?
+It has no viscosity, so the flow never separates.
+A thin airfoil has α_L=0 = −2°. At α = 3° its c_l is about…
+2π × 5° in radians = 2π × 0.08727 = 0.548.
+What α gives c_l = 0.6 on a symmetric thin airfoil?
+attached flow with thin boundary layers
+strong shock waves
+flow inside a wake
+fully stalled wings
+Panel methods on their own work best for…
+They solve inviscid potential flow and need extra models for the rest.
+The substitution x = c(1 − cos θ)/2 puts the leading edge at…
+cos 0 = 1 gives x = 0.
+The temperature of the air
+The velocity through the sheet
+The velocity along the sheet
+Across a vortex sheet, what jumps?
+The strength γ equals the jump in tangential velocity.
+stays at quarter chord
+stops at half chord
+moves far aft
+moves to the leading edge
+As the c_l of a section with positive camber falls toward zero, its center of pressure…
+x_cp/c = 0.25 − c_m,c/4/c_l grows without limit when c_m,c/4 is negative.
+fully turbulent
+separated
+inviscid and incompressible
+supersonic
+Thin airfoil theory assumes the flow is…
+It also assumes small angles, small camber and small thickness.
+Total circulation from a vortex sheet along the chord is…
+Adding up the sheet strength gives Γ, and L′ = ρVΓ.
+multiply 6 by 2π
+take the sine of 2π
+change 6° to 6 rad
+change 6° to 0.105 rad
+To use c_l = 2πα with α = 6°, first…
+Thin-airfoil lift coefficient
+c_l = 2π(α − α_L=0), α in radians.
+Lift slope per degree
+Lift slope per radian
+Vortex sheet
+A line of vortices; tangential velocity jumps by γ across it.
+Kutta condition for a sheet
+γ = 0 at the trailing edge.
+Glauert transformation
+Symmetric section, c_m,c/4
+Zero.
+Symmetric section, c_m,LE
+Aerodynamic center in this theory
+Quarter chord, with or without camber.
+What camber does
+Shifts the zero-lift angle and adds a constant moment about c/4.
+c_m,c/4 from the series
+c_l from the series
+Center of pressure from c_m
+x_cp/c = 0.25 − c_m,c/4/c_l, for c_l not zero.
+What thin airfoil theory assumes
+Thin section, small camber and angle, inviscid, incompressible, attached, 2D.
+What it cannot predict
+Stall and viscous drag.
+Panel method
+Many source or vortex panels on the real surface, solved numerically.
+Limits of panel methods
+No separation, friction or shocks without added models.
+Circulation of a sheet
+5° in radians
+Positive camber, usual signs
+Negative α_L=0 and nose-down c_m,c/4.
+Fourier series
+A sum of sines and cosines; here it describes the vortex-sheet strength.
+The change of variable x = c(1 − cos θ)/2.
+Lift slope
+Change in lift coefficient for each radian or degree of angle of attack.
+A numerical method that covers a surface with source or vortex panels.
+Parabolic camber line
+A camber line shaped like a parabola, highest at mid-chord.
+Quarter chord
+The point 25% of the chord behind the leading edge.
+Thin airfoil theory
+A model that replaces a thin section with a vortex sheet on its camber line.
+A line or surface of vortices with a strength per unit length.
+A symmetric thin airfoil with a 1.2 m chord flies at 50 m/s at sea level with α = 4°. Find c_l and the lift per metre of span.
+Put α in radians before using c_l = 2πα.
+c_l = 0.439 and L′ = 806 N/m.
+A cambered thin airfoil has α_L=0 = −3° and c_m,c/4 = −0.07 (sample values). At α = 2°, find c_l and the center of pressure.
+Use α − α_L=0 for the lift, then x_cp/c = 0.25 − c_m,c/4/c_l.
+c_l = 0.548 and x_cp = 0.378c, behind quarter chord.
+A thin airfoil has a parabolic camber line, z/c = 0.08(x/c)(1 − x/c), so its maximum camber is 2% at mid-chord. Find α_L=0, c_m,c/4, and c_l at α = 4°.
+With x = c(1 − cos θ)/2 the slope is dz/dx = 0.08 cos θ. So A₁ = 0.08, and A₂ and the camber part of A₀ are zero.
+α_L=0 = −(1/π)∫(dz/dx)(cos θ − 1)dθ from 0 to π = −0.08/2 = −0.040 rad = −2.29°.
+α_L=0 = −2.29°, c_m,c/4 = −0.063 (nose-down), and c_l = 0.690 at 4°.

@@ -1,0 +1,243 @@
+The atmosphere that aircraft fly in, the subject of this unit’s standard-atmosphere model.
+Bernoulli’s equation and its uses. Check each use against the conditions in this unit’s key concepts.
+The three conservation laws of this unit: mass, momentum and energy.
+The doublet, the point vortex and the vortex sheet. Watch the sign of circulation: this course counts clockwise as positive.
+The shape of an airfoil, and the forces and moments that act on it.
+The Kutta condition and Kelvin’s theorem, then the first steps of thin airfoil theory.
+The Biot–Savart law and the lifting-line model that leads to induced drag.
+Flow in the boundary layer, the thin region near a surface where friction acts.
+Normal shocks, the starting point for every shock calculation in this unit.
+Oblique shocks and Prandtl–Meyer expansions: what happens when supersonic flow turns.
+A pilot’s view of aircraft performance, from a ground-school course.
+Aerodynamics Toolkit
+Short refreshers on the units, vectors, calculus and scaling from Physics I and Calculus that Aerodynamics I uses every week, with worked examples and practice you can check on this page. They add to the textbooks and do not replace them: each one names the section to read.
+The dot product A · B = AₓBₓ + A_yB_y = AB cos θ is a single number. Here it gives the flow through a surface, V · n times the area, and circulation, which adds up V · ds around a curve.
+A partial derivative is an ordinary derivative taken while the other variables are held fixed. This course uses it for velocity fields, continuity, the velocity potential and the stream function, so the power, product, quotient and chain rules must be automatic.
+This course uses ln(W_i/W_f) in the Breguet equations. To solve for a quantity raised to a power, take the matching root of both sides: p₀/p = r^3.5 gives r = (p₀/p)^(1/3.5). Fractional powers such as T^(3/2) in hover power and Re^0.2 in skin friction follow the same rules.
+Lift, drag and airflow over wings: the standard atmosphere, Bernoulli and pitot tubes, conservation laws and rotor momentum theory, potential flow, airfoils and the Kutta–Joukowski theorem, thin airfoil theory, finite wings and induced drag, boundary layers, compressible flow and shocks, and aircraft performance, with seven labs. Free, self-paced, and tied to winglets, supercritical wings, truss-braced wings, wind turbines and flight on Mars.
+University Physics Volume 1
+William Moebs
+Samuel J. Ling
+and
+Jeff Sanny
+Published 2016
+. Free open textbook. It covers the fluid basics used in Units 1 to 3 and part of Unit 8. NASA’s free guides and the lectures carry the rest.
+Air behaves as a continuum when the Knudsen number Kn = ℓ/L is much less than 1. Here ℓ is the mean free path, the average distance a molecule travels between collisions, and L is the size of the body. Its state is set by pressure p, density ρ and temperature T, linked by the ideal-gas law p = ρRT, with R = 287 J/(kg·K) for dry air.
+Speed of sound a = √(γRT) depends only on temperature for a given gas (γ = 1.4 for air); Mach number M = V/a.
+Hydrostatics, for air with no vertical acceleration: dp/dh = −ρg. Pressure falls with altitude because there is less air above. In the standard troposphere (0–11 km) temperature falls linearly with a lapse rate of about 6.5 K/km; in the lower stratosphere it is nearly constant.
+At a given speed and coefficient, aerodynamic forces scale with density, so an aircraft at altitude must fly faster, or at a higher lift coefficient, to make the same lift.
+Troposphere temperature, 0–11 km (lapse rate λ)
+Use NASA Glenn’s metric atmosphere model to find T, p and ρ at 11,000 m, the top of its troposphere layer.
+Airliners cruise near the top of the troposphere, where the density is only about 30% of sea level. At a given speed and drag coefficient, parasite drag falls in proportion. Making the same lift in thinner air takes a higher lift coefficient, though, so at a given speed induced drag rises. Cruise altitude is a balance of the two and of how the engines perform. Thin air is also why NASA’s Ingenuity helicopter had to spin its rotors so fast on Mars: NASA notes the Martian atmosphere is less than 1 percent as dense as Earth’s.
+Along a streamline in steady, inviscid, incompressible flow, with little change in height and no work or losses, p + ½ρV² = p₀ is constant: static pressure plus dynamic pressure equals total (stagnation) pressure.
+A pitot-static tube measures p₀ − p. At low Mach number (below about 0.3) this equals ½ρV², so V = √(2(p₀ − p)/ρ). At higher subsonic Mach number the air compresses as it stops, p₀ − p is larger than ½ρV², and the isentropic relation of Unit 9 is needed. In supersonic flow a shock stands ahead of the tube, and the tube senses the lower total pressure behind it, so a shock correction is needed too: at M = 2 it reads 5.64p, not the isentropic 7.82p.
+Four airspeeds: indicated airspeed is the instrument reading. Calibrated airspeed corrects it for instrument and position errors. Equivalent airspeed also corrects for compressibility. True airspeed is the speed through the air: V_true = V_e√(ρ_SL/ρ), where ρ_SL is the sea-level density. At low speed and low altitude, calibrated and equivalent airspeed are nearly equal.
+Pressure coefficient C_p = (p − p∞)/q∞ = 1 − (V/V∞)². The second form is for steady, inviscid, incompressible, level flow in which all the air has the same total pressure; then C_p = 1 at a stagnation point.
+Bernoulli’s equation (steady, inviscid, incompressible, level)
+Pitot-static airspeed (low Mach number)
+True airspeed from equivalent airspeed
+Pressure coefficient (last form: steady, inviscid, incompressible, level, same total pressure)
+An airliner has an equivalent airspeed of 140 m/s at 11 km (p = 22.71 kPa, ρ = 0.3652 kg/m³, a = 295.1 m/s). Find the dynamic pressure and the true airspeed. Does the low-speed pitot formula apply?
+q = ½ × 1.225 × 140² = 12,005 Pa (equivalent airspeed goes with sea-level density).
+V_true = 140 × √(1.225/0.3652) = 256.4 m/s.
+M = 256.4/295.1 = 0.869, far above 0.3, so the air compresses.
+Isentropic (Unit 9): p₀ − p = 22.71 × [(1 + 0.2 × 0.869²)^3.5 − 1] = 14.4 kPa.
+q = 12.0 kPa, V_true = 256.4 m/s. The low-speed formula does not apply: the tube reads 14.4 kPa, about 20% more than q.
+In steady, inviscid, incompressible, level flow with one total pressure, find C_p where the local speed is 1.5 V∞.
+A water manometer between two level taps shows 50 mm. Find the pressure difference (ρ_water = 1000 kg/m³; ignore the weight of the air).
+What C_p does a stagnation point have in steady, inviscid, incompressible, level flow?
+At altitude true airspeed is much higher than indicated airspeed.
+NASA says Ingenuity completed 72 flights between April 19, 2021 and January 18, 2024, logging 128.8 minutes in the air, covering 17.0 km and reaching altitudes of up to 24.0 m. The same relation, q = ½ρV², is used when aircraft and wind turbines on Earth are designed for thinner air at altitude.
+Mass: ∂/∂t∫ρ dV + ∮ρV·dA = 0. For steady flow through a fixed control volume, mass in = mass out. Through a section ṁ = ∫ρV_n dA, with V_n the speed square to the area. This is ρAV when the density is uniform over the section and V is the average of V_n, and it is constant along a stream tube.
+Momentum: the net force on the fluid in a fixed control volume (pressure, body and surface forces) equals the net momentum flux out plus the rate of change inside: ΣF = ∮(ρV·dA)V for steady flow.
+Energy: for steady flow with one inlet and one outlet, heat added minus shaft work, per unit mass, equals the change in h + V²/2 + gz. With no heat, no work and little change in height, h + V²/2 is constant. For air with constant c_p = 1004.5 J/(kg·K), the total temperature T₀ = T + V²/(2c_p) then stays the same.
+Drag from a wake: a body slows the air behind it; the momentum deficit in the wake equals the drag, D′ = ρ∫u(V∞ − u) dy per unit span. This form is for steady, incompressible 2D flow through a fixed control volume, surveyed where the wake pressure is back to p∞; closer in, pressure terms must be kept. The far sides must add no net pressure or shear force, and air that crosses them must still move along the stream at about V∞.
+Actuator-disk (momentum) theory: an isolated ideal rotor of area A, hovering away from the ground with thrust T, induces velocity v = √(T/(2ρA)) at the disk; the ideal hover power is P = T^(3/2)/√(2ρA). Real rotors need more; the figure of merit is the ideal power divided by the actual shaft power in hover.
+Steady mass conservation (uniform density, V the average speed square to each section)
+Steady momentum (fixed control volume)
+Energy, steady flow (no heat or work, constant c_p)
+Ideal hover power (actuator disk, out of ground effect)
+A wake survey behind a 2D body in steady flow (sea level, V∞ = 30 m/s) is taken where the pressure is back to ambient, with undisturbed air at the far sides, and finds ∫u(V∞ − u)dy = 6 m³/s². Find the drag per unit span.
+The wake pressure is back to p∞, so D′ = ρ∫u(V∞ − u) dy = 1.225 × 6.
+Air at 250 K flows at 200 m/s and is brought to rest with no heat or shaft work. Find its total temperature.
+A jet of water (ρ = 1000) with A = 0.01 m² and V = 10 m/s hits a flat wall head-on and leaves along it. Find the force on the wall.
+Taking a sample Mars density of 0.0115 kg/m³ (within NASA’s “less than 1 percent” of Earth’s) and one 1.2 m disk, momentum theory gives an ideal hover power of about 107 W. NASA’s 350 W is a reported average flight power, not a hover measurement, so the pair shows the scale and is not an efficiency. The same equation gives a first estimate for the rotors of electric air taxis and drones on Earth, and it is behind this site’s rotor hover power calculator.
+Vorticity ω = ∇ × V is twice the local rotation rate. Circulation is Γ = −∮V·ds around a closed curve traced counterclockwise. By Stokes’ theorem Γ equals minus the vorticity flux through the curve, counting vorticity out of the page as positive. So clockwise rotation gives positive Γ and, with the stream toward +x, upward lift.
+If ω = 0 the flow is irrotational and V = ∇φ (around a vortex φ has many values, but the velocity has one). With ∇·V = 0, φ satisfies Laplace’s equation ∇²φ = 0, which is linear, so solutions add (superposition). In 2D the stream function ψ has u = ∂ψ/∂y, v = −∂ψ/∂x, and lines of constant ψ are streamlines.
+Elementary flows: uniform flow φ = V∞x; source of strength Λ, V_r = Λ/(2πr); doublet, the limit of a source–sink pair; point vortex, V_θ = −Γ/(2πr). Here θ runs counterclockwise, so a vortex with positive Γ turns clockwise.
+Uniform flow plus a doublet gives flow over a cylinder of radius R: surface speed V_θ = −2V∞ sin θ, so C_p = 1 − 4 sin²θ. The pressure is symmetric, so there is no drag (d’Alembert’s paradox) and no lift. This ideal 2D result matches a real cylinder only where the flow stays attached, mainly over the front.
+Adding a vortex makes the flow asymmetric and produces lift per unit span L′ = ρ∞V∞Γ, the Kutta–Joukowski theorem. It holds for steady, inviscid, incompressible 2D flow past a body of any cross-section: the lift is set by the circulation.
+Vorticity and circulation (curve traced counterclockwise; clockwise Γ is positive)
+Point vortex (θ counterclockwise)
+Surface pressure on a non-lifting cylinder (ideal flow)
+Kutta–Joukowski theorem (steady, inviscid, incompressible, 2D)
+The speed is the size of this component.
+Speed 3.183 m/s, clockwise: V_θ = −3.183 m/s.
+The U.S. Department of Energy explains that wind turbine blades work much like an airplane wing or helicopter rotor blade: air pressure on one side of the blade drops, and the pressure difference across the blade creates both lift and drag. DOE sums this up as lift being stronger than drag. More exactly, the part of the combined force that points along the blade’s direction of motion turns the rotor and its generator.
+DOE’s explainer gives land-based turbines a range from 100 kilowatts to several megawatts and notes that offshore turbines are typically larger, taller than the Statue of Liberty. Blade designers use the circulation and lift ideas from this unit, with blade-element momentum theory built on Unit 3, to shape each section of a blade so it extracts as much power from the wind as possible.
+Forces are made dimensionless. For a wing: C_L = L/(qS), C_D = D/(qS), C_M = M/(qSc), with S the wing area, c a reference chord (usually the mean aerodynamic chord), and moments nose-up positive about a stated point. For a 2D section, per unit span: c_l = L′/(qc), c_d = D′/(qc), c_m = M′/(qc²).
+The lift curve c_l(α) is nearly a straight line up to stall, where the boundary layer separates from the upper surface and lift falls. Airfoils with ordinary positive camber make lift at zero angle of attack, so their zero-lift angle α_L=0 is negative.
+The center of pressure moves with α and is undefined at zero lift; the aerodynamic center (near quarter chord at low speed) is the point where the moment does not change with α, which makes it useful for stability.
+Stall speed (steady 1 g flight, given weight and configuration)
+Moment coefficient (reference chord c, nose-up positive)
+Lift at 1.5× the speed, with the same C_L, density and area?
+True stall speed of the worked example at 11 km (ρ = 0.3652 kg/m³, same C_L,max)?
+NASA reports that early testing showed supercritical wings raising efficiency by as much as 15%, that they also work better at slower speeds, and allow a lighter wing. They became the industry standard, and NASA says they save billions of dollars in fuel each year. Shaping a section’s pressure distribution, as in this unit, is how fuel and emissions are cut.
+With the Kutta condition γ(TE) = 0 and a Fourier series in θ (x = c(1 − cos θ)/2), the solution gives c_l = 2π(α − α_L=0): the lift slope is 2π per radian (about 0.11 per degree). The theory is for thin sections with little camber at small angles, in steady, inviscid, incompressible, attached 2D flow.
+For a symmetric airfoil α_L=0 = 0, c_m,c/4 = 0 and c_m,LE = −c_l/4, so the center of pressure is at quarter chord whenever there is lift. Ordinary positive camber shifts α_L=0 negative and adds a constant nose-down c_m,c/4, but the aerodynamic center stays at quarter chord.
+Real airfoils of moderate thickness often have lift slopes close to 2π until the boundary layer begins to separate; thin airfoil theory does not predict stall or drag.
+Panel methods cover the real surface with many source and vortex panels and solve for their strengths numerically. They give good pressures for attached, inviscid flow over wings, blades and bodies. On their own they cannot predict stall, viscous drag or shocks.
+Thin airfoil lift (small angles, attached flow; α in radians)
+In this theory only a symmetric airfoil has it there, and only when it makes lift; on cambered airfoils it moves.
+DOE explains that a turbine blade, like an airplane wing, makes lift from a pressure difference. The part of the blade’s force that points along its motion turns the rotor. Each blade section sees a local angle of attack set by the wind speed and its own rotational speed, so blades are twisted so that every section works near its best lift-to-drag angle.
+Thin airfoil theory gives the first estimate of that section lift: c_l = 2π(α − α_L=0). Panel methods and wind-tunnel data refine it. DOE’s explainer puts land-based turbines at 100 kilowatts to several megawatts, so even a small gain in a section’s lift-to-drag ratio adds up over a turbine’s life.
+Tilting the lift vector back by α_i creates a drag component: induced drag, the price of making lift with a finite span. For a given wing and lift it is largest at low speed, where C_L is high.
+Prandtl’s lifting-line theory models a straight wing of moderate to high aspect ratio, at low speed with attached flow, as a bound vortex with a sheet of trailing vortices. An elliptic lift distribution gives uniform downwash, α_i = C_L/(πAR), and the minimum induced drag C_Di = C_L²/(πAR).
+For a planar wing the span efficiency is e ≤ 1, with e = 1 for elliptic loading: C_Di = C_L²/(πeAR). Aspect ratio AR = b²/S is the key lever: at the same C_L and e, doubling AR halves C_Di. As a force, D_i = L²/(qπeb²), so at the same lift, dynamic pressure and e it is the span b that counts. The e in a drag polar (Unit 10) also absorbs viscous drag that grows with lift, so it is usually lower.
+The finite-wing lift slope is lower than the section value: a ≈ a₀/(1 + a₀/(πeAR)). The e in this formula is close to, but not the same as, the one for drag. Winglets and long, thin truss-braced wings can both cut induced drag by weakening or spreading the tip vortices; each adds weight, structure or friction drag that must be traded against the gain.
+Induced drag (e = 1 for elliptic loading)
+Finite-wing lift slope (approximate)
+For the same wing and lift, when is induced drag largest?
+What e does elliptic loading give?
+NASA Armstrong recounts that winglets first flew on a KC-135 on July 24, 1979; over 48 test flights they raised fuel efficiency by 6 to 7 percent and reduced drag by as much as 7 percent. In July 2023 NASA put the total at roughly 10,000 jets with winglets, saving more than 10 billion gallons of jet fuel and over 130 million tons of carbon dioxide.
+Another idea pushes aspect ratio further. In January 2023 NASA announced its Sustainable Flight Demonstrator award (NASA $425 million over seven years, partners about $725 million) for a transonic truss-braced wing: extra-long, thin wings braced by struts. The goal, combined with other advances, was up to 30% less fuel use and emissions. In April 2025 NASA said it and Boeing were considering a pause in that aircraft’s flight work to focus on a ground testbed for long, thin wings. The idea behind both is C_Di = C_L²/(πeAR).
+NASA: NASA, Boeing consider new thin-wing aircraft research focus (Apr. 24, 2025)
+A viscous fluid touching a wall moves with the wall (no slip). On a wall at rest the speed is zero there, and it rises to the outer flow across a thin boundary layer. While the layer stays attached, the inviscid theory of Units 4–7 works well outside it.
+The Reynolds number Re = ρVL/μ compares inertial to viscous forces. Two flows have the same coefficients when the shape, attitude and roughness match, the conditions at the walls and in the stream match, and every governing group is equal. For steady flow of air over a rigid model these are mainly Re and Mach number; another gas, heat transfer or unsteady motion adds more. That is why wind-tunnel tests work.
+The Navier–Stokes equations add viscous stresses to Euler’s equation. Prandtl’s boundary-layer simplification and the Blasius solution give, for laminar incompressible flow along a smooth flat plate with a constant outer speed, δ = 5.0x/√Re_x (99% thickness) and C_f = 1.328/√Re_L. This C_f is the average over the plate; the local value at x is 0.664/√Re_x.
+Transition to turbulence has no single Reynolds number. About 5 × 10⁵ is a rule of thumb for a smooth flat plate; pressure gradient, roughness and disturbances move it. A turbulent layer is thicker and has more skin friction, but resists separation better. For a plate that is turbulent from its leading edge, the average is C_f ≈ 0.074/Re_L^0.2 (Re_L from about 5 × 10⁵ to 10⁷) and δ ≈ 0.37x/Re_x^0.2.
+Laminar boundary-layer thickness (flat plate)
+Laminar skin friction, plate average (Blasius)
+Turbulent skin friction, plate average (turbulent from the leading edge)
+Re = 7.19 × 10⁶, a high Reynolds number. Where the layer turns turbulent depends on pressure gradient, roughness and disturbances.
+A flat plate is 1 m long with Re_L = 10⁶. Compare the average skin-friction coefficient and the thickness at x = 1 m for a fully laminar and a fully turbulent layer.
+EPA’s page on its 2020 rule says the aircraft it covers account for 10 percent of U.S. transportation greenhouse gas emissions and 3 percent of total U.S. emissions, and that the standards align with the International Civil Aviation Organization’s CO₂ standards. Boundary-layer engineering, from riblets to laminar-flow wings, is one route to meeting those rules.
+Rule of thumb: below about M = 0.3 the density of air changes by less than 5% as it stops, so the flow can be treated as incompressible. Above that, energy and density changes must be included.
+Stagnation properties for a perfect gas with constant γ (1.4 for air) brought to rest isentropically: T₀/T = 1 + (γ − 1)M²/2, p₀/p = (T₀/T)^(γ/(γ−1)), ρ₀/ρ = (T₀/T)^(1/(γ−1)). The T₀ relation needs only no heat and no work; the other two also need no losses, so they do not hold across a shock.
+For steady, isentropic, nearly one-dimensional flow, dA/A = (M² − 1)dV/V. Subsonic flow speeds up in a converging duct; supersonic flow speeds up in a diverging one. A throat reaches M = 1 only when the nozzle is choked, which needs a low enough back pressure. Each A/A* above 1 matches two Mach numbers, one subsonic and one supersonic.
+A normal shock (M₁ > 1, flow square to the shock) is a thin, irreversible jump: supersonic flow becomes subsonic, and pressure, density and temperature jump. Total pressure falls; total temperature stays the same. For γ = 1.4 and M₁ = 2, M₂ = 0.577 and p₂/p₁ = 4.5.
+An oblique shock forms when supersonic flow is turned into itself, as at a wedge. Only the component square to the shock, M₁ sin β, goes into the normal-shock relations. Behind a weak oblique shock the flow usually stays supersonic. For each M₁ there is a largest turn angle; beyond it the shock detaches from the body.
+A Prandtl–Meyer expansion forms when supersonic flow turns away from itself. It is isentropic: M rises, p, T and ρ fall, and total pressure does not change. The turn angle is θ = ν(M₂) − ν(M₁), where ν is the Prandtl–Meyer function.
+The critical Mach number is the free-stream value at which the flow first reaches M = 1 somewhere on the surface, usually over the top of a lifting wing. Above it shocks can form. Drag begins to rise sharply at a somewhat higher value, the drag-divergence Mach number. Supercritical airfoils and wing sweep push that rise to higher speeds.
+Area ratio (isentropic; two values of M for each A/A* above 1)
+Normal-shock Mach number (M₁ > 1)
+Normal-shock pressure ratio (oblique shock: use M₁ sin β for M₁)
+Oblique shock: turn angle θ and shock angle β
+Prandtl–Meyer function (M ≥ 1)
+Air at M₁ = 2 meets a 10° wedge. The weak shock stands at β = 39.31°. Check the turn angle, then find p₂/p₁ and M₂.
+tan θ = 2 cot β (M₁² sin²β − 1)/[M₁²(1.4 + cos 2β) + 2] = 0.1763, so θ = 10.0°.
+M_n2 = 0.8032 from the normal-shock relation; M₂ = 0.8032/sin 29.31°.
+p₂/p₁ = 1.71 and M₂ = 1.64, still supersonic.
+Air at M₁ = 2 turns 10° away from itself through a Prandtl–Meyer expansion. Find M₂ and p₂/p₁.
+ν(M₂) = 26.38 + 10 = 36.38°, so M₂ = 2.385 (solve or use a table).
+p₀ is unchanged: p₂/p₁ = [(1 + 0.2 × 2²)/(1 + 0.2 × 2.385²)]^3.5.
+M₂ = 2.38 and p₂/p₁ = 0.548.
+Find A/A* at M = 2 (supersonic branch).
+NASA explains that as airliners approach the speed of sound, about 660 mph at cruise altitude, a standing shock wave forms on a conventional wing and adds drag. Whitcomb’s supercritical airfoil, flatter on top and rounded on the bottom, minimized that shock, and NASA says early testing showed efficiency gains of as much as 15%.
+That is the critical-Mach and drag-divergence story from this unit. NASA says the design became the industry standard and saves billions of dollars in fuel a year; less fuel burned at cruise means less CO₂.
+NASA Glenn: Prandtl–Meyer angle
+: Expansion fans. Credit:
+The drag polar C_D = C_D0 + KC_L² with K = 1/(πeAR) combines zero-lift (parasite) drag and drag due to lift. Here e is the drag-polar (Oswald) factor.
+In steady level flight L = W and the thrust required equals the drag. For a fixed weight and polar, drag is lowest where parasite and induced drag are equal: C_L* = √(C_D0/K), giving (L/D)max = 1/(2√(KC_D0)).
+Power required is P = DV. For a fixed weight, air density and polar it is lowest at C_L = √(3C_D0/K), where induced drag is three times parasite drag, so the minimum-power speed is lower than the minimum-drag speed, by a factor of 3^(−1/4) = 0.76.
+Gliding: in a steady glide with no thrust and still air, the glide ratio equals L/D, so the best glide distance from height h is h(L/D)max.
+Breguet range for a jet: R = (V/c)(L/D) ln(W_i/W_f), with c the weight of fuel burned per second for each newton of thrust, in s⁻¹. It assumes V, c and L/D stay constant. Range then grows directly with L/D. A constant c is not a constant fuel flow: as fuel burns off, the drag, the thrust and the fuel flow all fall.
+Endurance is time in the air: E = (1/c)(L/D) ln(W_i/W_f), for constant c and L/D. A jet with constant c stays up longest at (L/D)max, if the wing can reach that C_L without stalling.
+For the same trip, speed, c and weight without fuel, raising L/D lowers the fuel needed. That is how winglets, supercritical airfoils and high-aspect-ratio wings can cut CO₂, as long as added weight does not use up the gain.
+Maximum lift-to-drag ratio (parabolic polar)
+Power required (steady level flight)
+Breguet range (jet; constant V, c and L/D)
+Breguet endurance (jet; constant c and L/D)
+How long does the same jet stay in the air, with the same constant c and L/D?
+Check: 5453 km at 230 m/s also takes 23,709 s.
+A glider has L/D = 40. How far can it go from 2 km in still air?
+In still air it is at the minimum-drag speed, normally faster than stall.
+It also depends on speed, L/D, the engine’s c and the weight ratio.
+NASA’s January 2023 release on the Sustainable Flight Demonstrator says single-aisle aircraft account for nearly half of worldwide aviation emissions. Its goal was a truss-braced-wing design that, combined with other advances, could cut fuel use and emissions by up to 30% compared with the best single-aisle aircraft of that time. It ties this to the goal of net-zero aviation emissions by 2050.
+The Breguet equation shows why: at the same speed, c and weight ratio, range grows in proportion to L/D. EPA’s page on its 2020 rule says covered aircraft are 10 percent of U.S. transportation greenhouse gas emissions, so a few points of L/D, multiplied across thousands of flights a day, matter for the climate.
+See pressure fall where flow in a pipe speeds up, and turn a low-speed pitot-static reading into airspeed.
+Home, to see flow turning: hold a strip of paper below your lips and blow across the top; it rises as the jet follows the curved paper. Hang two sheets of paper 3 cm apart and blow between them; they move together.
+Computed for ρ = 1.225 kg/m³; low-speed flow. The paper demos show how a free jet bends and drags air along with it. They do not prove Bernoulli’s equation, because the jet and the still room air do not share the same total pressure.
+NASA notes Mars air is less than 1% as dense as Earth’s, so the same dynamic pressure at low Mach number would need about 10 times the speed there.
+Get simulated lift coefficients at several angles of attack, find the lift slope and zero-lift angle, and compare them with thin airfoil theory.
+Record lift at α = 0°, 2°, 4°, 6°, … up to 10°, and convert each to a lift coefficient. Use the area the simulator uses: C_L = L/(qS) for a wing, c_l = L′/(qc) for a section.
+Theory values. FoilSim gives simulated estimates, not measurements, and its settings change the result, so do not expect an exact match. Compare 2D values at low speed and small angles.
+No simulator? Plot the theory table, add a curve with α_L=0 = −2°, and read the slope and zero-lift angle from your graph.
+Measure how far paper gliders with different aspect ratios travel for each metre of height, and judge when that ratio is close to L/D.
+Glide ratio (steady glide in still air only) and aspect ratio
+Measure horizontal distance for 5 flights each. Record every flight, then average.
+Compute AR and distance/height for each. Note what else could change the distance: launch speed, trim, folding, drafts.
+Distance/height
+Sample values to show the method. A thrown glider also carries launch energy, so distance/height is an observed ratio. It is close to L/D only while the glide is steady, and two sample flights do not prove which wing has less drag.
+Distance/height = 9.0/1.5 = 6.0.
+NASA’s truss-braced wing concept uses extra-long, thin wings because a larger span cuts induced drag at the same lift, dynamic pressure and e.
+Test whether a falling filter reaches terminal velocity, estimate a drag coefficient, and test whether speed grows as √m.
+Time three segments of the fall. If the last two speeds agree within your timing error, use that as terminal speed. If not, drop from higher or report that it was not reached.
+Stack 2 and then 4 filters, nested so the shape stays the same, and repeat.
+Compute C_D and compare V_t with √m. That rule holds only while C_D and the area stay constant.
+Sample values with a 12 cm diameter filter, ignoring the small buoyancy of air; weigh a stack of your own filters on a kitchen scale.
+If the rule holds, V_t(4 filters) = 1.20 × √4 = 2.40 m/s.
+EPA’s page on its 2020 rule puts the covered aircraft at 3% of total U.S. greenhouse gas emissions; in cruise, their engines burn fuel to overcome drag.
+Case 1: change AR to 12 and nothing else. Find the new (L/D)max.
+Case 2: go back to AR = 8 and cut total drag by 7% at the same lift (the most NASA reported from its winglet flight tests). Find the change in L/D and range. Do not add the two cases together: winglets already work by cutting induced drag.
+Case 1: K = 0.02947; (L/D)max = 20.59.
+Case 2: 1/0.93 = 1.075, so L/D and Breguet range rise by about 7.5% if V, c and the weights stay the same.
+NASA says winglets cut drag by as much as 7% in its tests. In 2023 it counted about 10,000 jets with them and over 10 billion gallons of fuel saved.
+Lab G: Wind-tunnel data reduction
+Unit 9 · Week 12
+Turn sample wind-tunnel pressure readings into C_p, a section lift coefficient, and the Reynolds and Mach numbers of the test.
+Normal-force coefficient from pressure (l lower, u upper surface)
+Sample test: a thin symmetric section, chord 0.15 m, α = 5°, V = 30 m/s, ρ = 1.20 kg/m³, μ = 1.80 × 10⁻⁵ kg/(m·s), a = 343 m/s. Find q∞.
+Put the table in a spreadsheet and divide each pressure difference by q∞ to get C_p = (p − p∞)/q∞.
+Integrate C_p,l − C_p,u over x/c with the trapezoid rule to get c_n. For a thin symmetric section at a small angle, with negligible axial pressure force and negligible shear force, c_l ≈ c_n cos α.
+Compare c_l with thin airfoil theory, 2πα, and plot −C_p against x/c.
+Find Re and M. What speed would a 1/10 scale model of this section need for the same Re in the same air?
+Upper p − p∞ (Pa)
+Lower p − p∞ (Pa)
+Upper C_p
+Lower C_p
+Sample data written for this lab, not a real test. Six stations are too few near the leading edge, where real tests put many taps. Real tests also correct for the tunnel walls. Coefficients carry over to full size only if Re and M match and the shape, roughness and flow conditions do too.
+c_l = 0.550 × cos 5° = 0.548; theory: 2π × 0.08727 = 0.548. The sample data were chosen to match.
+A 1/10 scale model needs 10 × 30 = 300 m/s, or M = 0.87. That breaks Mach similarity, so tunnels raise the density or lower the temperature instead.
+Any spreadsheet works, or do the sums on paper.
+DOE explains that blades make lift from a pressure difference between their two sides. Pressure tests like this one measure that difference on a model.
+A pitot-static tube reads 800 Pa in low-speed flow where ρ = 0.9 kg/m³. Find the true airspeed.
+Find M₂ and p₂/p₁ across a normal shock in air (γ = 1.4) at M₁ = 3.
+Perfect gas
+Steady, inviscid, incompressible, level flow
+Steady, inviscid, incompressible, level flow with the same total pressure everywhere
+Steady flow, uniform density and average speed square to each section; second form incompressible
+Steady, no heat or work, constant c_p
+Ideal rotor hovering away from the ground; T is thrust
+Steady, inviscid, incompressible 2D flow, clockwise Γ positive; second form for a cylinder without lift
+Wing with reference area S
+Thin 2D section, small camber, small angles in radians; steady, inviscid, incompressible, attached flow
+Straight wing, moderate to high AR, low speed, attached flow; e = 1 for elliptic loading
+C_f is the average over a smooth flat plate: laminar, incompressible, no pressure gradient (Blasius)
+Steady flow, calorically perfect gas, no heat or work
+Normal shock, M₁ > 1: steady, no heat or work, calorically perfect gas; for an oblique shock use M₁ sin β
+Prandtl–Meyer expansion: steady, supersonic, isentropic, calorically perfect gas
+Parabolic drag polar, steady level flight
+Jet in steady cruise at constant V, c and L/D
+Jet in steady level flight at constant c and L/D
+Sea-level standard air (dry, textbook values)
+Dry air as a perfect gas
+Gravity on Earth
+Water (sample value)
+Circulation
+Γ = −∮V·ds around a counterclockwise curve; clockwise flow is positive. It sets the lift.
+Critical Mach number
+Free-stream Mach number at which the flow first reaches M = 1 somewhere on the body.
+Normal shock
+Thin, irreversible jump, square to the flow, that turns supersonic flow subsonic.
+Supercritical airfoil
+Airfoil with a nearly flat top that weakens the shock at high subsonic speed.
+Winglet
+Near-vertical tip surface that can reduce induced drag.
+Need a refresher? Review {links} in the Aerodynamics Toolkit, or go back to {back}.
+Linked as the course textbook; not reproduced here.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by NPTEL or IIT Kharagpur.
+. Linked for free study only; Saving Planets is not affiliated with or endorsed by Yale University.
+Linked as a reading; not reproduced here.
+OpenStax, Rice University
+CC BY-NC-SA 4.0

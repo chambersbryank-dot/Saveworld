@@ -1,0 +1,145 @@
+For incompressible flow, the continuity equation becomes…
+With constant density, as much volume leaves a point as enters it.
+the loss of momentum in the wake
+the lift on the body
+the weight of the body
+the temperature of the wake
+A wake survey finds drag from…
+The momentum the air loses each second equals the drag, once the pressure has recovered.
+At fixed density and disk area, ideal hover power grows with thrust as…
+no mass
+no pressure forces
+no acceleration
+no viscous forces
+Euler’s equation applies Newton’s second law to a fluid particle that has…
+Only pressure and gravity act on it.
+Air at 1.2 kg/m³ flows at 10 m/s through 0.5 m². The mass flow is…
+the volume of the wing
+a chosen region that fluid can flow through
+a region where pressure is zero
+a fixed lump of the same fluid
+A control volume is…
+We add up what crosses its surface.
+Doubling the disk area at the same thrust and density changes ideal hover power by a factor of…
+P goes as 1/√A, and 1/√2 = 0.707.
+A 3 kg/s jet at 20 m/s hits a flat plate square on and leaves along the plate. The force on the plate is…
+All the jet’s forward momentum is lost: F = ṁV = 3 × 20 = 60 N.
+V²/2 alone
+With no heat or work in steady flow, which quantity stays constant along the flow (level)?
+This is the steady-flow energy equation.
+falls
+rises
+doubles
+stays the same
+Air speeds up with no heat or work. Its static temperature…
+T₀ = T + V²/(2c_p) stays constant, so T drops as V grows.
+Air at 280 K moves at 100 m/s (c_p = 1004.5 J/(kg·K)). Its total temperature is about…
+100²/(2 × 1004.5) = 4.98 K, so T₀ = 285 K.
+No, ∇·V = 4
+Only at the origin
+Yes, ∇·V = 0
+No, ∇·V = 2
+Is the 2D flow V = (2x, −2y) incompressible?
+the body touches the probe
+the flow is supersonic
+the pressure has returned to ambient
+the wake speed is zero
+The simple wake formula D′ = ρ∫u(V∞ − u)dy needs a survey station where…
+Closer to the body, pressure forces must be added to the momentum balance.
+can still accelerate as it moves
+never changes speed
+always moves in a straight line
+has no momentum
+In steady flow, a fluid particle…
+The speed at each point is fixed, but it can differ from point to point.
+tip speed and sound speed
+lift and drag in cruise
+battery and motor weight
+ideal and actual shaft power in hover
+The figure of merit of a rotor compares…
+It is ideal hover power divided by the actual shaft power.
+alone and away from the ground
+inside a duct
+climbing fast
+very close to the ground
+Ideal momentum theory for hover assumes the rotor is…
+Ground effect and nearby rotors change the induced flow.
+4 times as large
+the same
+half as large
+2 times as large
+At the same thrust and disk area, ideal hover power in air with 1/4 of the density is…
+P goes as 1/√ρ, and √4 = 2.
+The ideal induced speed at a hovering rotor disk is…
+It follows from T = 2ρAv².
+the energy flowing in
+the net momentum flowing out each second
+the mass inside it
+the pressure at its center
+In steady flow, the net force on the fluid in a control volume equals…
+This is the momentum equation in integral form.
+averaged over a year
+seen at a fixed point only
+seen while moving with a fluid particle
+of the wing’s position
+The substantial derivative D/Dt gives the rate of change…
+It adds the change at a point to the change caused by moving to a new place.
+Mass flow rate
+ṁ = ρAV, for uniform density and V the average speed square to the section. In general ṁ = ∫ρV_n dA.
+Incompressible continuity
+Steady momentum equation
+ΣF = net momentum flowing out each second.
+Euler’s equation
+ρ DV/Dt = −∇p + ρg, with no viscosity.
+Wake drag per span
+D′ = ρ∫u(V∞ − u)dy, for steady, incompressible 2D flow, wake pressure back to ambient and no net force on the far sides.
+Steady-flow energy equation
+q − w_s = Δ(h + V²/2 + gz), per unit mass.
+Total temperature
+c_p of air
+1004.5 J/(kg·K), from 3.5R.
+Induced speed in hover
+Ideal hover power
+Thrust doubled in hover
+Ideal power is 2.83 times as large.
+Figure of merit
+Ideal hover power divided by actual shaft power.
+Control volume
+A chosen region with flow through its surface.
+Eulerian view
+Watch what happens at fixed points.
+Lagrangian view
+Follow each particle.
+Substantial derivative
+Rate of change seen by a moving particle.
+Jet on a flat plate
+F = ρAV², when the jet leaves along the plate.
+Convective acceleration
+Speed change from moving to a new place, even in steady flow.
+Stream tube
+A tube of streamlines; no flow crosses its sides.
+Bigger rotor, same thrust
+Less induced power.
+Actuator disk
+An ideal thin disk that adds pressure to the flow, used as a model of a rotor.
+A chosen region in space used to balance mass, momentum and energy.
+Enthalpy
+Internal energy plus p/ρ, per unit mass; c_pT for a perfect gas with constant c_p.
+Induced velocity
+The flow a rotor or wing sets in motion at its own position.
+Mass passing through a section each second.
+Rate of change following a fluid particle.
+Temperature of a flow brought to rest with no heat or work.
+Air at 1.20 kg/m³ flows steadily into a duct through 0.30 m² at 15 m/s and leaves through 0.10 m² at the same density. Find the mass flow and the exit speed.
+Mass in equals mass out. The density is the same, so the volume flow is too.
+ṁ = 5.40 kg/s and V₂ = 45.0 m/s.
+Behind a strut in a 25 m/s stream at sea level, the wake is 0.10 m wide with a uniform speed of 20 m/s. The pressure there is back to ambient, the flow is steady, and the far sides of the control volume add no net force. Find the drag per metre of span.
+Inside the wake u(V∞ − u) is constant, so the integral is that value times the width.
+D′ = 12.3 N per metre of span.
+A 5.0 kg drone hovers at sea level on four rotors, each 0.30 m in diameter. Treat them as four separate ideal disks. Find the total ideal hover power.
+Each rotor carries a quarter of the weight. Find v = √(T/(2ρA)) for one rotor.
+T = 5.0 × 9.81/4 = 12.263 N per rotor.
+About 413 W. A real drone needs more, because of blade drag, motor losses and rotors that disturb one another.
+Air at 220 K moves at 250 m/s relative to an airplane. Find the total temperature, the temperature a perfect probe would read if no heat were lost.
+With no heat or work, h + V²/2 is constant, so T₀ = T + V²/(2c_p).
+T₀ = 251.1 K, about 31 K warmer than the outside air.
