@@ -22,6 +22,55 @@ def kw(page,l):
         if h and h.lower() not in [u.lower() for u in units]: units.append(h)
     parts=[name]+([code] if code else [])+[FREE[l]]+units
     return ', '.join(x.replace('"','') for x in parts), units
-if __name__ == "__main__":  # preview
-    for pg,l in [('Circuits','en'),('Circuits','fr'),('Propulsion','ar'),('Linear_Algebra','he'),('Physics_I','es')]:
-        k,u=kw(pg,l); print(l,pg,len(u),'|',k[:400]); print()
+
+KW_TAG = re.compile(r'<meta\b[^>]*\bname=["\']keywords["\'][^>]*>', re.I)
+
+def apply(raw, keywords):
+    """Put one keywords tag on the page. Insert after the description when the tag is missing."""
+    tag = '<meta name="keywords" content="%s">' % html.escape(keywords, quote=True)
+    if '</head>' not in raw:
+        return raw
+    head, rest = raw.split('</head>', 1)
+    found = list(KW_TAG.finditer(head))
+    if found:
+        head = KW_TAG.sub('', head)
+        # Keep the first tag's place: put the new tag where the first old tag stood.
+        at = found[0].start()
+        head = head[:at] + tag + head[at:]
+    else:
+        m = re.search(r'<meta\b[^>]*\bname=["\']description["\'][^>]*>', head, re.I)
+        if m:
+            head = head[:m.end()] + '\n' + tag + head[m.end():]
+        else:
+            head = re.sub(r'</title>', '</title>\n' + tag, head, count=1, flags=re.I)
+    return head + '</head>' + rest
+
+def write_page(page, lang):
+    path = f'{page}.html' if lang == 'en' else f'{lang}/{page}.html'
+    raw = open(path, encoding='utf8').read()
+    keywords, _units = kw(page, lang)
+    nxt = apply(raw, keywords)
+    if nxt != raw:
+        open(path, 'w', encoding='utf8').write(nxt)
+        return True
+    return False
+
+if __name__ == "__main__":  # preview, or --write [Page ...] to store the tag
+    args = sys.argv[1:]
+    write = '--write' in args
+    pages = [a[:-5] if a.endswith('.html') else a for a in args if a != '--write'] or (
+        ['Mechanics_of_Materials'] if write else ['Circuits', 'Propulsion', 'Linear_Algebra', 'Physics_I'])
+    if write:
+        n = 0
+        for pg in pages:
+            for l in L:
+                if write_page(pg, l):
+                    n += 1
+                    print('wrote', l, pg)
+        print('course-keywords:', n, 'pages')
+    else:
+        preview = [('Circuits','en'),('Circuits','fr'),('Propulsion','ar'),('Linear_Algebra','he'),('Physics_I','es')]
+        if pages != ['Circuits', 'Propulsion', 'Linear_Algebra', 'Physics_I']:
+            preview = [(pg, l) for pg in pages for l in L]
+        for pg, l in preview:
+            k, u = kw(pg, l); print(l, pg, len(u), '|', k[:400]); print()

@@ -837,6 +837,12 @@ class Course:
                 for f_, v_ in cv.items():
                     s = re.sub(r'(assets/' + re.escape(f_) + r'\?v=)\w+', r'\g<1>' + v_, s)
             open(p, 'w', encoding='utf8').write(s)
+            # Dec 31 2026: Template+ rebuilds must keep this course's own keywords (MoM lost them on the English rebuild).
+            stem = self.page[:-5] if self.page.endswith('.html') else self.page
+            _ckw_spec = importlib.util.spec_from_file_location('ckw', os.path.join(ROOT, 'scripts', 'course-keywords.py'))
+            _ckw = importlib.util.module_from_spec(_ckw_spec); _ckw_spec.loader.exec_module(_ckw)
+            if stem in _ckw.PAGES:
+                _ckw.write_page(stem, lang)
             for n, (quiz, cards) in allbanks[lang].items():
                 with open(f'assets/courses/{self.cid}/u{n}.{lang}.json', 'w', encoding='utf8') as f:
                     json.dump({'quiz': quiz, 'cards': cards}, f, ensure_ascii=False, separators=(',', ':'))

@@ -21,6 +21,13 @@ cannot ship. Each of the 11 topic hubs must keep a substantive introductory
 overview. A page that still shows a draft / fact-checking-pending teacher-sheet
 banner must carry noindex.
 
+Course pages (scripts/courses/years.json) and teacher pages (Teachers.html,
+Teacher_Guide.html, Lesson_Plan.html, Lesson_Builder.html) must carry their own
+meta keywords. A course or teacher page fails when keywords are missing, when a
+course page's keywords omit the course name, or when any keywords tag matches
+another page's keywords (the Kids Planet Map shell leftover is the usual case).
+World_Map.html is not in this check.
+
 Homepage hub teasers must not list the same solution twice. Each "additional N"
 link and each domain "see all N" link must match the cards on Solutions.html.
 
@@ -69,6 +76,16 @@ DRAFT_BANNER = re.compile(
     re.I,
 )
 HUB_BLUF = re.compile(r'<p class="(?:hub-bluf|ul-bluf)">(.*?)</p>', re.S)
+TEACHER_PAGES = (
+    'Teachers.html', 'Teacher_Guide.html', 'Lesson_Plan.html', 'Lesson_Builder.html',
+)
+KW_TAG = re.compile(r'<meta\b[^>]*\bname=["\']keywords["\'][^>]*>', re.I)
+KW_TAG_REV = re.compile(r'<meta\b[^>]*\bcontent=["\'][^"\']*["\'][^>]*\bname=["\']keywords["\'][^>]*>', re.I)
+KW_CONTENT = re.compile(r'''content\s*=\s*(?:"([^"]*)"|'([^']*)')''', re.I)
+TITLE_STOP = {
+    'saving', 'planets', 'free', 'with', 'from', 'that', 'this', 'your', 'pour',
+    'avec', 'dans', 'para', 'con', 'del', 'the', 'and', 'course',
+}
 
 LINK = re.compile(r'<link\b([^>]*)>', re.I)
 META = re.compile(r'<meta\b([^>]*)>', re.I)
@@ -165,6 +182,39 @@ def hub_urls(lang):
 def masked(raw):
     """Hide hub-chip, see-all and additional-link regions so their subset counts are not catalog totals."""
     return REGION.sub(lambda m: ' ' * len(m.group(0)), raw)
+
+
+def course_pages():
+    data = json.load(open('scripts/courses/years.json', encoding='utf8'))
+    pages = []
+    for year in data.get('years', []):
+        pages.extend(year.get('pages') or [])
+    return pages
+
+
+def keyword_values(head):
+    found = []
+    seen = set()
+    for rx in (KW_TAG, KW_TAG_REV):
+        for m in rx.finditer(head):
+            if m.group(0) in seen:
+                continue
+            seen.add(m.group(0))
+            c = KW_CONTENT.search(m.group(0))
+            found.append(html.unescape((c.group(1) if c and c.group(1) is not None else (c.group(2) if c else '')) or '').strip())
+    return found
+
+
+def title_tokens(title):
+    core = re.sub(r'\s*[|·–—-]\s*Saving Planets\s*$', '', title or '', flags=re.I)
+    core = re.sub(r'\([^)]*\)', ' ', core)
+    toks = []
+    for w in re.findall(r"[\w''’-]+", core, flags=re.U):
+        wl = w.casefold()
+        if len(wl) < 4 or wl in TITLE_STOP:
+            continue
+        toks.append(wl)
+    return toks
 
 
 def catalog_numbers(raw):
@@ -391,6 +441,46 @@ def main():
                 real = len(hubs.get(hid, []))
                 if int(num) != real:
                     add(errors, 'teasers', f'{home} hub-{hid} chip {num} != {real} cards')
+
+    # Course and teacher pages must keep their own keywords, never another page's.
+    owned = {}
+    for p, raw in parsed.items():
+        owned[p] = keyword_values(head_of(raw))
+    by_kw = defaultdict(list)
+    for p, vals in owned.items():
+        for kw in vals:
+            if kw:
+                by_kw[kw].append(p)
+    gated = []
+    for base in course_pages() + list(TEACHER_PAGES):
+        for lang in LANGS:
+            path = path_of(lang, base)
+            if path in parsed:
+                gated.append(path)
+    for path in gated:
+        raw = parsed[path]
+        if REFRESH.search(head_of(raw)):
+            continue
+        vals = owned.get(path) or []
+        if not vals or not any(vals):
+            add(errors, 'keywords', f'{path} missing keywords')
+            continue
+        title = ''
+        tm = TITLE.search(head_of(raw))
+        if tm:
+            title = re.sub(r'\s+', ' ', html.unescape(tm.group(1))).strip()
+        tokens = title_tokens(title)
+        blob = ' '.join(vals).casefold()
+        if tokens and not any(tok in blob for tok in tokens):
+            add(errors, 'keywords', f'{path} keywords do not match this page title')
+        base = os.path.basename(path)
+        for kw in vals:
+            if not kw:
+                add(errors, 'keywords', f'{path} empty keywords tag')
+                continue
+            others = sorted({os.path.basename(q) for q in by_kw.get(kw, []) if os.path.basename(q) != base})
+            if others:
+                add(errors, 'keywords', f'{path} keywords match {others[0]}')
 
     print(f'pages: {len(all_pages)}')
     print(f'solution directory: {n}')

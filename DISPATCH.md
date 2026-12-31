@@ -1,12 +1,18 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Thursday, Dec 31, 2026, HST (OER Commons: all 28 submitted courses public; earlier summary items retain their own dates)
+**Last updated:** Thursday, Dec 31, 2026, HST (Argo #1017 and #1019 live; earlier summary items retain their own dates)
 
 > **Live source: pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).** Claude and ChatGPT read that issue and its comments at the start of every run. It holds the current assignments, Bryan's decisions (posted as comments when he makes them) and the audit issue ledger. This file keeps the standing guardrails and the history; Chief of Staff maintains both.
 
 ## Current summary (Sunday, Dec 27, 2026, about 10:55 PM HST)
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
+
+- **Toolkit gate in CI (Dec 31, 2026, 11:50 AM HST):** #1022 merged at `e85fa2d150`; every pull request now runs `scripts/courses/toolkit_core/gate.py` as the read-only `toolkit` check, which must be green before merging. GitHub required-check settings are unchanged.
+
+- **Argo (Dec 31, 2026, 11:01 AM HST):** #1017 (Spanish and Italian teacher sheets v2.2, merge `c7a55eea5b`) and #1019 (AMD-ARGO-001 topic pages and Teachers cards, six languages, merge `a1d6d97163`) are merged and verified live; #810 closed unmerged as superseded. AMD-ARGO-001 stays open only until the English Argo sheet on Tes (13767272) is replaced with v2.2, which needs Bryan's go-ahead. The Spanish and Italian Argo sheets are not listed on any partner.
+
+- **Shared toolkit panels (Dec 31, 2026, 10:58 AM HST):** TOOLKIT-001 merged in PR #962 at `14e0fdf8c1` after ChatGPT, Claude and Chief of Staff gave GO on `998deb0716`; all 132 changed course pages (22 courses, six languages) verified live. THERMO-003h is unblocked; other holds are unchanged.
 
 - **OER Commons (Dec 31, 2026, 9:48 AM HST):** OER Commons published 21 courses; all 28 of 28 submitted courses are public, and none are pending (see `TRACKER_MIRROR.md`). Capstone Design (AERO 490) and Aerodynamics I are separate and have not been submitted.
 
