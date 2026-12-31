@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "La correlación r siempre está entre…",
+      "opts": [
+        "0 y 100",
+        "0 y 1",
+        "−1 y 1",
+        "−100 y 100"
+      ],
+      "ok": 2,
+      "why": "El signo da la dirección y el tamaño da la fuerza.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "r = −0.95 significa…",
+      "opts": [
+        "ninguna relación",
+        "una fuerte disminución lineal",
+        "una relación débil",
+        "un error en los datos"
+      ],
+      "ok": 1,
+      "why": "El signo solo indica la dirección.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Se pasan unas estaturas de metros a centímetros. La correlación con el peso…",
+      "opts": [
+        "cambia de signo",
+        "se divide entre 100",
+        "se multiplica por 100",
+        "queda igual"
+      ],
+      "ok": 3,
+      "why": "r no tiene unidades.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Sxy = 24 y Sxx = 8. La pendiente es…",
+      "opts": [
+        "0.33",
+        "192",
+        "3",
+        "16"
+      ],
+      "ok": 2,
+      "why": "24/8 = 3.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Una recta tiene pendiente 3, x̄ = 2 y ȳ = 10. Su intercepto es…",
+      "opts": [
+        "16",
+        "6",
+        "4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "10 − 3 × 2 = 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "La recta de mínimos cuadrados minimiza…",
+      "opts": [
+        "la suma de las distancias verticales al cuadrado",
+        "la suma de las distancias horizontales",
+        "la distancia más grande",
+        "el número de puntos fuera de la recta"
+      ],
+      "ok": 0,
+      "why": "Los cuadrados evitan que los errores positivos y negativos se cancelen.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "r = 0.8. R² es…",
+      "opts": [
+        "0.64",
+        "0.89",
+        "1.60",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.8² = 0.64.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Un residuo de −3 significa que el punto está o es…",
+      "opts": [
+        "3 a la izquierda de la recta",
+        "un valor atípico",
+        "3 por encima de la recta",
+        "3 por debajo de la recta"
+      ],
+      "ok": 3,
+      "why": "Residuo = observado − ajustado.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Una buena gráfica de residuos parece…",
+      "opts": [
+        "un abanico que se ensancha",
+        "una banda sin forma alrededor de cero",
+        "una recta ascendente",
+        "una forma de U"
+      ],
+      "ok": 1,
+      "why": "Cualquier patrón claro significa que al modelo se le escapó algo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Unos residuos que se abren en abanico al crecer x muestran…",
+      "opts": [
+        "un signo incorrecto",
+        "un ajuste perfecto",
+        "una distribución normal",
+        "una dispersión que cambia"
+      ],
+      "ok": 3,
+      "why": "Las estimaciones de error habituales de la recta son entonces engañosas.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "y = x² para x de −3 a 3 da r =…",
+      "opts": [
+        "−1",
+        "0",
+        "0.5",
+        "1"
+      ],
+      "ok": 1,
+      "why": "La relación es exacta pero no lineal, así que r no la detecta.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Las ventas de helado y los ahogamientos suben juntos. La razón probable:",
+      "opts": [
+        "el calor influye en ambos",
+        "los ahogamientos suben las ventas",
+        "el helado causa ahogamientos",
+        "puro azar"
+      ],
+      "ok": 0,
+      "why": "Una tercera variable puede crear una correlación.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Usar una recta muy fuera del rango de los datos se llama…",
+      "opts": [
+        "extrapolación",
+        "interpolación",
+        "correlación",
+        "tipificación"
+      ],
+      "ok": 0,
+      "why": "El patrón puede cambiar donde no hay datos.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Para la recta de Mauna Loa de 1960–2020, los residuos en ambos extremos son…",
+      "opts": [
+        "negativos",
+        "positivos",
+        "cero",
+        "aleatorios"
+      ],
+      "ok": 1,
+      "why": "Los datos se curvan hacia arriba, así que la recta pasa por debajo de ambos extremos.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "La recta de 1960–2020 predice 415.0 ppm para 2025. El valor de NOAA fue 427.35 ppm. La predicción es…",
+      "opts": [
+        "unas 2 ppm demasiado baja",
+        "correcta con 1 ppm de margen",
+        "unas 12 ppm demasiado baja",
+        "unas 12 ppm demasiado alta"
+      ],
+      "ok": 2,
+      "why": "427.35 − 415.0 = 12.35 ppm, o unas 12.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Las unidades de la pendiente del CO₂ (ppm) frente al tiempo (años) son…",
+      "opts": [
+        "sin unidades",
+        "ppm",
+        "años por ppm",
+        "ppm por año"
+      ],
+      "ok": 3,
+      "why": "Las unidades de la pendiente son las de y divididas entre las de x.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "La recta de mínimos cuadrados siempre pasa por…",
+      "opts": [
+        "(x̄, ȳ)",
+        "el primer punto",
+        "el origen",
+        "el valor mayor"
+      ],
+      "ok": 0,
+      "why": "Pon x̄ en b₀ + b₁x y obtienes ȳ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "Un punto muy alejado en x puede…",
+      "opts": [
+        "cambiar solo las unidades",
+        "no afectar nunca a la recta",
+        "mover mucho la pendiente",
+        "cambiar solo el intercepto"
+      ],
+      "ok": 2,
+      "why": "Tiene mucho apalancamiento. Ajusta con él y sin él para verlo.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "¿Qué da la mejor evidencia de una causa?",
+      "opts": [
+        "Un valor p muy bajo",
+        "Un experimento diseñado con asignación aleatoria",
+        "Una r muy alta",
+        "Una serie temporal larga"
+      ],
+      "ok": 1,
+      "why": "La asignación aleatoria equilibra las demás variables.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Correlación y regresión lineal",
+      "q": "R² = 0.98 con una gráfica de residuos en U. Conviene…",
+      "opts": [
+        "informar solo de r",
+        "borrar los puntos de los extremos",
+        "aceptar la recta",
+        "probar un modelo curvo"
+      ],
+      "ok": 3,
+      "why": "Un R² alto no prueba que la forma sea la correcta.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del coeficiente de correlación",
+      "b": "r = Sxy/√(Sxx Syy)."
+    },
+    {
+      "f": "Sxy",
+      "b": "Σ(x − x̄)(y − ȳ)."
+    },
+    {
+      "f": "Pendiente de mínimos cuadrados",
+      "b": "b₁ = Sxy/Sxx."
+    },
+    {
+      "f": "Intercepto de mínimos cuadrados",
+      "b": "b₀ = ȳ − b₁x̄."
+    },
+    {
+      "f": "R² para el ajuste de una recta",
+      "b": "r², la proporción de la variación de y que la recta explica."
+    },
+    {
+      "f": "Definición de un residuo",
+      "b": "y observada menos ŷ ajustada."
+    },
+    {
+      "f": "Suma de los residuos",
+      "b": "0 para una recta de mínimos cuadrados con intercepto."
+    },
+    {
+      "f": "Residuos en forma de U",
+      "b": "Los datos se curvan y el modelo no."
+    },
+    {
+      "f": "Residuos en abanico",
+      "b": "La dispersión cambia con x."
+    },
+    {
+      "f": "Extrapolar",
+      "b": "Predecir fuera del rango de los datos. Arriesgado."
+    },
+    {
+      "f": "Interpolar",
+      "b": "Predecir dentro del rango de los datos."
+    },
+    {
+      "f": "Variable oculta",
+      "b": "Una tercera variable que mueve tanto x como y."
+    },
+    {
+      "f": "Apalancamiento",
+      "b": "Con cuánta fuerza un punto muy alejado en x puede tirar de la recta."
+    },
+    {
+      "f": "r = 0",
+      "b": "No hay relación lineal. Una curva sigue siendo posible."
+    },
+    {
+      "f": "Unidades de r",
+      "b": "Ninguna."
+    },
+    {
+      "f": "Pendiente de Mauna Loa, 1960–2020",
+      "b": "1.613 ppm por año con valores por década."
+    },
+    {
+      "f": "Pendiente de Mauna Loa, 2000–2020",
+      "b": "2.225 ppm por año con tres valores."
+    },
+    {
+      "f": "Lo que la correlación no puede mostrar",
+      "b": "Causa y efecto por sí sola."
+    },
+    {
+      "f": "Altitud de las muestras de Mauna Loa",
+      "b": "3400 m, así que pueden diferir del promedio mundial en superficie."
+    },
+    {
+      "f": "Función de hoja de cálculo para una recta",
+      "b": "LINEST, o la línea de tendencia de una gráfica."
+    }
+  ]
+}

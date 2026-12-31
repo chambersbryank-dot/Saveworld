@@ -167,6 +167,10 @@ def build(cid, lang):
             key = sec.group(1) if sec else first_h2(txt)
         elif n == 'aside':
             key = 'related'
+        elif n == 'section' and 'id="sources"' in txt[:120]:
+            key = 'sources'   # a page that already has its Template+ content (Flight Dynamics & Controls)
+        if n == 'div' and re.search(r'<details class="crs-fold" id="[a-z0-9]+-toolkit">', txt[:200]):
+            key = 'toolkit'
         if key:
             seg[key] = txt
     # sections present in the old page; the ids are the same in every language
@@ -287,6 +291,12 @@ def build(cid, lang):
            + '<!-- EXPORTS:START --><!-- EXPORTS:END --><span id="start"></span></div><!-- OCW-SYL:END -->'
            + '<span id="schedule"></span>' + outcomes + readings + units + tail
            + '<!-- CRSREL:START -->' + related + '<!-- CRSREL:END --></div>')
+
+    for k in ('toolkit', 'how-to-solve', 'sources'):   # Template+ blocks stay where Calculus I has them
+        if k in seg:
+            at = {'toolkit': '<!-- OCW:START --><!-- OCW:END -->', 'how-to-solve': '<span id="progress"></span>', 'sources': '<!-- CRSREL:START -->'}[k]
+            assert crs.count(at) == 1, (k, at)
+            crs = crs.replace(at, (seg[k] + at))
 
     # sticks
     sticks = DATA.sticks_html(cid, lang, page)

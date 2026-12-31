@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Quale frase esprime un bisogno e non una soluzione?",
+      "opts": [
+        "I gestori devono sapere quanta sabbia ha perso una spiaggia",
+        "Il satellite dovrebbe portare due fotocamere",
+        "Dobbiamo comprare un drone con un’ala lunga",
+        "La squadra vuole usare un nuovo tipo di batteria"
+      ],
+      "ok": 0,
+      "why": "Dice che cosa qualcuno deve sapere. Le altre tre hanno già scelto la risposta.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Nel manuale della NASA, quale parola indica un requisito?",
+      "opts": [
+        "«Might»",
+        "«Should»",
+        "«Shall»",
+        "«Will»"
+      ],
+      "ok": 2,
+      "why": "«Should» indica un obiettivo, e «will» afferma un fatto.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Che cosa dice una missione in una frase?",
+      "opts": [
+        "Quanto pesa ogni pezzo",
+        "Chi ha bisogno di che cosa, e perché",
+        "Quali pezzi ha il veicolo",
+        "Quale azienda lo costruisce"
+      ],
+      "ok": 1,
+      "why": "Resta vera anche se il progetto cambia.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un requisito non ha sopra di sé alcun obiettivo, persona o regola. Che cosa suggerisce?",
+      "opts": [
+        "È il più importante di tutti",
+        "Il suo posto è nel budget",
+        "Potrebbe non servire",
+        "Le serve un numero più grande"
+      ],
+      "ok": 2,
+      "why": "Ogni requisito deve risalire a una fonte.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Quale di questi requisiti si può verificare così com’è scritto?",
+      "opts": [
+        "Il drone deve essere il più leggero possibile",
+        "Il drone deve avere una massa al decollo di 5.0 kg o meno",
+        "Il drone deve avere una massa adeguata",
+        "Il drone deve essere facile da portare"
+      ],
+      "ok": 1,
+      "why": "Il requisito di una massa al decollo di 5.0 kg o meno dà un limite che una bilancia può verificare.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Che cosa significa TBR accanto a un numero?",
+      "opts": [
+        "Il valore si può ignorare",
+        "Il valore è troppo grande da raggiungere",
+        "Il valore deve ancora essere confermato",
+        "Il valore è stato provato da un robot"
+      ],
+      "ok": 2,
+      "why": "È la sigla di «to be resolved» (da risolvere).",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un limite assegnato è di 6.0 kg e la stima è di 5.0 kg. Il margine, (A − E)/E, è…",
+      "opts": [
+        "83%",
+        "16.7%",
+        "1.0%",
+        "20%"
+      ],
+      "ok": 3,
+      "why": "(6.0 − 5.0)/5.0 = 0.20.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un pezzo ha un margine del 10% su una stima di 3.0 kg. Il suo limite assegnato è…",
+      "opts": [
+        "4.0 kg",
+        "3.3 kg",
+        "2.7 kg",
+        "3.1 kg"
+      ],
+      "ok": 1,
+      "why": "3.0 × 1.10 = 3.3.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Una fotocamera vola al doppio della quota con lo stesso obiettivo e gli stessi pixel. Il terreno coperto da un pixel…",
+      "opts": [
+        "raddoppia",
+        "si dimezza",
+        "resta uguale",
+        "diventa quattro volte più largo"
+      ],
+      "ok": 0,
+      "why": "La dimensione del pixel a terra è Hp/f, quindi cresce con la quota H.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Una fotocamera a 100 m di quota ha pixel di 4.0 µm e un obiettivo da 20 mm. La dimensione del suo pixel a terra è…",
+      "opts": [
+        "2.0 cm",
+        "20 cm",
+        "5.0 cm",
+        "0.8 cm"
+      ],
+      "ok": 0,
+      "why": "100 × 4.0 × 10⁻⁶/0.020 = 0.020 m.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un volo dura 30 minuti e alla fine deve restare il 25% della batteria. La batteria piena deve durare almeno…",
+      "opts": [
+        "55 minuti",
+        "37.5 minuti",
+        "30 minuti",
+        "40 minuti"
+      ],
+      "ok": 3,
+      "why": "30/(1 − 0.25) = 40.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un sito di rilievo è largo 400 m e le linee di volo distano 50 m. Con una linea su entrambi i bordi, quante linee servono?",
+      "opts": [
+        "10",
+        "7",
+        "9",
+        "8"
+      ],
+      "ok": 2,
+      "why": "400/50 = 8 intervalli, e 8 intervalli hanno 9 linee.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Secondo le regole USA per i piccoli droni (14 CFR Part 107), il limite abituale di altezza dal suolo è…",
+      "opts": [
+        "4 000 piedi",
+        "400 piedi",
+        "100 piedi",
+        "1 000 piedi"
+      ],
+      "ok": 1,
+      "why": "Sono circa 122 m. La regola prevede un’eccezione vicino a strutture alte.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Come verifichi che un satellite finito pesi 5.0 kg o meno?",
+      "opts": [
+        "Ispezione: metterlo su una bilancia",
+        "Dimostrazione: farlo volare una volta",
+        "Analisi: chiedere a tre esperti",
+        "La massa non ha bisogno di verifica"
+      ],
+      "ok": 0,
+      "why": "Pesare è guardare direttamente una proprietà.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Che cosa va in un concetto operativo?",
+      "opts": [
+        "Il piano di marketing",
+        "Gli stipendi dei membri della squadra",
+        "L’elenco di ogni bullone",
+        "I passi della missione dall’inizio alla fine"
+      ],
+      "ok": 3,
+      "why": "È la storia di come sarà usato il sistema.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Perché una storia di missione deve includere una giornata storta?",
+      "opts": [
+        "Dimostra che la missione fallirà",
+        "Rende più lungo il rapporto",
+        "Sostituisce il lavoro sulla sicurezza",
+        "Mostra requisiti che una buona giornata nasconde"
+      ],
+      "ok": 3,
+      "why": "Per esempio, perdere il collegamento di comando porta a un requisito di ritorno alla base.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Un CubeSat aspetta 45 minuti dopo il rilascio prima di trasmettere. Da dove viene questo requisito?",
+      "opts": [
+        "Dal colore dei pannelli solari",
+        "Dalla CubeSat Design Specification",
+        "Dalle dimensioni della fotocamera",
+        "Dagli utenti delle immagini"
+      ],
+      "ok": 1,
+      "why": "La specifica fissa regole che proteggono il lancio e gli altri satelliti.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Due requisiti si contrastano. Che cosa devi fare per prima cosa?",
+      "opts": [
+        "Cancellare il requisito più recente",
+        "Nasconderlo fino alla revisione finale",
+        "Annotare il conflitto e confrontare le vie d’uscita",
+        "Dare a entrambi un margine più grande"
+      ],
+      "ok": 2,
+      "why": "Un conflitto che tutti vedono si può risolvere presto, quando le modifiche costano poco.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Chi conta come portatore di interesse di un drone per il rilievo di spiagge?",
+      "opts": [
+        "Chiunque lo usi o ne sia toccato",
+        "Solo il pilota",
+        "Solo chi paga",
+        "Solo gli ingegneri"
+      ],
+      "ok": 0,
+      "why": "Contano anche i vicini e gli addetti alla fauna.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Missione, stakeholder e requisiti",
+      "q": "Quale è una misura di efficacia per una missione che mappa le cicatrici degli incendi?",
+      "opts": [
+        "La lunghezza del rapporto di progetto",
+        "Il colore delle mappe delle cicatrici",
+        "Il numero di viti nella fotocamera",
+        "La cicatrice più piccola che le mappe possono mostrare"
+      ],
+      "ok": 3,
+      "why": "Dice agli utenti se la missione fa il suo lavoro.",
+      "src": "https://www.nasa.gov/reference/4-2-technical-requirements-definition",
+      "srcName": "NASA Systems Engineering Handbook, 4.2"
+    }
+  ],
+  "cards": [
+    {
+      "f": "In che cosa un bisogno è diverso da una soluzione?",
+      "b": "Un bisogno dice che cosa qualcuno deve sapere o fare. Una soluzione dice come. Scrivi prima il bisogno."
+    },
+    {
+      "f": "«Shall» (deve)",
+      "b": "Indica un requisito che va verificato."
+    },
+    {
+      "f": "«Should» e «will»",
+      "b": "Nel manuale della NASA, «should» è un obiettivo e «will» è un fatto."
+    },
+    {
+      "f": "Portatore di interesse",
+      "b": "Chiunque usi il sistema, lo paghi, lo regoli o ne sia toccato."
+    },
+    {
+      "f": "Missione in una frase",
+      "b": "Chi ha bisogno di che cosa, e perché, in una frase."
+    },
+    {
+      "f": "Concetto operativo",
+      "b": "La missione raccontata passo per passo, dall’inizio alla fine."
+    },
+    {
+      "f": "Misura di efficacia",
+      "b": "Un numero che mostra agli utenti se la missione riesce."
+    },
+    {
+      "f": "Quattro modi di verificare",
+      "b": "Prova, analisi, ispezione e dimostrazione."
+    },
+    {
+      "f": "Parti di un buon requisito",
+      "b": "Un solo pensiero, «shall», un numero o una norma con nome, una fonte e un modo di verificarlo."
+    },
+    {
+      "f": "Parole che non si possono verificare",
+      "b": "Per esempio: facile, veloce, robusto, sufficiente, comodo da usare."
+    },
+    {
+      "f": "Margine",
+      "b": "(A − E)/E: il limite assegnato meno la stima, diviso per la stima."
+    },
+    {
+      "f": "Perché il margine viene presto",
+      "b": "Le stime di solito crescono man mano che un progetto diventa reale."
+    },
+    {
+      "f": "Distanza di campionamento al suolo (GSD)",
+      "b": "GSD = Hp/f: quota per dimensione del pixel, diviso la lunghezza focale."
+    },
+    {
+      "f": "Effetto di un obiettivo più lungo",
+      "b": "Pixel più fini a terra, ma un’immagine più stretta."
+    },
+    {
+      "f": "Batteria con una riserva r",
+      "b": "Durata della batteria piena = durata del volo/(1 − r)."
+    },
+    {
+      "f": "Tracciabilità",
+      "b": "Ogni requisito si collega in alto alla sua fonte e in basso alla sua dimostrazione."
+    },
+    {
+      "f": "TBR",
+      "b": "Da risolvere: un valore scritto ma non ancora confermato."
+    },
+    {
+      "f": "Limite di peso USA per un piccolo drone",
+      "b": "Deve pesare meno di 55 libbre, circa 25 kg."
+    },
+    {
+      "f": "Limite di massa di un CubeSat 3U",
+      "b": "6.00 kg nella CubeSat Design Specification, Rev. 14.1."
+    },
+    {
+      "f": "Liberare un’orbita negli Stati Uniti",
+      "b": "Un satellite sotto 2 000 km deve lasciare l’orbita entro cinque anni dalla fine della missione."
+    }
+  ]
+}

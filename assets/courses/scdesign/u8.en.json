@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Pointing requirements usually come from…",
+      "opts": [
+        "the ground station’s fence",
+        "the paint",
+        "the payload",
+        "the launch date"
+      ],
+      "ok": 2,
+      "why": "A camera with small pixels needs steady, accurate pointing.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A 0.01° error from 500 km moves the target point by about…",
+      "opts": [
+        "870 m",
+        "87 m",
+        "500 m",
+        "5 m"
+      ],
+      "ok": 1,
+      "why": "500,000 × 0.0001745 = 87.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "How many arcseconds are in one degree?",
+      "opts": [
+        "60",
+        "206,265",
+        "360",
+        "3600"
+      ],
+      "ok": 3,
+      "why": "60 arcminutes of 60 arcseconds each.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Which sensor compares camera images with a star catalog?",
+      "opts": [
+        "Magnetometer",
+        "Thermistor",
+        "Star tracker",
+        "Gyroscope"
+      ],
+      "ok": 2,
+      "why": "It gives a full three-axis attitude.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A gyroscope measures…",
+      "opts": [
+        "distance to Earth",
+        "rotation rate",
+        "star brightness",
+        "battery charge"
+      ],
+      "ok": 1,
+      "why": "Its small errors build up, so other sensors correct it.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A reaction wheel turns a spacecraft by…",
+      "opts": [
+        "pushing on the air",
+        "throwing out gas",
+        "pulling on the Moon",
+        "spinning the other way"
+      ],
+      "ok": 3,
+      "why": "Total angular momentum stays the same.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A reaction wheel “saturates” when it…",
+      "opts": [
+        "stops for good",
+        "reaches its top speed",
+        "runs out of gas",
+        "gets wet"
+      ],
+      "ok": 1,
+      "why": "It can then store no more momentum in that direction.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A magnetic torquer works by…",
+      "opts": [
+        "heating a tank",
+        "reflecting sunlight",
+        "burning propellant",
+        "pushing against Earth’s magnetic field"
+      ],
+      "ok": 3,
+      "why": "A current in a coil makes a small magnet.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Why are magnetic torquers rarely used at geostationary altitude to control attitude on their own?",
+      "opts": [
+        "There is no sunlight",
+        "Earth’s magnetic field is weak there",
+        "Coils melt",
+        "There is too much air"
+      ],
+      "ok": 1,
+      "why": "The field falls quickly with distance.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A torque of 10⁻⁴ N·m acts for 1000 s. The momentum it builds up is…",
+      "opts": [
+        "10⁻⁷ N·m·s",
+        "10 N·m·s",
+        "0.1 N·m·s",
+        "1000 N·m·s"
+      ],
+      "ok": 2,
+      "why": "10⁻⁴ × 1000 = 0.1.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Gravity-gradient torque arises because…",
+      "opts": [
+        "the near side of a long body is pulled more strongly",
+        "the Sun is hot",
+        "radio waves push",
+        "wheels vibrate"
+      ],
+      "ok": 0,
+      "why": "It tends to line the long axis up with the vertical.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Solar pressure makes a torque when…",
+      "opts": [
+        "the satellite is in shadow",
+        "the array is folded",
+        "the wheel stops",
+        "the push is off-center from the center of mass"
+      ],
+      "ok": 3,
+      "why": "Force times distance gives torque.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Pointing knowledge is…",
+      "opts": [
+        "how fast you can turn",
+        "how far away the target is",
+        "how well you know where you are pointing",
+        "how well you can hold a direction"
+      ],
+      "ok": 2,
+      "why": "Pointing control is how well you hold it.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Three independent errors of 2″, 3″ and 6″ combine to…",
+      "opts": [
+        "11″",
+        "7″",
+        "49″",
+        "6″"
+      ],
+      "ok": 1,
+      "why": "√(4 + 9 + 36) = √49 = 7.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A 30 m pixel from 705 km covers an angle of about…",
+      "opts": [
+        "0.1 arcseconds",
+        "8.8 degrees",
+        "30 arcseconds",
+        "8.8 arcseconds"
+      ],
+      "ok": 3,
+      "why": "206,265 × 30/705,000 = 8.78.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "A coarse sun sensor is most useful for…",
+      "opts": [
+        "finding the Sun after a tumble",
+        "measuring altitude",
+        "reading star names",
+        "storing momentum"
+      ],
+      "ok": 0,
+      "why": "It is simple, cheap and works in safe mode.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "How many reaction wheels are needed, at the least, for full three-axis control with wheels alone?",
+      "opts": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "ok": 0,
+      "why": "A fourth, tilted wheel is often added as a backup.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Moving from 700 km to 350 km with the same angle error makes the ground error…",
+      "opts": [
+        "half as big",
+        "twice as big",
+        "four times as big",
+        "the same"
+      ],
+      "ok": 0,
+      "why": "e = hθ.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Unloading a wheel with thrusters costs…",
+      "opts": [
+        "propellant",
+        "a new launch",
+        "nothing",
+        "only data"
+      ],
+      "ok": 0,
+      "why": "That cost belongs in the Δv and propellant budgets.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "Attitude Determination and Control Subsystem",
+      "q": "Jitter is…",
+      "opts": [
+        "a loss of power",
+        "a radio code",
+        "small, fast shaking that blurs images",
+        "a slow change of orbit"
+      ],
+      "ok": 2,
+      "why": "Wheels, coolers and moving parts all cause it.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Angle of one pixel",
+      "b": "Pixel size divided by altitude, in radians."
+    },
+    {
+      "f": "Ground error",
+      "b": "e = hθ, with θ in radians."
+    },
+    {
+      "f": "Radians to arcseconds",
+      "b": "Multiply by 206,265."
+    },
+    {
+      "f": "Momentum from a steady torque",
+      "b": "H = τt."
+    },
+    {
+      "f": "Independent pointing errors",
+      "b": "Combine as the root of the sum of squares."
+    },
+    {
+      "f": "Star tracker or gyro?",
+      "b": "Star tracker: absolute direction. Gyro: rotation rate between star readings."
+    },
+    {
+      "f": "Magnetometer",
+      "b": "Measures the magnetic field, for coarse attitude."
+    },
+    {
+      "f": "Sun sensor",
+      "b": "Finds the direction of the Sun."
+    },
+    {
+      "f": "Reaction wheel",
+      "b": "Speeds up or slows down to turn the spacecraft the other way."
+    },
+    {
+      "f": "Control moment gyro",
+      "b": "A spinning wheel that is tilted to make a large torque."
+    },
+    {
+      "f": "Momentum dumping in low orbit",
+      "b": "Magnetic torquers push against Earth’s field, or thrusters fire."
+    },
+    {
+      "f": "Four disturbance torques",
+      "b": "Gravity gradient, drag, solar pressure and magnetic."
+    },
+    {
+      "f": "Turning time and torque",
+      "b": "For speed up, then slow down: α = 4θ/t²."
+    },
+    {
+      "f": "Pixel angle of Landsat 9 at 30 m",
+      "b": "8.78 arcseconds."
+    },
+    {
+      "f": "0.01° seen from 705 km",
+      "b": "123 m on the ground."
+    },
+    {
+      "f": "Accuracy or stability?",
+      "b": "Accuracy: aiming at the right spot. Stability: holding still."
+    },
+    {
+      "f": "Jitter",
+      "b": "Fast, small vibration that blurs a picture."
+    },
+    {
+      "f": "Why four wheels?",
+      "b": "Three control all axes; the fourth is a spare."
+    },
+    {
+      "f": "Center of pressure",
+      "b": "The point where the push of sunlight or drag acts."
+    },
+    {
+      "f": "Spin stabilization",
+      "b": "Holding direction by spinning, like a top."
+    }
+  ]
+}

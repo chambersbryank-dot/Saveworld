@@ -47,7 +47,7 @@ R={k:{'pages':sorted(v['pages']),'credits':sorted(v['credits'])} for k,v in R.it
 TERMS = [  # (test on credit text, publisher, terms URL, short statement, nc)
  (r'JAXA', 'JAXA (Japan Aerospace Exploration Agency) data', 'https://global.jaxa.jp/policy.html', 'JAXA terms; needs verification (flagged: JAXA application withdrawn)', True),
  (r'CC BY-SA 3\.0 IGO', 'ESA / Copernicus (EUMETSAT)', 'https://creativecommons.org/licenses/by-sa/3.0/igo/', 'CC BY-SA 3.0 IGO', False),
- (r'\bESA\b|Copernicus|EUMETSAT', 'ESA (European Space Agency)', 'https://www.esa.int/ESA_Multimedia/Terms_and_conditions_of_use_of_images_and_videos_available_on_the_esa_website', 'ESA terms: free for educational, editorial and informational use with credit; commercial use (including advertising) needs ESA authorisation', True),
+ (r'\bESA\b|Copernicus|EUMETSAT', 'ESA (European Space Agency)', 'https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos', 'ESA terms: free for educational, editorial and informational use with credit; commercial use (including advertising) needs ESA authorisation', True),
  (r'CC BY-SA 4\.0', 'Creative Commons author', 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0', False),
  (r'CC BY-SA 3\.0', 'Creative Commons author', 'https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 3.0', False),
  (r'CC BY 4\.0', 'Creative Commons author', 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0', False),

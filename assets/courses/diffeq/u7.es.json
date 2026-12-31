@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Si R₀ = β/γ = 4, ¿cuál es el umbral de inmunidad colectiva?",
+      "opts": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "ok": 2,
+      "why": "1 − 1/4.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Cuál es el nivel de presas en el equilibrio de Lotka–Volterra?",
+      "opts": [
+        "a/b",
+        "c/d",
+        "b/a",
+        "d/c"
+      ],
+      "ok": 1,
+      "why": "La condición y′ = 0 exige x = c/d en el equilibrio positivo.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué matriz se usa para linealizar el sistema?",
+      "opts": [
+        "La matriz hessiana",
+        "La matriz jacobiana",
+        "El laplaciano",
+        "La traza"
+      ],
+      "ok": 1,
+      "why": "Se forma con las derivadas parciales de primer orden.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿En qué condición crece inicialmente una epidemia con infectados presentes?",
+      "opts": [
+        "R₀S > 1",
+        "R₀ < 1",
+        "γ > β",
+        "I = 0"
+      ],
+      "ok": 0,
+      "why": "I′ = (βS − γ)I.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "En el sistema autónomo plano x′ = f(x,y), y′ = g(x,y), ¿qué debe cumplirse en un punto de equilibrio?",
+      "ok": 3,
+      "why": "En un punto de equilibrio se anulan ambas componentes de la velocidad.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "f = g, posiblemente no nulas",
+        "Solo f = 0",
+        "La matriz jacobiana tiene que ser nula.",
+        "f = 0 y g = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Para x′ = x(3−x−y), ¿qué recta es una isoclina nula de x?",
+      "ok": 0,
+      "why": "O bien x = 0 o bien el paréntesis se anula, lo que da x + y = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "x + y = 3",
+        "x + y = 1",
+        "x − y = 3",
+        "y = 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Para x′ = x²−3y, y′ = xy−y², ¿cuál es la entrada superior derecha de J?",
+      "ok": 2,
+      "why": "La entrada superior derecha es la derivada parcial de x²−3y respecto de y.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "y",
+        "x−2y",
+        "−3",
+        "2x"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Para x′ = 1−x², y′ = −2y, ¿qué par contiene todos los equilibrios?",
+      "ok": 3,
+      "why": "La primera componente se anula en x = ±1 y la segunda exige y = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "(0,−1) y (0,1)",
+        "(1,1) y (−1,−1)",
+        "(0,0) y (1,0)",
+        "(−1,0) y (1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué clasificación local corresponde a x = 1, y = 0 para x′ = 1−x², y′ = 3y?",
+      "ok": 3,
+      "why": "Los valores propios de la matriz diagonal son −2 y 3, con una dirección de contracción y otra de expansión.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Nodo asintóticamente estable",
+        "Centro",
+        "Punto no hiperbólico",
+        "Punto de silla"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Para x′ = 4x−x³ e y′ = −y, ¿cuáles son los dos valores propios de la linealización en (2,0)?",
+      "ok": 0,
+      "why": "Al derivar 4x−x³ se obtiene 4−3x², que vale −8 en x = 2.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "−8 y −1",
+        "4 y −1",
+        "−4 y 1",
+        "8 y −1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué conclusión local se obtiene si ambos valores propios de una linealización plana tienen parte real positiva?",
+      "ok": 1,
+      "why": "Los valores propios con parte real positiva dan direcciones de expansión local en un equilibrio hiperbólico.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "La linealización no permite concluir nada.",
+        "El equilibrio es inestable.",
+        "El equilibrio es estable.",
+        "Todas las trayectorias cercanas son cerradas."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué indica la linealización escalar sobre la estabilidad de x′ = −x³ en x = 0?",
+      "ok": 2,
+      "why": "La derivada de −x³ es cero en el origen. El signo del término no lineal, no la linealización, resuelve este caso.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Demuestra inestabilidad.",
+        "Demuestra que el movimiento es periódico.",
+        "La linealización no permite decidir.",
+        "Demuestra estabilidad exponencial."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué hace el campo original x′ = −x³ con un valor inicial pequeño y no nulo?",
+      "ok": 3,
+      "why": "Para x > 0 la derivada es negativa; para x < 0 es positiva.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Lo aleja de cero por ambos lados.",
+        "Lo acerca a cero solo desde la izquierda.",
+        "Lo deja fijo.",
+        "Lo acerca a cero desde ambos lados."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Por qué un par de valores propios imaginarios puros no basta para demostrar que hay órbitas cerradas cerca de un equilibrio no lineal?",
+      "ok": 0,
+      "why": "Con partes reales nulas, el análisis de primer orden no descarta variaciones de orden superior en la distancia al equilibrio.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Los términos no lineales pueden provocar un acercamiento o alejamiento lento.",
+        "Los valores propios imaginarios implican un punto de silla.",
+        "El par de valores propios obliga a que haya explosión en tiempo finito.",
+        "No puede aparecer un par de valores propios en dos dimensiones."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "En x′ = x(2−y), y′ = y(x−3), ¿cuál es el equilibrio positivo?",
+      "ok": 1,
+      "why": "En un equilibrio positivo, los paréntesis exigen y = 2 y x = 3.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "(3,3)",
+        "(3,2)",
+        "(2,3)",
+        "(2,2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "En x′ = x(2−y), y′ = y(x−3), ¿qué ocurre en un punto con x > 3 e y > 2?",
+      "ok": 2,
+      "why": "El signo de 2−y es negativo y el de x−3 es positivo.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "x aumenta e y disminuye.",
+        "Ambas variables disminuyen.",
+        "x disminuye e y aumenta.",
+        "Ambas variables aumentan."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "En x′ = x(2−y), y′ = y(x−3), si y empieza exactamente en cero, ¿qué implica la unicidad?",
+      "ok": 3,
+      "why": "Cuando y = 0, la componente y del campo se anula y el eje contiene la única trayectoria que pasa por el punto inicial.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinapps_section.html",
+      "srcName": "Notes on Diffy Qs, 8.3",
+      "opts": [
+        "y se hace positiva de inmediato.",
+        "y se hace negativa de inmediato.",
+        "x debe quedarse en tres.",
+        "y permanece en cero mientras exista la solución."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "En un punto de la isoclina nula de y donde x′ ≠ 0, ¿qué dirección tiene la velocidad en el plano?",
+      "ok": 0,
+      "why": "En la isoclina nula de y, y′ = 0, por lo que solo puede ser no nula la componente horizontal.",
+      "src": "https://www.jirka.org/diffyqs/html/linearization_section.html",
+      "srcName": "Notes on Diffy Qs, 8.1",
+      "opts": [
+        "Horizontal",
+        "Vertical",
+        "Nula",
+        "Siempre hacia el noreste"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "Para x′ = x(1−x²), ¿hacia dónde se mueven al principio las soluciones que parten justo a uno u otro lado de x = 1?",
+      "ok": 1,
+      "why": "Justo por debajo de 1 la derivada es positiva; justo por encima es negativa.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "Hacia la izquierda en ambos lados.",
+        "Hacia x = 1.",
+        "Se alejan de x = 1.",
+        "Hacia la derecha en ambos lados."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemas no lineales y estabilidad",
+      "q": "¿Qué distingue la estabilidad asintótica local de la mera estabilidad local?",
+      "ok": 2,
+      "why": "La estabilidad exige que las perturbaciones pequeñas permanezcan cerca; la estabilidad asintótica exige además convergencia.",
+      "src": "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
+      "srcName": "Notes on Diffy Qs, 8.2",
+      "opts": [
+        "La solución alcanza el equilibrio en tiempo finito.",
+        "La matriz jacobiana tiene un valor propio nulo.",
+        "Las trayectorias suficientemente cercanas también convergen al equilibrio.",
+        "Todas las trayectorias del espacio de estados convergen."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matriz jacobiana",
+      "b": "Matriz de derivadas parciales de primer orden."
+    },
+    {
+      "f": "Linealización",
+      "b": "Cerca del equilibrio, en coordenadas centradas en él, x′ ≈ J x."
+    },
+    {
+      "f": "Modelo de Lotka–Volterra",
+      "b": "Ciclos de depredadores y presas alrededor de (c/d, a/b)."
+    },
+    {
+      "f": "Modelo SIR",
+      "b": "Susceptibles, infectados y recuperados."
+    },
+    {
+      "f": "Número básico de reproducción R₀",
+      "b": "Es β/γ, el número de infecciones nuevas por caso en una población susceptible."
+    },
+    {
+      "f": "Umbral de inmunidad colectiva",
+      "b": "1 − 1/R₀."
+    },
+    {
+      "f": "Isoclina nula de x frente al eje horizontal",
+      "b": "La isoclina nula de x se define por x′ = 0, sea cual sea su forma. El eje horizontal se define por y = 0."
+    },
+    {
+      "f": "Movimiento en una isoclina nula de y",
+      "b": "Si solo se anula y′ en el punto, allí la velocidad es horizontal."
+    },
+    {
+      "f": "Intersección de las isoclinas nulas",
+      "b": "Punto donde se cruzan las isoclinas nulas de x y de y."
+    },
+    {
+      "f": "Invariancia de un eje de coordenadas",
+      "b": "El campo es tangente al eje en todos sus puntos; por unicidad, la trayectoria que empieza en él permanece allí."
+    },
+    {
+      "f": "Evaluación de la matriz local",
+      "b": "Calcula primero las derivadas y luego sustituye las coordenadas del equilibrio."
+    },
+    {
+      "f": "Origen tras trasladar las coordenadas",
+      "b": "El equilibrio pasa a ser z = 0 si z representa el desplazamiento respecto de él."
+    },
+    {
+      "f": "Equilibrio hiperbólico",
+      "b": "Equilibrio cuya matriz jacobiana no tiene valores propios con parte real nula."
+    },
+    {
+      "f": "Estabilidad asintótica frente a permanencia en el entorno",
+      "b": "Exige que las trayectorias cercanas permanezcan cerca y converjan cuando avanza el tiempo."
+    },
+    {
+      "f": "Criterio no lineal cuando se anula la derivada escalar",
+      "b": "Compara el signo del segundo miembro original a ambos lados del equilibrio."
+    },
+    {
+      "f": "Límites de las conclusiones locales",
+      "b": "Una matriz jacobiana describe desplazamientos pequeños y no basta para determinar el comportamiento lejos del equilibrio."
+    },
+    {
+      "f": "Signo del crecimiento en la ecuación de las presas",
+      "b": "En x′ = x(a−by), con x > 0, el signo depende de si y está por encima o por debajo de a/b."
+    },
+    {
+      "f": "Cuenca de atracción",
+      "b": "Conjunto de puntos iniciales cuyas trayectorias se acercan a un atractor dado."
+    },
+    {
+      "f": "Espacio de estados físicamente admisibles",
+      "b": "Estados admitidos por el problema modelizado, como las poblaciones no negativas."
+    },
+    {
+      "f": "Simplificación del modelo de depredadores y presas",
+      "b": "El modelo básico de dos variables idealiza la interacción y omite efectos como la estacionalidad, las migraciones y otras especies."
+    }
+  ]
+}

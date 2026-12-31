@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "What is a good piece in a work breakdown structure?",
+      "opts": [
+        "One that nobody can estimate",
+        "One without an end",
+        "One that contains the whole project",
+        "One with one owner and a clear result"
+      ],
+      "ok": 3,
+      "why": "Then you can plan it, assign it and see when it is done.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "What sets the shortest possible length of a project?",
+      "opts": [
+        "The number of tasks",
+        "The most expensive task",
+        "The longest chain of tasks that wait for each other",
+        "The last review"
+      ],
+      "ok": 2,
+      "why": "Other tasks can run alongside.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A task has a float of 3 weeks and starts 2 weeks late. What happens to the end date?",
+      "opts": [
+        "It moves by 5 weeks",
+        "It moves by 3 weeks",
+        "It moves by 2 weeks",
+        "Nothing"
+      ],
+      "ok": 3,
+      "why": "The delay fits into the float.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A task on the critical path takes 2 weeks longer. What happens to the end date?",
+      "opts": [
+        "It moves by 2 weeks",
+        "It comes 2 weeks earlier",
+        "It moves by 1 week",
+        "Nothing"
+      ],
+      "ok": 0,
+      "why": "Tasks on the critical path have no float.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Work worth $40k is finished, and it cost $50k. The cost index is…",
+      "opts": [
+        "0.90",
+        "0.10",
+        "1.25",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "40/50 = 0.80.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Work worth $40k is finished, while $50k was planned by now. The schedule index is…",
+      "opts": [
+        "1.25",
+        "0.80",
+        "10",
+        "0.20"
+      ],
+      "ok": 1,
+      "why": "40/50. The project is behind its plan.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A project planned at $100k has a cost index of 0.80. Its forecast is…",
+      "opts": [
+        "$120k",
+        "$125k",
+        "$180k",
+        "$80k"
+      ],
+      "ok": 1,
+      "why": "100/0.80 = 125.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A team has spent exactly what it planned. Is it on schedule?",
+      "opts": [
+        "You cannot tell without the value of the finished work",
+        "No, never",
+        "Only if the money came early",
+        "Yes, always"
+      ],
+      "ok": 0,
+      "why": "Money spent is not progress.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "What is a reserve for?",
+      "opts": [
+        "For costs that nobody could foresee",
+        "For a party at the end",
+        "For higher wages",
+        "For work that was forgotten on purpose"
+      ],
+      "ok": 0,
+      "why": "It should shrink only as the unknowns shrink.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "What turns a worry into a managed risk?",
+      "opts": [
+        "A second meeting",
+        "A red pen",
+        "A longer description",
+        "An owner, an action and a trigger"
+      ],
+      "ok": 3,
+      "why": "Then somebody acts, and knows when.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Which trigger is written well?",
+      "opts": [
+        "“If things look bad”",
+        "“When the team feels unsure”",
+        "“Below 145 Wh in the cold test”",
+        "“Sometime before launch”"
+      ],
+      "ok": 2,
+      "why": "It can be measured, so there is no argument.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Best case 3 weeks, likely 4, worst 11. The expected time is…",
+      "opts": [
+        "6 weeks",
+        "5 weeks",
+        "11 weeks",
+        "4 weeks"
+      ],
+      "ok": 1,
+      "why": "(3 + 16 + 11)/6 = 5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Why is the expected time usually longer than the likely time?",
+      "opts": [
+        "Delays can be much longer than head starts",
+        "The formula contains a mistake",
+        "People always lie about time",
+        "Weeks have seven days"
+      ],
+      "ok": 0,
+      "why": "The worst case pulls the average up.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "After the critical design review, a designer finds a better screw. What should happen?",
+      "opts": [
+        "Wait for the final report",
+        "Change it and say nothing",
+        "Never change anything again",
+        "Propose the change, check its effects and record the decision"
+      ],
+      "ok": 3,
+      "why": "Small changes can meet each other in bad ways.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "What does a critical design review ask?",
+      "opts": [
+        "Is every detail ready to be built?",
+        "Is the idea interesting?",
+        "Who had the idea first?",
+        "Can the mission be renamed?"
+      ],
+      "ok": 0,
+      "why": "The preliminary review has already checked the idea.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A change adds 0.2 kg and raises the thinnest margin from 4% to 9%. The mass margin falls from 16% to 11%. It is…",
+      "opts": [
+        "always wrong, because mass went up",
+        "forbidden after the first review",
+        "worth a close look, because the weakest point gets stronger",
+        "free, because the average stays the same"
+      ],
+      "ok": 2,
+      "why": "A good change moves room from where there is plenty to where it is short.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Tasks A (4 weeks) and B (7 weeks) run side by side. C (3 weeks) waits for both. The project takes…",
+      "opts": [
+        "11 weeks",
+        "14 weeks",
+        "10 weeks",
+        "7 weeks"
+      ],
+      "ok": 2,
+      "why": "7 + 3 = 10. A has 3 weeks of float.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "More people join a task that waits for a delivery. How much faster does it get?",
+      "opts": [
+        "It ends at once",
+        "Not at all",
+        "As fast as there are people",
+        "Twice as fast"
+      ],
+      "ok": 1,
+      "why": "Waiting cannot be shared.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "Which two ratios give a quick picture of a project?",
+      "opts": [
+        "Risk and color",
+        "Mass and speed",
+        "The cost index and the schedule index",
+        "Pages and slides"
+      ],
+      "ok": 2,
+      "why": "One compares value with money, the other value with plan.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Cost, Schedule and Risk",
+      "q": "A budget has costs of $80k and a reserve of $20k. The reserve as a share of the costs is…",
+      "opts": [
+        "20%",
+        "25%",
+        "4%",
+        "80%"
+      ],
+      "ok": 1,
+      "why": "20/80 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Work breakdown structure",
+      "b": "The project as a tree of pieces, each with one owner."
+    },
+    {
+      "f": "Critical path",
+      "b": "The longest chain of waiting tasks. It sets the end."
+    },
+    {
+      "f": "Float",
+      "b": "Latest start − earliest start."
+    },
+    {
+      "f": "CPI",
+      "b": "Earned value/actual cost. Below 1: too expensive."
+    },
+    {
+      "f": "SPI",
+      "b": "Earned value/planned value. Below 1: too slow."
+    },
+    {
+      "f": "Forecast of the final cost",
+      "b": "Planned cost/CPI."
+    },
+    {
+      "f": "Earned value",
+      "b": "What the finished work was planned to cost."
+    },
+    {
+      "f": "Reserve",
+      "b": "For what nobody could know. 20% and 25% in our examples."
+    },
+    {
+      "f": "Expected time",
+      "b": "(best + 4 × likely + worst)/6."
+    },
+    {
+      "f": "Three parts of a risk",
+      "b": "What could happen, how likely, and what it would do."
+    },
+    {
+      "f": "Risk with a plan",
+      "b": "Owner, action, trigger."
+    },
+    {
+      "f": "Good trigger",
+      "b": "Can be measured, such as “below 145 Wh”."
+    },
+    {
+      "f": "Baseline after the critical review",
+      "b": "Frozen. Changes only on paper first."
+    },
+    {
+      "f": "One-page change request",
+      "b": "What, why, effect on every budget, who decided."
+    },
+    {
+      "f": "Preliminary or critical review?",
+      "b": "Preliminary: does the idea work? Critical: is it ready to build?"
+    },
+    {
+      "f": "Test for good papers",
+      "b": "A stranger could build it without asking you."
+    },
+    {
+      "f": "Good change",
+      "b": "Moves room to the thinnest margin."
+    },
+    {
+      "f": "Task without float",
+      "b": "It is on the critical path."
+    },
+    {
+      "f": "Licenses",
+      "b": "Start early. They can take longer than the hardware."
+    },
+    {
+      "f": "Spending half",
+      "b": "Is not the same as being half done."
+    }
+  ]
+}

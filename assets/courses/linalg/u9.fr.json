@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Toute matrice de Markov a pour valeur propre…",
+      "opts": [
+        "0",
+        "1",
+        "−1",
+        "2"
+      ],
+      "ok": 1,
+      "why": "La somme des coefficients de chaque colonne vaut 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Comment s’écrit Aᵏ si A = PDP⁻¹ ?",
+      "opts": [
+        "PᵏDPᵏ",
+        "PDᵏP⁻¹",
+        "DᵏP",
+        "kPDP⁻¹"
+      ],
+      "ok": 1,
+      "why": "Chaque produit intermédiaire P⁻¹P donne l’identité.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "La vitesse de convergence d’une chaîne de Markov est fixée par…",
+      "opts": [
+        "λ₁ = 1",
+        "|λ₂|",
+        "la trace",
+        "n"
+      ],
+      "ok": 1,
+      "why": "L’écart décroît comme |λ₂|ᵏ.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Quelle décomposition spectrale obtient-on pour les matrices symétriques ?",
+      "opts": [
+        "LU",
+        "QΛQᵀ",
+        "QR",
+        "UΣVᵀ seulement"
+      ],
+      "ok": 1,
+      "why": "Théorème spectral.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Quand a-t-on A = PDP⁻¹, avec D diagonale et P constituée de vecteurs propres ?",
+      "ok": 2,
+      "why": "P doit être inversible : ses colonnes doivent former une base de vecteurs propres.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Lorsque ses coefficients sont positifs ou nuls",
+        "Dès qu’elle a au moins un vecteur propre",
+        "Lorsque A admet une base de vecteurs propres linéairement indépendants",
+        "Lorsque sa trace est nulle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Pour P = [v₁ v₂], quel choix de D convient ?",
+      "ok": 3,
+      "why": "Dans AP = PD, chaque colonne de vecteur propre est multipliée par la valeur propre correspondante.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "diag(λ₂, λ₁) quel que soit l’ordre",
+        "Une matrice remplie de uns",
+        "La transposée de P",
+        "diag(λ₁, λ₂), dans l’ordre des colonnes de P"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Si A = PDP⁻¹, quelle expression est égale à A⁴ ?",
+      "ok": 0,
+      "why": "Dans les produits successifs, chaque paire de facteurs adjacents P⁻¹P se simplifie.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "PD⁴P⁻¹",
+        "P⁴DP⁻¹",
+        "DP⁴D⁻¹",
+        "P⁻¹D⁴P"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Pour D = diag(2, −1), que vaut D³ ?",
+      "ok": 0,
+      "why": "Élevez chaque coefficient diagonal au cube ; une puissance impaire conserve le signe.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "diag(8, −1)",
+        "diag(6, −3)",
+        "diag(8, 1)",
+        "diag(2, −1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Un mode a pour valeur propre 0.8. Que devient un état aligné sur ce mode lorsque l’on répète les itérations ?",
+      "ok": 2,
+      "why": "Les itérations successives la multiplient par 0.8ᵏ, qui tend vers zéro.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Son amplitude est constante",
+        "Son signe change à chaque étape",
+        "Son amplitude tend vers zéro",
+        "Son amplitude croît sans borne"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Un mode a pour valeur propre −1. Que devient son amplitude non nulle lorsque l’on répète les itérations ?",
+      "ok": 3,
+      "why": "Les puissances de −1 alternent entre 1 et −1.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Elle décroît de façon monotone vers zéro",
+        "Elle croît sans borne",
+        "Elle devient nulle après deux étapes",
+        "Son signe alterne sans que son module diminue"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Quelle matrice est une matrice de transition lorsque les probabilités d’état sont représentées par des vecteurs colonnes ?",
+      "ok": 3,
+      "why": "Tous les coefficients sont positifs ou nuls, et la somme de chacune des deux colonnes vaut 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "[[0.6, 0.2], [0.2, 0.6]]",
+        "[[1.2, 0.3], [−0.2, 0.7]]",
+        "[[0.6, 0.7], [0.4, 0.1]]",
+        "[[0.6, 0.2], [0.4, 0.8]]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Avec des probabilités d’état en colonne, que signifie M₂₁ ?",
+      "ok": 0,
+      "why": "La ligne indique l’état d’arrivée ; la colonne indique l’état initial.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Probabilité de passer de l’état 1 à l’état 2",
+        "Probabilité de passer de l’état 2 à l’état 1",
+        "Probabilité de rester dans l’état 2",
+        "Probabilité totale d’être dans l’état 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Pour une matrice stochastique par colonnes M, quelle quantité reste égale à 1 si elle vaut 1 initialement ?",
+      "ok": 2,
+      "why": "Comme la somme de chaque colonne vaut 1, la probabilité totale est conservée.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Le plus grand coefficient de la matrice",
+        "La trace du vecteur de probabilité",
+        "La somme des composantes d’un vecteur de probabilité",
+        "Le produit des composantes d’un vecteur de probabilité"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Quelle équation définit une distribution stationnaire q écrite en colonne ?",
+      "ok": 2,
+      "why": "Une distribution stationnaire reste inchangée après une transition.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "qᵀq = 0",
+        "M = qI",
+        "Mq = q",
+        "Mq = 0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Quelle est une distribution de probabilité stationnaire pour [[1, 0], [0, 1]] ?",
+      "ok": 3,
+      "why": "La matrice identité ne change jamais un état.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Seulement (1, 0)",
+        "Seulement (0, 1)",
+        "Aucune distribution",
+        "Tout vecteur à composantes positives ou nulles dont la somme vaut 1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Une matrice de transition échange deux états à chaque étape. À partir de (1, 0), quel est l’état après trois étapes ?",
+      "ok": 0,
+      "why": "Un nombre impair d’échanges envoie l’état de départ sur l’autre état.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "(0, 1)",
+        "(1, 0)",
+        "(1/2, 1/2)",
+        "(0, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Si toutes les colonnes de la matrice de transition sont égales à (2/3, 1/3), quelle est la distribution après une étape, pour toute distribution initiale valide ?",
+      "ok": 1,
+      "why": "Le résultat est cette colonne multipliée par la somme des probabilités initiales, qui vaut 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "(1, 1)",
+        "(2/3, 1/3)",
+        "(1/3, 2/3)",
+        "La distribution initiale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Pour M = [[3/4, 1/4], [1/4, 3/4]], quelle distribution est stationnaire ?",
+      "ok": 2,
+      "why": "La symétrie donne un équilibre ; la multiplication redonne (1/2, 1/2).",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "(0, 1)",
+        "(1/4, 3/4)",
+        "(1/2, 1/2)",
+        "(1, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Une matrice 2 × 2 possède une valeur propre multiple et deux vecteurs propres indépendants. Est-elle diagonalisable ?",
+      "ok": 3,
+      "why": "Deux vecteurs propres indépendants forment une base en dimension deux.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Non, les racines multiples empêchent la diagonalisation",
+        "Seulement si elle est singulière",
+        "Seulement dans les nombres complexes",
+        "Oui"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Diagonalisation, puissances de matrices, chaînes de Markov et systèmes dynamiques linéaires",
+      "q": "Pourquoi distinguer un modèle de transition ajusté à des données des observations réelles sur un habitat ?",
+      "ok": 0,
+      "why": "La matrice est un modèle simplifié, et non la preuve qu’un système réel reste inchangé.",
+      "src": "https://textbooks.math.gatech.edu/ila/stochastic-matrices.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 5.6",
+      "opts": [
+        "Les probabilités décrivent le système modélisé sous certaines hypothèses ; certains processus peuvent être omis ou évoluer",
+        "Ses états n’ont plus de sens lorsque la somme des probabilités vaut 1",
+        "Ses prédictions ne peuvent pas dépendre de l’état de départ",
+        "La stationnarité prouve que l’habitat réel n’a pas changé"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Diagonalisation",
+      "b": "A = PDP⁻¹."
+    },
+    {
+      "f": "Puissance d’une matrice",
+      "b": "Aᵏ = PDᵏP⁻¹."
+    },
+    {
+      "f": "Matrice de Markov",
+      "b": "Coefficients positifs ou nuls ; la somme de chaque colonne vaut 1."
+    },
+    {
+      "f": "État stationnaire",
+      "b": "Pq = q ; la somme des composantes vaut 1."
+    },
+    {
+      "f": "Théorème spectral",
+      "b": "A = QΛQᵀ."
+    },
+    {
+      "f": "Matrice à base propre incomplète",
+      "b": "Matrice qui a trop peu de vecteurs propres pour être diagonalisable."
+    },
+    {
+      "f": "Matrice diagonalisable",
+      "b": "Matrice carrée qui admet une base de vecteurs propres sur le corps considéré."
+    },
+    {
+      "f": "Matrice P des vecteurs propres",
+      "b": "La matrice dont les colonnes sont des vecteurs propres indépendants, dans le même ordre que les valeurs propres de D."
+    },
+    {
+      "f": "Puissances d’une matrice diagonale",
+      "b": "On élève chaque coefficient diagonal à la puissance k pour obtenir Dᵏ, avec k entier positif ou nul."
+    },
+    {
+      "f": "Convention des états en colonne",
+      "b": "L’état s’écrit en colonne et la matrice de transition le multiplie par la gauche."
+    },
+    {
+      "f": "Coefficient d’une matrice de transition",
+      "b": "Probabilité de passer en une étape de l’état de la colonne à celui de la ligne."
+    },
+    {
+      "f": "Conservation de la masse de probabilité",
+      "b": "La somme des composantes d’un vecteur d’état de probabilité vaut 1 après chaque transition valide."
+    },
+    {
+      "f": "État absorbant",
+      "b": "État qui revient sur lui-même avec une probabilité de 1."
+    },
+    {
+      "f": "Chaîne périodique",
+      "b": "Chaîne au comportement cyclique ; l’existence d’une distribution stationnaire unique ne suffit pas à garantir la convergence."
+    },
+    {
+      "f": "Stationnarité et convergence",
+      "b": "Stationnarité : la mise à jour laisse q inchangée. Convergence : ce que devient la suite des états à partir d’un état de départ."
+    },
+    {
+      "f": "Évolution transitoire",
+      "b": "Évolution à partir d’un état initial donné, avant qu’un comportement limite soit atteint."
+    },
+    {
+      "f": "Mode propre stable en temps discret",
+      "b": "Direction propre associée à λ de valeur absolue inférieure à 1 ; son amplitude tend vers zéro au fil des mises à jour."
+    },
+    {
+      "f": "Mode alterné non amorti",
+      "b": "Mode propre de valeur propre λ = −1, dont l’amplitude change de signe à chaque étape sans que son module ne diminue."
+    },
+    {
+      "f": "Diagonalisation d’une matrice symétrique",
+      "b": "Une matrice symétrique réelle admet une base orthonormée de vecteurs propres et une matrice diagonale réelle de valeurs propres."
+    },
+    {
+      "f": "Validation d’un modèle de transitions",
+      "b": "Comparez les distributions prédites à des observations indépendantes ; la normalisation seule ne prouve pas que le modèle convient."
+    }
+  ]
+}

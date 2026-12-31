@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Vitesse d’un point au rayon r sur un corps en rotation :",
+      "opts": [
+        "rω²",
+        "ω/r",
+        "r/ω",
+        "rω"
+      ],
+      "ok": 3,
+      "why": "v = rω.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Des engrenages en prise partagent la même…",
+      "opts": [
+        "nombre de dents",
+        "ω",
+        "vitesse au contact",
+        "du rayon"
+      ],
+      "ok": 2,
+      "why": "r₁ω₁ = r₂ω₂.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Quelle est la vitesse, dans le repère du sol, du point de contact d’une roue qui roule sans glisser sur un sol fixe ?",
+      "opts": [
+        "0",
+        "2v",
+        "rω²",
+        "v"
+      ],
+      "ok": 0,
+      "why": "Pas de glissement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "1 tr/min en rad/s vaut environ…",
+      "opts": [
+        "0.1047",
+        "60",
+        "1",
+        "6.28"
+      ],
+      "ok": 0,
+      "why": "2π/60.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Un ventilateur tourne à 1 200 tr/min. En rad/s, cela fait environ…",
+      "ok": 1,
+      "why": "1 200 × 2π/60 = 125,7 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+      "srcName": "OpenStax University Physics Volume 1, 10.1",
+      "opts": [
+        "20 rad/s",
+        "126 rad/s",
+        "1 200 rad/s",
+        "7 540 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une roue passe de 10 rad/s à 30 rad/s en 4,0 s. Quelle est son accélération angulaire moyenne ?",
+      "ok": 2,
+      "why": "α = (30 − 10)/4,0 = 5,0 rad/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "20 rad/s²",
+        "7,5 rad/s²",
+        "5,0 rad/s²",
+        "2,5 rad/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une roue accélère uniformément de 10 rad/s à 30 rad/s en 4,0 s. Combien de tours fait-elle ?",
+      "ok": 2,
+      "why": "θ = ω̄t = 20 × 4,0 = 80 rad = 80/(2π) = 12,7 tours",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "6,4",
+        "80",
+        "12,7",
+        "40"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Pour un disque rigide tournant autour d’un axe fixe, quelle grandeur est commune à tous les points ?",
+      "ok": 1,
+      "why": "La vitesse angulaire décrit la rotation du disque ; les grandeurs linéaires dépendent aussi du rayon.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "La distance parcourue en un tour",
+        "Vitesse angulaire",
+        "La norme de l’accélération normale",
+        "La vitesse tangentielle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Un point situé à 0,20 m de l’axe d’un disque tournant à 15 rad/s a une vitesse de…",
+      "ok": 3,
+      "why": "v = ωr = 15 × 0,20 = 3,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "75 m/s",
+        "0,013 m/s",
+        "45 m/s",
+        "3,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une roue roule sans glisser sur un sol fixe. Quel point de la jante est momentanément au repos par rapport à ce sol ?",
+      "ok": 2,
+      "why": "Ce point est le centre instantané de rotation.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "aucun",
+        "le haut",
+        "le point de contact avec le sol",
+        "le centre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une roue de rayon 0,50 m roule sans glisser à ω = 8,0 rad/s. Son centre se déplace à…",
+      "ok": 1,
+      "why": "v<sub>G</sub> = ωR = 8,0 × 0,50 = 4,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "0,0625 m/s",
+        "4,0 m/s",
+        "8,0 m/s",
+        "16 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une échelle de 2,0 m glisse, son pied s’éloignant du mur à 1,0 m/s. Quand le pied est à 1,2 m du mur, le haut descend à…",
+      "ok": 1,
+      "why": "Le haut est à y = √(4 − 1,44) = 1,6 m. De x² + y² = L² : xẋ + yẏ = 0, donc ẏ = −1,2 × 1,0/1,6 = −0,75 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "0,6 m/s",
+        "0,75 m/s",
+        "1,33 m/s",
+        "1,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Un engrenage de rayon 0,10 m entraîne un engrenage de rayon 0,30 m. Si le petit tourne à 600 tr/min, le grand tourne à…",
+      "ok": 3,
+      "why": "ω₁r₁ = ω₂r₂ : ω₂ = 600 × 0,10/0,30 = 200 tr/min",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "300 tr/min",
+        "1 800 tr/min",
+        "600 tr/min",
+        "200 tr/min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Dans un mouvement plan général, un centre instantané a une vitesse nulle à l’instant considéré. Qu’en déduit-on pour son accélération ?",
+      "ok": 0,
+      "why": "Une vitesse nulle à un instant n’impose pas une accélération nulle.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "Elle peut être non nulle",
+        "Sa seule valeur possible est g",
+        "Elle est forcément dirigée selon la ligne des centres",
+        "Elle est forcément nulle"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Une courroie passe sans glisser sur une poulie de 0,40 m tournant à 25 rad/s. La vitesse de la courroie vaut…",
+      "ok": 0,
+      "why": "v = ωr = 25 × 0,40 = 10 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "10 m/s",
+        "62,5 m/s",
+        "0,016 m/s",
+        "25 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Le terme de vitesse relative ω × r<sub>B/A</sub> est dirigé…",
+      "ok": 1,
+      "why": "Vu depuis A, le point B se déplace sur un cercle autour de A.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "le long de AB",
+        "perpendiculairement à la droite de A à B",
+        "le long de ω",
+        "vers A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Un volant d’inertie tournant à 50 rad/s ralentit à 2,0 rad/s² jusqu’à l’arrêt. Il lui faut…",
+      "ok": 3,
+      "why": "0 = 50 − 2,0t, donc t = 25 s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "50 s",
+        "100 s",
+        "12,5 s",
+        "25 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Un point sur un rayon de 0,25 m a α = 8,0 rad/s². Son accélération tangentielle vaut…",
+      "ok": 0,
+      "why": "a<sub>t</sub> = αr = 8,0 × 0,25 = 2,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "2,0 m/s²",
+        "0,5 m/s²",
+        "32 m/s²",
+        "64 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Que partagent à un instant donné tous les points d’un solide en translation pure ?",
+      "ok": 3,
+      "why": "La translation pure n’a pas de rotation, donc le terme de vitesse relative dû à la rotation s’annule.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "Des vitesses différentes, proportionnelles à leur distance au centre de masse",
+        "Une accélération linéaire toujours nulle",
+        "Une vitesse angulaire non nulle",
+        "Le même vecteur vitesse"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinématique plane des solides",
+      "q": "Le rotor d’une éolienne tourne à 12 tr/min. Un bout de pale à 50 m du moyeu se déplace à environ…",
+      "ok": 2,
+      "why": "ω = 12 × 2π/60 = 1,257 rad/s; v = 1,257 × 50 = 62,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "1,26 m/s",
+        "10,0 m/s",
+        "62,8 m/s",
+        "600 m/s"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Composante normale de l’accélération autour d’un axe fixe",
+      "b": "Un point hors de l’axe a une composante vers l’intérieur même à vitesse angulaire constante."
+    },
+    {
+      "f": "Sens de rotation des engrenages",
+      "b": "Des engrenages extérieurs en prise inversent le sens de rotation ; une courroie non croisée ne l’inverse pas."
+    },
+    {
+      "f": "Direction de la vitesse relative dans un solide",
+      "b": "Le terme relatif ω × r est perpendiculaire au vecteur qui sépare les deux points."
+    },
+    {
+      "f": "Centre instantané de rotation",
+      "b": "Point de vitesse nulle à un instant donné."
+    },
+    {
+      "f": "Contact de roulement immobile à l’instant considéré",
+      "b": "Sur une surface fixe et sans glissement, la vitesse du point de contact dans le repère du sol est nulle."
+    },
+    {
+      "f": "Un tour par minute",
+      "b": "1 rpm vaut 2π/60 rad/s."
+    },
+    {
+      "f": "Vitesse angulaire",
+      "b": "ω = dθ/dt (rad/s)"
+    },
+    {
+      "f": "Accélération angulaire",
+      "b": "α = dω/dt (rad/s²)"
+    },
+    {
+      "f": "α constante",
+      "b": "ω = ω₀ + αt,  θ = ω₀t + ½αt²,  ω² = ω₀² + 2αθ"
+    },
+    {
+      "f": "Accélération tangentielle en rotation autour d’un axe fixe",
+      "b": "La composante tangentielle est proportionnelle au rayon pour une accélération angulaire donnée."
+    },
+    {
+      "f": "Accélération normale en rotation autour d’un axe fixe",
+      "b": "À ω inchangée, un point deux fois plus loin de l’axe a une accélération vers l’intérieur double."
+    },
+    {
+      "f": "Conversion des tours",
+      "b": "Trois tours correspondent à 6π radians."
+    },
+    {
+      "f": "Translation",
+      "b": "Chaque droite du corps garde sa direction : ω = 0"
+    },
+    {
+      "f": "Vitesse tangentielle en rotation autour d’un axe fixe",
+      "b": "À ω fixe, un point deux fois plus loin de l’axe va deux fois plus vite."
+    },
+    {
+      "f": "Mouvement plan général",
+      "b": "Translation et rotation ensemble, comme une roue qui roule ou une bielle"
+    },
+    {
+      "f": "Vitesses de deux points en translation",
+      "b": "En translation pure, la vitesse relative de deux points quelconques est nulle."
+    },
+    {
+      "f": "Accélération relative dans un solide",
+      "b": "a<sub>B</sub> = a<sub>A</sub> + α × r<sub>B/A</sub> − ω²r<sub>B/A</sub>"
+    },
+    {
+      "f": "Roulement sans glissement",
+      "b": "v<sub>G</sub> = ωR,  a<sub>G</sub> = αR"
+    },
+    {
+      "f": "Haut d’une roue qui roule",
+      "b": "Se déplace à 2v<sub>G</sub>"
+    },
+    {
+      "f": "Courroie ou engrenages en prise",
+      "b": "ω₁r₁ = ω₂r₂"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Che cosa indicano gli autovalori 2 e −1?",
+      "opts": [
+        "Un nodo",
+        "Una sella",
+        "Un fuoco",
+        "Un centro"
+      ],
+      "ok": 1,
+      "why": "Hanno segno opposto.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Che cosa indicano gli autovalori −1 ± 3i?",
+      "opts": [
+        "Un fuoco instabile",
+        "Un fuoco stabile",
+        "Un centro",
+        "Una sella"
+      ],
+      "ok": 1,
+      "why": "α < 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per una matrice A di ordine 2 × 2, qual è la somma degli autovalori?",
+      "opts": [
+        "det A",
+        "tr A",
+        "0",
+        "1"
+      ],
+      "ok": 1,
+      "why": "λ₁ + λ₂ = tr A.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Quali autovalori caratterizzano un centro?",
+      "opts": [
+        "Reali e uguali",
+        "Immaginari puri",
+        "Nulli",
+        "Positivi"
+      ],
+      "ok": 1,
+      "why": "α = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per y″ − 2y′ + 5y = 0, poni x₁=y e x₂=y′. Quanto vale x₂′?",
+      "ok": 2,
+      "why": "Isola y″ nell’equazione scalare, quindi sostituisci x₁ e x₂.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "x₁",
+        "−2x₁ + 5x₂",
+        "−5x₁ + 2x₂",
+        "5x₁ − 2x₂"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per A=[[0,1],[−2,−3]], qual è il vettore tangente nello stato (1,0)?",
+      "ok": 3,
+      "why": "Il vettore tangente è A(1,0), ossia la prima colonna di A.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(1,−3)",
+        "(−2,0)",
+        "(0,2)",
+        "(0,−2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per u′=v e v′=−3u, quale equazione scalare soddisfa u?",
+      "ok": 0,
+      "why": "Deriva u′=v una volta e sostituisci v′=−3u.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "u″+3u=0",
+        "u″−3u=0",
+        "u′+3u=0",
+        "u″+3u′=0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per il sistema x′=Ax con A=[[2,−2],[1,−1]], quale stato è un equilibrio?",
+      "ok": 2,
+      "why": "I prodotti scalari con le righe si annullano quando le due componenti dello stato coincidono.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_introtosys.html",
+      "srcName": "Notes on Diffy Qs, 3.1",
+      "opts": [
+        "(0,1)",
+        "(1,−1)",
+        "(1,1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Quale autovettore corrisponde a λ=−2 per A=[[−2,1],[0,−3]]?",
+      "ok": 3,
+      "why": "A(1,0)=(−2,0). Il vettore (1,−1) corrisponde invece a λ=−3.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "(0,1)",
+        "(1,1)",
+        "(1,−1)",
+        "(1,0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Se A v=−4v, per quale fattore si è moltiplicato all’istante t=1 un modo puro lungo v?",
+      "ok": 0,
+      "why": "Il suo coefficiente scalare evolve secondo e^(−4t).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "e⁻⁴",
+        "e⁴",
+        "−4",
+        "1/4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per A=[[−2,1],[1,−2]], quali sono gli autovalori associati rispettivamente a (1,1) e (1,−1)?",
+      "ok": 0,
+      "why": "Moltiplicando si ottiene A(1,1)=−(1,1) e A(1,−1)=−3(1,−1).",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "−1 e −3",
+        "−3 e −1",
+        "−2 e −2",
+        "1 e 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "All’istante t=0 vale 3(1,0)+C(1,1)=(5,2). Quanto vale C?",
+      "ok": 2,
+      "why": "La seconda componente dà C=2, valore che soddisfa anche la prima componente.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "5",
+        "−2",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Una matrice reale ha autovalore 2+3i. Quale numero determina la crescita dell’inviluppo delle oscillazioni?",
+      "ok": 3,
+      "why": "La parte reale determina il fattore esponenziale e²ᵗ; quella immaginaria determina la pulsazione.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "3",
+        "√13",
+        "−3",
+        "2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Quale matrice ha un autovalore multiplo, ma un solo autovettore linearmente indipendente?",
+      "ok": 3,
+      "why": "Per A = [[2,1],[0,2]], il nucleo di A − 2I ha dimensione uno. L’autovalore doppio 2 ammette quindi un solo autovettore linearmente indipendente.",
+      "src": "https://www.jirka.org/diffyqs/html/eigenmethod_section.html",
+      "srcName": "Notes on Diffy Qs, 3.4",
+      "opts": [
+        "[[2,0],[0,2]]",
+        "[[2,0],[0,3]]",
+        "[[1,0],[0,3]]",
+        "[[2,1],[0,2]]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Quanto vale il determinante di A=[[−3,2],[1,−4]]?",
+      "ok": 0,
+      "why": "Calcola (−3)(−4)−2(1)=12−2=10.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "10",
+        "14",
+        "−7",
+        "−10"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Se tr(A)=−4 e det(A)=5, quali sono gli autovalori?",
+      "ok": 2,
+      "why": "Il polinomio vale λ²+4λ+5; completando il quadrato si ottiene (λ+2)²=−1.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "−1 e −5",
+        "−2 ± 3i",
+        "−2 ± i",
+        "2 ± i"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Un sistema lineare piano ha det(A)<0 e tr(A)=0. Che cosa ne segue?",
+      "ok": 2,
+      "why": "Per una coppia complessa coniugata non reale il prodotto è positivo. Un prodotto negativo richiede quindi radici reali di segno opposto.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Due autovalori reali negativi",
+        "Due autovalori nulli",
+        "Un autovalore reale positivo e uno negativo",
+        "Una coppia di autovalori immaginari puri"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per x′=−x e y′=2y, in quale direzione si muove uno stato non nullo sull’asse x?",
+      "ok": 3,
+      "why": "La componente y rimane 0, mentre il valore assoluto di x diminuisce.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Lungo l’asse, allontanandosi dall’origine",
+        "Verso l’alto, lasciando l’asse",
+        "Lungo un’ellisse",
+        "Lungo l’asse verso l’origine"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per x′=−y e y′=x, in quale direzione si muove la traiettoria di fase in (1,0)?",
+      "ok": 0,
+      "why": "Il vettore tangente è (0,1), quindi nel punto a destra dell’origine il moto è diretto verso l’alto.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Verso l’alto, in senso antiorario",
+        "Verso il basso, in senso orario",
+        "Verso destra, allontanandosi dall’origine",
+        "Verso sinistra, avvicinandosi all’origine"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi lineari, autovalori e piano delle fasi",
+      "q": "Per A=[[−1,0],[0,−5]], quale componente domina a tempi lunghi per dati iniziali generici?",
+      "ok": 1,
+      "why": "La prima componente decade come e⁻ᵗ, più lentamente di e⁻⁵ᵗ.",
+      "src": "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
+      "srcName": "Notes on Diffy Qs, 3.5",
+      "opts": [
+        "Nessuna, perché le soluzioni oscillano",
+        "La prima componente, se è inizialmente non nulla",
+        "La seconda componente, anche se è inizialmente nulla",
+        "Entrambe, sempre allo stesso modo"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sistema lineare",
+      "b": "x′ = Ax."
+    },
+    {
+      "f": "Metodo degli autovalori",
+      "b": "x = e^(λt)v."
+    },
+    {
+      "f": "Sella",
+      "b": "Autovalori reali di segno opposto."
+    },
+    {
+      "f": "Nodo",
+      "b": "Autovalori reali dello stesso segno."
+    },
+    {
+      "f": "Fuoco",
+      "b": "Autovalori complessi, con α ≠ 0."
+    },
+    {
+      "f": "Relazione tra traccia e determinante",
+      "b": "λ² − tr λ + det = 0."
+    },
+    {
+      "f": "Ordine delle coordinate di stato",
+      "b": "Sequenza fissa delle variabili dipendenti, usata per interpretare righe e colonne della matrice."
+    },
+    {
+      "f": "Freccia del campo vettoriale in uno stato",
+      "b": "Per x′=Ax, la freccia è data dal prodotto Ax valutato nello stato considerato."
+    },
+    {
+      "f": "Orbita nel piano delle fasi",
+      "b": "Insieme degli stati lungo una traiettoria; le frecce ne indicano il verso di percorrenza."
+    },
+    {
+      "f": "Sottospazio di equilibrio di un sistema omogeneo",
+      "b": "Il nucleo di A: tutti i vettori x per cui Ax=0."
+    },
+    {
+      "f": "Modo proprio puro di un sistema",
+      "b": "Uno stato iniziale proporzionale a v evolve secondo x(t)=e^(λt)v, a meno del fattore di proporzionalità, quando Av=λv."
+    },
+    {
+      "f": "Determinazione dei coefficienti dallo stato iniziale",
+      "b": "In t=0 ogni e^(λt) vale 1; esprimi lo stato iniziale come combinazione lineare dei vettori della base e determina i coefficienti."
+    },
+    {
+      "f": "Autovettori linearmente indipendenti",
+      "b": "Nessuno dei vettori è una combinazione lineare degli altri."
+    },
+    {
+      "f": "Autovalore multiplo difettivo",
+      "b": "Autovalore la cui molteplicità geometrica è inferiore a quella algebrica."
+    },
+    {
+      "f": "Discriminante caratteristico di un sistema piano",
+      "b": "tr(A)²−4det(A); il segno distingue radici reali e non reali."
+    },
+    {
+      "f": "Direzione propria stabile",
+      "b": "Direzione di un autovettore reale con autovalore negativo, lungo la quale gli stati si avvicinano all’origine."
+    },
+    {
+      "f": "Direzione propria instabile",
+      "b": "Direzione di un autovettore reale con autovalore positivo, lungo la quale gli stati non nulli si allontanano dall’origine."
+    },
+    {
+      "f": "Tasso dell’inviluppo di un modo complesso",
+      "b": "La parte reale del suo autovalore determina la crescita o il decadimento esponenziale."
+    },
+    {
+      "f": "Verso di rotazione nel piano delle fasi",
+      "b": "Calcola Ax in un punto comodo diverso dall’origine: gli autovalori da soli non distinguono la rotazione oraria da quella antioraria."
+    },
+    {
+      "f": "Dominanza del modo lento",
+      "b": "In un sistema che decade, la componente non nulla con l’esponente reale meno negativo tende a dominare a tempi lunghi."
+    }
+  ]
+}

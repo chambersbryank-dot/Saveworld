@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Thrust-specific fuel consumption c in this course is…",
+      "opts": [
+        "fuel weight burned per unit thrust per unit time",
+        "fuel weight per unit of lift",
+        "thrust per unit of fuel volume",
+        "fuel mass burned per unit distance"
+      ],
+      "ok": 0,
+      "why": "With weight in newtons and thrust in newtons, its unit is 1/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Breguet range for a jet at constant V, c and L/D is…",
+      "opts": [
+        "(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)",
+        "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)"
+      ],
+      "ok": 1,
+      "why": "It comes from integrating dW/dt = −cT with T = W/(L/D).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A jet has V/c = 1500 km, L/D = 16 and ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25. Its range is…",
+      "opts": [
+        "24,000 km",
+        "6000 km",
+        "9600 km",
+        "375 km"
+      ],
+      "ok": 1,
+      "why": "1500 × 16 × 0.25 = 6000 km.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Why does a logarithm appear in the Breguet equation?",
+      "opts": [
+        "Thrust falls as fuel burns off",
+        "Air density falls with altitude",
+        "Speed must rise during cruise",
+        "Engines lose power as they age"
+      ],
+      "ok": 0,
+      "why": "A lighter aircraft needs less thrust, so each kilogram of fuel takes it a little farther.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Cutting c by 5% with everything else fixed changes range by about…",
+      "opts": [
+        "+5.3%",
+        "+2.5%",
+        "−5.0%",
+        "+10%"
+      ],
+      "ok": 0,
+      "why": "1/0.95 = 1.0526.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "For a parabolic polar and constant c, a jet’s best-range speed at a given altitude is about…",
+      "opts": [
+        "1.32V<sub>md</sub>",
+        "1.00V<sub>md</sub>",
+        "0.76V<sub>md</sub>",
+        "2.00V<sub>md</sub>"
+      ],
+      "ok": 0,
+      "why": "It makes √C<sub>L</sub>/C<sub>D</sub> greatest, at C<sub>L</sub> = √(C<sub>D0</sub>/(3K)).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "At the jet best-range point, L/D is what share of (L/D)max?",
+      "opts": [
+        "0.500",
+        "1.000",
+        "0.760",
+        "0.866"
+      ],
+      "ok": 3,
+      "why": "Flying faster than V<sub>md</sub> gives up some L/D for speed.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A propeller aircraft with constant η and c<sub>p</sub> has its best range at…",
+      "opts": [
+        "V<sub>md</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "Its range does not contain V, so (L/D)max is best.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A propeller aircraft with constant η and c<sub>p</sub> has its best endurance at…",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>mp</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>md</sub>"
+      ],
+      "ok": 1,
+      "why": "Fuel flow follows power, which is least at V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A propeller aircraft that wants the longest endurance should fly…",
+      "opts": [
+        "at its greatest speed",
+        "as high as it can",
+        "at its service ceiling",
+        "low, in dense air"
+      ],
+      "ok": 3,
+      "why": "E goes as √ρ for constant η and c<sub>p</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A jet with c = 2.0 × 10⁻⁴ s⁻¹, L/D = 18 and ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20 has an endurance of…",
+      "opts": [
+        "18 h",
+        "2.5 h",
+        "9.0 h",
+        "5.0 h"
+      ],
+      "ok": 3,
+      "why": "0.20 × 18/(2.0 × 10⁻⁴) = 18,000 s = 5.0 h.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "SFC = 0.30 kg/kWh is c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹. For SFC = 0.24 kg/kWh, c<sub>p</sub> is…",
+      "opts": [
+        "8.175 × 10⁻⁷ m⁻¹",
+        "1.02 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁷ m⁻¹"
+      ],
+      "ok": 3,
+      "why": "8.175 × 0.24/0.30 = 6.54.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A jet burns 20% of its starting weight as fuel. ln(W<sub>i</sub>/W<sub>f</sub>) is…",
+      "opts": [
+        "0.200",
+        "0.223",
+        "1.609",
+        "0.250"
+      ],
+      "ok": 1,
+      "why": "ln(1/0.80) = 0.2231.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Which is NOT covered by the Breguet range?",
+      "opts": [
+        "The effect of engine efficiency",
+        "The effect of the weight ratio",
+        "Fuel for takeoff, climb and reserves",
+        "The effect of L/D in cruise"
+      ],
+      "ok": 2,
+      "why": "It describes steady cruise only.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Constant V and constant L/D in cruise mean that, as fuel burns, the aircraft…",
+      "opts": [
+        "must slow down",
+        "descends slowly",
+        "climbs slowly",
+        "keeps the same altitude"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> stays fixed only if density falls along with weight.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Saving structural weight extends range because it…",
+      "opts": [
+        "lowers the cruise speed",
+        "raises c for the same thrust",
+        "raises W<sub>i</sub>/W<sub>f</sub> for the same fuel",
+        "lowers the density of the air"
+      ],
+      "ok": 2,
+      "why": "The fuel is then a larger share of the total.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "A tailwind of 20 m/s on a cruise at 200 m/s changes ground distance by about…",
+      "opts": [
+        "+20%",
+        "−10%",
+        "+10%",
+        "0%"
+      ],
+      "ok": 2,
+      "why": "Time in the air is the same and ground speed is 220 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Trading payload for fuel at the same takeoff weight makes the aircraft…",
+      "opts": [
+        "fly less far",
+        "climb much faster",
+        "fly farther",
+        "stall at a lower speed"
+      ],
+      "ok": 2,
+      "why": "This trade is what a payload–range diagram shows.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "NASA’s HyTEC project aims at an engine that burns up to 10% less fuel than today’s best. That improves the Breguet term…",
+      "opts": [
+        "W<sub>i</sub>/W<sub>f</sub> only",
+        "c",
+        "L/D",
+        "V only"
+      ],
+      "ok": 1,
+      "why": "Less fuel per unit of thrust is a smaller c.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Range and Endurance: the Breguet Equations",
+      "q": "Two jets differ only in L/D: 15 and 18. The range of the second is larger by…",
+      "opts": [
+        "3%",
+        "10%",
+        "44%",
+        "20%"
+      ],
+      "ok": 3,
+      "why": "18/15 = 1.20.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "TSFC c",
+      "b": "Fuel weight per unit thrust per unit time, in 1/s."
+    },
+    {
+      "f": "Power SFC",
+      "b": "Fuel mass per unit of shaft energy, in kg/kWh."
+    },
+    {
+      "f": "SFC to c<sub>p</sub>",
+      "b": "c<sub>p</sub> = SFC × g/(3.6 × 10⁶), in 1/m."
+    },
+    {
+      "f": "Breguet range, jet",
+      "b": "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Breguet range, propeller",
+      "b": "(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Endurance, jet",
+      "b": "(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Endurance, propeller",
+      "b": "(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>)."
+    },
+    {
+      "f": "What Breguet assumes",
+      "b": "Still-air cruise with constant V or η, constant c or c<sub>p</sub>, and constant L/D."
+    },
+    {
+      "f": "Three groups in the Breguet equation",
+      "b": "Engine, aerodynamics and structure."
+    },
+    {
+      "f": "Jet best-range speed",
+      "b": "3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>."
+    },
+    {
+      "f": "L/D at jet best range",
+      "b": "0.866(L/D)max."
+    },
+    {
+      "f": "Jet best-endurance speed",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Propeller best-range speed",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Propeller best-endurance speed",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Fuel share from range",
+      "b": "W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D)))."
+    },
+    {
+      "f": "Cruise-climb",
+      "b": "A slow climb that keeps V and C<sub>L</sub> fixed as weight falls."
+    },
+    {
+      "f": "Payload–range diagram",
+      "b": "Shows how payload is traded for fuel and distance."
+    },
+    {
+      "f": "10% lower c",
+      "b": "Range is 1/0.9 = 1.11 times as long."
+    },
+    {
+      "f": "Reserve fuel",
+      "b": "Fuel kept for delays, holding and diversions."
+    },
+    {
+      "f": "Loiter",
+      "b": "Flying to stay up for a long time, not to cover distance."
+    }
+  ]
+}

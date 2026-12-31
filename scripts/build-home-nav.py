@@ -34,13 +34,14 @@ SEARCH = {'en': 'Search', 'fr': 'Recherche', 'es': 'Buscar', 'ar': 'بحث', 'it
 # Only pages that exist in the repo. Earth & Space Map includes the satellite map and Voyages.
 MENUS = [
  ('sol', [
-  ('Solutions.html', 'all'), ('Oceans.html', 'oceans'), ('Rivers.html', 'rivers'),
-  ('Earth_Observation.html', 'observe'), ('Space.html', 'space'), ('Topics.html', 'topics'),
+  ('Solutions.html', 'all'), ('Earth_Observation.html', 'observe'), ('Deforestation.html', 'forests'),
+  ('Lakes.html', 'lakes'), ('Oceans.html', 'oceans'), ('Polar.html', 'polar'), ('Rivers.html', 'rivers'),
+  ('Space.html', 'space'), ('Topics.html', 'topics'),
  ]),
  ('courses', [
-  ('Undergraduate_Studies.html', 'aeros'), (None, 'envsci'),
-  (None, 'marine'), (None, 'geo'), (None, 'conserve'), (None, 'water'),
-  # Dec 13 2026 (Bryan): last item, a normal link to the From Classroom to Solution page.
+  ('Undergraduate_Studies.html', 'aeros'),
+  # Dec 18 2026 (Bryan): the five Coming Soon labels are one page, not five menu rows.
+  ('Future_Programs.html', 'future'),
   ('From_Classroom_to_Solution.html', 'why'),
  ]),
  ('map', [
@@ -56,8 +57,9 @@ MENUS = [
  ]),
 ]
 SUB = {
- 'en': dict(all='All Solutions', oceans='Oceans', rivers='Rivers', observe='Earth Observation', space='Space', topics='Topics A to Z',
+ 'en': dict(all='All Solutions', forests='Forests', lakes='Lakes', polar='Polar', oceans='Oceans', rivers='Rivers', observe='Earth Observation', space='Space', topics='Topics A to Z',
             aeros='B.S. Aerospace Engineering (Self-Study)',
+            future='More programs coming soon',
             envsci='B.S. Environmental Science (Self-Study), Coming Soon',
             why='Why Self-Study',
             marine='B.S. Marine Biology (Self-Study), Coming Soon',
@@ -67,8 +69,9 @@ SUB = {
             learn='Learn', orbits='Orbits guide', olab='Orbit Lab', sats='Satellite map', voyages='Voyages Beyond Earth',
             launches='Satellite Launch Tracker', lessons='Lesson Plan Builder', globe='GLOBE',
             editorial='Editorial Policy', privacy='Privacy', contact='Contact', corrections='Corrections'),
- 'fr': dict(all='Toutes les solutions', oceans='Océan', rivers='Rivières', observe='Observation de la Terre', space='Espace', topics='Sujets de A à Z',
+ 'fr': dict(all='Toutes les solutions', forests='Forêts', lakes='Lacs', polar='Pôles', oceans='Océan', rivers='Rivières', observe='Observation de la Terre', space='Espace', topics='Sujets de A à Z',
             aeros='Génie aérospatial, B. Sc. (autoformation)',
+            future='Autres programmes à venir',
             envsci='Sciences de l’environnement, B. Sc. (autoformation), bientôt disponible',
             why='Pourquoi l’autoformation',
             marine='Biologie marine, B. Sc. (autoformation), bientôt disponible',
@@ -78,8 +81,9 @@ SUB = {
             learn='Apprendre', orbits='Guide des orbites', olab='Laboratoire d’orbites', sats='Carte des satellites', voyages='Voyages au-delà de la Terre',
             launches='Suivi des lancements de satellites', lessons='Générateur de plans de cours', globe='GLOBE',
             editorial='Politique éditoriale', privacy='Confidentialité', contact='Contact', corrections='Corrections'),
- 'es': dict(all='Todas las soluciones', oceans='Océano', rivers='Ríos', observe='Observación de la Tierra', space='Espacio', topics='Temas de la A a la Z',
+ 'es': dict(all='Todas las soluciones', forests='Bosques', lakes='Lagos', polar='Polos', oceans='Océano', rivers='Ríos', observe='Observación de la Tierra', space='Espacio', topics='Temas de la A a la Z',
             aeros='Ingeniería aeroespacial, B.S. (autoestudio)',
+            future='Más programas próximamente',
             envsci='Ciencias ambientales, B.S. (autoestudio), próximamente',
             why='Por qué el autoestudio',
             marine='Biología marina, B.S. (autoestudio), próximamente',
@@ -89,8 +93,9 @@ SUB = {
             learn='Aprender', orbits='Guía de órbitas', olab='Laboratorio de órbitas', sats='Mapa de satélites', voyages='Viajes más allá de la Tierra',
             launches='Rastreador de lanzamientos de satélites', lessons='Creador de planes de clase', globe='GLOBE',
             editorial='Política editorial', privacy='Privacidad', contact='Contacto', corrections='Correcciones'),
- 'ar': dict(all='كل الحلول', oceans='المحيط', rivers='الأنهار', observe='رصد الأرض', space='الفضاء', topics='المواضيع من الألف إلى الياء',
+ 'ar': dict(all='كل الحلول', forests='الغابات', lakes='البحيرات', polar='القطبان', oceans='المحيط', rivers='الأنهار', observe='رصد الأرض', space='الفضاء', topics='المواضيع من الألف إلى الياء',
             aeros='بكالوريوس هندسة الطيران والفضاء (تعلّم ذاتي)',
+            future='برامج أخرى قريبًا',
             envsci='بكالوريوس علوم البيئة (تعلّم ذاتي)، قريبًا',
             why='لماذا التعلّم الذاتي',
             marine='بكالوريوس علم الأحياء البحرية (تعلّم ذاتي)، قريبًا',
@@ -100,8 +105,9 @@ SUB = {
             learn='تعلّم', orbits='دليل المدارات', olab='مختبر المدارات', sats='خريطة الأقمار الصناعية', voyages='رحلات ما وراء الأرض',
             launches='متتبع إطلاق الأقمار الصناعية', lessons='منشئ خطط الدروس', globe='GLOBE',
             editorial='السياسة التحريرية', privacy='الخصوصية', contact='اتصل بنا', corrections='التصحيحات'),
- 'it': dict(all='Tutte le soluzioni', oceans='Oceano', rivers='Fiumi', observe='Osservazione della Terra', space='Spazio', topics='Argomenti dalla A alla Z',
+ 'it': dict(all='Tutte le soluzioni', forests='Foreste', lakes='Laghi', polar='Poli', oceans='Oceano', rivers='Fiumi', observe='Osservazione della Terra', space='Spazio', topics='Argomenti dalla A alla Z',
             aeros='Ingegneria aerospaziale, B.S. (autoapprendimento)',
+            future='Altri programmi in arrivo',
             envsci='Scienze ambientali, B.S. (autoapprendimento), prossimamente',
             why='Perché l’autoapprendimento',
             marine='Biologia marina, B.S. (autoapprendimento), prossimamente',
@@ -111,8 +117,9 @@ SUB = {
             learn='Impara', orbits='Guida alle orbite', olab='Laboratorio di orbite', sats='Mappa dei satelliti', voyages='Viaggi oltre la Terra',
             launches='Tracker dei lanci satellitari', lessons='Generatore di piani di lezione', globe='GLOBE',
             editorial='Politica editoriale', privacy='Privacy', contact='Contatti', corrections='Correzioni'),
- 'he': dict(all='כל הפתרונות', oceans='אוקיינוס', rivers='נהרות', observe='תצפית על כדור הארץ', space='חלל', topics='נושאים מא׳ עד ת׳',
+ 'he': dict(all='כל הפתרונות', forests='יערות', lakes='אגמים', polar='הקטבים', oceans='אוקיינוס', rivers='נהרות', observe='תצפית על כדור הארץ', space='חלל', topics='נושאים מא׳ עד ת׳',
             aeros='תואר ראשון בהנדסת אווירונאוטיקה וחלל (לימוד עצמי)',
+            future='תוכניות נוספות בקרוב',
             envsci='תואר ראשון במדעי הסביבה (לימוד עצמי), בקרוב',
             why='למה לימוד עצמי',
             marine='תואר ראשון בביולוגיה ימית (לימוד עצמי), בקרוב',
@@ -164,11 +171,10 @@ def language_switch(lang, page, s):
     return re.sub(r'<a\b[^>]*>', mark, block)
 
 def nav_href(lang, href):
-    # Courses.html lived in each language folder. Its replacement does too.
-    # From_Classroom_to_Solution.html also lives in each language folder.
-    if href.split('#')[0] in ('Undergraduate_Studies.html', 'From_Classroom_to_Solution.html'):
-        return href
-    return ('' if lang == 'en' else '../') + href
+    # Dec 28 2026: the whole top bar stays in the selected language. Every menu
+    # page, including Space.html#satmap and Ways_to_Help.html#donate, lives in
+    # each language folder. Language-switcher links are built separately.
+    return href
 
 def sub_label(lang, key):
     if key in LBL[lang]: return LBL[lang][key]
@@ -213,7 +219,7 @@ def simplify(lang, s, page):
             f'<a class="spn-trig spn-trig-link" href="{nav_href(lang, head)}" aria-expanded="false" aria-controls="spn-{key}">{E(t[top])}<span class="spn-chev" aria-hidden="true"></span></a>'
             f'<ul class="spn-sub" id="spn-{key}">{"".join(lis)}</ul></li>')
     donate_cur = ' aria-current="page"' if page == 'Ways_to_Help.html' else ''
-    donate = '' if page == 'Space.html' or not has_donate else f'<li class="spn-cta nav-help"><a href="{pre}Ways_to_Help.html#donate"{donate_cur}>{E(t["donate"])}</a></li>'
+    donate = '' if page == 'Space.html' or not has_donate else f'<li class="spn-cta nav-help"><a href="{nav_href(lang, "Ways_to_Help.html#donate")}"{donate_cur}>{E(t["donate"])}</a></li>'
     main = (f'<ul class="spn-main" aria-label="{E(t["main"])}">{"".join(items)}{donate}</ul>')
     s = replace_ul(s, 'spn-main', main)
     sw = language_switch(lang, page, s)
@@ -222,7 +228,7 @@ def simplify(lang, s, page):
     search_cur = ' aria-current="page"' if page == 'Search.html' else ''
     util = (f'<ul class="spn-util" aria-label="{E(t["util"])}">{sw}'
             f'<li><a href="{search_href}"{search_cur}>{SEARCH_SVG}{E(SEARCH[lang])}</a></li>'
-            f'<li><a href="{pre}index.html#newsletter">{E(t["news"])}</a></li></ul>')
+            f'<li><a href="index.html#newsletter">{E(t["news"])}</a></li></ul>')
     s = replace_ul(s, 'spn-util', util)
     s = re.sub(r'styles\.css\?v=([^"\']+)', lambda m: 'styles.css?v=' + newer(m.group(1), '20261202f'), s)
     s = re.sub(r'site\.js\?v=([^"\']+)', lambda m: 'site.js?v=' + newer(m.group(1), '20261202a'), s)

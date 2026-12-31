@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "⁦P⁩(A וגם B) = 0.12 ו־⁦P(B) = 0.4⁩. אז ⁦P(A | B)⁩ הוא…",
+      "opts": [
+        "⁦0.048⁩",
+        "⁦0.52⁩",
+        "⁦0.28⁩",
+        "⁦0.3⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.12/0.4 = 0.3.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "ב־⁦P(A | B)⁩, הקו נקרא…",
+      "opts": [
+        "״וגם״",
+        "״בהינתן״",
+        "״חלקי״",
+        "״או״"
+      ],
+      "ok": 1,
+      "why": "זה הסיכוי ל־A אחרי שידוע ש־B קרה.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "אם A ו־B בלתי תלויים, ⁦P(A | B)⁩ שווה ל…",
+      "opts": [
+        "⁦1⁩",
+        "⁦P(B)⁩",
+        "⁦P(A)⁩",
+        "⁦P(A)P(B)⁩"
+      ],
+      "ok": 2,
+      "why": "ידיעת B אינה משנה דבר לגבי A.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "כלל הכפל לשני מאורעות כלשהם הוא ⁦P⁩(A וגם B) =…",
+      "opts": [
+        "⁦P(A)P(B)⁩",
+        "⁦P(A | B)/P(B)⁩",
+        "⁦P(A) + P(B)⁩",
+        "⁦P(A | B)P(B)⁩"
+      ],
+      "ok": 3,
+      "why": "⁦P(A)P(B)⁩ דורש אי־תלות. הצורה הזאת לא.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "בדיאגרמת עץ, הסיכוי של מסלול שלם אחד נמצא על ידי…",
+      "opts": [
+        "לקיחת הענף הגדול ביותר",
+        "חיבור לאורך הענפים שלו",
+        "כפל לאורך הענפים שלו",
+        "מיצוע הענפים שלו"
+      ],
+      "ok": 2,
+      "why": "אחר כך חברו את המסלולים שמסתיימים במאורע המבוקש.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "נוסחת ההסתברות השלמה מוצאת את ⁦P(A)⁩ על ידי…",
+      "opts": [
+        "חיבור ⁦P(A | B)P(B)⁩ על פני כל המקרים של B",
+        "חלוקה במספר המקרים",
+        "בחירת המקרה הסביר ביותר",
+        "כפל הסיכויים של כל המקרים"
+      ],
+      "ok": 0,
+      "why": "המקרים חייבים לכסות הכול בלי חפיפה.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "בדיקה מגלה ⁦90%⁩ מהתקלות ונותנת אזעקת שווא ב־⁦10%⁩ מהיחידות התקינות. עם שיעור בסיס של ⁦50%⁩, ‏⁦P⁩(תקלה | התרעה) הוא…",
+      "opts": [
+        "⁦0.50⁩",
+        "⁦0.90⁩",
+        "⁦0.10⁩",
+        "⁦0.81⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.45/(0.45 + 0.05) = 0.90.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "בדיקה מגלה ⁦90%⁩ מהתקלות ונותנת אזעקת שווא ב־⁦10%⁩ מהיחידות התקינות. רק ב־1% מהיחידות יש תקלה. ⁦P⁩(תקלה | התרעה) הוא בערך…",
+      "opts": [
+        "⁦0.083⁩",
+        "⁦0.90⁩",
+        "⁦0.010⁩",
+        "⁦0.50⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.009/(0.009 + 0.099) = 0.083.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "מדוע תקלה נדירה נותנת אזעקות שווא רבות?",
+      "opts": [
+        "יש הרבה יותר יחידות תקינות שאפשר להתריע עליהן בטעות",
+        "הבדיקה נעשית פחות רגישה",
+        "ההתרעות אינן בלתי תלויות",
+        "התקלות מבטלות זו את זו"
+      ],
+      "ok": 0,
+      "why": "שיעור קטן של אזעקות שווא כפול קבוצה גדולה עלול להטביע את ההתרעות הנכונות.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "במשפט בייס, ההסתברות המוקדמת היא…",
+      "opts": [
+        "שיעור אזעקות השווא",
+        "ההסתברות של הראיה",
+        "ההסתברות לפני הראיה החדשה",
+        "ההסתברות אחרי הראיה"
+      ],
+      "ok": 2,
+      "why": "הראיה הופכת את ההסתברות המוקדמת להסתברות מאוחרת.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "חלק התקלות האמיתיות שהבדיקה מתריעה עליהן נקרא…",
+      "opts": [
+        "שיעור בסיס",
+        "סגוליות",
+        "ערך ניבוי",
+        "רגישות"
+      ],
+      "ok": 3,
+      "why": "סגוליות היא חלק היחידות התקינות שהבדיקה אינה מתריעה עליהן.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "מה מגדיל הכי הרבה את ⁦P⁩(תקלה | התרעה) לתקלה נדירה?",
+      "opts": [
+        "בדיקת יותר יחידות תקינות",
+        "התעלמות משיעור הבסיס",
+        "שיעור גילוי גבוה מעט יותר",
+        "פחות אזעקות שווא"
+      ],
+      "ok": 3,
+      "why": "אזעקות השווא הן הרוב בקבוצה שהותרע עליה.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "⁦P(A | B)⁩ ו־⁦P(B | A)⁩ שוות… (מתי?)",
+      "opts": [
+        "כאשר A ו־B בלתי תלויים",
+        "כאשר ⁦P(A) = P(B)⁩, אם שניהם יכולים לקרות יחד",
+        "כאשר שתיהן גדולות מ־0.5",
+        "תמיד"
+      ],
+      "ok": 1,
+      "why": "משפט בייס נותן את היחס ביניהן: ⁦P(A)/P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "קצב קבוע של 0.05 אירועים בשנה, איזה סיכוי הוא נותן לאירוע אחד לפחות ב־10 שנים?",
+      "opts": [
+        "⁦5%⁩",
+        "⁦60.7%⁩",
+        "⁦50%⁩",
+        "⁦39.3%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1 − e^(−0.5) = 0.393.⁩",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "הסיכוי לאירוע אחד לפחות ב־30 שנה הוא ⁦60%⁩. הקצב השנתי הוא…",
+      "opts": [
+        "⁦−ln(0.4)/30⁩",
+        "⁦0.4/30⁩",
+        "⁦ln(0.6)/30⁩",
+        "⁦0.6/30⁩"
+      ],
+      "ok": 0,
+      "why": "פתרו ⁦1 − e^(−30λ) = 0.6⁩ עבור λ.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "חלוקה ב־30 של סיכוי של ⁦72%⁩ ל־30 שנה נותנת ⁦2.4%⁩ לשנה. המספר הזה…",
+      "opts": [
+        "מדויק",
+        "נמוך מדי",
+        "נכון רק לשיטפונות",
+        "גבוה מדי"
+      ],
+      "ok": 1,
+      "why": "נוסחת הקצב נותנת ⁦4.24%⁩ לשנה. סיכויים גדולים אינם מצטברים בחיבור שנה אחר שנה.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "לפי USGS, הסיכוי ל־30 שנה לרעידת אדמה בעוצמה 6.7 ומעלה באזור לוס אנג׳לס הוא…",
+      "opts": [
+        "⁦72%⁩",
+        "⁦60%⁩",
+        "⁦7%⁩",
+        "⁦31%⁩"
+      ],
+      "ok": 1,
+      "why": "המספר לאזור סן פרנסיסקו הוא ⁦72%⁩.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "נשלף קלף מתוך 52 וידוע שהוא אדום. הסיכוי שהוא לב הוא…",
+      "opts": [
+        "⁦1/26⁩",
+        "⁦1/13⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 2,
+      "why": "13 מתוך 26 הקלפים האדומים הם לבבות.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "נשלפים שני קלפים מחפיסה של 52 בלי להחזיר את הראשון. הסיכוי ששניהם אסים הוא…",
+      "opts": [
+        "⁦4/52 × 3/51⁩",
+        "⁦4/52 × 4/52⁩",
+        "⁦4/52 + 3/51⁩",
+        "⁦2/52⁩"
+      ],
+      "ok": 0,
+      "why": "הסיכוי השני תלוי בשליפה הראשונה. המכפלה היא בערך 0.0045.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    },
+    {
+      "type": "mc",
+      "topic": "הסתברות מותנית ומשפט בייס",
+      "q": "עד צודק ב־⁦80%⁩ מהמקרים. לפני שסומכים על הדיווח צריך לדעת גם את…",
+      "opts": [
+        "התפלגות נורמלית",
+        "סטיית התקן של הדיווח",
+        "עד כמה הדבר המדווח נפוץ",
+        "שם העד"
+      ],
+      "ok": 2,
+      "why": "בלי שיעור הבסיס, ⁦80%⁩ אינו אומר מה הסיכוי שהדיווח נכון.",
+      "src": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "srcName": "MIT OpenCourseWare 6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "הגדרה של ⁦P(A | B)⁩",
+      "b": "⁦P⁩(A וגם B)/⁦P(B)⁩, כאשר ⁦P(B)⁩ אינו 0."
+    },
+    {
+      "f": "כלל הכפל הכללי",
+      "b": "⁦P⁩(A וגם B) = ⁦P(A | B)P(B)⁩."
+    },
+    {
+      "f": "נוסחת ההסתברות השלמה",
+      "b": "⁦P(A) = Σ P(A | Bᵢ)P(Bᵢ)⁩ על פני מקרים שמכסים הכול בלי חפיפה."
+    },
+    {
+      "f": "משפט בייס במילים",
+      "b": "מאוחרת = נראות × מוקדמת/ההסתברות של הראיה."
+    },
+    {
+      "f": "הסתברות מוקדמת",
+      "b": "ההסתברות לפני הראיה החדשה."
+    },
+    {
+      "f": "הסתברות מאוחרת",
+      "b": "ההסתברות אחרי הראיה החדשה."
+    },
+    {
+      "f": "שיעור בסיס",
+      "b": "עד כמה דבר נפוץ לפני כל בדיקה."
+    },
+    {
+      "f": "הזנחת שיעור הבסיס",
+      "b": "לשפוט התרעה לפי דיוק הבדיקה ולשכוח עד כמה המצב נדיר."
+    },
+    {
+      "f": "רגישות",
+      "b": "⁦P⁩(התרעה | תקלה)."
+    },
+    {
+      "f": "סגוליות",
+      "b": "⁦P⁩(אין התרעה | אין תקלה)."
+    },
+    {
+      "f": "שיעור אזעקות השווא",
+      "b": "⁦P⁩(התרעה | אין תקלה), שהוא ⁦1⁩ − סגוליות."
+    },
+    {
+      "f": "ערך ניבוי חיובי",
+      "b": "⁦P⁩(תקלה | התרעה)."
+    },
+    {
+      "f": "כללים לדיאגרמת עץ",
+      "b": "לכפול לאורך מסלול. לחבר את המסלולים המבוקשים."
+    },
+    {
+      "f": "הסיכוי ל־t שנים בקצב קבוע",
+      "b": "⁦1 − e^(−λt).⁩"
+    },
+    {
+      "f": "קצב מהסתברות ל־t שנים",
+      "b": "⁦λ = −ln(1 − P)/t.⁩"
+    },
+    {
+      "f": "קצב שנתי מ־⁦72%⁩ ב־30 שנה",
+      "b": "0.0424 לשנה."
+    },
+    {
+      "f": "קצב שנתי מ־⁦60%⁩ ב־30 שנה",
+      "b": "0.0305 לשנה."
+    },
+    {
+      "f": "הסיכוי לתקלה אחרי התרעה אחת (דוגמה 3.1)",
+      "b": "⁦27.9%⁩, לעומת 2% לפני כן."
+    },
+    {
+      "f": "מתי ⁦P(A | B) = P(A)⁩",
+      "b": "כאשר A ו־B בלתי תלויים."
+    },
+    {
+      "f": "בלבול נפוץ",
+      "b": "לחשוב ש־⁦P(A | B)⁩ הוא ⁦P(B | A)⁩."
+    }
+  ]
+}

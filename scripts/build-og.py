@@ -6,9 +6,11 @@ credit 'Created by the Founder and SI' next to the image (never in meta tags). W
 points og:image / twitter:image (+ width/height) at it. Re-renders only when the visible card changes: photo, drawn title lines or SI credit (assets/og/manifest.json)."""
 import re, os, json, glob, hashlib, html, importlib.util
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-SITE = 'https://www.savingplanets.com/'; W, H = 1200, 630; LANGS = ['en', 'fr', 'es', 'ar', 'it']
+SITE = 'https://www.savingplanets.com/'
+MEDIA = 'https://media.savingplanets.com/'  # Dec 14: share images are served from R2 (mirror of assets/og/, .github/workflows/r2-og-sync.yml)
+W, H = 1200, 630; LANGS = ['en', 'fr', 'es', 'ar', 'it']
 spec = importlib.util.spec_from_file_location('sic', 'scripts/si-credits.py'); sic = importlib.util.module_from_spec(spec); spec.loader.exec_module(sic)
-SKIP = re.compile(r'^(google[0-9a-f]+|404)\.html$')
+SKIP = re.compile(r'^(?:(?:google|yandex_)[0-9a-f]+|404)\.html$')
 LOGO = 'assets/SavePlanetLogo.jpg'
 def font(l, size):
     f = ImageFont.truetype('assets/fonts/og/' + ('NotoSansArabic.ttf' if l == 'ar' else 'Montserrat.ttf'), size, layout_engine=ImageFont.Layout.RAQM)
@@ -18,7 +20,7 @@ def font(l, size):
 def d(l): return '' if l == 'en' else l + '/'
 def local(u):
     u = html.unescape(u).split('?')[0]
-    for pre in (SITE, 'https://savingplanets.com/', '../', '/'):
+    for pre in (SITE, MEDIA, 'https://savingplanets.com/', '../', '/'):
         if u.startswith(pre): u = u[len(pre):]
     return u if os.path.isfile(u) and u.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) else None
 def source(s):
@@ -101,8 +103,10 @@ def share_map():
     data = json.load(open(p, encoding='utf8'))
     out = {}
     for page, spec in data.get('pages', {}).items():
-        out[page] = spec['file']
+        out[page] = spec.get('files') or spec['file']  # Dec 17 2026: 'files' = {lang: path} for a per-language card
     return out
+def sfile(v, l):
+    return v.get(l, v['en']) if isinstance(v, dict) else v
 def main():
     mf = 'assets/og/manifest.json'; man = json.load(open(mf)) if os.path.exists(mf) else {}
     nimg = npg = 0; srcs = {}; share = share_map()
@@ -115,9 +119,9 @@ def main():
             if SKIP.match(b): continue
             s = open(p, encoding='utf8').read()
             if 'http-equiv="refresh"' in s or '<meta property="og:image"' not in s: continue
-            if b in share and os.path.exists(share[b]):
-                srcs[b] = share[b]
-                url = SITE + share[b]
+            if b in share and os.path.exists(sfile(share[b], l)):
+                srcs[b] = sfile(share[b], 'en')
+                url = MEDIA + sfile(share[b], l)
                 n = setmeta(s, url)
                 if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
                 continue
@@ -128,21 +132,21 @@ def main():
             if os.path.exists(out) and man.get('vis:' + out) == vis: pass  # visible card unchanged: keep the file (and its ?v=)
             elif os.path.exists(out) and 'vis:' + out not in man and man.get(out) == old: man['vis:' + out] = vis  # one-time migration, no re-render
             else: render(src, t, l, si, out); man[out] = vis; man['vis:' + out] = vis; nimg += 1
-            url = f'{SITE}{out}?v={man[out][:8]}'; n = setmeta(s, url)
+            url = f'{MEDIA}{out}?v={man[out][:8]}'; n = setmeta(s, url)
             if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
     # Oct 24: he/ has no cards of its own; i18n-built he pages could carry another page's card (he/Kids_Map showed en/Contact.jpg). Use the page's English card.
     for p in sorted(glob.glob('he/*.html')):
         b = os.path.basename(p); k = f'assets/og/en/{b[:-5]}.jpg'
-        if b in share and os.path.exists(share[b]):
+        if b in share and os.path.exists(sfile(share[b], 'he')):
             s = open(p, encoding='utf8').read()
             if '<meta property="og:image"' not in s: continue
-            n = setmeta(s, SITE + share[b])
+            n = setmeta(s, MEDIA + sfile(share[b], 'he'))
             if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
             continue
         if SKIP.match(b) or k not in man: continue
         s = open(p, encoding='utf8').read()
         if '<meta property="og:image"' not in s: continue
-        n = setmeta(s, f'{SITE}{k}?v={man[k][:8]}')
+        n = setmeta(s, f'{MEDIA}{k}?v={man[k][:8]}')
         if n != s: open(p, 'w', encoding='utf8').write(n); npg += 1
     for k, v in srcs.items(): man['src:' + k] = v
     json.dump(man, open(mf, 'w'), indent=0, sort_keys=True)

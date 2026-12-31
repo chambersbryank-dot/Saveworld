@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "The Biot number compares…",
+      "opts": [
+        "inertia with viscosity",
+        "buoyancy with viscosity",
+        "emission with absorption",
+        "resistance inside a solid with resistance at its surface"
+      ],
+      "ok": 3,
+      "why": "Bi = hL<sub>c</sub>/k = (L<sub>c</sub>/k)/(1/h).",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A body has h = 20 W/(m²·K), L<sub>c</sub> = 0.01 m and k = 50 W/(m·K). Its Biot number is…",
+      "opts": [
+        "10",
+        "0.1",
+        "0.004",
+        "0.04"
+      ],
+      "ok": 2,
+      "why": "20 × 0.01/50 = 0.004.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A small Biot number means that the body’s temperature is…",
+      "opts": [
+        "constant in time",
+        "highest at the surface",
+        "nearly uniform inside",
+        "equal to the air’s"
+      ],
+      "ok": 2,
+      "why": "Heat moves inside far more easily than it crosses the surface.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "After one time constant, about what share of the starting temperature excess is left?",
+      "opts": [
+        "37%",
+        "63%",
+        "50%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A sensor has a 4 s time constant. After 12 s, what share of the step has it covered?",
+      "opts": [
+        "100%",
+        "95%",
+        "63%",
+        "86%"
+      ],
+      "ok": 1,
+      "why": "1 − e⁻³ = 0.950.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Which change makes a hot metal part cool faster?",
+      "opts": [
+        "Stopping the air",
+        "Raising its heat capacity",
+        "Blowing air over it",
+        "Making it thicker"
+      ],
+      "ok": 2,
+      "why": "A higher h gives a shorter time constant.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A sphere of diameter D has a characteristic length V/A of…",
+      "opts": [
+        "D",
+        "D/2",
+        "D/4",
+        "D/6"
+      ],
+      "ok": 3,
+      "why": "(πD³/6)/(πD²) = D/6.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Two spheres of the same metal cool in the same air at the same h. One is twice as wide. Its time constant is…",
+      "opts": [
+        "half as long",
+        "twice as long",
+        "the same",
+        "eight times as long"
+      ],
+      "ok": 1,
+      "why": "τ is proportional to V/A, which is D/6.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A body with τ = 60 s starts 80 K above the air. After 60 s, its excess is about…",
+      "opts": [
+        "51 K",
+        "40 K",
+        "29 K",
+        "0 K"
+      ],
+      "ok": 2,
+      "why": "80 × 0.368 = 29.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "When Bi is 5, you should find temperatures inside a solid with…",
+      "opts": [
+        "a series solution, a chart or a numerical method",
+        "Stefan’s law",
+        "the lumped model",
+        "Fourier’s law for steady walls"
+      ],
+      "ok": 0,
+      "why": "Temperatures differ too much from place to place for one number.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "The Fourier number αt/L² can be read as…",
+      "opts": [
+        "dimensionless density",
+        "dimensionless mass",
+        "dimensionless time",
+        "dimensionless speed"
+      ],
+      "ok": 2,
+      "why": "It compares elapsed time with the time heat needs to spread through the body.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Thermal diffusivity α equals…",
+      "opts": [
+        "k/(ρc)",
+        "hL/k",
+        "ρc/k",
+        "kρc"
+      ],
+      "ok": 0,
+      "why": "It rises with conduction and falls with storage.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A slab has α = 1.0 × 10⁻⁶ m²/s and a half thickness of 0.05 m. Its Fourier number after 1000 s is…",
+      "opts": [
+        "4",
+        "0.02",
+        "40",
+        "0.4"
+      ],
+      "ok": 3,
+      "why": "1.0 × 10⁻⁶ × 1000/0.0025 = 0.4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Lumped cooling follows which kind of curve?",
+      "opts": [
+        "Parabola",
+        "Sine wave",
+        "Straight line",
+        "Exponential"
+      ],
+      "ok": 3,
+      "why": "The rate is proportional to what is left.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "How many time constants does a lumped body need to lose half of its excess?",
+      "opts": [
+        "0.69",
+        "1",
+        "0.50",
+        "2"
+      ],
+      "ok": 0,
+      "why": "ln 2 = 0.693.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Why do thick stone walls keep a house cool on a hot afternoon?",
+      "opts": [
+        "Stone does not conduct heat",
+        "Their large heat capacity delays the heat",
+        "Stone reflects all sunlight",
+        "They make cold"
+      ],
+      "ok": 1,
+      "why": "The heat arrives inside hours later, when the evening is cooler.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Water has a much higher ρc than air. A tub of water therefore…",
+      "opts": [
+        "changes temperature quickly",
+        "changes temperature slowly",
+        "has no time constant",
+        "cannot store heat"
+      ],
+      "ok": 1,
+      "why": "More energy is needed for each degree.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "Double both h and the volume-to-area ratio of a lumped body. Its time constant…",
+      "opts": [
+        "doubles",
+        "stays the same",
+        "halves",
+        "grows four times"
+      ],
+      "ok": 1,
+      "why": "τ = ρc(V/A)/h, so the two factors cancel.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "A potato and a thin slice of it go into the same hot water. The slice cooks sooner mainly because…",
+      "opts": [
+        "it is lighter in color",
+        "it has a higher k",
+        "water avoids large objects",
+        "heat has a shorter way to travel"
+      ],
+      "ok": 3,
+      "why": "The time for heat to spread grows with the square of thickness.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    },
+    {
+      "type": "mc",
+      "topic": "Transient Conduction",
+      "q": "The lumped model is usually accepted when Bi is…",
+      "opts": [
+        "below 0.1",
+        "exactly 1",
+        "above 1",
+        "above 100"
+      ],
+      "ok": 0,
+      "why": "The error is then only a few percent.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 5"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Biot number formula",
+      "b": "Bi = hL<sub>c</sub>/k, with the k of the solid."
+    },
+    {
+      "f": "Characteristic length",
+      "b": "L<sub>c</sub> = V/A."
+    },
+    {
+      "f": "L<sub>c</sub> of a sphere",
+      "b": "D/6."
+    },
+    {
+      "f": "L<sub>c</sub> of a slab cooled on both sides",
+      "b": "Half its thickness."
+    },
+    {
+      "f": "Test for the lumped model",
+      "b": "Bi < 0.1."
+    },
+    {
+      "f": "Time constant formula",
+      "b": "τ = ρcV/(hA)."
+    },
+    {
+      "f": "Lumped response",
+      "b": "θ/θ<sub>i</sub> = e^(−t/τ)."
+    },
+    {
+      "f": "Time to a target temperature",
+      "b": "t = τ ln(θ<sub>i</sub>/θ)."
+    },
+    {
+      "f": "After 1, 2 and 3 time constants",
+      "b": "37%, 14% and 5% of the excess is left."
+    },
+    {
+      "f": "Half-time",
+      "b": "0.693τ."
+    },
+    {
+      "f": "Thermal diffusivity",
+      "b": "α = k/(ρc), in m²/s."
+    },
+    {
+      "f": "Fourier number",
+      "b": "Fo = αt/L²."
+    },
+    {
+      "f": "When one series term is enough",
+      "b": "Fo above about 0.2."
+    },
+    {
+      "f": "Large Bi",
+      "b": "The inside and the surface are at different temperatures."
+    },
+    {
+      "f": "Fast sensor",
+      "b": "Small bead, high h."
+    },
+    {
+      "f": "10 mm aluminum sphere, h = 50",
+      "b": "Bi = 3.5 × 10⁻⁴ and τ = 81 s."
+    },
+    {
+      "f": "300 °C to 50 °C in 20 °C air, τ = 81 s",
+      "b": "181 s."
+    },
+    {
+      "f": "Thermal mass",
+      "b": "Heat capacity that slows change."
+    },
+    {
+      "f": "Biot or Nusselt?",
+      "b": "Both are hL/k. Biot uses the solid’s k, Nusselt the fluid’s."
+    },
+    {
+      "f": "Twice as thick",
+      "b": "About four times as long for heat to soak through."
+    }
+  ]
+}

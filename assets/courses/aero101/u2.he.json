@@ -1,304 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "אטמוספרה",
-   "q": "בטרופוספרה הטמפרטורה יורדת בערך…",
-   "why": "קצב הירידה של NASA הוא 0.00649 °C/m.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "1 °C/km",
-    "6.5 °C/km",
-    "15 °C/km",
-    "0 °C/km"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "מהירות הקול",
-   "q": "מהירות הקול בגובה פני הים היא בערך…",
-   "why": "√(1.4 × 287 × 288).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "100 m/s",
-    "340 m/s",
-    "1,000 m/s",
-    "3,000 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "אטמוספרה",
-   "q": "הצפיפות בגובה 11 km היא בערך איזה חלק מזו שבגובה פני הים?",
-   "why": "0.366/1.227.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "90%",
-    "60%",
-    "30%",
-    "5%"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "מהירות הקול",
-   "q": "מספר מאך הוא…",
-   "why": "המהירות חלקי מהירות הקול המקומית.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "opts": [
-    "V × a",
-    "V/a",
-    "a/V",
-    "V²/a"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "מהירות הקול תלויה בלחץ.",
-   "why": "בגז אידיאלי היא תלויה רק בטמפרטורה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "נעשה קר יותר כל הדרך למעלה.",
-   "why": "הטמפרטורה מתייצבת מעל 11 km ועולה שוב גבוה יותר בסטרטוספרה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "אוויר דליל יותר תמיד עוזר.",
-   "why": "הוא מקטין את הגרר אבל גם את העילוי ואת דחף המנוע, ולכן הכנפיים חייבות לטוס מהר יותר או במקדמי עילוי גבוהים יותר.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "אטמוספרה",
-   "q": "מטוס נוסעים טס במהירות אוויר אמיתית של 230 m/s בגובה 11 km. מה מספר המאך שלו?",
-   "why": "M ≈ 0.78.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": 0.78,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "אטמוספרה",
-   "q": "מצאו את צפיפות האוויר בגובה 11000 m לפי מודל NASA (T = −56.46 °C, p = 22.72 kPa). כתבו את התשובה ב-kg/m³.",
-   "why": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, כ-30% מגובה פני הים.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": 0.366,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "num",
-   "topic": "אטמוספרה",
-   "q": "מצאו את הטמפרטורה בגובה 1500 m במודל של NASA. כתבו את התשובה ב-°C.",
-   "why": "T = 15.04 − 9.74 = 5.3 °C.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": 5.3,
-   "tol": 0.2,
-   "unit": "°C"
-  },
-  {
-   "type": "num",
-   "topic": "אטמוספרה",
-   "q": "כמה זה מאך 2 בגובה פני הים ב-m/s?",
-   "why": "2 × 340 = 680 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": 680,
-   "tol": 5,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "אטמוספרה",
-   "q": "מצאו את הצפיפות בגובה פני הים מתוך p = 101.40 kPa ו-T = 15.04 °C. כתבו את התשובה ב-kg/m³.",
-   "why": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": 1.227,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% מגובה פני הים).",
-   "why": "זה כתוב ביחידה. מצאו את T, p ו-ρ בגובה 5000 m לפי המודל של NASA.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "340 m/s ו-295 m/s.",
-   "why": "זה כתוב ביחידה. מצאו את מהירות הקול בגובה פני הים (15 °C) ובגובה 11 km (−56.5 °C).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "מטוסים טסים במקום שבו מתרחשים מזג האוויר והאקלים. NASA חוקרת פליטות של מטוסים באמצעות מידול ממוחשב, ניסויי בעירה במעבדה וניסויי טיסה, כי מה שמנועים פולטים בגובה חשוב לאטמוספרה.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "אותה פיזיקה של האטמוספרה מאפשרת ללוויינים להפוך את הקרינה שהם מודדים לפרופילים של טמפרטורת האוויר.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "אטמוספרה תקנית היא מודל ממוצע שהותאם למדידות. במודל של NASA הטרופוספרה משתרעת מהקרקע עד 11000 m, והטמפרטורה יורדת בכ-6.5 °C לכל קילומטר.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "מ-11 עד 25 km (הסטרטוספרה התחתונה) טמפרטורת המודל קבועה ב-−56.46 °C, בעוד הלחץ ממשיך לרדת באופן מעריכי.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "הצפיפות נובעת מחוק הגז האידיאלי, ρ = p/(RT). בגובה 11 km צפיפות האוויר היא כ-30% מזו שבגובה פני הים.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "אטמוספרה",
-   "q": "מהירות הקול היא a = √(γRT), ולכן היא תלויה רק בטמפרטורה. מספר מאך M = V/a.",
-   "why": "זה כתוב ביחידה.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "נאס״א גלן",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "אטמוספרה תקנית",
-   "b": "מודל ממוצע של T, p, ρ כפונקציה של הגובה."
-  },
-  {
-   "f": "טרופוספרה",
-   "b": "מהקרקע עד ~11 km; הטמפרטורה יורדת עם הגובה."
-  },
-  {
-   "f": "קצב הירידה בטמפרטורה",
-   "b": "≈ 6.5 °C לכל km בטרופוספרה."
-  },
-  {
-   "f": "חוק הגז האידיאלי",
-   "b": "p = ρRT."
-  },
-  {
-   "f": "מהירות הקול",
-   "b": "a = √(γRT)."
-  },
-  {
-   "f": "מספר מאך",
-   "b": "M = V/a."
-  },
-  {
-   "f": "מהירות הקול תלויה בלחץ.",
-   "b": "בגז אידיאלי היא תלויה רק בטמפרטורה."
-  },
-  {
-   "f": "נעשה קר יותר כל הדרך למעלה.",
-   "b": "הטמפרטורה מתייצבת מעל 11 km ועולה שוב גבוה יותר בסטרטוספרה."
-  },
-  {
-   "f": "אוויר דליל יותר תמיד עוזר.",
-   "b": "הוא מקטין את הגרר אבל גם את העילוי ואת דחף המנוע, ולכן הכנפיים חייבות לטוס מהר יותר או במקדמי עילוי גבוהים יותר."
-  },
-  {
-   "f": "מצאו את T, p ו-ρ בגובה 5000 m לפי המודל של NASA.",
-   "b": "T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% מגובה פני הים)."
-  },
-  {
-   "f": "מצאו את מהירות הקול בגובה פני הים (15 °C) ובגובה 11 km (−56.5 °C).",
-   "b": "340 m/s ו-295 m/s."
-  },
-  {
-   "f": "מטוס נוסעים טס במהירות אוויר אמיתית של 230 m/s בגובה 11 km. מה מספר המאך שלו?",
-   "b": "M ≈ 0.78."
-  },
-  {
-   "f": "מצאו את צפיפות האוויר בגובה 11000 m לפי מודל NASA (T = −56.46 °C, p = 22.72 kPa).",
-   "b": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, כ-30% מגובה פני הים."
-  },
-  {
-   "f": "מצאו את הטמפרטורה בגובה 1500 m במודל של NASA.",
-   "b": "T = 15.04 − 9.74 = 5.3 °C."
-  },
-  {
-   "f": "כמה זה מאך 2 בגובה פני הים ב-m/s?",
-   "b": "2 × 340 = 680 m/s."
-  },
-  {
-   "f": "מצאו את הצפיפות בגובה פני הים מתוך p = 101.40 kPa ו-T = 15.04 °C.",
-   "b": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³."
-  },
-  {
-   "f": "אטמוספרה תקנית היא מודל ממוצע שהותאם למדידות. במודל של NASA הטרופוספרה משתרעת מהקרקע עד ____m, והטמפרטורה יורדת בכ-6.5 °C לכל קילומטר.",
-   "b": "אטמוספרה תקנית היא מודל ממוצע שהותאם למדידות. במודל של NASA הטרופוספרה משתרעת מהקרקע עד 11000 m, והטמפרטורה יורדת בכ-6.5 °C לכל קילומטר."
-  },
-  {
-   "f": "מ____עד 25 km (הסטרטוספרה התחתונה) טמפרטורת המודל קבועה ב-−56.46 °C, בעוד הלחץ ממשיך לרדת באופן מעריכי.",
-   "b": "מ-11 עד 25 km (הסטרטוספרה התחתונה) טמפרטורת המודל קבועה ב-−56.46 °C, בעוד הלחץ ממשיך לרדת באופן מעריכי."
-  },
-  {
-   "f": "הצפיפות נובעת מחוק הגז האידיאלי, ρ = p/(RT). בגובה ____km צפיפות האוויר היא כ-30% מזו שבגובה פני הים.",
-   "b": "הצפיפות נובעת מחוק הגז האידיאלי, ρ = p/(RT). בגובה 11 km צפיפות האוויר היא כ-30% מזו שבגובה פני הים."
-  },
-  {
-   "f": "מהירות הקול היא a = √(γRT), ולכן היא תלויה רק בטמפרטורה. מספר מאך M = V/a.",
-   "b": "זה כתוב ביחידה."
-  },
-  {
-   "f": "אוויר דליל פירושו פחות גרר במהירות נתונה, ולכן מטוסי סילון טסים גבוה, אבל כנפיים ומנועים עדיין צריכים מספיק אוויר כדי לפעול.",
-   "b": "זה כתוב ביחידה."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "בטרופוספרה, הטמפרטורה יורדת בערך ב…",
+      "why": "המודל של NASA משתמש ב־⁦0.00649 °C⁩ לכל מטר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦6.5 °C⁩ לכל km",
+        "⁦1 °C⁩ לכל km",
+        "⁦15 °C⁩ לכל km",
+        "⁦100 °C⁩ לכל km"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "מהירות הקול בגובה פני הים ⁦(15 °C)⁩ היא בערך…",
+      "why": "⁦√(1.4 × 287 × 288) = 340 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦34 m/s⁩",
+        "⁦1,000 m/s⁩",
+        "⁦340 m/s⁩",
+        "⁦3,000 m/s⁩"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "צפיפות האוויר ב־⁦11 km⁩ היא בערך איזה חלק מערכה בגובה פני הים?",
+      "why": "⁦0.366/1.227 = 0.30.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦5%⁩",
+        "⁦60%⁩",
+        "⁦30%⁩",
+        "⁦90%⁩"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "מטוס טס במהירות אמיתית V במקום שבו מהירות הקול היא a. מספר המאך שלו הוא…",
+      "why": "מספר מאך משווה את מהירות המטוס למהירות הקול המקומית.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦V/a⁩",
+        "⁦a/V⁩",
+        "⁦V × a⁩",
+        "⁦V − a⁩"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "באוויר, כשמתייחסים אליו כגז אידיאלי, מהירות הקול תלויה…",
+      "why": "⁦a = √(γRT)⁩, ו־γ ו־R הם קבועים עבור אוויר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "בלחץ בלבד",
+        "בצפיפות בלבד",
+        "במהירות המטוס",
+        "בטמפרטורה בלבד"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "במודל של NASA, מה קורה לטמפרטורה בין ⁦11 km⁩ ל־⁦25 km⁩?",
+      "why": "זו הסטרטוספרה התחתונה, בערך ב־⁦−56.5 °C⁩ במודל.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "היא יורדת מהר יותר מאשר מתחת ל־⁦11 km⁩",
+        "היא נשארת קבועה",
+        "היא עולה לערך שבגובה פני הים",
+        "היא מתנדנדת למעלה ולמטה"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "מטוס טס באוויר דליל יותר באותה מהירות ובאותה זווית התקפה. מה קורה?",
+      "why": "שני הכוחות יחסיים לצפיפות האוויר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "הגרר יורד, וגם העילוי",
+        "הגרר יורד, אבל העילוי גדל",
+        "הגרר והעילוי גדלים שניהם",
+        "שום דבר אינו משתנה"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "מהירות הקול בגובה פני הים היא ⁦340 m/s⁩. איזו מהירות היא מאך 2 שם?",
+      "why": "⁦2 × 340 = 680 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦170 m/s⁩",
+        "⁦680 m/s⁩",
+        "⁦342 m/s⁩",
+        "⁦1,360 m/s⁩"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "איזו נוסחה נותנת את צפיפות האוויר מהלחץ ומהטמפרטורה?",
+      "why": "זהו חוק הגז האידיאלי ⁦p = ρRT⁩, כשמחלצים ממנו את הצפיפות.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦ρ = pRT⁩",
+        "⁦ρ = RT/p⁩",
+        "⁦ρ = p/(RT)⁩",
+        "⁦ρ = p + RT⁩"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "מהי מהירות הקול ב־⁦−56.5 °C (216.7 K)⁩? השתמשו ב־⁦γ = 1.4⁩ וב־⁦R = 287 J/(kg·K)⁩.",
+      "why": "⁦√(1.4 × 287 × 216.7) = 295 m/s⁩. אוויר קר יותר מעביר קול לאט יותר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦340 m/s⁩",
+        "⁦249 m/s⁩",
+        "⁦87 m/s⁩",
+        "⁦295 m/s⁩"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "איך משתנה לחץ האוויר מהקרקע ועד ⁦25 km⁩?",
+      "why": "הלחץ נובע ממשקל האוויר שמעל, וככל שעולים יש ממנו פחות.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "הוא יורד עד ⁦11 km⁩ ואז נשאר קבוע",
+        "הוא עולה כל הדרך",
+        "הוא זהה בכל גובה",
+        "הוא יורד כל הדרך"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "הטרופוספרה היא…",
+      "why": "רוב תופעות מזג האוויר מתרחשות בשכבה הזו.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "השכבה שבין 11 ל־⁦25 km⁩ במודל של NASA",
+        "קצה החלל, בערך ב־⁦100 km⁩",
+        "השכבה הנמוכה ביותר, המגיעה לכ־⁦11 km⁩ במודל של NASA",
+        "שכבת האוזון בלבד"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "צפיפות האוויר היא ⁦0.738 kg/m³⁩ ב־⁦5,000 m⁩ ו־⁦1.227 kg/m³⁩ בגובה פני הים. היחס הוא בערך…",
+      "why": "⁦0.738/1.227 = 0.60.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "⁦30%⁩",
+        "⁦60%⁩",
+        "⁦74%⁩",
+        "⁦166%⁩"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "מטוס במאך 1.2 טס…",
+      "why": "מעל מאך 1 הטיסה היא על־קולית.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "מהר יותר ממהירות הקול המקומית",
+        "לאט יותר ממהירות הקול המקומית",
+        "בדיוק במהירות הקול",
+        "ב־⁦1.2 m/s⁩"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "מהירות הקול",
+      "q": "שני מטוסי סילון טסים באותה מהירות אמיתית, אחד בגובה פני הים ואחד ב־⁦11 km⁩. למי מהם מספר מאך גבוה יותר?",
+      "why": "מהירות הקול יורדת מכ־⁦340 m/s⁩ לכ־⁦295 m/s⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "זה שבגובה פני הים, כי שם האוויר צפוף יותר",
+        "זה שב־⁦11 km⁩, כי הקול איטי יותר באוויר קר יותר",
+        "זה שבגובה פני הים, כי שם הקול איטי יותר",
+        "אף אחד: מספר מאך תלוי רק במהירות האמיתית"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "אטמוספרה",
+      "q": "מחממים אוויר בלחץ קבוע. הצפיפות שלו…",
+      "why": "⁦ρ = p/(RT)⁩. כאשר T גדל, הצפיפות קטנה. לכן בימים חמים דרוש מרחק המראה ארוך יותר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "עולה",
+        "נשארת זהה",
+        "מוכפלת",
+        "יורדת"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "num",
+      "topic": "מהירות הקול",
+      "q": "מטוס נוסעים טס במהירות אמיתית של ⁦230 m/s⁩ בגובה ⁦11 km⁩, שם מהירות הקול היא ⁦295 m/s⁩. מהו מספר המאך שלו?",
+      "why": "⁦230/295 = 0.78.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.78,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "אטמוספרה",
+      "q": "מצאו את צפיפות האוויר ב־⁦11,000 m⁩, שם ⁦T = 216.64 K⁩ ו־⁦p = 22.72 kPa⁩. השתמשו ב־⁦R = 0.2869 kJ/(kg·K)⁩ ותנו את תשובתכם ב־⁦kg/m³⁩.",
+      "why": "⁦22.72/(0.2869 × 216.64) = 0.366 kg/m³⁩, כ־⁦30%⁩ מהערך בגובה פני הים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.366,
+      "tol": 0.004,
+      "unit": "kg/m³"
+    },
+    {
+      "type": "num",
+      "topic": "אטמוספרה",
+      "q": "במודל של NASA, הטמפרטורה היא ⁦15.04 °C⁩ בגובה פני הים והיא יורדת ב־⁦0.00649 °C⁩ לכל מטר. מצאו אותה ב־⁦1,500 m⁩. תנו את תשובתכם ב־°C.",
+      "why": "⁦15.04 − 0.00649 × 1,500 = 5.3 °C.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 5.3,
+      "tol": 0.1,
+      "unit": "°C"
+    },
+    {
+      "type": "num",
+      "topic": "אטמוספרה",
+      "q": "מצאו את צפיפות האוויר בגובה פני הים מתוך ⁦p = 101.40 kPa⁩ ו־⁦T = 288.14 K⁩. השתמשו ב־⁦R = 0.2869 kJ/(kg·K)⁩ ותנו את תשובתכם ב־⁦kg/m³⁩.",
+      "why": "⁦101.40/(0.2869 × 288.14) = 1.227 kg/m³.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 1.227,
+      "tol": 0.01,
+      "unit": "kg/m³"
+    }
+  ],
+  "cards": [
+    {
+      "f": "אטמוספרה תקנית",
+      "b": "מודל ממוצע של טמפרטורה, לחץ וצפיפות בכל גובה."
+    },
+    {
+      "f": "טרופוספרה",
+      "b": "השכבה הנמוכה ביותר, מהקרקע ועד כ־⁦11 km⁩. הטמפרטורה יורדת בה עם הגובה."
+    },
+    {
+      "f": "הסטרטוספרה התחתונה במודל של NASA",
+      "b": "מ־11 עד ⁦25 km⁩, בטמפרטורה קבועה של ⁦−56.46 °C⁩."
+    },
+    {
+      "f": "קצב ירידת הטמפרטורה",
+      "b": "באיזה קצב הטמפרטורה יורדת עם הגובה: כ־⁦6.5 °C⁩ לכל km בטרופוספרה."
+    },
+    {
+      "f": "חוק הגז האידיאלי עבור אוויר",
+      "b": "⁦p = ρRT⁩, עם ⁦R = 287 J/(kg·K)⁩."
+    },
+    {
+      "f": "מהירות הקול",
+      "b": "⁦a = √(γRT)⁩, עם ⁦γ = 1.4⁩ עבור אוויר."
+    },
+    {
+      "f": "מספר מאך",
+      "b": "⁦M = V/a⁩: מהירות אמיתית חלקי מהירות הקול המקומית."
+    },
+    {
+      "f": "צפיפות",
+      "b": "מסת האוויר בכל מטר מעוקב, ב־⁦kg/m³⁩."
+    },
+    {
+      "f": "במה תלויה מהירות הקול",
+      "b": "באוויר, כשמתייחסים אליו כגז אידיאלי, בטמפרטורה לבדה."
+    },
+    {
+      "f": "למה הלחץ יורד עם הגובה",
+      "b": "יש פחות אוויר מעל שלוחץ כלפי מטה."
+    },
+    {
+      "f": "צפיפות האוויר בגובה פני הים וב־⁦11 km⁩",
+      "b": "כ־1.227 ו־⁦0.366 kg/m³⁩."
+    },
+    {
+      "f": "מהירות הקול בגובה פני הים וב־⁦11 km⁩",
+      "b": "כ־340 ו־⁦295 m/s⁩."
+    },
+    {
+      "f": "מצלזיוס לקלווין",
+      "b": "להוסיף 273.15. חוקי הגזים דורשים קלווין."
+    },
+    {
+      "f": "מספר המאך של מטוס סילון ב־⁦230 m/s⁩ בגובה ⁦11 km⁩",
+      "b": "⁦230/295 = 0.78.⁩"
+    },
+    {
+      "f": "האוויר ב־⁦5,000 m⁩ במודל של NASA",
+      "b": "כ־⁦−17.4 °C, 54.1 kPa⁩ ו־⁦0.738 kg/m³⁩."
+    },
+    {
+      "f": "למה מטוסי סילון משייטים גבוה",
+      "b": "אוויר דליל פירושו פחות גרר במהירות נתונה."
+    },
+    {
+      "f": "המגבלה על טיסה גבוהה עוד ועוד",
+      "b": "כנפיים ומנועים עדיין צריכים מספיק אוויר כדי לפעול."
+    },
+    {
+      "f": "יום חם בשדה תעופה",
+      "b": "אוויר חם יותר צפוף פחות, ולכן כנפיים ומנועים יוצרים פחות כוח באותה מהירות."
+    },
+    {
+      "f": "תת־קולי ועל־קולי",
+      "b": "מתחת למאך 1, ומעל מאך 1."
+    },
+    {
+      "f": "איך NASA חוקרת פליטות של מטוסים",
+      "b": "בעזרת מודלים ממוחשבים, ניסויי בעירה במעבדה וניסויי טיסה."
+    }
+  ]
 }

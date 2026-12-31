@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Rapidez de un punto a radio r en un cuerpo que gira:",
+      "opts": [
+        "rω²",
+        "ω/r",
+        "r/ω",
+        "rω"
+      ],
+      "ok": 3,
+      "why": "v = rω.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Los engranajes que engranan comparten la misma…",
+      "opts": [
+        "número de dientes",
+        "ω",
+        "velocidad de contacto",
+        "el radio"
+      ],
+      "ok": 2,
+      "why": "r₁ω₁ = r₂ω₂.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "¿Cuál es la rapidez, respecto al suelo, del punto de contacto de una rueda que rueda sin deslizar sobre un suelo fijo?",
+      "opts": [
+        "0",
+        "2v",
+        "rω²",
+        "v"
+      ],
+      "ok": 0,
+      "why": "Sin deslizamiento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "1 rpm en rad/s es aproximadamente…",
+      "opts": [
+        "0.1047",
+        "60",
+        "1",
+        "6.28"
+      ],
+      "ok": 0,
+      "why": "2π/60.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Un ventilador gira a 1 200 rpm. En rad/s son unos…",
+      "ok": 1,
+      "why": "1 200 × 2π/60 = 125,7 rad/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+      "srcName": "OpenStax University Physics Volume 1, 10.1",
+      "opts": [
+        "20 rad/s",
+        "126 rad/s",
+        "1 200 rad/s",
+        "7 540 rad/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una rueda pasa de 10 rad/s a 30 rad/s en 4,0 s. ¿Cuál es su aceleración angular media?",
+      "ok": 2,
+      "why": "α = (30 − 10)/4,0 = 5,0 rad/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "20 rad/s²",
+        "7,5 rad/s²",
+        "5,0 rad/s²",
+        "2,5 rad/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una rueda acelera uniformemente de 10 rad/s a 30 rad/s en 4,0 s. ¿Cuántas vueltas da?",
+      "ok": 2,
+      "why": "θ = ω̄t = 20 × 4,0 = 80 rad = 80/(2π) = 12,7 vueltas",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "6,4",
+        "80",
+        "12,7",
+        "40"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "En un disco rígido que gira alrededor de un eje fijo, ¿qué magnitud comparten todos los puntos?",
+      "ok": 1,
+      "why": "La velocidad angular describe la rotación del disco; las magnitudes lineales dependen también del radio.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "La distancia recorrida en una vuelta",
+        "Velocidad angular",
+        "El módulo de la aceleración normal",
+        "La rapidez tangencial"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Un punto a 0,20 m del eje de un disco que gira a 15 rad/s tiene una rapidez de…",
+      "ok": 3,
+      "why": "v = ωr = 15 × 0,20 = 3,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "75 m/s",
+        "0,013 m/s",
+        "45 m/s",
+        "3,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una rueda rueda sin deslizar sobre un suelo fijo. ¿Qué punto del borde está momentáneamente en reposo respecto a ese suelo?",
+      "ok": 2,
+      "why": "Ese punto es el centro instantáneo de velocidad nula.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "ninguno",
+        "la parte superior",
+        "el punto de contacto con el suelo",
+        "el centro"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una rueda de radio 0,50 m rueda sin deslizar a ω = 8,0 rad/s. Su centro se mueve a…",
+      "ok": 1,
+      "why": "v<sub>G</sub> = ωR = 8,0 × 0,50 = 4,0 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "0,0625 m/s",
+        "4,0 m/s",
+        "8,0 m/s",
+        "16 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una escalera de 2,0 m resbala y su base se aleja de la pared a 1,0 m/s. Cuando la base está a 1,2 m de la pared, la parte de arriba baja a…",
+      "ok": 1,
+      "why": "La parte de arriba está en y = √(4 − 1,44) = 1,6 m. De x² + y² = L²: xẋ + yẏ = 0, así que ẏ = −1,2 × 1,0/1,6 = −0,75 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "0,6 m/s",
+        "0,75 m/s",
+        "1,33 m/s",
+        "1,0 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Un engranaje de radio 0,10 m mueve uno de radio 0,30 m. Si el pequeño gira a 600 rpm, el grande gira a…",
+      "ok": 3,
+      "why": "ω₁r₁ = ω₂r₂: ω₂ = 600 × 0,10/0,30 = 200 rpm",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "300 rpm",
+        "1 800 rpm",
+        "600 rpm",
+        "200 rpm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "En el movimiento plano general, un centro instantáneo tiene velocidad nula en ese instante. ¿Qué se deduce de su aceleración?",
+      "ok": 0,
+      "why": "Una velocidad nula en un instante no obliga a que la aceleración sea cero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "srcName": "OpenStax University Physics Volume 1, 11.1",
+      "opts": [
+        "Puede ser distinta de cero",
+        "Su único valor posible es g",
+        "Tiene que apuntar a lo largo de la línea de centros",
+        "Tiene que ser cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Una correa pasa sin deslizar por una polea de 0,40 m que gira a 25 rad/s. La rapidez de la correa es…",
+      "ok": 0,
+      "why": "v = ωr = 25 × 0,40 = 10 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "10 m/s",
+        "62,5 m/s",
+        "0,016 m/s",
+        "25 m/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "El término de velocidad relativa ω × r<sub>B/A</sub> apunta…",
+      "ok": 1,
+      "why": "Visto desde A, el punto B se mueve en un círculo alrededor de A.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "a lo largo de AB",
+        "perpendicular a la recta de A a B",
+        "a lo largo de ω",
+        "hacia A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Un volante de inercia que gira a 50 rad/s frena a 2,0 rad/s² hasta detenerse. Tarda…",
+      "ok": 3,
+      "why": "0 = 50 − 2,0t, así que t = 25 s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration",
+      "srcName": "OpenStax University Physics Volume 1, 10.2",
+      "opts": [
+        "50 s",
+        "100 s",
+        "12,5 s",
+        "25 s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "Un punto en un radio de 0,25 m tiene α = 8,0 rad/s². Su aceleración tangencial es…",
+      "ok": 0,
+      "why": "a<sub>t</sub> = αr = 8,0 × 0,25 = 2,0 m/s²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "2,0 m/s²",
+        "0,5 m/s²",
+        "32 m/s²",
+        "64 m/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "¿Qué comparten en un instante todos los puntos de un cuerpo rígido en traslación pura?",
+      "ok": 3,
+      "why": "La traslación pura no tiene rotación, así que el término de velocidad relativa debido al giro se anula.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "Velocidades distintas, proporcionales a sus distancias al centroide",
+        "Aceleración lineal nula en todos los casos",
+        "Velocidad angular no nula",
+        "El mismo vector velocidad"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Cinemática plana de cuerpos rígidos",
+      "q": "El rotor de un aerogenerador gira a 12 rpm. La punta de una pala a 50 m del buje se mueve a unos…",
+      "ok": 2,
+      "why": "ω = 12 × 2π/60 = 1,257 rad/s; v = 1,257 × 50 = 62,8 m/s",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities",
+      "srcName": "OpenStax University Physics Volume 1, 10.3",
+      "opts": [
+        "1,26 m/s",
+        "10,0 m/s",
+        "62,8 m/s",
+        "600 m/s"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Componente normal de la aceleración en eje fijo",
+      "b": "Un punto fuera del eje tiene una componente hacia dentro incluso con velocidad angular constante."
+    },
+    {
+      "f": "Sentido de giro de los engranajes",
+      "b": "Los engranajes exteriores que engranan invierten el sentido de giro; una correa abierta no."
+    },
+    {
+      "f": "Dirección de la velocidad relativa en un cuerpo rígido",
+      "b": "El término relativo ω × r es perpendicular al vector de separación."
+    },
+    {
+      "f": "Centro instantáneo",
+      "b": "Punto de velocidad nula en un instante."
+    },
+    {
+      "f": "Contacto de rodadura instantáneamente inmóvil",
+      "b": "Sobre una superficie fija y sin deslizamiento, la velocidad del punto de contacto respecto al suelo es cero."
+    },
+    {
+      "f": "Una revolución por minuto",
+      "b": "1 rpm equivale a 2π/60 rad/s."
+    },
+    {
+      "f": "Velocidad angular",
+      "b": "ω = dθ/dt (rad/s)"
+    },
+    {
+      "f": "Aceleración angular",
+      "b": "α = dω/dt (rad/s²)"
+    },
+    {
+      "f": "α constante",
+      "b": "ω = ω₀ + αt,  θ = ω₀t + ½αt²,  ω² = ω₀² + 2αθ"
+    },
+    {
+      "f": "Aceleración tangencial en rotación alrededor de un eje fijo",
+      "b": "La componente tangencial es proporcional al radio para una aceleración angular dada."
+    },
+    {
+      "f": "Aceleración normal en rotación alrededor de un eje fijo",
+      "b": "Con ω sin cambios, un punto al doble de distancia del eje tiene el doble de aceleración hacia dentro."
+    },
+    {
+      "f": "Conversión de vueltas",
+      "b": "Tres vueltas corresponden a 6π radianes."
+    },
+    {
+      "f": "Traslación",
+      "b": "Toda recta del cuerpo mantiene su dirección: ω = 0"
+    },
+    {
+      "f": "Rapidez tangencial en rotación alrededor de un eje fijo",
+      "b": "Con ω fija, un punto al doble de distancia del eje se mueve el doble de rápido."
+    },
+    {
+      "f": "Movimiento plano general",
+      "b": "Traslación y rotación a la vez, como una rueda que rueda o una biela"
+    },
+    {
+      "f": "Velocidad de dos puntos en traslación",
+      "b": "En traslación pura, la velocidad relativa entre dos puntos cualesquiera es cero."
+    },
+    {
+      "f": "Aceleración relativa en un cuerpo rígido",
+      "b": "a<sub>B</sub> = a<sub>A</sub> + α × r<sub>B/A</sub> − ω²r<sub>B/A</sub>"
+    },
+    {
+      "f": "Rodadura sin deslizamiento",
+      "b": "v<sub>G</sub> = ωR,  a<sub>G</sub> = αR"
+    },
+    {
+      "f": "Parte superior de una rueda que rueda",
+      "b": "Se mueve a 2v<sub>G</sub>"
+    },
+    {
+      "f": "Correa o engranajes que engranan",
+      "b": "ω₁r₁ = ω₂r₂"
+    }
+  ]
+}

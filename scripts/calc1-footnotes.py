@@ -102,7 +102,9 @@ WEB_DESC = {'https://phet.colorado.edu/en/simulations/calculus-grapher': '[Inter
 # OCW course materials carry CC BY-NC-SA 4.0 (verified on the course page and in the video descriptions)
 WEB_CCNCSA = {'https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/'}
 
-KEEP = {'Newton’s', 'L’Hôpital’s', 'Kepler’s', 'Riemann'}
+KEEP = {'Newton’s', 'L’Hôpital’s', 'Kepler’s', 'Riemann',
+        # Physics II (Dec 16 2026, Chief of Staff review): names in OpenStax section titles stay capitalized
+        'Coulomb’s', 'Gauss’s', 'Ohm’s', 'Kirchhoff’s', 'Ampère’s', 'Faraday’s', 'Lenz’s', 'Maxwell’s', 'Biot–Savart', 'Hall'}
 
 
 def sentence_case(t):

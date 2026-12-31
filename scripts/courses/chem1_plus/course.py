@@ -121,3 +121,6 @@ try:
     CFG['guide'] = GUIDE
 except ImportError:
     pass
+
+# the Calculus I master design (scripts/course_ux.py), Dec 14 2026
+CFG['ux'] = __import__('ux_courses').UX['chem1']

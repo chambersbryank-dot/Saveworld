@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Che cosa rende un software «in tempo reale»?",
+      "opts": [
+        "I suoi risultati devono arrivare prima di una scadenza",
+        "Funziona solo di giorno",
+        "Mostra l’ora",
+        "È molto veloce in media"
+      ],
+      "ok": 0,
+      "why": "Una risposta giusta che arriva tardi può essere comunque un fallimento.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un task dura 4 ms e si ripete ogni 16 ms. Il suo utilizzo è…",
+      "opts": [
+        "0.25",
+        "0.40",
+        "4.0",
+        "0.64"
+      ],
+      "ok": 0,
+      "why": "4/16 = 0.25.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Tre task usano 0.2, 0.3 e 0.1 di un processore. La capacità di riserva è…",
+      "opts": [
+        "0.1",
+        "0.4",
+        "0.0",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "La schedulazione rate-monotonic dà la priorità più alta al task che ha…",
+      "opts": [
+        "il periodo più breve",
+        "il tempo di esecuzione più lungo",
+        "il codice più nuovo",
+        "il periodo più lungo"
+      ],
+      "ok": 0,
+      "why": "I task che si ripetono più spesso hanno meno tempo per aspettare.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Il limite rate-monotonic per un solo task è…",
+      "opts": [
+        "1.0",
+        "0.83",
+        "0.5",
+        "0.69"
+      ],
+      "ok": 0,
+      "why": "1 × (2 − 1) = 1.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Con moltissimi task, il limite rate-monotonic scende verso…",
+      "opts": [
+        "0",
+        "0.69",
+        "0.90",
+        "0.50"
+      ],
+      "ok": 1,
+      "why": "Il limite è ln 2 = 0.693.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un insieme di task ha un utilizzo sopra il limite rate-monotonic ma sotto 1. L’insieme…",
+      "opts": [
+        "non può essere avviato",
+        "può ancora rispettare le scadenze, ma richiede un controllo più attento",
+        "rispetterà di sicuro tutte le scadenze",
+        "mancherà di sicuro una scadenza"
+      ],
+      "ok": 1,
+      "why": "Il limite è una prova sicura, non esatta.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un utilizzo superiore a 1.0 significa che…",
+      "opts": [
+        "il processore è inattivo",
+        "i periodi sono troppo lunghi",
+        "il processore non può finire tutto il lavoro",
+        "tutte le scadenze sono rispettate"
+      ],
+      "ok": 2,
+      "why": "Arriva più lavoro di quanto ci sia tempo per farlo.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un anello di controllo gira a 50 Hz. Il suo periodo è…",
+      "opts": [
+        "20 ms",
+        "50 ms",
+        "200 ms",
+        "2 ms"
+      ],
+      "ok": 0,
+      "why": "1/50 = 0.020 s.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Una telecamera scatta un’immagine ogni 25 ms. La sua frequenza di frame è…",
+      "opts": [
+        "250 Hz",
+        "25 Hz",
+        "4 Hz",
+        "40 Hz"
+      ],
+      "ok": 3,
+      "why": "1/0.025 = 40.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Che cosa fa un timer watchdog?",
+      "opts": [
+        "Conta l’equipaggio",
+        "Accelera il processore",
+        "Riavvia il processore se il software smette di farsi sentire",
+        "Misura la temperatura esterna"
+      ],
+      "ok": 2,
+      "why": "Un software sano deve «nutrirlo» in tempo.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Perché un veicolo spaziale entra in modalità sicura?",
+      "opts": [
+        "Per risparmiare memoria",
+        "Per tornare sulla Terra",
+        "Per raccogliere più dati scientifici",
+        "Per restare in vita finché il problema non è capito"
+      ],
+      "ok": 3,
+      "why": "Mantiene energia, temperatura e contatto radio.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un task a bassa priorità trattiene dati che servono a un task urgente, e un task intermedio continua a girare. Questo si chiama…",
+      "opts": [
+        "aliasing",
+        "ordine rate-monotonic",
+        "un avvio a freddo",
+        "inversione di priorità"
+      ],
+      "ok": 3,
+      "why": "Lasciare che il task basso prenda in prestito la priorità alta risolve il problema.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Per pianificare una scadenza, quale dato del task si usa?",
+      "opts": [
+        "il numero di righe di codice",
+        "il tempo di esecuzione più breve",
+        "il tempo di esecuzione più lungo",
+        "il tempo di esecuzione medio"
+      ],
+      "ok": 2,
+      "why": "La scadenza deve reggere anche nell’esecuzione peggiore.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "La NASA dice che Dragonfly deve volare senza aiuto in tempo reale dalla Terra. La proprietà che gli serve è…",
+      "opts": [
+        "una massa bassa",
+        "l’autonomia",
+        "un pilota umano",
+        "una pista lunga"
+      ],
+      "ok": 1,
+      "why": "I segnali radio impiegano troppo tempo per raggiungere Titano e tornare.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un team di prova ferma apposta un sensore per vedere che cosa fa il software. Questo è…",
+      "opts": [
+        "calibrazione",
+        "bilancio di massa",
+        "iniezione di guasti",
+        "una revisione degli stakeholder"
+      ],
+      "ok": 2,
+      "why": "Mostra se la protezione dai guasti funziona.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un watchdog ha un tempo limite di 100 ms. Il software normalmente lo nutre ogni 20 ms. Dopo quante volte saltate di fila interviene?",
+      "opts": [
+        "Circa 100",
+        "Circa 1",
+        "Circa 5",
+        "Circa 20"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un task dura 6 ms su un vecchio processore. Su uno 1.5 volte più veloce dura…",
+      "opts": [
+        "7.5 ms",
+        "4.5 ms",
+        "9 ms",
+        "4 ms"
+      ],
+      "ok": 3,
+      "why": "6/1.5 = 4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Quale task di un drone deve avere la scadenza più rigida?",
+      "opts": [
+        "Scrivere un file di log",
+        "Stabilizzare il suo assetto",
+        "Salvare una foto",
+        "Aggiornare l’immagine della mappa"
+      ],
+      "ok": 1,
+      "why": "Un comando di stabilizzazione in ritardo può farlo precipitare.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Software di volo in tempo reale",
+      "q": "Un aggiornamento software supera ogni prova su un computer da tavolo. Che cosa manca ancora prima del volo?",
+      "opts": [
+        "Una stampante più veloce",
+        "Un manuale d’uso più lungo",
+        "Un nuovo logo",
+        "Una prova su hardware simile a quello di volo con tempi reali"
+      ],
+      "ok": 3,
+      "why": "I tempi sul processore reale possono essere molto diversi.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Utilizzo del processore",
+      "b": "Somma dei tempi di esecuzione divisi per i periodi."
+    },
+    {
+      "f": "Limite rate-monotonic",
+      "b": "n(2^(1/n) − 1)."
+    },
+    {
+      "f": "Priorità rate-monotonic",
+      "b": "Periodo più breve, priorità più alta."
+    },
+    {
+      "f": "Limiti per 2, 3 e 4 task",
+      "b": "0.828, 0.780 e 0.757."
+    },
+    {
+      "f": "Valore del limite per molti task",
+      "b": "ln 2, circa 0.69."
+    },
+    {
+      "f": "Frequenza di frame e periodo",
+      "b": "f = 1/T."
+    },
+    {
+      "f": "Scadenza rigida",
+      "b": "Mancarla è un fallimento."
+    },
+    {
+      "f": "Scadenza flessibile",
+      "b": "Mancarla abbassa solo la qualità."
+    },
+    {
+      "f": "Timer watchdog",
+      "b": "Riavvia il software che smette di farsi sentire."
+    },
+    {
+      "f": "Modalità sicura",
+      "b": "Mantiene energia, temperatura e contatto radio finché non arriva aiuto."
+    },
+    {
+      "f": "Inversione di priorità",
+      "b": "Un task urgente ne aspetta uno meno urgente."
+    },
+    {
+      "f": "Tempo di esecuzione nel caso peggiore",
+      "b": "Il tempo con cui si devono pianificare le scadenze."
+    },
+    {
+      "f": "Analisi del tempo di risposta",
+      "b": "Somma ogni interruzione per trovare il vero tempo di completamento."
+    },
+    {
+      "f": "Sopra il limite ma sotto 1",
+      "b": "Non provato; controlla più da vicino."
+    },
+    {
+      "f": "Task di 2/10, 3/20 e 5/50 ms",
+      "b": "U = 0.45."
+    },
+    {
+      "f": "Autonomia",
+      "b": "Agire correttamente senza aiuto da terra."
+    },
+    {
+      "f": "Protezione dai guasti",
+      "b": "Rilevare un guasto, isolarlo, riprendersi."
+    },
+    {
+      "f": "Jitter",
+      "b": "Piccole variazioni di tempo da un’esecuzione all’altra."
+    },
+    {
+      "f": "70 ms per ogni frame",
+      "b": "14.3 frame al secondo."
+    },
+    {
+      "f": "Veloce in media",
+      "b": "Non basta: ogni scadenza conta."
+    }
+  ]
+}

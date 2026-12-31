@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Qu’est-ce qui entraîne l’écoulement dans un canal à surface libre ?",
+      "opts": [
+        "Le vent seulement",
+        "La tension superficielle",
+        "Une différence de pression entre extrémités fermées",
+        "La pesanteur le long de la pente"
+      ],
+      "ok": 3,
+      "why": "La surface libre est partout à la pression atmosphérique : c’est donc la pente qui fait le travail.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Un canal rectangulaire de 4.0 m de large coule sur 1.0 m de profondeur. Son rayon hydraulique est de…",
+      "opts": [
+        "4.0 m",
+        "0.67 m",
+        "0.80 m",
+        "1.0 m"
+      ],
+      "ok": 1,
+      "why": "A = 4.0 m² et P = 4.0 + 2 × 1.0 = 6.0 m, donc R<sub>h</sub> = 0.67 m.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Le rayon hydraulique d’une rivière très large et peu profonde est proche de…",
+      "opts": [
+        "sa profondeur",
+        "sa largeur",
+        "sa pente",
+        "sa longueur"
+      ],
+      "ok": 0,
+      "why": "Les berges ajoutent peu au périmètre mouillé, donc A/P est proche de y.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Les ondes créées par un caillou ne peuvent pas remonter le courant quand l’écoulement est…",
+      "opts": [
+        "laminaire",
+        "torrentiel (supercritique)",
+        "fluvial (subcritique)",
+        "uniforme"
+      ],
+      "ok": 1,
+      "why": "L’eau va plus vite que l’onde, dont la vitesse est √(gy<sub>h</sub>), où y<sub>h</sub> = A/T est la profondeur hydraulique.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "De l’eau de 1.0 m de profondeur circule à 2.0 m/s dans un canal rectangulaire. Le nombre de Froude est d’environ…",
+      "opts": [
+        "2.0",
+        "1.57",
+        "0.20",
+        "0.64"
+      ],
+      "ok": 3,
+      "why": "Fr = 2.0/√(9.81 × 1.0) = 0.64, donc fluvial.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "La vitesse d’une petite onde longue de surface dans un canal rectangulaire de profondeur y est…",
+      "opts": [
+        "y/g",
+        "gy",
+        "√(gy)",
+        "√(2gy)"
+      ],
+      "ok": 2,
+      "why": "C’est la vitesse à laquelle se compare le nombre de Froude.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "À débit par unité de largeur donné, deux profondeurs de même charge spécifique s’appellent…",
+      "opts": [
+        "profondeurs correspondantes (alternées)",
+        "profondeurs normales",
+        "profondeurs conjuguées",
+        "profondeurs hydrauliques"
+      ],
+      "ok": 0,
+      "why": "L’une est fluviale et l’autre torrentielle.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Les profondeurs juste avant et juste après un ressaut hydraulique s’appellent…",
+      "opts": [
+        "profondeurs normales",
+        "profondeurs correspondantes (alternées)",
+        "profondeurs conjuguées",
+        "profondeurs critiques"
+      ],
+      "ok": 2,
+      "why": "Elles ont la même impulsion (fonction de quantité de mouvement), pas la même énergie.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "À la hauteur critique dans un canal rectangulaire, la charge de vitesse est égale…",
+      "opts": [
+        "à la profondeur",
+        "à la moitié de la profondeur",
+        "à zéro",
+        "au double de la profondeur"
+      ],
+      "ok": 1,
+      "why": "Fr = 1 donne V² = gy, donc V²/(2g) = y/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "La charge spécifique minimale dans un canal rectangulaire vaut…",
+      "opts": [
+        "0.5y<sub>c</sub>",
+        "2y<sub>c</sub>",
+        "1.5y<sub>c</sub>",
+        "y<sub>c</sub>"
+      ],
+      "ok": 2,
+      "why": "y<sub>c</sub> plus une charge de vitesse de y<sub>c</sub>/2.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "En écoulement uniforme, la profondeur, la section et la vitesse le long du canal…",
+      "opts": [
+        "diminuent régulièrement",
+        "restent constantes",
+        "varient par sauts",
+        "augmentent régulièrement"
+      ],
+      "ok": 1,
+      "why": "La pesanteur le long de la pente équilibre exactement le frottement sur le fond.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Dans l’équation de Manning, on rend la pente quatre fois plus forte à la même profondeur. La vitesse…",
+      "opts": [
+        "reste la même",
+        "devient 16 fois plus grande",
+        "double",
+        "devient 4 fois plus grande"
+      ],
+      "ok": 2,
+      "why": "V est proportionnelle à S^(1/2).",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "On remplace un canal en béton par un canal envahi d’herbes dont le n est double. À profondeur et pente égales, le débit…",
+      "opts": [
+        "double",
+        "est divisé par deux",
+        "reste la même",
+        "tombe au quart"
+      ],
+      "ok": 1,
+      "why": "V est proportionnelle à 1/n.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "La valeur de n d’un cours d’eau naturel avec des herbes est normalement…",
+      "opts": [
+        "exactement nulle",
+        "plus faible que pour du béton fini",
+        "plus élevée que pour du béton fini",
+        "la même que pour du verre"
+      ],
+      "ok": 2,
+      "why": "Des lits plus rugueux et des plantes ralentissent davantage l’eau.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Un ressaut hydraulique fait toujours passer l’écoulement…",
+      "opts": [
+        "de torrentiel à fluvial",
+        "de fluvial à torrentiel",
+        "de critique à laminaire",
+        "de laminaire à turbulent"
+      ],
+      "ok": 0,
+      "why": "L’inverse exigerait une énergie venue de nulle part.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Quelle loi donne la profondeur après un ressaut hydraulique ?",
+      "opts": [
+        "La conservation de la quantité de mouvement",
+        "Hagen–Poiseuille",
+        "Le principe d’Archimède",
+        "L’équation de Bernoulli"
+      ],
+      "ok": 0,
+      "why": "De l’énergie mécanique se perd dans le ressaut, on ne peut donc pas y appliquer Bernoulli.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Un ressaut hydraulique dans un canal rectangulaire horizontal a Fr₁ = 3.0. Le rapport y₂/y₁ est d’environ…",
+      "opts": [
+        "1.5",
+        "3.0",
+        "9.0",
+        "3.8"
+      ],
+      "ok": 3,
+      "why": "½(√(1 + 8 × 9) − 1) = ½(8.54 − 1) = 3.8.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Un déversoir en mince paroi sert surtout à…",
+      "opts": [
+        "augmenter la viscosité",
+        "arrêter tous les sédiments",
+        "chauffer l’eau",
+        "mesurer le débit dans un canal"
+      ],
+      "ok": 3,
+      "why": "Le débit se déduit du niveau de l’eau au-dessus de la crête.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "À section donnée, le canal rectangulaire le plus efficace a une profondeur égale…",
+      "opts": [
+        "à la moitié de sa largeur",
+        "au dixième de sa largeur",
+        "à sa largeur",
+        "au double de sa largeur"
+      ],
+      "ok": 0,
+      "why": "C’est la forme qui a le plus petit périmètre mouillé pour cette section.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement à surface libre : rivières, canaux et ressauts hydrauliques",
+      "q": "Doubler la charge sur un déversoir rectangulaire multiplie le débit par environ…",
+      "opts": [
+        "1.4",
+        "2.0",
+        "4.0",
+        "2.8"
+      ],
+      "ok": 3,
+      "why": "Q est proportionnel à H^(3/2), et 2^1.5 = 2.83.",
+      "src": "https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/",
+      "srcName": "MIT OpenCourseWare 1.060 Engineering Mechanics II (Spring 2006)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Écoulement à surface libre",
+      "b": "Écoulement avec une surface libre à la pression atmosphérique, entraîné par la pesanteur."
+    },
+    {
+      "f": "Rayon hydraulique",
+      "b": "R<sub>h</sub> = A/P, section d’écoulement sur périmètre mouillé. Utilisé dans l’équation de Manning."
+    },
+    {
+      "f": "Nombre de Froude dans un canal à surface libre",
+      "b": "Fr = V/√(gy<sub>h</sub>), avec la profondeur hydraulique y<sub>h</sub> = A/T. Dans un canal rectangulaire, y<sub>h</sub> = y."
+    },
+    {
+      "f": "Écoulement fluvial (subcritique)",
+      "b": "Fr inférieur à 1 : lent et profond. Les ondes peuvent remonter le courant."
+    },
+    {
+      "f": "Écoulement torrentiel (supercritique)",
+      "b": "Fr supérieur à 1 : rapide et peu profond. Les ondes sont emportées vers l’aval."
+    },
+    {
+      "f": "Charge spécifique",
+      "b": "E = y + V²/(2g), mesurée à partir du fond du canal."
+    },
+    {
+      "f": "Hauteur critique, canal rectangulaire",
+      "b": "y<sub>c</sub> = (q²/g)^(1/3)"
+    },
+    {
+      "f": "Charge spécifique minimale, canal rectangulaire",
+      "b": "E<sub>min</sub> = 1.5y<sub>c</sub>"
+    },
+    {
+      "f": "Débit par unité de largeur",
+      "b": "q = Q/b = Vy"
+    },
+    {
+      "f": "Équation de Manning en unités SI",
+      "b": "V = (1/n) R<sub>h</sub>^(2/3) S^(1/2)"
+    },
+    {
+      "f": "n de Manning pour du béton fini",
+      "b": "Environ 0.013"
+    },
+    {
+      "f": "Écoulement uniforme",
+      "b": "La profondeur et la vitesse restent les mêmes le long du canal."
+    },
+    {
+      "f": "Profondeur normale",
+      "b": "La profondeur de l’écoulement uniforme pour un Q, une pente, une forme et une rugosité donnés."
+    },
+    {
+      "f": "Rapport des profondeurs d’un ressaut hydraulique, canal rectangulaire",
+      "b": "y₂/y₁ = ½(√(1 + 8Fr₁²) − 1)"
+    },
+    {
+      "f": "Perte de charge dans un ressaut hydraulique, canal rectangulaire",
+      "b": "h<sub>L</sub> = (y₂ − y₁)³/(4y₁y₂)"
+    },
+    {
+      "f": "Profondeurs correspondantes (alternées)",
+      "b": "Deux profondeurs de même charge spécifique pour un q donné."
+    },
+    {
+      "f": "Profondeurs conjuguées",
+      "b": "Les profondeurs avant et après un ressaut hydraulique."
+    },
+    {
+      "f": "Bassin de dissipation",
+      "b": "Ouvrage au pied d’un barrage qui contient un ressaut hydraulique et aide à protéger le lit."
+    },
+    {
+      "f": "Débit d’un déversoir rectangulaire",
+      "b": "Q = (2/3)C<sub>d</sub> b√(2g) H^(3/2)"
+    },
+    {
+      "f": "Hydroélectricité au fil de l’eau",
+      "b": "Centrale qui envoie une partie d’une rivière dans un canal ou une conduite forcée, parfois sans barrage."
+    }
+  ]
+}

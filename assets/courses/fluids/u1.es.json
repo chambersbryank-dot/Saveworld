@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "¿Qué distingue a un fluido de un sólido?",
+      "opts": [
+        "Siempre llena todo el recipiente.",
+        "Sigue deformándose bajo cualquier esfuerzo cortante, por pequeño que sea.",
+        "No puede soportar ningún esfuerzo de compresión.",
+        "No tiene masa por unidad de volumen en reposo."
+      ],
+      "ok": 1,
+      "why": "Un sólido puede soportar un esfuerzo cortante en reposo. Un fluido sigue deformándose mientras actúe el esfuerzo cortante.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "En un fluido newtoniano el esfuerzo cortante es proporcional…",
+      "opts": [
+        "a la propia deformación por corte",
+        "a la tasa de deformación por corte, du/dy",
+        "a la presión estática",
+        "al cuadrado de la velocidad"
+      ],
+      "ok": 1,
+      "why": "La ley de Newton de la viscosidad es τ = μ du/dy.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Un fluido con μ = 0.020 kg/(m·s) llena una separación de 1.0 mm. Una pared está fija y la otra se mueve a 3.0 m/s. ¿Cuál es el esfuerzo cortante?",
+      "opts": [
+        "60 Pa",
+        "6.0 Pa",
+        "0.060 Pa",
+        "600 Pa"
+      ],
+      "ok": 0,
+      "why": "du/dy = 3.0/0.0010 = 3000 s⁻¹, así que τ = 0.020 × 3000 = 60 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "¿Cuáles son las unidades SI de la viscosidad cinemática?",
+      "opts": [
+        "kg/(m·s)",
+        "m²/s",
+        "N·s/m²",
+        "kg/m³"
+      ],
+      "ok": 1,
+      "why": "ν = μ/ρ, y [kg/(m·s)] ÷ [kg/m³] = m²/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Un aceite tiene SG = 0.85, tomada respecto al agua a 998 kg/m³. Su densidad es de unos…",
+      "opts": [
+        "848 kg/m³",
+        "850 g/m³",
+        "998 kg/m³",
+        "1174 kg/m³"
+      ],
+      "ok": 0,
+      "why": "ρ = SG × ρ<sub>water</sub> = 0.85 × 998 = 848 kg/m³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Se reduce a la mitad el diámetro interior de un tubo. El ascenso capilar del mismo líquido…",
+      "opts": [
+        "no cambia",
+        "se reduce a la mitad",
+        "se duplica",
+        "se hace cuatro veces mayor"
+      ],
+      "ok": 2,
+      "why": "h = 4σ cos θ/(ρgD), así que h es proporcional a 1/D.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Un líquido cuyo ángulo de contacto es mayor de 90°…",
+      "opts": [
+        "hierve en la pared del tubo",
+        "queda exactamente al mismo nivel en cualquier tubo",
+        "sube por encima del nivel exterior en un tubo fino",
+        "baja por debajo del nivel exterior en un tubo fino"
+      ],
+      "ok": 3,
+      "why": "cos θ es negativo, así que h es negativa: depresión capilar, como la del mercurio en vidrio.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "La cavitación empieza cuando la presión absoluta local baja hasta más o menos la…",
+      "opts": [
+        "presión dinámica del flujo",
+        "presión atmosférica",
+        "presión manométrica nula",
+        "presión de vapor del líquido"
+      ],
+      "ok": 3,
+      "why": "A la presión de vapor el líquido hierve sin calentarlo y se forman burbujas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Al subir la temperatura, la viscosidad de un líquido como el agua normalmente…",
+      "opts": [
+        "se mantiene constante",
+        "sube",
+        "se anula a 50 °C",
+        "baja"
+      ],
+      "ok": 3,
+      "why": "Las moléculas más calientes se deslizan con más facilidad unas sobre otras, así que los líquidos se vuelven más fluidos al calentarse.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Al subir la temperatura, la viscosidad de un gas como el aire normalmente…",
+      "opts": [
+        "cambia de signo",
+        "se mantiene constante",
+        "sube",
+        "baja"
+      ],
+      "ok": 2,
+      "why": "En un gas, la viscosidad viene de las moléculas que llevan cantidad de movimiento entre capas, y las moléculas más rápidas llevan más.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Una pintura se vuelve más fluida cuanto más rápido se aplica con la brocha. Este comportamiento se llama…",
+      "opts": [
+        "pseudoplástico",
+        "no viscoso",
+        "newtoniano",
+        "dilatante"
+      ],
+      "ok": 0,
+      "why": "Su viscosidad aparente baja al subir la tasa de corte, así que es un fluido no newtoniano pseudoplástico.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "La hipótesis del continuo es razonable cuando…",
+      "opts": [
+        "el flujo es mucho mayor que la separación entre moléculas",
+        "la presión es la misma en todas partes",
+        "el flujo es laminar y no turbulento",
+        "el fluido es un líquido y no un gas"
+      ],
+      "ok": 0,
+      "why": "Las propiedades en un punto promedian entonces un número enorme de moléculas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "El agua tiene una μ mayor que el aire, pero una ν menor. ¿Por qué?",
+      "opts": [
+        "El agua no tiene tensión superficial.",
+        "El agua es mucho menos densa que el aire.",
+        "El agua es mucho más densa que el aire.",
+        "El aire es un fluido no newtoniano."
+      ],
+      "ok": 2,
+      "why": "ν = μ/ρ. La densidad del agua es unas 800 veces la del aire, lo que pesa más que su mayor μ.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "La condición de no deslizamiento dice que en una pared sólida el fluido tiene…",
+      "opts": [
+        "su velocidad más alta",
+        "esfuerzo cortante nulo",
+        "la misma velocidad que la pared",
+        "presión nula"
+      ],
+      "ok": 2,
+      "why": "El fluido en contacto con la pared se mueve con ella. Eso es lo que crea allí el gradiente de velocidad.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Se reduce a la mitad el espesor de una película entre dos placas, a la misma velocidad de placa. El esfuerzo cortante…",
+      "opts": [
+        "se reduce a la mitad",
+        "no cambia",
+        "se duplica",
+        "baja a la cuarta parte"
+      ],
+      "ok": 2,
+      "why": "τ = μU/h, así que es proporcional a 1/h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "¿Cuál es el salto de presión a través de la superficie de una gota de agua esférica de 1.0 mm de diámetro (σ = 0.0728 N/m)?",
+      "opts": [
+        "72.8 Pa",
+        "0.291 Pa",
+        "29.1 kPa",
+        "291 Pa"
+      ],
+      "ok": 3,
+      "why": "Para una gota, Δp = 4σ/D = 4 × 0.0728/0.0010 = 291 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "¿Qué líquido es denso pero no especialmente viscoso?",
+      "opts": [
+        "Miel",
+        "Mercurio",
+        "Aceite de motor",
+        "Glicerina"
+      ],
+      "ok": 1,
+      "why": "La densidad y la viscosidad son propiedades distintas. El mercurio es 13.6 veces más denso que el agua y aun así fluye con facilidad.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "En las regiones polares, el agua superficial del mar se hunde sobre todo porque se vuelve…",
+      "opts": [
+        "más fría y salada, y por tanto más densa",
+        "saturada de aire",
+        "más viscosa que el agua profunda",
+        "más cálida y dulce, y por tanto más ligera"
+      ],
+      "ok": 0,
+      "why": "El hielo marino deja atrás su sal. El agua fría y salada que queda es más densa y se hunde.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "El esfuerzo cortante tiene las mismas unidades que…",
+      "opts": [
+        "la viscosidad dinámica",
+        "la presión",
+        "la fuerza",
+        "el gradiente de velocidad"
+      ],
+      "ok": 1,
+      "why": "Ambas son fuerza por unidad de área, N/m² = Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos: densidad, viscosidad y tensión superficial",
+      "q": "Un insecto pequeño puede posarse sobre un estanque sobre todo gracias a…",
+      "opts": [
+        "la flotación",
+        "la presión de vapor",
+        "la viscosidad",
+        "la tensión superficial"
+      ],
+      "ok": 3,
+      "why": "La superficie se hunde un poco pero no se rompe, y su tensión aporta una fuerza hacia arriba.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence",
+      "srcName": "OpenStax University Physics Volume 1, 14.7 Viscosity and Turbulence"
+    }
+  ],
+  "cards": [
+    {
+      "f": "¿Qué es un fluido?",
+      "b": "Una sustancia que se deforma continuamente bajo cualquier esfuerzo cortante, por pequeño que sea."
+    },
+    {
+      "f": "Hipótesis del continuo",
+      "b": "Se trata el fluido como continuo, de modo que la densidad, la velocidad y la presión existen en cada punto."
+    },
+    {
+      "f": "Ley de Newton de la viscosidad",
+      "b": "τ = μ du/dy"
+    },
+    {
+      "f": "Viscosidad dinámica: símbolo y unidades SI",
+      "b": "μ, en kg/(m·s), lo mismo que Pa·s."
+    },
+    {
+      "f": "Viscosidad cinemática: fórmula y unidades SI",
+      "b": "ν = μ/ρ, en m²/s."
+    },
+    {
+      "f": "Densidad relativa",
+      "b": "SG = ρ/ρ<sub>water</sub>. No tiene unidades."
+    },
+    {
+      "f": "Densidad del agua a 20 °C",
+      "b": "998 kg/m³"
+    },
+    {
+      "f": "Densidad del aire a 15 °C y presión al nivel del mar",
+      "b": "1.225 kg/m³"
+    },
+    {
+      "f": "Ascenso capilar en un tubo redondo",
+      "b": "h = 4σ cos θ/(ρgD)"
+    },
+    {
+      "f": "¿Cuándo es negativo el ascenso capilar?",
+      "b": "Cuando el ángulo de contacto es mayor de 90°, como el mercurio sobre vidrio."
+    },
+    {
+      "f": "Salto de presión a través de la superficie de una gota",
+      "b": "Δp = 4σ/D: la presión interior es mayor."
+    },
+    {
+      "f": "Presión de vapor",
+      "b": "La presión absoluta a la que un líquido hierve a su temperatura actual."
+    },
+    {
+      "f": "La cavitación en una frase",
+      "b": "Se forman burbujas de vapor donde la presión baja hasta la presión de vapor; luego colapsan y pueden dañar el metal."
+    },
+    {
+      "f": "Condición de no deslizamiento",
+      "b": "El fluido en contacto con una pared se mueve a la velocidad de la pared."
+    },
+    {
+      "f": "Fluido pseudoplástico",
+      "b": "Su viscosidad aparente baja al subir la tasa de corte, como en muchas pinturas."
+    },
+    {
+      "f": "Fluido dilatante",
+      "b": "Su viscosidad aparente sube con la tasa de corte, como en una mezcla espesa de almidón de maíz y agua."
+    },
+    {
+      "f": "¿Cómo cambia la viscosidad de un líquido al calentarlo?",
+      "b": "Baja."
+    },
+    {
+      "f": "¿Cómo cambia la viscosidad de un gas al calentarlo?",
+      "b": "Sube."
+    },
+    {
+      "f": "Esfuerzo cortante en una película delgada entre placas",
+      "b": "τ = μU/h, para un perfil de velocidad lineal."
+    },
+    {
+      "f": "¿Qué impulsa la cinta transportadora del océano profundo?",
+      "b": "Diferencias de densidad debidas a la temperatura y la salinidad."
+    }
+  ]
+}

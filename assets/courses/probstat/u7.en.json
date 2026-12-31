@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A 95% confidence level describes…",
+      "opts": [
+        "the chance that the sample is random",
+        "how often the method captures the true value",
+        "the share of the data inside the interval",
+        "the chance that this interval is right"
+      ],
+      "ok": 1,
+      "why": "The true value is fixed. The intervals vary from sample to sample.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "An interval is 40 ± 3. It runs from…",
+      "opts": [
+        "40 to 43",
+        "37 to 43",
+        "34 to 46",
+        "38.5 to 41.5"
+      ],
+      "ok": 1,
+      "why": "Subtract and add the margin.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "With the same data, a 99% interval compared with a 95% interval is…",
+      "opts": [
+        "the same",
+        "narrower",
+        "centered elsewhere",
+        "wider"
+      ],
+      "ok": 3,
+      "why": "More confidence takes a larger critical value.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "Use t in place of z for a mean when…",
+      "opts": [
+        "σ is known exactly",
+        "n is above 1000",
+        "the data are proportions",
+        "σ is estimated by s"
+      ],
+      "ok": 3,
+      "why": "The gap matters most for small n.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A sample has n = 15. The t interval for its mean uses how many degrees of freedom?",
+      "opts": [
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "ok": 3,
+      "why": "n − 1 = 14.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "As n grows, the t critical value for 95%…",
+      "opts": [
+        "rises toward 2.776",
+        "falls toward 0",
+        "falls toward 1.96",
+        "stays the same"
+      ],
+      "ok": 2,
+      "why": "s becomes a better estimate of σ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "The 95% t value for 4 degrees of freedom is 2.776. If s = 2 and n = 5, the margin is about…",
+      "opts": [
+        "5.55",
+        "1.11",
+        "2.48",
+        "1.75"
+      ],
+      "ok": 2,
+      "why": "2.776 × 2/√5 = 2.48.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "To halve a margin of error, take…",
+      "opts": [
+        "four times the data",
+        "half the data",
+        "ten times the data",
+        "twice the data"
+      ],
+      "ok": 0,
+      "why": "The margin falls like 1/√n.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A poll finds 52% ± 3% (95%). The best reading is…",
+      "opts": [
+        "the poll is biased by 3%",
+        "a majority is certain",
+        "the true share could plausibly be below 50%",
+        "95% of people were asked"
+      ],
+      "ok": 2,
+      "why": "49% to 55% includes values below half.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "The margin of error in a poll does not cover…",
+      "opts": [
+        "a badly chosen sample",
+        "the size of the sample",
+        "random sampling error",
+        "the confidence level"
+      ],
+      "ok": 0,
+      "why": "It assumes a random sample and honest answers.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "Which p needs the largest sample for a given margin?",
+      "opts": [
+        "0.5",
+        "0.01",
+        "0.1",
+        "0.9"
+      ],
+      "ok": 0,
+      "why": "p(1 − p) is largest at 0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A sample-size formula gives n = 384.2. You should use…",
+      "opts": [
+        "384",
+        "384.2",
+        "385",
+        "380"
+      ],
+      "ok": 2,
+      "why": "Rounding down would leave the margin a little too wide.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "The simple proportion interval p̂ ± z√(p̂(1 − p̂)/n) is unreliable when…",
+      "opts": [
+        "n is large",
+        "p̂ is near 0.5",
+        "the sample is random",
+        "there are only a few successes or failures"
+      ],
+      "ok": 3,
+      "why": "A common guide is at least 10 of each.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "NOAA gives a 70% chance that the season’s count falls in a range. In similar seasons, the count should fall outside it about…",
+      "opts": [
+        "never",
+        "1 time in 20",
+        "7 times in 10",
+        "3 times in 10"
+      ],
+      "ok": 3,
+      "why": "1 − 0.70 = 0.30.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A 95% interval is built from each of 200 independent samples. About how many miss the true value?",
+      "opts": [
+        "190",
+        "10",
+        "5",
+        "95"
+      ],
+      "ok": 1,
+      "why": "5% of 200 is 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A 95% interval for the mean CO₂ increase is 1.93 to 3.33 ppm per year. The midpoint is…",
+      "opts": [
+        "1.40",
+        "2.63",
+        "0.70",
+        "3.33"
+      ],
+      "ok": 1,
+      "why": "(1.93 + 3.33)/2 = 2.63, the sample mean.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "Which change makes an interval narrower at the same confidence?",
+      "opts": [
+        "A higher critical value",
+        "Less variable measurements",
+        "Fewer readings",
+        "A larger s"
+      ],
+      "ok": 1,
+      "why": "The margin is proportional to s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "Yearly data that follow one another closely make σ/√n…",
+      "opts": [
+        "too small",
+        "too large",
+        "exactly right",
+        "negative"
+      ],
+      "ok": 0,
+      "why": "Dependent values carry less information than the count suggests.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "The critical value for a 90% z interval is…",
+      "opts": [
+        "0.90",
+        "2.576",
+        "1.645",
+        "1.96"
+      ],
+      "ok": 2,
+      "why": "5% lies above 1.645 and 5% below −1.645.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "Confidence Intervals",
+      "q": "A confidence interval for a mean does not tell you…",
+      "opts": [
+        "where most single values lie",
+        "how precise the estimate is",
+        "the effect of sample size",
+        "a plausible range for the mean"
+      ],
+      "ok": 0,
+      "why": "The spread of single values needs s, not the standard error.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Shape of a confidence interval",
+      "b": "Estimate ± critical value × standard error."
+    },
+    {
+      "f": "Meaning of 95% confidence",
+      "b": "About 95% of intervals built this way contain the true value."
+    },
+    {
+      "f": "Margin of error",
+      "b": "Critical value × standard error, or half the width of the interval."
+    },
+    {
+      "f": "t interval for a mean",
+      "b": "x̄ ± t s/√n with n − 1 degrees of freedom."
+    },
+    {
+      "f": "z for 95%",
+      "b": "1.96."
+    },
+    {
+      "f": "z for 90%",
+      "b": "1.645."
+    },
+    {
+      "f": "z for 99%",
+      "b": "2.576."
+    },
+    {
+      "f": "t for 95% with 4 degrees of freedom",
+      "b": "2.776."
+    },
+    {
+      "f": "t for 95% with 9 degrees of freedom",
+      "b": "2.262."
+    },
+    {
+      "f": "Interval for a proportion",
+      "b": "p̂ ± z√(p̂(1 − p̂)/n)."
+    },
+    {
+      "f": "Sample size for a mean",
+      "b": "(zσ/E)², rounded up."
+    },
+    {
+      "f": "Sample size for a proportion",
+      "b": "z²p(1 − p)/E², rounded up."
+    },
+    {
+      "f": "Safest guess for p when planning",
+      "b": "0.5, which gives the largest sample."
+    },
+    {
+      "f": "Assumptions of a t interval",
+      "b": "Independent data, and roughly normal when n is small."
+    },
+    {
+      "f": "More confidence, same data",
+      "b": "A wider interval."
+    },
+    {
+      "f": "What an interval does not cover",
+      "b": "Bias, bad measurements or a poor sample."
+    },
+    {
+      "f": "Interval for the mean CO₂ increase",
+      "b": "2.63 ± 0.70 ppm per year at 95%, from five years."
+    },
+    {
+      "f": "Degrees of freedom for one mean",
+      "b": "n − 1."
+    },
+    {
+      "f": "Sample for ±5% at 95%, no idea of p",
+      "b": "385."
+    },
+    {
+      "f": "Reading a 70% range",
+      "b": "It should hold in about 7 of 10 similar cases."
+    }
+  ]
+}

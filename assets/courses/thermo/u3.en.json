@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Using Q positive into the system and W positive out, how should heat lost through a tank wall and work done by a motor on the contents be signed?",
+      "opts": [
+        "Q < 0 and W < 0",
+        "Q > 0 and W > 0",
+        "Q > 0 and W < 0",
+        "Q < 0 and W > 0"
+      ],
+      "ok": 0,
+      "why": "Heat leaves the chosen system and shaft work enters it, so both transfers are negative in the stated convention.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A gas expands quasi-statically from 0.10 to 0.25 m³ at 160 kPa. What is its boundary work, positive by the gas?",
+      "opts": [
+        "+40 kJ",
+        "−24 kJ",
+        "+24 kJ",
+        "+240 kJ"
+      ],
+      "ok": 2,
+      "why": "Multiply pressure by the volume increase: 160(0.25 − 0.10) = 24 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A gas is compressed quasi-statically at 180 kPa from 0.35 to 0.15 m³. What is its boundary work, positive by the gas?",
+      "opts": [
+        "+27 kJ",
+        "−36 kJ",
+        "−63 kJ",
+        "+36 kJ"
+      ],
+      "ok": 1,
+      "why": "The volume change is −0.20 m³, so the work is 180(−0.20) = −36 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Which statement applies to a rigid, sealed vessel with a working electrical heater inside?",
+      "opts": [
+        "Electrical work must be zero because no piston moves",
+        "Boundary work is zero, but electrical work can cross the system boundary",
+        "Boundary work is the pressure multiplied by the fixed volume",
+        "All energy transfer is impossible"
+      ],
+      "ok": 1,
+      "why": "Rigidity keeps dV = 0; electrical energy can still enter as work through leads.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Two quasi-static expansions have the same initial and final states. At every intermediate volume, path A has higher pressure than path B. Which has greater boundary work?",
+      "opts": [
+        "Path B",
+        "Path A",
+        "Both must be equal",
+        "The shapes cannot affect work"
+      ],
+      "ok": 1,
+      "why": "The work of either expansion is the area under its pressure–volume curve; the higher curve gives larger positive work.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A quasi-static path is vertical on a diagram with pressure on the vertical axis and volume on the horizontal axis. What is the boundary work along that segment?",
+      "opts": [
+        "Equal to the pressure change",
+        "Equal to pressure change times the fixed volume",
+        "Equal to the final pV",
+        "Zero"
+      ],
+      "ok": 3,
+      "why": "A vertical segment has no volume change, so its integral of p dV is zero.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A gas expands by 0.20 m³ while its pressure falls linearly from 220 to 140 kPa. Find the boundary work.",
+      "opts": [
+        "44 kJ",
+        "72 kJ",
+        "36 kJ",
+        "28 kJ"
+      ],
+      "ok": 2,
+      "why": "Use the trapezoid area: mean pressure 180 kPa times 0.20 m³.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "For a quasi-static isothermal ideal-gas expansion, mRT = 90 kJ and the final volume is three times the initial volume. What is the boundary work, to the nearest kJ?",
+      "opts": [
+        "+180 kJ",
+        "+270 kJ",
+        "−99 kJ",
+        "+99 kJ"
+      ],
+      "ok": 3,
+      "why": "W = mRT ln(V₂/V₁) = 90 ln 3 ≈ 98.9 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A quasi-static ideal-gas isothermal process has V₂ = V₁/2. How does its work compare with reversing that exact path?",
+      "opts": [
+        "Same magnitude, opposite sign",
+        "Same magnitude and sign",
+        "Both works are zero",
+        "Compression has twice the magnitude"
+      ],
+      "ok": 0,
+      "why": "Reversal changes the sign of the integral; ln(1/2) = −ln 2.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "For a quasi-static polytropic expansion with n = 2, p₁ = 200 kPa, V₁ = 0.10 m³, and V₂ = 0.20 m³, what is p₂?",
+      "opts": [
+        "100 kPa",
+        "200 kPa",
+        "50 kPa",
+        "800 kPa"
+      ],
+      "ok": 2,
+      "why": "Use p₂ = p₁(V₁/V₂)² = 200(0.5)² = 50 kPa.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Which expression is valid for quasi-static boundary work when pV¹ is constant?",
+      "opts": [
+        "Zero because pV is constant",
+        "(p₂V₂ − p₁V₁)/(1 − 1)",
+        "p₁(V₂ − V₁) for any endpoints",
+        "p₁V₁ ln(V₂/V₁)"
+      ],
+      "ok": 3,
+      "why": "With exponent one, p is proportional to 1/V, so integration gives a logarithm.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A shaft turns at 600 rpm while applying 12 N·m of torque in the direction of rotation. Approximately how much power does it transmit?",
+      "opts": [
+        "120 W",
+        "7200 W",
+        "75.4 W",
+        "754 W"
+      ],
+      "ok": 3,
+      "why": "600 rpm = 10 revolutions/s, or 20π rad/s; multiply by 12 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A 24 V fan motor draws 2.5 A for 4 minutes. How much electrical energy enters the motor?",
+      "opts": [
+        "0.24 kJ",
+        "14.4 kJ",
+        "144 kJ",
+        "60 kJ"
+      ],
+      "ok": 1,
+      "why": "Power is VI = 60 W; multiply by 240 seconds to obtain 14,400 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "An insulated paddle wheel transfers work into a fluid, raising its temperature. Is the energy transfer through the shaft classified as heat?",
+      "opts": [
+        "Yes, because the fluid warms",
+        "No, the shaft transfers mechanical work",
+        "Yes, because the fluid stores heat",
+        "No, because no energy crossed the boundary"
+      ],
+      "ok": 1,
+      "why": "The cause of transfer at the boundary distinguishes heat from work; shaft torque and rotation transmit work.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A plane wall has k = 0.06 W/(m·K), area 5 m², thickness 0.15 m, and a steady 15 K surface temperature difference. What is the conductive heat-transfer rate magnitude?",
+      "opts": [
+        "30 W",
+        "3 W",
+        "45 W",
+        "4.5 W"
+      ],
+      "ok": 0,
+      "why": "Use kAΔT/L = 0.06(5)(15)/0.15 = 30 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "In the same steady plane-wall conduction model, both thickness and area are doubled while k and the temperature difference stay fixed. What happens to the rate?",
+      "opts": [
+        "It stays the same",
+        "It quadruples",
+        "It doubles",
+        "It halves"
+      ],
+      "ok": 0,
+      "why": "Area and thickness appear as a ratio, so the two changes cancel.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "A plate at 48 °C is cooled by air at 28 °C. With h = 15 W/(m²·K) and A = 0.40 m², what is the convective rate magnitude?",
+      "opts": [
+        "600 W",
+        "12 W",
+        "120 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "Use hAΔT = 15(0.40)(20) = 120 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Wind increases the convection coefficient at a surface, with surface temperature, air temperature, and exposed area fixed. What happens to the convection rate magnitude?",
+      "opts": [
+        "It decreases",
+        "It must become zero",
+        "It does not change",
+        "It increases"
+      ],
+      "ok": 3,
+      "why": "The magnitude hA times the absolute temperature difference grows with h under the stated conditions.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Which temperatures belong in a thermal radiation calculation of net exchange proportional to T(surface)⁴ − T(surroundings)⁴?",
+      "opts": [
+        "Both in Celsius",
+        "Only their temperature difference, raised to the fourth power",
+        "Both in kelvin",
+        "The surface in kelvin and the surroundings in Celsius"
+      ],
+      "ok": 2,
+      "why": "Each fourth power must use an absolute temperature; the difference of fourth powers is not the fourth power of the difference.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Energy Transfer by Work and Heat",
+      "q": "Which heat-transfer mechanism can carry energy from sunlight to a collector across a vacuum?",
+      "opts": [
+        "Radiation",
+        "Convection",
+        "Conduction through air",
+        "Fluid mixing"
+      ],
+      "ok": 0,
+      "why": "Electromagnetic radiation does not require matter to transport energy.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Heat",
+      "b": "Energy transferred across a system boundary solely because of a temperature difference."
+    },
+    {
+      "f": "Work",
+      "b": "Energy transfer across a boundary by mechanisms such as mechanical displacement, shaft rotation, or electrical current, rather than solely by a temperature difference."
+    },
+    {
+      "f": "Heat-and-work sign convention",
+      "b": "In this course heat into the system is positive; work out of the system is positive."
+    },
+    {
+      "f": "Path function",
+      "b": "A transfer quantity whose value depends on how a process proceeds, not just on the endpoint states."
+    },
+    {
+      "f": "Boundary work",
+      "b": "Mechanical work associated with a moving system boundary; for quasi-static piston motion it is the integral of p dV."
+    },
+    {
+      "f": "p–V diagram area",
+      "b": "The area under a pressure–volume path gives work magnitude for a monotonic quasi-static segment; direction determines sign."
+    },
+    {
+      "f": "Isochoric process",
+      "b": "A constant-volume process; a rigid container cannot exchange moving-boundary work."
+    },
+    {
+      "f": "Isobaric process",
+      "b": "A constant-pressure process, giving pΔV for quasi-static boundary work."
+    },
+    {
+      "f": "Isothermal ideal-gas work",
+      "b": "For a quasi-static path at fixed temperature, W = mRT ln(V₂/V₁)."
+    },
+    {
+      "f": "Polytropic exponent",
+      "b": "The power n in the prescribed path pVⁿ = constant; n = 1 requires the logarithmic work expression."
+    },
+    {
+      "f": "Shaft power",
+      "b": "Torque times angular speed when torque acts along the rotation axis."
+    },
+    {
+      "f": "Electrical work at constant voltage and current",
+      "b": "The magnitude of energy transferred is voltage × current × elapsed time."
+    },
+    {
+      "f": "Conduction",
+      "b": "Heat transfer through a medium without bulk motion being the transport mechanism."
+    },
+    {
+      "f": "Convection",
+      "b": "Heat transfer between a surface and a fluid, involving diffusion near the surface and bulk motion of the fluid."
+    },
+    {
+      "f": "Radiation",
+      "b": "Heat transfer by electromagnetic waves."
+    },
+    {
+      "f": "Thermal conductivity",
+      "b": "Material coefficient k, in W/(m·K), governing conductive heat transfer."
+    },
+    {
+      "f": "Convection coefficient",
+      "b": "Effective coefficient h, in W/(m²·K), relating convection rate to surface area and the surface-to-fluid temperature difference."
+    },
+    {
+      "f": "Emissivity",
+      "b": "Dimensionless ratio of radiation emitted by a surface to that of a blackbody at the same temperature."
+    },
+    {
+      "f": "Thermal resistance of a plane wall",
+      "b": "L/(kA) for steady, one-dimensional conduction with constant thermal conductivity."
+    },
+    {
+      "f": "Temperature driving difference",
+      "b": "The temperature difference across the material for slab conduction, or between surface and bulk fluid for convection."
+    }
+  ]
+}

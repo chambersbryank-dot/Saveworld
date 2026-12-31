@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "La velocità di avvicinamento è di solito circa…",
+      "opts": [
+        "1.3V<sub>s</sub>",
+        "1.8V<sub>s</sub>",
+        "2.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>"
+      ],
+      "ok": 0,
+      "why": "Qui V<sub>s</sub> è la velocità di stallo in configurazione di atterraggio.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "La corsa a terra dalla velocità V a decelerazione costante a è…",
+      "opts": [
+        "V²/a",
+        "V²/(2a)",
+        "V/(2a)",
+        "2aV²"
+      ],
+      "ok": 1,
+      "why": "Segue da V² = 2as.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Un velivolo atterra a 50 m/s e rallenta a 2.5 m/s². La sua corsa è di…",
+      "opts": [
+        "1000 m",
+        "500 m",
+        "250 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "50²/(2 × 2.5) = 500 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Toccare terra il 20% troppo veloci, a parità di decelerazione, allunga la corsa del…",
+      "opts": [
+        "44%",
+        "20%",
+        "4%",
+        "10%"
+      ],
+      "ok": 0,
+      "why": "1.2² = 1.44.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Perché i piloti estraggono gli spoiler subito dopo il contatto?",
+      "opts": [
+        "Per aumentare la spinta dei motori",
+        "Per aumentare la portanza e atterrare più dolcemente",
+        "Per mettere peso sulle ruote e aggiungere resistenza",
+        "Per raffreddare i freni con più aria"
+      ],
+      "ok": 2,
+      "why": "I freni hanno bisogno di carico sugli pneumatici per funzionare.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Con tutto il peso sulle ruote frenate e senza resistenza, la decelerazione è…",
+      "opts": [
+        "μ/g",
+        "μg",
+        "μmg",
+        "g/μ"
+      ],
+      "ok": 1,
+      "why": "La forza d’attrito è μmg, e la massa si semplifica.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Se μ scende da 0.4 a 0.1 sul ghiaccio, la distanza di frenata ideale diventa…",
+      "opts": [
+        "2 volte più lunga",
+        "1.5 volte più lunga",
+        "4 volte più lunga",
+        "16 volte più lunga"
+      ],
+      "ok": 2,
+      "why": "s = V²/(2μg) va come 1/μ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Un velivolo di 70 000 kg tocca terra a 70 m/s. La sua energia cinetica è circa…",
+      "opts": [
+        "4.9 MJ",
+        "172 MJ",
+        "343 MJ",
+        "17 MJ"
+      ],
+      "ok": 1,
+      "why": "½ × 70 000 × 70² = 171 500 000 J.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "In un atterraggio senza inversione di spinta, dove va la maggior parte dell’energia cinetica?",
+      "opts": [
+        "In calore nei freni",
+        "In portanza sull’ala",
+        "Di nuovo nel carburante",
+        "In rumore degli pneumatici"
+      ],
+      "ok": 0,
+      "why": "La resistenza ne prende una parte, e i freni quasi tutto il resto.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Nei dati di prestazione, la distanza di atterraggio di solito comincia…",
+      "opts": [
+        "dove le ruote toccano per prime",
+        "dove si azionano i freni",
+        "a 15 m (50 ft) sopra l’inizio della pista",
+        "all’inizio della discesa"
+      ],
+      "ok": 2,
+      "why": "Comprende il tratto di avvicinamento, la richiamata e la corsa a terra.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "A parità di velocità, un avvicinamento più ripido sposta il punto di contatto senza richiamata…",
+      "opts": [
+        "più avanti sulla pista",
+        "dietro l’aeroporto",
+        "da nessuna parte",
+        "più vicino all’inizio della pista"
+      ],
+      "ok": 3,
+      "why": "d = h/tan γ diminuisce quando γ aumenta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Atterrare in un aeroporto in quota alla stessa velocità indicata significa che la velocità al suolo è…",
+      "opts": [
+        "la stessa",
+        "minore",
+        "maggiore",
+        "nulla"
+      ],
+      "ok": 2,
+      "why": "La velocità vera a parità di C<sub>L</sub> va come 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Con un vento contrario di 6 m/s in un avvicinamento a 66 m/s, la velocità al suolo al contatto è…",
+      "opts": [
+        "6 m/s",
+        "66 m/s",
+        "72 m/s",
+        "60 m/s"
+      ],
+      "ok": 3,
+      "why": "66 − 6 = 60 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "L’inversione di spinta aiuta di più…",
+      "opts": [
+        "quando gli spoiler sono retratti",
+        "a passo d’uomo su pista asciutta",
+        "prima che le ruote tocchino",
+        "ad alta velocità e su piste scivolose"
+      ],
+      "ok": 3,
+      "why": "Non dipende dall’attrito degli pneumatici, quindi funziona anche quando i freni non possono.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Si usano tutti i flap in atterraggio perché…",
+      "opts": [
+        "riducono la velocità di stallo e aggiungono resistenza",
+        "aumentano la velocità di stallo e riducono la resistenza",
+        "riducono il peso",
+        "aumentano la spinta dei motori"
+      ],
+      "ok": 0,
+      "why": "Un avvicinamento più lento e più ripido accorcia l’atterraggio.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "A parità di flap, un velivolo più pesante atterra…",
+      "opts": [
+        "più velocemente",
+        "senza freni",
+        "più lentamente",
+        "alla stessa velocità"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> va come √W, e V<sub>app</sub> la segue.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "L’aquaplaning significa che…",
+      "opts": [
+        "il velivolo atterra su un lago",
+        "l’acqua solleva gli pneumatici dalla superficie della pista",
+        "i freni sono bloccati dal gelo",
+        "l’ala genera troppa portanza"
+      ],
+      "ok": 1,
+      "why": "L’attrito quasi scompare, quindi frenata e sterzo sono scarsi.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "A parità di decelerazione, una corsa di 600 m da 60 m/s diventa, da 54 m/s, circa…",
+      "opts": [
+        "540 m",
+        "600 m",
+        "300 m",
+        "486 m"
+      ],
+      "ok": 3,
+      "why": "600 × (54/60)² = 486 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Nella richiamata, il pilota…",
+      "opts": [
+        "abbassa il muso per guadagnare velocità",
+        "inclina il velivolo per allinearsi alla pista",
+        "ritrae i flap per ridurre la resistenza",
+        "alza il muso per rallentare la discesa"
+      ],
+      "ok": 3,
+      "why": "Trasforma la discesa in un contatto dolce.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestazioni all’atterraggio",
+      "q": "Quanto tempo serve per fermarsi da 60 m/s a 3 m/s²?",
+      "opts": [
+        "6 s",
+        "10 s",
+        "20 s",
+        "180 s"
+      ],
+      "ok": 2,
+      "why": "t = V/a = 60/3 = 20 s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Regola della velocità di avvicinamento",
+      "b": "V<sub>app</sub> ≈ 1.3V<sub>s</sub> in configurazione di atterraggio."
+    },
+    {
+      "f": "Corsa di atterraggio",
+      "b": "s = V²/(2a)."
+    },
+    {
+      "f": "Decelerazione di frenata ideale",
+      "b": "a = μg, con tutto il peso sulle ruote frenate."
+    },
+    {
+      "f": "Energia cinetica al contatto",
+      "b": "½mV²."
+    },
+    {
+      "f": "I tre tratti dell’atterraggio",
+      "b": "Avvicinamento da 15 m, richiamata e corsa a terra."
+    },
+    {
+      "f": "Il 10% troppo veloce",
+      "b": "Corsa più lunga del 21% a parità di decelerazione."
+    },
+    {
+      "f": "Compito degli spoiler dopo il contatto",
+      "b": "Annullare la portanza, caricare le ruote e aggiungere resistenza."
+    },
+    {
+      "f": "Compito dell’inversione di spinta",
+      "b": "Rallenta il velivolo senza dipendere dall’attrito degli pneumatici."
+    },
+    {
+      "f": "Pista bagnata o ghiacciata",
+      "b": "μ più basso, quindi corsa più lunga."
+    },
+    {
+      "f": "Altezza di riferimento per i dati di atterraggio",
+      "b": "15 m (50 ft)."
+    },
+    {
+      "f": "Richiamata",
+      "b": "Alzare il muso per rallentare la discesa prima del contatto."
+    },
+    {
+      "f": "Vento in coda all’atterraggio",
+      "b": "Velocità al suolo più alta e corsa più lunga."
+    },
+    {
+      "f": "Atterraggio più pesante",
+      "b": "Velocità di avvicinamento più alta e più energia da assorbire."
+    },
+    {
+      "f": "Aquaplaning",
+      "b": "Gli pneumatici scorrono sull’acqua e perdono aderenza."
+    },
+    {
+      "f": "Distanza di contatto senza richiamata dall’altezza h",
+      "b": "h/tan γ."
+    },
+    {
+      "f": "Dimezzare la decelerazione",
+      "b": "Raddoppia la corsa a terra."
+    },
+    {
+      "f": "Atterrare ad alta quota di densità",
+      "b": "Stessa velocità indicata, velocità vera più alta, corsa più lunga."
+    },
+    {
+      "f": "Velocità di avvicinamento dell’aereo di linea di esempio",
+      "b": "69.5 m/s con C<sub>Lmax</sub> = 2.8."
+    },
+    {
+      "f": "Energia dell’aereo di linea di esempio al contatto",
+      "b": "145 MJ a 69.5 m/s."
+    },
+    {
+      "f": "Tempo di arresto",
+      "b": "V/a."
+    }
+  ]
+}

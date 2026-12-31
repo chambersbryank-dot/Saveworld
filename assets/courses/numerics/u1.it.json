@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Un valore esatto è 50 e un’approssimazione è 49. L’errore relativo è…",
+      "opts": [
+        "0.05",
+        "0.98",
+        "1",
+        "0.02"
+      ],
+      "ok": 3,
+      "why": "|49 − 50|/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "L’epsilon di macchina in doppia precisione è…",
+      "opts": [
+        "2⁻⁵²",
+        "2⁻²³",
+        "2⁻⁶⁴",
+        "10⁻³²"
+      ],
+      "ok": 0,
+      "why": "Vale circa 2.22 × 10⁻¹⁶, la distanza tra 1 e il numero subito maggiore.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Quante cifre significative memorizza circa la singola precisione?",
+      "opts": [
+        "16",
+        "7",
+        "32",
+        "3"
+      ],
+      "ok": 1,
+      "why": "Il suo epsilon di macchina è 1.19 × 10⁻⁷.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Perché un computer non può memorizzare 0.1 esattamente in virgola mobile binaria?",
+      "opts": [
+        "È più piccolo dell’epsilon di macchina",
+        "È una potenza negativa di dieci",
+        "Il suo sviluppo binario non finisce mai",
+        "Il suo valore non entra nella memoria"
+      ],
+      "ok": 2,
+      "why": "Solo le frazioni il cui denominatore è una potenza di 2 finiscono in binario.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "La cancellazione catastrofica avviene quando…",
+      "opts": [
+        "sottrai due numeri quasi uguali",
+        "dividi per una potenza di due",
+        "moltiplichi due numeri piccoli",
+        "sommi due grandi numeri positivi"
+      ],
+      "ok": 0,
+      "why": "Le prime cifre si cancellano e restano solo quelle arrotondate.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Quale riscrittura evita la cancellazione in √(x + 1) − √x per x grande?",
+      "opts": [
+        "1/(√(x + 1) − √x)",
+        "√(2x + 1)",
+        "1/(√(x + 1) + √x)",
+        "√(x + 1) × √x"
+      ],
+      "ok": 2,
+      "why": "Moltiplica e dividi per la somma; la nuova forma fa solo somme.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "L’errore di troncamento deriva…",
+      "opts": [
+        "dal memorizzare i numeri in binario",
+        "dall’usare unità sbagliate",
+        "dal fermare presto un processo infinito",
+        "dal leggere male uno strumento"
+      ],
+      "ok": 2,
+      "why": "Troncare una serie di Taylor è il caso classico.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "L’errore di e^x ≈ 1 + x per x piccolo è circa…",
+      "opts": [
+        "x",
+        "1/x",
+        "x³",
+        "x²/2"
+      ],
+      "ok": 3,
+      "why": "È il primo termine scartato della serie di Taylor.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Con e^x ≈ 1 + x in x = 0.01, l’errore è circa…",
+      "opts": [
+        "1 × 10⁻²",
+        "1 × 10⁻⁶",
+        "5 × 10⁻⁵",
+        "5 × 10⁻³"
+      ],
+      "ok": 2,
+      "why": "0.01²/2 = 5 × 10⁻⁵.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Un’approssimazione ha un errore relativo di 3 × 10⁻⁵. Di circa quante cifre significative ci si può fidare?",
+      "opts": [
+        "da 1 a 2",
+        "da 9 a 10",
+        "da 15 a 16",
+        "da 4 a 5"
+      ],
+      "ok": 3,
+      "why": "Un errore relativo di 10⁻⁵ corrisponde a circa 5 cifre.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Quando l’errore relativo non è definito?",
+      "opts": [
+        "Quando i numeri sono molto grandi",
+        "Quando il valore esatto è 0",
+        "Quando il valore esatto è negativo",
+        "Quando le unità non sono SI"
+      ],
+      "ok": 1,
+      "why": "Divide per la dimensione del valore esatto.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Che cosa dà 0.1 + 0.2 − 0.3 in doppia precisione?",
+      "opts": [
+        "Esattamente 0.1",
+        "Esattamente 0",
+        "Un messaggio di errore",
+        "Un numero minuscolo ma non nullo"
+      ],
+      "ok": 3,
+      "why": "Vale circa 5.55 × 10⁻¹⁷, perché i dati erano già arrotondati.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Passare dalla doppia alla singola precisione moltiplica la memoria di ogni numero per…",
+      "opts": [
+        "1",
+        "1/2",
+        "1/4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "La doppia usa 64 bit e la singola 32 bit.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "In doppia precisione, quanto fa 1 + 10⁻²⁰?",
+      "opts": [
+        "0",
+        "Esattamente 1",
+        "10⁻²⁰",
+        "1.00000000000000000001"
+      ],
+      "ok": 1,
+      "why": "10⁻²⁰ è molto sotto l’epsilon di macchina, quindi la somma si arrotonda a 1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Una somma dei primi n termini di una serie ha un errore di 10⁻⁴ per troncamento e di 10⁻¹⁵ per arrotondamento. Che cosa aiuta di più?",
+      "opts": [
+        "Usare meno termini",
+        "Arrotondare prima ogni termine",
+        "Aggiungere termini",
+        "Usare una precisione maggiore"
+      ],
+      "ok": 2,
+      "why": "L’errore di troncamento è il maggiore, quindi riducilo per primo.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "La serie di Taylor di f attorno a x usa i valori…",
+      "opts": [
+        "di f e delle sue derivate in x",
+        "di f in molti punti sparsi",
+        "degli integrali di f da 0 a x",
+        "delle radici di f vicino a x"
+      ],
+      "ok": 0,
+      "why": "Ogni termine è una derivata in x per una potenza di h.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Una lunghezza esatta è 2.000 m e quella calcolata è 2.004 m. L’errore assoluto è…",
+      "opts": [
+        "0.004 m",
+        "0.002 m",
+        "2.002 m",
+        "0.4 m"
+      ],
+      "ok": 0,
+      "why": "È |2.004 − 2.000|, nelle unità della grandezza.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Due numeri coincidono per 12 cifre. Li sottrai in aritmetica a 16 cifre. Quante cifre corrette restano circa?",
+      "opts": [
+        "4",
+        "12",
+        "16",
+        "28"
+      ],
+      "ok": 0,
+      "why": "16 − 12 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Il calcolo di prova a 3 km della NOAA usava numeri a 32 bit per la dinamica atmosferica. Qual è il vantaggio principale?",
+      "opts": [
+        "Una serie di Taylor più lunga",
+        "Meno memoria e di solito calcoli più veloci",
+        "Nessun errore di arrotondamento",
+        "Più cifre corrette in ogni risultato"
+      ],
+      "ok": 1,
+      "why": "Ogni numero a 32 bit occupa metà dello spazio di uno a 64 bit.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errori, numeri in virgola mobile e serie di Taylor",
+      "q": "Quante volte l’epsilon in singola precisione è più grande di quello in doppia precisione?",
+      "opts": [
+        "2²³",
+        "10³",
+        "2",
+        "2²⁹"
+      ],
+      "ok": 3,
+      "why": "2⁻²³/2⁻⁵² = 2²⁹, circa 540 milioni.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula dell’errore assoluto",
+      "b": "|approssimato − esatto|."
+    },
+    {
+      "f": "Formula dell’errore relativo",
+      "b": "|approssimato − esatto|/|esatto|, quando il valore esatto non è 0."
+    },
+    {
+      "f": "Epsilon di macchina, doppia precisione",
+      "b": "2⁻⁵² ≈ 2.22 × 10⁻¹⁶."
+    },
+    {
+      "f": "Epsilon di macchina, singola precisione",
+      "b": "2⁻²³ ≈ 1.19 × 10⁻⁷."
+    },
+    {
+      "f": "Cifre in doppia precisione",
+      "b": "Circa 16."
+    },
+    {
+      "f": "Cifre in singola precisione",
+      "b": "Circa 7."
+    },
+    {
+      "f": "Cancellazione catastrofica",
+      "b": "Perdita di cifre quando si sottraggono due numeri quasi uguali."
+    },
+    {
+      "f": "Rimedio alla cancellazione",
+      "b": "Riscrivere la formula in modo che sommi invece di sottrarre."
+    },
+    {
+      "f": "Errore di troncamento",
+      "b": "Errore dovuto al fermare presto un processo infinito."
+    },
+    {
+      "f": "Errore di arrotondamento",
+      "b": "Errore dovuto al memorizzare un numero con cifre limitate."
+    },
+    {
+      "f": "Serie di Taylor, primi tre termini",
+      "b": "f(x) + h f′(x) + (h²/2) f″(x)."
+    },
+    {
+      "f": "Primo termine scartato",
+      "b": "Una buona stima dell’errore quando i termini calano in fretta."
+    },
+    {
+      "f": "Perché 0.1 non è esatto",
+      "b": "Il suo sviluppo binario non finisce mai."
+    },
+    {
+      "f": "0.1 + 0.2 − 0.3 in doppia precisione",
+      "b": "Circa 5.55 × 10⁻¹⁷."
+    },
+    {
+      "f": "IEEE 754",
+      "b": "Lo standard dei numeri in virgola mobile."
+    },
+    {
+      "f": "Bit di un numero in doppia precisione",
+      "b": "64."
+    },
+    {
+      "f": "Bit di un numero in singola precisione",
+      "b": "32."
+    },
+    {
+      "f": "Errore di e^0.1 ≈ 1.1",
+      "b": "0.00517."
+    },
+    {
+      "f": "Errore relativo di 22/7 per π",
+      "b": "4.02 × 10⁻⁴."
+    },
+    {
+      "f": "Che cosa significa un errore relativo di 10⁻⁵",
+      "b": "Circa 5 cifre significative sono giuste."
+    }
+  ]
+}

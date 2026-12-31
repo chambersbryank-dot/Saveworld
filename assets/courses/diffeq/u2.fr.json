@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Si τ = 5 ans, quelle fraction reste-t-il au bout de 5 ans ?",
+      "opts": [
+        "0",
+        "e^(−1) ≈ 0.37",
+        "0.5",
+        "0.1"
+      ],
+      "ok": 1,
+      "why": "Évaluez e^(−t/τ) en t = τ.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Quel est le prélèvement maximal durable dans le modèle logistique ?",
+      "opts": [
+        "rK",
+        "rK/4",
+        "K/2",
+        "r/K"
+      ],
+      "ok": 1,
+      "why": "C’est le maximum de rP(1 − P/K).",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "À quelle condition y* est-il un équilibre stable de y′ = f(y) ?",
+      "opts": [
+        "f′(y*) > 0",
+        "f′(y*) < 0",
+        "f(y*) > 0",
+        "y* > 0"
+      ],
+      "ok": 1,
+      "why": "Les solutions voisines sont ramenées vers l’équilibre.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6"
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Quel lac se remet le plus vite d’une pollution ?",
+      "opts": [
+        "Lac Supérieur (191 ans)",
+        "Lac Érié (2.6 ans)",
+        "À la même vitesse",
+        "Aucun des deux"
+      ],
+      "ok": 1,
+      "why": "Son temps de séjour est plus court.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Une cuve fermée et bien mélangée contient 120 L. Les débits entrant et sortant sont égaux à 6 L/min. Quel est le temps de séjour ?",
+      "ok": 2,
+      "why": "Le temps de renouvellement dans ce modèle idéalisé est V/q = 120/6 = 20 min.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.05 min",
+        "126 min",
+        "20 min",
+        "720 min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Une arrivée d’eau à 0.8 g/L alimente une cuve à 5 L/min. Quel est le débit massique de sel entrant ?",
+      "ok": 3,
+      "why": "Une concentration multipliée par un débit volumique donne une masse par unité de temps.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "4 L/min",
+        "0.16 g/min",
+        "5.8 g/min",
+        "4 g/min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Une cuve homogène de 40 L contient 8 g de soluté et se vide à 2 L/min. Quelle masse de soluté en sort par minute à cet instant ?",
+      "ok": 0,
+      "why": "La concentration à la sortie est de 8/40 = 0.2 g/L ; multipliez par 2 L/min.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.4 g/min",
+        "4 g/min",
+        "16 g/min",
+        "0.1 g/min"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Les débits entrant et sortant sont égaux et non nuls, et la concentration à l’entrée est constante. En régime permanent, la concentration dans la cuve vaut…",
+      "ok": 2,
+      "why": "En régime permanent, des débits volumiques égaux charrient la même masse par unité de temps : les concentrations sont donc égales.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "la concentration à l’entrée multipliée par le volume de la cuve",
+        "toujours la concentration initiale",
+        "la concentration à l’entrée",
+        "zéro, quelle que soit la concentration à l’entrée"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Dans un modèle, le sel entre à 4 g/min et ressort à A/5 g/min. Quelle est la quantité de sel en régime permanent ?",
+      "ok": 3,
+      "why": "Posez A′ = 4 − A/5 égal à zéro.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "0.8 g",
+        "5 g",
+        "4 g",
+        "20 g"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Une cuve contient au départ 70 L, reçoit 5 L/min et perd 3 L/min. Que contient-elle au bout de 10 minutes ?",
+      "ok": 0,
+      "why": "Le débit net vaut +2 L/min : ajoutez donc 20 L.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "90 L",
+        "50 L",
+        "120 L",
+        "100 L"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Au départ, un capteur est plus froid que la pièce. Que prévoit la loi de refroidissement de Newton avec k > 0 ?",
+      "ok": 0,
+      "why": "Si T − Tₐ < 0, alors T′ = −k(T − Tₐ) > 0 ; l’écart se réduit.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "Une hausse vers la température ambiante",
+        "Une baisse qui éloigne le capteur de la température ambiante",
+        "Une température du capteur constante",
+        "Un saut instantané"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "L’écart à la température ambiante passe de 48 °C à 24 °C en 6 min. Selon le même modèle, quel est l’écart au bout de 12 min depuis le départ ?",
+      "ok": 2,
+      "why": "Deux intervalles de même durée multiplient l’écart par (1/2)².",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "24 °C",
+        "18 °C",
+        "12 °C",
+        "0 °C"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Pour A′ = −0.2A et un temps mesuré en heures, quel paramètre s’exprime en h⁻¹ ?",
+      "ok": 3,
+      "why": "La constante de taux multiplie une quantité pour donner une quantité par heure.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "A",
+        "A′",
+        "le temps écoulé",
+        "0.2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Pour y′ = (y−2)(y−4), que se passe-t-il juste au-dessus et juste en dessous de y = 2 ?",
+      "ok": 3,
+      "why": "En dessous de 2, le produit est positif ; entre 2 et 4, il est négatif.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "Les trajectoires s’éloignent des deux côtés.",
+        "Les deux trajectoires se dirigent vers les y croissants.",
+        "Les deux trajectoires se dirigent vers les y décroissants.",
+        "Les trajectoires se dirigent vers 2 des deux côtés."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Dans P′ = 0.3P(1 − P/900), combien vaut P′ lorsque P = 900 ?",
+      "ok": 0,
+      "why": "Le facteur de densité 1 − P/900 s’annule.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "0",
+        "270",
+        "0.3",
+        "−270"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Pour P positif et proche de zéro dans P′ = rP(1 − P/K), de quelle valeur le taux de croissance instantané par individu P′/P est-il proche ?",
+      "ok": 2,
+      "why": "Le facteur (1 − P/K) est proche de 1.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "rK",
+        "0",
+        "r",
+        "K"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Avec r = 0.4 an⁻¹ et K = 500, quel est le taux de production logistique maximal dans ce modèle idéalisé ?",
+      "ok": 2,
+      "why": "En K/2, le taux est rK/4 = 0.4×500/4 = 50.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "125 par an",
+        "500 par an",
+        "50 par an",
+        "200 par an"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Si un prélèvement constant dépasse la production logistique maximale, que prédit le modèle tant que le stock est positif ?",
+      "ok": 3,
+      "why": "La production ne peut compenser le prélèvement à aucun niveau.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "La variation nette est positive en K.",
+        "Le stock revient à K/2.",
+        "Tout niveau est un équilibre.",
+        "La variation nette du stock est négative à tout niveau positif."
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "Pour z′ = 2z(1−z), quel état initial donne une solution constante ?",
+      "ok": 0,
+      "why": "Le taux s’annule en z=1, mais pas pour les autres valeurs proposées.",
+      "src": "https://www.jirka.org/diffyqs/html/auteq_section.html",
+      "srcName": "Notes on Diffy Qs, 1.6",
+      "opts": [
+        "z(0)=1",
+        "z(0)=1/2",
+        "z(0)=2",
+        "z(0)=−1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modélisation par des équations du premier ordre",
+      "q": "La concentration mesurée près de la sortie d’une cuve diffère systématiquement d’un échantillon prélevé en amont dans la même cuve. Quelle hypothèse du modèle faut-il examiner en premier ?",
+      "ok": 1,
+      "why": "Le modèle idéal suppose une concentration identique en tout point de la cuve.",
+      "src": "https://www.jirka.org/diffyqs/html/intfactor_section.html",
+      "srcName": "Notes on Diffy Qs, 1.4",
+      "opts": [
+        "L’absence de soluté dans le liquide sortant",
+        "Le mélange parfait instantané",
+        "L’égalité des unités de temps et de volume",
+        "La confusion entre concentration et masse"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Bilan de matière",
+      "b": "Débit massique entrant − débit massique sortant."
+    },
+    {
+      "f": "Constante de temps",
+      "b": "τ dans e^(−t/τ) ; au bout de τ, 63 % de la variation a eu lieu."
+    },
+    {
+      "f": "Temps de séjour",
+      "b": "Volume du lac ÷ débit sortant."
+    },
+    {
+      "f": "Point d’équilibre",
+      "b": "f(y*) = 0."
+    },
+    {
+      "f": "Critère de stabilité scalaire",
+      "b": "L’équilibre est stable si f′(y*) < 0."
+    },
+    {
+      "f": "Prélèvement maximal durable",
+      "b": "rK/4 lorsque P = K/2."
+    },
+    {
+      "f": "Concentration et quantité",
+      "b": "Dans un volume V homogène, la concentration vaut A/V ; la quantité A n’est pas rapportée à une unité de volume."
+    },
+    {
+      "f": "Débit massique de sel entrant",
+      "b": "Multiplier le débit volumique entrant par la concentration à l’entrée."
+    },
+    {
+      "f": "Concentration en sel à la sortie",
+      "b": "Sous l’hypothèse de mélange parfait, elle est égale à la concentration A/V dans la cuve."
+    },
+    {
+      "f": "Volume variable d’une cuve",
+      "b": "Ajouter au volume initial la variation due au débit volumique net. Arrêter le modèle lorsque la cuve se vide ou déborde."
+    },
+    {
+      "f": "Variable d’état pour le refroidissement",
+      "b": "L’excès de température T − Tₐ suit une loi exponentielle simple si la température ambiante est constante."
+    },
+    {
+      "f": "Échauffement depuis une température inférieure à l’ambiante",
+      "b": "Lorsque k est positif, la température augmente vers la température ambiante ; l’écart signé reste négatif."
+    },
+    {
+      "f": "Demi-vie d’une décroissance exponentielle",
+      "b": "Le temps nécessaire pour qu’une quantité positive de constante de décroissance k > 0 diminue de moitié est ln(2)/k."
+    },
+    {
+      "f": "Second membre autonome",
+      "b": "Le taux net dépend de l’état courant et non explicitement de la variable indépendante."
+    },
+    {
+      "f": "Flèche sur la droite de phase",
+      "b": "Elle pointe vers les états croissants si f > 0 et vers les états décroissants si f < 0."
+    },
+    {
+      "f": "Équilibre scalaire instable",
+      "b": "Au moins d’un côté, les trajectoires voisines s’éloignent de l’équilibre au lieu de rester dans son voisinage."
+    },
+    {
+      "f": "Capacité limite du modèle logistique sans prélèvement",
+      "b": "Équilibre positif K où la production modélisée s’annule."
+    },
+    {
+      "f": "Taux par individu",
+      "b": "Taux de croissance total divisé par la population actuelle, pour autant qu’elle soit positive."
+    },
+    {
+      "f": "Limite du modèle à prélèvement constant",
+      "b": "Un prélèvement fixe peut conduire à un stock négatif dans le modèle ; arrêter le calcul à zéro au lieu de prolonger la solution littéralement."
+    },
+    {
+      "f": "Paramètres synthétiques du modèle",
+      "b": "Valeurs choisies pour un exemple résolu, et non mesures directes du système réel."
+    }
+  ]
+}

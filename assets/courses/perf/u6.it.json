@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "In questo corso, il consumo specifico riferito alla spinta c è…",
+      "opts": [
+        "il peso di carburante bruciato per unità di spinta e di tempo",
+        "il peso di carburante per unità di portanza",
+        "la spinta per unità di volume di carburante",
+        "la massa di carburante bruciata per unità di distanza"
+      ],
+      "ok": 0,
+      "why": "Con peso e spinta in newton, la sua unità è 1/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "L’autonomia di Breguet di un getto a V, c e L/D costanti è…",
+      "opts": [
+        "(V/c)(L/D)(W<sub>i</sub> − W<sub>f</sub>)",
+        "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(V/c)(D/L) ln(W<sub>i</sub>/W<sub>f</sub>)",
+        "(c/V)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)"
+      ],
+      "ok": 1,
+      "why": "Si ottiene integrando dW/dt = −cT con T = W/(L/D).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un getto ha V/c = 1500 km, L/D = 16 e ln(W<sub>i</sub>/W<sub>f</sub>) = 0.25. La sua autonomia è…",
+      "opts": [
+        "24 000 km",
+        "6000 km",
+        "9600 km",
+        "375 km"
+      ],
+      "ok": 1,
+      "why": "1500 × 16 × 0.25 = 6000 km.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Perché nell’equazione di Breguet compare un logaritmo?",
+      "opts": [
+        "La spinta cala man mano che il carburante brucia",
+        "La densità dell’aria cala con la quota",
+        "La velocità deve aumentare durante la crociera",
+        "I motori perdono potenza invecchiando"
+      ],
+      "ok": 0,
+      "why": "Un velivolo più leggero richiede meno spinta, quindi ogni chilogrammo di carburante lo porta un po’ più lontano.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Ridurre c del 5%, a parità di tutto il resto, cambia l’autonomia di circa…",
+      "opts": [
+        "+5.3%",
+        "+2.5%",
+        "−5.0%",
+        "+10%"
+      ],
+      "ok": 0,
+      "why": "1/0.95 = 1.0526.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Con una polare parabolica e c costante, la velocità di massima distanza di un getto a una data quota è circa…",
+      "opts": [
+        "1.32V<sub>md</sub>",
+        "1.00V<sub>md</sub>",
+        "0.76V<sub>md</sub>",
+        "2.00V<sub>md</sub>"
+      ],
+      "ok": 0,
+      "why": "Rende massimo √C<sub>L</sub>/C<sub>D</sub>, a C<sub>L</sub> = √(C<sub>D0</sub>/(3K)).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Al punto di massima distanza di un getto, quale quota di (L/D)max è L/D?",
+      "opts": [
+        "0.500",
+        "1.000",
+        "0.760",
+        "0.866"
+      ],
+      "ok": 3,
+      "why": "Volare più veloce di V<sub>md</sub> cede un po’ di L/D in cambio di velocità.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un velivolo a elica con η e c<sub>p</sub> costanti ha la massima distanza a…",
+      "opts": [
+        "V<sub>md</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 0,
+      "why": "La sua autonomia non contiene V, quindi (L/D)max è il punto migliore.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un velivolo a elica con η e c<sub>p</sub> costanti ha la massima durata a…",
+      "opts": [
+        "V<sub>max</sub>",
+        "V<sub>mp</sub>",
+        "1.32V<sub>md</sub>",
+        "V<sub>md</sub>"
+      ],
+      "ok": 1,
+      "why": "La portata di carburante segue la potenza, minima a V<sub>mp</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un velivolo a elica che cerca la massima durata deve volare…",
+      "opts": [
+        "alla sua velocità massima",
+        "più in alto che può",
+        "alla sua tangenza pratica",
+        "in basso, nell’aria densa"
+      ],
+      "ok": 3,
+      "why": "E va come √ρ, con η e c<sub>p</sub> costanti.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un getto con c = 2.0 × 10⁻⁴ s⁻¹, L/D = 18 e ln(W<sub>i</sub>/W<sub>f</sub>) = 0.20 ha una durata di…",
+      "opts": [
+        "18 h",
+        "2.5 h",
+        "9.0 h",
+        "5.0 h"
+      ],
+      "ok": 3,
+      "why": "0.20 × 18/(2.0 × 10⁻⁴) = 18 000 s = 5.0 h.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "SFC = 0.30 kg/kWh corrisponde a c<sub>p</sub> = 8.175 × 10⁻⁷ m⁻¹. Per SFC = 0.24 kg/kWh, c<sub>p</sub> è…",
+      "opts": [
+        "8.175 × 10⁻⁷ m⁻¹",
+        "1.02 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁶ m⁻¹",
+        "6.54 × 10⁻⁷ m⁻¹"
+      ],
+      "ok": 3,
+      "why": "8.175 × 0.24/0.30 = 6.54.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un getto brucia come carburante il 20% del suo peso iniziale. ln(W<sub>i</sub>/W<sub>f</sub>) è…",
+      "opts": [
+        "0.200",
+        "0.223",
+        "1.609",
+        "0.250"
+      ],
+      "ok": 1,
+      "why": "ln(1/0.80) = 0.2231.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Che cosa NON è compreso nell’autonomia di Breguet?",
+      "opts": [
+        "L’effetto del rendimento del motore",
+        "L’effetto del rapporto dei pesi",
+        "Il carburante per decollo, salita e riserve",
+        "L’effetto di L/D in crociera"
+      ],
+      "ok": 2,
+      "why": "Descrive solo la crociera stazionaria.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "In crociera, V e L/D costanti significano che, man mano che il carburante brucia, il velivolo…",
+      "opts": [
+        "deve rallentare",
+        "scende lentamente",
+        "sale lentamente",
+        "mantiene la stessa quota"
+      ],
+      "ok": 2,
+      "why": "C<sub>L</sub> resta fisso solo se la densità cala insieme al peso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Risparmiare peso strutturale allunga l’autonomia perché…",
+      "opts": [
+        "abbassa la velocità di crociera",
+        "aumenta c a parità di spinta",
+        "aumenta W<sub>i</sub>/W<sub>f</sub> a parità di carburante",
+        "abbassa la densità dell’aria"
+      ],
+      "ok": 2,
+      "why": "Il carburante è allora una quota maggiore del totale.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Un vento in coda di 20 m/s in una crociera a 200 m/s cambia la distanza al suolo di circa…",
+      "opts": [
+        "+20%",
+        "−10%",
+        "+10%",
+        "0%"
+      ],
+      "ok": 2,
+      "why": "Il tempo in volo è lo stesso e la velocità al suolo è 220 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Scambiando carico pagante con carburante a parità di peso al decollo, il velivolo…",
+      "opts": [
+        "vola meno lontano",
+        "sale molto più velocemente",
+        "vola più lontano",
+        "stalla a una velocità più bassa"
+      ],
+      "ok": 2,
+      "why": "Questo scambio è ciò che mostra un diagramma carico pagante–autonomia.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Il progetto HyTEC della NASA punta a un motore che bruci fino al 10% di carburante in meno dei migliori di oggi. Questo migliora il termine di Breguet…",
+      "opts": [
+        "solo W<sub>i</sub>/W<sub>f</sub>",
+        "c",
+        "L/D",
+        "solo V"
+      ],
+      "ok": 1,
+      "why": "Meno carburante per unità di spinta è una c più piccola.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Autonomia di distanza e di durata: le equazioni di Breguet",
+      "q": "Due getti differiscono solo per L/D: 15 e 18. L’autonomia del secondo è maggiore del…",
+      "opts": [
+        "3%",
+        "10%",
+        "44%",
+        "20%"
+      ],
+      "ok": 3,
+      "why": "18/15 = 1.20.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Consumo specifico riferito alla spinta c",
+      "b": "Peso di carburante per unità di spinta e di tempo, in 1/s."
+    },
+    {
+      "f": "Consumo specifico riferito alla potenza SFC",
+      "b": "Massa di carburante per unità di energia all’albero, in kg/kWh."
+    },
+    {
+      "f": "Da SFC a c<sub>p</sub>",
+      "b": "c<sub>p</sub> = SFC × g/(3.6 × 10⁶), in 1/m."
+    },
+    {
+      "f": "Autonomia di Breguet, getto",
+      "b": "(V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomia di Breguet, elica",
+      "b": "(η/c<sub>p</sub>)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Durata, getto",
+      "b": "(1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Durata, elica",
+      "b": "(η/c<sub>p</sub>)√(2ρS)(C<sub>L</sub>^1.5/C<sub>D</sub>)(1/√W<sub>f</sub> − 1/√W<sub>i</sub>)."
+    },
+    {
+      "f": "Che cosa suppone Breguet",
+      "b": "Crociera in aria calma con V o η costante, c o c<sub>p</sub> costante e L/D costante."
+    },
+    {
+      "f": "I tre gruppi dell’equazione di Breguet",
+      "b": "Motore, aerodinamica e struttura."
+    },
+    {
+      "f": "Velocità di massima distanza di un getto",
+      "b": "3^¼ V<sub>md</sub> ≈ 1.32V<sub>md</sub>."
+    },
+    {
+      "f": "L/D alla massima distanza di un getto",
+      "b": "0.866(L/D)max."
+    },
+    {
+      "f": "Velocità di massima durata di un getto",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocità di massima distanza di un velivolo a elica",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Velocità di massima durata di un velivolo a elica",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Quota di carburante dall’autonomia",
+      "b": "W<sub>f</sub>/W<sub>i</sub> = e^(−Rc/(V(L/D)))."
+    },
+    {
+      "f": "Salita in crociera",
+      "b": "Una lenta salita che mantiene fissi V e C<sub>L</sub> mentre il peso cala."
+    },
+    {
+      "f": "Diagramma carico pagante–autonomia",
+      "b": "Mostra come si scambia carico pagante con carburante e distanza."
+    },
+    {
+      "f": "c inferiore del 10%",
+      "b": "L’autonomia è 1/0.9 = 1.11 volte quella di prima."
+    },
+    {
+      "f": "Carburante di riserva",
+      "b": "Carburante tenuto per ritardi, attese e dirottamenti."
+    },
+    {
+      "f": "Attesa in volo",
+      "b": "Volare per restare a lungo in aria, non per percorrere distanza."
+    }
+  ]
+}

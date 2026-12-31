@@ -9,7 +9,7 @@ CODE = 'AERO 410'
 TITLE = 'Propulsion'
 LAB_NAME = 'Propulsion lab'
 TAGLINE = 'Jet engines and rockets: the thrust equation, propulsive and thermal efficiency, the Brayton cycle, inlets and nozzles, turbojets and turbofans, fuel burn and emissions, rocket engines and propellants, electric thrusters, and cleaner fuels, with six labs. Free, self-paced, and tied to NASA’s RS-25 engines, NASA engine-core research and sustainable aviation fuel.'
-DESC = 'Free self-study Propulsion: 13 units, worked examples, solved practice, quizzes, flashcards, 6 PhET and spreadsheet labs, practice exams, tied to rocket engines, efficient jet engines and sustainable aviation fuel.'
+DESC = 'Propulsion (AERO 410): free self-study, 13 units, quizzes, flashcards, 6 PhET and spreadsheet labs, practice exams, tied to rockets, jets and greener fuel.'
 # Shown under the title, before the contents list. Same line as AERO 101. The Founder is a role, never a person's name. Say SI, never AI.
 CREDIT = 'Course created by Saving Planets: the Founder sets direction and approves every page; SI researches, drafts, translates and checks sources.'
 ALT = 'NASA’s SLS core stage fires its four RS-25 engines during the Green Run hot-fire test at Stennis Space Center'

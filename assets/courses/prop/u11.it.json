@@ -2,337 +2,385 @@
   "quiz": [
     {
       "type": "mc",
-      "q": "La portata in peso corretta è…",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Una mappa del compressore riporta il rapporto di compressione in funzione…",
       "opts": [
-        "ẇ √θ / δ",
-        "ẇ × δ",
-        "θ / δ",
-        "Numero di Mach"
+        "della lunghezza delle pale",
+        "della portata corretta",
+        "della quota",
+        "della portata di carburante"
+      ],
+      "ok": 1,
+      "why": "La attraversano linee a velocità corretta costante.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "La portata corretta è…",
+      "opts": [
+        "ṁ/(θδ)",
+        "ṁ√θ/δ",
+        "ṁδ/√θ",
+        "ṁθδ"
+      ],
+      "ok": 1,
+      "why": "Mantiene confrontabili i numeri di Mach dentro la macchina.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Nella formula della portata corretta, θ è un rapporto di…",
+      "opts": [
+        "temperature",
+        "pressioni",
+        "velocità",
+        "aree"
       ],
       "ok": 0,
-      "why": "NASA Glenn.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "why": "È la temperatura di ristagno divisa per una temperatura di riferimento.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     },
     {
       "type": "mc",
-      "q": "La linea di pompaggio è…",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Oltre la linea di pompaggio, il flusso…",
       "opts": [
-        "il rapporto di pressione di progetto",
-        "il bypass della ventola",
-        "la pressione ambiente",
-        "un limite instabile"
+        "diventa il più efficiente possibile",
+        "si disgrega e può invertirsi",
+        "non ha più bisogno di lavoro",
+        "diventa supersonico ovunque"
+      ],
+      "ok": 1,
+      "why": "Il pompaggio può danneggiare un motore in pochi istanti.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Perché gli ingegneri usano grandezze corrette?",
+      "opts": [
+        "Evitano di provare il motore a qualsiasi altra velocità",
+        "Cambiano la forma delle pale",
+        "Rendono i motori più leggeri",
+        "Una sola mappa copre allora molte quote e temperature"
       ],
       "ok": 3,
-      "why": "NASA Glenn map.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "why": "Solo la velocità e la portata corrette fissano il punto di lavoro.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     },
     {
       "type": "mc",
-      "q": "Tre stadi a 1,5 danno…",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Quattro stadi con rapporto 1.4 ciascuno danno…",
       "opts": [
-        "1.5",
+        "3.84",
+        "1.40",
+        "2.74",
+        "5.60"
+      ],
+      "ok": 0,
+      "why": "1.4⁴ = 3.8416.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Un compressore assiale ha molti stadi perché…",
+      "opts": [
+        "l’aria scorre contro una pressione crescente e si distacca facilmente",
+        "ogni stadio raffredda l’aria",
+        "il carburante deve mescolarsi con l’aria uno stadio alla volta in ogni schiera",
+        "l’albero ha bisogno di equilibrio"
+      ],
+      "ok": 0,
+      "why": "Ogni stadio può aggiungere solo un modesto aumento di pressione.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Le turbine richiedono meno stadi dei compressori perché…",
+      "opts": [
+        "non hanno a che fare con il calore",
+        "il loro flusso va verso una pressione minore",
+        "girano più velocemente",
+        "le loro pale sono di un metallo più leggero"
+      ],
+      "ok": 1,
+      "why": "La pressione decrescente tiene il flusso aderente, quindi ogni stadio può fare di più.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Una schiera di statore…",
+      "opts": [
+        "brucia carburante",
+        "aggiunge al flusso lavoro dall’albero",
+        "devia il flusso e lo rallenta",
+        "gira con l’albero"
+      ],
+      "ok": 2,
+      "why": "I rotori aggiungono lavoro. Gli statori trasformano la componente rotatoria in pressione.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "La velocità della pala è 250 m/s e la rotazione aggiunta è 100 m/s. Il lavoro per chilogrammo è…",
+      "opts": [
+        "2.5 kJ/kg",
+        "10 kJ/kg",
+        "25 kJ/kg",
+        "350 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "250 × 100 = 25 000 J/kg.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Il raffreddamento a film protegge una pala con…",
+      "opts": [
+        "uno strato di vernice",
+        "acqua dentro l’albero",
+        "un sottile strato d’aria più fredda sulla sua superficie",
+        "una parete più spessa"
+      ],
+      "ok": 2,
+      "why": "L’aria esce da piccoli fori nella pala.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Il raffreddamento a impatto usa…",
+      "opts": [
+        "un tubo di calore nel disco",
+        "uno strato di vernice che porta il calore al disco",
+        "getti d’aria che colpiscono l’interno della parete",
+        "carburante freddo"
+      ],
+      "ok": 2,
+      "why": "I getti portano via calore dalla superficie interna.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Un’efficacia di raffreddamento di 0 significa che il metallo è…",
+      "opts": [
+        "a temperatura ambiente",
+        "a metà strada fra i due",
+        "freddo quanto il refrigerante",
+        "caldo quanto il gas"
+      ],
+      "ok": 3,
+      "why": "(T<sub>gas</sub> − T<sub>metal</sub>) è zero.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "NASA Glenn dice che i progettisti di compressori centrifughi si affidano a prove e calcolo perché il flusso è…",
+      "opts": [
+        "sempre supersonico",
+        "privo di attrito",
+        "tridimensionale, instazionario e viscoso",
+        "semplice e stazionario"
+      ],
+      "ok": 2,
+      "why": "Nessuna formula singola lo descrive.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Un compressore centrifugo manda l’aria…",
+      "opts": [
+        "verso l’esterno",
+        "solo lungo l’albero",
+        "prima nella turbina",
+        "all’indietro"
+      ],
+      "ok": 0,
+      "why": "Dà un grande aumento di pressione in un solo stadio, ma un motore largo.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Il margine di pompaggio è…",
+      "opts": [
+        "la distanza dal punto di lavoro alla linea di pompaggio",
+        "la velocità dell’albero",
+        "il tempo che il compressore impiega per raggiungere il pieno regime",
+        "il peso del compressore"
+      ],
+      "ok": 0,
+      "why": "I motori tengono un margine per raffiche, usura e rapidi cambi di manetta.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "La linea di funzionamento mostra…",
+      "opts": [
+        "il prezzo del carburante",
+        "la traiettoria di volo",
+        "la tensione massima che ogni pala può sopportare",
+        "dove il motore lavora davvero sulla mappa"
+      ],
+      "ok": 3,
+      "why": "Deve restare lontana dalla linea di pompaggio.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Aprire le valvole di spillamento all’avviamento aiuta a…",
+      "opts": [
+        "risparmiare carburante",
+        "aumentare la spinta",
+        "mandare più aria nei fori di raffreddamento della turbina",
+        "tenere il compressore lontano dal pompaggio"
+      ],
+      "ok": 3,
+      "why": "Fanno uscire l’aria in eccesso dai primi stadi.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "A 288.15 K e 101.325 kPa, la portata corretta è uguale…",
+      "opts": [
+        "al doppio della portata reale",
+        "a zero",
+        "alla metà della portata reale",
+        "alla portata reale"
+      ],
+      "ok": 3,
+      "why": "θ = δ = 1 nella condizione di riferimento usata qui.",
+      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
+      "srcName": "NASA Glenn: Corrected airflow per area"
+    },
+    {
+      "type": "mc",
+      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "q": "Tre stadi da 1.5 danno un rapporto globale di…",
+      "opts": [
         "2.25",
         "3.375",
+        "1.5",
         "4.5"
       ],
-      "ok": 2,
-      "why": "Prodotto.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "La lezione 30 noma…",
-      "opts": [
-        "l’equazione del razzo",
-        "il raffreddamento a film",
-        "il progetto del grano",
-        "il rumore di getto"
-      ],
       "ok": 1,
-      "why": "Calendario 16.50.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
+      "why": "1.5³ = 3.375.",
       "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "La portata corretta è la portata in massa grezza.",
-      "ok": false,
-      "why": "La NASA moltiplica per √θ e divide per δ così la funzione del numero di Mach resta la stessa.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Il pompaggio è il punto di migliore rendimento.",
-      "ok": false,
-      "why": "Il pompaggio è il limite instabile sulla mappa.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Il raffreddamento della turbina è solo il raffreddamento rigenerativo dei razzi.",
-      "ok": false,
-      "why": "Il calendario 16.50 noma il raffreddamento interno, a film e per impatto delle palette di turbina.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "La NASA Glenn definisce la portata in peso corretta come la portata in peso moltiplicata per la radice quadrata di theta, e divisa per delta. Theta è la temperatura totale divisa per la temperatura di riferimento al livello del mare (518 R in quella pagina) e delta è la pressione totale divisa per la pressione di riferimento. La portata corretta per unità di area è allora una funzione del numero di Mach.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Un articolo del 2018 della NASA Glenn sulle mappe del compressore (AIAA 2018-5010) descrive una mappa con una linea di funzionamento, una linea di pompaggio e linee di regime. Il rendimento, la portata in massa corretta e il rapporto di pressione si leggono dalla velocità d’albero corretta e da una linea R. La linea di funzionamento si avvicina al pompaggio quando si preleva potenza dalla macchina.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "La pagina della NASA Glenn sui compressori centrifughi dice che ogni pala produce una variazione di pressione come un profilo alare, e che i progettisti usano prova e calcolo perché il flusso è tridimensionale, instazionario e viscoso. Le prestazioni sono descritte dal rapporto di pressione, dalla velocità d’albero e dal rendimento.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Se ogni stadio moltiplica la pressione per lo stesso rapporto, il rapporto complessivo è il prodotto. Tre stadi di esempio a 1,5 danno 1,5³ = 3,375. Quei rapporti di stadio sono valori di esempio, non un motore pubblicato.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "tf",
-      "q": "Il calendario del syllabus MIT 16.50 (CC BY-NC-SA) intitola la lezione 28 “Turbine solidity; mass flow limits; blade temperature,” la lezione 29 “Turbine cooling; general trends and systems; internal cooling,” e la lezione 30 “Film cooling; thermal stresses; impingement cooling.” La solidità, la temperatura della paletta e quei tre metodi di raffreddamento sono gli argomenti della turbina che questa unità noma. Le note restano su MIT OpenCourseWare.",
-      "ok": true,
-      "why": "È scritto nell’unità.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Corrected flow»?",
-      "opts": [
-        "ẇ √θ / δ.",
-        "T_t / T_ref.",
-        "Limite instabile su una mappa.",
-        "Una curva di regime corretto."
-      ],
-      "ok": 0,
-      "why": "Portata corretta: ẇ √θ / δ.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Theta»?",
-      "opts": [
-        "Limite instabile su una mappa.",
-        "Una curva di regime corretto.",
-        "Fluido refrigerante deposto sulla superficie della paletta.",
-        "T_t / T_ref."
-      ],
-      "ok": 3,
-      "why": "Theta: T_t / T_ref.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Surge line»?",
-      "opts": [
-        "Una curva di regime corretto.",
-        "Fluido refrigerante deposto sulla superficie della paletta.",
-        "Limite instabile su una mappa.",
-        "Il rapporto complessivo è il prodotto."
-      ],
-      "ok": 2,
-      "why": "Linea di pompaggio: limite instabile su una mappa.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Speed line»?",
-      "opts": [
-        "Fluido refrigerante deposto sulla superficie della paletta.",
-        "Una curva di regime corretto.",
-        "Il rapporto complessivo è il prodotto.",
-        "ẇ √θ / δ."
-      ],
-      "ok": 1,
-      "why": "Linea di regime: una curva di regime corretto.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Film cooling»?",
-      "opts": [
-        "Fluido refrigerante deposto sulla superficie della paletta.",
-        "Il rapporto complessivo è il prodotto.",
-        "ẇ √θ / δ.",
-        "T_t / T_ref."
-      ],
-      "ok": 0,
-      "why": "Raffreddamento a film: fluido deposto sulla superficie della paletta.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Che cosa corrisponde a «Stage stack»?",
-      "opts": [
-        "ẇ √θ / δ.",
-        "T_t / T_ref.",
-        "Limite instabile su una mappa.",
-        "Il rapporto complessivo è il prodotto."
-      ],
-      "ok": 3,
-      "why": "Pila di stadi: il rapporto complessivo è il prodotto.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Quale termine corrisponde a «ẇ √θ / δ.»?",
-      "opts": [
-        "Theta",
-        "Portata corretta",
-        "Linea di pompaggio",
-        "Linea di regime"
-      ],
-      "ok": 1,
-      "why": "Portata corretta: ẇ √θ / δ.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
-    },
-    {
-      "type": "mc",
-      "q": "Quale termine corrisponde a «T_t / T_ref.»?",
-      "opts": [
-        "Theta",
-        "Linea di pompaggio",
-        "Linea di regime",
-        "Raffreddamento a film"
-      ],
-      "ok": 0,
-      "why": "Theta: T_t / T_ref.",
-      "topic": "Mappe del compressore, palettatura e raffreddamento della turbina",
-      "src": "https://www.grc.nasa.gov/WWW/BGH/wcora.html",
-      "srcName": "NASA Glenn Beginner’s Guide: Corrected airflow per area"
+      "srcName": "NASA Glenn: Corrected airflow per area"
     }
   ],
   "cards": [
     {
-      "f": "Portata corretta",
-      "b": "ẇ √θ / δ."
+      "f": "Portata in massa corretta",
+      "b": "ṁ√θ/δ."
     },
     {
-      "f": "Theta",
-      "b": "T_t / T_ref."
+      "f": "Velocità corretta",
+      "b": "N/√θ."
     },
     {
-      "f": "Linea di pompaggio",
-      "b": "Limite instabile su una mappa."
+      "f": "θ e δ",
+      "b": "Temperatura e pressione di ristagno, ciascuna divisa per un valore di riferimento."
     },
     {
-      "f": "Linea di regime",
-      "b": "Una curva di regime corretto."
+      "f": "Assi della mappa del compressore",
+      "b": "Rapporto di compressione in funzione della portata corretta, con linee di velocità corretta."
     },
     {
-      "f": "Raffreddamento a film",
-      "b": "Fluido refrigerante deposto sulla superficie della paletta."
+      "f": "Pompaggio",
+      "b": "Collasso del flusso in tutto il compressore."
     },
     {
-      "f": "Pila di stadi",
-      "b": "Il rapporto complessivo è il prodotto."
+      "f": "Stallo rotante",
+      "b": "Zone di flusso in stallo che si spostano attorno a una schiera di pale."
     },
     {
-      "f": "La portata corretta è la portata in massa grezza.",
-      "b": "La NASA moltiplica per √θ e divide per δ così la funzione del numero di Mach resta la stessa."
+      "f": "Lavoro di Eulero per flusso assiale",
+      "b": "U × Δv, velocità della pala per rotazione aggiunta."
     },
     {
-      "f": "Il pompaggio è il punto di migliore rendimento.",
-      "b": "Il pompaggio è il limite instabile sulla mappa."
+      "f": "Rotore e statore",
+      "b": "Il rotore aggiunge lavoro. Lo statore trasforma la rotazione in pressione."
     },
     {
-      "f": "Il raffreddamento della turbina è solo il raffreddamento rigenerativo dei razzi.",
-      "b": "Il calendario 16.50 noma il raffreddamento interno, a film e per impatto delle palette di turbina."
+      "f": "Rapporto globale di N stadi uguali",
+      "b": "(rapporto di uno stadio)^N."
     },
     {
-      "f": "La portata in peso corretta è…",
-      "b": "ẇ √θ / δ"
+      "f": "Numero di stadi da un rapporto desiderato",
+      "b": "ln(globale)/ln(stadio), arrotondato per eccesso."
     },
     {
-      "f": "La linea di pompaggio è…",
-      "b": "un limite instabile"
+      "f": "Perché i compressori vanno in stallo",
+      "b": "Il flusso risale una pressione crescente."
     },
     {
-      "f": "Tre stadi a 1,5 danno…",
-      "b": "3.375"
+      "f": "Efficacia di raffreddamento",
+      "b": "(T<sub>gas</sub> − T<sub>metal</sub>)/(T<sub>gas</sub> − T<sub>coolant</sub>)."
     },
     {
-      "f": "La lezione 30 noma…",
-      "b": "il raffreddamento a film"
+      "f": "Tre modi di raffreddare una pala",
+      "b": "Canali interni, getti a impatto e raffreddamento a film."
     },
     {
-      "f": "Una portata in peso di esempio è 100 lb/s a una temperatura totale di 576 R, con delta = 1. La temperatura di riferimento della NASA nella pagina della portata d’aria corretta è 518 R. Trova la portata in peso corretta.",
-      "b": "W_c = 105.4 lb/s."
+      "f": "Rivestimento a barriera termica",
+      "b": "Uno strato ceramico che tiene il calore fuori dal metallo."
     },
     {
-      "f": "Tre stadi di compressore hanno ciascuno un rapporto di pressione di esempio di 1,5. Trova il rapporto complessivo.",
-      "b": "3.375."
+      "f": "Assiale o centrifugo",
+      "b": "Assiale: snello, molti stadi. Centrifugo: largo, grande aumento in uno stadio."
     },
     {
-      "f": "Quali metodi di raffreddamento della turbina noma il calendario MIT 16.50?",
-      "b": "Raffreddamento interno, a film e per impatto."
+      "f": "Solidità",
+      "b": "Corda della pala divisa per la distanza fra le pale."
     },
     {
-      "f": "Portata in peso corretta se gli stessi 100 lb/s sono a 518 R e delta = 1?",
-      "b": "100 lb/s, perché θ = 1."
+      "f": "Tre stadi da 1.5",
+      "b": "Rapporto globale 3.375."
     },
     {
-      "f": "Che cosa segna la linea di pompaggio su quella mappa della NASA Glenn?",
-      "b": "Il limite che la linea di funzionamento non deve superare; lì il flusso è instabile."
+      "f": "Motore bialbero",
+      "b": "Due alberi a velocità diverse, ciascuno aziona una parte del compressore."
     },
     {
-      "f": "Perché la NASA Glenn dice che le pale di un compressore centrifugo non si dimensionano con una sola formula?",
-      "b": "Il flusso è tridimensionale, instazionario e viscoso, quindi i progettisti usano prova e calcolo."
+      "f": "Statori variabili",
+      "b": "Pale di statore che ruotano per mantenere buoni angoli di flusso a regime parziale."
     },
     {
-      "f": "Indica una lezione sul raffreddamento a film nel calendario 16.50.",
-      "b": "Lezione 30."
+      "f": "100 lb/s a 576 °R, δ = 1, con il riferimento NASA di 518 °R",
+      "b": "105.4 lb/s corrette."
     }
   ]
 }

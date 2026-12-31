@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Quelle condition de vol fixe en général la plus petite aile possible d’un drone ?",
+      "opts": [
+        "Le vol avec une batterie vide",
+        "Le vol lent juste avant l’atterrissage",
+        "La montée après le lancement",
+        "Le vol rapide sur les lignes de relevé"
+      ],
+      "ok": 1,
+      "why": "À basse vitesse, l’aile a besoin de la plus grande surface pour porter le poids.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Un drone devient plus lourd mais garde son aile. Sa vitesse de décrochage…",
+      "opts": [
+        "reste la même",
+        "augmente",
+        "diminue",
+        "devient nulle"
+      ],
+      "ok": 1,
+      "why": "Plus de poids demande plus de vitesse avec la même aile.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Un drone pèse 40 N et a une traînée de 5 N en palier. Sa finesse est de…",
+      "opts": [
+        "8",
+        "0.125",
+        "35",
+        "200"
+      ],
+      "ok": 0,
+      "why": "En palier, la portance est égale au poids : 40/5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "La traînée est de 6 N, la vitesse de 20 m/s et le rendement de 0.5. La puissance électrique pour le vol est de…",
+      "opts": [
+        "120 W",
+        "240 W",
+        "600 W",
+        "60 W"
+      ],
+      "ok": 1,
+      "why": "6 × 20/0.5 = 240.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Une batterie de 200 Wh utilisables alimente une charge de 150 W. Combien de temps dure-t-elle ?",
+      "opts": [
+        "50 minutes",
+        "133 minutes",
+        "45 minutes",
+        "80 minutes"
+      ],
+      "ok": 3,
+      "why": "200/150 = 1.33 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Que devient la traînée due à la portance quand un drone vole plus vite à poids égal ?",
+      "opts": [
+        "Elle augmente",
+        "Elle se transforme en poussée",
+        "Elle reste la même",
+        "Elle diminue"
+      ],
+      "ok": 3,
+      "why": "L’aile travaille moins à plus grande vitesse.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Des panneaux fournissent 20 W en plein Soleil et sont à l’ombre pendant 40 % de l’orbite. Leur moyenne, orientés vers le Soleil, est de…",
+      "opts": [
+        "20 W",
+        "14 W",
+        "12 W",
+        "8 W"
+      ],
+      "ok": 2,
+      "why": "20 × (1 − 0.40) = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Des panneaux sont tournés à 60° du Soleil. Ils fournissent cette part de leur pleine puissance :",
+      "opts": [
+        "87 %",
+        "33 %",
+        "50 %",
+        "60 %"
+      ],
+      "ok": 2,
+      "why": "cos 60° = 0.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Une étude de sensibilité change…",
+      "opts": [
+        "toutes les données d’entrée à la fois",
+        "une donnée d’entrée à la fois, dans la même proportion",
+        "l’exigence",
+        "seulement le résultat"
+      ],
+      "ok": 1,
+      "why": "C’est la seule façon de comparer les effets.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Une baisse de 10 % de l’énergie de la batterie fait manquer son but à une conception. Une hausse de 10 % de la masse, non. Que faut-il essayer d’abord ?",
+      "opts": [
+        "La caméra",
+        "La balance",
+        "La peinture",
+        "La batterie"
+      ],
+      "ok": 3,
+      "why": "Essayez d’abord ce qui peut faire échouer la conception.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Les cellules solaires perdent chaque année une part de leur production. Pour quel jour faut-il dimensionner les panneaux ?",
+      "opts": [
+        "Le dernier jour de la mission",
+        "Le jour de la première image",
+        "Le jour du lancement",
+        "Un jour moyen"
+      ],
+      "ok": 0,
+      "why": "S’il y en a assez en fin de vie, il y en a assez avant.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Un drone a besoin de 30 minutes, réserve comprise, et en a 33. Sa marge de temps est de…",
+      "opts": [
+        "9.1 %",
+        "3 %",
+        "10 %",
+        "33 %"
+      ],
+      "ok": 2,
+      "why": "(33 − 30)/30 = 0.10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Pourquoi une montée demande-t-elle plus de puissance que le vol en palier à la même vitesse ?",
+      "opts": [
+        "L’air s’épaissit avec l’altitude",
+        "La caméra consomme plus",
+        "L’aile cesse de fonctionner",
+        "Le moteur doit aussi soulever le poids"
+      ],
+      "ok": 3,
+      "why": "La puissance supplémentaire est le poids multiplié par la vitesse de montée.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Une aile a une envergure de 2.0 m et une surface de 0.50 m². Son allongement est de…",
+      "opts": [
+        "1",
+        "4",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "2.0²/0.50 = 8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Un modèle prédit 43.548 minutes. Que doit dire le rapport ?",
+      "opts": [
+        "Environ 44 minutes, avec les données d’entrée utilisées",
+        "Rien tant que le drone n’a pas volé",
+        "43.548 minutes, car c’est exact",
+        "Au moins 50 minutes"
+      ],
+      "ok": 0,
+      "why": "Les données d’entrée ne sont pas connues à cinq chiffres près.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Dans notre modèle, un drone plus lent économise de l’énergie. Qu’est-ce qui limite la lenteur du vol ?",
+      "opts": [
+        "Une rafale pourrait faire décrocher l’aile",
+        "La batterie gèlerait",
+        "La caméra prendrait trop de photos",
+        "Les ondes radio seraient trop rapides"
+      ],
+      "ok": 0,
+      "why": "La sécurité demande de rester à distance de la vitesse de décrochage.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Quel est le meilleur usage d’un point où le modèle échoue ?",
+      "opts": [
+        "En faire une règle ou une exigence",
+        "L’effacer du tableau",
+        "Relever la limite jusqu’à ce qu’il passe",
+        "Le garder secret jusqu’à la fin"
+      ],
+      "ok": 0,
+      "why": "Les utilisateurs doivent savoir où se trouve la limite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Un bilan de puissance compte 6.0 W de consommation. La carte d’alimentation transmet 80 % de ce qu’elle reçoit. Les panneaux doivent fournir…",
+      "opts": [
+        "6.8 W",
+        "7.5 W",
+        "4.8 W",
+        "7.2 W"
+      ],
+      "ok": 1,
+      "why": "6.0/0.80 = 7.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Deux données d’entrée se révèlent chacune 10 % moins bonnes en même temps. Comparé à une seule, le résultat est…",
+      "opts": [
+        "identique",
+        "meilleur",
+        "pire",
+        "toujours nul"
+      ],
+      "ok": 2,
+      "why": "Les mauvais cas peuvent s’additionner ; examinez donc aussi les paires.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances",
+      "q": "Une équipe améliore trois choses à la fois, et la durée de vol augmente. Qu’a-t-elle perdu ?",
+      "opts": [
+        "Elle a perdu son exigence",
+        "Elle a perdu la batterie",
+        "Elle ne sait pas quel changement a aidé",
+        "Rien du tout"
+      ],
+      "ok": 2,
+      "why": "Un changement à la fois montre la cause et l’effet.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ce qui dimensionne l’aile",
+      "b": "Le vol le plus lent : l’atterrissage à la masse maximale."
+    },
+    {
+      "f": "Surface de l’aile",
+      "b": "S ≥ W/(½ρVs² CL,max)."
+    },
+    {
+      "f": "Deux sortes de traînée",
+      "b": "L’une croît avec la vitesse. Celle due à la portance diminue avec la vitesse."
+    },
+    {
+      "f": "Traînée à partir de la finesse",
+      "b": "D = W/(L/D) en palier."
+    },
+    {
+      "f": "Puissance électrique en vol",
+      "b": "P = D V/η, plus l’avionique."
+    },
+    {
+      "f": "Puissance supplémentaire en montée",
+      "b": "Poids × vitesse de montée/rendement."
+    },
+    {
+      "f": "Allongement",
+      "b": "Envergure²/surface."
+    },
+    {
+      "f": "Vitesse et décrochage",
+      "b": "Restez bien au-dessus de la vitesse de décrochage. Notre règle : 1.5 fois."
+    },
+    {
+      "f": "Puissance d’un panneau solaire",
+      "b": "Lumière du Soleil × rendement × surface × cos(angle)."
+    },
+    {
+      "f": "Ombre à 520 km",
+      "b": "Jusqu’à 35.7 minutes sur chaque orbite de 95 minutes."
+    },
+    {
+      "f": "Moyenne orbitale",
+      "b": "Puissance au Soleil × part du temps passée au Soleil."
+    },
+    {
+      "f": "Dimensionnez les panneaux pour…",
+      "b": "…le dernier jour de la mission."
+    },
+    {
+      "f": "Étude de sensibilité",
+      "b": "Changez une donnée d’entrée à la fois dans la même proportion, puis classez."
+    },
+    {
+      "f": "Essayez d’abord…",
+      "b": "…ce qui influence le plus le résultat."
+    },
+    {
+      "f": "Drone : la donnée d’entrée la plus importante",
+      "b": "L’énergie utilisable de la batterie, puis le rendement du moteur et de l’hélice."
+    },
+    {
+      "f": "Satellite : la donnée d’entrée la plus importante",
+      "b": "Le rendement des cellules solaires."
+    },
+    {
+      "f": "Point d’échec",
+      "b": "La condition à laquelle la conception cesse de fonctionner."
+    },
+    {
+      "f": "Un modèle",
+      "b": "Une chaîne de formules, des données d’entrée jusqu’aux performances."
+    },
+    {
+      "f": "Consommation à travers une carte d’alimentation",
+      "b": "Puissance nécessaire = consommation/rendement de la carte."
+    },
+    {
+      "f": "Deux mauvaises choses à la fois",
+      "b": "Vérifiez les paires. Des changements isolés peuvent cacher le vrai danger."
+    }
+  ]
+}

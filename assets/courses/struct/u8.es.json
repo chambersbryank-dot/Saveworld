@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "En una capa de compuesto de fibras, quien lleva la mayor parte de la carga a lo largo de las fibras es…",
+      "opts": [
+        "la matriz",
+        "la pintura",
+        "las fibras",
+        "el aire entre capas"
+      ],
+      "ok": 2,
+      "why": "Las fibras son mucho más rígidas, y ambas se estiran con la misma deformación.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "La matriz de un compuesto…",
+      "opts": [
+        "siempre es un metal",
+        "hace más rígidas las fibras",
+        "lleva la mayor parte de la carga a lo largo de las fibras",
+        "sujeta las fibras y pasa carga entre ellas"
+      ],
+      "ok": 3,
+      "why": "También protege las fibras y las mantiene rectas.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "La regla de las mezclas para E₁ supone que las fibras y la matriz tienen la misma…",
+      "opts": [
+        "resistencia",
+        "carga por área a lo largo de las fibras",
+        "deformación a lo largo de las fibras",
+        "densidad"
+      ],
+      "ok": 2,
+      "why": "Están unidas lado a lado, como resortes en paralelo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Con E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa y V<sub>f</sub> = 0.5, E₁ es…",
+      "opts": [
+        "204 GPa",
+        "7.8 GPa",
+        "50 GPa",
+        "102 GPa"
+      ],
+      "ok": 3,
+      "why": "200 × 0.5 + 4 × 0.5 = 102 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Con E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa y V<sub>f</sub> = 0.5, la regla inversa da para E₂ unos…",
+      "opts": [
+        "50 GPa",
+        "102 GPa",
+        "4.0 GPa",
+        "7.8 GPa"
+      ],
+      "ok": 3,
+      "why": "1/(0.5/200 + 0.5/4) = 7.84 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Lo que más determina la rigidez de una capa transversal a las fibras es…",
+      "opts": [
+        "la matriz",
+        "las fibras",
+        "el espesor de la capa",
+        "el orden de apilado"
+      ],
+      "ok": 0,
+      "why": "Fibras y matriz actúan como resortes en serie, y domina el blando.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "La regla inversa para E₂ se describe mejor como…",
+      "opts": [
+        "una ley exacta",
+        "una regla para la densidad",
+        "un criterio de fallo",
+        "una primera estimación sencilla"
+      ],
+      "ok": 3,
+      "why": "Los valores medidos suelen ser algo mayores.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Un laminado con capas a 0°, ±45° y 90° en partes iguales se llama…",
+      "opts": [
+        "ortótropo solo a 45°",
+        "unidireccional",
+        "cuasi isótropo",
+        "homogéneo"
+      ],
+      "ok": 2,
+      "why": "Su rigidez en el plano es la misma en todas las direcciones.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Las capas a ±45° se añaden sobre todo para llevar…",
+      "opts": [
+        "el cortante en el plano",
+        "carga solo a lo largo de 0°",
+        "calor",
+        "presión a través del espesor"
+      ],
+      "ok": 0,
+      "why": "El cortante es tracción y compresión en las direcciones ±45°.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "¿Por qué un apilado solo de capas a 0° es mala elección para la mayoría de los revestimientos?",
+      "opts": [
+        "Tiene una densidad alta",
+        "No se puede curar",
+        "Es demasiado rígido a lo largo de las fibras",
+        "Es débil y flexible en sentido transversal a las fibras"
+      ],
+      "ok": 3,
+      "why": "Los revestimientos reales se cargan en más de una dirección.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Una capa tiene V<sub>f</sub> = 0.6. Sin poros, su fracción volumétrica de matriz es…",
+      "opts": [
+        "0.4",
+        "1.6",
+        "0.6",
+        "0.24"
+      ],
+      "ok": 0,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Fibras de densidad 1800 kg/m³ llenan la mitad del volumen de una capa; la matriz es de 1200 kg/m³. La densidad de la capa es…",
+      "opts": [
+        "1440 kg/m³",
+        "1500 kg/m³",
+        "1200 kg/m³",
+        "3000 kg/m³"
+      ],
+      "ok": 1,
+      "why": "1800 × 0.5 + 1200 × 0.5 = 1500 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Con la misma rigidez a flexión, la masa de un panel plano va como…",
+      "opts": [
+        "E/ρ",
+        "ρE",
+        "ρ/E^(1/3)",
+        "ρ/E"
+      ],
+      "ok": 2,
+      "why": "La rigidez a flexión va como Et³, así que t va como E^(−1/3).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Dos materiales tienen el mismo E, y el segundo tiene la mitad de densidad. ¿Qué parte de la masa tiene un panel de igual rigidez a flexión en el segundo?",
+      "opts": [
+        "25 %",
+        "50 %",
+        "100 %",
+        "71 %"
+      ],
+      "ok": 1,
+      "why": "El espesor es el mismo, así que la masa sigue a la densidad.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "La delaminación es…",
+      "opts": [
+        "el ablandamiento de la matriz por el frío",
+        "la separación de las capas entre sí",
+        "la pérdida de pintura",
+        "la rotura de todas las fibras a la vez"
+      ],
+      "ok": 1,
+      "why": "Puede empezar en los bordes o tras un impacto.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Los poros en un laminado curado normalmente…",
+      "opts": [
+        "reducen su resistencia",
+        "no tienen efecto",
+        "aumentan su rigidez",
+        "aumentan su densidad"
+      ],
+      "ok": 0,
+      "why": "Son lugares donde pueden empezar grietas y delaminaciones.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Una capa unidireccional se llama anisótropa porque…",
+      "opts": [
+        "su densidad cambia con la carga",
+        "sus propiedades dependen de la dirección",
+        "está hecha de un solo material",
+        "no tiene resistencia"
+      ],
+      "ok": 1,
+      "why": "Es rígida a lo largo de las fibras y blanda en sentido transversal.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Subir V<sub>f</sub> de 0.5 a 0.6, con E<sub>f</sub> mucho mayor que E<sub>m</sub>, aumenta E₁ en alrededor de un…",
+      "opts": [
+        "60 %",
+        "20 %",
+        "2 %",
+        "10 %"
+      ],
+      "ok": 1,
+      "why": "E₁ es casi E<sub>f</sub> V<sub>f</sub>, y 0.6/0.5 = 1.2.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Curar una matriz epoxi…",
+      "opts": [
+        "la endurece mediante una reacción química",
+        "elimina las fibras",
+        "la convierte en metal",
+        "funde las fibras"
+      ],
+      "ok": 0,
+      "why": "A menudo se usan calor y presión, por ejemplo en un autoclave.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Materiales compuestos y laminados",
+      "q": "Una matriz termoplástica se diferencia de una epoxi porque puede ser…",
+      "opts": [
+        "más rígida que la fibra de carbono",
+        "curada una sola vez",
+        "fundida de nuevo y soldada",
+        "usada solo con fibras de vidrio"
+      ],
+      "ok": 2,
+      "why": "Por eso interesa para uniones rápidas.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Regla de las mezclas para E₁",
+      "b": "E₁ = E<sub>f</sub> V<sub>f</sub> + E<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Regla inversa para E₂",
+      "b": "1/E₂ = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>."
+    },
+    {
+      "f": "Densidad de una capa",
+      "b": "ρ = ρ<sub>f</sub> V<sub>f</sub> + ρ<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Fracciones volumétricas",
+      "b": "V<sub>f</sub> + V<sub>m</sub> = 1, sin poros."
+    },
+    {
+      "f": "Fibra",
+      "b": "La parte rígida y resistente de una capa, que lleva la mayor parte de la carga a lo largo."
+    },
+    {
+      "f": "Matriz",
+      "b": "La parte que sujeta las fibras y pasa carga entre ellas."
+    },
+    {
+      "f": "Capa unidireccional",
+      "b": "Una capa con todas sus fibras en una dirección."
+    },
+    {
+      "f": "Laminado",
+      "b": "Capas apiladas y unidas en ángulos elegidos."
+    },
+    {
+      "f": "Apilado cuasi isótropo",
+      "b": "Partes iguales de capas a 0°, ±45° y 90°."
+    },
+    {
+      "f": "Capas a 0°",
+      "b": "Llevan la carga en la dirección principal."
+    },
+    {
+      "f": "Capas a ±45°",
+      "b": "Llevan el cortante en el plano."
+    },
+    {
+      "f": "Capas a 90°",
+      "b": "Llevan la carga transversal a la dirección principal."
+    },
+    {
+      "f": "Masa de un panel con igual rigidez a flexión",
+      "b": "Va como ρ/E^(1/3)."
+    },
+    {
+      "f": "Anisótropo",
+      "b": "Que tiene propiedades que dependen de la dirección."
+    },
+    {
+      "f": "Delaminación",
+      "b": "Separación de las capas."
+    },
+    {
+      "f": "Termoestable",
+      "b": "Un polímero que se endurece por reacción química y no vuelve a fundirse."
+    },
+    {
+      "f": "Termoplástico",
+      "b": "Un polímero que puede fundirse de nuevo y soldarse."
+    },
+    {
+      "f": "Autoclave",
+      "b": "Un recipiente a presión calentado que se usa para curar laminados."
+    },
+    {
+      "f": "E₁ de la capa de carbono de ejemplo",
+      "b": "139.4 GPa con V<sub>f</sub> = 0.6."
+    },
+    {
+      "f": "E₂ de la capa de carbono de ejemplo",
+      "b": "8.55 GPa con V<sub>f</sub> = 0.6."
+    }
+  ]
+}

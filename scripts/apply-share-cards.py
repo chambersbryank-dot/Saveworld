@@ -14,6 +14,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://www.savingplanets.com/'
+MEDIA = 'https://media.savingplanets.com/'  # Dec 14: share images are served from R2 (r2-og-sync.yml)
 LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 
 def A(en, fr, es, ar, it, he):
@@ -195,16 +196,16 @@ IMAGES = {
 # Page -> image key. These were the pages whose share photo was the beach or the beach card.
 PAGES = {
     'Undergraduate_Studies.html': 'x59',
-    'Intro_to_Aerospace_Engineering.html': 'f15',
+    # 'Intro_to_Aerospace_Engineering.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Aircraft_Performance.html': 'x59',
     'Sustainable_Aviation.html': 'x59',
-    'Physics_I.html': 'f15',
-    'Dynamics.html': 'f15',
+    # 'Physics_I.html': Dec 17 2026, now its own per-language course card (scripts/course-og.py), kept on rerun
+    # 'Dynamics.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Aerospace_Structures.html': 'wing',
-    'Mechanics_of_Materials.html': 'wing',
-    'Statics.html': 'wing',
+    # 'Mechanics_of_Materials.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
+    # 'Statics.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Capstone_Design.html': 'wing',
-    'Engineering_Graphics_CAD.html': 'wing',
+    # 'Engineering_Graphics_CAD.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Fluid_Mechanics.html': 'icing',
     'Heat_Transfer.html': 'icing',
     'Propulsion.html': 'nozzle',
@@ -212,24 +213,23 @@ PAGES = {
     'Thermodynamics.html': 'artemis',
     'Spacecraft_Design.html': 'artemis',
     'Orbital_Mechanics.html': 'artemis',
-    'Calculus_I.html': 'artemis',
-    'Calculus_II.html': 'artemis',
-    'Calculus_III.html': 'artemis',
-    'Differential_Equations.html': 'artemis',
+    # 'Calculus_I.html', 'Calculus_II.html', 'Calculus_III.html': Dec 17 2026, now their own per-language course cards
+    # (scripts/course-og.py), kept below on rerun
+    # 'Differential_Equations.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Avionics_Systems_Engineering.html': 'cockpit',
     'Flight_Dynamics_Controls.html': 'cockpit',
-    'Circuits.html': 'cockpit',
+    # 'Circuits.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Physics_II.html': 'cockpit',
-    'Intro_to_Programming.html': 'mission',
+    # 'Intro_to_Programming.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'Numerical_Methods.html': 'mission',
-    'Linear_Algebra.html': 'mission',
+    # 'Linear_Algebra.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     'index.html': 'epic',
     'Accessibility.html': 'epic',
     'Big_Questions.html': 'epic',
     'Terms.html': 'epic',
     'Earth_Satellite_Explorer.html': 'epic',
     'Probability_Statistics.html': 'epic',
-    'General_Chemistry_I.html': 'epic',
+    # 'General_Chemistry_I.html': Dec 24 2026, English and Spanish now use its own course card (scripts/course-og.py); kept on rerun
     '4ocean.html': 'bahamas',
     'Plastic_Bank.html': 'bahamas',
 }
@@ -257,7 +257,7 @@ def sub_attr(text, prop, value):
 
 def patch(path, image_key, lang, title):
     text = path.read_text(encoding='utf-8')
-    url = SITE + IMAGES[image_key]['file']
+    url = MEDIA + IMAGES[image_key]['file']
     alt = IMAGES[image_key]['alt'][lang]
     text = sub_attr(text, 'meta property="og:image"', url)
     text = sub_attr(text, 'meta name="twitter:image"', url)
@@ -294,6 +294,12 @@ def main():
         'images': {k: {kk: vv for kk, vv in spec.items() if kk != 'alt'} | {'alt': spec['alt']} for k, spec in IMAGES.items()},
         'pages': {page: {'image': key, 'file': IMAGES[key]['file']} for page, key in PAGES.items()},
     }
+    # Dec 17 2026: keep course cards made by their own scripts (entries with per-language 'files', e.g. Calculus III).
+    old = Path('assets/og/share/credits.json')
+    if old.exists():
+        for page, spec in json.loads(old.read_text(encoding='utf-8')).get('pages', {}).items():
+            if 'files' in spec and page not in record['pages']:
+                record['pages'][page] = spec
     Path('assets/og/share/credits.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     # Remember the new photo so a later card build does not keep the beach as the source.
     man_path = Path('assets/og/manifest.json')

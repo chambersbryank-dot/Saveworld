@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "בדאייה יציבה בלי דחף, איזה כוח מאזן את הגרר לאורך המסלול?",
+      "opts": [
+        "רכיב של העילוי",
+        "רכיב של המשקל",
+        "ההתמדה של האוויר",
+        "דחף מהכנפיים"
+      ],
+      "ok": 1,
+      "why": "⁦D = W sin γ.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "בדאייה יציבה, tan γ שווה ל…",
+      "opts": [
+        "⁦D/L⁩",
+        "⁦W/L⁩",
+        "⁦L/D⁩",
+        "⁦L/W⁩"
+      ],
+      "ok": 0,
+      "why": "חלקו את ⁦D = W sin γ⁩ ב־⁦L = W cos γ⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "דאון עם ⁦L/D = 25⁩ מתחיל מגובה ⁦800 m⁩ באוויר שקט. הוא עובר בערך…",
+      "opts": [
+        "⁦25 km⁩",
+        "⁦20 km⁩",
+        "⁦32 km⁩",
+        "⁦3.2 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦800 × 25 = 20,000 m.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "מרחק הדאייה הגדול ביותר באוויר שקט מתקבל ב…",
+      "opts": [
+        "⁦V<sub>mp</sub>⁩",
+        "מהירות ההזדקרות",
+        "⁦V<sub>md</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> היא המהירות של ⁦(L/D)max⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "בלי אוויר עולה, הזמן הארוך ביותר באוויר מתקבל ב…",
+      "opts": [
+        "⁦V<sub>A</sub>⁩",
+        "⁦V<sub>mp</sub>⁩",
+        "⁦V<sub>md</sub>⁩",
+        "⁦V<sub>max</sub>⁩"
+      ],
+      "ok": 1,
+      "why": "קצב השקיעה הוא ההספק הנדרש חלקי המשקל, ולכן הוא מינימלי ב־V<sub>mp</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "דאון ביצועים טס ב־⁦36 m/s⁩ עם ⁦L/D = 45⁩. קצב השקיעה שלו הוא בערך…",
+      "opts": [
+        "⁦1.62 m/s⁩",
+        "⁦1.25 m/s⁩",
+        "⁦0.80 m/s⁩",
+        "⁦0.45 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦36/45 = 0.80 m/s.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "זווית דאייה של ⁦2.0°⁩ מתאימה ל־⁦L/D⁩ של בערך…",
+      "opts": [
+        "⁦29⁩",
+        "⁦2⁩",
+        "⁦50⁩",
+        "⁦14⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/tan 2.0° = 28.6.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "הוספת נטל מים לדאון משנה את יחס הדאייה המיטבי שלו…",
+      "opts": [
+        "לאפס",
+        "כמעט בכלל לא",
+        "פי 2",
+        "ביחס ישר למשקל"
+      ],
+      "ok": 1,
+      "why": "⁦(L/D)max⁩ תלוי בקוטבית הגרר, לא במשקל.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "לדאון כבד יותר ב־⁦44%⁩ יש מהירות דאייה מיטבית…",
+      "opts": [
+        "גבוהה ב־⁦20%⁩",
+        "גבוהה ב־⁦44%⁩",
+        "נמוכה ב־⁦20%⁩",
+        "זהה"
+      ],
+      "ok": 0,
+      "why": "⁦√1.44 = 1.20.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "מדוע דאוני תחרות נושאים נטל מים בימים של זרמים עולים חזקים?",
+      "opts": [
+        "כדי לדאות ביחס טוב בהרבה",
+        "כדי לשקוע לאט יותר",
+        "כדי לדאות באותו יחס אך מהר יותר",
+        "כדי להוריד את מהירות ההזדקרות"
+      ],
+      "ok": 2,
+      "why": "המחיר הוא קצב שקיעה גבוה יותר, שזרמים עולים חזקים יכולים לפצות עליו.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "ברוח נגדית, המהירות הטובה ביותר למרחק מעל הקרקע היא…",
+      "opts": [
+        "מהירות ההזדקרות",
+        "איטית מ־V<sub>mp</sub>",
+        "מהירה מ־V<sub>md</sub>",
+        "בדיוק V<sub>md</sub>"
+      ],
+      "ok": 2,
+      "why": "טיסה מהירה יותר מקצרת את הזמן שבו הרוח דוחפת את המטוס לאחור.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "הרמת האף מתחת למהירות הדאייה המיטבית הופכת את הדאייה ל…",
+      "opts": [
+        "אופקית",
+        "ללא שינוי",
+        "מתונה יותר",
+        "תלולה יותר"
+      ],
+      "ok": 3,
+      "why": "הגרר המושרה עולה, ולכן ⁦L/D⁩ יורד.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "באותו משקל ובאותו ⁦L/D⁩, קצב השקיעה בגובה רב יותר הוא…",
+      "opts": [
+        "נמוך יותר, כי האוויר דליל יותר",
+        "אפס מעל ⁦11 km⁩",
+        "זהה בכל גובה",
+        "גבוה יותר, כי המהירות האמיתית גבוהה יותר"
+      ],
+      "ok": 3,
+      "why": "⁦w ≈ V/(L/D)⁩, והמהירות האמיתית משתנה כמו ⁦1/√σ⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "דאון שוקע ב־⁦1.0 m/s⁩ באוויר שקט וטס באוויר שעולה ב־⁦1.5 m/s⁩. הוא…",
+      "opts": [
+        "נשאר באותו גובה",
+        "שוקע ב־⁦0.5 m/s⁩",
+        "עולה ב־⁦0.5 m/s⁩",
+        "עולה ב־⁦2.5 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "תנועתו ביחס לקרקע כוללת את תנועת האוויר: ⁦1.5 − 1.0 = 0.5⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "מטוס ממונע עם ⁦(L/D)max = 17⁩ נמצא ב־⁦10 km⁩. באוויר שקט הוא יוכל לדאות לכל היותר בערך…",
+      "opts": [
+        "⁦58 km⁩",
+        "⁦170 km⁩",
+        "⁦1700 km⁩",
+        "⁦17 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦10 × 17 = 170 km.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "את יחס הדאייה המיטבי באוויר שקט קוראים מגרף של קצב שקיעה מול מהירות אוויר…",
+      "opts": [
+        "על ידי מדידת השטח מתחת לעקומה",
+        "על ידי מציאת קצב השקיעה הנמוך ביותר",
+        "על ידי מציאת המהירות הגבוהה ביותר",
+        "על ידי שרטוט משיק מהראשית"
+      ],
+      "ok": 3,
+      "why": "המשיק נותן את ⁦w/V⁩ הקטן ביותר, כלומר את ⁦L/D⁩ הגדול ביותר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "האחים רייט מצאו זווית דאייה בטיסה במקביל לדיונה, כי אז…",
+      "opts": [
+        "מהירות האוויר שווה לרוח",
+        "העילוי שווה לדחף",
+        "הגרר מתאפס",
+        "זווית הדאייה שווה לשיפוע"
+      ],
+      "ok": 3,
+      "why": "NASA מתארת את השיטה הזאת עבור הדאונים שלהם מ־1900 עד 1902.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "רוח גבית הופכת את מסלול הדאייה ביחס לקרקע ל…",
+      "opts": [
+        "מתונה יותר",
+        "ללא שינוי",
+        "אנכי",
+        "תלולה יותר"
+      ],
+      "ok": 0,
+      "why": "עוברים יותר קרקע באותו זמן.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "לדאון השוקל ⁦4000 N⁩ יש גרר של ⁦100 N⁩ בדאייה יציבה. ה־⁦L/D⁩ שלו הוא בערך…",
+      "opts": [
+        "⁦40⁩",
+        "⁦400⁩",
+        "⁦100⁩",
+        "⁦4⁩"
+      ],
+      "ok": 0,
+      "why": "לזוויות קטנות ⁦L ≈ W⁩, ולכן ⁦4000/100 = 40⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסת דאייה",
+      "q": "איזה שינוי תכנוני מקטין באופן הישיר ביותר את קצב השקיעה המינימלי?",
+      "opts": [
+        "מוטה קצרה יותר",
+        "משקל גדול יותר",
+        "C<sub>D0</sub> גדול יותר",
+        "עומס כנף קטן יותר"
+      ],
+      "ok": 3,
+      "why": "מהירות השקיעה משתנה כמו ⁦√(W/S)⁩ באותה קוטבית גרר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מאזן כוחות בדאייה",
+      "b": "⁦D = W sin γ⁩ ו־⁦L = W cos γ⁩."
+    },
+    {
+      "f": "נוסחת זווית הדאייה",
+      "b": "⁦tan γ = 1/(L/D).⁩"
+    },
+    {
+      "f": "מרחק דאייה באוויר שקט",
+      "b": "⁦d = h(L/D).⁩"
+    },
+    {
+      "f": "נוסחת קצב השקיעה",
+      "b": "⁦w ≈ V/(L/D)⁩, לזוויות קטנות."
+    },
+    {
+      "f": "המהירות לדאייה הרחוקה ביותר",
+      "b": "⁦V<sub>md</sub>.⁩"
+    },
+    {
+      "f": "המהירות לזמן הדאייה הארוך ביותר",
+      "b": "⁦V<sub>mp</sub>.⁩"
+    },
+    {
+      "f": "משקל ויחס הדאייה המיטבי",
+      "b": "אין שינוי; רק המהירות עולה, כמו ⁦√W⁩."
+    },
+    {
+      "f": "רוח נגדית ודאייה",
+      "b": "מרחק קטן יותר מעל הקרקע; טוסו מעט מהר יותר מ־V<sub>md</sub>."
+    },
+    {
+      "f": "רוח גבית ודאייה",
+      "b": "מרחק גדול יותר מעל הקרקע."
+    },
+    {
+      "f": "הארכת דאייה על ידי הרמת האף",
+      "b": "אינה פועלת מתחת למהירות הדאייה המיטבית; המסלול נעשה תלול יותר."
+    },
+    {
+      "f": "זווית דאייה ב־⁦L/D = 40⁩",
+      "b": "⁦1.43°.⁩"
+    },
+    {
+      "f": "זווית דאייה ב־⁦L/D = 10⁩",
+      "b": "⁦5.71°.⁩"
+    },
+    {
+      "f": "מדוע לשאת נטל מים",
+      "b": "אותו יחס דאייה במהירות גבוהה יותר."
+    },
+    {
+      "f": "המחיר של נטל מים",
+      "b": "קצב שקיעה ומהירות הזדקרות גבוהים יותר."
+    },
+    {
+      "f": "עומס כנף",
+      "b": "המשקל חלקי שטח הכנף, ⁦W/S⁩."
+    },
+    {
+      "f": "משיק בגרף קצב שקיעה",
+      "b": "משיק מהראשית נוגע במהירות הדאייה המיטבית."
+    },
+    {
+      "f": "דאון באוויר עולה",
+      "b": "קצב הטיפוס = מהירות העלייה של האוויר − קצב השקיעה."
+    },
+    {
+      "f": "תכנון דאייה כשהמנוע מושבת",
+      "b": "השתמשו במהירות הדאייה המיטבית והשאירו מרווח לפניות ולרוח."
+    },
+    {
+      "f": "דאייה של מטוס הנוסעים לדוגמה מ־⁦10 km⁩",
+      "b": "⁦166.7 km⁩ באוויר שקט."
+    },
+    {
+      "f": "C<sub>L</sub> לשקיעה מינימלית",
+      "b": "⁦√(3C<sub>D0</sub>/K)⁩, אם הכנף יכולה להגיע אליו."
+    }
+  ]
+}

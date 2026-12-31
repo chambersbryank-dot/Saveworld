@@ -215,6 +215,45 @@ def _derive_aero101():
                  'הפניות הקריאה הן למקורות ציבוריים חינמיים הנזכרים בכל יחידה (NASA ומינהל התעופה הפדרלי של ארה״ב, FAA); לכל מקור תנאים משלו. מדריך זה הוא יצירה מקורית של Saving Planets, שנוצרה בעזרת SI. הוא אינו קשור ל־NASA או ל־FAA, ואינו ממומן או מאושר על ידן. טקסט מקורי © Saving Planets, ברישיון CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). חינם; לא למכירה. ללא נקודות זכות אקדמיות.'))
 COURSES['aero101'] = _derive_aero101()
 
+def _derive_prog101():
+    """Intro to Programming (ENGR 130), Dec 15 2026. Readings are the free Python tutorial and NumPy pages each unit names
+    (CFG sec); "Python you need" takes the place of "Algebra you need"; code and output boxes keep their monospace look."""
+    sp = os.path.join(ROOT, 'scripts'); cdir = os.path.join(sp, 'courses'); sys.path.append(sp); sys.path.append(cdir)
+    import importlib
+    course = importlib.import_module('prog101_plus.course')
+    notes = course.CFG['book']['secs']
+    reads = {}
+    for n in range(1, 10):
+        sec = importlib.import_module(f'prog101_plus.u{n}').U['sec']
+        tt, uu = notes[sec]
+        reads[n] = [(f'{sec}: {tt}', uu)]
+    sys.path.remove(cdir); sys.path.remove(sp)
+    return dict(COURSES['cad'], page='Intro_to_Programming.html', units=9, reads=reads, prefix='', alg='Python you need', code=True,
+        keywords='Python, programming, ENGR 130, intro to programming for engineers, solving guide, worked examples, practice problems, answer key, variables, loops, functions, lists, dictionaries, CSV files, NumPy, Matplotlib, testing, debugging, algorithms, Big-O, simulation, Euler method',
+        title=T('Saving Planets ENGR 130 Intro to Programming Solving Guide', 'Guide de résolution Saving Planets, ENGR 130 Initiation à la programmation',
+                'Guía de resolución Saving Planets de ENGR 130 Introducción a la programación', 'دليل الحل من Saving Planets لمقرر ENGR 130 مدخل إلى البرمجة',
+                'Guida alla risoluzione Saving Planets di ENGR 130 Programmazione di base', 'מדריך הפתרון של Saving Planets ל־ENGR 130 מבוא לתכנות'),
+        lead=T('Step-by-step roadmaps, worked examples with their code and output, “Try it” checkpoints, practice sets and common mistakes for all 9 units of the free Intro to Programming for Engineers (ENGR 130) course, each tied to the free Python reference it builds on. Answer key at the end.',
+               'Feuilles de route pas à pas, exemples résolus avec leur code et leur sortie, exercices « À vous », séries d’exercices et erreurs courantes pour les 9 unités du cours gratuit Initiation à la programmation pour ingénieurs (ENGR 130), chacun relié à la référence Python gratuite sur laquelle il s’appuie. Corrigé à la fin.',
+               'Hojas de ruta paso a paso, ejemplos resueltos con su código y su salida, puntos de control «Inténtalo», series de práctica y errores comunes para las 9 unidades del curso gratuito Introducción a la programación para ingenieros (ENGR 130), cada uno vinculado a la referencia gratuita de Python en la que se basa. Solucionario al final.',
+               'خرائط طريق خطوة بخطوة، وأمثلة محلولة مع شيفرتها وناتجها، ونقاط تحقق «جرّب بنفسك»، ومجموعات تمارين، وأخطاء شائعة لكل الوحدات التسع في المقرر المجاني مدخل إلى البرمجة للمهندسين (ENGR 130)، وكل وحدة مرتبطة بمرجع بايثون المجاني الذي تستند إليه. مفتاح الإجابات في النهاية.',
+               'Percorsi passo per passo, esempi svolti con codice e output, verifiche «Prova tu», serie di esercizi ed errori comuni per tutte le 9 unità del corso gratuito Programmazione di base per ingegneri (ENGR 130), ciascuno collegato al riferimento Python gratuito su cui si basa. Soluzioni alla fine.',
+               'מפות דרכים שלב אחר שלב, דוגמאות פתורות עם הקוד והפלט שלהן, נקודות בדיקה „נסו בעצמכם”, סדרות תרגול וטעויות נפוצות לכל 9 היחידות של הקורס החינמי מבוא לתכנות למהנדסים (ENGR 130), כל אחת קשורה למקור Python החינמי שעליו היא נשענת. מפתח תשובות בסוף.'),
+        read=T('Read first (free Python reference)', 'À lire d’abord (référence Python gratuite)', 'Lee primero (referencia gratuita de Python)', 'اقرأ أولًا (مرجع بايثون مجاني)', 'Leggi prima (riferimento Python gratuito)', 'קראו קודם (מקור Python חינמי)'),
+        use_p=T('For each unit: read the listed reference, follow the roadmap, study the worked examples line by line, then predict the output of each program before you look. Finish the Try it, run it in a free notebook (Google Colab or JupyterLite), then work the practice set without looking. Check your answers in the key, and reread the common misconceptions for anything you missed.',
+                'Pour chaque unité : lisez la référence indiquée, suivez la feuille de route, étudiez les exemples résolus ligne par ligne, puis prédisez la sortie de chaque programme avant de regarder. Terminez le « À vous », exécutez-le dans un notebook gratuit (Google Colab ou JupyterLite), puis faites la série d’exercices sans regarder. Vérifiez vos réponses dans le corrigé et relisez les erreurs courantes pour ce qui vous a échappé.',
+                'En cada unidad: lee la referencia indicada, sigue la hoja de ruta, estudia los ejemplos resueltos línea por línea y predice la salida de cada programa antes de mirarla. Termina el «Inténtalo», ejecútalo en un cuaderno gratuito (Google Colab o JupyterLite) y luego resuelve la serie de práctica sin mirar. Comprueba tus respuestas en el solucionario y relee los errores comunes de lo que se te haya escapado.',
+                'في كل وحدة: اقرأ المرجع المذكور، واتبع خريطة الطريق، وادرس الأمثلة المحلولة سطرًا سطرًا، وتوقّع ناتج كل برنامج قبل أن تنظر إليه. أكمل «جرّب بنفسك» وشغّله في دفتر مجاني (Google Colab أو JupyterLite)، ثم حلّ مجموعة التمارين دون النظر. تحقّق من إجاباتك في المفتاح، وأعد قراءة الأخطاء الشائعة في ما فاتك.',
+                'Per ogni unità: leggi il riferimento indicato, segui il percorso, studia gli esempi svolti riga per riga e prevedi l’output di ogni programma prima di guardarlo. Completa il «Prova tu», eseguilo in un notebook gratuito (Google Colab o JupyterLite), poi risolvi la serie di esercizi senza guardare. Controlla le risposte nelle soluzioni e rileggi gli errori comuni per ciò che ti è sfuggito.',
+                'בכל יחידה: קראו את המקור המצוין, עקבו אחר מפת הדרכים, למדו את הדוגמאות הפתורות שורה אחר שורה, ונחשו את הפלט של כל תוכנית לפני שאתם מסתכלים. השלימו את „נסו בעצמכם”, הריצו אותו במחברת חינמית (Google Colab או JupyterLite), ואז פתרו את סדרת התרגול בלי להסתכל. בדקו את תשובותיכם במפתח, וקראו שוב את הטעויות הנפוצות במה שפספסתם.'),
+        credit=T('Reading references point to the free official Python tutorial (Python Software Foundation) and the NumPy documentation; each keeps its own terms. Every program in this guide was run and its printed output checked. This guide is original Saving Planets work, licensed CC BY-NC-SA 4.0.',
+                 'Les références de lecture renvoient au tutoriel officiel gratuit de Python (Python Software Foundation) et à la documentation NumPy ; chacun garde ses propres conditions. Chaque programme de ce guide a été exécuté et sa sortie vérifiée. Ce guide est une œuvre originale de Saving Planets, sous licence CC BY-NC-SA 4.0.',
+                 'Las referencias de lectura remiten al tutorial oficial gratuito de Python (Python Software Foundation) y a la documentación de NumPy; cada uno conserva sus propias condiciones. Cada programa de esta guía se ejecutó y se comprobó su salida. Esta guía es obra original de Saving Planets, con licencia CC BY-NC-SA 4.0.',
+                 'تشير مراجع القراءة إلى دليل بايثون الرسمي المجاني (Python Software Foundation) وإلى توثيق NumPy، ولكل منهما شروطه. شُغّل كل برنامج في هذا الدليل وتُحقّق من ناتجه. هذا الدليل عمل أصلي من Saving Planets، مرخّص بموجب CC BY-NC-SA 4.0.',
+                 'I riferimenti di lettura rimandano al tutorial ufficiale gratuito di Python (Python Software Foundation) e alla documentazione di NumPy; ciascuno mantiene le proprie condizioni. Ogni programma di questa guida è stato eseguito e il suo output verificato. Questa guida è un’opera originale di Saving Planets, con licenza CC BY-NC-SA 4.0.',
+                 'הפניות הקריאה הן למדריך Python הרשמי החינמי (Python Software Foundation) ולתיעוד של NumPy; לכל אחד תנאים משלו. כל תוכנית במדריך הזה הורצה והפלט שלה נבדק. המדריך הוא עבודה מקורית של Saving Planets, ברישיון CC BY-NC-SA 4.0.'))
+COURSES['prog101'] = _derive_prog101()
+
 def load(cid):
     C = COURSES[cid]
     stem = C['page'][:-5]
@@ -261,6 +300,11 @@ def load(cid):
                      ('.katex-mathml{display:none}', '.katex-mathml{display:none}\n.crs-eqtext{display:none}')]:
             assert a in src, a
             src = src.replace(a, b)
+    if C.get('alg'):  # ENGR 130: the unit section is "Python you need"
+        assert "'Algebra you need'" in src
+        src = src.replace("'Algebra you need'", repr(C['alg']))
+    if C.get('code'):  # code and output boxes: monospace, kept left to right, never split across pages
+        src = src.replace('.g-hint{margin-bottom:0}', '.g-hint{margin-bottom:0}\n.g-card pre,.g-try pre{direction:ltr;text-align:left;unicode-bidi:isolate;white-space:pre-wrap;word-break:break-word;font:400 9pt/1.45 \"DejaVu Sans Mono\",Menlo,Consolas,monospace;background:#f8fafc;border:1px solid #d9dee5;border-radius:6px;padding:6pt 8pt;margin:4pt 0;break-inside:avoid}\n.g-card pre.crs-out,.g-try pre.crs-out{background:#ecfdf5;border-color:#a7dcc6}\n.crs-out-lab{margin:4pt 0 2pt}', 1)
     import re
     src = re.sub(r"'/Keywords': '[^']*'", "'/Keywords': " + repr(C['keywords']), src)
     m = type(sys)('guide_' + cid); m.__file__ = os.path.join(ROOT, 'scripts', 'calc1-solving-guide.py')

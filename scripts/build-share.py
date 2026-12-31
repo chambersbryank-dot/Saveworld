@@ -19,20 +19,21 @@ def kind(b):
     if b.endswith('_Calculator.html') or b == 'Calculators.html': return 'calc'  # Oct 16: build-calcs.py
     if b in PATHS: return 'path'  # Oct 16: build-paths.py
     return None
+ARIA = {'en': 'Saving Planets Brief', 'fr': 'Brief Saving Planets', 'es': 'Resumen de Saving Planets', 'ar': 'نشرة Saving Planets', 'it': 'Brief di Saving Planets'}  # Dec 15 2026: localized label, was Weekly Brief
 PATHS = {'Careers.html', 'Cadets.html', 'Homeschool.html', 'AP_IB_Physics.html'}
 NOSIGNUP = {'Cadets.html', 'Homeschool.html'}  # kid-facing (CAP cadets can be 12; homeschool plans are used by children)
 KIDS = {'Kids_Map.html', 'Amazing_Facts.html', 'Satellite_Explorer.html', 'Myth_vs_Fact.html', 'Play_and_Learn.html', 'Glossary.html'}
 T = {
  'en': dict(grp='Share this page', cr='Share to Google Classroom', cp='Copy link', ok='Link copied', aud='For teachers, parents and students 13+',
-            gu='Grown-ups: get the Weekly Brief', newtab='(opens in a new tab)'),
+            gu='Grown-ups: get the Saving Planets Brief', newtab='(opens in a new tab)'),
  'fr': dict(grp='Partager cette page', cr='Partager sur Google Classroom', cp='Copier le lien', ok='Lien copié', aud='Pour les enseignants, les parents et les élèves de 13 ans et plus',
-            gu='Adultes : recevez le Brief hebdomadaire', newtab='(s’ouvre dans un nouvel onglet)'),
+            gu='Adultes : recevez le Brief Saving Planets', newtab='(s’ouvre dans un nouvel onglet)'),
  'es': dict(grp='Compartir esta página', cr='Compartir en Google Classroom', cp='Copiar enlace', ok='Enlace copiado', aud='Para docentes, familias y estudiantes de 13 años o más',
-            gu='Adultos: reciban el Resumen semanal', newtab='(se abre en una pestaña nueva)'),
+            gu='Adultos: reciban el Resumen de Saving Planets', newtab='(se abre en una pestaña nueva)'),
  'ar': dict(grp='شارك هذه الصفحة', cr='المشاركة في Google Classroom', cp='نسخ الرابط', ok='نُسخ الرابط', aud='للمعلمين وأولياء الأمور والطلاب من سن 13 عامًا فأكثر',
-            gu='للبالغين: احصلوا على النشرة الأسبوعية', newtab='(يُفتح في علامة تبويب جديدة)'),
+            gu='للبالغين: احصلوا على نشرة Saving Planets', newtab='(يُفتح في علامة تبويب جديدة)'),
  'it': dict(grp='Condividi questa pagina', cr='Condividi su Google Classroom', cp='Copia link', ok='Link copiato', aud='Per insegnanti, genitori e studenti dai 13 anni in su',
-            gu='Adulti: ricevete il Brief settimanale', newtab='(si apre in una nuova scheda)'),
+            gu='Adulti: ricevete il Brief di Saving Planets', newtab='(si apre in una nuova scheda)'),
 }
 CSS = ('<style>.shr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:.6rem 0 1.2rem}.shr a.shr-cr,.shr button.shr-copy{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;'
        'border-radius:999px;font:600 .95rem Montserrat,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box;border:1px solid rgba(0,156,222,.6);background:rgba(0,156,222,.12);color:inherit}'
@@ -53,7 +54,7 @@ def main():
         for blk in ('CLSHARE', 'NLCALL', 'GROWNUPS'): s2 = strip(s2, blk)
         # The page-level share row now lives in scripts/build-share-bar.py (one bar above the footer).
         if (k in ('learn', 'math', 'teachers', 'calc') or b in ('Careers.html', 'AP_IB_Physics.html')) and '</main>' in s2:
-            call = f'<!-- NLCALL:START --><aside class="nl-call" data-pagefind-ignore="all" id="weekly-brief" aria-label="Weekly Brief"><p class="nl-aud"><span>{e(t["aud"])}</span></p><div data-sp-newsletter></div></aside><!-- NLCALL:END -->'
+            call = f'<!-- NLCALL:START --><aside class="nl-call" data-pagefind-ignore="all" id="weekly-brief" aria-label="{ARIA[l]}"><p class="nl-aud"><span>{e(t["aud"])}</span></p><div data-sp-newsletter></div></aside><!-- NLCALL:END -->'
             s2 = s2.replace('</main>', call + '</main>', 1)
         if b in KIDS or b in NOSIGNUP or k in ('guide', 'lab'):
             s2 = re.sub(r'<section[^>]*newsletter-band[^>]*>\s*<div[^>]*data-sp-newsletter[^>]*>\s*</div>\s*</section>\n?', '', s2)  # e.g. Amazing_Facts had a static band

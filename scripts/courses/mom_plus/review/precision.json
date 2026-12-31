@@ -1,0 +1,135 @@
+{
+  "1": {
+    "11": {
+      "q": "A round rod must carry 90 kN in centroidal tension with allowable stress 150 MPa. What is the minimum theoretical diameter for this average-stress check?"
+    },
+    "12": {
+      "q": "For a bar in uniaxial tension σ, what is the shear stress magnitude on a plane whose normal is 45° from the bar axis?"
+    },
+    "13": {
+      "q": "A bar carries uniaxial tension of 100 MPa. What is the normal stress on a cut whose normal is 30° from the bar axis?"
+    }
+  },
+  "4": {
+    "5": {
+      "q": "A solid circular shaft, diameter 50 mm and length 1.2 m, has G = 80 GPa and constant torque 1.5 kN·m. What is its elastic twist magnitude?"
+    },
+    "18": {
+      "q": "Why can a hollow circular shaft have greater torsional stiffness than a solid shaft of the same material, length and mass?"
+    }
+  },
+  "5": {
+    "5": {
+      "q": "A 6 m simply supported beam carries 4 kN/m downward along its entire span. What is the maximum shear magnitude?"
+    }
+  },
+  "6": {
+    "7": {
+      "q": "In an ideal single-row connector model, shear flow at the interface is 22.5 N/mm and each connector transfers up to 900 N. What spacing corresponds to that nominal shear limit?"
+    },
+    "15": {
+      "q": "For a solid circular beam section under transverse shear, what is the ratio of peak shear stress to average V/A under the elementary model?"
+    },
+    "3": {
+      "q": "For a single row of identical connectors with the same capacity per connector and unchanged load sharing, how does the modeled shear-flow capacity change if the spacing is halved?"
+    },
+    "8": {
+      "q": "A solid circular bar of 60 mm diameter has transverse shear V = 15 kN. Estimate its peak transverse shear stress in elementary beam theory."
+    },
+    "18": {
+      "q": "For a wood beam on simple supports with a full-span uniform load, why can horizontal shear near a support be a relevant failure mode?",
+      "why": "The shear force is largest in magnitude next to the supports for this load, and shear strength depends on grain direction."
+    }
+  },
+  "7": {
+    "5": {
+      "q": "A plane-stress state has σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa. What is the larger in-plane principal stress?"
+    },
+    "6": {
+      "q": "A plane-stress state has σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa. What is the smaller in-plane principal stress?"
+    },
+    "7": {
+      "q": "For σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa, what is the magnitude of the counterclockwise rotation from +x to the major principal normal in the standard transformation?"
+    },
+    "8": {
+      "q": "What is the von Mises stress for σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa under plane stress?"
+    },
+    "9": {
+      "q": "A plane-stress state has von Mises equivalent stress 105.4 MPa and the material yields in uniaxial tension at 250 MPa. What is the von Mises factor of safety?"
+    },
+    "10": {
+      "q": "A plane-stress state has principal stresses 88.3 MPa, 0 and −28.3 MPa. What is the Tresca factor of safety using a 250 MPa uniaxial yield stress?"
+    },
+    "11": {
+      "q": "For σₓ = 80 MPa, σᵧ = −20 MPa and τₓᵧ = 30 MPa, what is the normal stress on the x′ face after rotating the axes 30° counterclockwise using the standard stress transformation?"
+    },
+    "14": {
+      "why": "R = 0: every plane with its normal in the modeled plane carries 100 MPa and zero in-plane shear."
+    },
+    "17": {
+      "q": "In a simplified brittle tensile-failure model, which stress criterion is commonly introduced?",
+      "why": "This simplified check compares the largest tensile principal stress with a stated tensile limit; other brittle failure modes can require other criteria."
+    },
+    "19": {
+      "why": "An S–N curve shows stress amplitude versus cycles to failure for specified test conditions. A plateau is not universal and is not an unconditional lifetime guarantee."
+    }
+  },
+  "8": {
+    "4": {
+      "q": "In a classroom thin-cylinder membrane model, radius 500 mm, thickness 10 mm and internal-minus-external pressure 2 MPa are given. What is the nominal hoop stress?"
+    },
+    "5": {
+      "q": "In a classroom closed-end thin-cylinder model with radius 500 mm, thickness 10 mm and pressure difference 2 MPa, what is the nominal axial stress?"
+    },
+    "6": {
+      "q": "A membrane model has in-plane principal stresses 100 MPa and 50 MPa. What is its maximum in-plane shear stress?"
+    },
+    "13": {
+      "q": "An ideal 100 × 200 mm column carries 100 kN compression with eccentricity 50 mm in the 200 mm direction. What is the extreme stress on the side opposite the applied eccentricity?"
+    }
+  },
+  "9": {
+    "6": {
+      "q": "A 2 m cantilever with E = 70 GPa and I = 2 × 10⁻⁶ m⁴ carries a 2 kN transverse tip load. What is the magnitude of its tip slope in the small-deflection model?"
+    },
+    "3": {
+      "q": "At fixed EI and uniform load intensity w, by what factor does doubling a simply supported beam’s span change its maximum small deflection?"
+    },
+    "15": {
+      "q": "For beams of the same shape and span under the same loads (neglecting changes in self-weight), how does replacing E = 200 GPa with E = 70 GPa change deflection magnitude?"
+    },
+    "17": {
+      "q": "For a beam with one redundant support reaction and no settlement there, what additional relation helps solve for that reaction?",
+      "why": "Remove the redundant support in the force method, then choose the reaction that makes the net calculated support displacement zero."
+    }
+  },
+  "10": {
+    "5": {
+      "q": "An ideal uniform 3 m column has E = 200 GPa and I = 2 × 10⁶ mm⁴ about the bending axis. What is its Euler load when fixed at one end and free at the other?"
+    },
+    "6": {
+      "q": "An ideal uniform 3 m column has E = 200 GPa and I = 2 × 10⁶ mm⁴ about the bending axis. What is its Euler load with both ends fixed?"
+    },
+    "7": {
+      "q": "An ideal uniform 3 m column has E = 200 GPa and I = 2 × 10⁶ mm⁴. What is its approximate Euler load with one end fixed and one end pinned (use K = 0.70)?"
+    },
+    "9": {
+      "q": "What is the slenderness ratio of a 2 m pin-ended column with radius of gyration 10 mm?"
+    },
+    "10": {
+      "q": "An ideal column has slenderness ratio 200 and E = 200 GPa. What is the Euler critical compressive stress?"
+    },
+    "11": {
+      "q": "An ideal pin-ended steel column has slenderness ratio 200, E = 200 GPa and section area 1,257 mm². What is the approximate Euler load?"
+    },
+    "18": {
+      "q": "For columns of the same material, cross-sectional area and effective length, which option tends to raise the ideal Euler load provided local wall buckling is excluded?"
+    },
+    "12": {
+      "q": "A 50 × 100 mm rectangular column has equal effective lengths about both centroidal axes. What is the smaller second moment of area governing ideal Euler buckling?"
+    },
+    "17": {
+      "q": "In one ideal Euler buckling plane, a reliable lateral restraint halves the effective length without other changes. What is the factor change in critical load?"
+    }
+  }
+}

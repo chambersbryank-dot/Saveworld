@@ -15,6 +15,7 @@ quiz (20 questions) and flashcards (20 cards) as JSON banks, Go Deeper, and a "N
 Course level: Additional Studies toolkit, How to solve it, the Solving Guide card, and the numbered APA 7 Sources list with
 in-body superscripts (in-body textbook references are plain text; the link lives only in Sources).
 """
+import collections
 import html
 import importlib
 import importlib.util
@@ -42,7 +43,7 @@ CC = FN.CC
 TERMS = FN.TERMS
 
 
-CAPTIONS_LINE = {'calc2', 'calc3', 'phys1', 'chem1'}  # courses whose film note is the captions line (Calculus I has its own builder)
+CAPTIONS_LINE = {'calc2', 'calc3', 'phys1', 'chem1', 'prog101'}  # courses whose film note is the captions line (Calculus I has its own builder)
 CAPTIONS = {
     'en': 'Captions for this lecture are available on YouTube.',
     'fr': 'Les sous-titres de ce cours sont disponibles sur YouTube.',
@@ -51,6 +52,17 @@ CAPTIONS = {
     'it': 'I sottotitoli di questa lezione sono disponibili su YouTube.',
     'he': 'הכתוביות להרצאה זו זמינות ב-YouTube.',
 }
+
+
+# Code and output boxes are styled by assets/courses.css (Dec 15 2026: no inline styles, Calc I card look)
+
+
+TICK = re.compile(r'`([^`]+)`')  # inline code in unit text: `x = 1`
+
+
+def code_html(code, cls='crs-code'):
+    """A code listing or its output, in the markup the course pages already use (ENGR 130, Dec 15 2026)."""
+    return f'<pre class="{cls}" dir="ltr"><code>{html.escape(code)}</code></pre>'
 
 
 def T(en, fr, es, ar, it, he):
@@ -163,6 +175,49 @@ def tex_slot(tex):
     return f'\x01EQ{len(TEX) - 1}\x01'
 
 
+
+# Dec 16 2026 (Chief of Staff review of Physics II): raw "X_L" subscripts in visible text become X<sub>L</sub>.
+# Only text nodes in <body> outside script/style/title/template/annotation/svg are touched, and never a word holding a URL.
+# a subscript is one capital with its lower-case/digit tail (v_A1, a_Gx) or a lower-case/digit run that stops at a capital (A_yB_y, nqv_dA)
+SUB_RE = re.compile(r'(?<=[A-Za-zΑ-Ωα-ωϕεθΦΔμ₀₁₂])_([A-Z]/[A-Z](?![A-Za-z])|[A-Z][a-z0-9]*|[a-z0-9]+)')  # r_B/A: B relative to A
+
+
+def sub_text(t):
+    return re.sub(r'\S+', lambda w: w.group(0) if re.search(r'https?:|www\.|[?&]v=|youtu|\.json|\.webp', w.group(0)) else SUB_RE.sub(r'<sub>\1</sub>', w.group(0)), t)
+
+
+def sub_html(s):
+    b = s.find('<body')
+    out, i, skip = [s[:b]], b, []
+    for m in re.finditer(r'<(/?)(script|style|title|template|annotation|svg|textarea)\b[^>]*>|<[^>]*>', s[b:]):
+        j = b + m.start()
+        if not skip:
+            out.append(sub_text(s[i:j]))
+        else:
+            out.append(s[i:j])
+        out.append(m.group(0))
+        i = b + m.end()
+        if m.group(2):
+            if m.group(1):
+                if skip and skip[-1] == m.group(2):
+                    skip.pop()
+            elif not m.group(0).endswith('/>'):
+                skip.append(m.group(2))
+    out.append(sub_text(s[i:]) if not skip else s[i:])
+    return ''.join(out)
+
+
+def sub_banks(banks):
+    for n, (quiz, cards) in banks.items():
+        for q in quiz:
+            for k in ('q', 'why'):
+                q[k] = sub_text(q[k])
+            if 'opts' in q:
+                q['opts'] = [sub_text(o) for o in q['opts']]
+        for c in cards:
+            c['f'], c['b'] = sub_text(c['f']), sub_text(c['b'])
+    return banks
+
 def render_tex(pages):
     if not TEX:
         return pages
@@ -204,7 +259,7 @@ def course_scripts(s, lang):
     pre = '' if lang == 'en' else '../'
     m = re.search(r'assets/courses\.js\?v=[^"]+" defer></script>', s)
     add = (f'<script src="{pre}assets/courses/nasa-film.js?v=20261209a" defer></script>'
-           f'<script src="{pre}assets/courses/check.js?v=20261204a" defer></script>')
+           f'<script src="{pre}assets/courses/check.js?v=20261228a" defer></script>')
     return s[:m.end()] + add + s[m.end():]
 
 
@@ -231,6 +286,14 @@ class Course:
         s = subprocess.run(['git', 'show', f'{self.CFG["base"]}:{p}'], capture_output=True, text=True, check=True).stdout
         for x, y in self.CFG.get('base_fix', []):  # fixes to the old page's own text (for example a source that does not say what it is cited for)
             s = s.replace(x, y)
+        for old, new in self.CFG.get('tex_fix', []):  # a corrected display equation: re-rendered with KaTeX (Dec 16 2026)
+            ann = '<annotation encoding="application/x-tex">' + html.escape(old, quote=False) + '</annotation>'
+            while ann in s:
+                i = s.index(ann)
+                a0 = s.rindex('<span class="katex-display">', 0, i)
+                b0 = s.index('</div>', i)
+                r = subprocess.run(['node', 'scripts/katex-render.cjs'], input=json.dumps([new]), capture_output=True, text=True, check=True, cwd=ROOT)
+                s = s[:a0] + json.loads(r.stdout)[0] + s[b0:]
         return s
 
     def labels(self, s):
@@ -252,10 +315,15 @@ class Course:
         H['fc'] = re.search(r'<h3>([^<]*)</h3><div class="crs-fc"', u).group(1)
         H['quiz'] = re.search(r'<h3>([^<]*)</h3><form class="crs-quiz"', u).group(1)
         H['back'] = re.search(r'<a class="sol-top-a" href="#top">(.*?)</a>', s).group(1)
+        m = re.search(r'<p(?: class="crs-out-lab")?><strong>([^<:]*):?</strong></p><pre class="crs-out"', s)
+        H['out'] = m.group(1) if m else ''  # "Output", on courses with code (ENGR 130)
         return H
 
     # ---------- films ----------
     def vid(self, fid, tier, why):
+        if fid not in self.CFG['films']:  # never guess a film's length or date (ENGR 130 reads them from film_meta.json)
+            raise SystemExit(f'film {fid}: no title/length/upload date yet; run .github/workflows/film-posters.yml '
+                             f'(needs the YOUTUBE_API_KEY secret) or fill scripts/courses/film_meta.json')
         title, source, secs, date = self.CFG['films'][fid]
         return {'tier': tier, 'id': fid, 'length': f'{secs // 60}:{secs % 60:02d}' if secs < 3600 else f'{secs // 3600}:{secs % 3600 // 60:02d}:{secs % 60:02d}',
                 'kind': 'mit', 'title': title, 'page': 'https://www.youtube.com/watch?v=' + fid, 'source': source, 'why': why, 'date': date}
@@ -281,6 +349,8 @@ class Course:
 
     def films_html(self, lang, n, vids):
         Lb = AW.LABELS[lang]
+        if not vids:
+            return ''
         v = vids[0]
         out = [f'<div class="crs-film-feature" id="u{n}-watch">{self.player(lang, v)}<h4>{E(Lb[v["tier"]])}</h4>'
                f'<p><a href="{EA(v["page"])}" rel="noopener" lang="en">{E(v["title"])}</a> ({E(AW._shared(lang, "in English"))})</p>'
@@ -298,7 +368,7 @@ class Course:
 
     # ---------- one unit ----------
     def unit(self, lang, n, u, s, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         a = s.index(f'<section class="crs-unit" id="u{n}"')
         b = s.index('</section></details>', a)
         x = s[a:b]
@@ -310,16 +380,21 @@ class Course:
             links = [f'<a href="#{pid}">{t(self.panel(pid)["short"])}</a>' for pid in u['refresh']]
             joined = links[0] if len(links) == 1 else (', '.join(links[:-1]) + L(self.CFG['and'], lang) + links[-1])
             ref = f'<p class="crs-refresh">{L(self.CFG["refresh"], lang).format(links=joined)}</p>'
-        vids = [self.vid(f, tier, why) for f, tier, why in u['films']]
+        # Dec 16 2026 (owner: keep building): a film whose length and date are not in yet is left out until they arrive, never guessed
+        vids = [self.vid(f, tier, why) for f, tier, why in u['films'] if f not in self.CFG.get('films_pending', ())]
         x = x[:k] + ref + self.films_html(lang, n, vids) + x[k:]
         # 2. objectives
         i = x.index('<ul class="crs-obj">')
         j = i + len(elem(x, i)) - len('</ul>')
         x = x[:j] + ''.join(f'<li>{t(o)}</li>' for o in u.get('obj_add', [])) + x[j:]
         # 3. roadmap + algebra before the worked examples
+        def alg(a):  # a code line, a multi-line listing, or a tuple mixing code (str, kept left to right) with words (L dict)
+            if isinstance(a, tuple):
+                return ' '.join(f'<bdi dir="ltr">{E(p)}</bdi>' if isinstance(p, str) else t(p) for p in a)
+            return code_html(a) if '\n' in a else f'<bdi dir="ltr">{E(a)}</bdi>'
         i = x.index(f'<h3>{H["worked"]}</h3>')
         road = (f'<h3>{t(LAB["roadmap"])}</h3><p>{t(LAB["roadmap_lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(r)}</li>' for r in u['roadmap']) +
-                f'</ol><h3>{t(LAB["algebra"])}</h3><ul class="crs-how">' + ''.join(f'<li><bdi dir="ltr">{E(a)}</bdi></li>' for a in u['algebra']) + '</ul>')
+                f'</ol><h3>{t(self.lab("algebra"))}</h3><ul class="crs-how">' + ''.join(f'<li>{alg(a)}</li>' for a in u['algebra']) + '</ul>')
         x = x[:i] + road + x[i:]
         # 4. extra worked examples + Try it, after the last worked card
         cards = [m.start() for m in re.finditer(r'<div class="crs-card crs-worked">', x)]
@@ -328,15 +403,20 @@ class Course:
         add = []
         for kk, w in enumerate(u.get('worked_add', []), k0 + 1):
             add.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{H["ex"]}{n}.{kk}</strong> {t(w["q"])}</p>'
-                       f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in w['steps']) +
-                       f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(w["a"])}</p></details></div>')
+                       + (code_html(w['code']) if w.get('code') else '') +
+                       f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in w['steps']) + '</ol>'
+                       + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(w['out'], 'crs-out') + '</div>' if w.get('out') else '') +
+                       f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(w["a"])}</p></details></div>')
         ti = u['tryit']
         add.append(f'<h3>{t(LAB["tryit"])}</h3><div class="crs-card crs-worked crs-tryit"><p class="crs-q">{t(ti["q"])}</p>'
+                   + (code_html(ti['code']) if ti.get('code') else '') +
                    f'<p>{t(LAB["tryit_lead"])}</p><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['given']) +
                    f'<li>{t(LAB["your_turn"])} …</li></ol>'
                    f'<details><summary class="btn">{t(LAB["hint"])}</summary><p>{t(ti["hint"])}</p></details>'
-                   f'<details><summary class="btn">{t(LAB["full"])}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['sol']) +
-                   f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(ti["a"])}</p></details></div>')
+                   f'<details><summary class="btn">{t(LAB["full"])}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in ti['sol']) + '</ol>'
+                   + (code_html(ti['sol_code']) if ti.get('sol_code') else '')
+                   + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(ti['out'], 'crs-out') + '</div>' if ti.get('out') else '') +
+                   f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(ti["a"])}</p></details></div>')
         x = x[:last] + ''.join(add) + x[last:]
         # 5. practice: a hint on every existing problem, then the new problems
         i = x.index('<ol class="crs-prac">')
@@ -366,21 +446,39 @@ class Course:
         i2 = x.index('<form class="crs-quiz"')
         form = elem(x, i2)
         sec = u['sec']
-        src, srcname = self.osx(sec)[1], f'{self.CFG["book"]["name"]}, {sec}'
+        src, srcname = self.sec_src(sec)
         quiz = []
         for f in re.finditer(r'<fieldset data-ok="(\d+)">(.*?)</fieldset>', form, re.S):
             body = f.group(2)
             q = re.sub(r'^\s*(?:<bdi[^>]*>)?\d+(?:</bdi>)?[.)]\s*', '', re.search(r'<legend>(.*?)</legend>', body, re.S).group(1))
             opts = re.findall(r'<label><input[^>]*>\s*(.*?)</label>', body, re.S)
             why = re.search(r'<p class="crs-why"[^>]*>(.*?)</p>', body, re.S).group(1)
+            k1 = len(quiz) + 1
+            s1 = u.get('quiz_sec', {}).get(k1)  # Dec 16 2026: an original question can cite its own section
+            q_src, q_name = (self.sec_src(s1) if s1 else (src, srcname))
+            why_t = L(u['quiz_why'][k1], lang) if k1 in u.get('quiz_why', {}) else h2t(why, lang)
             quiz.append({'type': 'mc', 'topic': L(u['title'], lang), 'q': h2t(q, lang), 'opts': [h2t(o, lang) for o in opts],
-                         'ok': int(f.group(1)), 'why': h2t(why, lang), 'src': src, 'srcName': srcname})
-        for qq in u['quiz_add']:
+                         'ok': int(f.group(1)), 'why': why_t, 'src': q_src, 'srcName': q_name})
+        for j, qq in enumerate(u['quiz_add']):
             s2 = qq.get('sec') or sec
+            q_src, q_name = self.sec_src(s2)
             item = {'type': qq['type'], 'topic': L(u['title'], lang), 'q': iso(L(qq['q'], lang), lang), 'ok': qq['ok'],
-                    'why': iso(L(qq['why'], lang), lang), 'src': self.osx(s2)[1], 'srcName': f'{self.CFG["book"]["name"]}, {s2}'}
+                    'why': iso(L(qq['why'], lang), lang), 'src': q_src, 'srcName': q_name}
             if qq['type'] == 'mc':
                 item['opts'] = [iso(L(o, lang), lang) for o in qq['opts']]
+                if self.CFG.get('spread_ok'):
+                    # Dec 16 2026 (Chief of Staff review): the unit files list the right answer first; spread it over
+                    # the positions so a printed quiz does not give it away. Same rotation in every language.
+                    k = len(item['opts'])
+                    pos = (j + n) % k
+                    if self.CFG['spread_ok'] == 'balance':
+                        # Dec 17 2026 (pre-review checklist): count the unit's original questions too and give each new one
+                        # the least-used position (ties in the rotation order above), so the unit as a whole is spread.
+                        used = collections.Counter(q['ok'] for q in quiz if q['type'] == 'mc' and len(q['opts']) == k)
+                        pos = min(((pos + t) % k for t in range(k)), key=lambda x: used[x])
+                    sh = (pos - item['ok']) % k
+                    item['opts'] = item['opts'][-sh:] + item['opts'][:-sh] if sh else item['opts']
+                    item['ok'] = (item['ok'] + sh) % k
             quiz.append(item)
         for q in quiz:
             if q['type'] == 'mc':
@@ -419,12 +517,26 @@ class Course:
         slug = self.CFG['book'].get('slug', {}).get(sec) or (sec.replace('.', '-') + '-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-'))
         return (f'{self.CFG["book"]["short"]}, {sec} {title}', self.CFG['book']['pages'] + slug)
 
+    def sec_src(self, sec):
+        """a quiz item's source: a section of the course book, or ('book key', section) in another book -> (url, name)"""
+        if isinstance(sec, tuple):
+            B = self.CFG['other_books'][sec[0]]
+            return self.osx_any(sec)[1], f'{B.get("name", B["short"])}, {sec[1]}'
+        if sec.startswith('https://'):  # Dec 16 2026 (Circuits): a topic the course book does not cover cites a free lecture in CFG['web']
+            W = self.CFG['web'][sec]
+            return sec, f'{W[3].split("]. ", 1)[-1]}, {W[2]}'
+        return self.osx(sec)[1], f'{self.CFG["book"]["name"]}, {sec}'
+
+    def lab(self, k):
+        """a fixed label, or the course's own (ENGR 130: "Python you need" for "Algebra you need")"""
+        return self.CFG.get('lab', {}).get(k, LAB[k])
+
     def panel(self, pid):
         return [p for p in self.PANELS if p['id'] == pid][0]
 
     # ---------- course level ----------
     def toolkit(self, lang, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         C = self.CFG['toolkit']
         tid = C['id']
         out = [f'<div class="sp-fold sp-hub sp-stick" data-stick="calc"><details class="crs-fold" id="{tid}"><summary class="btn">'
@@ -432,12 +544,15 @@ class Course:
         for p in self.PANELS:
             b = [f'<details class="crs-deeper crs-tk" id="{p["id"]}"><summary class="btn"><h3>{t(p["title"])}</h3></summary><div class="crs-tk-body">']
             b += [f'<p>{t(e)}</p>' for e in p['explain']]
-            b.append(f'<h4>{t(LAB["key"])}</h4><figure class="crs-eq"><div class="crs-math">{tex_slot(p["tex"])}</div><p class="crs-eqtext" dir="ltr">{E(p["textx"])}</p></figure>')
+            if p.get('tex'):  # a panel about code (ENGR 130) has no key formula
+                b.append(f'<h4>{t(LAB["key"])}</h4><figure class="crs-eq"><div class="crs-math">{tex_slot(p["tex"])}</div><p class="crs-eqtext" dir="ltr">{E(p["textx"])}</p></figure>')
             b.append(f'<h4>{H["worked"]}</h4>')
             for k, e in enumerate(p['examples'], 1):
                 b.append(f'<div class="crs-card crs-worked"><p class="crs-q"><strong>{t(LAB["ex"])} <bdi dir="ltr">{k}</bdi></strong> {t(e["q"])}</p>'
-                         f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in e['steps']) +
-                         f'</ol><p class="crs-ans"><strong>{H["ans"]}</strong> {t(e["a"])}</p></details></div>')
+                         + (code_html(e['code']) if e.get('code') else '') +
+                         f'<details><summary class="btn">{H["steps"]}</summary><ol>' + ''.join(f'<li>{t(st)}</li>' for st in e['steps']) + '</ol>'
+                         + (f'<div class="crs-ans crs-outbox"><p class="crs-out-lab"><strong>{H["out"]}:</strong></p>' + code_html(e['out'], 'crs-out') + '</div>' if e.get('out') else '') +
+                         f'<p class="crs-ans"><strong>{H["ans"]}</strong> {t(e["a"])}</p></details></div>')
             b.append(f'<h4>{H["prac"]}</h4><p>{H["work"]}</p><ol class="crs-prac">')
             for q, hnt, ans in p['practice']:
                 b.append(f'<li><p>{t(q)}</p><details><summary class="btn">{t(LAB["hint"])}</summary><p>{t(hnt)}</p></details>'
@@ -446,7 +561,7 @@ class Course:
             m1, m2 = p['mistake']
             b.append(f'<ul class="crs-mis"><li><p><span class="crs-x">{t(LAB["mis"])}</span> {t(m1)}</p><p><span class="crs-ok">{t(LAB["fix"])}</span> {t(m2)}</p></li></ul>')
             nm, url = self.osx_any(p['read'])
-            b.append(f'<p class="crs-tk-deeper"><strong>{t(LAB["deeper_tb"])}:</strong> <a href="{EA(url)}" rel="noopener">{E(nm)}</a>{t(LAB["eng"])}.</p>')
+            b.append(f'<p class="crs-tk-deeper"><strong>{t(self.lab("deeper_tb"))}:</strong> <a href="{EA(url)}" rel="noopener">{E(nm)}</a>{t(LAB["eng"])}.</p>')
             b.append('</div></details>')
             out.append(''.join(b))
         out.append(f'</section></details><p class="sol-top"><a class="sol-top-a" href="#top">{H["back"]}</a></p></div>')
@@ -464,7 +579,7 @@ class Course:
         return self.osx(ref)
 
     def how(self, lang, H):
-        t = lambda x: E(L(x, lang))  # noqa: E731
+        t = lambda x: TICK.sub(r'<bdi dir="ltr">\1</bdi>', E(L(x, lang)))  # noqa: E731  `code` stays left to right, untouched by French spacing
         C = self.CFG['how']
         body = f'<p>{t(C["lead"])}</p><ol class="crs-how">' + ''.join(f'<li>{t(x)}</li>' for x in C['steps']) + '</ol>'
         body += f'<p>{t(C["after"])}</p>'
@@ -517,7 +632,7 @@ class Course:
             assert url in WEB, 'no Sources entry for ' + url
             who, yr, title, desc, lic = WEB[url]
             def ent():
-                bib = f'{who}. ({yr}). <i>{html.escape(title)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
+                bib = f'{who.rstrip(".")}. ({yr}). <i>{html.escape(title)}</i>{" " + desc if desc else ""}. {FN.A(url)}'
                 ln = f' {tr["lic"]}: <a href="{CC}" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 4.0</bdi></a>.' if lic == 'ccncsa' else ''
                 if lic == 'ccncsa3':
                     ln = f' {tr["lic"]}: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/us/" rel="noopener license"><bdi dir="ltr">CC BY-NC-SA 3.0</bdi></a>.'
@@ -530,7 +645,7 @@ class Course:
                 url = f'https://www.youtube.com/watch?v={vid}'
                 series = re.sub(r', MIT OpenCourseWare$', '', source)
                 who, plat = self.CFG['film_who'](source)
-                bib = f'{who} ({FN.short_date(date)}). <i>{html.escape(title)}</i> [Video]. {plat}. {FN.A(url)}'
+                bib = f'{who.rstrip(".")}. ({FN.short_date(date)}). <i>{html.escape(title)}</i> [Video]. {plat}. {FN.A(url)}'
                 fm = next((m for k, m in self.CFG.get('film_meta', {}).items() if k in source), None)
                 if fm:  # a series with its own license and terms (for example Open Yale Courses)
                     return (f'<span class="crs-bib">{FN.ltr(bib)}</span> '
@@ -642,16 +757,8 @@ class Course:
         for t, d in self.CFG.get('gloss_add', []):
             if key(E(L(t, lang))) not in have:
                 pairs.append((E(L(t, lang)), E(L(d, lang))))
-        pairs.sort(key=lambda p: key(p[0]))
-        out, cur = ['<dl class="crs-gl">'], None
-        for dt, dd in pairs:
-            ch = key(dt)[:1].upper()
-            if ch != cur:
-                out.append(f'<div class="crs-gl-ltr">{ch}</div>')
-                cur = ch
-            out.append(f'<div class="crs-gl-row"><dt>{dt}</dt><dd>{dd}</dd></div>')
-        out.append('</dl>')
-        return s[:a] + ''.join(out) + s[b:]
+        from glossary_dl import glossary_dl  # the shared AERO 101 form (Dec 14 2026)
+        return s[:a] + glossary_dl(pairs) + s[b:]
 
     # ---------- whole page ----------
     def build(self, lang):
@@ -659,16 +766,25 @@ class Course:
         # Speed (as Calculus I, Dec 7): closed sections get display:none, so they cost no style/layout work at load
         if 'id="crs-closed-skip"' not in s:
             s = s.replace('</head>', CLOSED_SKIP + '</head>', 1)
+        hook = __import__('courses.' + self.CFG['hook'], fromlist=['pre']) if self.CFG.get('hook') else None
+        if hook:  # course-specific steps on the old page (ENGR 130: scripts/courses/prog101_ux.py), without its empty Sources list
+            s = hook.pre(s, lang, ROOT, sources=False)
         s = course_scripts(s, lang)
         H = self.labels(s)
         banks = {}
         for n, u in enumerate(self.UNITS, 1):
+            if u is None and self.CFG.get('partial'):  # built in batches (ENGR 130): a unit not written yet stays as it is
+                continue
             if u is None:  # draft run only
                 a = s.index(f'<section class="crs-unit" id="u{n}"')
                 b = s.index('</section></details>', a)
                 s = s[:a] + re.sub(r'<div class="crs-lec">.*?</div>', '', s[a:b], flags=re.S) + s[b:]
                 continue
             s, quiz, cards = self.unit(lang, n, u, s, H)
+            # Dec 17 2026: exact fixes to flashcards that come from the base page (a front repeated in another card or unit):
+            # CFG['fix_cards'] = {(unit, lang): {card index: (new front, new back or None)}}
+            for k_, (f_, b_) in self.CFG.get('fix_cards', {}).get((n, lang), {}).items():
+                cards[k_] = {'f': f_, 'b': b_ if b_ is not None else cards[k_]['b']}
             banks[n] = (quiz, cards)
         # toolkit before the course tools bar, How to solve it after Readings, guide card in Readings
         tk = self.toolkit(lang, H)
@@ -684,11 +800,23 @@ class Course:
         s = s[:k] + self.guide_card(lang) + s[k:]
         s = self.glossary(s, lang)
         s, nsrc, ncit = self.footnotes(lang, s)
+        if self.CFG.get('ux'):  # the Calculus I master design (scripts/course_ux.py), when the course has it switched on
+            import course_ux
+            s, st = course_ux.apply(s, lang, self.CFG['ux'])
+            nsrc, ncit = st['sources'], st['citations']
+        if hook and hasattr(hook, 'post'):
+            s = hook.post(s, lang, ROOT)
+        for a_, b_ in self.CFG.get('fix_text', []):  # Dec 16 2026: exact fixes to text that comes from the base page (e.g. banner formulas)
+            s = s.replace(a_, b_)
+        if self.CFG.get('subs'):
+            s, banks = sub_html(s), sub_banks(banks)
         return s, banks, nsrc, ncit
 
     def run(self, write=True):
         pages, allbanks = {}, {}
-        for lang in LANGS:
+        # English first (owner, Dec 16 2026): TPLUS_LANGS=en builds only the English page; the other pages are left as they are
+        langs = [x for x in os.environ.get('TPLUS_LANGS', ' '.join(LANGS)).split() if x in LANGS]
+        for lang in langs:
             s, banks, nsrc, ncit = self.build(lang)
             pages[lang] = s
             allbanks[lang] = banks
@@ -702,6 +830,12 @@ class Course:
         os.makedirs(f'assets/courses/{self.cid}', exist_ok=True)
         for lang, s in pages.items():
             p = self.page if lang == 'en' else f'{lang}/{self.page}'
+            if self.CFG.get('css_v'):
+                # Dec 16 2026: a course added to the shared course-id lists needs the new stylesheet versions;
+                # css_v is one version for both stylesheets, or a dict {file: version} to match Calc I exactly
+                cv = self.CFG['css_v'] if isinstance(self.CFG['css_v'], dict) else {'courses.css': self.CFG['css_v'], 'mobile-fix.css': self.CFG['css_v']}
+                for f_, v_ in cv.items():
+                    s = re.sub(r'(assets/' + re.escape(f_) + r'\?v=)\w+', r'\g<1>' + v_, s)
             open(p, 'w', encoding='utf8').write(s)
             for n, (quiz, cards) in allbanks[lang].items():
                 with open(f'assets/courses/{self.cid}/u{n}.{lang}.json', 'w', encoding='utf8') as f:

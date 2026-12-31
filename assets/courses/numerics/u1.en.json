@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "An exact value is 50 and an approximation is 49. The relative error is…",
+      "opts": [
+        "0.05",
+        "0.98",
+        "1",
+        "0.02"
+      ],
+      "ok": 3,
+      "why": "|49 − 50|/50 = 0.02.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Machine epsilon in double precision is…",
+      "opts": [
+        "2⁻⁵²",
+        "2⁻²³",
+        "2⁻⁶⁴",
+        "10⁻³²"
+      ],
+      "ok": 0,
+      "why": "It is about 2.22 × 10⁻¹⁶, the gap between 1 and the next larger number.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "About how many significant digits does single precision store?",
+      "opts": [
+        "16",
+        "7",
+        "32",
+        "3"
+      ],
+      "ok": 1,
+      "why": "Its machine epsilon is 1.19 × 10⁻⁷.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Why can’t a computer store 0.1 exactly in binary floating point?",
+      "opts": [
+        "It is smaller than machine epsilon",
+        "It is a negative power of ten",
+        "Its binary expansion never ends",
+        "Its value overflows the memory"
+      ],
+      "ok": 2,
+      "why": "Only fractions whose denominator is a power of 2 end in binary.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Catastrophic cancellation happens when you…",
+      "opts": [
+        "subtract two nearly equal numbers",
+        "divide by a power of two",
+        "multiply two small numbers",
+        "add two large positive numbers"
+      ],
+      "ok": 0,
+      "why": "The leading digits cancel and the rounded digits are what is left.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Which rewriting avoids cancellation in √(x + 1) − √x for large x?",
+      "opts": [
+        "1/(√(x + 1) − √x)",
+        "√(2x + 1)",
+        "1/(√(x + 1) + √x)",
+        "√(x + 1) × √x"
+      ],
+      "ok": 2,
+      "why": "Multiply and divide by the sum; the new form only adds.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Truncation error comes from…",
+      "opts": [
+        "storing numbers in binary",
+        "using the wrong units",
+        "stopping an infinite process early",
+        "reading an instrument badly"
+      ],
+      "ok": 2,
+      "why": "Cutting off a Taylor series is the classic case.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "The error of e^x ≈ 1 + x for small x is about…",
+      "opts": [
+        "x",
+        "1/x",
+        "x³",
+        "x²/2"
+      ],
+      "ok": 3,
+      "why": "It is the first dropped term of the Taylor series.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "With e^x ≈ 1 + x at x = 0.01, the error is about…",
+      "opts": [
+        "1 × 10⁻²",
+        "1 × 10⁻⁶",
+        "5 × 10⁻⁵",
+        "5 × 10⁻³"
+      ],
+      "ok": 2,
+      "why": "0.01²/2 = 5 × 10⁻⁵.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "An approximation has a relative error of 3 × 10⁻⁵. About how many significant digits can you trust?",
+      "opts": [
+        "1 to 2",
+        "9 to 10",
+        "15 to 16",
+        "4 to 5"
+      ],
+      "ok": 3,
+      "why": "A relative error of 10⁻⁵ means about 5 digits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "When is relative error not defined?",
+      "opts": [
+        "When the numbers are very large",
+        "When the exact value is 0",
+        "When the exact value is negative",
+        "When the units are not SI"
+      ],
+      "ok": 1,
+      "why": "It divides by the size of the exact value.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "What does 0.1 + 0.2 − 0.3 give in double precision?",
+      "opts": [
+        "Exactly 0.1",
+        "Exactly 0",
+        "An error message",
+        "A tiny nonzero number"
+      ],
+      "ok": 3,
+      "why": "It is about 5.55 × 10⁻¹⁷, because the inputs were already rounded.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Switching from double to single precision changes the memory used for each number by a factor of…",
+      "opts": [
+        "1",
+        "1/2",
+        "1/4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "Double uses 64 bits and single uses 32 bits.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "In double precision, what is 1 + 10⁻²⁰?",
+      "opts": [
+        "0",
+        "Exactly 1",
+        "10⁻²⁰",
+        "1.00000000000000000001"
+      ],
+      "ok": 1,
+      "why": "10⁻²⁰ is far below machine epsilon, so the sum rounds back to 1.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "A sum of the first n terms of a series has an error of 10⁻⁴ from truncation and 10⁻¹⁵ from rounding. What helps most?",
+      "opts": [
+        "Using fewer terms",
+        "Rounding each term first",
+        "Adding more terms",
+        "Using higher precision"
+      ],
+      "ok": 2,
+      "why": "Truncation error is the larger one, so attack it first.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "The Taylor series of f about x uses the values of…",
+      "opts": [
+        "f and its derivatives at x",
+        "f at many scattered points",
+        "the integrals of f from 0 to x",
+        "the roots of f near x"
+      ],
+      "ok": 0,
+      "why": "Each term is a derivative at x times a power of h.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "An exact length is 2.000 m and a computed one is 2.004 m. The absolute error is…",
+      "opts": [
+        "0.004 m",
+        "0.002 m",
+        "2.002 m",
+        "0.4 m"
+      ],
+      "ok": 0,
+      "why": "It is |2.004 − 2.000|, in the units of the quantity.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "Two numbers agree to 12 digits. You subtract them in 16-digit arithmetic. About how many correct digits are left?",
+      "opts": [
+        "4",
+        "12",
+        "16",
+        "28"
+      ],
+      "ok": 0,
+      "why": "16 − 12 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "NOAA’s 3 km test run used 32-bit numbers for the atmospheric dynamics. What is the main benefit?",
+      "opts": [
+        "A longer Taylor series",
+        "Less memory and usually faster runs",
+        "No rounding error at all",
+        "More correct digits in each result"
+      ],
+      "ok": 1,
+      "why": "Each 32-bit number takes half the space of a 64-bit one.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Errors, Floating-Point Numbers and Taylor Series",
+      "q": "How many times bigger is single-precision epsilon than double-precision epsilon?",
+      "opts": [
+        "2²³",
+        "10³",
+        "2",
+        "2²⁹"
+      ],
+      "ok": 3,
+      "why": "2⁻²³/2⁻⁵² = 2²⁹, about 540 million.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Absolute error formula",
+      "b": "|approximate − exact|."
+    },
+    {
+      "f": "Relative error formula",
+      "b": "|approximate − exact|/|exact|, when the exact value is not 0."
+    },
+    {
+      "f": "Machine epsilon, double precision",
+      "b": "2⁻⁵² ≈ 2.22 × 10⁻¹⁶."
+    },
+    {
+      "f": "Machine epsilon, single precision",
+      "b": "2⁻²³ ≈ 1.19 × 10⁻⁷."
+    },
+    {
+      "f": "Digits in double precision",
+      "b": "About 16."
+    },
+    {
+      "f": "Digits in single precision",
+      "b": "About 7."
+    },
+    {
+      "f": "Catastrophic cancellation",
+      "b": "Loss of digits when two nearly equal numbers are subtracted."
+    },
+    {
+      "f": "Cure for cancellation",
+      "b": "Rewrite the formula so that it adds instead of subtracting."
+    },
+    {
+      "f": "Truncation error",
+      "b": "Error from stopping an infinite process early."
+    },
+    {
+      "f": "Rounding error",
+      "b": "Error from storing a number with limited digits."
+    },
+    {
+      "f": "Taylor series, first three terms",
+      "b": "f(x) + h f′(x) + (h²/2) f″(x)."
+    },
+    {
+      "f": "First dropped term",
+      "b": "A good error estimate when the terms shrink quickly."
+    },
+    {
+      "f": "Why 0.1 is not exact",
+      "b": "Its binary expansion never ends."
+    },
+    {
+      "f": "0.1 + 0.2 − 0.3 in double precision",
+      "b": "About 5.55 × 10⁻¹⁷."
+    },
+    {
+      "f": "IEEE 754",
+      "b": "The standard for floating-point numbers."
+    },
+    {
+      "f": "Bits in a double-precision number",
+      "b": "64."
+    },
+    {
+      "f": "Bits in a single-precision number",
+      "b": "32."
+    },
+    {
+      "f": "Error of e^0.1 ≈ 1.1",
+      "b": "0.00517."
+    },
+    {
+      "f": "Relative error of 22/7 for π",
+      "b": "4.02 × 10⁻⁴."
+    },
+    {
+      "f": "Relative error of 10⁻⁵ means",
+      "b": "About 5 significant digits are right."
+    }
+  ]
+}

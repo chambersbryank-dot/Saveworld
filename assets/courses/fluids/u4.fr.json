@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Le théorème de transport de Reynolds relie…",
+      "opts": [
+        "l’écoulement laminaire à l’écoulement turbulent",
+        "le taux de variation d’un système à un volume de contrôle",
+        "la viscosité à la température",
+        "la pression à la profondeur dans un fluide au repos"
+      ],
+      "ok": 1,
+      "why": "Il reformule des lois écrites pour une masse fixe afin de les utiliser sur une région fixe de l’espace.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "En régime permanent, la quantité de mouvement contenue dans un volume de contrôle…",
+      "opts": [
+        "ne varie pas dans le temps",
+        "est égale au débit massique",
+        "augmente à un rythme constant",
+        "est toujours nulle"
+      ],
+      "ok": 0,
+      "why": "Permanent signifie indépendant du temps : seul compte donc le flux à travers la surface.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un jet avec ρ = 1000 kg/m³, Q = 0.020 m³/s et V = 15 m/s frappe de face une plaque plane fixe. La force est de…",
+      "opts": [
+        "4500 N",
+        "3000 N",
+        "30 N",
+        "300 N"
+      ],
+      "ok": 3,
+      "why": "F = ρQV = 1000 × 0.020 × 15 = 300 N.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Une aube fixe dévie le même jet de 180°. Par rapport à la plaque plane, la force est…",
+      "opts": [
+        "identique",
+        "nulle",
+        "deux fois plus petite",
+        "deux fois plus grande"
+      ],
+      "ok": 3,
+      "why": "1 − cos 180° = 2. L’eau repart avec sa quantité de mouvement inversée.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Quelle grandeur est un vecteur ?",
+      "opts": [
+        "L’énergie cinétique",
+        "La pression",
+        "Le flux de quantité de mouvement",
+        "Le débit volumique"
+      ],
+      "ok": 2,
+      "why": "La quantité de mouvement a une direction : résolvez donc l’équation composante par composante.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Quelle pression faut-il utiliser pour les forces sur un coude entouré d’air libre ?",
+      "opts": [
+        "Une pression nulle",
+        "La pression relative",
+        "La pression de vapeur",
+        "La pression d’arrêt"
+      ],
+      "ok": 1,
+      "why": "L’atmosphère agit tout autour du coude et s’annule ; il reste la pression relative.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un jet à 30 m/s rencontre une aube qui s’éloigne à 10 m/s. La vitesse de l’eau par rapport à l’aube est de…",
+      "opts": [
+        "30 m/s",
+        "20 m/s",
+        "10 m/s",
+        "40 m/s"
+      ],
+      "ok": 1,
+      "why": "V − U = 30 − 10 = 20 m/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Une roue Pelton idéale donne sa puissance maximale quand la vitesse des augets est…",
+      "opts": [
+        "le double de la vitesse du jet",
+        "la moitié de la vitesse du jet",
+        "égale à la vitesse du jet",
+        "nulle"
+      ],
+      "ok": 1,
+      "why": "La puissance varie comme (V − U)U, maximale pour U = V/2.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un auget Pelton maintenu immobile sous un jet subit une grande force mais fournit…",
+      "opts": [
+        "la moitié de la puissance maximale",
+        "la puissance maximale",
+        "une puissance nulle",
+        "une puissance négative"
+      ],
+      "ok": 2,
+      "why": "La puissance est la force multipliée par la vitesse de l’auget, et cette vitesse est nulle.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Dans l’équation d’Euler des turbomachines, la variation de quelle grandeur crée le couple ?",
+      "opts": [
+        "le moment cinétique",
+        "la charge d’altitude",
+        "la tension superficielle",
+        "la masse volumique du fluide"
+      ],
+      "ok": 0,
+      "why": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>), où V<sub>θ</sub> est la vitesse tangentielle.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "L’eau entre dans une roue de pompe sans rotation. L’équation d’Euler pour le couple devient…",
+      "opts": [
+        "T = ṁ r₂V<sub>θ2</sub>",
+        "T = 0",
+        "T = ṁ r₁V<sub>θ1</sub>",
+        "T = ṁ V<sub>θ2</sub>/r₂"
+      ],
+      "ok": 0,
+      "why": "Avec V<sub>θ1</sub> = 0, il ne reste que le terme de sortie.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "La vitesse d’un jet double à section égale. La force sur une plaque plane fixe devient…",
+      "opts": [
+        "identique",
+        "2 fois plus grande",
+        "8 fois plus grande",
+        "4 fois plus grande"
+      ],
+      "ok": 3,
+      "why": "F = ρAV², car le débit et la vitesse doublent tous les deux.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un jet est dévié de 60° par une aube fixe. La force le long du jet, en fraction de ρQV, vaut…",
+      "opts": [
+        "1.50",
+        "1.00",
+        "0.50",
+        "0.87"
+      ],
+      "ok": 2,
+      "why": "1 − cos 60° = 0.50.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "L’eau sort d’une buse plus vite qu’elle n’y entre. L’équation de quantité de mouvement dit que la force nette sur l’eau est dirigée…",
+      "opts": [
+        "droit vers le bas",
+        "nulle part, car elle est nulle",
+        "dans le sens de l’écoulement",
+        "à l’opposé de l’écoulement"
+      ],
+      "ok": 2,
+      "why": "L’eau gagne de la quantité de mouvement dans le sens de l’écoulement ; la force nette a donc ce sens.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Pourquoi construit-on des massifs d’ancrage aux coudes des grandes conduites d’eau ?",
+      "opts": [
+        "Pour empêcher l’eau de geler",
+        "Pour augmenter le débit",
+        "Pour résister aux forces de pression et de quantité de mouvement",
+        "Pour réduire la viscosité de l’eau"
+      ],
+      "ok": 2,
+      "why": "Changer la direction de l’écoulement exige une force, que fournissent le sol et le massif.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Dans une analyse par volume de contrôle, les forces que l’on additionne agissent sur…",
+      "opts": [
+        "la seule surface d’entrée",
+        "le fluide loin en aval",
+        "la seule paroi de la conduite",
+        "la matière contenue dans le volume de contrôle"
+      ],
+      "ok": 3,
+      "why": "ΣF comprend le poids, la pression sur les sections coupées et la force d’appui.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un arroseur de jardin tourne. Quelle grandeur l’eau qui sort des bras emporte-t-elle avec elle pour cela ?",
+      "opts": [
+        "le moment cinétique",
+        "la vapeur",
+        "la tension superficielle",
+        "la pression statique"
+      ],
+      "ok": 0,
+      "why": "La réaction à cette variation est un couple sur les bras.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Le débit massique pour ρ = 1000 kg/m³, A = 0.010 m² et V = 3.0 m/s est de…",
+      "opts": [
+        "0.030 kg/s",
+        "30 kg/s",
+        "3.0 kg/s",
+        "300 kg/s"
+      ],
+      "ok": 1,
+      "why": "ṁ = ρAV = 1000 × 0.010 × 3.0 = 30 kg/s.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "Un auget Pelton réel dévie le jet d’environ 165°, et non de 180°, afin que l’eau…",
+      "opts": [
+        "évite l’auget suivant",
+        "reste au repos",
+        "gagne en viscosité",
+        "atteigne la pression de vapeur"
+      ],
+      "ok": 0,
+      "why": "Un retournement complet projetterait l’eau sur le dos de l’auget suivant.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Quantité de mouvement intégrale : jets, aubes, coudes et turbines",
+      "q": "D’après la description du DOE, le stockage par pompage fonctionne comme une batterie, car il…",
+      "opts": [
+        "stocke de la charge électrique dans le réservoir",
+        "garde de l’eau chaude dans des cuves isolées",
+        "sépare l’eau en hydrogène et en oxygène",
+        "pompe l’eau vers le haut pour stocker de l’énergie"
+      ],
+      "ok": 3,
+      "why": "L’eau monte quand la demande est faible et redescend par les turbines quand la demande est forte.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Le théorème de transport de Reynolds en mots",
+      "b": "Taux de variation du système = taux de variation dans le volume de contrôle + flux sortant net à travers sa surface."
+    },
+    {
+      "f": "Équation de quantité de mouvement en régime permanent",
+      "b": "ΣF = Σ(ṁV)<sub>out</sub> − Σ(ṁV)<sub>in</sub>"
+    },
+    {
+      "f": "Débit massique",
+      "b": "ṁ = ρAV = ρQ"
+    },
+    {
+      "f": "Force d’un jet frappant de face une plaque plane",
+      "b": "F = ρQV = ρAV²"
+    },
+    {
+      "f": "Force d’un jet dévié d’un angle θ par une aube fixe",
+      "b": "F = ρQV(1 − cos θ), le long du jet."
+    },
+    {
+      "f": "Force d’un jet sur une roue à aubes mobiles",
+      "b": "F = ρQ(V − U)(1 − cos β), avec Q le débit total du jet, car l’auget suivant reçoit ce qu’un auget laisse passer."
+    },
+    {
+      "f": "Vitesse relative sur une aube mobile",
+      "b": "V − U : vitesse du jet moins vitesse de l’aube."
+    },
+    {
+      "f": "Meilleure vitesse des augets Pelton",
+      "b": "U = V/2"
+    },
+    {
+      "f": "Puissance fournie par une aube mobile",
+      "b": "P = F × U"
+    },
+    {
+      "f": "Puissance transportée par un jet",
+      "b": "½ρQV²"
+    },
+    {
+      "f": "Équation d’Euler des turbomachines",
+      "b": "T = ṁ(r₂V<sub>θ2</sub> − r₁V<sub>θ1</sub>)"
+    },
+    {
+      "f": "Puissance sur l’arbre à partir du couple",
+      "b": "P = Tω, avec ω en rad/s."
+    },
+    {
+      "f": "Forces dans le bilan d’un coude de conduite",
+      "b": "Pression sur les faces d’entrée et de sortie, poids et force d’appui."
+    },
+    {
+      "f": "Pourquoi utiliser la pression relative sur un coude de conduite ?",
+      "b": "La pression atmosphérique agit tout autour et s’annule."
+    },
+    {
+      "f": "Volume de contrôle",
+      "b": "Une région choisie de l’espace que le fluide peut traverser."
+    },
+    {
+      "f": "Surface de contrôle",
+      "b": "La frontière d’un volume de contrôle."
+    },
+    {
+      "f": "Turbine à action",
+      "b": "Une turbine entraînée par des jets à la pression atmosphérique, comme une roue Pelton."
+    },
+    {
+      "f": "Turbine à réaction",
+      "b": "Une turbine dont la roue est remplie d’eau sous pression, comme une Francis ou une Kaplan."
+    },
+    {
+      "f": "Dévier un jet de 180°",
+      "b": "Double la force par rapport à une plaque plane : 2ρQV."
+    },
+    {
+      "f": "Première étape de tout problème de quantité de mouvement",
+      "b": "Dessinez le volume de contrôle et indiquez chaque force et chaque flux qui le traverse."
+    }
+  ]
+}

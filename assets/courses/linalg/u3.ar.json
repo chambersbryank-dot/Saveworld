@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "حاصل ضرب مصفوفة ⁦2 × 3⁩ في مصفوفة ⁦3 × 5⁩ هو…",
+      "opts": [
+        "⁦2 × 5⁩",
+        "⁦3 × 3⁩",
+        "⁦5 × 2⁩",
+        "غير معرَّف"
+      ],
+      "ok": 0,
+      "why": "البعدان الخارجيان.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "تكون المصفوفة قابلة للعكس إذا وفقط إذا كان لها…",
+      "opts": [
+        "لا أصفار",
+        "⁦n⁩ من العناصر المحورية",
+        "صف صفري",
+        "عناصر متساوية"
+      ],
+      "ok": 1,
+      "why": "مجموعة كاملة من العناصر المحورية.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "مضاعفة ⁦n⁩ تضرب تكلفة الحذف في نحو…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦8⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦n³⁩ تكبر ⁦2³ = 8⁩ مرات.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "⁦L⁩ في ⁦A = LU⁩ تحتوي على…",
+      "opts": [
+        "العناصر المحورية",
+        "المضاعِفات",
+        "المعكوس",
+        "القيم الذاتية"
+      ],
+      "ok": 1,
+      "why": "المضاعِفات تحت القطر، وآحاد على القطر.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "إذا كانت أبعاد ⁦A⁩ هي ⁦4 × 3⁩ وأبعاد ⁦B⁩ هي ⁦3 × 2⁩، فأي العبارات صحيحة؟",
+      "ok": 3,
+      "why": "البعدان الداخليان ⁦3⁩ متساويان في ⁦AB⁩؛ أما البعدان الداخليان ⁦2⁩ و⁦4⁩ فغير متساويين في ⁦BA⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦BA⁩ موجود وأبعاده ⁦2 × 4⁩",
+        "الحاصلان كلاهما موجودان",
+        "أبعاد ⁦AB⁩ هي ⁦3 × 3⁩",
+        "⁦AB⁩ موجود وأبعاده ⁦4 × 2⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "للمصفوفة ⁦A = [[1, 2], [0, 1]]⁩، ما ⁦A(4, −1)ᵀ⁩؟",
+      "ok": 0,
+      "why": "حاصلا ضرب الصفّين هما ⁦4 − 2⁩ و⁦−1⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦(2, −1)ᵀ⁩",
+        "⁦(4, −1)ᵀ⁩",
+        "⁦(6, −1)ᵀ⁩",
+        "⁦(2, 1)ᵀ⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "ما أبعاد منقول مصفوفة ⁦2 × 3⁩؟",
+      "ok": 2,
+      "why": "تبديل مؤشرَي الصف والعمود يبادل بين البعدين.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "مصفوفة ⁦2 × 2⁩",
+        "مصفوفة ⁦3 × 3⁩",
+        "مصفوفة ⁦3 × 2⁩",
+        "مصفوفة ⁦2 × 3⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "أي تعبير يساوي ⁦(ABC)ᵀ⁩؟",
+      "ok": 3,
+      "why": "منقول حاصل الضرب يعكس ترتيب عوامله.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦AᵀBᵀCᵀ⁩",
+        "⁦CBA⁩",
+        "⁦AᵀCᵀBᵀ⁩",
+        "⁦CᵀBᵀAᵀ⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "أي معادلة صحيحة لأي مصفوفة ⁦A⁩ بأبعاد ⁦m × n⁩؟",
+      "ok": 3,
+      "why": "الضرب من اليسار يتطلّب مصفوفة وحدة ذات ⁦m⁩ صفًّا و⁦m⁩ عمودًا.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦AIₘ = A⁩ أيًّا كانت ⁦m⁩ و⁦n⁩",
+        "⁦IₘA = Iₙ⁩",
+        "⁦A + Iₘ = A⁩",
+        "⁦IₘA = A⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "إذا كانت ⁦A⁩ قابلة للعكس و⁦Ax = b⁩، فأي تعبير يساوي ⁦x⁩؟",
+      "ok": 0,
+      "why": "اضرب المعادلة الأصلية من اليسار في ⁦A⁻¹⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦A⁻¹b⁩",
+        "⁦Ab⁩",
+        "⁦bA⁻¹⁩",
+        "⁦Aᵀb⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "ما معكوس ⁦diag(2, 5)⁩؟",
+      "ok": 1,
+      "why": "يُستبدل بكل عنصر قطري غير صفري مقلوبُه.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦diag(2, 5)⁩",
+        "⁦diag(1/2, 1/5)⁩",
+        "⁦diag(5, 2)⁩",
+        "⁦diag(−2, −5)⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "ما الخطوة التي تبدأ بها طريقة غاوس–جوردان لإيجاد المعكوس؟",
+      "ok": 2,
+      "why": "طبّق العمليات الصفّية نفسها على ⁦A⁩ وعلى كتلة مصفوفة الوحدة.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "خذ منقول ⁦A⁩ فقط",
+        "حلّل المحدِّدة إلى عوامل أولية",
+        "كوّن المصفوفة الموسّعة ⁦[A⁩ بجانب ⁦I]⁩",
+        "أضف ⁦I⁩ إلى ⁦A⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "أي نظام مثلثي يُحلّ أولًا عند استخدام ⁦A = LU⁩ لحل ⁦Ax = b⁩؟",
+      "ok": 3,
+      "why": "ضع ⁦c = Ux⁩؛ فيكون ⁦Lc = b⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦Lx = b⁩",
+        "⁦Uc = b⁩",
+        "⁦Ux = b⁩",
+        "⁦Lc = b⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "للمصفوفة ⁦[[2, 3], [8, 13]]⁩، ما مضاعِف الحذف تحت العنصر المحوري الأول؟",
+      "ok": 0,
+      "why": "اطرح ⁦4⁩ أمثال الصف ⁦1⁩ من الصف ⁦2⁩ لحذف ⁦8⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦4⁩",
+        "⁦−4⁩",
+        "⁦3⁩",
+        "⁦8⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "إذا كان التحليل ⁦A = LU⁩ محسوبًا، فما الذي يوفّر العمل عند الحاجة إلى الحل لطرف أيمن مختلف؟",
+      "ok": 1,
+      "why": "العاملان يعتمدان على ⁦A⁩ لا على ⁦b⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "حوّل ⁦b⁩ بالمنقول إلى صف",
+        "أعِد استخدام ⁦L⁩ و⁦U⁩ ونفّذ حلّين مثلثيين",
+        "أعِد حساب جميع مضاعِفات الحذف من البداية",
+        "أعِد استخدام الحل القديم للطرف الأيمن الجديد"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "ماذا يخبرك عنصر غير صفري في معكوس مصفوفة بمفرده؟",
+      "ok": 2,
+      "why": "يعتمد تكييف النظام على كيفية تضخيم المصفوفة كلها للاضطرابات.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "أن للمصفوفة صفًّا صفريًا",
+        "أن منقولها يساوي سالبها",
+        "لا يكفي لتقدير تكييف النظام",
+        "أن المعكوس متعامد"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "إذا تضاعفت ⁦n⁩ ثلاث مرات، فكيف يتغيّر الحد الرئيسي ⁦n³/3⁩؟",
+      "ok": 3,
+      "why": "تكعيب معامل التغيّر يعطي ⁦3³ = 27⁩.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "يصبح ⁦3⁩ أمثاله",
+        "يصبح ⁦9⁩ أمثاله",
+        "لا يتغيّر",
+        "يصبح ⁦27⁩ مثلًا له"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "أي مصفوفة منفردة؟",
+      "ok": 0,
+      "why": "الصف الثاني من ⁦[[1, 3], [2, 6]]⁩ ضعف الصف الأول.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "⁦[[1, 3], [2, 6]]⁩",
+        "⁦[[1, 0], [0, 1]]⁩",
+        "⁦[[2, 1], [0, 3]]⁩",
+        "⁦[[0, 1], [1, 0]]⁩"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "إذا كانت ⁦P⁩ مصفوفة التبديل في ⁦PA = LU⁩، فما الذي يتغيّر عند حل ⁦Ax = b⁩ باستخدام هذه العوامل؟",
+      "ok": 1,
+      "why": "اضرب طرفي ⁦Ax = b⁩ في ⁦P⁩ قبل الحلّين.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "لا يجوز أي تبديل للصفوف",
+        "الطرف الأيمن للنظام المثلثي الأول هو ⁦Pb⁩",
+        "يصبح المجهول الأخير ⁦Pb⁩",
+        "تصبح ⁦A⁩ قطرية تلقائيًا"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "جبر المصفوفات: الضرب والمعكوسات وتحليل LU",
+      "q": "في ⁦I − 2I⁩، ماذا يحدث لمتجه عند ضربه في الناتج؟",
+      "ok": 2,
+      "why": "⁦I − 2I = −I⁩، لذا تنعكس إشارة كل مركّبة.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "يتضاعف",
+        "يصبح صفرًا",
+        "تنعكس إشارته",
+        "لا يتغيّر"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "مصفوفة الوحدة",
+      "b": "⁦AI = IA = A⁩."
+    },
+    {
+      "f": "المعكوس",
+      "b": "⁦AA⁻¹ = I⁩."
+    },
+    {
+      "f": "معكوس المصفوفة ⁦2 × 2⁩",
+      "b": "بادِل بين ⁦a⁩ و⁦d⁩، واعكس إشارتي ⁦b⁩ و⁦c⁩، واقسم على ⁦ad − bc⁩."
+    },
+    {
+      "f": "قاعدة المنقول",
+      "b": "⁦(AB)ᵀ = BᵀAᵀ⁩."
+    },
+    {
+      "f": "تحليل ⁦LU⁩",
+      "b": "⁦A = LU⁩ الناتج عن الحذف."
+    },
+    {
+      "f": "التكلفة",
+      "b": "نحو ⁦n³/3⁩ للحذف."
+    },
+    {
+      "f": "أبعاد المصفوفة",
+      "b": "زوج ⁦m × n⁩ يعطي عدد الصفوف أولًا ثم عدد الأعمدة."
+    },
+    {
+      "f": "حاصل ضرب متوافق",
+      "b": "حاصل ضرب ⁦AB⁩ يكون فيه عدد أعمدة ⁦A⁩ مساويًا لعدد صفوف ⁦B⁩."
+    },
+    {
+      "f": "ضرب مصفوفة في متجه",
+      "b": "⁦Ax⁩ هو التركيب الخطي لأعمدة ⁦A⁩ بمعاملات من ⁦x⁩."
+    },
+    {
+      "f": "عنصر بحاصل ضرب قياسي",
+      "b": "العنصر ⁦(i, j)⁩ من ⁦AB⁩ هو حاصل الضرب القياسي للصف ⁦i⁩ من ⁦A⁩ في العمود ⁦j⁩ من ⁦B⁩."
+    },
+    {
+      "f": "مصفوفة التبديل",
+      "b": "مصفوفة الوحدة بعد إعادة ترتيب صفوفها؛ والضرب من اليسار فيها يعيد ترتيب الصفوف."
+    },
+    {
+      "f": "الحذف مع اختيار العنصر المحوري",
+      "b": "استخدم تبديل الصفوف للحصول على عناصر محورية صالحة؛ ويمكن تسجيل التبديل في ⁦PA = LU⁩."
+    },
+    {
+      "f": "مصفوفة مثلثية سفلية أحادية القطر",
+      "b": "مصفوفة مربعة مثلثية سفلية عناصر قطرها آحاد."
+    },
+    {
+      "f": "التعويض الأمامي",
+      "b": "حُلّ النظام المثلثي السفلي من الأعلى إلى الأسفل."
+    },
+    {
+      "f": "تجميعية الضرب",
+      "b": "عندما تكون الأبعاد متوافقة، ⁦(AB)C = A(BC)⁩."
+    },
+    {
+      "f": "توزيعية الضرب",
+      "b": "⁦A(B + C) = AB + AC⁩ متى كانت المجاميع والحواصل معرَّفة."
+    },
+    {
+      "f": "توسيع غاوس–جوردان",
+      "b": "اختزل ⁦[A⁩ بجانب ⁦I]⁩ صفّيًا إلى ⁦[I⁩ بجانب ⁦A⁻¹]⁩ إذا كانت ⁦A⁩ قابلة للعكس."
+    },
+    {
+      "f": "معكوس حاصل الضرب",
+      "b": "⁦(AB)⁻¹ = B⁻¹A⁻¹⁩ لعاملين مربعين قابلين للعكس ومن الحجم نفسه."
+    },
+    {
+      "f": "مصفوفة متماثلة",
+      "b": "مصفوفة مربعة تحقّق ⁦Aᵀ = A⁩."
+    },
+    {
+      "f": "مصفوفة قطرية",
+      "b": "مصفوفة مربعة كل عناصرها خارج القطر أصفار."
+    }
+  ]
+}

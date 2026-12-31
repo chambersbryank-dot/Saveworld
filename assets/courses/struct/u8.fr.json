@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Dans un pli composite à fibres, l’essentiel de la charge dans le sens des fibres est porté par…",
+      "opts": [
+        "la matrice",
+        "la peinture",
+        "les fibres",
+        "l’air entre les plis"
+      ],
+      "ok": 2,
+      "why": "Les fibres sont bien plus rigides, et les deux subissent la même déformation.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "La matrice d’un composite…",
+      "opts": [
+        "est toujours un métal",
+        "rend les fibres plus rigides",
+        "porte l’essentiel de la charge dans le sens des fibres",
+        "maintient les fibres et transmet la charge entre elles"
+      ],
+      "ok": 3,
+      "why": "Elle protège aussi les fibres et les garde droites.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Pour E₁, la loi des mélanges suppose que les fibres et la matrice ont la même…",
+      "opts": [
+        "résistance",
+        "contrainte dans le sens des fibres",
+        "déformation dans le sens des fibres",
+        "masse volumique"
+      ],
+      "ok": 2,
+      "why": "Elles sont collées côte à côte, comme des ressorts en parallèle.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Avec E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa et V<sub>f</sub> = 0.5, E₁ vaut…",
+      "opts": [
+        "204 GPa",
+        "7.8 GPa",
+        "50 GPa",
+        "102 GPa"
+      ],
+      "ok": 3,
+      "why": "200 × 0.5 + 4 × 0.5 = 102 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Avec E<sub>f</sub> = 200 GPa, E<sub>m</sub> = 4 GPa et V<sub>f</sub> = 0.5, la règle inverse donne pour E₂ environ…",
+      "opts": [
+        "50 GPa",
+        "102 GPa",
+        "4.0 GPa",
+        "7.8 GPa"
+      ],
+      "ok": 3,
+      "why": "1/(0.5/200 + 0.5/4) = 7.84 GPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "La rigidité d’un pli en travers des fibres est fixée surtout par…",
+      "opts": [
+        "la matrice",
+        "les fibres",
+        "l’épaisseur du pli",
+        "l’ordre d’empilement"
+      ],
+      "ok": 0,
+      "why": "Fibres et matrice agissent comme des ressorts en série, et le plus souple domine.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "La règle inverse pour E₂ se décrit le mieux comme…",
+      "opts": [
+        "une loi exacte",
+        "une règle pour la masse volumique",
+        "un critère de rupture",
+        "une première estimation simple"
+      ],
+      "ok": 3,
+      "why": "Les valeurs mesurées sont souvent un peu plus élevées.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Un stratifié avec des plis à 0°, ±45° et 90° en parts égales est dit…",
+      "opts": [
+        "orthotrope seulement à 45°",
+        "unidirectionnel",
+        "quasi isotrope",
+        "homogène"
+      ],
+      "ok": 2,
+      "why": "Sa rigidité dans le plan est la même dans toutes les directions.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "On ajoute des plis à ±45° surtout pour porter…",
+      "opts": [
+        "le cisaillement dans le plan",
+        "la charge selon 0° seulement",
+        "la chaleur",
+        "la pression à travers l’épaisseur"
+      ],
+      "ok": 0,
+      "why": "Le cisaillement est une traction et une compression selon les directions ±45°.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Pourquoi un empilement de seuls plis à 0° est-il un mauvais choix pour la plupart des revêtements ?",
+      "opts": [
+        "Il a une masse volumique élevée",
+        "Il ne peut pas être polymérisé",
+        "Il est trop rigide dans le sens des fibres",
+        "Il est faible et souple en travers des fibres"
+      ],
+      "ok": 3,
+      "why": "Les vrais revêtements sont chargés dans plusieurs directions.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Un pli a V<sub>f</sub> = 0.6. Sans porosité, sa fraction volumique de matrice est…",
+      "opts": [
+        "0.4",
+        "1.6",
+        "0.6",
+        "0.24"
+      ],
+      "ok": 0,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Des fibres de masse volumique 1800 kg/m³ occupent la moitié du volume d’un pli ; la matrice est à 1200 kg/m³. La masse volumique du pli est…",
+      "opts": [
+        "1440 kg/m³",
+        "1500 kg/m³",
+        "1200 kg/m³",
+        "3000 kg/m³"
+      ],
+      "ok": 1,
+      "why": "1800 × 0.5 + 1200 × 0.5 = 1500 kg/m³.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "À rigidité en flexion égale, la masse d’un panneau plan varie comme…",
+      "opts": [
+        "E/ρ",
+        "ρE",
+        "ρ/E^(1/3)",
+        "ρ/E"
+      ],
+      "ok": 2,
+      "why": "La rigidité en flexion varie comme Et³, donc t varie comme E^(−1/3).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Deux matériaux ont le même E, et le second a une masse volumique deux fois plus faible. Un panneau de même rigidité en flexion dans le second a quelle part de la masse ?",
+      "opts": [
+        "25 %",
+        "50 %",
+        "100 %",
+        "71 %"
+      ],
+      "ok": 1,
+      "why": "L’épaisseur est la même : la masse suit donc la masse volumique.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Le délaminage est…",
+      "opts": [
+        "le ramollissement de la matrice par le froid",
+        "la séparation des plis entre eux",
+        "la perte de la peinture",
+        "la rupture de toutes les fibres à la fois"
+      ],
+      "ok": 1,
+      "why": "Il peut partir des bords ou apparaître après un choc.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Des porosités dans un stratifié polymérisé, en général, …",
+      "opts": [
+        "réduisent sa résistance",
+        "n’ont aucun effet",
+        "augmentent sa rigidité",
+        "augmentent sa masse volumique"
+      ],
+      "ok": 0,
+      "why": "Ce sont des endroits où peuvent partir des fissures et des délaminages.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Un pli unidirectionnel est dit anisotrope parce que…",
+      "opts": [
+        "sa masse volumique change avec la charge",
+        "ses propriétés dépendent de la direction",
+        "il est fait d’un seul matériau",
+        "il n’a aucune résistance"
+      ],
+      "ok": 1,
+      "why": "Il est rigide dans le sens des fibres et souple en travers.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Faire passer V<sub>f</sub> de 0.5 à 0.6, avec E<sub>f</sub> bien plus grand que E<sub>m</sub>, augmente E₁ d’environ…",
+      "opts": [
+        "60 %",
+        "20 %",
+        "2 %",
+        "10 %"
+      ],
+      "ok": 1,
+      "why": "E₁ est presque égal à E<sub>f</sub> V<sub>f</sub>, et 0.6/0.5 = 1.2.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Polymériser une matrice époxy…",
+      "opts": [
+        "la durcit par une réaction chimique",
+        "retire les fibres",
+        "la change en métal",
+        "fait fondre les fibres"
+      ],
+      "ok": 0,
+      "why": "On utilise souvent la chaleur et la pression, par exemple dans un autoclave.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Matériaux composites et stratifiés",
+      "q": "Une matrice thermoplastique diffère d’une époxy car elle peut être…",
+      "opts": [
+        "plus rigide que la fibre de carbone",
+        "polymérisée une seule fois",
+        "refondue et soudée",
+        "utilisée seulement avec des fibres de verre"
+      ],
+      "ok": 2,
+      "why": "C’est pourquoi elle intéresse l’assemblage rapide.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Loi des mélanges pour E₁",
+      "b": "E₁ = E<sub>f</sub> V<sub>f</sub> + E<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Règle inverse pour E₂",
+      "b": "1/E₂ = V<sub>f</sub>/E<sub>f</sub> + V<sub>m</sub>/E<sub>m</sub>."
+    },
+    {
+      "f": "Masse volumique d’un pli",
+      "b": "ρ = ρ<sub>f</sub> V<sub>f</sub> + ρ<sub>m</sub> V<sub>m</sub>."
+    },
+    {
+      "f": "Fractions volumiques",
+      "b": "V<sub>f</sub> + V<sub>m</sub> = 1, sans porosité."
+    },
+    {
+      "f": "Fibre",
+      "b": "La partie rigide et résistante d’un pli, qui porte l’essentiel de la charge dans sa longueur."
+    },
+    {
+      "f": "Matrice",
+      "b": "La partie qui maintient les fibres et transmet la charge entre elles."
+    },
+    {
+      "f": "Pli unidirectionnel",
+      "b": "Un pli dont toutes les fibres vont dans la même direction."
+    },
+    {
+      "f": "Stratifié",
+      "b": "Des plis empilés et collés à des angles choisis."
+    },
+    {
+      "f": "Empilement quasi isotrope",
+      "b": "Parts égales de plis à 0°, ±45° et 90°."
+    },
+    {
+      "f": "Plis à 0°",
+      "b": "Portent la charge dans la direction principale."
+    },
+    {
+      "f": "Plis à ±45°",
+      "b": "Portent le cisaillement dans le plan."
+    },
+    {
+      "f": "Plis à 90°",
+      "b": "Portent la charge en travers de la direction principale."
+    },
+    {
+      "f": "Masse d’un panneau à rigidité en flexion égale",
+      "b": "Varie comme ρ/E^(1/3)."
+    },
+    {
+      "f": "Anisotrope",
+      "b": "Dont les propriétés dépendent de la direction."
+    },
+    {
+      "f": "Délaminage",
+      "b": "Séparation des plis."
+    },
+    {
+      "f": "Thermodurcissable",
+      "b": "Un polymère qui durcit par réaction chimique et ne refond pas."
+    },
+    {
+      "f": "Thermoplastique",
+      "b": "Un polymère qu’on peut refondre et souder."
+    },
+    {
+      "f": "Autoclave",
+      "b": "Une enceinte sous pression chauffée qui sert à polymériser les stratifiés."
+    },
+    {
+      "f": "E₁ du pli carbone d’exemple",
+      "b": "139.4 GPa à V<sub>f</sub> = 0.6."
+    },
+    {
+      "f": "E₂ du pli carbone d’exemple",
+      "b": "8.55 GPa à V<sub>f</sub> = 0.6."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Le Δv idéal d’un étage dépend de sa vitesse d’éjection et…",
+      "opts": [
+        "de sa longueur",
+        "de sa durée de poussée",
+        "de son rapport de masse",
+        "de sa force de poussée"
+      ],
+      "ok": 2,
+      "why": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>). La durée de poussée ne compte que pour les pertes.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Un rapport de masse de e = 2.718 donne un Δv dont la valeur est…",
+      "opts": [
+        "la vitesse d’éjection",
+        "zéro",
+        "la vitesse du son",
+        "deux fois la vitesse d’éjection"
+      ],
+      "ok": 0,
+      "why": "ln e = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "La vitesse d’éjection pour I<sub>sp</sub> = 300 s est d’environ…",
+      "opts": [
+        "30.6 km/s",
+        "300 m/s",
+        "9.81 km/s",
+        "2.94 km/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "L’impulsion spécifique en secondes signifie…",
+      "opts": [
+        "le délai avant l’allumage",
+        "le temps pour atteindre l’orbite",
+        "la force de poussée par unité de débit en poids d’ergols",
+        "combien de temps le moteur peut fonctionner"
+      ],
+      "ok": 2,
+      "why": "C’est la division par g₀ qui laisse des secondes.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Un étage a m₀ = 100 t et m<sub>f</sub> = 20 t. Son rapport de masse est…",
+      "opts": [
+        "80",
+        "120",
+        "5",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Quelle part d’ergols contient un étage dont le rapport de masse est 5 ?",
+      "opts": [
+        "50 %",
+        "80 %",
+        "20 %",
+        "95 %"
+      ],
+      "ok": 1,
+      "why": "1 − 1/5 = 0.8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Pour doubler Δv avec le même I<sub>sp</sub>, le rapport de masse doit être…",
+      "opts": [
+        "divisé par deux",
+        "augmenté de un",
+        "élevé au carré",
+        "doublé"
+      ],
+      "ok": 2,
+      "why": "ln(x²) = 2 ln x.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "L’étagement aide surtout parce qu’il…",
+      "opts": [
+        "largue les réservoirs et moteurs vides",
+        "augmente la vitesse d’éjection",
+        "refroidit les moteurs",
+        "annule la pesanteur"
+      ],
+      "ok": 0,
+      "why": "Les étages suivants poussent alors moins de masse morte.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Les pertes par gravité sont plus faibles quand la fusée…",
+      "opts": [
+        "passe moins de temps à monter tout droit",
+        "décolle de nuit",
+        "emporte plus de charge utile",
+        "brûle plus lentement"
+      ],
+      "ok": 0,
+      "why": "Elles s’accumulent pendant tout le temps passé à lutter contre la pesanteur.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Les pertes par traînée viennent surtout…",
+      "opts": [
+        "de la mise en orbite",
+        "de la croisière dans l’espace",
+        "de la séparation des étages",
+        "de la basse atmosphère, dense"
+      ],
+      "ok": 3,
+      "why": "La traînée croît avec la masse volumique de l’air et le carré de la vitesse.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Atteindre l’orbite terrestre basse demande un Δv d’à peu près…",
+      "opts": [
+        "3 km/s",
+        "exactement 7.7 km/s",
+        "11.2 km/s",
+        "9.3–10 km/s"
+      ],
+      "ok": 3,
+      "why": "Environ 7.7–7.8 km/s de vitesse, plus les pertes, moins l’aide de la rotation de la Terre.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Un moteur a ṁ = 200 kg/s et v<sub>e</sub> = 3000 m/s. Sa force de poussée est…",
+      "opts": [
+        "15 kN",
+        "6 MN",
+        "600 kN",
+        "60 kN"
+      ],
+      "ok": 2,
+      "why": "200 × 3000 = 600 000 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Deux étages donnent 3.5 et 4.6 km/s. Le Δv idéal total est…",
+      "opts": [
+        "4.05 km/s",
+        "16.1 km/s",
+        "1.1 km/s",
+        "8.1 km/s"
+      ],
+      "ok": 3,
+      "why": "Les Δv s’additionnent. Les rapports de masse se multiplient.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Un propulseur électrique a I<sub>sp</sub> = 3000 s et une force de poussée minuscule. Il convient…",
+      "opts": [
+        "aux transferts lents dans l’espace",
+        "au décollage depuis la Terre",
+        "au premier étage d’une fusée",
+        "à un atterrissage d’urgence"
+      ],
+      "ok": 0,
+      "why": "Il consomme peu d’ergols mais ne peut pas soulever son propre poids.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Pourquoi l’équation de la fusée utilise-t-elle g₀ même dans l’espace lointain ?",
+      "opts": [
+        "La pesanteur est la même partout",
+        "Il ne sert qu’à convertir les unités de I<sub>sp</sub>",
+        "Il représente la pesanteur locale",
+        "Il tient compte de la traînée"
+      ],
+      "ok": 1,
+      "why": "v<sub>e</sub> = I<sub>sp</sub> g₀ est une définition.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Un budget de Δv doit comprendre…",
+      "opts": [
+        "chaque poussée prévue plus une marge",
+        "le prix de la charge utile",
+        "seulement la plus grande poussée",
+        "seulement le lancement"
+      ],
+      "ok": 0,
+      "why": "Le maintien à poste et l’élimination s’oublient facilement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Lancer vers l’est aide parce que…",
+      "opts": [
+        "le vent souffle toujours vers l’est",
+        "la surface de la Terre avance déjà vers l’est",
+        "le Soleil s’y lève",
+        "la pesanteur y est plus faible"
+      ],
+      "ok": 1,
+      "why": "Le gain est d’environ 465 m/s à l’équateur.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "Ajouter de la charge utile à une fusée, avec les mêmes ergols…",
+      "opts": [
+        "augmente l’I<sub>sp</sub>",
+        "augmente le Δv",
+        "laisse le Δv inchangé",
+        "diminue le Δv"
+      ],
+      "ok": 3,
+      "why": "Les deux masses augmentent de la même quantité : leur rapport baisse donc.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "La sonde DART de la NASA a été lancée le 24 novembre 2021 (heure de l’Est des États-Unis) par…",
+      "opts": [
+        "Saturn V",
+        "SpaceX Falcon 9",
+        "Space Shuttle",
+        "Atlas V"
+      ],
+      "ok": 1,
+      "why": "Elle est partie de la base Vandenberg Space Force Base, en Californie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Fusées, budgets de Δv et étagement",
+      "q": "La NASA donne environ 22 530 km/h pour la vitesse de collision de DART. En km/s, cela fait environ…",
+      "opts": [
+        "0.63",
+        "6.26",
+        "81.1",
+        "22.5"
+      ],
+      "ok": 1,
+      "why": "22 530/3600 = 6.26.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équation de la fusée de Tsiolkovski",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Vitesse d’éjection à partir de I<sub>sp</sub>",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Force de poussée à partir du débit massique",
+      "b": "F = ṁ v<sub>e</sub>, le terme de pression étant compris dans v<sub>e</sub>."
+    },
+    {
+      "f": "Rapport de masse",
+      "b": "Masse à l’allumage/masse en fin de combustion."
+    },
+    {
+      "f": "Fraction d’ergols",
+      "b": "1 − m<sub>f</sub>/m₀."
+    },
+    {
+      "f": "Rapport de masse pour un Δv demandé",
+      "b": "e^(Δv/(I<sub>sp</sub> g₀))."
+    },
+    {
+      "f": "g₀ dans l’équation de la fusée",
+      "b": "9.80665 m/s², une constante fixe partout."
+    },
+    {
+      "f": "Δv pour I<sub>sp</sub> = 300 s et un rapport de 4",
+      "b": "4.08 km/s."
+    },
+    {
+      "f": "Rapport pour 9.4 km/s à 350 s",
+      "b": "15.5, donc 93.5 % d’ergols."
+    },
+    {
+      "f": "Raison d’être des étages",
+      "b": "Ne plus transporter de réservoirs ni de moteurs vides."
+    },
+    {
+      "f": "Δv total d’une fusée à étages",
+      "b": "La somme des Δv de chaque étage."
+    },
+    {
+      "f": "Pertes par gravité",
+      "b": "Δv dépensé à soutenir la fusée pendant sa montée."
+    },
+    {
+      "f": "Pertes par traînée",
+      "b": "Δv dépensé à fendre l’air."
+    },
+    {
+      "f": "Δv typique vers l’orbite basse",
+      "b": "Environ 9.3–10 km/s, pertes comprises."
+    },
+    {
+      "f": "Gain dû à la rotation de la Terre à l’équateur",
+      "b": "Environ 465 m/s pour un lancement plein est."
+    },
+    {
+      "f": "Budget de Δv d’une mission",
+      "b": "Toutes les manœuvres additionnées, plus une marge."
+    },
+    {
+      "f": "I<sub>sp</sub> élevé, faible poussée",
+      "b": "Propulsion électrique. Efficace mais lente."
+    },
+    {
+      "f": "I<sub>sp</sub> faible, forte poussée",
+      "b": "Fusées chimiques. Nécessaires au lancement."
+    },
+    {
+      "f": "Doubler le rapport de masse",
+      "b": "Ajoute v<sub>e</sub> ln 2 au Δv. Cela ne le double pas."
+    },
+    {
+      "f": "Le lanceur de DART",
+      "b": "SpaceX Falcon 9, 24 novembre 2021 (heure de l’Est des États-Unis)."
+    }
+  ]
+}

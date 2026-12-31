@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Why does sizing need several rounds?",
+      "opts": [
+        "Each round uses a different drone",
+        "The battery depends on the mass, and the mass on the battery",
+        "The rules ask for three rounds",
+        "The computer is too slow to do it at once"
+      ],
+      "ok": 1,
+      "why": "You enter the circle with a guess and correct it.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "A sizing loop gives 5 kg, 7 kg, 10 kg, 14 kg… What does that mean?",
+      "opts": [
+        "The battery is too large",
+        "The design does not close",
+        "The answer is 14 kg",
+        "The first guess was perfect"
+      ],
+      "ok": 1,
+      "why": "Each round adds more than the last, so it never settles.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Fixed parts weigh 2.0 kg, and the growing parts take 60% of the total. The total is…",
+      "opts": [
+        "5.0 kg",
+        "1.2 kg",
+        "3.2 kg",
+        "3.3 kg"
+      ],
+      "ok": 0,
+      "why": "2.0/(1 − 0.60) = 5.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Why does the airliner range formula not fit a battery drone?",
+      "opts": [
+        "A drone has no wings",
+        "A battery does not get lighter as it empties",
+        "Airliners fly at night",
+        "Batteries hold more energy than fuel"
+      ],
+      "ok": 1,
+      "why": "The formula rests on the weight of the burned fuel.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "A battery of 2.0 kg gives 120 usable Wh for each kilogram. How long can it feed a load of 240 W?",
+      "opts": [
+        "1 hour",
+        "30 minutes",
+        "2 hours",
+        "4 hours"
+      ],
+      "ok": 0,
+      "why": "240 Wh/240 W = 1 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "A pack is rated 150 Wh/kg, but the team counts on 120 Wh/kg. Why?",
+      "opts": [
+        "The label is always false",
+        "Old and cold batteries give less",
+        "The charger uses the rest",
+        "It makes the drone faster"
+      ],
+      "ok": 1,
+      "why": "A design must also work on a cold day in the second year.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "The lift-to-drag ratio of a drone doubles. At the same mass and speed, the power against drag…",
+      "opts": [
+        "falls to a quarter",
+        "stays the same",
+        "doubles",
+        "is cut in half"
+      ],
+      "ok": 3,
+      "why": "Half the drag needs half the power.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "What happens to a camera’s ground pixel when the orbit is raised by 10%?",
+      "opts": [
+        "It does not change",
+        "It shrinks by 10%",
+        "It grows by 21%",
+        "It grows by 10%"
+      ],
+      "ok": 3,
+      "why": "The pixel size is proportional to the height.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "What slows a satellite at 500 km?",
+      "opts": [
+        "Radio waves from the ground",
+        "The pull of the Moon",
+        "Very thin air",
+        "Sunlight on the camera"
+      ],
+      "ok": 2,
+      "why": "There is little air, but the satellite meets it at more than 7 km/s.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "The Sun becomes more active. A satellite in low orbit…",
+      "opts": [
+        "flies faster and climbs",
+        "stays up longer",
+        "is not affected",
+        "comes down sooner"
+      ],
+      "ok": 3,
+      "why": "The upper air swells, so there is more drag.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Two satellites have the same shape and orbit. One is twice as heavy. Which stays up longer?",
+      "opts": [
+        "The light one",
+        "The heavy one",
+        "The one launched first",
+        "Both the same"
+      ],
+      "ok": 1,
+      "why": "Drag is the same, but it slows the heavy one half as much.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Why might a satellite turn its panels into the flow at the end of its mission?",
+      "opts": [
+        "To charge its battery",
+        "To take better pictures",
+        "To avoid the Moon",
+        "To come down sooner"
+      ],
+      "ok": 3,
+      "why": "More area means more drag.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "A satellite at 550 km would stay up longest of three options. Why was it rejected?",
+      "opts": [
+        "Its pixels were too large",
+        "Its mass was too low",
+        "It could not be reached",
+        "It would fly too fast"
+      ],
+      "ok": 0,
+      "why": "At 550 km one pixel covers 61.1 m, and the limit is 60 m.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Parts take 2.4U of a 3U satellite. The margin on space, (3 − 2.4)/2.4, is…",
+      "opts": [
+        "80%",
+        "20%",
+        "60%",
+        "25%"
+      ],
+      "ok": 3,
+      "why": "0.6/2.4 = 0.25.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "What is a baseline?",
+      "opts": [
+        "The bottom of the wing",
+        "The lowest orbit that is allowed",
+        "The one current version of the design",
+        "The first idea, which never changes"
+      ],
+      "ok": 2,
+      "why": "It may change, but only in one place and with a note.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Which piece of a survey drone does NOT grow when the flight time doubles?",
+      "opts": [
+        "The battery",
+        "The total mass",
+        "The camera",
+        "The airframe"
+      ],
+      "ok": 2,
+      "why": "The camera takes the same pictures. The rest has to carry more battery.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "An orbit takes 90 minutes. How many orbits fit in a day?",
+      "opts": [
+        "16",
+        "15",
+        "24",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1,440/90 = 16.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "In the orbit formula T = 2π√(r³/μ), r is measured from…",
+      "opts": [
+        "the ground station",
+        "the top of the air",
+        "the center of Earth",
+        "the surface of Earth"
+      ],
+      "ok": 2,
+      "why": "Add the radius of Earth to the height.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "Why check a sizing loop with a direct formula?",
+      "opts": [
+        "Two routes to one answer catch mistakes",
+        "The formula is always wrong",
+        "It changes the result",
+        "It replaces the assumptions"
+      ],
+      "ok": 0,
+      "why": "A slip in one route rarely shows up in the other.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "First Sizing",
+      "q": "A design just meets a limit with average air. What should the team check next?",
+      "opts": [
+        "The same case again",
+        "The color of the panels",
+        "A bad case and a good case",
+        "Only the best case"
+      ],
+      "ok": 2,
+      "why": "The real value will not be the average.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sizing circle",
+      "b": "More mass needs more battery, and more battery adds mass."
+    },
+    {
+      "f": "“The design closes”",
+      "b": "The loop settles, and the result meets the limit."
+    },
+    {
+      "f": "“The design runs away”",
+      "b": "Every round adds more. The growing shares come close to 100%."
+    },
+    {
+      "f": "Total mass from shares",
+      "b": "Fixed mass/(1 − sum of the shares)."
+    },
+    {
+      "f": "Battery share k",
+      "b": "k = g V t/((L/D) η e)."
+    },
+    {
+      "f": "Battery and airliner",
+      "b": "Fuel burns off. A battery keeps its weight."
+    },
+    {
+      "f": "Usable energy",
+      "b": "What an old, cold battery still gives."
+    },
+    {
+      "f": "What sets the drone’s size",
+      "b": "Flight time at survey speed."
+    },
+    {
+      "f": "What the orbit height sets",
+      "b": "Pixel size, orbit time, shadow and time in orbit."
+    },
+    {
+      "f": "Orbit time",
+      "b": "T = 2π √(r³/μ), with r from the center of Earth."
+    },
+    {
+      "f": "One orbit at 520 km",
+      "b": "95.0 minutes, about 15 orbits a day."
+    },
+    {
+      "f": "Longer time in orbit",
+      "b": "More mass, less area or thinner air."
+    },
+    {
+      "f": "Active Sun",
+      "b": "Swells the upper air and brings satellites down sooner."
+    },
+    {
+      "f": "Too low, too high",
+      "b": "Too low: it falls early. Too high: large pixels, and debris for years."
+    },
+    {
+      "f": "Baseline",
+      "b": "One current version, changed in one place, with a note."
+    },
+    {
+      "f": "Margin on space",
+      "b": "(available − used)/used, just like mass."
+    },
+    {
+      "f": "Three cases",
+      "b": "Average, bad and good. Check a limit in all three."
+    },
+    {
+      "f": "Flight time and mass",
+      "b": "In our example, 1.5 times the time gives more than twice the mass."
+    },
+    {
+      "f": "Debris Assessment Software",
+      "b": "A NASA tool that checks a satellite against debris limits."
+    },
+    {
+      "f": "A settled loop proves…",
+      "b": "…only that the numbers agree with the assumptions."
+    }
+  ]
+}

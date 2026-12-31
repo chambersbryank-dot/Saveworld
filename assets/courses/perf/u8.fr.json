@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "La vitesse d’approche est couramment d’environ…",
+      "opts": [
+        "1.3V<sub>s</sub>",
+        "1.8V<sub>s</sub>",
+        "2.5V<sub>s</sub>",
+        "1.0V<sub>s</sub>"
+      ],
+      "ok": 0,
+      "why": "Ici, V<sub>s</sub> est la vitesse de décrochage en configuration d’atterrissage.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Depuis la vitesse V, à décélération constante a, le roulage est…",
+      "opts": [
+        "V²/a",
+        "V²/(2a)",
+        "V/(2a)",
+        "2aV²"
+      ],
+      "ok": 1,
+      "why": "Cela découle de V² = 2as.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Un avion atterrit à 50 m/s et ralentit à 2.5 m/s². Son roulage est de…",
+      "opts": [
+        "1000 m",
+        "500 m",
+        "250 m",
+        "20 m"
+      ],
+      "ok": 1,
+      "why": "50²/(2 × 2.5) = 500 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Toucher 20 % trop vite, à décélération égale, allonge le roulage de…",
+      "opts": [
+        "44 %",
+        "20 %",
+        "4 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1.2² = 1.44.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Pourquoi les pilotes sortent-ils les spoilers juste après le toucher ?",
+      "opts": [
+        "Pour augmenter la poussée des moteurs",
+        "Pour augmenter la portance et adoucir l’atterrissage",
+        "Pour mettre du poids sur les roues et ajouter de la traînée",
+        "Pour refroidir les freins avec plus d’air"
+      ],
+      "ok": 2,
+      "why": "Les freins ont besoin d’une charge sur les pneus pour agir.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Avec tout le poids sur les roues freinées et sans traînée, la décélération est…",
+      "opts": [
+        "μ/g",
+        "μg",
+        "μmg",
+        "g/μ"
+      ],
+      "ok": 1,
+      "why": "La force de frottement est μmg, et la masse se simplifie.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Si μ passe de 0.4 à 0.1 sur la glace, la distance de freinage idéale devient…",
+      "opts": [
+        "2 fois plus longue",
+        "1.5 fois plus longue",
+        "4 fois plus longue",
+        "16 fois plus longue"
+      ],
+      "ok": 2,
+      "why": "s = V²/(2μg) varie comme 1/μ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Un avion de 70 000 kg touche le sol à 70 m/s. Son énergie cinétique est d’environ…",
+      "opts": [
+        "4.9 MJ",
+        "172 MJ",
+        "343 MJ",
+        "17 MJ"
+      ],
+      "ok": 1,
+      "why": "½ × 70 000 × 70² = 171 500 000 J.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Lors d’un atterrissage sans inversion de poussée, où va l’essentiel de l’énergie cinétique ?",
+      "opts": [
+        "En chaleur dans les freins",
+        "En portance sur l’aile",
+        "De nouveau dans le carburant",
+        "En bruit de pneus"
+      ],
+      "ok": 0,
+      "why": "La traînée en prend une partie, et les freins presque tout le reste.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Dans les données de performances, la distance d’atterrissage commence d’ordinaire…",
+      "opts": [
+        "là où les roues touchent en premier",
+        "là où l’on freine",
+        "à 15 m (50 ft) au-dessus du seuil de piste",
+        "au début de la descente"
+      ],
+      "ok": 2,
+      "why": "Elle couvre le segment d’approche, l’arrondi et le roulage.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "À vitesse égale, une approche plus raide déplace le point de toucher sans arrondi…",
+      "opts": [
+        "plus loin sur la piste",
+        "derrière l’aérodrome",
+        "nulle part",
+        "plus près du seuil de piste"
+      ],
+      "ok": 3,
+      "why": "d = h/tan γ diminue quand γ augmente.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Atterrir sur un terrain élevé à la même vitesse indiquée signifie que la vitesse sol est…",
+      "opts": [
+        "la même",
+        "plus faible",
+        "plus élevée",
+        "nulle"
+      ],
+      "ok": 2,
+      "why": "À C<sub>L</sub> égal, la vitesse vraie varie comme 1/√σ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Avec un vent de face de 6 m/s pendant une approche à 66 m/s, la vitesse sol au toucher est de…",
+      "opts": [
+        "6 m/s",
+        "66 m/s",
+        "72 m/s",
+        "60 m/s"
+      ],
+      "ok": 3,
+      "why": "66 − 6 = 60 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "L’inversion de poussée aide le plus…",
+      "opts": [
+        "quand les spoilers sont rentrés",
+        "à l’allure du pas sur piste sèche",
+        "avant que les roues touchent",
+        "à grande vitesse et sur piste glissante"
+      ],
+      "ok": 3,
+      "why": "Elle ne dépend pas du frottement des pneus : elle agit donc encore quand les freins ne peuvent plus.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "On sort tous les volets à l’atterrissage parce qu’ils…",
+      "opts": [
+        "réduisent la vitesse de décrochage et ajoutent de la traînée",
+        "augmentent la vitesse de décrochage et réduisent la traînée",
+        "réduisent le poids",
+        "augmentent la poussée des moteurs"
+      ],
+      "ok": 0,
+      "why": "Une approche plus lente et plus raide raccourcit l’atterrissage.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Avec les mêmes volets, un avion plus lourd atterrit…",
+      "opts": [
+        "plus vite",
+        "sans freins",
+        "plus lentement",
+        "à la même vitesse"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> varie comme √W, et V<sub>app</sub> la suit.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "L’aquaplanage signifie que…",
+      "opts": [
+        "l’avion se pose sur un lac",
+        "l’eau soulève les pneus de la surface de la piste",
+        "les freins sont bloqués par le gel",
+        "l’aile produit trop de portance"
+      ],
+      "ok": 1,
+      "why": "Le frottement disparaît presque : freinage et direction sont mauvais.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "À décélération égale, un roulage de 600 m depuis 60 m/s devient, depuis 54 m/s, d’environ…",
+      "opts": [
+        "540 m",
+        "600 m",
+        "300 m",
+        "486 m"
+      ],
+      "ok": 3,
+      "why": "600 × (54/60)² = 486 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Pendant l’arrondi, le pilote…",
+      "opts": [
+        "baisse le nez pour prendre de la vitesse",
+        "incline l’avion pour s’aligner sur la piste",
+        "rentre les volets pour réduire la traînée",
+        "relève le nez pour ralentir la descente"
+      ],
+      "ok": 3,
+      "why": "Cela transforme la descente en un toucher en douceur.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Performances à l’atterrissage",
+      "q": "Combien de temps faut-il pour s’arrêter depuis 60 m/s à 3 m/s² ?",
+      "opts": [
+        "6 s",
+        "10 s",
+        "20 s",
+        "180 s"
+      ],
+      "ok": 2,
+      "why": "t = V/a = 60/3 = 20 s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Règle de la vitesse d’approche",
+      "b": "V<sub>app</sub> ≈ 1.3V<sub>s</sub> en configuration d’atterrissage."
+    },
+    {
+      "f": "Roulage à l’atterrissage",
+      "b": "s = V²/(2a)."
+    },
+    {
+      "f": "Décélération de freinage idéale",
+      "b": "a = μg, avec tout le poids sur les roues freinées."
+    },
+    {
+      "f": "Énergie cinétique au toucher",
+      "b": "½mV²."
+    },
+    {
+      "f": "Les trois segments de l’atterrissage",
+      "b": "L’approche depuis 15 m, l’arrondi et le roulage."
+    },
+    {
+      "f": "10 % trop vite",
+      "b": "Roulage 21 % plus long à décélération égale."
+    },
+    {
+      "f": "Rôle des spoilers après le toucher",
+      "b": "Détruire la portance, charger les roues et ajouter de la traînée."
+    },
+    {
+      "f": "Rôle de l’inversion de poussée",
+      "b": "Ralentit l’avion sans dépendre du frottement des pneus."
+    },
+    {
+      "f": "Piste mouillée ou verglacée",
+      "b": "μ plus faible, donc roulage plus long."
+    },
+    {
+      "f": "Hauteur de référence des données d’atterrissage",
+      "b": "15 m (50 ft)."
+    },
+    {
+      "f": "Arrondi",
+      "b": "Relever le nez pour ralentir la descente avant le toucher."
+    },
+    {
+      "f": "Vent arrière à l’atterrissage",
+      "b": "Vitesse sol plus élevée et roulage plus long."
+    },
+    {
+      "f": "Atterrissage plus lourd",
+      "b": "Vitesse d’approche plus élevée et plus d’énergie à absorber."
+    },
+    {
+      "f": "Aquaplanage",
+      "b": "Les pneus glissent sur l’eau et perdent l’adhérence."
+    },
+    {
+      "f": "Distance de toucher sans arrondi depuis la hauteur h",
+      "b": "h/tan γ."
+    },
+    {
+      "f": "Diviser la décélération par deux",
+      "b": "Double le roulage."
+    },
+    {
+      "f": "Atterrir à une altitude-densité élevée",
+      "b": "Même vitesse indiquée, vitesse vraie plus élevée, roulage plus long."
+    },
+    {
+      "f": "Vitesse d’approche de l’avion de ligne d’exemple",
+      "b": "69.5 m/s avec C<sub>Lmax</sub> = 2.8."
+    },
+    {
+      "f": "Énergie de l’avion de ligne d’exemple au toucher",
+      "b": "145 MJ à 69.5 m/s."
+    },
+    {
+      "f": "Temps d’arrêt",
+      "b": "V/a."
+    }
+  ]
+}

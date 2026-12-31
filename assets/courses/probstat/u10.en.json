@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Two independent parts in series have R = 0.9 and 0.8. The system has R =…",
+      "opts": [
+        "0.72",
+        "0.85",
+        "0.98",
+        "0.80"
+      ],
+      "ok": 0,
+      "why": "0.9 × 0.8 = 0.72.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Two independent parts in parallel have R = 0.9 and 0.8. The system has R =…",
+      "opts": [
+        "0.90",
+        "0.72",
+        "1.70",
+        "0.98"
+      ],
+      "ok": 3,
+      "why": "1 − 0.1 × 0.2 = 0.98.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Adding another part in series makes the system…",
+      "opts": [
+        "exactly as reliable",
+        "less reliable, or at best the same",
+        "more reliable",
+        "fully redundant"
+      ],
+      "ok": 1,
+      "why": "Every extra part is one more thing that must work.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A constant failure rate of 0.0002 per hour gives an MTBF of…",
+      "opts": [
+        "500 h",
+        "2000 h",
+        "20,000 h",
+        "5000 h"
+      ],
+      "ok": 3,
+      "why": "1/0.0002 = 5000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A part with a constant failure rate runs for a time equal to its MTBF. It survives with chance…",
+      "opts": [
+        "100%",
+        "63%",
+        "50%",
+        "37%"
+      ],
+      "ok": 3,
+      "why": "e⁻¹ = 0.368.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "MTBF 8000 h and an 800 h mission give R =…",
+      "opts": [
+        "0.990",
+        "0.905",
+        "0.900",
+        "0.368"
+      ],
+      "ok": 1,
+      "why": "e^(−0.1) = 0.905.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A Weibull shape below 1 describes…",
+      "opts": [
+        "wear-out",
+        "no failures",
+        "early failures",
+        "a constant failure rate"
+      ],
+      "ok": 2,
+      "why": "The failure rate falls as weak units drop out.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A Weibull shape of exactly 1 is the same as…",
+      "opts": [
+        "a normal life",
+        "a binomial count",
+        "a uniform life",
+        "an exponential life"
+      ],
+      "ok": 3,
+      "why": "The failure rate is then constant.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "The flat middle of the bathtub curve stands for…",
+      "opts": [
+        "wear-out",
+        "early failures",
+        "repairs",
+        "random failures at a steady rate"
+      ],
+      "ok": 3,
+      "why": "This is where the exponential model fits best.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Two pumps share one power cable. Their failures are…",
+      "opts": [
+        "not fully independent",
+        "fully independent",
+        "mutually exclusive",
+        "impossible"
+      ],
+      "ok": 0,
+      "why": "A cut cable stops both: a common cause.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Expected yearly loss is…",
+      "opts": [
+        "consequence/probability",
+        "probability × consequence",
+        "the largest possible loss",
+        "probability + consequence"
+      ],
+      "ok": 1,
+      "why": "It is a long-run average, not next year’s bill.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A 2% yearly chance of a $50,000 loss has an expected yearly loss of…",
+      "opts": [
+        "$2,000",
+        "$50,000",
+        "$1,000",
+        "$100"
+      ],
+      "ok": 2,
+      "why": "0.02 × 50,000 = 1,000.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Three independent units of 0.8 in parallel give R =…",
+      "opts": [
+        "0.992",
+        "2.400",
+        "0.512",
+        "0.960"
+      ],
+      "ok": 0,
+      "why": "1 − 0.2³ = 0.992.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Ten independent parts in series each have R = 0.99. The system has R of about…",
+      "opts": [
+        "0.999",
+        "0.900",
+        "0.904",
+        "0.990"
+      ],
+      "ok": 2,
+      "why": "0.99¹⁰ = 0.904.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Replacing parts on a schedule helps most when failures come from…",
+      "opts": [
+        "wear-out",
+        "early failures",
+        "lightning",
+        "a constant rate"
+      ],
+      "ok": 0,
+      "why": "With a constant rate, a new part is no better than a working old one.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Two risks have the same expected yearly loss. They can still differ in…",
+      "opts": [
+        "how bad the worst case is",
+        "their units",
+        "their probability times consequence",
+        "their average cost"
+      ],
+      "ok": 0,
+      "why": "A rare disaster and a frequent nuisance need different plans.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "Which step reduces the consequence and not the probability of a flood?",
+      "opts": [
+        "More rainfall data",
+        "A longer record",
+        "An early warning system",
+        "A different return period"
+      ],
+      "ok": 2,
+      "why": "The flood still comes, but people and equipment can be moved.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "R(t) = 0.95 at 1000 h. The chance of failure by 1000 h is…",
+      "opts": [
+        "95%",
+        "0.95%",
+        "5%",
+        "50%"
+      ],
+      "ok": 2,
+      "why": "1 − 0.95 = 0.05.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "A backup generator is never tested. Its real reliability is most likely…",
+      "opts": [
+        "exactly 1",
+        "lower than the data sheet says",
+        "higher than the data sheet says",
+        "equal to the main supply"
+      ],
+      "ok": 1,
+      "why": "Hidden faults stay hidden until the day it is needed.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    },
+    {
+      "type": "mc",
+      "topic": "Reliability and Risk",
+      "q": "After a season forecast to be quiet, coastal communities should…",
+      "opts": [
+        "wait for the next outlook",
+        "still prepare every year",
+        "skip preparation",
+        "prepare only after a landfall"
+      ],
+      "ok": 1,
+      "why": "NOAA notes that disasters can occur even in seasons with low activity.",
+      "src": "https://www.itl.nist.gov/div898/handbook/",
+      "srcName": "NIST/SEMATECH e-Handbook of Statistical Methods"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reliability function",
+      "b": "R(t) = P(a part survives past time t)."
+    },
+    {
+      "f": "Series system",
+      "b": "R = R₁R₂…Rₙ. Every part must work."
+    },
+    {
+      "f": "Parallel system",
+      "b": "R = 1 − (1 − R₁)(1 − R₂)…. One working unit is enough."
+    },
+    {
+      "f": "Exponential life model",
+      "b": "R(t) = e^(−λt), with a constant failure rate."
+    },
+    {
+      "f": "MTBF for a constant failure rate",
+      "b": "1/λ."
+    },
+    {
+      "f": "Survival to the MTBF",
+      "b": "36.8% with a constant failure rate."
+    },
+    {
+      "f": "Weibull reliability",
+      "b": "R(t) = e^(−(t/η)^β)."
+    },
+    {
+      "f": "Weibull shape β",
+      "b": "Below 1: early failures. Equal to 1: constant rate. Above 1: wear-out."
+    },
+    {
+      "f": "Weibull scale η",
+      "b": "The time by which 63.2% have failed."
+    },
+    {
+      "f": "Bathtub curve",
+      "b": "High early failure rate, a flat middle, then a rise with wear-out."
+    },
+    {
+      "f": "Common-cause failure",
+      "b": "One event that stops several units at once."
+    },
+    {
+      "f": "Redundancy",
+      "b": "Spare units that can take over."
+    },
+    {
+      "f": "Risk as a number",
+      "b": "Probability × consequence, such as expected yearly loss."
+    },
+    {
+      "f": "Three 0.99 parts in series",
+      "b": "0.9703."
+    },
+    {
+      "f": "Two 0.9 units in parallel",
+      "b": "0.99."
+    },
+    {
+      "f": "Three 0.9 units in parallel",
+      "b": "0.999."
+    },
+    {
+      "f": "B10 life",
+      "b": "The time by which 10% of units have failed."
+    },
+    {
+      "f": "Best first fix in a series system",
+      "b": "The least reliable part."
+    },
+    {
+      "f": "Two ways to lower risk",
+      "b": "Make the event less likely, or make its consequences smaller."
+    },
+    {
+      "f": "Lesson of a low-activity season",
+      "b": "A low probability is not zero, so prepare every year."
+    }
+  ]
+}

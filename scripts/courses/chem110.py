@@ -9,7 +9,7 @@ TITLE = 'General Chemistry I + Lab'
 YEAR = 1
 STATUS = 'live'
 TAGLINE = 'Atoms, reactions, bonds, gases and energy, with three hands-on labs. Free, self-paced, and tied to real planet-saving work.'
-DESC = 'Free self-study General Chemistry I course with lab: 5 units, worked examples, practice with answers, quizzes, flashcards, labs, exam prep and a study guide.'
+DESC = 'General Chemistry I with lab: free self-study course, 5 units, worked examples, practice with answers, quizzes, flashcards, labs, exam prep, study guide.'
 BANNER = ['images/Chem_Lab_KSC-20210707-PH-FMX01_0146.jpg', 'images/Chem_GCMS_KSC-20210707-PH-FMX01_0262.jpg',
           'images/SLS_Green_Run_Hot_Fire_MAF20210116_GR0006.jpg', 'images/North_Atlantic_Bloom_MODIS.jpg']
 CREDITS = {'images/Chem_Lab_KSC-20210707-PH-FMX01_0146.jpg': 'NASA/Frank Michaux (KSC-20210707-PH-FMX01_0146)',

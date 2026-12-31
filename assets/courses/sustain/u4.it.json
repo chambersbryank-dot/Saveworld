@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "L’efficienza globale di un motore a getto è uguale a…",
+      "opts": [
+        "efficienza termica × efficienza propulsiva",
+        "efficienza termica + efficienza propulsiva",
+        "spinta ÷ peso",
+        "rapporto di by-pass × velocità"
+      ],
+      "ok": 0,
+      "why": "L’energia del carburante diventa energia del getto, poi lavoro utile.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un motore ha η<sub>th</sub> = 0.50 e η<sub>p</sub> = 0.80. La sua efficienza globale è…",
+      "opts": [
+        "0.40",
+        "1.30",
+        "0.63",
+        "0.30"
+      ],
+      "ok": 0,
+      "why": "0.50 × 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "La velocità di volo è 250 m/s e quella di scarico 375 m/s. L’efficienza propulsiva 2/(1 + V<sub>e</sub>/V₀) è…",
+      "opts": [
+        "1.50",
+        "0.80",
+        "0.67",
+        "0.40"
+      ],
+      "ok": 1,
+      "why": "2/(1 + 1.5) = 0.80.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Perché un motore ad alto by-pass ha un’efficienza propulsiva migliore?",
+      "opts": [
+        "Ha un getto più veloce",
+        "Brucia carburante più caldo",
+        "Non ha bisogno di aria",
+        "Spinge più aria con più dolcezza"
+      ],
+      "ok": 3,
+      "why": "Meno energia resta nella scia del motore.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un rapporto di by-pass di 10 significa che per ogni 1 kg di aria del nucleo…",
+      "opts": [
+        "0.1 kg aggira il nucleo",
+        "10 kg attraversano il nucleo",
+        "9 kg aggirano il nucleo",
+        "10 kg aggirano il nucleo"
+      ],
+      "ok": 3,
+      "why": "Aria di by-pass divisa per aria del nucleo.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Che cosa limita le dimensioni di un fan?",
+      "opts": [
+        "Il colore delle pale",
+        "Peso, resistenza e spazio sotto l’ala",
+        "Il numero di posti",
+        "La velocità della luce"
+      ],
+      "ok": 1,
+      "why": "I fan più grandi richiedono anche riduttori o alberi più lenti.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "L’efficienza globale sale da 0.35 a 0.40. A parità di lavoro, il consumo di carburante cala del…",
+      "opts": [
+        "40%",
+        "5%",
+        "12.5%",
+        "14%"
+      ],
+      "ok": 2,
+      "why": "1 − 0.35/0.40 = 0.125.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un gas più caldo all’ingresso della turbina aumenta soprattutto…",
+      "opts": [
+        "la velocità di volo",
+        "l’efficienza termica",
+        "l’area dell’ala",
+        "il rapporto di by-pass"
+      ],
+      "ok": 1,
+      "why": "Servono pale raffreddate e leghe speciali.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Il progetto Hybrid Thermally Efficient Core della NASA lavora su…",
+      "opts": [
+        "pannelli solari per gli aeroporti",
+        "una vernice luminosa",
+        "nuclei di turbina piccoli e potenti per aerei di linea",
+        "pneumatici per aerei pesanti"
+      ],
+      "ok": 2,
+      "why": "Un nucleo più piccolo permette un rapporto di by-pass più alto.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un motore dà 30 kN a 200 m/s. La sua potenza utile è…",
+      "opts": [
+        "6.0 kW",
+        "150 MW",
+        "6.0 MW",
+        "0.15 MW"
+      ],
+      "ok": 2,
+      "why": "30 000 × 200 = 6 000 000 W.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un carburante da 43 MJ/kg scorre a 0.50 kg/s. La potenza del carburante è…",
+      "opts": [
+        "21.5 MW",
+        "86 MW",
+        "43 MW",
+        "2.15 MW"
+      ],
+      "ok": 0,
+      "why": "0.50 × 43 = 21.5.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Che cosa succede all’energia del carburante che non diventa lavoro utile?",
+      "opts": [
+        "Scompare",
+        "Torna nel serbatoio",
+        "Esce come calore e come moto dello scarico",
+        "Si trasforma in portanza"
+      ],
+      "ok": 2,
+      "why": "L’energia si conserva, quindi deve andare da qualche parte.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Se la velocità di scarico è uguale a quella di volo, la spinta è…",
+      "opts": [
+        "al suo massimo",
+        "negativa",
+        "nulla",
+        "uguale al peso"
+      ],
+      "ok": 2,
+      "why": "F = ṁ(V<sub>e</sub> − V₀), trascurando la massa del carburante e i termini di pressione.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Due motori generano la stessa spinta. Il motore A muove 600 kg/s di aria, il motore B 200 kg/s. Quale ha il getto più veloce?",
+      "opts": [
+        "Nessuno dei due ha un getto",
+        "Entrambi uguali",
+        "Il motore A",
+        "Il motore B"
+      ],
+      "ok": 3,
+      "why": "Meno aria va accelerata di più.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Aumentare il rapporto di compressione di un motore di solito…",
+      "opts": [
+        "ne aumenta l’efficienza termica",
+        "elimina il bisogno di un fan",
+        "impedisce al carburante di bruciare",
+        "ne riduce l’efficienza termica"
+      ],
+      "ok": 0,
+      "why": "L’efficienza del ciclo ideale cresce con il rapporto di compressione.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un’elica è efficiente a velocità moderate perché…",
+      "opts": [
+        "muove lentamente una massa d’aria molto grande",
+        "non usa energia",
+        "produce il proprio carburante",
+        "muove molto velocemente una piccola massa d’aria"
+      ],
+      "ok": 0,
+      "why": "Il suo rapporto di by-pass effettivo è molto alto.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Il consumo specifico (TSFC) cala quando…",
+      "opts": [
+        "l’aereo diventa più pesante",
+        "lo scarico diventa più veloce",
+        "l’efficienza globale cala",
+        "l’efficienza globale aumenta alla stessa velocità di volo"
+      ],
+      "ok": 3,
+      "why": "Il TSFC è proporzionale a V₀/η<sub>o</sub>.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Un motore deve dare 40 kN. Accelera l’aria di 80 m/s. La portata d’aria è…",
+      "opts": [
+        "3200 kg/s",
+        "500 kg/s",
+        "2 kg/s",
+        "50 kg/s"
+      ],
+      "ok": 1,
+      "why": "40 000/80 = 500.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "Quale compromesso è tipico del progetto dei motori?",
+      "opts": [
+        "I motori più silenziosi non possono dare spinta",
+        "I fan più grandi riducono sempre la resistenza",
+        "I motori più leggeri bruciano sempre più carburante",
+        "Nuclei più caldi fanno risparmiare carburante ma possono produrre più NOx"
+      ],
+      "ok": 3,
+      "why": "Il progetto della camera di combustione tiene entrambi sotto controllo.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    },
+    {
+      "type": "mc",
+      "topic": "Efficienza dei motori",
+      "q": "L’efficienza propulsiva non può mai superare…",
+      "opts": [
+        "2",
+        "1",
+        "10",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "Arriva a 1 solo quando la spinta è scesa a zero.",
+      "src": "https://www.nasa.gov/aeronautics/sustainable-flight-national-partnership/",
+      "srcName": "NASA: Sustainable Flight National Partnership"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Efficienza propulsiva",
+      "b": "η<sub>p</sub> = 2/(1 + V<sub>e</sub>/V₀)."
+    },
+    {
+      "f": "Efficienza globale",
+      "b": "η<sub>o</sub> = η<sub>th</sub> × η<sub>p</sub>."
+    },
+    {
+      "f": "Potenza utile di un motore",
+      "b": "Spinta × velocità di volo."
+    },
+    {
+      "f": "Potenza del carburante",
+      "b": "Portata di carburante × potere calorifico."
+    },
+    {
+      "f": "Rapporto di by-pass",
+      "b": "Portata di by-pass divisa per portata del nucleo."
+    },
+    {
+      "f": "Perché i fan grandi fanno risparmiare carburante",
+      "b": "Muovono più aria con un aumento di velocità minore."
+    },
+    {
+      "f": "Che cosa limita le dimensioni del fan",
+      "b": "Peso, resistenza e distanza dal suolo."
+    },
+    {
+      "f": "Efficienza termica",
+      "b": "La parte dell’energia del carburante che diventa energia del flusso di gas."
+    },
+    {
+      "f": "Come aumentare l’efficienza termica",
+      "b": "Rapporto di compressione più alto e gas più caldo in turbina."
+    },
+    {
+      "f": "Carburante risparmiato quando η<sub>o</sub> passa da a a b",
+      "b": "1 − a/b."
+    },
+    {
+      "f": "Scarico veloce quanto il volo",
+      "b": "η<sub>p</sub> = 1, ma nessuna spinta."
+    },
+    {
+      "f": "TSFC ed efficienza",
+      "b": "Il TSFC è proporzionale a V₀/η<sub>o</sub>."
+    },
+    {
+      "f": "Nucleo piccolo",
+      "b": "Lascia più aria al by-pass."
+    },
+    {
+      "f": "HyTEC della NASA",
+      "b": "Hybrid Thermally Efficient Core: nuclei motore compatti e potenti."
+    },
+    {
+      "f": "Il compromesso degli NOx",
+      "b": "Fiamme più calde fanno risparmiare carburante ma possono produrre più ossidi di azoto."
+    },
+    {
+      "f": "η<sub>p</sub> a 230 m/s con scarico a 300 m/s",
+      "b": "0.868."
+    },
+    {
+      "f": "η<sub>p</sub> a 230 m/s con scarico a 400 m/s",
+      "b": "0.730."
+    },
+    {
+      "f": "Fan con riduttore",
+      "b": "Un riduttore permette al fan di girare più lentamente della turbina."
+    },
+    {
+      "f": "Turboelica",
+      "b": "Una turbina a gas che muove un’elica; efficiente a velocità moderate."
+    },
+    {
+      "f": "Dove va l’energia persa",
+      "b": "Nello scarico caldo e nel moto lasciato nella scia del motore."
+    }
+  ]
+}

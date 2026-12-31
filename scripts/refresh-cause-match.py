@@ -26,7 +26,7 @@ COPY = {
         causes=[
             ('earth-observation', 'Earth Observation'), ('forests', 'Forests'), ('lakes', 'Lakes'),
             ('ocean', 'Ocean'), ('planetary-defense', 'Planetary Defense'), ('polar', 'Polar'),
-            ('project-rawane', 'Project Rawane'), ('rivers', 'Rivers'), ('space', 'Space'),
+            ('rivers', 'Rivers'), ('space', 'Space'),
             ('space-disposal', 'Space Disposal'), ('space-weather', 'Space Weather'),
         ],
         nodonate='{names} solutions don\'t take donations yet. Here are other ways to help.',
@@ -40,7 +40,7 @@ COPY = {
         causes=[
             ('earth-observation', 'Observation de la Terre'), ('forests', 'Forêts'), ('lakes', 'Lacs'),
             ('ocean', 'Océan'), ('planetary-defense', 'Défense planétaire'), ('polar', 'Pôles'),
-            ('project-rawane', 'Projet Rawane'), ('rivers', 'Rivières'), ('space', 'Espace'),
+            ('rivers', 'Rivières'), ('space', 'Espace'),
             ('space-disposal', 'Élimination spatiale'), ('space-weather', 'Météo spatiale'),
         ],
         nodonate='Les solutions {names} n\'acceptent pas encore de dons. Voici d\'autres façons d\'aider.',
@@ -54,7 +54,7 @@ COPY = {
         causes=[
             ('earth-observation', 'Observación de la Tierra'), ('forests', 'Bosques'), ('lakes', 'Lagos'),
             ('ocean', 'Océano'), ('planetary-defense', 'Defensa planetaria'), ('polar', 'Polos'),
-            ('project-rawane', 'Proyecto Rawane'), ('rivers', 'Ríos'), ('space', 'Espacio'),
+            ('rivers', 'Ríos'), ('space', 'Espacio'),
             ('space-disposal', 'Eliminación espacial'), ('space-weather', 'Clima espacial'),
         ],
         nodonate='Las soluciones de {names} todavía no aceptan donaciones. Estas son otras formas de ayudar.',
@@ -68,7 +68,7 @@ COPY = {
         causes=[
             ('earth-observation', 'رصد الأرض'), ('forests', 'الغابات'), ('lakes', 'البحيرات'),
             ('ocean', 'المحيط'), ('planetary-defense', 'الدفاع الكوكبي'), ('polar', 'القطبان'),
-            ('project-rawane', 'مشروع Rawane'), ('rivers', 'الأنهار'), ('space', 'الفضاء'),
+            ('rivers', 'الأنهار'), ('space', 'الفضاء'),
             ('space-disposal', 'التخلص من الحطام الفضائي'), ('space-weather', 'طقس الفضاء'),
         ],
         nodonate='حلول {names} لا تقبل التبرعات بعد. هذه طرق أخرى للمساعدة.',
@@ -82,7 +82,7 @@ COPY = {
         causes=[
             ('earth-observation', 'Osservazione della Terra'), ('forests', 'Foreste'), ('lakes', 'Laghi'),
             ('ocean', 'Oceano'), ('planetary-defense', 'Difesa planetaria'), ('polar', 'Poli'),
-            ('project-rawane', 'Progetto Rawane'), ('rivers', 'Fiumi'), ('space', 'Spazio'),
+            ('rivers', 'Fiumi'), ('space', 'Spazio'),
             ('space-disposal', 'Smaltimento dei detriti spaziali'), ('space-weather', 'Meteo spaziale'),
         ],
         nodonate='Le soluzioni di {names} non accettano ancora donazioni. Ecco altri modi per aiutare.',
@@ -96,7 +96,7 @@ COPY = {
         causes=[
             ('earth-observation', 'תצפית על כדור הארץ'), ('forests', 'יערות'), ('lakes', 'אגמים'),
             ('ocean', 'אוקיינוס'), ('planetary-defense', 'הגנה פלנטרית'), ('polar', 'הקטבים'),
-            ('project-rawane', 'Project Rawane'), ('rivers', 'נהרות'), ('space', 'חלל'),
+            ('rivers', 'נהרות'), ('space', 'חלל'),
             ('space-disposal', 'סילוק פסולת חלל'), ('space-weather', 'מזג אוויר בחלל'),
         ],
         nodonate='הפתרונות בנושא {names} עדיין לא מקבלים תרומות. הנה דרכים אחרות לעזור.',
@@ -112,7 +112,8 @@ HUB_SLUG = {
     'Oceans.html': 'ocean',
     'Planetary_Defense.html': 'planetary-defense',
     'Polar.html': 'polar',
-    'Project-Rawane.html': 'project-rawane',
+    # Match-only: keep these scientific mission records under the broader Space cause.
+    'Project-Rawane.html': 'space',
     'Rivers.html': 'rivers',
     'Space.html': 'space',
     'Space_Disposal.html': 'space-disposal',
@@ -393,7 +394,7 @@ def patch_match(lang):
     path = FOLDER[lang] + 'Match.html'
     src = read(path)
     c = COPY[lang]
-    src2 = re.sub(r'assets/match\.js\?v=[^"]+', 'assets/match.js?v=20261121a', src, count=1)
+    src2 = re.sub(r'assets/match\.js\?v=[^"]+', 'assets/match.js?v=20261227match1', src, count=1)
     src2 = re.sub(r'assets/match\.css\?v=[^"]+', 'assets/match.css?v=20261121a', src2, count=1)
     src2 = re.sub(
         r'(<form class="sp9-form" id="match-form"><fieldset><legend>.*?</legend>.*?<div class="sp9-opts">).*?(</div>)',

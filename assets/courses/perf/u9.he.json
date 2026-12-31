@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "בפנייה אופקית מתואמת, מקדם העומס שווה ל…",
+      "opts": [
+        "⁦tan φ⁩",
+        "⁦1/cos φ⁩",
+        "⁦cos φ⁩",
+        "⁦1/sin φ⁩"
+      ],
+      "ok": 1,
+      "why": "החלק האנכי של העילוי עדיין חייב להיות שווה למשקל.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "לפנייה אופקית בהטיה של ⁦45°⁩ יש מקדם עומס של בערך…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦1.41⁩",
+        "⁦1.15⁩",
+        "⁦0.71⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/cos 45° = 1.414.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "איזה כוח גורם למטוס לפנות?",
+      "opts": [
+        "משקל הכנף החיצונית",
+        "הכוח על הגה הכיוון",
+        "הדחף של מנוע אחד",
+        "החלק האופקי של העילוי"
+      ],
+      "ok": 3,
+      "why": "L sin φ מכוון אל מרכז הפנייה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "הרדיוס של פנייה אופקית מתואמת הוא…",
+      "opts": [
+        "⁦V²/(g tan φ)⁩",
+        "⁦V² g tan φ⁩",
+        "⁦g tan φ/V²⁩",
+        "⁦V/(g tan φ)⁩"
+      ],
+      "ok": 0,
+      "why": "זה נובע מ־⁦L sin φ = mV²/R⁩ ומ־⁦L cos φ = mg⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "באותה זווית הטיה, הכפלת המהירות כופלת את רדיוס הפנייה ב…",
+      "opts": [
+        "⁦1/2⁩",
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 2,
+      "why": "R משתנה כמו V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "באותה זווית הטיה, הכפלת המהירות כופלת את קצב הפנייה ב…",
+      "opts": [
+        "⁦1⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦4⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ω = g tan φ/V.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "רדיוס הפנייה ב־⁦100 m/s⁩ ובהטיה של ⁦45°⁩ הוא בערך…",
+      "opts": [
+        "⁦1020 m⁩",
+        "⁦510 m⁩",
+        "⁦2040 m⁩",
+        "⁦102 m⁩"
+      ],
+      "ok": 0,
+      "why": "⁦100²/(9.81 × 1) = 1019 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "שני מטוסים פונים באותה מהירות ובאותה הטיה. לכבד יותר יש…",
+      "opts": [
+        "רדיוס קטן בהרבה",
+        "אפס מקדם עומס",
+        "אותו רדיוס פנייה",
+        "רדיוס פנייה כפול"
+      ],
+      "ok": 2,
+      "why": "המסה מצטמצמת ב־⁦R = V²/(g tan φ)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "ב־⁦n = 2.25⁩, מהירות ההזדקרות גבוהה מזו שבטיסה אופקית ב…",
+      "opts": [
+        "⁦125%⁩",
+        "⁦0%⁩",
+        "⁦22.5%⁩",
+        "⁦50%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦√2.25 = 1.50.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "העילוי הנוסף בפנייה אופקית מגדיל גם את…",
+      "opts": [
+        "הגרר המושרה",
+        "מהירות הקול",
+        "משקל המטוס",
+        "שטח הכנף"
+      ],
+      "ok": 0,
+      "why": "הגרר המושרה משתנה כמו n² במהירות נתונה, ולכן הפנייה דורשת יותר דחף.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "מהירות התמרון נתונה על ידי…",
+      "opts": [
+        "⁦V<sub>s</sub> n<sub>limit</sub>⁩",
+        "⁦1.3V<sub>s</sub>⁩",
+        "⁦V<sub>s</sub>√n<sub>limit</sub>⁩",
+        "⁦V<sub>s</sub>/√n<sub>limit</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "זה המקום שבו עקומת ההזדקרות פוגשת את מקדם עומס הגבול.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "עם ⁦V<sub>s</sub> = 40 m/s⁩ ו־⁦n<sub>limit</sub> = 3.8⁩, ‏V<sub>A</sub> היא בערך…",
+      "opts": [
+        "⁦152 m/s⁩",
+        "⁦21 m/s⁩",
+        "⁦52 m/s⁩",
+        "⁦78 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦40 × √3.8 = 78.0 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "כשמטוס קל יותר, מהירות התמרון שלו…",
+      "opts": [
+        "גבוהה יותר",
+        "זהה",
+        "נמוכה יותר",
+        "שווה למהירות הצלילה שלו"
+      ],
+      "ok": 2,
+      "why": "V<sub>s</sub> משתנה כמו ⁦√W⁩, ו־V<sub>A</sub> עוקבת אחריה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "מתחת ל־V<sub>A</sub>, באוויר שקט, משיכה מלאה אחת גורמת לכנף…",
+      "opts": [
+        "להזדקר לפני שמגיעים לעומס הגבול",
+        "להישבר בשורש",
+        "לאבד את הגרר המושרה שלה",
+        "להגיע למהירות הצלילה"
+      ],
+      "ok": 0,
+      "why": "V<sub>A</sub> אינה מכסה הפעלות מלאות חוזרות או משולבות של ההגאים.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "בדיאגרמת V-n, הגבול השמאלי המעוקל הוא…",
+      "opts": [
+        "מקדם עומס הגבול",
+        "מהירות הצלילה",
+        "קו המשב",
+        "גבול ההזדקרות"
+      ],
+      "ok": 3,
+      "why": "זה ⁦n = (V/V<sub>s</sub>)²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "בדיאגרמת V-n, הגבול העליון הישר הוא…",
+      "opts": [
+        "המהירות הגדולה ביותר",
+        "המהירות הקטנה ביותר",
+        "התקרה הסופית",
+        "מקדם עומס הגבול החיובי"
+      ],
+      "ok": 3,
+      "why": "הוא נקבע לפי חוזק המבנה.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "מטוס טס בפי שניים ממהירות ההזדקרות האופקית שלו. מקדם העומס הגדול ביותר שהכנף יכולה ליצור הוא…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1.41⁩",
+        "⁦8⁩"
+      ],
+      "ok": 1,
+      "why": "⁦n = (V/V<sub>s</sub>)² = 4.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "משב שמזיז פתאום אוויר כלפי מעלה אצל הכנף, קודם כול…",
+      "opts": [
+        "מקטין את זווית ההתקפה ואת העומס",
+        "מגדיל את זווית ההתקפה ואת העומס",
+        "מגדיל את המשקל",
+        "מכבה את המנועים"
+      ],
+      "ok": 1,
+      "why": "קווי המשב מוסיפים את העומס הזה לדיאגרמת V-n.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "בפנייה אופקית ב־⁦60 m/s⁩ עם ⁦tan φ = 0.50⁩, קצב הפנייה הוא בערך…",
+      "opts": [
+        "⁦4.7°/s⁩",
+        "⁦9.4°/s⁩",
+        "⁦0.08°/s⁩",
+        "⁦3.0°/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "טיסה בפנייה ודיאגרמת V-n",
+      "q": "בתחתית משיכה מעגלית מעלה עם ⁦V²/(gR) = 1.5⁩, מקדם העומס הוא…",
+      "opts": [
+        "⁦1.5⁩",
+        "⁦2.5⁩",
+        "⁦3.0⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 1,
+      "why": "⁦n = 1 + V²/(gR).⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "הגדרת מקדם העומס",
+      "b": "⁦n = L/W.⁩"
+    },
+    {
+      "f": "מקדם העומס בפנייה אופקית",
+      "b": "⁦n = 1/cos φ.⁩"
+    },
+    {
+      "f": "נוסחת רדיוס הפנייה",
+      "b": "⁦R = V²/(g tan φ).⁩"
+    },
+    {
+      "f": "רדיוס הפנייה מתוך n",
+      "b": "⁦R = V²/(g√(n² − 1)).⁩"
+    },
+    {
+      "f": "נוסחת קצב הפנייה",
+      "b": "⁦ω = V/R = g tan φ/V⁩, ב־⁦rad/s⁩."
+    },
+    {
+      "f": "מהירות ההזדקרות תחת עומס",
+      "b": "⁦V<sub>s</sub>√n.⁩"
+    },
+    {
+      "f": "מקדם העומס בהטיה של ⁦60°⁩",
+      "b": "⁦2.⁩"
+    },
+    {
+      "f": "מקדם העומס בהטיה של ⁦30°⁩",
+      "b": "⁦1.155.⁩"
+    },
+    {
+      "f": "נוסחת מהירות התמרון",
+      "b": "⁦V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>.⁩"
+    },
+    {
+      "f": "V<sub>A</sub> והמשקל",
+      "b": "יורדת כמו ⁦√W⁩."
+    },
+    {
+      "f": "מה V<sub>A</sub> אינה מכסה",
+      "b": "הפעלות מלאות חוזרות או משולבות של ההגאים."
+    },
+    {
+      "f": "עקומת ההזדקרות בדיאגרמת V-n",
+      "b": "⁦n = (V/V<sub>s</sub>)².⁩"
+    },
+    {
+      "f": "הקצה הימני של דיאגרמת V-n",
+      "b": "מהירות הצלילה."
+    },
+    {
+      "f": "קווי משב",
+      "b": "מקדם עומס נוסף מתנועה אנכית פתאומית של האוויר."
+    },
+    {
+      "f": "מקדם העומס בתחתית משיכה מעלה",
+      "b": "⁦n = 1 + V²/(gR).⁩"
+    },
+    {
+      "f": "פנייה בקצב תקני",
+      "b": "3° בשנייה: מעגל שלם ב־2 דקות."
+    },
+    {
+      "f": "המסה ורדיוס הפנייה",
+      "b": "אין השפעה באותה מהירות ובאותה הטיה."
+    },
+    {
+      "f": "הגרר בפנייה",
+      "b": "הגרר המושרה גדל כמו n² במהירות נתונה."
+    },
+    {
+      "f": "פנייה מתואמת",
+      "b": "בלי החלקה צידית: הכוח שמרגישים מכוון ישר מטה דרך המושב."
+    },
+    {
+      "f": "מקדם עומס הגבול",
+      "b": "מקדם העומס הגדול ביותר הצפוי בשירות."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quanto vale ‖(3, 4)‖?",
+      "opts": [
+        "7",
+        "5",
+        "25",
+        "12"
+      ],
+      "ok": 1,
+      "why": "√(9 + 16) = 5.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Se v·w = 0, i due vettori sono…",
+      "opts": [
+        "paralleli",
+        "ortogonali",
+        "uguali",
+        "versori"
+      ],
+      "ok": 1,
+      "why": "cos θ = 0, quindi θ = 90°.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quale sottospazio generano due vettori non paralleli in ℝ³?",
+      "opts": [
+        "un punto",
+        "una retta",
+        "un piano",
+        "tutto ℝ³"
+      ],
+      "ok": 2,
+      "why": "Due direzioni indipendenti riempiono un piano.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Di quale fattore varia ‖v‖ se si raddoppia v?",
+      "opts": [
+        "1",
+        "2",
+        "4",
+        "√2"
+      ],
+      "ok": 1,
+      "why": "‖cv‖ = |c|‖v‖.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Un tecnico addetto a un mareografo compie due spostamenti, (4, −1) m e poi (−6, 5) m, nello stesso sistema di riferimento. Qual è lo spostamento risultante?",
+      "ok": 3,
+      "why": "Somma separatamente le componenti verso est e verso nord.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(10, −6) m",
+        "(−2, −4) m",
+        "(2, 4) m",
+        "(−2, 4) m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quanto vale 3(−2, 4) − (1, 5)?",
+      "ok": 0,
+      "why": "Prima moltiplica per lo scalare per ottenere (−6, 12); poi sottrai le componenti corrispondenti.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(−7, 7)",
+        "(−5, 17)",
+        "(−7, 17)",
+        "(−6, 7)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Le componenti di uno spostamento sono (−4, 3, 12) m. Quanto distano il punto iniziale e quello finale?",
+      "ok": 3,
+      "why": "La norma è √(16 + 9 + 144) = 13 m.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "11 m",
+        "19 m",
+        "169 m",
+        "13 m"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Se v ≠ 0, che cosa può avere in comune v/‖v‖ con v?",
+      "ok": 0,
+      "why": "Dividere per una norma positiva cambia il modulo, senza cambiare la direzione.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "La sua direzione",
+        "Il suo modulo in ogni caso",
+        "La direzione opposta",
+        "Una norma nulla"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quale vettore del piano è perpendicolare a (5, 2)?",
+      "ok": 2,
+      "why": "Il prodotto scalare vale −10 + 10 = 0.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(5, −2)",
+        "(−5, −2)",
+        "(−2, 5)",
+        "(2, 5)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Se a e b sono non nulli e a·b < 0, come sono orientati?",
+      "ok": 2,
+      "why": "Il coseno del minore dei due angoli tra i vettori è negativo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Devono essere perpendicolari",
+        "Devono puntare nella stessa direzione",
+        "Il minore dei due angoli è ottuso",
+        "Il minore dei due angoli è acuto"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Il vettore (4, 3) può appartenere al sottospazio generato dal solo (2, 1)?",
+      "ok": 3,
+      "why": "Il doppio di (2, 1) è (4, 2), ma la prima componente impone che il moltiplicatore sia 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Sì, moltiplicando per 2",
+        "Sì, moltiplicando per 3",
+        "Sì, aggiungendo una seconda copia di (2, 1) a (4, 3)",
+        "No"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quale coppia di vettori genera tutto il piano?",
+      "ok": 0,
+      "why": "Solo (1, 2) e (2, 1) non sono collineari.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "(1, 2) e (2, 1)",
+        "(1, 2) e (2, 4)",
+        "(0, 1) e (0, −3)",
+        "(1, 0) e (−2, 0)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Qual è il prodotto scalare di (3, −1) e (2, 4)?",
+      "ok": 1,
+      "why": "Moltiplica le componenti corrispondenti e somma: 6 − 4 = 2.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "6",
+        "2",
+        "10",
+        "−2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Se a·b = 7, quanto vale (−2a)·b?",
+      "ok": 2,
+      "why": "Si può raccogliere fuori dal prodotto scalare un fattore presente in uno qualsiasi dei due vettori.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "7",
+        "14",
+        "−14",
+        "−7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Per due vettori non nulli di norma 2 e 3, quale valore del prodotto scalare è impossibile?",
+      "ok": 3,
+      "why": "Per Cauchy–Schwarz, il valore assoluto del prodotto scalare non supera 2 × 3.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "0",
+        "−6",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Se v = (0, 0), quanto vale v/‖v‖?",
+      "ok": 0,
+      "why": "Il denominatore è zero, quindi non si può normalizzare il vettore nullo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Non definito",
+        "(0, 0)",
+        "(1, 0)",
+        "(1, 1)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quale operazione dà sempre come risultato uno scalare?",
+      "ok": 1,
+      "why": "Il prodotto scalare somma i prodotti delle componenti corrispondenti, restituendo un solo numero.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Sottrarre un vettore da un altro",
+        "Prodotto scalare",
+        "Sommare vettori con lo stesso numero di componenti",
+        "Moltiplicare un vettore per uno scalare"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Quale insieme è generato da una lista vuota di vettori?",
+      "ok": 2,
+      "why": "La combinazione lineare vuota dà il vettore nullo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "L’insieme vuoto",
+        "Una retta passante per l’origine",
+        "Solo il vettore nullo",
+        "Tutti i vettori dello spazio ambiente"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Una mappa indica l’est e il nord come direzioni degli assi. Che cosa cambia se entrambe le componenti vengono convertite da m a km?",
+      "ok": 3,
+      "why": "Il cambio di unità riscalibra entrambi gli assi con lo stesso fattore positivo.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "La direzione ruota",
+        "La norma raddoppia",
+        "Solo la componente est cambia",
+        "I valori numerici di entrambe le componenti e della norma si dividono per 1000; la direzione non cambia"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Vettori: combinazioni lineari, lunghezze e prodotti scalari",
+      "q": "Due spostamenti di uguale norma hanno verso opposto. Qual è la loro somma vettoriale?",
+      "ok": 0,
+      "why": "Le componenti opposte si annullano esattamente.",
+      "src": "https://textbooks.math.gatech.edu/ila/vectors.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 2.1",
+      "opts": [
+        "Il vettore nullo",
+        "Un vettore di norma doppia",
+        "Un versore",
+        "Uno spostamento perpendicolare"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Combinazione lineare",
+      "b": "c₁v₁ + c₂v₂ + …"
+    },
+    {
+      "f": "Sottospazio generato",
+      "b": "Tutte le combinazioni lineari di un insieme di vettori."
+    },
+    {
+      "f": "Norma",
+      "b": "‖v‖ = √(v·v)."
+    },
+    {
+      "f": "Prodotto scalare",
+      "b": "v·w = Σ vᵢwᵢ = ‖v‖‖w‖cos θ."
+    },
+    {
+      "f": "Ortogonale",
+      "b": "v·w = 0."
+    },
+    {
+      "f": "Versore",
+      "b": "v/‖v‖."
+    },
+    {
+      "f": "Componente di un vettore",
+      "b": "Il valore scalare della componente di un vettore lungo un asse scelto."
+    },
+    {
+      "f": "Sistema di riferimento",
+      "b": "Un’origine e un insieme di direzioni usati per descrivere posizioni o componenti di uno spostamento."
+    },
+    {
+      "f": "Sottrazione di vettori",
+      "b": "Sommare l’opposto: u − v = u + (−v)."
+    },
+    {
+      "f": "Spostamento risultante",
+      "b": "Posizione finale meno posizione iniziale, non la lunghezza del tragitto percorso."
+    },
+    {
+      "f": "Norma dopo la moltiplicazione per uno scalare",
+      "b": "‖cv‖ è il prodotto del valore assoluto di c per ‖v‖."
+    },
+    {
+      "f": "Vettore nullo",
+      "b": "L’elemento neutro della somma, con tutte le componenti nulle."
+    },
+    {
+      "f": "Vettori collineari",
+      "b": "Vettori allineati sulla stessa retta passante per l’origine; se uno non è nullo, l’altro è un suo multiplo."
+    },
+    {
+      "f": "Segno del prodotto scalare",
+      "b": "Per vettori non nulli, il suo segno distingue gli angoli acuti, retti e ottusi."
+    },
+    {
+      "f": "Disuguaglianza triangolare",
+      "b": "‖u + v‖ ≤ ‖u‖ + ‖v‖."
+    },
+    {
+      "f": "Disuguaglianza di Cauchy–Schwarz",
+      "b": "Il valore assoluto di u·v non può superare ‖u‖‖v‖."
+    },
+    {
+      "f": "Unità di misura delle componenti",
+      "b": "Le componenti vettoriali da confrontare devono avere unità compatibili; il prodotto scalare moltiplica le relative unità."
+    },
+    {
+      "f": "Combinazione lineare vuota",
+      "b": "La somma senza termini, uguale al vettore nullo."
+    },
+    {
+      "f": "Versore della base canonica eᵢ",
+      "b": "Un vettore con 1 in posizione i e 0 in tutte le altre posizioni."
+    },
+    {
+      "f": "Norma e quadrato della norma",
+      "b": "Per v, il quadrato della norma è v·v; la norma è la sua radice quadrata non negativa."
+    }
+  ]
+}

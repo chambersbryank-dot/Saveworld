@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Interpolation differs from fitting because the curve…",
+      "opts": [
+        "ignores the last data point",
+        "has the smallest possible slope",
+        "passes through every data point",
+        "is always a straight line"
+      ],
+      "ok": 2,
+      "why": "Fitting only has to pass near the points.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Your lab data are noisy. Which is the better tool?",
+      "opts": [
+        "Lagrange interpolation of all points",
+        "Bisection",
+        "A high-degree interpolating polynomial",
+        "A least-squares fit"
+      ],
+      "ok": 3,
+      "why": "Interpolation would reproduce the noise.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "T = 20 °C at x = 0 and 30 °C at x = 4 m. Linear interpolation at x = 1 m gives…",
+      "opts": [
+        "25.0 °C",
+        "27.5 °C",
+        "21.0 °C",
+        "22.5 °C"
+      ],
+      "ok": 3,
+      "why": "20 + (1/4) × 10 = 22.5.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "What is the highest degree needed for a polynomial through 5 points with different x values?",
+      "opts": [
+        "10",
+        "5",
+        "4",
+        "6"
+      ],
+      "ok": 2,
+      "why": "Exactly one polynomial of degree 4 or less passes through them.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Runge’s phenomenon is…",
+      "opts": [
+        "slow convergence of bisection",
+        "wild swings near the ends of an interval",
+        "growth of error in time steps",
+        "loss of digits in a subtraction"
+      ],
+      "ok": 1,
+      "why": "It appears with high-degree polynomials on equally spaced points.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "A cubic spline is made of…",
+      "opts": [
+        "straight lines between points",
+        "one cubic through all points",
+        "cubic pieces joined smoothly",
+        "three parabolas"
+      ],
+      "ok": 2,
+      "why": "The slope and the curvature match where the pieces meet.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Least squares chooses the coefficients that minimize…",
+      "opts": [
+        "the slope of the line",
+        "the largest data value",
+        "the number of data points",
+        "the sum of squared residuals"
+      ],
+      "ok": 3,
+      "why": "Squaring treats misses above and below alike.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "The normal equations are…",
+      "opts": [
+        "AᵀA c = Aᵀy",
+        "AAᵀ = y",
+        "A c = 0",
+        "c = A y"
+      ],
+      "ok": 0,
+      "why": "They come from setting the derivative of the sum of squares to zero.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "A fitted line is CO₂ = 317 + 1.6t, with t in years and CO₂ in ppm. The 1.6 has the units…",
+      "opts": [
+        "ppm per year",
+        "years per ppm",
+        "ppm",
+        "no units"
+      ],
+      "ok": 0,
+      "why": "A slope is a change in y for each unit of x.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "The residuals of a straight-line fit form a clear U shape. What does this suggest?",
+      "opts": [
+        "The data curve and need another term",
+        "The data contain no noise",
+        "The fit is as good as it can be",
+        "The slope should be zero"
+      ],
+      "ok": 0,
+      "why": "A pattern in the residuals means the model is missing something.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Data are 5, 7, 9 and the model gives 5, 8, 9. The sum of squared residuals is…",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "ok": 0,
+      "why": "Only the middle point misses, by 1.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Using a fit to predict beyond the range of the data is called…",
+      "opts": [
+        "pivoting",
+        "extrapolation",
+        "quadrature",
+        "interpolation"
+      ],
+      "ok": 1,
+      "why": "It is riskier, because nothing checks the curve out there.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "NOAA’s annual means rose from 390.10 ppm (2010) to 414.21 ppm (2020). The average growth was…",
+      "opts": [
+        "24.1 ppm per year",
+        "1.61 ppm per year",
+        "2.41 ppm per year",
+        "4.02 ppm per year"
+      ],
+      "ok": 2,
+      "why": "24.11 ppm over 10 years.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Why does a straight line fitted to 1960–2020 give too little CO₂ for 2025?",
+      "opts": [
+        "CO₂ fell after 2020",
+        "The growth rate has been rising",
+        "The data were rounded",
+        "The line passes through every point"
+      ],
+      "ok": 1,
+      "why": "A line has one constant slope, but the record curves upward.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "How many normal equations does a quadratic fit need?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "One for each data point"
+      ],
+      "ok": 0,
+      "why": "One for each coefficient.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "To fit y = Ce^(kt) with a straight line, plot…",
+      "opts": [
+        "1/y against t",
+        "ln y against t",
+        "y² against t",
+        "y against t²"
+      ],
+      "ok": 1,
+      "why": "ln y = ln C + kt.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Why do good programs use a QR factorization for high-degree fits?",
+      "opts": [
+        "The normal equations have no solution",
+        "QR makes the residuals zero",
+        "The normal equations are badly conditioned",
+        "QR needs no data"
+      ],
+      "ok": 2,
+      "why": "Forming AᵀA squares the condition number.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "In the Lagrange form, the basis polynomial for point i equals…",
+      "opts": [
+        "0 at x<sub>i</sub> and 1 at the other points",
+        "the slope at x<sub>i</sub>",
+        "the average of all the x values",
+        "1 at x<sub>i</sub> and 0 at the other points"
+      ],
+      "ok": 3,
+      "why": "That is why the weighted sum passes through every point.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "Adding more terms to a fit always lowers the sum of squares on the same data. Why is that not always better?",
+      "opts": [
+        "The normal equations disappear",
+        "The curve can start to follow the noise",
+        "The computer runs out of digits at once",
+        "The slope loses its units"
+      ],
+      "ok": 1,
+      "why": "This is called overfitting, and it makes predictions worse.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolation, Splines and Least-Squares Fitting",
+      "q": "A linear interpolation between 2010 and 2020 gives 402.16 ppm for 2015. NOAA’s mean is 401.01 ppm. The record is…",
+      "opts": [
+        "falling",
+        "a straight line",
+        "curving downward",
+        "curving upward"
+      ],
+      "ok": 3,
+      "why": "A chord lies above a curve that bends upward.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Linear interpolation formula",
+      "b": "y = y₀ + (x − x₀)(y₁ − y₀)/(x₁ − x₀)."
+    },
+    {
+      "f": "Interpolation",
+      "b": "A curve that passes exactly through the data."
+    },
+    {
+      "f": "Least-squares fit",
+      "b": "A curve that minimizes the sum of squared residuals."
+    },
+    {
+      "f": "Residual of a data point",
+      "b": "Measured value minus model value."
+    },
+    {
+      "f": "Normal equations",
+      "b": "AᵀA c = Aᵀy."
+    },
+    {
+      "f": "Runge’s phenomenon",
+      "b": "Wild swings of high-degree interpolation near the ends."
+    },
+    {
+      "f": "Cubic spline",
+      "b": "Cubic pieces with matching slope and curvature."
+    },
+    {
+      "f": "Polynomial through n + 1 points",
+      "b": "Exactly one of degree n or less."
+    },
+    {
+      "f": "Extrapolation",
+      "b": "Using a model outside the range of its data."
+    },
+    {
+      "f": "Pattern in the residuals",
+      "b": "The model is missing something."
+    },
+    {
+      "f": "Slope of the 1960–2020 CO₂ line",
+      "b": "1.613 ppm per year."
+    },
+    {
+      "f": "Line’s prediction for 2025",
+      "b": "415.0 ppm; NOAA measured 427.35."
+    },
+    {
+      "f": "Quadratic’s prediction for 2025",
+      "b": "426.0 ppm."
+    },
+    {
+      "f": "Mauna Loa annual mean, 1960",
+      "b": "316.91 ppm."
+    },
+    {
+      "f": "Mauna Loa annual mean, 2025",
+      "b": "427.35 ppm."
+    },
+    {
+      "f": "Who started the Mauna Loa record",
+      "b": "C. David Keeling of Scripps, in March 1958."
+    },
+    {
+      "f": "Fitting an exponential",
+      "b": "Fit a line to ln y."
+    },
+    {
+      "f": "Overfitting",
+      "b": "A model with so many terms that it follows the noise."
+    },
+    {
+      "f": "Lagrange basis polynomial",
+      "b": "1 at its own point and 0 at all the others."
+    },
+    {
+      "f": "Better than normal equations for hard fits",
+      "b": "A QR factorization."
+    }
+  ]
+}

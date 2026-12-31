@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "The trapezoidal rule replaces the curve between two points by…",
+      "opts": [
+        "a constant",
+        "a parabola",
+        "a straight line",
+        "a cubic spline"
+      ],
+      "ok": 2,
+      "why": "The area under each piece is a trapezoid.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "For a smooth function, doubling n in Simpson’s rule cuts the error by about…",
+      "opts": [
+        "16",
+        "2",
+        "4",
+        "8"
+      ],
+      "ok": 0,
+      "why": "The error is proportional to h⁴.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "For a smooth function, tripling n in the trapezoidal rule cuts the error by about…",
+      "opts": [
+        "81",
+        "3",
+        "9",
+        "27"
+      ],
+      "ok": 2,
+      "why": "The error is proportional to h².",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "Simpson’s rule needs a number of intervals that is…",
+      "opts": [
+        "prime",
+        "even",
+        "a multiple of 3",
+        "odd"
+      ],
+      "ok": 1,
+      "why": "Each parabola covers two intervals.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "Estimate ∫₀² x² dx with Simpson’s rule and n = 2.",
+      "opts": [
+        "8/3",
+        "4",
+        "3",
+        "2"
+      ],
+      "ok": 0,
+      "why": "(1/3)(0 + 4 × 1 + 4) = 8/3, which is exact.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "Estimate ∫₀⁴ f dx with the trapezoidal rule from f(0) = 1, f(2) = 3 and f(4) = 5.",
+      "opts": [
+        "9",
+        "12",
+        "6",
+        "18"
+      ],
+      "ok": 1,
+      "why": "2 × (0.5 + 3 + 2.5) = 12.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "T₂ = 5.0 and T₄ = 4.4. One Romberg step gives…",
+      "opts": [
+        "4.2",
+        "4.6",
+        "3.8",
+        "4.7"
+      ],
+      "ok": 0,
+      "why": "4.4 + (4.4 − 5.0)/3 = 4.2.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "The first Romberg step on trapezoidal results gives the same number as…",
+      "opts": [
+        "2-point Gauss quadrature",
+        "the exact integral",
+        "the midpoint rule",
+        "Simpson’s rule"
+      ],
+      "ok": 3,
+      "why": "S₂ₙ = T₂ₙ + (T₂ₙ − Tₙ)/3.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "On [−1, 1], the 2-point Gauss points are at…",
+      "opts": [
+        "±1/√3",
+        "0 and 1",
+        "±1/2",
+        "±1"
+      ],
+      "ok": 0,
+      "why": "They are the roots of a Legendre polynomial.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "How high a degree can 3-point Gauss quadrature integrate exactly?",
+      "opts": [
+        "6",
+        "2",
+        "3",
+        "5"
+      ],
+      "ok": 3,
+      "why": "2 × 3 − 1 = 5.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "You have speed readings at uneven times. Which rule works directly?",
+      "opts": [
+        "Gaussian quadrature",
+        "Trapezoidal rule",
+        "Romberg extrapolation",
+        "Simpson’s rule"
+      ],
+      "ok": 1,
+      "why": "Each trapezoid can have its own width.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "The trapezoidal rule applied to a curve that bends upward gives an answer that is…",
+      "opts": [
+        "too small",
+        "exact",
+        "negative",
+        "too large"
+      ],
+      "ok": 3,
+      "why": "The straight lines lie above the curve.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "A power of 2 kW is drawn at 1 p.m., 4 kW at 2 p.m. and 2 kW at 3 p.m. By the trapezoidal rule, the energy used is…",
+      "opts": [
+        "12 kWh",
+        "6 kWh",
+        "8 kWh",
+        "4 kWh"
+      ],
+      "ok": 1,
+      "why": "1 × (1 + 4 + 1) = 6 kWh.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "Simpson’s rule integrates exactly every polynomial up to degree…",
+      "opts": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "ok": 2,
+      "why": "It is one degree better than its parabolas suggest.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "Why does Gaussian quadrature need fewer points?",
+      "opts": [
+        "It uses only end points",
+        "It ignores the weights",
+        "It adds a new point in every step",
+        "It chooses the points as well as the weights"
+      ],
+      "ok": 3,
+      "why": "Two free choices per point give a higher degree of exactness.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "How is the mean of f over [a, b] linked to its integral?",
+      "opts": [
+        "Integral minus (b − a)",
+        "Integral multiplied by (b − a)",
+        "Integral divided by (b − a)",
+        "Integral squared"
+      ],
+      "ok": 2,
+      "why": "That is the definition of an average over an interval.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "In the composite Simpson’s rule, the first interior points have the weight…",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ok": 3,
+      "why": "The pattern is 1, 4, 2, 4, …, 4, 1.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "T₄ has an error of 0.012 on a smooth integral. About what is the error of T₈?",
+      "opts": [
+        "0.00075",
+        "0.003",
+        "0.012",
+        "0.006"
+      ],
+      "ok": 1,
+      "why": "0.012/4 = 0.003.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "NOAA builds each Mauna Loa monthly mean from…",
+      "opts": [
+        "daily means based on hourly averages",
+        "a yearly mean divided by 12",
+        "a fitted straight line",
+        "one reading per month"
+      ],
+      "ok": 0,
+      "why": "Only hours with “background” conditions are used.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    },
+    {
+      "type": "mc",
+      "topic": "Numerical Integration",
+      "q": "A function has a sharp jump inside the interval. What is a good plan?",
+      "opts": [
+        "Ignore the points near it",
+        "Use Simpson’s rule across it",
+        "Split the integral at the jump",
+        "Use fewer points"
+      ],
+      "ok": 2,
+      "why": "The error orders hold only where the function is smooth.",
+      "src": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
+      "srcName": "OpenStax Calculus Volume 2, 3.6 Numerical integration"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Trapezoidal rule formula",
+      "b": "h[½f₀ + f₁ + … + f<sub>n−1</sub> + ½f<sub>n</sub>]."
+    },
+    {
+      "f": "Simpson’s rule formula",
+      "b": "(h/3)[f₀ + 4f₁ + 2f₂ + … + 4f<sub>n−1</sub> + f<sub>n</sub>]."
+    },
+    {
+      "f": "Trapezoidal error order",
+      "b": "h², for smooth f."
+    },
+    {
+      "f": "Simpson error order",
+      "b": "h⁴, for smooth f."
+    },
+    {
+      "f": "Romberg’s first step",
+      "b": "T₂ₙ + (T₂ₙ − Tₙ)/3."
+    },
+    {
+      "f": "2-point Gauss points on [−1, 1]",
+      "b": "±1/√3, each with weight 1."
+    },
+    {
+      "f": "Exactness of n-point Gauss",
+      "b": "Degree 2n − 1."
+    },
+    {
+      "f": "Exactness of Simpson’s rule",
+      "b": "Degree 3."
+    },
+    {
+      "f": "Simpson’s rule needs",
+      "b": "Equal spacing and an even number of intervals."
+    },
+    {
+      "f": "Best rule for uneven data",
+      "b": "The trapezoidal rule, one interval at a time."
+    },
+    {
+      "f": "Average of f over [a, b]",
+      "b": "The integral divided by (b − a)."
+    },
+    {
+      "f": "T₄ for ∫₀¹ eˣ dx",
+      "b": "1.72722."
+    },
+    {
+      "f": "S₄ for ∫₀¹ eˣ dx",
+      "b": "1.718319."
+    },
+    {
+      "f": "Exact ∫₀¹ eˣ dx",
+      "b": "e − 1 = 1.71828."
+    },
+    {
+      "f": "Composite rule",
+      "b": "A simple rule used on many small intervals."
+    },
+    {
+      "f": "Quadrature",
+      "b": "Another name for numerical integration."
+    },
+    {
+      "f": "Trapezoidal rule on a curve that bends upward",
+      "b": "Gives too large a value."
+    },
+    {
+      "f": "Weights in Simpson’s rule",
+      "b": "1, 4, 2, 4, …, 4, 1."
+    },
+    {
+      "f": "Area under a speed–time graph",
+      "b": "Distance traveled."
+    },
+    {
+      "f": "Integrating across a jump",
+      "b": "Split the interval at the jump."
+    }
+  ]
+}

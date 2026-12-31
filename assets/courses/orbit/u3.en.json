@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Which angle grows at a constant rate?",
+      "opts": [
+        "Mean anomaly",
+        "True anomaly",
+        "Eccentric anomaly",
+        "Inclination"
+      ],
+      "ok": 0,
+      "why": "M = n(t − t<sub>p</sub>). It is a clock, not a place you can point to.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Kepler’s equation is…",
+      "opts": [
+        "E = M − e sin M",
+        "M = E − e sin E",
+        "ν = E − e sin E",
+        "M = E + e cos E"
+      ],
+      "ok": 1,
+      "why": "It links time, through M, to position, through E.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "In Kepler’s equation, angles must be in…",
+      "opts": [
+        "revolutions",
+        "degrees",
+        "hours",
+        "radians"
+      ],
+      "ok": 3,
+      "why": "e sin E is a pure number, so E and M must be too.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "For e = 0, the three anomalies are…",
+      "opts": [
+        "undefined",
+        "all zero",
+        "90° apart",
+        "equal"
+      ],
+      "ok": 3,
+      "why": "On a circle, the satellite itself moves at a steady rate.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "With e = 0.2 and E = π/2, M is about…",
+      "opts": [
+        "0.314 rad",
+        "1.371 rad",
+        "1.771 rad",
+        "1.571 rad"
+      ],
+      "ok": 1,
+      "why": "1.5708 − 0.2 × 1 = 1.371.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "At apoapsis, M, E and ν all equal…",
+      "opts": [
+        "π/2",
+        "π",
+        "0",
+        "2π"
+      ],
+      "ok": 1,
+      "why": "The ellipse is symmetric about its long axis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Halfway through the period, counted from periapsis, the satellite is at…",
+      "opts": [
+        "ν = 90°",
+        "the ascending node",
+        "apoapsis",
+        "periapsis"
+      ],
+      "ok": 2,
+      "why": "Equal areas make the two halves take equal time.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "The mean motion of an orbit with a 6000 s period is about…",
+      "opts": [
+        "1.67 × 10⁻⁴ rad/s",
+        "1.05 rad/s",
+        "6.28 × 10⁻³ rad/s",
+        "1.05 × 10⁻³ rad/s"
+      ],
+      "ok": 3,
+      "why": "2π/6000 = 1.047 × 10⁻³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Why is Newton’s method used on Kepler’s equation?",
+      "opts": [
+        "M is not known",
+        "E cannot be isolated with algebra",
+        "The orbit is not closed",
+        "The equation has no solution"
+      ],
+      "ok": 1,
+      "why": "E appears both alone and inside a sine.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Finding time from a given true anomaly needs…",
+      "opts": [
+        "no iteration",
+        "the satellite’s mass",
+        "a lookup table",
+        "Newton’s method"
+      ],
+      "ok": 0,
+      "why": "ν gives E, E gives M, and M gives t, each directly.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "Finding position from a given time needs…",
+      "opts": [
+        "only one division",
+        "a numerical solution for E",
+        "the inclination",
+        "no knowledge of e"
+      ],
+      "ok": 1,
+      "why": "This direction is the hard one.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "From periapsis to ν = 90° takes…",
+      "opts": [
+        "half the period",
+        "more than a quarter of the period",
+        "less than a quarter of the period",
+        "exactly a quarter of the period"
+      ],
+      "ok": 2,
+      "why": "The satellite is fastest near periapsis. For a circle it would be exactly a quarter.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "The eccentric anomaly is measured at…",
+      "opts": [
+        "apoapsis",
+        "the focus",
+        "the satellite",
+        "the center of the ellipse"
+      ],
+      "ok": 3,
+      "why": "It uses a circle drawn around the ellipse.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "A good first guess for E when e is small is…",
+      "opts": [
+        "E = e",
+        "E = 0",
+        "E = 2π",
+        "E = M"
+      ],
+      "ok": 3,
+      "why": "The two differ by at most e radians.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "If a doubles, the mean motion is multiplied by about…",
+      "opts": [
+        "0.354",
+        "0.5",
+        "0.25",
+        "2.83"
+      ],
+      "ok": 0,
+      "why": "2^(−1.5) = 0.354.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "The true anomaly comes from E through…",
+      "opts": [
+        "a half-angle tangent formula",
+        "the escape speed",
+        "Kepler’s third law",
+        "the rocket equation"
+      ],
+      "ok": 0,
+      "why": "tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "M = 0.6 rad and n = 1.2 × 10⁻³ rad/s. The time since periapsis is…",
+      "opts": [
+        "500 s",
+        "2000 s",
+        "720 s",
+        "0.002 s"
+      ],
+      "ok": 0,
+      "why": "0.6/(1.2 × 10⁻³) = 500.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "For which path does M = E − e sin E not apply?",
+      "opts": [
+        "A circle",
+        "A nearly circular orbit",
+        "A hyperbola",
+        "An ellipse with e = 0.9"
+      ],
+      "ok": 2,
+      "why": "Hyperbolas use M = e sinh F − F.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "NASA measured DART’s effect by timing Dimorphos. Its period went from 11 h 55 min to 11 h 23 min. The change is…",
+      "opts": [
+        "73 seconds",
+        "12 hours",
+        "32 minutes",
+        "2 minutes"
+      ],
+      "ok": 2,
+      "why": "715 − 683 = 32.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "Kepler’s Equation and Time of Flight",
+      "q": "A shorter period after the impact means that Dimorphos’s orbit became…",
+      "opts": [
+        "hyperbolic",
+        "larger",
+        "smaller",
+        "unchanged in size"
+      ],
+      "ok": 2,
+      "why": "T² is proportional to a³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Mean motion n",
+      "b": "√(μ/a³), or 2π/T."
+    },
+    {
+      "f": "Mean anomaly M",
+      "b": "n(t − t<sub>p</sub>). It grows steadily with time."
+    },
+    {
+      "f": "Kepler’s equation, for ellipses",
+      "b": "M = E − e sin E, in radians."
+    },
+    {
+      "f": "Eccentric anomaly",
+      "b": "An angle at the center of the ellipse that links time to position."
+    },
+    {
+      "f": "From E to ν",
+      "b": "tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2)."
+    },
+    {
+      "f": "Newton step for Kepler’s equation",
+      "b": "E ← E − (E − e sin E − M)/(1 − e cos E)."
+    },
+    {
+      "f": "Time since periapsis",
+      "b": "t − t<sub>p</sub> = M/n."
+    },
+    {
+      "f": "Three steps from ν to time",
+      "b": "ν to E, E to M, M to t."
+    },
+    {
+      "f": "Three steps from time to ν",
+      "b": "t to M, M to E by iteration, E to ν."
+    },
+    {
+      "f": "M, E and ν at periapsis",
+      "b": "All 0."
+    },
+    {
+      "f": "M, E and ν at apoapsis",
+      "b": "All π."
+    },
+    {
+      "f": "E for e = 0.3 and M = 1 rad",
+      "b": "1.288 rad."
+    },
+    {
+      "f": "ν for that E",
+      "b": "1.594 rad, or 91.3°."
+    },
+    {
+      "f": "Order of the anomalies from periapsis to apoapsis",
+      "b": "M < E < ν."
+    },
+    {
+      "f": "First guess for a small e",
+      "b": "E = M."
+    },
+    {
+      "f": "Radius from E",
+      "b": "r = a(1 − e cos E)."
+    },
+    {
+      "f": "Kepler’s equation for a hyperbola",
+      "b": "M = e sinh F − F."
+    },
+    {
+      "f": "Time from perigee to apogee",
+      "b": "Half the period."
+    },
+    {
+      "f": "How DART’s effect was measured",
+      "b": "By timing Dimorphos’s orbit from telescopes."
+    },
+    {
+      "f": "Shorter period, same central body",
+      "b": "A smaller semi-major axis."
+    }
+  ]
+}

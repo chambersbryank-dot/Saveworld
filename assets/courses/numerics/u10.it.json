@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "La ricerca della sezione aurea richiede una funzione che, dentro l’intervallo di confinamento, abbia…",
+      "opts": [
+        "nessuna curvatura",
+        "solo valori positivi",
+        "una derivata nota",
+        "un solo minimo"
+      ],
+      "ok": 3,
+      "why": "Con più minimi può fermarsi su quello sbagliato.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Quale parte dell’intervallo di confinamento conserva ogni passo della sezione aurea?",
+      "opts": [
+        "Circa il 50%",
+        "Circa il 38.2%",
+        "Circa il 61.8%",
+        "Circa il 10%"
+      ],
+      "ok": 2,
+      "why": "Il fattore è (√5 − 1)/2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "La discesa del gradiente si muove nella direzione…",
+      "opts": [
+        "del gradiente positivo",
+        "della coordinata più grande",
+        "del gradiente negativo",
+        "del punto iniziale"
+      ],
+      "ok": 2,
+      "why": "Il gradiente punta in salita.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "f(x) = x², x = 4 e α = 0.25. Un passo di discesa del gradiente dà…",
+      "opts": [
+        "2",
+        "−4",
+        "3",
+        "0"
+      ],
+      "ok": 0,
+      "why": "4 − 0.25 × 8 = 2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "f(x) = x² e α = 1.5. Che cosa fa la discesa del gradiente?",
+      "opts": [
+        "Converge in un passo",
+        "Converge lentamente",
+        "Diverge",
+        "Resta dov’è"
+      ],
+      "ok": 2,
+      "why": "Ogni passo moltiplica x per 1 − 2 × 1.5 = −2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Per un minimo, il metodo di Newton risolve…",
+      "opts": [
+        "f = 0",
+        "f = 1",
+        "∇f = 0",
+        "l’hessiana = 0"
+      ],
+      "ok": 2,
+      "why": "In un minimo regolare il gradiente è zero.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Un punto ha f′ = 0 e f″ > 0. È…",
+      "opts": [
+        "un massimo locale",
+        "un minimo locale",
+        "mai una soluzione",
+        "sempre il punto più basso di tutti"
+      ],
+      "ok": 1,
+      "why": "Lì la curva piega verso l’alto.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "L’autovalore che il metodo delle potenze trova è…",
+      "opts": [
+        "il più vicino a zero",
+        "il più grande in dimensione",
+        "il più vicino a 1",
+        "la media di tutti"
+      ],
+      "ok": 1,
+      "why": "La moltiplicazione ripetuta fa vincere quella parte del vettore.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Una matrice ha autovalori 5 e 1. Nel metodo delle potenze, la parte indesiderata si moltiplica a ogni passo per circa…",
+      "opts": [
+        "1/2",
+        "1/5",
+        "1/25",
+        "5"
+      ],
+      "ok": 1,
+      "why": "Il rapporto è |λ₂/λ₁|.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Per A = [[2, 0], [0, 7]], il metodo delle potenze da (1, 1) si avvicina all’autovalore…",
+      "opts": [
+        "7",
+        "2",
+        "9",
+        "14"
+      ],
+      "ok": 0,
+      "why": "È il più grande in dimensione.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "v = (1, 1) e A = [[2, 1], [1, 2]]. Il quoziente di Rayleigh è…",
+      "opts": [
+        "6",
+        "1.5",
+        "2",
+        "3"
+      ],
+      "ok": 3,
+      "why": "vᵀAv = 6 e vᵀv = 2.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Un lavoro richiede 6 × 10¹⁵ flops e gira a 2 × 10¹⁵ flops al secondo sostenuti. Impiega…",
+      "opts": [
+        "30 s",
+        "12 s",
+        "3 s",
+        "0.33 s"
+      ],
+      "ok": 2,
+      "why": "6/2 = 3.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Che cosa descrive la legge di Amdahl?",
+      "opts": [
+        "Come il lavoro seriale limita l’accelerazione parallela",
+        "Quante cifre contiene un numero in virgola mobile",
+        "Come l’errore di arrotondamento cresce con n",
+        "Come cala il prezzo della memoria"
+      ],
+      "ok": 0,
+      "why": "La parte che non si può dividere fissa un tetto.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Un programma è seriale al 10%. Per quanti processori si aggiungano, la sua accelerazione resta sotto…",
+      "opts": [
+        "10",
+        "100",
+        "1.1",
+        "90"
+      ],
+      "ok": 0,
+      "why": "1/0.10 = 10.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Metà di un programma è seriale. Su 2 processori la sua migliore accelerazione è circa…",
+      "opts": [
+        "4.00",
+        "2.00",
+        "1.50",
+        "1.33"
+      ],
+      "ok": 3,
+      "why": "1/(0.5 + 0.25) = 1.33.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Controllare un codice su un problema con risposta esatta nota è…",
+      "opts": [
+        "estrapolazione",
+        "ottimizzazione",
+        "validazione",
+        "verifica"
+      ],
+      "ok": 3,
+      "why": "Chiede se le equazioni sono risolte correttamente.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Confrontare un modello climatico con le temperature misurate è…",
+      "opts": [
+        "compilazione",
+        "normalizzazione",
+        "verifica",
+        "validazione"
+      ],
+      "ok": 3,
+      "why": "Chiede se le equazioni descrivono abbastanza bene il mondo reale.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Un petaflop è…",
+      "opts": [
+        "10¹⁸ operazioni al secondo",
+        "10¹⁵ operazioni al secondo",
+        "10¹² operazioni al secondo",
+        "10⁹ operazioni al secondo"
+      ],
+      "ok": 1,
+      "why": "I computer gemelli della NOAA hanno una potenza nominale di 14.5 petaflop ciascuno.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "Perché i programmi reali girano ben sotto la velocità nominale di un computer?",
+      "opts": [
+        "I programmi girano in singola precisione",
+        "Anche spostare i dati richiede tempo",
+        "La potenza nominale conta solo le addizioni",
+        "L’orologio si ferma tra un passo e l’altro"
+      ],
+      "ok": 1,
+      "why": "I processori spesso aspettano la memoria e si aspettano tra loro.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ottimizzazione, autovalori e calcolo su larga scala",
+      "q": "La discesa del gradiente e il metodo di Newton possono fermarsi entrambi…",
+      "opts": [
+        "in un minimo locale che non è il più basso",
+        "al limite della memoria del computer",
+        "in un punto in cui f non è definita",
+        "in qualsiasi punto con un gradiente grande"
+      ],
+      "ok": 0,
+      "why": "Prova più punti iniziali.",
+      "src": "https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/",
+      "srcName": "MIT OpenCourseWare 10.34 Numerical Methods Applied to Chemical Engineering (Fall 2015)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fattore della sezione aurea",
+      "b": "(√5 − 1)/2 ≈ 0.618."
+    },
+    {
+      "f": "Riduzione con la sezione aurea in 10 passi",
+      "b": "A circa 0.0081 della larghezza."
+    },
+    {
+      "f": "Passo della discesa del gradiente",
+      "b": "x − α∇f(x)."
+    },
+    {
+      "f": "Passo α troppo grande",
+      "b": "L’iterazione va oltre e può divergere."
+    },
+    {
+      "f": "Metodo di Newton per un minimo",
+      "b": "Risolvere ∇f = 0 con l’hessiana come derivata."
+    },
+    {
+      "f": "Hessiana",
+      "b": "La matrice delle derivate seconde."
+    },
+    {
+      "f": "Test per un minimo locale in una variabile",
+      "b": "f′ = 0 e f″ > 0."
+    },
+    {
+      "f": "Metodo delle potenze",
+      "b": "Moltiplicare per A più e più volte; il vettore si allinea con l’autovettore dominante."
+    },
+    {
+      "f": "Rapidità del metodo delle potenze",
+      "b": "L’errore si moltiplica per circa |λ₂/λ₁| a ogni passo."
+    },
+    {
+      "f": "Quoziente di Rayleigh",
+      "b": "vᵀAv/(vᵀv), una stima dell’autovalore."
+    },
+    {
+      "f": "Stima del tempo di calcolo",
+      "b": "I flops divisi per il ritmo di flops sostenuto."
+    },
+    {
+      "f": "Legge di Amdahl",
+      "b": "S = 1/(s + (1 − s)/N)."
+    },
+    {
+      "f": "Massima accelerazione possibile",
+      "b": "1/s, per una frazione seriale s."
+    },
+    {
+      "f": "Verifica",
+      "b": "Le equazioni sono risolte correttamente?"
+    },
+    {
+      "f": "Validazione",
+      "b": "Sono le equazioni giuste per il mondo reale?"
+    },
+    {
+      "f": "Petaflop",
+      "b": "10¹⁵ operazioni in virgola mobile al secondo."
+    },
+    {
+      "f": "Velocità nominale di Dogwood e Cactus",
+      "b": "14.5 petaflop ciascuno, 29 insieme."
+    },
+    {
+      "f": "Capacità totale della NOAA nell’agosto 2023",
+      "b": "49 petaflop."
+    },
+    {
+      "f": "Minimo locale",
+      "b": "Più basso di tutto ciò che è vicino, ma forse non il più basso di tutti."
+    },
+    {
+      "f": "Aggiornamenti di GISTEMP",
+      "b": "Intorno al 10 di ogni mese."
+    }
+  ]
+}

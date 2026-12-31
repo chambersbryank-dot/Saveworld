@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Qu’est-ce qu’un stencil dans une méthode de différences finies ?",
+      "opts": [
+        "Le motif de points utilisé dans une mise à jour",
+        "La liste des pas de temps",
+        "Le bord de la grille",
+        "La solution exacte sur papier"
+      ],
+      "ok": 0,
+      "why": "Pour l’équation de la chaleur, c’est un point et ses deux voisins.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "En une dimension, le schéma explicite de la chaleur est stable quand…",
+      "opts": [
+        "r ≤ 1",
+        "r ≥ ½",
+        "r ≤ 2",
+        "r ≤ ½"
+      ],
+      "ok": 3,
+      "why": "r = αΔt/Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "α = 2 × 10⁻⁵ m²/s, Δt = 1 s et Δx = 0.01 m. Alors r vaut…",
+      "opts": [
+        "0.02",
+        "0.5",
+        "2",
+        "0.2"
+      ],
+      "ok": 3,
+      "why": "2 × 10⁻⁵ × 1/0.01² = 0.2.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Vous divisez Δx par trois dans le schéma explicite de la chaleur. Le plus grand Δt stable devient…",
+      "opts": [
+        "9 fois plus grand",
+        "1/27 de sa valeur",
+        "1/9 de sa valeur",
+        "1/3 de sa valeur"
+      ],
+      "ok": 2,
+      "why": "Δt est proportionnel à Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Les quatre voisins d’un point sont à 10, 20, 30 et 40 °C. Par le stencil de Laplace à 5 points, le point est à…",
+      "opts": [
+        "20 °C",
+        "40 °C",
+        "100 °C",
+        "25 °C"
+      ],
+      "ok": 3,
+      "why": "C’est la moyenne des quatre.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "L’équation de Laplace décrit par exemple…",
+      "opts": [
+        "une fusée qui perd de la masse",
+        "une population qui augmente",
+        "un champ de température stationnaire sans source",
+        "une onde qui parcourt une corde"
+      ],
+      "ok": 2,
+      "why": "Rien n’y change avec le temps.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "La condition CFL dit qu’en un pas de temps, une onde ne doit pas parcourir plus que…",
+      "opts": [
+        "un pas de grille",
+        "la grille entière",
+        "la moitié du pas de temps",
+        "dix pas de grille"
+      ],
+      "ok": 0,
+      "why": "c Δt ≤ Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Une onde avance à 20 m/s sur une grille avec Δx = 100 m. Le plus grand pas avec cΔt/Δx ≤ 1 est…",
+      "opts": [
+        "2000 s",
+        "5 s",
+        "20 s",
+        "0.2 s"
+      ],
+      "ok": 1,
+      "why": "100/20 = 5 s.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Pourquoi utiliser un schéma implicite pour l’équation de la chaleur ?",
+      "opts": [
+        "Il est toujours plus précis",
+        "Il évite de résoudre des équations",
+        "Il reste stable avec de grands pas de temps",
+        "Il n’a pas besoin de grille"
+      ],
+      "ok": 2,
+      "why": "La stabilité ne limite alors plus Δt, mais la précision le limite toujours.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Pour l’équation de la chaleur, le schéma de Crank–Nicolson est…",
+      "opts": [
+        "instable pour tout Δt",
+        "stable seulement quand r ≤ ½",
+        "explicite et du premier ordre",
+        "stable pour tout Δt, mais peut osciller"
+      ],
+      "ok": 3,
+      "why": "De grands pas peuvent laisser de fausses ondulations qui s’éteignent lentement.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "On divise par deux le pas de grille d’un modèle dans les deux directions horizontales, avec un pas de temps limité par CFL. Le travail est multiplié par environ…",
+      "opts": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "ok": 1,
+      "why": "2² fois plus de colonnes et 2 fois plus de pas.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "On divise par deux le pas de grille d’un modèle dans les deux directions horizontales. Le nombre de colonnes est multiplié par…",
+      "opts": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "ok": 0,
+      "why": "Deux fois plus dans chacune des deux directions.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Un calcul explicite de la chaleur donne des valeurs qui passent du positif au négatif et grandissent. Quelle en est la cause ?",
+      "opts": [
+        "r est inférieur à ½",
+        "r est supérieur à ½",
+        "α est nul",
+        "Les bouts sont maintenus à 0"
+      ],
+      "ok": 1,
+      "why": "Réduisez Δt ou agrandissez Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Une condition aux limites indique au solveur…",
+      "opts": [
+        "ce qui se passe aux bords",
+        "quel langage utiliser",
+        "la réponse exacte à l’intérieur",
+        "la vitesse de l’ordinateur"
+      ],
+      "ok": 0,
+      "why": "Par exemple, un bout de barre maintenu à 0 °C.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Avec r = 0.25 et les valeurs 0, 80, 0, la valeur du milieu après un pas explicite est…",
+      "opts": [
+        "20",
+        "60",
+        "40",
+        "80"
+      ],
+      "ok": 2,
+      "why": "80 + 0.25 × (0 − 160 + 0) = 40.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Quelle partie de u<sub>t</sub> = αu<sub>xx</sub> la différence seconde en espace remplace-t-elle ?",
+      "opts": [
+        "u<sub>t</sub>",
+        "u<sub>xx</sub>",
+        "Les valeurs au bord",
+        "α"
+      ],
+      "ok": 1,
+      "why": "u<sub>xx</sub> ≈ (gauche − 2 × milieu + droite)/Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Les points intérieurs d’une grille de Laplace se calculent avec…",
+      "opts": [
+        "la recherche par section dorée",
+        "l’itération de Jacobi ou de Gauss–Seidel",
+        "une série de Taylor en temps",
+        "une seule étape de bissection"
+      ],
+      "ok": 1,
+      "why": "Le stencil donne une équation linéaire par point.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Avec le même nombre de couches, passer d’un pas de 12 km à 4 km multiplie le nombre de cellules par…",
+      "opts": [
+        "9",
+        "3",
+        "16",
+        "27"
+      ],
+      "ok": 0,
+      "why": "(12/4)² = 9.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Pourquoi la NOAA a-t-elle lié une grille GFS plus fine à un ordinateur plus puissant ?",
+      "opts": [
+        "Les équations changent avec la grille",
+        "Les grilles plus fines demandent moins de pas",
+        "Les petites cellules occupent moins de mémoire en tout",
+        "Plus de colonnes et des pas plus courts donnent plus de travail"
+      ],
+      "ok": 3,
+      "why": "De 13 km à 9 km, le travail est multiplié par environ 3.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Équations aux dérivées partielles : différences finies",
+      "q": "Dans le schéma explicite de la chaleur, que combine r ?",
+      "opts": [
+        "La température, le temps et la longueur",
+        "La masse volumique, la vitesse et la pression",
+        "La diffusivité, le pas de temps et le pas de grille",
+        "La vitesse de l’onde et le nombre de couches"
+      ],
+      "ok": 2,
+      "why": "r = αΔt/Δx² n’a pas d’unité.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Schéma explicite de la chaleur",
+      "b": "u + r(gauche − 2u + droite)."
+    },
+    {
+      "f": "r dans le schéma de la chaleur",
+      "b": "αΔt/Δx²."
+    },
+    {
+      "f": "Limite de stabilité explicite de la chaleur",
+      "b": "r ≤ ½, en une dimension d’espace."
+    },
+    {
+      "f": "Diviser Δx par deux dans le schéma explicite de la chaleur",
+      "b": "Le plus grand Δt stable tombe à 1/4."
+    },
+    {
+      "f": "Stencil à 5 points pour l’équation de Laplace",
+      "b": "Chaque point intérieur est la moyenne de ses quatre voisins, sur une grille carrée."
+    },
+    {
+      "f": "Formule de la condition CFL",
+      "b": "cΔt/Δx ≤ 1 pour beaucoup de schémas d’ondes explicites."
+    },
+    {
+      "f": "CFL en mots",
+      "b": "Une onde ne doit pas traverser plus d’une cellule en un pas."
+    },
+    {
+      "f": "Schéma implicite de la chaleur",
+      "b": "Stable pour tout Δt, mais demande une résolution linéaire à chaque pas."
+    },
+    {
+      "f": "Schéma de Crank–Nicolson",
+      "b": "Du second ordre en temps ; stable pour l’équation de la chaleur, mais peut osciller."
+    },
+    {
+      "f": "Coût d’un raffinement par k dans les deux directions horizontales",
+      "b": "Environ k³, avec un pas limité par CFL."
+    },
+    {
+      "f": "13 km à 9 km : colonnes",
+      "b": "Environ 2.09 fois plus."
+    },
+    {
+      "f": "13 km à 9 km : travail",
+      "b": "Environ 3.01 fois plus."
+    },
+    {
+      "f": "Condition aux limites",
+      "b": "Ce que l’on connaît aux bords de la région."
+    },
+    {
+      "f": "Condition initiale",
+      "b": "L’état à l’instant de départ."
+    },
+    {
+      "f": "Stencil",
+      "b": "Le motif de points de grille utilisé dans une mise à jour."
+    },
+    {
+      "f": "Signe d’un calcul instable",
+      "b": "Des valeurs qui changent de signe et grandissent."
+    },
+    {
+      "f": "Équation de la chaleur",
+      "b": "u<sub>t</sub> = α u<sub>xx</sub>."
+    },
+    {
+      "f": "Équation de Laplace",
+      "b": "u<sub>xx</sub> + u<sub>yy</sub> = 0."
+    },
+    {
+      "f": "Colonnes du GFS sur une grille de 9 km",
+      "b": "Environ 6.3 millions, pour une surface de 5.1 × 10⁸ km²."
+    },
+    {
+      "f": "Stable n’est pas la même chose que",
+      "b": "Précis."
+    }
+  ]
+}

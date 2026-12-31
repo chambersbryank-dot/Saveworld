@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "¿Qué debe existir para que el calor fluya entre dos lugares?",
+      "opts": [
+        "Un ventilador",
+        "Un camino metálico",
+        "Una diferencia de temperatura",
+        "Un fluido"
+      ],
+      "ok": 2,
+      "why": "El calor va de lo caliente a lo frío, por el modo que haya disponible.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Un muro tiene k = 0.5 W/(m·K), 0.25 m de espesor y una diferencia de 10 K. Su flujo de calor es…",
+      "opts": [
+        "20 W/m²",
+        "200 W/m²",
+        "50 W/m²",
+        "1.25 W/m²"
+      ],
+      "ok": 0,
+      "why": "0.5 × 10/0.25 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Una superficie a 60 °C pierde calor hacia aire a 20 °C con h = 10 W/(m²·K). El flujo de calor es…",
+      "opts": [
+        "4 W/m²",
+        "40 W/m²",
+        "400 W/m²",
+        "600 W/m²"
+      ],
+      "ok": 2,
+      "why": "10 × (60 − 20) = 400.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "¿Qué modo de transferencia de calor funciona en el espacio vacío?",
+      "opts": [
+        "Convección natural",
+        "Radiación",
+        "Conducción",
+        "Convección forzada"
+      ],
+      "ok": 1,
+      "why": "Las ondas electromagnéticas no necesitan ningún material que las lleve.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "La ley q = kA ΔT/L lleva el nombre de…",
+      "opts": [
+        "Stefan",
+        "Fourier",
+        "Newton",
+        "Nusselt"
+      ],
+      "ok": 1,
+      "why": "El nombre de Newton va con la convección, y el de Stefan con la radiación.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "La temperatura absoluta de un cuerpo negro sube de 300 K a 600 K. Su emisión se multiplica por…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 1,
+      "why": "2⁴ = 16.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "¿Qué material tiene la mayor conductividad térmica?",
+      "opts": [
+        "El aire en calma",
+        "El cobre",
+        "La madera",
+        "El vidrio"
+      ],
+      "ok": 1,
+      "why": "Los electrones libres llevan bien el calor en los metales.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "La unidad de un coeficiente de convección h es…",
+      "opts": [
+        "W/(m²·K)",
+        "J/(kg·K)",
+        "W/m²",
+        "W/(m·K)"
+      ],
+      "ok": 0,
+      "why": "Multiplicar h por un área y una diferencia de temperatura debe dar vatios.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Duplica el espesor de una pared plana sin cambiar nada más. La tasa de calor…",
+      "opts": [
+        "se reduce a la mitad",
+        "baja a la cuarta parte",
+        "se duplica",
+        "no cambia"
+      ],
+      "ok": 0,
+      "why": "q es proporcional a 1/L.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Una placa recibe 500 W/m² y está en estado estacionario. ¿Cuánto debe salir de ella por m²?",
+      "opts": [
+        "0 W/m²",
+        "250 W/m²",
+        "500 W/m²",
+        "1000 W/m²"
+      ],
+      "ok": 2,
+      "why": "Una superficie en estado estacionario no almacena nada, así que sale lo mismo que entra.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "¿En qué se diferencia el calor de la temperatura?",
+      "opts": [
+        "La temperatura se mide en julios",
+        "Son dos palabras para lo mismo",
+        "El calor se mide en kelvin",
+        "El calor es energía en movimiento; la temperatura es un estado"
+      ],
+      "ok": 3,
+      "why": "Una chispa está muy caliente pero lleva poca energía.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Fluye agua a 0.20 kg/s y se calienta 10 K. Con c = 4180 J/(kg·K), la potencia de calentamiento es…",
+      "opts": [
+        "83.6 kW",
+        "20.9 kW",
+        "4.18 kW",
+        "8.36 kW"
+      ],
+      "ok": 3,
+      "why": "0.20 × 4180 × 10 = 8360 W.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "La NASA dice que el Sol envía a la Tierra un promedio global de unos…",
+      "opts": [
+        "340 W/m²",
+        "1360 W/m²",
+        "34 W/m²",
+        "29 W/m²"
+      ],
+      "ok": 0,
+      "why": "Son 1360 W/m² repartidos sobre toda una esfera que gira.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Según la NASA, ¿qué parte de la luz solar incidente refleja aproximadamente la Tierra?",
+      "opts": [
+        "5 %",
+        "71 %",
+        "48 %",
+        "29 %"
+      ],
+      "ok": 3,
+      "why": "Las nubes reflejan la mayor parte.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "¿Por qué una cuchara de metal parece más fría que una de madera a la misma temperatura ambiente?",
+      "opts": [
+        "El metal está realmente más frío",
+        "El metal se lleva más rápido el calor de tu mano",
+        "La madera genera su propio calor",
+        "El metal refleja el frío"
+      ],
+      "ok": 1,
+      "why": "La piel percibe lo rápido que se va el calor.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Un calentador aporta 1000 W a un depósito y se escapan 300 W. La energía se acumula en el depósito a razón de…",
+      "opts": [
+        "1300 W",
+        "1000 W",
+        "700 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "1000 − 300 = 700.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Soplar sobre la sopa caliente la enfría más rápido sobre todo porque…",
+      "opts": [
+        "elimina la gravedad",
+        "baja el k de la sopa",
+        "aumenta h",
+        "aumenta la emisividad de la sopa"
+      ],
+      "ok": 2,
+      "why": "El aire en movimiento adelgaza la capa caliente sobre la sopa y se lleva el vapor.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "En q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), las temperaturas deben estar en…",
+      "opts": [
+        "grados Celsius",
+        "grados Fahrenheit",
+        "cualquier unidad",
+        "kelvin"
+      ],
+      "ok": 3,
+      "why": "La cuarta potencia depende de la temperatura absoluta.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Un panel de 2 m² tiene un flujo de calor de 150 W/m². La tasa de calor total es…",
+      "opts": [
+        "300 W",
+        "75 W",
+        "152 W",
+        "150 W"
+      ],
+      "ok": 0,
+      "why": "2 × 150 = 300.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    },
+    {
+      "type": "mc",
+      "topic": "Modos de transferencia de calor y balances de energía",
+      "q": "Para un clima estable, la energía que la Tierra radia al espacio debe igualar la energía que…",
+      "opts": [
+        "refleja",
+        "almacena en el océano",
+        "recibe de los volcanes",
+        "absorbe del Sol"
+      ],
+      "ok": 3,
+      "why": "Es un balance de calor para todo un planeta.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapter 1"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ley de Fourier, pared plana",
+      "b": "q = kA ΔT/L."
+    },
+    {
+      "f": "Ley de enfriamiento de Newton",
+      "b": "q = hA(T<sub>s</sub> − T<sub>∞</sub>)."
+    },
+    {
+      "f": "Radiación neta hacia un entorno grande",
+      "b": "q = εσA(T<sub>s</sub>⁴ − T<sub>sur</sub>⁴), en kelvin."
+    },
+    {
+      "f": "El balance de energía en palabras",
+      "b": "Entra − sale + generado = almacenado."
+    },
+    {
+      "f": "Flujo de calor",
+      "b": "Tasa de calor por unidad de área, W/m²."
+    },
+    {
+      "f": "La conducción en una frase",
+      "b": "Energía que se pasan las partículas vecinas."
+    },
+    {
+      "f": "La convección en una frase",
+      "b": "Una superficie intercambia calor con un fluido en movimiento."
+    },
+    {
+      "f": "La radiación en una frase",
+      "b": "Las ondas electromagnéticas llevan energía, incluso en el vacío."
+    },
+    {
+      "f": "Unidades de k",
+      "b": "W/(m·K)."
+    },
+    {
+      "f": "Unidades de h",
+      "b": "W/(m²·K)."
+    },
+    {
+      "f": "¿Es h una propiedad del fluido?",
+      "b": "No. También depende de la velocidad, la forma y el tamaño."
+    },
+    {
+      "f": "Buenos conductores",
+      "b": "Metales como el cobre y el aluminio."
+    },
+    {
+      "f": "Malos conductores",
+      "b": "Aire en calma, espuma y lana."
+    },
+    {
+      "f": "Estado estacionario",
+      "b": "Las temperaturas no cambian con el tiempo."
+    },
+    {
+      "f": "Balance de energía en una superficie",
+      "b": "Una superficie no tiene masa, así que lo que entra es igual a lo que sale."
+    },
+    {
+      "f": "Calentar un fluido que fluye",
+      "b": "q = ṁcΔT."
+    },
+    {
+      "f": "Luz solar media en la Tierra",
+      "b": "Unos 340 W/m², la cuarta parte de 1360."
+    },
+    {
+      "f": "Luz solar que absorbe la Tierra",
+      "b": "Unos 240 W/m²."
+    },
+    {
+      "f": "¿Kelvin o Celsius?",
+      "b": "Diferencias: cualquiera. Radiación: solo kelvin."
+    },
+    {
+      "f": "Muro de hormigón de 0.2 m, 10 m², 15 K",
+      "b": "1050 W, con k = 1.4 W/(m·K)."
+    }
+  ]
+}

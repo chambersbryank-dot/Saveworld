@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Qu’est-ce qui rend un logiciel « temps réel » ?",
+      "opts": [
+        "Ses résultats doivent arriver avant une échéance",
+        "Il ne fonctionne que le jour",
+        "Il affiche l’heure",
+        "Il est très rapide en moyenne"
+      ],
+      "ok": 0,
+      "why": "Une réponse juste qui arrive en retard peut quand même être un échec.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une tâche dure 4 ms et se répète toutes les 16 ms. Son taux d’utilisation est de…",
+      "opts": [
+        "0.25",
+        "0.40",
+        "4.0",
+        "0.64"
+      ],
+      "ok": 0,
+      "why": "4/16 = 0.25.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Trois tâches utilisent 0.2, 0.3 et 0.1 d’un processeur. La capacité disponible est de…",
+      "opts": [
+        "0.1",
+        "0.4",
+        "0.0",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "1 − 0.6 = 0.4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "L’ordonnancement rate-monotonic donne la plus haute priorité à la tâche qui a…",
+      "opts": [
+        "la période la plus courte",
+        "la durée d’exécution la plus longue",
+        "le code le plus récent",
+        "la période la plus longue"
+      ],
+      "ok": 0,
+      "why": "Les tâches qui se répètent le plus souvent ont le moins de temps pour attendre.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "La borne rate-monotonic pour une seule tâche est de…",
+      "opts": [
+        "1.0",
+        "0.83",
+        "0.5",
+        "0.69"
+      ],
+      "ok": 0,
+      "why": "1 × (2 − 1) = 1.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Avec un très grand nombre de tâches, la borne rate-monotonic descend vers…",
+      "opts": [
+        "0",
+        "0.69",
+        "0.90",
+        "0.50"
+      ],
+      "ok": 1,
+      "why": "La limite est ln 2 = 0.693.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Un ensemble de tâches a un taux d’utilisation au-dessus de la borne rate-monotonic mais sous 1. Il…",
+      "opts": [
+        "ne peut pas être lancé",
+        "peut encore respecter ses échéances, mais demande un contrôle plus poussé",
+        "respectera sûrement toutes les échéances",
+        "manquera sûrement une échéance"
+      ],
+      "ok": 1,
+      "why": "La borne est un test sûr, pas un test exact.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Un taux d’utilisation supérieur à 1.0 signifie que…",
+      "opts": [
+        "le processeur est inactif",
+        "les périodes sont trop longues",
+        "le processeur ne peut pas finir tout le travail",
+        "toutes les échéances sont respectées"
+      ],
+      "ok": 2,
+      "why": "Il arrive plus de travail qu’il n’y a de temps pour le faire.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une boucle de commande tourne à 50 Hz. Sa période est de…",
+      "opts": [
+        "20 ms",
+        "50 ms",
+        "200 ms",
+        "2 ms"
+      ],
+      "ok": 0,
+      "why": "1/50 = 0.020 s.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une caméra prend une image toutes les 25 ms. Sa cadence d’images est de…",
+      "opts": [
+        "250 Hz",
+        "25 Hz",
+        "4 Hz",
+        "40 Hz"
+      ],
+      "ok": 3,
+      "why": "1/0.025 = 40.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Que fait un chien de garde ?",
+      "opts": [
+        "Il compte l’équipage",
+        "Il accélère le processeur",
+        "Il réinitialise le processeur si le logiciel ne se signale plus",
+        "Il mesure la température extérieure"
+      ],
+      "ok": 2,
+      "why": "Un logiciel sain doit le « nourrir » à temps.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Pourquoi un engin spatial passe-t-il en mode sûr ?",
+      "opts": [
+        "Pour économiser la mémoire",
+        "Pour revenir sur Terre",
+        "Pour recueillir plus de science",
+        "Pour rester en vie jusqu’à ce qu’on comprenne le problème"
+      ],
+      "ok": 3,
+      "why": "Il conserve l’énergie, la température et le contact radio.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une tâche de basse priorité retient des données dont une tâche urgente a besoin, et une tâche intermédiaire continue de tourner. C’est…",
+      "opts": [
+        "un repliement",
+        "l’ordre rate-monotonic",
+        "un démarrage à froid",
+        "une inversion de priorité"
+      ],
+      "ok": 3,
+      "why": "Laisser la tâche basse emprunter la haute priorité résout le problème.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Quelle grandeur d’une tâche faut-il prendre pour planifier une échéance ?",
+      "opts": [
+        "le nombre de lignes de code",
+        "la durée d’exécution la plus courte",
+        "la durée d’exécution la plus longue",
+        "la durée d’exécution moyenne"
+      ],
+      "ok": 2,
+      "why": "L’échéance doit tenir même dans la pire exécution.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "La NASA dit que Dragonfly doit voler sans aide en temps réel depuis la Terre. La qualité qu’il lui faut est…",
+      "opts": [
+        "une faible masse",
+        "l’autonomie",
+        "un pilote humain",
+        "une longue piste"
+      ],
+      "ok": 1,
+      "why": "Les signaux radio mettent trop de temps à atteindre Titan et à revenir.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une équipe d’essai arrête exprès un capteur pour voir ce que fait le logiciel. C’est…",
+      "opts": [
+        "un étalonnage",
+        "un bilan de masse",
+        "une injection de pannes",
+        "une revue des parties prenantes"
+      ],
+      "ok": 2,
+      "why": "Cela montre si la protection contre les pannes fonctionne.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Un chien de garde a un délai de 100 ms. Le logiciel le nourrit normalement toutes les 20 ms. Après combien de rendez-vous manqués de suite agit-il ?",
+      "opts": [
+        "Environ 100",
+        "Environ 1",
+        "Environ 5",
+        "Environ 20"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une tâche dure 6 ms sur un vieux processeur. Sur un processeur 1.5 fois plus rapide, elle dure…",
+      "opts": [
+        "7.5 ms",
+        "4.5 ms",
+        "9 ms",
+        "4 ms"
+      ],
+      "ok": 3,
+      "why": "6/1.5 = 4.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Quelle tâche d’un drone doit avoir l’échéance la plus stricte ?",
+      "opts": [
+        "Écrire un journal",
+        "Stabiliser son attitude",
+        "Enregistrer une photo",
+        "Mettre à jour l’image de la carte"
+      ],
+      "ok": 1,
+      "why": "Une commande de stabilisation en retard peut le faire s’écraser.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    },
+    {
+      "type": "mc",
+      "topic": "Logiciel de vol temps réel",
+      "q": "Une mise à jour logicielle réussit tous les essais sur un ordinateur de bureau. Que manque-t-il encore avant le vol ?",
+      "opts": [
+        "Une imprimante plus rapide",
+        "Un manuel d’utilisation plus long",
+        "Un nouveau logo",
+        "Un essai sur un matériel proche de celui de vol, en temps réel"
+      ],
+      "ok": 3,
+      "why": "Les temps sur le vrai processeur peuvent être très différents.",
+      "src": "https://nptel.ac.in/courses/106105036/lesson/31574",
+      "srcName": "NPTEL: RMA Scheduling : Further Issues"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Taux d’utilisation du processeur",
+      "b": "La somme des durées d’exécution divisées par les périodes."
+    },
+    {
+      "f": "Borne rate-monotonic",
+      "b": "n(2^(1/n) − 1)."
+    },
+    {
+      "f": "Priorité rate-monotonic",
+      "b": "Période plus courte, priorité plus haute."
+    },
+    {
+      "f": "Bornes pour 2, 3 et 4 tâches",
+      "b": "0.828, 0.780 et 0.757."
+    },
+    {
+      "f": "Limite de la borne pour de nombreuses tâches",
+      "b": "ln 2, environ 0.69."
+    },
+    {
+      "f": "Cadence d’images et période",
+      "b": "f = 1/T."
+    },
+    {
+      "f": "Échéance stricte",
+      "b": "La manquer est un échec."
+    },
+    {
+      "f": "Échéance souple",
+      "b": "La manquer ne fait que baisser la qualité."
+    },
+    {
+      "f": "Chien de garde",
+      "b": "Il réinitialise un logiciel qui ne se signale plus."
+    },
+    {
+      "f": "Mode sûr",
+      "b": "Il conserve l’énergie, la température et le contact radio jusqu’à l’arrivée de l’aide."
+    },
+    {
+      "f": "Inversion de priorité",
+      "b": "Une tâche urgente attend une tâche moins urgente."
+    },
+    {
+      "f": "Durée d’exécution au pire cas",
+      "b": "La durée avec laquelle il faut planifier les échéances."
+    },
+    {
+      "f": "Analyse du temps de réponse",
+      "b": "Elle additionne chaque interruption pour trouver le vrai temps de fin."
+    },
+    {
+      "f": "Au-dessus de la borne mais sous 1",
+      "b": "Pas prouvé ; contrôlez de plus près."
+    },
+    {
+      "f": "Tâches de 2/10, 3/20 et 5/50 ms",
+      "b": "U = 0.45."
+    },
+    {
+      "f": "Autonomie",
+      "b": "Agir correctement sans aide du sol."
+    },
+    {
+      "f": "Protection contre les pannes",
+      "b": "Détecter une panne, l’isoler, se rétablir."
+    },
+    {
+      "f": "Gigue",
+      "b": "De petites variations de temps d’une exécution à l’autre."
+    },
+    {
+      "f": "70 ms par image",
+      "b": "14.3 images par seconde."
+    },
+    {
+      "f": "Rapide en moyenne",
+      "b": "Cela ne suffit pas : chaque échéance compte."
+    }
+  ]
+}

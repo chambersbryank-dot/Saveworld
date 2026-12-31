@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "En virage en palier coordonné, le facteur de charge égale…",
+      "opts": [
+        "tan φ",
+        "1/cos φ",
+        "cos φ",
+        "1/sin φ"
+      ],
+      "ok": 1,
+      "why": "La partie verticale de la portance doit toujours égaler le poids.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Un virage en palier incliné à 45° a un facteur de charge d’environ…",
+      "opts": [
+        "2.00",
+        "1.41",
+        "1.15",
+        "0.71"
+      ],
+      "ok": 1,
+      "why": "1/cos 45° = 1.414.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Quelle force fait virer un avion ?",
+      "opts": [
+        "Le poids de l’aile extérieure",
+        "La force sur la gouverne de direction",
+        "La poussée d’un moteur",
+        "La partie horizontale de la portance"
+      ],
+      "ok": 3,
+      "why": "L sin φ pointe vers le centre du virage.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Le rayon d’un virage en palier coordonné est…",
+      "opts": [
+        "V²/(g tan φ)",
+        "V² g tan φ",
+        "g tan φ/V²",
+        "V/(g tan φ)"
+      ],
+      "ok": 0,
+      "why": "Cela découle de L sin φ = mV²/R et L cos φ = mg.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "À inclinaison égale, doubler la vitesse multiplie le rayon de virage par…",
+      "opts": [
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "R varie comme V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "À inclinaison égale, doubler la vitesse multiplie le taux de virage par…",
+      "opts": [
+        "1",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "ω = g tan φ/V.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "À 100 m/s et 45° d’inclinaison, le rayon de virage est d’environ…",
+      "opts": [
+        "1020 m",
+        "510 m",
+        "2040 m",
+        "102 m"
+      ],
+      "ok": 0,
+      "why": "100²/(9.81 × 1) = 1019 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Deux avions virent à la même vitesse et à la même inclinaison. Le plus lourd a…",
+      "opts": [
+        "un rayon beaucoup plus petit",
+        "aucun facteur de charge",
+        "le même rayon de virage",
+        "un rayon de virage double"
+      ],
+      "ok": 2,
+      "why": "La masse se simplifie dans R = V²/(g tan φ).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "À n = 2.25, la vitesse de décrochage dépasse celle du palier de…",
+      "opts": [
+        "125 %",
+        "0 %",
+        "22.5 %",
+        "50 %"
+      ],
+      "ok": 3,
+      "why": "√2.25 = 1.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "En virage en palier, la portance supplémentaire augmente aussi…",
+      "opts": [
+        "la traînée induite",
+        "la vitesse du son",
+        "le poids de l’avion",
+        "la surface alaire"
+      ],
+      "ok": 0,
+      "why": "À vitesse donnée, la traînée induite varie comme n² : le virage demande donc plus de poussée.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "La vitesse de manœuvre est donnée par…",
+      "opts": [
+        "V<sub>s</sub> n<sub>limit</sub>",
+        "1.3V<sub>s</sub>",
+        "V<sub>s</sub>√n<sub>limit</sub>",
+        "V<sub>s</sub>/√n<sub>limit</sub>"
+      ],
+      "ok": 2,
+      "why": "C’est là que la courbe de décrochage rencontre le facteur de charge limite.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Avec V<sub>s</sub> = 40 m/s et n<sub>limit</sub> = 3.8, V<sub>A</sub> vaut environ…",
+      "opts": [
+        "152 m/s",
+        "21 m/s",
+        "52 m/s",
+        "78 m/s"
+      ],
+      "ok": 3,
+      "why": "40 × √3.8 = 78.0 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Quand un avion est plus léger, sa vitesse de manœuvre est…",
+      "opts": [
+        "plus élevée",
+        "la même",
+        "plus faible",
+        "égale à sa vitesse de piqué"
+      ],
+      "ok": 2,
+      "why": "V<sub>s</sub> varie comme √W, et V<sub>A</sub> la suit.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Au-dessous de V<sub>A</sub>, en air calme, un seul cabrage franc fait que l’aile…",
+      "opts": [
+        "décroche avant que la charge limite soit atteinte",
+        "casse à l’emplanture",
+        "perde sa traînée induite",
+        "atteigne la vitesse de piqué"
+      ],
+      "ok": 0,
+      "why": "V<sub>A</sub> ne couvre pas les braquages complets répétés ou combinés.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Sur un diagramme V-n, la limite courbe de gauche est…",
+      "opts": [
+        "le facteur de charge limite",
+        "la vitesse de piqué",
+        "la ligne de rafale",
+        "la limite de décrochage"
+      ],
+      "ok": 3,
+      "why": "C’est n = (V/V<sub>s</sub>)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Sur un diagramme V-n, la limite droite du haut est…",
+      "opts": [
+        "la plus grande vitesse",
+        "la plus petite vitesse",
+        "le plafond ultime",
+        "le facteur de charge limite positif"
+      ],
+      "ok": 3,
+      "why": "Elle est fixée par la résistance de la structure.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Un avion vole à deux fois sa vitesse de décrochage en palier. Le plus grand facteur de charge que l’aile peut produire est…",
+      "opts": [
+        "2",
+        "4",
+        "1.41",
+        "8"
+      ],
+      "ok": 1,
+      "why": "n = (V/V<sub>s</sub>)² = 4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Une rafale qui pousse soudain l’air vers le haut au niveau de l’aile, d’abord…",
+      "opts": [
+        "réduit l’angle d’attaque et la charge",
+        "augmente l’angle d’attaque et la charge",
+        "augmente le poids",
+        "arrête les moteurs"
+      ],
+      "ok": 1,
+      "why": "Les lignes de rafale ajoutent cette charge au diagramme V-n.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Pour un virage en palier à 60 m/s avec tan φ = 0.50, le taux de virage est d’environ…",
+      "opts": [
+        "4.7°/s",
+        "9.4°/s",
+        "0.08°/s",
+        "3.0°/s"
+      ],
+      "ok": 0,
+      "why": "ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "Le virage et le diagramme V-n",
+      "q": "Au bas d’une ressource circulaire avec V²/(gR) = 1.5, le facteur de charge est…",
+      "opts": [
+        "1.5",
+        "2.5",
+        "3.0",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "n = 1 + V²/(gR).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Définition du facteur de charge",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Facteur de charge en virage en palier",
+      "b": "n = 1/cos φ."
+    },
+    {
+      "f": "Formule du rayon de virage",
+      "b": "R = V²/(g tan φ)."
+    },
+    {
+      "f": "Rayon de virage à partir de n",
+      "b": "R = V²/(g√(n² − 1))."
+    },
+    {
+      "f": "Formule du taux de virage",
+      "b": "ω = V/R = g tan φ/V, en rad/s."
+    },
+    {
+      "f": "Vitesse de décrochage sous charge",
+      "b": "V<sub>s</sub>√n."
+    },
+    {
+      "f": "Facteur de charge à 60° d’inclinaison",
+      "b": "2."
+    },
+    {
+      "f": "Facteur de charge à 30° d’inclinaison",
+      "b": "1.155."
+    },
+    {
+      "f": "Formule de la vitesse de manœuvre",
+      "b": "V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>."
+    },
+    {
+      "f": "V<sub>A</sub> et le poids",
+      "b": "Baisse comme √W."
+    },
+    {
+      "f": "Ce que V<sub>A</sub> ne couvre pas",
+      "b": "Les braquages complets répétés ou combinés."
+    },
+    {
+      "f": "Courbe de décrochage d’un diagramme V-n",
+      "b": "n = (V/V<sub>s</sub>)²."
+    },
+    {
+      "f": "Bord droit d’un diagramme V-n",
+      "b": "La vitesse de piqué."
+    },
+    {
+      "f": "Lignes de rafale",
+      "b": "Facteur de charge supplémentaire dû à un mouvement vertical soudain de l’air."
+    },
+    {
+      "f": "Facteur de charge au bas d’une ressource",
+      "b": "n = 1 + V²/(gR)."
+    },
+    {
+      "f": "Virage au taux standard",
+      "b": "3° par seconde : un tour complet en 2 minutes."
+    },
+    {
+      "f": "Masse et rayon de virage",
+      "b": "Aucun effet à vitesse et inclinaison égales."
+    },
+    {
+      "f": "Traînée en virage",
+      "b": "La traînée induite croît comme n² à vitesse donnée."
+    },
+    {
+      "f": "Virage coordonné",
+      "b": "Sans dérapage : la force ressentie pointe droit vers le bas à travers le siège."
+    },
+    {
+      "f": "Facteur de charge limite",
+      "b": "Le plus grand facteur de charge attendu en service."
+    }
+  ]
+}

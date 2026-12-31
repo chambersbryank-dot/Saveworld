@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "تقول الفرضية الصفرية عادةً إن…",
+      "opts": [
+        "لا يوجد أثر أو لا يوجد تغير",
+        "البيانات خاطئة",
+        "الفكرة الجديدة صحيحة",
+        "العينة أصغر من اللازم"
+      ],
+      "ok": 0,
+      "why": "يسأل الاختبار هل كانت البيانات ستبدو مفاجئة لو كانت صحيحة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "⁦p = 0.03⁩ تعني أن…",
+      "opts": [
+        "مقدار الأثر 3%",
+        "بيانات بهذا التطرف احتمالها 3% إذا صحت H₀",
+        "احتمال صحة H₀ هو 3%",
+        "احتمال التكرار ⁦97%⁩"
+      ],
+      "ok": 1,
+      "why": "تُحسب القيمة p بافتراض H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "مع ⁦α = 0.05⁩، تقودك نتيجة ذات ⁦p = 0.08⁩ إلى…",
+      "opts": [
+        "رفض H₀",
+        "قبول H₀ على أنها مثبتة",
+        "عدم رفض H₀",
+        "رفع α إلى 0.10"
+      ],
+      "ok": 2,
+      "why": "الدليل الضعيف ضد H₀ ليس إثباتًا لـH₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "رفض فرضية صفرية صحيحة هو…",
+      "opts": [
+        "القدرة",
+        "خطأ من النوع الأول",
+        "خطأ من النوع الثاني",
+        "تحيز في المعاينة"
+      ],
+      "ok": 1,
+      "why": "إنه إنذار كاذب.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "يبقى نظام إنذار بالفيضانات صامتًا قبل فيضان حقيقي. مع H₀ «لا فيضان»، هذا هو…",
+      "opts": [
+        "خطأ من النوع الأول",
+        "قيمة p",
+        "خطأ من النوع الثاني",
+        "قيمة شاذة"
+      ],
+      "ok": 2,
+      "why": "لا يرفض H₀ خاطئة: إخفاق في الكشف.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "لاختبار ⁦β = 0.2⁩. قدرته…",
+      "opts": [
+        "⁦0.8⁩",
+        "⁦0.2⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 − β = 0.8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "ما الذي يرفع القدرة دون رفع معدل الإنذارات الكاذبة؟",
+      "opts": [
+        "عينة أكبر",
+        "أثر أصغر",
+        "α أكبر",
+        "النظر إلى البيانات أولًا"
+      ],
+      "ok": 0,
+      "why": "يقلص ذلك الخطأ المعياري.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "تجد دراسة ضخمة ⁦p = 0.001⁩ لتغير مقداره ⁦0.01 °C⁩. النتيجة…",
+      "opts": [
+        "غير دالة",
+        "دليلًا على خطأ",
+        "دالة إحصائيًا لكنها ضئيلة",
+        "كبيرة ومهمة"
+      ],
+      "ok": 2,
+      "why": "اذكر حجم الأثر مع قيمته p.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "x̄ ⁦= 52⁩ و⁦μ₀ = 50⁩ و⁦s = 4⁩ و⁦n = 16⁩. إحصاءة t تساوي…",
+      "opts": [
+        "⁦2.0⁩",
+        "⁦1.0⁩",
+        "⁦8.0⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(52 − 50)/(4/√16) = 2.0.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "ينبغي اختيار الاختبار أحادي الطرف…",
+      "opts": [
+        "للنسب فقط",
+        "بعد رؤية الاتجاه",
+        "كلما كانت p أعلى قليلًا من 0.05",
+        "قبل النظر إلى البيانات"
+      ],
+      "ok": 3,
+      "why": "الاختيار بعد ذلك يضاعف معدل الإنذارات الكاذبة الفعلي.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "يعطي اختبار z ثنائي الطرف ⁦z = 1.96⁩. القيمة p نحو…",
+      "opts": [
+        "⁦0.025⁩",
+        "⁦0.10⁩",
+        "⁦0.95⁩",
+        "⁦0.05⁩"
+      ],
+      "ok": 3,
+      "why": "يقع ⁦2.5%⁩ في كل ذيل.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "تُختبر 100 فرضية صفرية صحيحة عند ⁦α = 0.05⁩. كم منها تُرفض تقريبًا؟",
+      "opts": [
+        "⁦50⁩",
+        "⁦0⁩",
+        "⁦5⁩",
+        "⁦95⁩"
+      ],
+      "ok": 2,
+      "why": "⁦0.05 × 100 = 5⁩ إنذارات كاذبة في المتوسط.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "فترة ⁦95%⁩ لمتوسط هي من 1.2 إلى 3.4. يقود الاختبار ثنائي الطرف لـ⁦μ = 0⁩ عند مستوى 5% إلى…",
+      "opts": [
+        "عدم رفض H₀",
+        "طلب بيانات أكثر",
+        "إعطاء ⁦p = 0.95⁩",
+        "رفض H₀"
+      ],
+      "ok": 3,
+      "why": "0 خارج الفترة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "اختير تاريخ بداية لأن البيانات تبدو مختلفة بعده. القيمة p ستكون…",
+      "opts": [
+        "مساوية لـα",
+        "أصغر من اللازم",
+        "صحيحة تمامًا",
+        "أكبر من اللازم"
+      ],
+      "ok": 1,
+      "why": "لا يعلم الاختبار أن التاريخ انتُقي ليناسب البيانات.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "لو كان لكل موسم من 31 موسمًا احتمال الثلث أن يكون فوق المعتاد، لكان العدد المتوقع…",
+      "opts": [
+        "⁦15.5⁩",
+        "⁦22⁩",
+        "⁦10.3⁩",
+        "⁦3.1⁩"
+      ],
+      "ok": 2,
+      "why": "⁦31/3 = 10.3⁩. تذكر NOAA 22.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "بماذا تتحكم α؟",
+      "opts": [
+        "حجم العينة",
+        "حجم الأثر",
+        "معدل أخطاء النوع الثاني",
+        "معدل أخطاء النوع الأول"
+      ],
+      "ok": 3,
+      "why": "إنه معدل الإنذارات الكاذبة الذي تقبله عندما تصح H₀.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "«غير دال» في دراسة صغيرة تعني كثيرًا أن…",
+      "opts": [
+        "الأثر سالب",
+        "الدراسة ربما فاتها أثر حقيقي",
+        "البيانات طبيعية",
+        "لا يوجد أثر قطعًا"
+      ],
+      "ok": 1,
+      "why": "للعينات الصغيرة قدرة منخفضة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "أي سؤال لا يستطيع اختبار الفرضيات الإجابة عنه؟",
+      "opts": [
+        "هل |t| أعلى من القيمة الحرجة؟",
+        "هل هذا الفرق كبير بما يكفي ليكون مهمًا؟",
+        "هل تعطي المصادفة وحدها هذا كثيرًا؟",
+        "هل يصعب التوفيق بين H₀ والبيانات؟"
+      ],
+      "ok": 1,
+      "why": "المهم حكم على الحجم والتكلفة والسلامة.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "لخمس قيم، قيمة t الحرجة أحادية الطرف عند 5% هي 2.132. تقودك t مقدارها 2.49 إلى…",
+      "opts": [
+        "عدم جمع أي بيانات",
+        "قبول H₀",
+        "عدم رفض H₀",
+        "رفض H₀"
+      ],
+      "ok": 3,
+      "why": "2.49 أعلى من 2.132.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "اختبارات الفرضيات والقيم الاحتمالية p",
+      "q": "بالبيانات نفسها، تصغير α يجعل إخفاقات الكشف…",
+      "opts": [
+        "أرجح",
+        "مستحيلة",
+        "أقل احتمالًا",
+        "بالاحتمال نفسه"
+      ],
+      "ok": 0,
+      "why": "الاختبار الأشد صرامة يُفلت آثارًا حقيقية أكثر.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "الفرضية الصفرية",
+      "b": "H₀، عبارة «لا أثر» التي يحاول الاختبار استبعادها."
+    },
+    {
+      "f": "الفرضية البديلة",
+      "b": "H₁، العبارة التي تنتقل إليها إذا رُفضت H₀."
+    },
+    {
+      "f": "القيمة p بالكلمات",
+      "b": "احتمال نتيجة لا تقل تطرفًا عن نتيجتك، إذا صحت H₀."
+    },
+    {
+      "f": "ما ليست عليه القيمة p",
+      "b": "احتمال صحة H₀."
+    },
+    {
+      "f": "مستوى الدلالة α",
+      "b": "معدل الإنذارات الكاذبة الذي تقبله، ويُختار قبل الاختبار."
+    },
+    {
+      "f": "خطأ النوع الثاني",
+      "b": "عدم رفض H₀ خاطئة: إخفاق في الكشف."
+    },
+    {
+      "f": "قدرة الاختبار",
+      "b": "⁦1 − β⁩، احتمال كشف أثر حقيقي بحجم معين."
+    },
+    {
+      "f": "إحصاءة t لمتوسط واحد",
+      "b": "⁦(x̄ − μ₀)/(s/√n).⁩"
+    },
+    {
+      "f": "إحصاءة z لنسبة واحدة",
+      "b": "⁦(p̂ − p₀)/√(p₀(1 − p₀)/n).⁩"
+    },
+    {
+      "f": "قاعدة رفض H₀",
+      "b": "ارفض عندما تكون p أقل من α."
+    },
+    {
+      "f": "اختبار ثنائي الطرف",
+      "b": "يعدّ النتائج المتطرفة في الاتجاهين."
+    },
+    {
+      "f": "اختبار أحادي الطرف",
+      "b": "يعدّ النتائج المتطرفة في اتجاه واحد مختار مسبقًا."
+    },
+    {
+      "f": "حجم الأثر",
+      "b": "مدى كبر الفرق، بغض النظر عن مدى تأكدنا."
+    },
+    {
+      "f": "اختبارات كثيرة وفائز واحد",
+      "b": "تتراكم الإنذارات الكاذبة، لذا أبلغ عن كل اختبار."
+    },
+    {
+      "f": "احتمال إنذار كاذب في 20 اختبارًا عند 5%",
+      "b": "نحو ⁦64%⁩، عندما تكون كل الفرضيات الصفرية صحيحة."
+    },
+    {
+      "f": "الصلة بين الفترات والاختبارات",
+      "b": "تحتوي فترة ⁦95%⁩ على القيم التي لا يرفضها اختبار ثنائي الطرف عند 5%."
+    },
+    {
+      "f": "ثلاث طرق لرفع القدرة",
+      "b": "بيانات أكثر أو تشويش أقل أو α أكبر."
+    },
+    {
+      "f": "t لزيادات ⁦CO₂⁩ مقابل ⁦2 ppm⁩",
+      "b": "2.49 مع 4 درجات حرية."
+    },
+    {
+      "f": "المواسم فوق المعتاد منذ 1995",
+      "b": "22 من 31، أي ⁦71%⁩، في توقعات NOAA لأغسطس 2026."
+    },
+    {
+      "f": "«عدم الرفض»",
+      "b": "لا تستبعد البيانات H₀. وليس هذا إثباتًا لـH₀."
+    }
+  ]
+}

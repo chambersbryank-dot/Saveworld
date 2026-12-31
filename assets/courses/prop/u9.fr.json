@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Δv = …",
-   "opts": [
-    "V_e ln(m₀/m_f)",
-    "V_e m₀",
-    "F/m",
-    "Isp"
-   ],
-   "ok": 0,
-   "why": "Tsiolkovski.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "F limitée par la puissance = …",
-   "opts": [
-    "PV_e",
-    "P/η",
-    "ṁg",
-    "2ηP/V_e"
-   ],
-   "ok": 3,
-   "why": "Énergie.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "V_e d’un Hall à 1800 s…",
-   "opts": [
-    "300 m/s",
-    "100 km/s",
-    "17.65 km/s",
-    "1.8 km/s"
-   ],
-   "ok": 2,
-   "why": "Multiplier.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "L’étagement aide en…",
-   "opts": [
-    "rien",
-    "en larguant la masse à vide",
-    "ajoutant du carburant",
-    "en augmentant g"
-   ],
-   "ok": 1,
-   "why": "Rapport de masse.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Un Isp élevé signifie une forte poussée.",
-   "ok": false,
-   "why": "La puissance limite la poussée.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Le Δv est linéaire en ergols.",
-   "ok": false,
-   "why": "Il est logarithmique.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Les moteurs électriques n’ont pas besoin d’ergols.",
-   "ok": false,
-   "why": "Ils éjectent quand même de la masse.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Tsiolkovski : Δv = V_e ln(m₀/m_f).",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "L’étagement largue la masse à vide pour que les étages suivants aient de meilleurs rapports de masse.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Les propulseurs électriques (ioniques, à effet Hall) atteignent des Isp très élevés mais sont limités par la puissance.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "Puissance du jet ½ṁV_e² = ηP, donc poussée F = 2ηP/V_e : un V_e plus élevé signifie moins de poussée pour la même puissance.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "tf",
-   "q": "La propulsion électrique convient aux missions longues et patientes ; les fusées chimiques au lancement et aux manœuvres rapides.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Équation de la fusée » ?",
-   "opts": [
-    "Δv = V_e ln(m₀/m_f).",
-    "m₀/m_f.",
-    "Larguer les réservoirs vides.",
-    "Électrique, Isp élevé."
-   ],
-   "ok": 0,
-   "why": "Équation de la fusée: Δv = V_e ln(m₀/m_f).",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Rapport de masse » ?",
-   "opts": [
-    "Larguer les réservoirs vides.",
-    "Électrique, Isp élevé.",
-    "F = 2ηP/V_e.",
-    "m₀/m_f."
-   ],
-   "ok": 3,
-   "why": "Rapport de masse: m₀/m_f.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Étagement » ?",
-   "opts": [
-    "Électrique, Isp élevé.",
-    "F = 2ηP/V_e.",
-    "Larguer les réservoirs vides.",
-    "Budget de variation de vitesse."
-   ],
-   "ok": 2,
-   "why": "Étagement: Larguer les réservoirs vides.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Propulseur à effet Hall » ?",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "Électrique, Isp élevé.",
-    "Budget de variation de vitesse.",
-    "Δv = V_e ln(m₀/m_f)."
-   ],
-   "ok": 1,
-   "why": "Propulseur à effet Hall: Électrique, Isp élevé.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Limité par la puissance » ?",
-   "opts": [
-    "F = 2ηP/V_e.",
-    "Budget de variation de vitesse.",
-    "Δv = V_e ln(m₀/m_f).",
-    "m₀/m_f."
-   ],
-   "ok": 0,
-   "why": "Limité par la puissance: F = 2ηP/V_e.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Δv » ?",
-   "opts": [
-    "Δv = V_e ln(m₀/m_f).",
-    "m₀/m_f.",
-    "Larguer les réservoirs vides.",
-    "Budget de variation de vitesse."
-   ],
-   "ok": 3,
-   "why": "Δv: Budget de variation de vitesse.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « Δv = V_e ln(m₀/m_f). » ?",
-   "opts": [
-    "Rapport de masse",
-    "Équation de la fusée",
-    "Étagement",
-    "Propulseur à effet Hall"
-   ],
-   "ok": 1,
-   "why": "Équation de la fusée: Δv = V_e ln(m₀/m_f).",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « m₀/m_f. » ?",
-   "opts": [
-    "Rapport de masse",
-    "Étagement",
-    "Propulseur à effet Hall",
-    "Limité par la puissance"
-   ],
-   "ok": 0,
-   "why": "Rapport de masse: m₀/m_f.",
-   "topic": "L’équation de la fusée et la propulsion électrique",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/specimp.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Specific impulse"
-  }
- ],
- "cards": [
-  {
-   "f": "Équation de la fusée",
-   "b": "Δv = V_e ln(m₀/m_f)."
-  },
-  {
-   "f": "Rapport de masse",
-   "b": "m₀/m_f."
-  },
-  {
-   "f": "Étagement",
-   "b": "Larguer les réservoirs vides."
-  },
-  {
-   "f": "Propulseur à effet Hall",
-   "b": "Électrique, Isp élevé."
-  },
-  {
-   "f": "Limité par la puissance",
-   "b": "F = 2ηP/V_e."
-  },
-  {
-   "f": "Δv",
-   "b": "Budget de variation de vitesse."
-  },
-  {
-   "f": "Un Isp élevé signifie une forte poussée.",
-   "b": "La puissance limite la poussée."
-  },
-  {
-   "f": "Le Δv est linéaire en ergols.",
-   "b": "Il est logarithmique."
-  },
-  {
-   "f": "Les moteurs électriques n’ont pas besoin d’ergols.",
-   "b": "Ils éjectent quand même de la masse."
-  },
-  {
-   "f": "Δv = …",
-   "b": "V_e ln(m₀/m_f)"
-  },
-  {
-   "f": "F limitée par la puissance = …",
-   "b": "2ηP/V_e"
-  },
-  {
-   "f": "V_e d’un Hall à 1800 s…",
-   "b": "17.65 km/s"
-  },
-  {
-   "f": "L’étagement aide en…",
-   "b": "en larguant la masse à vide"
-  },
-  {
-   "f": "Un propulseur à effet Hall a un Isp de 1800 s (valeur d’exemple). Trouvez V_e.",
-   "b": "V_e = 17,652 m/s."
-  },
-  {
-   "f": "Rapport de masse pour Δv = V_e ?",
-   "b": "e = 2.718."
-  },
-  {
-   "f": "Pourquoi ne pas décoller avec des propulseurs à effet Hall ?",
-   "b": "La poussée est très inférieure au poids."
-  },
-  {
-   "f": "Pourquoi étager ?",
-   "b": "Pour larguer la masse morte."
-  },
-  {
-   "f": "Un propulseur à effet Hall a un Isp de 1800 s (valeur d’exemple). Trouvez V_e. Avec 4.5 kW et un rendement de 0.5 (valeurs d’exemple), trouvez la poussée.",
-   "b": "F = 0.255 N."
-  },
-  {
-   "f": "Un propulseur à effet Hall a un Isp de 1800 s (valeur d’exemple). Trouvez V_e. Un engin de 1000 kg utilise 100 kg d’ergols. Comparez le Δv avec ce propulseur et avec un moteur chimique de 300 s.",
-   "b": "Environ 1860 m/s contre 310 m/s."
-  },
-  {
-   "f": "Puissance du jet ½ṁV_e² = ηP, donc poussée F = 2ηP/V_e",
-   "b": "un V_e plus élevé signifie moins de poussée pour la même puissance."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Doubler la vitesse d’éjection au même rapport de masses multiplie Δv…",
+      "opts": [
+        "par un",
+        "par quatre",
+        "par 1.41",
+        "par deux"
+      ],
+      "ok": 3,
+      "why": "Δv est proportionnel à V<sub>e</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Un rapport de masses de e² = 7.39 donne un Δv de…",
+      "opts": [
+        "7.39 V<sub>e</sub>",
+        "2 V<sub>e</sub>",
+        "V<sub>e</sub>",
+        "0.5 V<sub>e</sub>"
+      ],
+      "ok": 1,
+      "why": "ln(e²) = 2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Pour atteindre Δv = V<sub>e</sub>, quelle part de la masse de départ doit être de l’ergol ?",
+      "opts": [
+        "37 %",
+        "50 %",
+        "63 %",
+        "100 %"
+      ],
+      "ok": 2,
+      "why": "1 − 1/e = 0.632.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "L’étagement fonctionne parce que…",
+      "opts": [
+        "la pesanteur s’affaiblit",
+        "l’éjection devient plus rapide",
+        "la traînée de l’air aide",
+        "on cesse de transporter les réservoirs vides"
+      ],
+      "ok": 3,
+      "why": "Chaque nouvel étage part avec un meilleur rapport de masses.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "À puissance et rendement fixes, doubler V<sub>e</sub> multiplie la poussée…",
+      "opts": [
+        "par un demi",
+        "par deux",
+        "par quatre",
+        "par un"
+      ],
+      "ok": 0,
+      "why": "F = 2ηP/V<sub>e</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Les propulseurs électriques ne peuvent pas lancer une fusée depuis la Terre parce que…",
+      "opts": [
+        "ils épuisent aussitôt leurs ergols",
+        "leur poussée est très inférieure au poids",
+        "ils ont besoin d’air",
+        "ils sont trop chauds"
+      ],
+      "ok": 1,
+      "why": "La poussée est souvent inférieure à un newton.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Un propulseur ionique accélère les ions avec…",
+      "opts": [
+        "des champs électriques",
+        "des ressorts",
+        "une combustion",
+        "une turbine"
+      ],
+      "ok": 0,
+      "why": "La puissance vient de panneaux solaires ou d’une autre source.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Un ergol courant des propulseurs ioniques et à effet Hall est…",
+      "opts": [
+        "le kérosène",
+        "la glace d’eau",
+        "l’oxygène liquide",
+        "le xénon"
+      ],
+      "ok": 3,
+      "why": "Il est lourd, inerte et facile à ioniser.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Un jet de 1 kW à 20 km/s avec η = 0.6 donne une poussée de…",
+      "opts": [
+        "12 N",
+        "0.006 N",
+        "0.06 N",
+        "0.6 N"
+      ],
+      "ok": 2,
+      "why": "2 × 0.6 × 1000/20 000.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Une charge utile ajoutée à un étage avec les mêmes ergols…",
+      "opts": [
+        "laisse Δv inchangé",
+        "augmente son Δv",
+        "augmente l’I<sub>sp</sub>",
+        "réduit son Δv"
+      ],
+      "ok": 3,
+      "why": "Le rapport de masses baisse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Le Δv de deux étages s’obtient…",
+      "opts": [
+        "en prenant le plus grand",
+        "en les multipliant",
+        "en les additionnant",
+        "en faisant la moyenne"
+      ],
+      "ok": 2,
+      "why": "Chaque combustion change la vitesse de sa propre quantité.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Un étage passe de 50 t à 10 t avec V<sub>e</sub> = 3000 m/s. Son Δv est d’environ…",
+      "opts": [
+        "4.8 km/s",
+        "15 km/s",
+        "3.0 km/s",
+        "12 km/s"
+      ],
+      "ok": 0,
+      "why": "3000 × ln 5 = 4828 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Les pertes par gravité signifient qu’un lancement réel…",
+      "opts": [
+        "demande plus de Δv que la vitesse orbitale",
+        "n’utilise pas d’ergols",
+        "demande moins de Δv que la vitesse orbitale",
+        "ne peut pas atteindre l’orbite"
+      ],
+      "ok": 0,
+      "why": "Une partie de la poussée ne fait que soutenir la fusée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "La mission DART de la NASA a été lancée en novembre 2021. Son lanceur était…",
+      "opts": [
+        "Navette spatiale",
+        "Falcon 9",
+        "Delta II",
+        "Saturn V"
+      ],
+      "ok": 1,
+      "why": "Elle est partie de la base de Vandenberg de la Space Force.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "La mission Dawn de la NASA a utilisé…",
+      "opts": [
+        "des propulseurs à poudre dans l’espace lointain",
+        "seulement des voiles solaires",
+        "la propulsion ionique",
+        "une bombe nucléaire"
+      ],
+      "ok": 2,
+      "why": "Elle a permis à un seul engin d’orbiter autour de deux corps, Vesta et Cérès.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Avec I<sub>sp</sub> = 350 s et Δv = 7620 m/s, quelle part de la masse environ est de l’ergol ?",
+      "opts": [
+        "50 %",
+        "89 %",
+        "99.9 %",
+        "35 %"
+      ],
+      "ok": 1,
+      "why": "1 − 1/9.2. La NASA arrondit le résultat à 90 %.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "Quelle unité doit avoir le logarithme dans l’équation de la fusée ?",
+      "opts": [
+        "Des secondes",
+        "Aucune, il prend un rapport pur",
+        "Des kilogrammes",
+        "Des mètres par seconde"
+      ],
+      "ok": 1,
+      "why": "m₀/m<sub>f</sub> n’a pas d’unité.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "La fraction de masse structurelle mesure…",
+      "opts": [
+        "la charge utile par rapport à la poussée",
+        "la longueur par rapport à la largeur",
+        "le carburant par rapport à l’oxydant",
+        "la masse à vide de l’étage par rapport à sa masse totale"
+      ],
+      "ok": 3,
+      "why": "Des réservoirs et des moteurs plus légers donnent plus de Δv.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "La propulsion électrique convient…",
+      "opts": [
+        "à un départ rapide du pas de tir",
+        "à un atterrissage sur Terre",
+        "aux longues missions qui ont du temps",
+        "aux manœuvres de dix secondes"
+      ],
+      "ok": 2,
+      "why": "Elle pousse doucement pendant des mois.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    },
+    {
+      "type": "mc",
+      "topic": "L’équation de la fusée et la propulsion électrique",
+      "q": "La puissance par newton de poussée d’un propulseur parfait est…",
+      "opts": [
+        "V<sub>e</sub>/2",
+        "2/V<sub>e</sub>",
+        "1/V<sub>e</sub>",
+        "V<sub>e</sub>²"
+      ],
+      "ok": 0,
+      "why": "P/F = V<sub>e</sub>/2, donc un jet plus rapide demande plus de puissance pour chaque newton.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "srcName": "NASA Glenn: Ideal rocket equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Équation de la fusée idéale",
+      "b": "Δv = V<sub>e</sub> ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Rapport de masses pour un Δv donné",
+      "b": "e^(Δv/V<sub>e</sub>)."
+    },
+    {
+      "f": "Part d’ergols",
+      "b": "1 − m<sub>f</sub>/m₀."
+    },
+    {
+      "f": "Δv d’une fusée à étages",
+      "b": "La somme sur les étages."
+    },
+    {
+      "f": "Poussée d’un propulseur limité en puissance",
+      "b": "2ηP/V<sub>e</sub>."
+    },
+    {
+      "f": "Ergols pour une manœuvre",
+      "b": "m₀(1 − e^(−Δv/V<sub>e</sub>))."
+    },
+    {
+      "f": "Durée de combustion à débit constant",
+      "b": "Masse d’ergols/ṁ."
+    },
+    {
+      "f": "Un I<sub>sp</sub> de 1800 s exprimé en vitesse",
+      "b": "17 652 m/s."
+    },
+    {
+      "f": "4.5 kW, η = 0.5, 1800 s",
+      "b": "0.255 N."
+    },
+    {
+      "f": "100 kg d’ergols sur 1000 kg : 300 s ou 1800 s",
+      "b": "310 m/s ou 1860 m/s."
+    },
+    {
+      "f": "Propulseur ionique",
+      "b": "Accélère des ions entre des grilles chargées."
+    },
+    {
+      "f": "Propulseur à effet Hall",
+      "b": "Piège les électrons avec un champ magnétique et accélère les ions avec un champ électrique."
+    },
+    {
+      "f": "Pourquoi le xénon",
+      "b": "Lourd, inerte, facile à ioniser et facile à stocker."
+    },
+    {
+      "f": "Fraction structurelle",
+      "b": "Masse de l’étage vide divisée par celle de l’étage plein."
+    },
+    {
+      "f": "Fraction de charge utile",
+      "b": "Charge utile divisée par la masse au décollage."
+    },
+    {
+      "f": "Pertes par gravité et par traînée",
+      "b": "Le Δv dépensé à soutenir la fusée et à traverser l’air."
+    },
+    {
+      "f": "350 s et 7620 m/s",
+      "b": "Rapport de masses de 9.2, soit environ 89 % d’ergols."
+    },
+    {
+      "f": "L’hydrogène, au lancement ou en croisière",
+      "b": "Les moteurs chimiques à I<sub>sp</sub> élevé conviennent aux étages supérieurs."
+    },
+    {
+      "f": "Poussée faible, longue durée",
+      "b": "La trajectoire devient une lente spirale."
+    },
+    {
+      "f": "Puissance par unité de poussée",
+      "b": "V<sub>e</sub>/(2η)."
+    }
+  ]
 }

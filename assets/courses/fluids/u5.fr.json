@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "La dérivée particulaire D/Dt donne le taux de variation vu par…",
+      "opts": [
+        "un observateur éloigné de l’écoulement",
+        "un observateur qui se déplace avec une particule fluide",
+        "un capteur fixé à la paroi de la conduite",
+        "une caméra au-dessus de l’écoulement"
+      ],
+      "ok": 1,
+      "why": "Elle ajoute la variation locale dans le temps à la variation due au déplacement vers un autre endroit.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Un écoulement permanent accélère dans une buse. L’accélération d’une particule fluide est…",
+      "opts": [
+        "uniquement convective",
+        "uniquement locale",
+        "nulle",
+        "à la fois locale et convective"
+      ],
+      "ok": 0,
+      "why": "En régime permanent ∂V/∂t = 0, mais (V·∇)V n’est pas nul là où la vitesse change le long du trajet.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Pour un écoulement incompressible, la conservation de la masse en un point s’écrit…",
+      "opts": [
+        "∇×V = 0",
+        "∇²V = 0",
+        "∇p = 0",
+        "∇·V = 0"
+      ],
+      "ok": 3,
+      "why": "La divergence de la vitesse est le taux de dilatation volumique, qui doit être nul.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Un écoulement incompressible 2D a u = 4x. Quel v est possible ?",
+      "opts": [
+        "v = 0",
+        "v = −4y",
+        "v = 4x",
+        "v = 4y"
+      ],
+      "ok": 1,
+      "why": "∂u/∂x = 4, donc ∂v/∂y doit valoir −4.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Les lignes où la fonction de courant ψ est constante sont…",
+      "opts": [
+        "des lignes de courant",
+        "des lignes de pression constante",
+        "perpendiculaires à l’écoulement",
+        "des lignes de vitesse constante"
+      ],
+      "ok": 0,
+      "why": "Le long d’une ligne de courant dψ = 0, par la définition même de ψ.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "En 2D, la différence de ψ entre deux lignes de courant est égale…",
+      "opts": [
+        "à la distance entre elles",
+        "à la différence de pression entre elles",
+        "à la contrainte de cisaillement entre elles",
+        "au débit par unité de profondeur entre elles"
+      ],
+      "ok": 3,
+      "why": "C’est pourquoi des lignes de courant resserrées signalent un écoulement rapide.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Un écoulement dont le vecteur tourbillon est nul partout est dit…",
+      "opts": [
+        "pleinement développé",
+        "non visqueux",
+        "incompressible",
+        "irrotationnel"
+      ],
+      "ok": 3,
+      "why": "Le vecteur tourbillon est le rotationnel de la vitesse, soit deux fois le taux de rotation local.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Les équations de Navier–Stokes sont la deuxième loi de Newton pour un fluide…",
+      "opts": [
+        "non visqueux",
+        "non newtonien",
+        "newtonien",
+        "au repos"
+      ],
+      "ok": 2,
+      "why": "Leur terme visqueux utilise le lien linéaire entre contrainte et taux de déformation.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "En supprimant le terme visqueux des équations de Navier–Stokes, on obtient…",
+      "opts": [
+        "l’équation de continuité",
+        "l’équation de Laplace",
+        "l’équation de Darcy",
+        "les équations d’Euler"
+      ],
+      "ok": 3,
+      "why": "Les équations d’Euler décrivent l’écoulement non visqueux.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Quel terme des équations de Navier–Stokes les rend non linéaires ?",
+      "opts": [
+        "∇p",
+        "ρ(V·∇)V",
+        "ρg",
+        "μ∇²V"
+      ],
+      "ok": 1,
+      "why": "La vitesse y multiplie son propre gradient ; c’est pourquoi les solutions exactes sont rares.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "L’écoulement de Couette plan sans gradient de pression a un profil de vitesse…",
+      "opts": [
+        "linéaire",
+        "logarithmique",
+        "parabolique",
+        "uniforme"
+      ],
+      "ok": 0,
+      "why": "Sans gradient de pression d²u/dy² = 0, et le non-glissement aux deux plaques impose une droite.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Un écoulement laminaire pleinement développé entre plaques fixes, entraîné par un gradient de pression, a un profil…",
+      "opts": [
+        "parabolique",
+        "linéaire",
+        "triangulaire",
+        "uniforme"
+      ],
+      "ok": 0,
+      "why": "μ d²u/dy² est égal à la constante dp/dx, donc u est quadratique en y.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "En écoulement laminaire en conduite, la perte de pression double. Le débit…",
+      "opts": [
+        "devient 4 fois plus grand",
+        "reste le même",
+        "double",
+        "augmente d’un facteur √2"
+      ],
+      "ok": 2,
+      "why": "Hagen–Poiseuille : Q est directement proportionnel à Δp.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Le rayon d’un tube augmente de 10 % au même gradient de pression, et l’écoulement reste laminaire. Q augmente d’environ…",
+      "opts": [
+        "46 %",
+        "33 %",
+        "21 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1.10⁴ = 1.46.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "En écoulement laminaire en conduite, la vitesse sur l’axe est…",
+      "opts": [
+        "4 fois la vitesse moyenne",
+        "égale à la vitesse moyenne",
+        "le double de la vitesse moyenne",
+        "1.5 fois la vitesse moyenne"
+      ],
+      "ok": 2,
+      "why": "Pour un paraboloïde, le maximum vaut le double de la moyenne sur la section.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Dans l’écoulement de Hagen–Poiseuille, la contrainte de cisaillement sur l’axe est…",
+      "opts": [
+        "la moitié de sa valeur à la paroi",
+        "égale à sa valeur à la paroi",
+        "maximale",
+        "nulle"
+      ],
+      "ok": 3,
+      "why": "Le profil est plat au centre par symétrie, donc du/dr = 0 à cet endroit.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Un écoulement en conduite « pleinement développé » signifie que…",
+      "opts": [
+        "la pression ne change plus le long de la conduite",
+        "le profil de vitesse ne change plus le long de la conduite",
+        "l’écoulement est devenu turbulent",
+        "la vitesse est la même à chaque rayon"
+      ],
+      "ok": 1,
+      "why": "La pression continue de baisser régulièrement ; elle équilibre le frottement à la paroi.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Pour de l’eau à une surface libre au contact d’air immobile, on prend en général comme condition aux limites…",
+      "opts": [
+        "une masse volumique nulle",
+        "une pression infinie",
+        "une contrainte de cisaillement presque nulle",
+        "une vitesse nulle"
+      ],
+      "ok": 2,
+      "why": "L’air est tellement moins visqueux que l’eau qu’il freine très peu la surface.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Pourquoi ψ satisfait-elle automatiquement la continuité incompressible 2D ?",
+      "opts": [
+        "Elle ne dépend ni de x ni de y.",
+        "Elle est toujours égale à zéro.",
+        "Ses dérivées secondes croisées s’annulent.",
+        "Elle est identique à la pression."
+      ],
+      "ok": 2,
+      "why": "∂²ψ/∂x∂y − ∂²ψ/∂y∂x = 0 pour toute ψ régulière.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    },
+    {
+      "type": "mc",
+      "topic": "Analyse différentielle : continuité, Navier–Stokes et écoulements exacts",
+      "q": "Une fuite lente passe par un minuscule trou rond en écoulement laminaire. Si le rayon du trou double, la fuite devient…",
+      "opts": [
+        "4 fois plus grande",
+        "16 fois plus grande",
+        "2 fois plus grande",
+        "8 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "Q est proportionnel à R⁴, et 2⁴ = 16, tant que l’écoulement reste laminaire.",
+      "src": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+      "srcName": "MIT OpenCourseWare 2.06 Fluid Dynamics (Spring 2013)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Dérivée particulaire",
+      "b": "D/Dt = ∂/∂t + V·∇"
+    },
+    {
+      "f": "Accélération locale",
+      "b": "∂V/∂t : variation dans le temps en un point fixe."
+    },
+    {
+      "f": "Accélération convective",
+      "b": "(V·∇)V : variation due au déplacement de la particule vers un endroit où la vitesse est différente."
+    },
+    {
+      "f": "Description eulérienne",
+      "b": "On observe des points fixes de l’espace pendant que le fluide passe."
+    },
+    {
+      "f": "Description lagrangienne",
+      "b": "On suit des particules fluides individuelles."
+    },
+    {
+      "f": "Équation de continuité incompressible",
+      "b": "∂u/∂x + ∂v/∂y + ∂w/∂z = 0"
+    },
+    {
+      "f": "Vitesse à partir de la fonction de courant 2D",
+      "b": "u = ∂ψ/∂y et v = −∂ψ/∂x"
+    },
+    {
+      "f": "Vecteur tourbillon (vorticité)",
+      "b": "Le rotationnel de la vitesse : deux fois le taux de rotation local."
+    },
+    {
+      "f": "Équation de Navier–Stokes, incompressible",
+      "b": "ρ DV/Dt = −∇p + ρg + μ∇²V"
+    },
+    {
+      "f": "Signification du terme μ∇²V",
+      "b": "Force visqueuse nette par unité de volume."
+    },
+    {
+      "f": "Équation du mouvement d’Euler",
+      "b": "ρ DV/Dt = −∇p + ρg : Navier–Stokes sans viscosité."
+    },
+    {
+      "f": "Profil de l’écoulement de Couette",
+      "b": "u = Uy/h : une droite de la plaque fixe à la plaque mobile."
+    },
+    {
+      "f": "Débit de Hagen–Poiseuille",
+      "b": "Q = πR⁴Δp/(8μL)"
+    },
+    {
+      "f": "Profil de vitesse laminaire en conduite",
+      "b": "u = u<sub>max</sub>(1 − r²/R²)"
+    },
+    {
+      "f": "Rapport vitesse maximale/vitesse moyenne, écoulement laminaire entre plaques",
+      "b": "1.5"
+    },
+    {
+      "f": "Rapport vitesse maximale/vitesse moyenne, écoulement laminaire en conduite circulaire",
+      "b": "2"
+    },
+    {
+      "f": "Contrainte de cisaillement à la paroi en écoulement pleinement développé en conduite",
+      "b": "τ<sub>w</sub> = ΔpR/(2L)"
+    },
+    {
+      "f": "Écoulement pleinement développé",
+      "b": "Écoulement dont le profil de vitesse ne change plus dans le sens de l’écoulement."
+    },
+    {
+      "f": "Condition aux limites usuelle à la surface libre d’un liquide",
+      "b": "La pression est égale à la pression extérieure et la contrainte de cisaillement est presque nulle."
+    },
+    {
+      "f": "Nombre de Reynolds maximal pour Hagen–Poiseuille en pratique",
+      "b": "Environ 2300."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "כמה הפסד מרחב חופשי מוסיפה הכפלת המרחק?",
+      "opts": [
+        "⁦12 dB⁩",
+        "⁦3 dB⁩",
+        "⁦6 dB⁩",
+        "⁦2 dB⁩"
+      ],
+      "ok": 2,
+      "why": "⁦20 log₁₀ 2 = 6.02.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "הגבר של ⁦20 dB⁩ הוא יחס הספקים של…",
+      "opts": [
+        "⁦2⁩",
+        "⁦1000⁩",
+        "⁦100⁩",
+        "⁦20⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10^(20/10) = 100.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "למשדר של ⁦100 W⁩ יש הספק ב־dBW של…",
+      "opts": [
+        "⁦100 dBW⁩",
+        "⁦50 dBW⁩",
+        "⁦20 dBW⁩",
+        "⁦2 dBW⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 log₁₀ 100 = 20.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "אורך הגל של אות ב־⁦3 GHz⁩ הוא…",
+      "opts": [
+        "⁦1 m⁩",
+        "⁦3 m⁩",
+        "⁦1 cm⁩",
+        "⁦10 cm⁩"
+      ],
+      "ok": 3,
+      "why": "⁦3 × 10⁸/(3 × 10⁹) = 0.10 m.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "קוטר הצלחת מוכפל. ההגבר שלה עולה בערך ב…",
+      "opts": [
+        "⁦2 dB⁩",
+        "⁦1 dB⁩",
+        "⁦3 dB⁩",
+        "⁦6 dB⁩"
+      ],
+      "ok": 3,
+      "why": "ההגבר הולך לפי השטח, שגדול פי 4.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "לאנטנה בעלת הגבר גבוה יותר יש אלומה…",
+      "opts": [
+        "נראית",
+        "זהה בכל הכיוונים",
+        "צרה יותר",
+        "רחבה יותר"
+      ],
+      "ok": 2,
+      "why": "לכן צריך להצביע אותה בקפידה רבה יותר.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "מרווח קישור של ⁦+4 dB⁩ פירושו ש…",
+      "opts": [
+        "האות חזק ב־⁦4 dB⁩ מהנדרש",
+        "הקישור נכשל ב־⁦4 dB⁩",
+        "קצב הנתונים הוא ⁦4 Mb/s⁩",
+        "רוחב האנטנה ⁦4 m⁩"
+      ],
+      "ok": 0,
+      "why": "המרווח מכסה גשם, שגיאות הצבעה והזדקנות.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "למה מהנדסים משתמשים בדציבלים בתקציבי קישור?",
+      "opts": [
+        "מכפלות ויחסים הופכים לסכומים והפרשים",
+        "הם מסירים רעש",
+        "הם מודדים מרחק",
+        "הם מחזקים אותות"
+      ],
+      "ok": 0,
+      "why": "ערכי קישור מכסים טווח עצום, מקילוואטים ועד טריליוניות הוואט ופחות.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "הקטנת קצב הנתונים לרבע משפרת את ⁦E<sub>b</sub>/N₀⁩ בערך ב…",
+      "opts": [
+        "⁦3 dB⁩",
+        "⁦0.25 dB⁩",
+        "⁦6 dB⁩",
+        "⁦4 dB⁩"
+      ],
+      "ok": 2,
+      "why": "⁦10 log₁₀ 4 = 6.02.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "כמה זמן נדרש לשלוח ⁦60 Gb⁩ ב־⁦200 Mb/s⁩?",
+      "opts": [
+        "⁦300 s⁩",
+        "⁦12 s⁩",
+        "⁦12,000 s⁩",
+        "⁦30 s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦60,000/200 = 300.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "כמה גיגה־ביט יש בגיגה־בייט אחד?",
+      "opts": [
+        "⁦1⁩",
+        "⁦0.125⁩",
+        "⁦10⁩",
+        "⁦8⁩"
+      ],
+      "ok": 3,
+      "why": "בייט הוא 8 ביט.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "פיקוד וטיפול בנתונים היא תת־המערכת ש…",
+      "opts": [
+        "שורפת חומר הנעה",
+        "מפעילה את מחשב החללית ושומרת נתונים",
+        "מחזיקה את המבנה יחד",
+        "מסובבת את המערך הסולארי"
+      ],
+      "ok": 1,
+      "why": "היא מבצעת פקודות ומדווחת על תקינות החללית.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "לוויין במסלול נמוך יכול לדבר עם תחנת קרקע אחת רק…",
+      "opts": [
+        "פעם בשנה",
+        "כשהוא מעל האופק של אותה תחנה",
+        "בצהריים",
+        "כששניהם בצל"
+      ],
+      "ok": 1,
+      "why": "מעבר טוב נמשך כעשר דקות.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "דחיסת נתונים עוזרת למשימה באמצעות…",
+      "opts": [
+        "קירור הרדיו",
+        "הקטנת מספר הביטים שיש לשלוח",
+        "העלאת הספק השידור",
+        "קיצור אורך הגל של האנטנה"
+      ],
+      "ok": 1,
+      "why": "פחות ביטים צריכים פחות זמן קשר.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "באותו מרחק, מעבר מ־⁦2 GHz⁩ ל־⁦8 GHz⁩ משנה את הפסד המרחב החופשי ב…",
+      "opts": [
+        "⁦+4 dB⁩",
+        "⁦−12 dB⁩",
+        "⁦0 dB⁩",
+        "⁦+12 dB⁩"
+      ],
+      "ok": 3,
+      "why": "⁦20 log₁₀ 4 = 12.04.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "בתקציב קישור פשוט, ההספק הנקלט הוא…",
+      "opts": [
+        "הספק שידור + הגברים − הפסדים",
+        "הפסדים − הגברים",
+        "הגבר חלקי מרחק",
+        "הספק שידור × הפסדים + הגברים"
+      ],
+      "ok": 0,
+      "why": "כל האיברים בדציבלים.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "ה־⁦G/T⁩ של תחנה משווה את הגבר האנטנה שלה עם…",
+      "opts": [
+        "גובה המגדל שלה",
+        "טמפרטורת הרעש שלה",
+        "זמן המסע",
+        "העובי שלה"
+      ],
+      "ok": 1,
+      "why": "צלחת גדולה יותר או מקלט שקט יותר מעלים את ⁦G/T⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "מה רוחב האנטנה בעלת ההגבר הגבוה של Europa Clipper?",
+      "opts": [
+        "⁦30 cm⁩",
+        "⁦100 m⁩",
+        "⁦30 m⁩",
+        "⁦3 m⁩"
+      ],
+      "ok": 3,
+      "why": "NASA מציינת 10 רגל, כלומר 3 מטרים.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "בסצנה יש ⁦3.7 × 10⁷⁩ פיקסלים ב־14 ביט. הגודל שלה הוא בערך…",
+      "opts": [
+        "⁦518 Mb⁩",
+        "⁦2.6 Mb⁩",
+        "⁦37 Mb⁩",
+        "⁦14 Mb⁩"
+      ],
+      "ok": 0,
+      "why": "⁦3.7 × 10⁷ × 14 = 5.18 × 10⁸⁩ ביט, לתחום אחד.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    },
+    {
+      "type": "mc",
+      "topic": "תקשורת וטיפול בנתונים",
+      "q": "טלמטריה היא…",
+      "opts": [
+        "עגורן בכן השיגור",
+        "נתונים על מצבה של החללית עצמה",
+        "סוג של חומר הנעה",
+        "שם של כוכב"
+      ],
+      "ok": 1,
+      "why": "היא כוללת טמפרטורות, מתחים ומהירויות גלגלים.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art"
+    }
+  ],
+  "cards": [
+    {
+      "f": "הפסד מרחב חופשי",
+      "b": "⁦20 log₁₀(4πd/λ).⁩"
+    },
+    {
+      "f": "הגבר אנטנת צלחת",
+      "b": "⁦η(πD/λ)²⁩, ואז ⁦10 log₁₀⁩ עבור dBi."
+    },
+    {
+      "f": "אורך גל מתוך תדר",
+      "b": "⁦λ = c/f.⁩"
+    },
+    {
+      "f": "תקציב קישור ב־dB",
+      "b": "הספק + הגברים − הפסדים."
+    },
+    {
+      "f": "מיחס הספקים לדציבלים",
+      "b": "⁦10 log₁₀⁩ של היחס."
+    },
+    {
+      "f": "⁦+3 dB⁩",
+      "b": "בערך פי שניים הספק."
+    },
+    {
+      "f": "⁦+10 dB⁩",
+      "b": "פי עשרה הספק."
+    },
+    {
+      "f": "מרחק כפול",
+      "b": "עוד ⁦6 dB⁩ של הפסד מסלול."
+    },
+    {
+      "f": "תחום X",
+      "b": "בערך 8 עד ⁦12 GHz⁩; לוויינים שולחים לרוב נתונים סביב ⁦8 GHz⁩."
+    },
+    {
+      "f": "⁦8.2 GHz⁩ על פני ⁦2000 km⁩",
+      "b": "הפסד מסלול של ⁦176.7 dB⁩."
+    },
+    {
+      "f": "צלחת של ⁦3 m⁩ ב־⁦8.2 GHz, η = 0.55⁩",
+      "b": "⁦45.6 dBi.⁩"
+    },
+    {
+      "f": "מרווח קישור",
+      "b": "מה שנקלט פחות מה שנדרש, ב־dB."
+    },
+    {
+      "f": "⁦EIRP⁩",
+      "b": "הספק השידור ועוד הגבר האנטנה: עוצמת האלומה."
+    },
+    {
+      "f": "⁦E<sub>b</sub>/N₀⁩",
+      "b": "אנרגיית האות לביט בהשוואה לרעש."
+    },
+    {
+      "f": "קבוע בולצמן ב־dB",
+      "b": "⁦−228.6 dBW/(K·Hz).⁩"
+    },
+    {
+      "f": "זמן הורדת נתונים",
+      "b": "מספר הביטים חלקי קצב הביטים."
+    },
+    {
+      "f": "ביטים ובייטים",
+      "b": "בייט אחד הוא 8 ביט."
+    },
+    {
+      "f": "ערוץ עולה וערוץ יורד",
+      "b": "ערוץ עולה: פקודות שעולות. ערוץ יורד: נתונים שיורדים."
+    },
+    {
+      "f": "נפח נתונים ביום",
+      "b": "תמונות ביום × פיקסלים × ביטים לפיקסל × תחומים."
+    },
+    {
+      "f": "ביטים לפיקסל ב־Landsat 9",
+      "b": "⁦14.⁩"
+    }
+  ]
+}

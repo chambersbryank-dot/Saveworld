@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "De l’eau s’écoule à 2.0 m/s dans une conduite de 100 mm qui se rétrécit à 50 mm. La vitesse dans la partie étroite est de…",
+      "opts": [
+        "8.0 m/s",
+        "0.50 m/s",
+        "1.0 m/s",
+        "4.0 m/s"
+      ],
+      "ok": 0,
+      "why": "La section est divisée par 4, donc la continuité rend la vitesse 4 fois plus grande.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Quelles conditions l’équation de Bernoulli de base exige-t-elle ?",
+      "opts": [
+        "Tout écoulement avec une pompe entre les deux points",
+        "Écoulement turbulent avec transfert de chaleur",
+        "Écoulement permanent, non visqueux et incompressible le long d’une ligne de courant",
+        "Écoulement non permanent et visqueux à travers les lignes de courant"
+      ],
+      "ok": 2,
+      "why": "Avec frottement, pompes ou turbines, il faut l’équation de l’énergie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Chaque terme de p/(ρg) + V²/(2g) + z s’exprime en…",
+      "opts": [
+        "mètres",
+        "pascals",
+        "joules",
+        "watts"
+      ],
+      "ok": 0,
+      "why": "Chaque terme est une charge, c’est-à-dire une énergie par unité de poids de fluide.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Dans une conduite horizontale, l’écoulement accélère dans un rétrécissement. Pour un écoulement idéal, sa pression statique…",
+      "opts": [
+        "reste la même",
+        "diminue",
+        "augmente",
+        "devient nulle"
+      ],
+      "ok": 1,
+      "why": "À altitude constante, une hausse de la charge de vitesse doit venir de la charge de pression.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Un jet sort d’un trou à 3.2 m sous la surface d’un réservoir ouvert. Vitesse idéale du jet ?",
+      "opts": [
+        "7.9 m/s",
+        "31 m/s",
+        "63 m/s",
+        "5.6 m/s"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh) = √(2 × 9.81 × 3.2) = 7.9 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "L’eau sort d’un réservoir par un petit trou. On rend la profondeur du trou sous la surface quatre fois plus grande. La vitesse idéale du jet devient…",
+      "opts": [
+        "2 fois plus grande",
+        "4 fois plus grande",
+        "16 fois plus grande",
+        "identique"
+      ],
+      "ok": 0,
+      "why": "V = √(2gh), donc V est proportionnelle à la racine carrée de h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "La pression en un point d’arrêt dépasse la pression statique de…",
+      "opts": [
+        "2ρV²",
+        "½ρV²",
+        "ρV",
+        "ρgz"
+      ],
+      "ok": 1,
+      "why": "Amener l’écoulement au repos transforme toute son énergie cinétique par unité de volume en pression.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Un écoulement permanent comporte une pompe entre les points 1 et 2. Dans l’équation de l’énergie, la charge de la pompe est…",
+      "opts": [
+        "absente de l’équation",
+        "ajoutée à l’énergie au point 1",
+        "soustraite de l’énergie au point 1",
+        "ajoutée à la perte de charge"
+      ],
+      "ok": 1,
+      "why": "La pompe fournit de l’énergie au fluide avant qu’il n’atteigne le point 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "La ligne de charge d’un écoulement réel en conduite sans pompe…",
+      "opts": [
+        "suit l’altitude de la conduite",
+        "monte toujours dans le sens de l’écoulement",
+        "est toujours horizontale",
+        "descend toujours dans le sens de l’écoulement"
+      ],
+      "ok": 3,
+      "why": "Le frottement réduit sans cesse la charge totale. Seule une pompe peut relever la ligne.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "La ligne piézométrique se trouve sous la ligne de charge, à une distance égale à la…",
+      "opts": [
+        "charge d’altitude",
+        "perte de charge",
+        "charge de pression",
+        "charge de vitesse"
+      ],
+      "ok": 3,
+      "why": "La ligne piézométrique vaut p/(ρg) + z : il manque donc V²/(2g).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Une centrale a Q = 10 m³/s, H = 20 m et η = 0.90 (ρ = 1000 kg/m³). Sa puissance est d’environ…",
+      "opts": [
+        "177 kW",
+        "2.18 MW",
+        "1.77 MW",
+        "17.7 MW"
+      ],
+      "ok": 2,
+      "why": "P = 0.90 × 1000 × 9.81 × 10 × 20 = 1.77 MW.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Le rendement d’une pompe baisse alors que Q et la charge restent les mêmes. La puissance absorbée…",
+      "opts": [
+        "reste la même",
+        "diminue",
+        "tombe à zéro",
+        "augmente"
+      ],
+      "ok": 3,
+      "why": "P = ρgQh/η, donc un η plus petit exige plus de puissance.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "De l’eau à 4.0 m/s a une charge de vitesse d’environ…",
+      "opts": [
+        "0.41 m",
+        "8.0 m",
+        "1.63 m",
+        "0.82 m"
+      ],
+      "ok": 3,
+      "why": "V²/(2g) = 16/19.62 = 0.82 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Dans un écoulement permanent incompressible en conduite, le débit volumique Q…",
+      "opts": [
+        "est maximal là où la conduite est la plus étroite",
+        "diminue sous l’effet du frottement",
+        "est le même dans chaque section",
+        "est maximal là où la conduite est la plus large"
+      ],
+      "ok": 2,
+      "why": "La masse se conserve et la masse volumique est constante, donc AV est constant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Une ligne de courant est une ligne partout…",
+      "opts": [
+        "à vitesse constante",
+        "tangente à la vitesse",
+        "à pression constante",
+        "perpendiculaire à la vitesse"
+      ],
+      "ok": 1,
+      "why": "Par définition, aucun fluide ne traverse une ligne de courant.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Pour quel écoulement les lignes de courant, les trajectoires et les lignes d’émission coïncident-elles ?",
+      "opts": [
+        "Écoulement turbulent seulement",
+        "Écoulement permanent",
+        "Écoulement non permanent",
+        "Écoulement compressible seulement"
+      ],
+      "ok": 1,
+      "why": "Quand rien ne change dans le temps, chaque particule passant par un point suit le même chemin.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Une pression de 150 kPa dans l’eau (ρ = 1000 kg/m³) correspond à une charge de pression d’environ…",
+      "opts": [
+        "1.53 m",
+        "153 m",
+        "15.3 m",
+        "150 m"
+      ],
+      "ok": 2,
+      "why": "150 000/(1000 × 9.81) = 15.3 m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Appliquer Bernoulli directement à travers une turbine donne une réponse fausse, car…",
+      "opts": [
+        "le débit massique change à travers elle",
+        "la gravité n’agit pas à l’intérieur",
+        "l’eau devient compressible dans une turbine",
+        "la turbine prélève de l’énergie à l’écoulement"
+      ],
+      "ok": 3,
+      "why": "L’équation de l’énergie ajoute la charge de la turbine pour tenir compte de l’énergie prélevée.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "Le débit réel dans un venturi est un peu inférieur à ce que donne la formule idéale. La correction s’appelle le…",
+      "opts": [
+        "coefficient de débit",
+        "limite de Betz",
+        "coefficient de traînée",
+        "vitesse de frottement"
+      ],
+      "ok": 0,
+      "why": "C<sub>d</sub> est le débit réel divisé par le débit idéal ; il est à peine inférieur à 1 pour un bon venturi.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Bernoulli, charges et équation de l’énergie",
+      "q": "La chute disponible sur un site hydroélectrique double, à débit et rendement égaux. La puissance…",
+      "opts": [
+        "reste la même",
+        "devient 8 fois plus grande",
+        "double",
+        "devient 4 fois plus grande"
+      ],
+      "ok": 2,
+      "why": "P = ηρgQH est directement proportionnelle à H.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Continuité pour un écoulement incompressible en conduite",
+      "b": "Q = A₁V₁ = A₂V₂"
+    },
+    {
+      "f": "Équation de Bernoulli en charges",
+      "b": "p/(ρg) + V²/(2g) + z = constante le long d’une ligne de courant."
+    },
+    {
+      "f": "Quatre conditions pour Bernoulli",
+      "b": "Permanent, non visqueux, incompressible et le long d’une ligne de courant."
+    },
+    {
+      "f": "Charge de vitesse",
+      "b": "V²/(2g), en mètres."
+    },
+    {
+      "f": "Charge de pression",
+      "b": "p/(ρg), en mètres."
+    },
+    {
+      "f": "Loi de Torricelli",
+      "b": "V = √(2gh) pour un jet à une profondeur h sous une surface libre."
+    },
+    {
+      "f": "Pression d’arrêt",
+      "b": "p + ½ρV² : la pression là où l’écoulement est amené au repos."
+    },
+    {
+      "f": "Vitesse donnée par un tube de Pitot statique",
+      "b": "V = √(2Δp/ρ)"
+    },
+    {
+      "f": "Équation de l’énergie avec machines et pertes",
+      "b": "p₁/(ρg) + V₁²/(2g) + z₁ + h<sub>pump</sub> = p₂/(ρg) + V₂²/(2g) + z₂ + h<sub>turbine</sub> + h<sub>L</sub>"
+    },
+    {
+      "f": "Ligne de charge",
+      "b": "Un tracé de la charge totale : charges de pression, de vitesse et d’altitude réunies."
+    },
+    {
+      "f": "Ligne piézométrique",
+      "b": "Un tracé de p/(ρg) + z. Elle se situe une charge de vitesse sous la ligne de charge."
+    },
+    {
+      "f": "Puissance hydroélectrique produite",
+      "b": "P = ηρgQH"
+    },
+    {
+      "f": "Puissance absorbée par une pompe à partir du débit et de la charge",
+      "b": "P = ρgQh/η"
+    },
+    {
+      "f": "Ce que mesure un venturi",
+      "b": "Le débit, à partir de la chute de pression entre une section large et un col étroit."
+    },
+    {
+      "f": "Coefficient de débit",
+      "b": "Débit réel divisé par débit idéal."
+    },
+    {
+      "f": "Ligne de courant",
+      "b": "Une ligne partout tangente à la vitesse à un instant donné."
+    },
+    {
+      "f": "Trajectoire",
+      "b": "Le chemin suivi par une particule fluide au cours du temps."
+    },
+    {
+      "f": "Ligne d’émission",
+      "b": "La ligne formée par toutes les particules passées par un même point, comme un colorant issu d’une aiguille."
+    },
+    {
+      "f": "Chute nette à une turbine",
+      "b": "Dénivelé brut moins les pertes de charge dans l’adduction d’eau."
+    },
+    {
+      "f": "Pourquoi utiliser l’équation de l’énergie plutôt que Bernoulli ?",
+      "b": "Parce qu’elle tient compte des pompes, des turbines et du frottement."
+    }
+  ]
+}

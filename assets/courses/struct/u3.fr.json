@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "En flexion élastique, la contrainte normale dans une poutre varie sur la hauteur…",
+      "opts": [
+        "comme le carré de la hauteur",
+        "seulement près des appuis",
+        "pas du tout",
+        "linéairement avec la distance à l’axe neutre"
+      ],
+      "ok": 3,
+      "why": "σ = My/I, avec M et I fixés dans une section donnée.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "À l’axe neutre d’une poutre en flexion pure, la contrainte normale est…",
+      "opts": [
+        "à son maximum",
+        "égale à la limite d’élasticité",
+        "égale à M/A",
+        "nulle"
+      ],
+      "ok": 3,
+      "why": "Là, y = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Un moment de 30 kN·m agit sur deux semelles distantes de 0.25 m. La force dans chaque semelle est…",
+      "opts": [
+        "120 kN",
+        "60 kN",
+        "7.5 kN",
+        "240 kN"
+      ],
+      "ok": 0,
+      "why": "F = 30/0.25 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Une semelle porte 90 kN sur une aire de 300 mm². Sa contrainte est…",
+      "opts": [
+        "3.3 MPa",
+        "300 MPa",
+        "270 MPa",
+        "30 MPa"
+      ],
+      "ok": 1,
+      "why": "90 000/300 = 300 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "On double la hauteur d’un caisson de voilure. À moment et contrainte admissible égaux, l’aire de semelle nécessaire est…",
+      "opts": [
+        "deux fois plus grande",
+        "quatre fois plus grande",
+        "la même",
+        "deux fois plus petite"
+      ],
+      "ok": 3,
+      "why": "A = M/(σh).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Dans l’idéalisation en aires concentrées et revêtements, les revêtements et les âmes portent…",
+      "opts": [
+        "toute la contrainte de flexion",
+        "aucune charge",
+        "seulement le flux de cisaillement",
+        "seulement la pression du carburant"
+      ],
+      "ok": 2,
+      "why": "La contrainte normale est attribuée aux aires concentrées.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Deux aires concentrées de 800 mm² sont à y = ±50 mm. Leur moment quadratique est…",
+      "opts": [
+        "1.6 × 10⁷ mm⁴",
+        "4.0 × 10⁶ mm⁴",
+        "2.0 × 10⁶ mm⁴",
+        "8.0 × 10⁴ mm⁴"
+      ],
+      "ok": 1,
+      "why": "2 × 800 × 50² = 4.0 × 10⁶ mm⁴.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "En flexion positive de l’aile (bout vers le haut), le revêtement supérieur est en…",
+      "opts": [
+        "aucune contrainte",
+        "cisaillement pur seulement",
+        "compression",
+        "traction"
+      ],
+      "ok": 2,
+      "why": "Le côté supérieur se raccourcit et le côté inférieur s’allonge.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Pourquoi éloigne-t-on les semelles de longeron autant que le profil le permet ?",
+      "opts": [
+        "Cela augmente la masse volumique des semelles",
+        "Cela rend l’âme inutile",
+        "L’aire éloignée de l’axe neutre contribue le plus à I",
+        "Cela réduit la portance de l’aile"
+      ],
+      "ok": 2,
+      "why": "Chaque aire compte pour Ay².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Pour un rectangle plein, doubler la hauteur à largeur égale multiplie I par…",
+      "opts": [
+        "4",
+        "16",
+        "8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "I = bh³/12.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Pour un rectangle plein, doubler la hauteur à largeur égale multiplie la contrainte de flexion maximale par…",
+      "opts": [
+        "4",
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "σ = 6M/(bh²).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Il y a flexion déviée quand…",
+      "opts": [
+        "la poutre est d’un seul matériau",
+        "le moment est nul",
+        "la poutre a deux semelles égales",
+        "le moment n’agit pas autour d’un axe principal"
+      ],
+      "ok": 3,
+      "why": "La poutre fléchit alors aussi autour de l’autre axe principal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Pourquoi une aile mince est-elle en général plus lourde pour la même charge ?",
+      "opts": [
+        "Elle vole à un facteur de charge plus élevé",
+        "Ses revêtements ne portent aucun cisaillement",
+        "Elle a toujours plus de nervures",
+        "Son caisson peu haut demande de plus grandes forces de semelle"
+      ],
+      "ok": 3,
+      "why": "F = M/h augmente quand h diminue.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Pour une semelle, le produit σ × A donne sa…",
+      "opts": [
+        "force",
+        "valeur de moment",
+        "valeur de flux de cisaillement",
+        "rigidité"
+      ],
+      "ok": 0,
+      "why": "Une contrainte multipliée par une aire est une force.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "La formule de flexion σ = My/I suppose que…",
+      "opts": [
+        "les sections planes restent planes et le matériau est élastique",
+        "la poutre a déjà plastifié",
+        "la charge agit dans l’axe de la poutre",
+        "la contrainte est la même partout"
+      ],
+      "ok": 0,
+      "why": "Elle suppose aussi une flexion autour d’un axe principal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Une semelle dimensionnée pour 400 MPa est refaite dans un matériau de contrainte admissible 500 MPa. Son aire peut descendre à quelle fraction de l’ancienne ?",
+      "opts": [
+        "1.25",
+        "0.64",
+        "0.80",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "400/500 = 0.80.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Un caisson a M = 2.4 MN·m et h = 0.4 m. Avec σ = 300 MPa, l’aire de chaque semelle est…",
+      "opts": [
+        "0.200 m²",
+        "0.020 m²",
+        "0.0032 m²",
+        "0.012 m²"
+      ],
+      "ok": 1,
+      "why": "2.4 × 10⁶/(300 × 10⁶ × 0.4) = 0.020 m².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Sous charge limite, la semelle inférieure du longeron est à 240 MPa. Sous charge extrême, si elle reste élastique, elle est à…",
+      "opts": [
+        "360 MPa",
+        "480 MPa",
+        "240 MPa",
+        "160 MPa"
+      ],
+      "ok": 0,
+      "why": "1.5 × 240 = 360 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "Les lisses aident un panneau d’aile en flexion…",
+      "opts": [
+        "en ajoutant de l’aire loin de l’axe neutre et en raidissant le revêtement",
+        "en réduisant la hauteur du caisson de voilure",
+        "en déplaçant l’axe neutre vers le revêtement inférieur",
+        "en supprimant le cisaillement des âmes"
+      ],
+      "ok": 0,
+      "why": "Elles portent de la contrainte normale et retardent aussi le flambement du revêtement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexion des poutres à parois minces",
+      "q": "L’axe neutre d’une section élastique symétrique en flexion pure passe par…",
+      "opts": [
+        "sa face supérieure",
+        "son centre de gravité",
+        "sa face inférieure",
+        "son centre de cisaillement seulement"
+      ],
+      "ok": 1,
+      "why": "La somme des forces normales sur la section doit être nulle.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de flexion",
+      "b": "σ = My/I."
+    },
+    {
+      "f": "Axe neutre",
+      "b": "La ligne où la contrainte de flexion est nulle."
+    },
+    {
+      "f": "Moment quadratique des aires concentrées",
+      "b": "I = Σ A y²."
+    },
+    {
+      "f": "I de deux semelles",
+      "b": "Ah²/2, pour deux semelles d’aire A dont les centres de gravité sont distants de h."
+    },
+    {
+      "f": "Force dans une semelle",
+      "b": "F = M/h."
+    },
+    {
+      "f": "Aire de semelle nécessaire",
+      "b": "A = M/(σ<sub>allow</sub> h)."
+    },
+    {
+      "f": "Idéalisation en aires concentrées",
+      "b": "Les aires concentrées portent la contrainte normale et les revêtements le flux de cisaillement."
+    },
+    {
+      "f": "Panneau supérieur de l’aile en vol",
+      "b": "Surtout en compression."
+    },
+    {
+      "f": "Panneau inférieur de l’aile en vol",
+      "b": "Surtout en traction."
+    },
+    {
+      "f": "I d’un rectangle plein",
+      "b": "bh³/12."
+    },
+    {
+      "f": "Contrainte maximale dans un rectangle plein",
+      "b": "6M/(bh²)."
+    },
+    {
+      "f": "Caisson plus haut",
+      "b": "Une force de semelle plus petite pour le même moment."
+    },
+    {
+      "f": "Flexion déviée",
+      "b": "Fléchir autour d’un axe provoque aussi une flèche autour de l’autre."
+    },
+    {
+      "f": "Axes principaux",
+      "b": "Les deux axes autour desquels la flexion n’est pas couplée."
+    },
+    {
+      "f": "Semelle de longeron",
+      "b": "La bande du haut ou du bas d’un longeron."
+    },
+    {
+      "f": "Âme de longeron",
+      "b": "La plaque mince entre les semelles, qui porte le cisaillement."
+    },
+    {
+      "f": "Force de semelle du caisson de voilure d’exemple",
+      "b": "15.6 MN sous charge extrême."
+    },
+    {
+      "f": "Aire de semelle du caisson de voilure d’exemple",
+      "b": "0.0391 m² pour 400 MPa."
+    },
+    {
+      "f": "Limites de σ = My/I",
+      "b": "Matériau élastique, sections planes, flexion autour d’un axe principal."
+    },
+    {
+      "f": "Contrainte de flexion et charge admissible",
+      "b": "Dans le domaine élastique, la contrainte est proportionnelle au moment."
+    }
+  ]
+}

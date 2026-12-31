@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Loin de toute planète, la trajectoire d’un engin spatial est une conique autour…",
+      "opts": [
+        "de la Terre",
+        "de la Lune",
+        "de sa planète cible",
+        "du Soleil"
+      ],
+      "ok": 3,
+      "why": "L’attraction du Soleil y domine.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "La méthode des coniques raccordées découpe un voyage en…",
+      "opts": [
+        "des poussées de même valeur",
+        "des parties ayant chacune une seule source principale de gravité",
+        "des lignes droites",
+        "des pas de temps égaux"
+      ],
+      "ok": 1,
+      "why": "Chaque partie est alors un problème à deux corps.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Dans la sphère d’influence d’une planète, un engin de passage suit…",
+      "opts": [
+        "un cercle",
+        "une ligne droite",
+        "l’orbite même de la planète",
+        "une hyperbole"
+      ],
+      "ok": 3,
+      "why": "Il arrive avec de l’énergie en trop : sans poussée, il n’est donc pas capturé.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "C₃ pour v∞ = 3 km/s vaut…",
+      "opts": [
+        "6 km²/s²",
+        "3 km²/s²",
+        "9 km²/s²",
+        "1.5 km²/s²"
+      ],
+      "ok": 2,
+      "why": "C₃ = v∞² = 9.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Un transfert de Hohmann vers Mars prend environ…",
+      "opts": [
+        "2.1 ans",
+        "259 jours",
+        "687 jours",
+        "30 jours"
+      ],
+      "ok": 1,
+      "why": "C’est la moitié de la période d’une ellipse avec a = 1.262 AU.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Les fenêtres de lancement vers Mars s’ouvrent environ tous les…",
+      "opts": [
+        "2.1 ans",
+        "1 an",
+        "259 jours",
+        "1.9 ans"
+      ],
+      "ok": 0,
+      "why": "C’est la période synodique de la Terre et de Mars.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Deux planètes ont des périodes de 1 et 2 ans. Leur période synodique est de…",
+      "opts": [
+        "0.5 an",
+        "3 ans",
+        "1 an",
+        "2 ans"
+      ],
+      "ok": 3,
+      "why": "1/(1 − 1/2) = 2.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Pourquoi une poussée de départ est-elle la plus efficace près de la Terre ?",
+      "opts": [
+        "Le même Δv ajoute plus d’énergie à grande vitesse",
+        "La pesanteur y est plus faible",
+        "L’air aide à pousser",
+        "Cela évite la Lune"
+      ],
+      "ok": 0,
+      "why": "C’est l’effet Oberth.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Une poussée à 8 km/s ajoute 1 km/s. L’énergie cinétique par kilogramme augmente de…",
+      "opts": [
+        "1 MJ",
+        "0.5 MJ",
+        "32 MJ",
+        "8.5 MJ"
+      ],
+      "ok": 3,
+      "why": "(9² − 8²)/2 = 8.5.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Dans une assistance gravitationnelle, la vitesse de l’engin par rapport à la planète, avant et après, est…",
+      "opts": [
+        "nulle",
+        "la même",
+        "doublée",
+        "divisée par deux"
+      ],
+      "ok": 1,
+      "why": "Seule sa direction tourne. Dans le repère du Soleil, cela change la vitesse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Pour gagner de la vitesse autour du Soleil, un engin doit survoler une planète en passant…",
+      "opts": [
+        "devant elle",
+        "de n’importe quel côté",
+        "derrière elle",
+        "au-dessus de son pôle seulement"
+      ],
+      "ok": 2,
+      "why": "L’attraction de la planète l’entraîne alors vers l’avant, le long de l’orbite de la planète.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Un engin qui va vers une planète intérieure doit partir de la Terre…",
+      "opts": [
+        "tout droit depuis le pôle",
+        "plus vite autour du Soleil que la Terre",
+        "plus lentement autour du Soleil que la Terre",
+        "droit vers le Soleil"
+      ],
+      "ok": 2,
+      "why": "Son orbite descend alors vers l’intérieur.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "La période de Mars tirée de T = a^1.5, avec a = 1.524 AU, est de…",
+      "opts": [
+        "3.54 ans",
+        "1.88 an",
+        "1.52 an",
+        "2.13 ans"
+      ],
+      "ok": 1,
+      "why": "1.524^1.5 = 1.881.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Un engin sur une trajectoire de Hohmann atteint l’orbite de Mars. Là, il est…",
+      "opts": [
+        "plus lent que Mars",
+        "plus rapide que Mars",
+        "à l’arrêt",
+        "à la même vitesse que Mars"
+      ],
+      "ok": 0,
+      "why": "Il arrive à 21.5 km/s, et Mars se déplace à 24.1 km/s.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Pour rester à Mars, l’engin doit…",
+      "opts": [
+        "passer derrière le Soleil",
+        "faire une poussée pour ralentir par rapport à Mars",
+        "ne rien faire",
+        "accélérer au-delà de la libération"
+      ],
+      "ok": 1,
+      "why": "Certaines missions freinent aussi dans l’atmosphère.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Une vraie mission s’écarte souvent de la réponse de Hohmann parce que…",
+      "opts": [
+        "le μ du Soleil change",
+        "les lois de Kepler n’y valent plus",
+        "il y a de l’air dans l’espace",
+        "les orbites des planètes sont inclinées et non circulaires"
+      ],
+      "ok": 3,
+      "why": "Les équipes de mission cherchent, date par date, la meilleure trajectoire.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Avec v∞ = 0, la poussée de départ d’une orbite de stationnement amène l’engin à…",
+      "opts": [
+        "de la Lune",
+        "une vitesse nulle",
+        "la vitesse de libération",
+        "la vitesse circulaire"
+      ],
+      "ok": 2,
+      "why": "√(2μ/r) − √(μ/r) est la poussée de libération.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "La taille d’une sphère d’influence croît avec cette caractéristique de la planète :",
+      "opts": [
+        "le nombre de ses lunes",
+        "la température",
+        "la masse et la distance au Soleil",
+        "la vitesse de rotation"
+      ],
+      "ok": 2,
+      "why": "r = a(m/M)^(2/5).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "Pour la NASA, DART serait un succès si la période de Dimorphos changeait d’au moins…",
+      "opts": [
+        "73 secondes",
+        "1 seconde",
+        "32 minutes",
+        "1 jour"
+      ],
+      "ok": 0,
+      "why": "Le changement mesuré a dépassé 25 fois cette valeur.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts interplanétaires et coniques raccordées",
+      "q": "La NASA indique que Dimorphos et Didymos…",
+      "opts": [
+        "ne présentaient aucun danger pour la Terre",
+        "se dirigeaient vers la Terre",
+        "tournent autour de Mars",
+        "ont été détruits"
+      ],
+      "ok": 0,
+      "why": "Ils ont été choisis comme un endroit sûr pour essayer la méthode.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Orbite héliocentrique",
+      "b": "Une orbite autour du Soleil."
+    },
+    {
+      "f": "μ du Soleil",
+      "b": "1.327 × 10²⁰ m³/s²."
+    },
+    {
+      "f": "Une unité astronomique",
+      "b": "1.496 × 10¹¹ m, environ la distance de la Terre au Soleil."
+    },
+    {
+      "f": "Vitesse d’excès hyperbolique v∞",
+      "b": "La vitesse qui reste après s’être libéré d’une planète."
+    },
+    {
+      "f": "Énergie de lancement C₃",
+      "b": "v∞², en km²/s²."
+    },
+    {
+      "f": "Poussée de départ d’une orbite de stationnement",
+      "b": "√(v∞² + 2μ/r) − √(μ/r)."
+    },
+    {
+      "f": "Effet Oberth",
+      "b": "Une poussée ajoute plus d’énergie quand elle se fait à grande vitesse."
+    },
+    {
+      "f": "Méthode des coniques raccordées",
+      "b": "Raccorder l’hyperbole d’une planète à une ellipse solaire à la sphère d’influence."
+    },
+    {
+      "f": "Sphère d’influence",
+      "b": "r = a(m/M)^(2/5). Pour la Terre, environ 925 000 km."
+    },
+    {
+      "f": "Formule de la période synodique",
+      "b": "1/|1/T₁ − 1/T₂|."
+    },
+    {
+      "f": "Durée du transfert Terre–Mars",
+      "b": "259 jours sur une ellipse de Hohmann."
+    },
+    {
+      "f": "v∞ de départ Terre–Mars",
+      "b": "2.95 km/s."
+    },
+    {
+      "f": "v∞ d’arrivée Terre–Mars",
+      "b": "2.65 km/s."
+    },
+    {
+      "f": "Temps entre deux fenêtres vers Mars",
+      "b": "Environ 2.13 ans."
+    },
+    {
+      "f": "Durée du transfert Terre–Vénus",
+      "b": "146 jours sur une ellipse de Hohmann."
+    },
+    {
+      "f": "Comment marche une assistance gravitationnelle",
+      "b": "La planète fait tourner la trajectoire de l’engin. Dans le repère du Soleil, sa vitesse change."
+    },
+    {
+      "f": "Qui paie une assistance gravitationnelle",
+      "b": "La planète, d’une quantité trop petite pour être mesurée."
+    },
+    {
+      "f": "Vitesse de la Terre autour du Soleil",
+      "b": "29.78 km/s."
+    },
+    {
+      "f": "Poussée depuis 400 km vers Mars",
+      "b": "3.57 km/s."
+    },
+    {
+      "f": "Seuil de réussite de DART",
+      "b": "Un changement de période de 73 secondes."
+    }
+  ]
+}

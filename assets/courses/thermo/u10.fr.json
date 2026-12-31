@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "À partir de la sortie du condenseur d’un cycle de Rankine idéal simple, quel appareil vient ensuite ?",
+      "opts": [
+        "La pompe",
+        "La chaudière",
+        "Le détendeur",
+        "La turbine"
+      ],
+      "ok": 0,
+      "why": "La pompe élève la pression du condensat liquide avant son entrée dans la chaudière.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Pourquoi une pompe de Rankine idéale demande-t-elle en général bien moins de travail que la turbine n’en produit ?",
+      "opts": [
+        "Le condenseur entraîne directement la pompe par l’eau de refroidissement",
+        "La pompe élève fortement l’entropie du fluide",
+        "La pompe reçoit de la vapeur sèche",
+        "Le volume massique du liquide reste petit pendant la compression"
+      ],
+      "ok": 3,
+      "why": "Le travail de la pompe est à peu près le petit volume massique du liquide multiplié par l’élévation de pression.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Le volume massique à l’entrée d’une pompe de Rankine est de 0.0010 m³/kg. Estimez le travail à fournir pour une élévation de pression de 4 000 kPa.",
+      "opts": [
+        "0.0040 kJ/kg",
+        "4 000 kJ/kg",
+        "4.0 kJ/kg",
+        "40 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "Multipliez le volume massique par l’élévation de pression : 0.0010 × 4 000 = 4.0 kPa·m³/kg = 4.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "De la vapeur entre dans une turbine adiabatique en régime permanent à 3 380 kJ/kg et sort à 2 480 kJ/kg. Négligez les changements de vitesse et de hauteur. Que fournit la turbine ?",
+      "opts": [
+        "2 480 kJ/kg de travail",
+        "900 kJ/kg de travail",
+        "900 kJ/kg de chaleur",
+        "5 860 kJ/kg de travail"
+      ],
+      "ok": 1,
+      "why": "Avec ces hypothèses, le travail d’arbre fourni est la chute d’enthalpie entre l’entrée et la sortie.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Un cycle de Rankine idéal fournit 1 100 kJ/kg de travail de turbine, consomme 8 kJ/kg de travail de pompe et reçoit 3 100 kJ/kg de chaleur. Quel est son rendement thermique, au dixième de pour cent près ?",
+      "opts": [
+        "35.5%",
+        "35.2%",
+        "0.4%",
+        "64.8%"
+      ],
+      "ok": 1,
+      "why": "Retranchez le travail de pompe avant de diviser par la chaleur reçue : (1 100 − 8)/3 100 ≈ 0.3523.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Pour un cycle de Rankine idéal aux conditions d’entrée de turbine inchangées, quel inconvénient d’humidité peut apparaître quand on abaisse la pression du condenseur ?",
+      "opts": [
+        "La turbine peut fournir plus de travail, mais la vapeur sort avec une plus grande fraction liquide",
+        "Le travail de turbine baisse et l’échappement s’assèche toujours",
+        "Le condenseur ne transfère plus de chaleur",
+        "Le travail de turbine ne change pas et la pompe ne consomme rien"
+      ],
+      "ok": 0,
+      "why": "Une détente jusqu’à une pression plus basse, à entropie d’entrée égale, peut augmenter la chute d’enthalpie et amener la sortie plus loin dans la région diphasique.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Quel changement tend à élever la température moyenne d’apport de chaleur dans un cycle de Rankine simple, à pression de chaudière fixée ?",
+      "opts": [
+        "Abaisser la température d’entrée de la turbine",
+        "Supprimer la dernière partie de la surchauffe",
+        "Isoler l’accouplement de l’arbre",
+        "Surchauffer davantage la vapeur à la sortie de la chaudière"
+      ],
+      "ok": 3,
+      "why": "Plus de surchauffe signifie qu’une plus grande part de la chaleur est fournie à haute température.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Où a lieu la resurchauffe dans un cycle de Rankine à resurchauffe ?",
+      "opts": [
+        "À travers un détendeur juste avant la pompe",
+        "Entre l’entrée de la pompe et la sortie du condenseur",
+        "Entre le condenseur et sa source d’eau de refroidissement",
+        "Entre les corps haute pression et basse pression de la turbine"
+      ],
+      "ok": 3,
+      "why": "La vapeur sortant de la première détente retourne à un réchauffeur, puis se détend de nouveau dans la section suivante de la turbine.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "D’où vient l’énergie du réchauffage régénératif de l’eau d’alimentation dans une centrale à vapeur ?",
+      "opts": [
+        "Il soutire à la turbine de la vapeur partiellement détendue",
+        "Il élève sans travail la pression d’échappement de la turbine",
+        "Il transforme directement en vapeur l’eau de refroidissement du condenseur principal",
+        "Il transfère de la chaleur d’une pièce plus froide à la chaudière chaude"
+      ],
+      "ok": 0,
+      "why": "La vapeur soutirée réchauffe l’eau d’alimentation avant la chaudière ; elle ne termine pas la détente dans la turbine.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "À la sortie de la turbine, l’entropie donnée par la détente isentropique est de 6.9 kJ/(kg·K). Les entropies du liquide et de la vapeur saturés à cette pression sont 0.9 et 7.9 kJ/(kg·K). Quel est le titre ?",
+      "opts": [
+        "0.857",
+        "0.143",
+        "0.750",
+        "0.873"
+      ],
+      "ok": 0,
+      "why": "L’entropie est comprise entre les valeurs de saturation, donc titre = (6.9 − 0.9)/(7.9 − 0.9) ≈ 0.857.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "À une pression connue de sortie de chaudière, une température indépendante dépasse la température de saturation. Quelle table utiliser ?",
+      "opts": [
+        "La table du mélange saturé avec un titre fixé à 0.5",
+        "Seulement la table du liquide saturé",
+        "La table de vapeur surchauffée",
+        "La table de la vapeur saturée à la pression donnée"
+      ],
+      "ok": 2,
+      "why": "À la pression indiquée, une vapeur plus chaude que la saturation est surchauffée.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Qu’est-ce qui reste constant dans le détendeur idéal d’une machine frigorifique, si l’on néglige la chaleur et les variations d’énergie cinétique et potentielle ?",
+      "opts": [
+        "Le titre en vapeur",
+        "L’enthalpie massique",
+        "L’entropie massique",
+        "La pression"
+      ],
+      "ok": 1,
+      "why": "Le laminage n’a pas de travail d’arbre ; le bilan en écoulement permanent donne donc des enthalpies d’entrée et de sortie égales.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Quel composant d’un réfrigérateur à compression de vapeur prend la chaleur de l’espace refroidi ?",
+      "opts": [
+        "Le détendeur",
+        "Le compresseur",
+        "L’évaporateur",
+        "Le condenseur"
+      ],
+      "ok": 2,
+      "why": "Le fluide frigorigène s’évapore côté basse pression et prend de la chaleur à l’espace refroidi.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Un cycle frigorifique a des enthalpies d’entrée et de sortie d’évaporateur de 250 et 400 kJ/kg, et une enthalpie de sortie de compresseur de 450 kJ/kg. Quel est son COP de réfrigération ?",
+      "opts": [
+        "0.33",
+        "1.0",
+        "3.0",
+        "4.0"
+      ],
+      "ok": 2,
+      "why": "L’évaporateur absorbe 150 kJ/kg et le compresseur demande 50 kJ/kg ; le COP est donc 150/50.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Une pompe à chaleur consomme 1.2 kW au compresseur et prend 2.4 kW de chaleur à l’extérieur. Quelle puissance de chauffage fournit-elle à l’intérieur ?",
+      "opts": [
+        "4.8 kW",
+        "2.4 kW",
+        "3.6 kW",
+        "1.2 kW"
+      ],
+      "ok": 2,
+      "why": "Sans autre transfert dans ce modèle, la chaleur fournie est égale à la chaleur absorbée plus le travail reçu.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Pour un même cycle en régime permanent, sans transfert d’énergie oublié, quel est le COP de chauffage si le COP de réfrigération est de 2.8 ?",
+      "opts": [
+        "0.36",
+        "3.8",
+        "1.8",
+        "2.8"
+      ],
+      "ok": 1,
+      "why": "La chaleur rejetée est égale à la chaleur absorbée plus le travail : le COP de chauffage vaut un de plus que le COP de réfrigération.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Pourquoi un COP de pompe à chaleur de 3 respecte-t-il la conservation de l’énergie ?",
+      "opts": [
+        "Un COP supérieur à 1 signifie que la pompe crée de la chaleur à partir de rien",
+        "Le rendement du compresseur dépasse 100%",
+        "Le milieu extérieur ne fournit aucune énergie",
+        "La chaleur fournie à l’intérieur comprend de l’énergie prise à l’extérieur en plus du travail reçu"
+      ],
+      "ok": 3,
+      "why": "Le numérateur comprend de la chaleur transférée de l’extérieur ; ce n’est pas seulement de l’énergie convertie à partir du travail.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Une pompe à chaleur maintient la même chaleur fournie à l’intérieur alors que son COP passe de 4 à 2. Comment évolue l’électricité à fournir dans le modèle simple ?",
+      "opts": [
+        "Elle double",
+        "Elle est divisée par deux",
+        "Elle est multipliée par quatre",
+        "Elle ne change pas"
+      ],
+      "ok": 0,
+      "why": "Le travail à fournir est la chaleur fournie divisée par le COP ; diviser le COP par deux double donc le travail, à chaleur fournie égale.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Outre les propriétés de saturation et la sécurité, quel critère environnemental important intervient dans le choix d’un fluide frigorigène ?",
+      "opts": [
+        "S’il a une couleur vive",
+        "Le potentiel de réchauffement global",
+        "S’il gèle l’eau instantanément",
+        "S’il lui faut une armoire de stockage plus haute"
+      ],
+      "ok": 1,
+      "why": "Il aide à comparer l’effet d’une fuite sur le climat ; les dangers et la compatibilité restent à vérifier à part.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    },
+    {
+      "type": "mc",
+      "topic": "Cycles à vapeur et cycles frigorifiques",
+      "q": "Qu’est-ce qui distingue la cogénération de la seule production d’électricité ?",
+      "opts": [
+        "Un réfrigérateur refroidit deux espaces avec des alimentations indépendantes",
+        "La centrale produit de l’électricité et perd toute la chaleur rejetée",
+        "La centrale a deux compteurs électriques mais aucun utilisateur de chaleur",
+        "La centrale fournit de la chaleur utile et du travail ou de l’électricité à partir du même apport d’énergie"
+      ],
+      "ok": 3,
+      "why": "La cogénération fournit une chaleur utile, par exemple pour un procédé, en plus de l’électricité.",
+      "src": "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/",
+      "srcName": "Phase Change Energy Conversion II"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Qu’est-ce qui entre dans la pompe d’un cycle de Rankine idéal simple ?",
+      "b": "En général, du liquide saturé à la pression du condenseur."
+    },
+    {
+      "f": "Pourquoi le condenseur du cycle de Rankine idéal simple est-il modélisé à pression constante ?",
+      "b": "On néglige les pertes de pression pendant que la vapeur rejette sa chaleur et se condense."
+    },
+    {
+      "f": "Quelles sont les deux propriétés indépendantes données en général à l’entrée d’une turbine de Rankine à vapeur surchauffée ?",
+      "b": "La pression et la température ; elles suffisent pour lire l’enthalpie et l’entropie d’entrée dans une table de vapeur."
+    },
+    {
+      "f": "Sortie isentropique de turbine sous la cloche de saturation",
+      "b": "À pression de sortie connue, tirez le titre de l’entropie avant d’interpoler l’enthalpie entre les extrémités saturées."
+    },
+    {
+      "f": "Lire l’enthalpie de la vapeur surchauffée",
+      "b": "Prenez la table de vapeur surchauffée à la pression et à la température indiquées, au lieu d’interpoler avec le titre entre liquide et vapeur saturés."
+    },
+    {
+      "f": "Que vérifier pour savoir si une pression de condenseur plus basse est réalisable ?",
+      "b": "La température de refroidissement disponible, les conditions du condenseur et l’humidité admissible à l’échappement de la turbine."
+    },
+    {
+      "f": "Pourquoi la resurchauffe rend-elle souvent l’échappement de la turbine plus sec ?",
+      "b": "Chauffer entre les détentes élève l’entropie à l’entrée de la turbine basse pression, ce qui augmente souvent le titre à la sortie pour une même pression d’échappement."
+    },
+    {
+      "f": "Que fait un réchauffeur d’eau d’alimentation à mélange avec la vapeur soutirée et l’eau d’alimentation sous pression ?",
+      "b": "Il les mélange directement à une pression commune."
+    },
+    {
+      "f": "Pourquoi retrancher le travail de la pompe pour calculer le travail d’arbre net d’une centrale ?",
+      "b": "Une partie du travail de la turbine sert à faire recirculer le liquide à haute pression."
+    },
+    {
+      "f": "Pourquoi la chaleur utile de la cogénération peut-elle être précieuse même si la production d’électricité n’augmente pas ?",
+      "b": "Elle peut remplacer le combustible ou l’électricité qu’il faudrait sinon pour fournir la même chaleur."
+    },
+    {
+      "f": "Quelle condition physique le fluide frigorigène qui s’évapore doit-il en général remplir pour absorber la chaleur d’une enceinte ?",
+      "b": "Il doit être plus froid que l’enceinte ou que le fluide à refroidir."
+    },
+    {
+      "f": "Quelle condition le fluide frigorigène qui se condense doit-il en général remplir pour chauffer un bâtiment ?",
+      "b": "Il doit être plus chaud que le milieu intérieur qui reçoit la chaleur."
+    },
+    {
+      "f": "Dans quel état le fluide sort-il souvent du détendeur dans un modèle idéal à compression de vapeur ?",
+      "b": "Un mélange liquide–vapeur à basse pression."
+    },
+    {
+      "f": "Quelle idéalisation adopte-t-on d’habitude à l’entrée du compresseur dans le cycle simple à compression de vapeur ?",
+      "b": "De la vapeur saturée à la pression de l’évaporateur."
+    },
+    {
+      "f": "Pourquoi éviter d’envoyer une quantité notable de liquide frigorigène dans un compresseur prévu pour de la vapeur ?",
+      "b": "Un liquide est presque incompressible et peut endommager un compresseur à vapeur."
+    },
+    {
+      "f": "Quel effet a en général un plus grand écart de température à franchir sur le COP d’une pompe à chaleur ?",
+      "b": "Fonctionner avec un plus grand écart entre la source et le puits réduit en général le COP."
+    },
+    {
+      "f": "Comment la puissance frigorifique et l’effet frigorifique massique donnent-ils le débit de fluide frigorigène ?",
+      "b": "Divisez la puissance frigorifique par la chaleur absorbée par kilogramme dans l’évaporateur."
+    },
+    {
+      "f": "Pourquoi le COP est-il sans dimension ?",
+      "b": "Il divise une énergie par une autre, ou un flux de chaleur par une puissance, dans la même unité."
+    },
+    {
+      "f": "Pourquoi le transfert de chaleur recherché diffère-t-il entre un réfrigérateur et une pompe à chaleur ?",
+      "b": "Pour un réfrigérateur, on compte la chaleur extraite d’un espace froid ; pour une pompe à chaleur, celle fournie à un espace plus chaud."
+    },
+    {
+      "f": "Un fluide frigorigène à plus faible potentiel de réchauffement est-il plus sûr dans tous les équipements ?",
+      "b": "Non. La toxicité, l’inflammabilité, les pressions de service et la compatibilité s’évaluent à part."
+    }
+  ]
+}

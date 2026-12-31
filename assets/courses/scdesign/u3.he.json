@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "במרחק 1 יחידה אסטרונומית, כמה הספק סולארי בערך נופל על ⁦1 m²⁩ שפונה לשמש?",
+      "opts": [
+        "⁦5000 W⁩",
+        "⁦1361 W⁩",
+        "⁦100 W⁩",
+        "⁦408 W⁩"
+      ],
+      "ok": 1,
+      "why": "זה הערך המקובל לאור השמש מעל האטמוספרה.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "כמה בערך מפיק למטר רבוע תא בנצילות ⁦25%⁩ באור שמש של ⁦1361 W/m²⁩?",
+      "opts": [
+        "⁦340 W⁩",
+        "⁦1361 W⁩",
+        "⁦1021 W⁩",
+        "⁦54 W⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1361 × 0.25 = 340.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מעבירים מערך סולארי מ־1 יחידה אסטרונומית ל־2 יחידות אסטרונומיות. אור השמש שפוגע בו נעשה…",
+      "opts": [
+        "מחצית",
+        "ללא שינוי",
+        "חזק פי שניים",
+        "רבע"
+      ],
+      "ok": 3,
+      "why": "⁦1/2² = 1/4.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מערך מוטה ב־⁦60°⁩ מהשמש. לאיזה חלק מהערך המלא יורד ההספק שלו?",
+      "opts": [
+        "⁦33%⁩",
+        "⁦60%⁩",
+        "⁦87%⁩",
+        "⁦50%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦cos 60° = 0.50.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "איזה חוק מסביר למה Europa Clipper צריכה מערכים כה גדולים?",
+      "opts": [
+        "חוק הוק",
+        "החוק השני של קפלר",
+        "חוק ההופכי לריבוע של אור השמש",
+        "חוק אוהם"
+      ],
+      "ok": 2,
+      "why": "במרחק 5.2 יחידות אסטרונומיות, אור השמש חלש בערך פי 27 מאשר ליד כדור הארץ.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "למה תאים רב־צומתיים עדיפים על סיליקון חד־צומתי?",
+      "opts": [
+        "כל שכבה משתמשת בחלק אחר של הספקטרום",
+        "הם תמיד עבים יותר",
+        "הם אוגרים אנרגיה",
+        "הם פועלים בלי אור"
+      ],
+      "ok": 0,
+      "why": "פחות מאנרגיית האור מתבזבזת כחום.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "לפי הסקר של NASA לחלליות קטנות, הנצילות הנומינלית של תאי חלל רב־צומתיים היא…",
+      "opts": [
+        "⁦30%⁩",
+        "⁦87%⁩",
+        "⁦10%⁩",
+        "⁦60%⁩"
+      ],
+      "ok": 0,
+      "why": "הסקר מציין שיא של ⁦34%⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "קובעים את גודל המערכים הסולאריים לפי ההספק בסוף החיים כי…",
+      "opts": [
+        "הלוויין נעשה קל יותר",
+        "תאים מאבדים הספק כשהם מזדקנים בחלל",
+        "השמש דועכת בכל שנה",
+        "השיגור מוסיף הספק"
+      ],
+      "ok": 1,
+      "why": "קרינה וזיהום מפחיתים לאט את התפוקה.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מערך מאבד 3% מהספקו בכל שנה. אחרי 5 שנים, כמה בערך נשאר?",
+      "opts": [
+        "⁦86%⁩",
+        "⁦85%⁩",
+        "⁦97%⁩",
+        "⁦59%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.97⁵ = 0.859⁩. ההפסד מצטבר, ולכן אינו בדיוק ⁦15%⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "חיבור תאים סולאריים בטור מגדיל את…",
+      "opts": [
+        "אור השמש",
+        "המסה בלבד",
+        "המתח",
+        "הזרם"
+      ],
+      "ok": 2,
+      "why": "מחרוזות במקביל מגדילות את הזרם.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "ב־⁦30 W/kg⁩, למערך של ⁦1500 W⁩ יש מסה של בערך…",
+      "opts": [
+        "⁦5 kg⁩",
+        "⁦50 kg⁩",
+        "⁦45,000 kg⁩",
+        "⁦30 kg⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1500/30 = 50.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "איזה שינוי מוריד את הספק המערך?",
+      "opts": [
+        "הוספת תאים",
+        "הטייתו הרחק מהשמש",
+        "סיבובו אל השמש",
+        "שימוש בתאים בעלי נצילות גבוהה יותר"
+      ],
+      "ok": 1,
+      "why": "ההספק הולך לפי הקוסינוס של זווית ההטיה.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "אור השמש במאדים, במרחק 1.524 יחידות אסטרונומיות מהשמש, הוא בערך איזה חלק מעוצמתו ליד כדור הארץ?",
+      "opts": [
+        "⁦10%⁩",
+        "⁦66%⁩",
+        "⁦152%⁩",
+        "⁦43%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/1.524² = 0.43.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מהו ”הספק סגולי“?",
+      "opts": [
+        "הספק למטר רבוע",
+        "הספק לשעה",
+        "הספק לדולר",
+        "הספק לקילוגרם"
+      ],
+      "ok": 3,
+      "why": "הוא קובע כמה כבד יהיה המערך.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "למה מערכי חלל מקופלים לרוב בזמן השיגור?",
+      "opts": [
+        "הם חייבים להיכנס לתוך חרטום הטיל",
+        "כדי לחסוך אור שמש",
+        "כדי לטעון אותם",
+        "כדי לשמור על חומם"
+      ],
+      "ok": 0,
+      "why": "ציר או זרוע פותחים אותם במסלול.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "תא סולארי מתחמם. המתח וההספק שלו בדרך כלל…",
+      "opts": [
+        "מוכפלים",
+        "נשארים בדיוק אותו דבר",
+        "יורדים",
+        "עולים"
+      ],
+      "ok": 2,
+      "why": "לכן מציבים מערכים במקום שבו הם יכולים לפלוט חום.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "ב־⁦P = SηA cos θ⁩, הזווית נמדדת בין אור השמש לבין…",
+      "opts": [
+        "מישור המסלול",
+        "קצה המערך",
+        "הקו הניצב למערך",
+        "האופק"
+      ],
+      "ok": 2,
+      "why": "פנייה ישירה אל השמש פירושה ⁦θ = 0⁩ ו־⁦cos θ = 1⁩.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מערך בשטח ⁦5 m²⁩ מפיק ⁦1700 W⁩ כשהוא פונה לשמש. התפוקה שלו למטר רבוע היא…",
+      "opts": [
+        "⁦8500 W⁩",
+        "⁦34 W⁩",
+        "⁦1700 W⁩",
+        "⁦340 W⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1700/5 = 340.⁩",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "תא אחד במחרוזת טורית ארוכה מוצל. התפוקה של כל המחרוזת…",
+      "opts": [
+        "לעולם אינה משתנה",
+        "עולה",
+        "עלולה לרדת בחדות",
+        "הופכת לזרם חילופין"
+      ],
+      "ok": 2,
+      "why": "אותו זרם חייב לעבור בכל תא. דיודות מעקף מגבילות את הנזק.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    },
+    {
+      "type": "mc",
+      "topic": "ייצור הספק: מערכים סולאריים",
+      "q": "מה בערך המוטה של Europa Clipper כשהמערכים פתוחים, לפי NASA?",
+      "opts": [
+        "כ־⁦300 m⁩",
+        "יותר מ־⁦30 m⁩",
+        "כ־⁦1 m⁩",
+        "כ־⁦3 m⁩"
+      ],
+      "ok": 1,
+      "why": "זה יותר מ־100 רגל.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Power"
+    }
+  ],
+  "cards": [
+    {
+      "f": "הספק של מערך סולארי",
+      "b": "⁦P = S η A cos θ.⁩"
+    },
+    {
+      "f": "אור השמש במרחק r יחידות אסטרונומיות",
+      "b": "⁦1361/r²⁩ ואט למטר רבוע."
+    },
+    {
+      "f": "שטח מערך עם הפסדים",
+      "b": "⁦A = P/(S η f<sub>d</sub>).⁩"
+    },
+    {
+      "f": "תאים של ⁦30%⁩ במרחק 1 יחידה אסטרונומית",
+      "b": "⁦408 W⁩ למטר רבוע, בפנייה לשמש."
+    },
+    {
+      "f": "אור השמש בצדק",
+      "b": "כ־⁦50 W/m²⁩, חלש פי 27 מאשר ליד כדור הארץ."
+    },
+    {
+      "f": "אור השמש במאדים",
+      "b": "כ־⁦586 W/m²⁩."
+    },
+    {
+      "f": "הטיה של ⁦30°⁩",
+      "b": "ההספק יורד ל־⁦87%⁩, כי ⁦cos 30° = 0.866⁩."
+    },
+    {
+      "f": "הטיה של ⁦60°⁩",
+      "b": "ההספק יורד למחצית."
+    },
+    {
+      "f": "תא רב־צומתי",
+      "b": "שכבות מוערמות שכל אחת מהן משתמשת בתחום אור אחר."
+    },
+    {
+      "f": "נצילות של סיליקון חד־צומתי",
+      "b": "כ־⁦20%⁩, לפי הסקר של NASA."
+    },
+    {
+      "f": "תחילת חיים וסוף חיים",
+      "b": "BOL: ההספק כשהמערך חדש. EOL: ההספק אחרי הזדקנות."
+    },
+    {
+      "f": "איבוד 2% בשנה במשך 10 שנים",
+      "b": "נשאר ⁦0.98¹⁰ = 0.817⁩ מההספק."
+    },
+    {
+      "f": "גורמים להזדקנות מערך",
+      "b": "קרינה, אור אולטרה־סגול, זיהום ומחזורי טמפרטורה."
+    },
+    {
+      "f": "תאים בטור",
+      "b": "המתחים מתחברים."
+    },
+    {
+      "f": "תאים במקביל",
+      "b": "הזרמים מתחברים."
+    },
+    {
+      "f": "דיודת מעקף",
+      "b": "מאפשרת לזרם לעקוף תא מוצל או מקולקל."
+    },
+    {
+      "f": "מקדם מילוי",
+      "b": "החלק של הלוח שמכוסה בתאים."
+    },
+    {
+      "f": "הספק סגולי של מערכים בלוויינים קטנים",
+      "b": "הסקר של NASA: המשימות מתרכזות סביב ⁦30 W/kg⁩."
+    },
+    {
+      "f": "מנגנון הנעה של מערך סולארי",
+      "b": "מנוע שמסובב את המערך כדי לעקוב אחר השמש."
+    },
+    {
+      "f": "תאים חמים",
+      "b": "מתח נמוך יותר ופחות הספק."
+    }
+  ]
+}

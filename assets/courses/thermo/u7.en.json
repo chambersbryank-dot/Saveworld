@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A gas moves from the same initial equilibrium state to the same final one by two different paths. What must be identical for both paths?",
+      "opts": [
+        "The heat exchanged",
+        "The entropy generated in the gas",
+        "The gas’s entropy change",
+        "The work exchanged"
+      ],
+      "ok": 2,
+      "why": "Entropy is a state property. Heat, work, and entropy generation can depend on the path and on how the boundary is drawn.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A closed system takes in 60 kJ of heat across a boundary at constant 400 K. Its entropy increases by 0.200 kJ/K. What is the entropy generated inside the chosen boundary?",
+      "opts": [
+        "0.200 kJ/K",
+        "0.150 kJ/K",
+        "0.350 kJ/K",
+        "0.050 kJ/K"
+      ],
+      "ok": 3,
+      "why": "The heat transfers 60/400 = 0.150 kJ/K of entropy inward. Generation is the measured change minus that transfer, 0.200 − 0.150 = 0.050 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A claimed adiabatic process for a closed body decreases its entropy by 0.030 kJ/K. What follows?",
+      "opts": [
+        "The process is reversible because it is adiabatic.",
+        "The process is impossible as described.",
+        "The result is possible if work flows out.",
+        "Entropy generated must be +0.030 kJ/K."
+      ],
+      "ok": 1,
+      "why": "No entropy crosses the closed adiabatic boundary. The claim would require negative entropy generation, which work transfer cannot supply.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "Two reservoirs at 400 K and 300 K exchange 200 kJ directly from hot to cold; they are isolated together from everything else. What is their total entropy generation?",
+      "opts": [
+        "−0.167 kJ/K",
+        "0.167 kJ/K",
+        "0.500 kJ/K",
+        "1.167 kJ/K"
+      ],
+      "ok": 1,
+      "why": "The hot reservoir loses 200/400 = 0.500 kJ/K and the cold reservoir gains 200/300 = 0.667 kJ/K. Their isolated total increases by 0.167 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A well-insulated closed composite includes a warm block and a cool block touching each other. What can happen to the warm block’s entropy while the blocks equilibrate?",
+      "opts": [
+        "It must stay constant even though it loses heat.",
+        "It cannot decrease because the composite is isolated.",
+        "It can decrease while the composite’s entropy increases.",
+        "It must increase by exactly the amount the cooler block loses."
+      ],
+      "ok": 2,
+      "why": "Isolation applies to the outer boundary, not to each block. The warm block can lose entropy to the cool block while the total grows.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A 2.00 kg solid warms from 300 K to 360 K at approximately constant specific heat 1.20 kJ/(kg·K). What is its entropy change?",
+      "opts": [
+        "0.438 kJ/K",
+        "144 kJ/K",
+        "−0.438 kJ/K",
+        "0.219 kJ/K"
+      ],
+      "ok": 0,
+      "why": "For this simple constant-specific-heat model, ΔS = mc ln(T₂/T₁) = 2.00(1.20) ln(360/300) ≈ 0.438 kJ/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An ideal gas is compressed isothermally to double its absolute pressure, with R = 0.287 kJ/(kg·K). What is its specific entropy change?",
+      "opts": [
+        "0 kJ/(kg·K)",
+        "−0.199 kJ/(kg·K)",
+        "−0.574 kJ/(kg·K)",
+        "+0.199 kJ/(kg·K)"
+      ],
+      "ok": 1,
+      "why": "The temperature term vanishes, leaving −R ln(p₂/p₁) = −0.287 ln 2 ≈ −0.199 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An ideal gas with constant cₚ = 1.00 kJ/(kg·K) is heated at constant pressure from 300 K to 450 K. What is its specific entropy increase?",
+      "opts": [
+        "0.405 kJ/(kg·K)",
+        "0.667 kJ/(kg·K)",
+        "0.150 kJ/(kg·K)",
+        "−0.405 kJ/(kg·K)"
+      ],
+      "ok": 0,
+      "why": "The pressure term is zero. Integrating cₚ dT/T gives 1.00 ln(1.50) = 0.405 kJ/(kg·K).",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "What does the ideal-gas relation T ds = dh − v dp reduce to along a constant-pressure path?",
+      "opts": [
+        "T ds = −dh",
+        "T ds = v dp",
+        "ds = 0 for any temperature change",
+        "T ds = dh"
+      ],
+      "ok": 3,
+      "why": "Because dp = 0, the pressure term disappears. Entropy can still change as enthalpy changes.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "For a constant-specific-heat ideal gas with k = 1.25, a reversible adiabatic model starts at 300 K and raises the absolute pressure by a factor of 32. What is the final temperature?",
+      "opts": [
+        "9,600 K",
+        "600 K",
+        "300 K",
+        "1,500 K"
+      ],
+      "ok": 1,
+      "why": "The exponent is (k − 1)/k = 0.20, and 32 raised to 0.20 is 2. The isentropic model gives 600 K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "Which closed-system process is sufficient to guarantee constant entropy?",
+      "opts": [
+        "Any constant-temperature process.",
+        "Any adiabatic process.",
+        "An internally reversible adiabatic process.",
+        "Any constant-pressure process."
+      ],
+      "ok": 2,
+      "why": "Adiabatic means no entropy transfer by heat; internal reversibility means no entropy generation. Those two conditions together guarantee zero change.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "On a T–s diagram, an internally reversible path runs at constant 300 K while s increases by 0.200 kJ/(kg·K). How much heat per kilogram enters?",
+      "opts": [
+        "0 kJ/kg",
+        "0.667 kJ/kg",
+        "60.0 kJ/kg",
+        "1,500 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "For this internally reversible path, q = ∫T ds. Its rectangular T–s area is 300(0.200) = 60.0 kJ/kg.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An adiabatic turbine’s inlet enthalpy is 700 kJ/kg. Its outlet enthalpy is 500 kJ/kg in reality and 450 kJ/kg for isentropic expansion to the same pressure. Neglect speed and height changes. What is its isentropic efficiency?",
+      "opts": [
+        "20.0%",
+        "71.4%",
+        "125.0%",
+        "80.0%"
+      ],
+      "ok": 3,
+      "why": "The actual work per kilogram is 700 − 500 = 200 kJ/kg and the isentropic benchmark is 700 − 450 = 250. Their ratio is 0.800.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An adiabatic compressor begins at 280 kJ/kg. To the same discharge pressure, its isentropic outlet enthalpy would be 330 kJ/kg and its actual one is 345 kJ/kg. Neglect changes in speed and height. What is its isentropic efficiency?",
+      "opts": [
+        "76.9%",
+        "23.1%",
+        "95.7%",
+        "130.0%"
+      ],
+      "ok": 0,
+      "why": "The minimum benchmark work is 330 − 280 = 50 kJ/kg; actual input is 345 − 280 = 65 kJ/kg. The efficiency is 50/65 ≈ 0.769.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An adiabatic demonstration nozzle has negligible incoming speed. At a fixed outlet pressure its ideal isentropic exit speed is 200 m/s and its actual exit speed is 180 m/s. What is its isentropic efficiency?",
+      "opts": [
+        "81%",
+        "90%",
+        "111%",
+        "19%"
+      ],
+      "ok": 0,
+      "why": "With negligible inlet speed, the comparison is exit kinetic energy. The ratio is (180/200)² = 0.81, not the speed ratio.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "A gas freely expands into a vacuum within an insulated rigid system. It remains ideal and ends at its initial temperature. What happens to its entropy?",
+      "opts": [
+        "It decreases because the pressure falls.",
+        "It remains fixed because the temperature is unchanged.",
+        "It increases because more volume is accessible despite no heat input.",
+        "It increases only if the surroundings transfer heat to it."
+      ],
+      "ok": 2,
+      "why": "For the fixed mass, entropy increases by R ln(v₂/v₁) per unit mass, with a volume ratio greater than one. The increase is generated internally rather than transferred.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "Which sign is allowed for entropy generation within a system by the second law?",
+      "opts": [
+        "Always strictly positive even in the reversible limit.",
+        "Always zero when conditions are steady.",
+        "Positive or negative, depending on whether heat enters.",
+        "Nonnegative, including zero for an internally reversible process."
+      ],
+      "ok": 3,
+      "why": "Entropy can be transferred in or out, but it is not destroyed by a physical process. Generation is zero only when there is no internal irreversibility in the modeled boundary.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "For a cycle, what does the Clausius inequality say about the integral of heat transfer into the system divided by the local absolute boundary temperature?",
+      "opts": [
+        "The cyclic integral is always positive.",
+        "The cyclic integral is at most zero.",
+        "The cyclic integral must be exactly zero for any cycle.",
+        "The cyclic integral always equals the maximum work output."
+      ],
+      "ok": 1,
+      "why": "The entropy change over a cycle vanishes. Subtracting nonnegative entropy generation leaves the cyclic heat-transfer integral no greater than zero.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An adiabatic steady device carries 0.50 kg/s through one inlet and one outlet. The outlet specific entropy is 0.120 kJ/(kg·K) higher than the inlet. What is the entropy generation rate?",
+      "opts": [
+        "0.240 kW/K",
+        "0.120 kW/K",
+        "0 kW/K",
+        "0.060 kW/K"
+      ],
+      "ok": 3,
+      "why": "There is no internal accumulation and no heat entropy flux, so generation is the increase in stream entropy rate: 0.50(0.120) = 0.060 kW/K.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    },
+    {
+      "type": "mc",
+      "topic": "Entropy and Isentropic Efficiency",
+      "q": "An insulated compressor runs at steady state. Compared with a reversible adiabatic outlet at the same pressure and inlet state, what distinguishes its actual outlet if it has internal friction?",
+      "opts": [
+        "Its specific entropy is higher.",
+        "Its specific entropy is zero because it is at steady state.",
+        "Its specific entropy is lower.",
+        "Its specific entropy is the same because it is insulated."
+      ],
+      "ok": 0,
+      "why": "With no heat entropy transfer or accumulation, internal generation raises outlet entropy above inlet entropy. The isentropic reference outlet equals the inlet entropy.",
+      "src": "https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_7.htm",
+      "srcName": "Thermodynamics and Propulsion, Chapter 7: Reversible and Irreversible Processes, Entropy and Introduction to the Second Law"
+    }
+  ],
+  "cards": [
+    {
+      "f": "What fixes an entropy change",
+      "b": "The system’s two equilibrium states fix its entropy change; the actual mechanism or path need not be reversible."
+    },
+    {
+      "f": "Mass-specific versus total entropy",
+      "b": "Specific entropy is per kilogram. Multiply by the fixed mass when converting a specific change to a total in kJ/K."
+    },
+    {
+      "f": "Entropy transfer at a heat boundary",
+      "b": "Divide the signed heat element by the local absolute boundary temperature; do not automatically use the average system temperature."
+    },
+    {
+      "f": "Entropy carried by a stream",
+      "b": "A mass stream contributes mass flow rate multiplied by the specific entropy at the inlet or outlet section."
+    },
+    {
+      "f": "Entropy generation",
+      "b": "It accounts for irreversible processes inside the selected boundary and cannot be negative."
+    },
+    {
+      "f": "Entropy accumulation at steady state",
+      "b": "The control volume’s stored entropy is constant, even if entropy continually crosses its boundary or is generated inside."
+    },
+    {
+      "f": "Adiabatic is not automatically isentropic",
+      "b": "Insulation stops heat-mediated entropy transfer, but friction or mixing can generate entropy internally."
+    },
+    {
+      "f": "An isolated system’s entropy",
+      "b": "With no mass exchange or heat transfer, it cannot decrease. It can remain constant in the reversible limit."
+    },
+    {
+      "f": "Entropy in a cooled subsystem",
+      "b": "The subsystem can lose entropy through heat while the combined system plus surroundings still has nonnegative entropy change."
+    },
+    {
+      "f": "Entropy change of a constant-c solid or liquid",
+      "b": "Use c ln(T₂/T₁) per kilogram when the constant-specific-heat approximation applies and phase is unchanged."
+    },
+    {
+      "f": "Ideal-gas pressure contribution to entropy change",
+      "b": "In the temperature–pressure form with constant cₚ, the pressure term is −R ln(p₂/p₁)."
+    },
+    {
+      "f": "Use of the T ds relations",
+      "b": "They link equilibrium property changes even when the actual overall path is irreversible; they are not statements that actual heat equals T ds."
+    },
+    {
+      "f": "Why only an internally reversible T–s area gives heat",
+      "b": "At each point of such a path, δq = T ds. An irreversible process also creates entropy and generally has no such equality."
+    },
+    {
+      "f": "Appearance of an isentropic path on T–s axes",
+      "b": "Entropy is the horizontal coordinate, so a constant-entropy path is vertical."
+    },
+    {
+      "f": "Reference outlet for isentropic device efficiency",
+      "b": "Use the same inlet state and outlet pressure, but impose no change in specific entropy along the ideal reference process."
+    },
+    {
+      "f": "Actual and reference work for an adiabatic turbine",
+      "b": "Irreversibility reduces work below the isentropic expansion benchmark, all else equal."
+    },
+    {
+      "f": "Actual and reference work for an adiabatic compressor",
+      "b": "Actual work input exceeds the isentropic reference work at the same pressure rise and inlet state."
+    },
+    {
+      "f": "Nozzle efficiency’s useful quantity",
+      "b": "Compare actual and ideal increases in specific kinetic energy, not exit speeds themselves."
+    },
+    {
+      "f": "What free expansion demonstrates",
+      "b": "An isolated ideal gas can gain entropy as it spreads into a vacuum without a change in internal energy or a heat input."
+    },
+    {
+      "f": "Cycle-integral sign check",
+      "b": "The Clausius integral of δQ/T over a cycle is nonpositive; equality requires no entropy generation inside the chosen boundary."
+    }
+  ]
+}

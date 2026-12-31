@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "1 MPa equals…",
+      "opts": [
+        "1 N/cm²",
+        "1 N/mm²",
+        "1 N/m²",
+        "1 kN/m²"
+      ],
+      "ok": 1,
+      "why": "10⁶ N/m² = 1 N/mm².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A pin in double shear has how many shear planes?",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Two cut planes share the load.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "Doubling a rod’s diameter changes its axial stress (same load) by a factor of…",
+      "opts": [
+        "½",
+        "2",
+        "4",
+        "¼"
+      ],
+      "ok": 3,
+      "why": "A grows with d².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "Bearing stress is…",
+      "opts": [
+        "Mc/I",
+        "P/(td)",
+        "V/A",
+        "P/A of the bolt"
+      ],
+      "ok": 1,
+      "why": "Contact pressure on the projected area td.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3"
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A 20 mm rod carries 50 kN in tension. Its normal stress is about…",
+      "ok": 1,
+      "why": "50,000/(π × 10²) = 159.2 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "80 MPa",
+        "159 MPa",
+        "318 MPa",
+        "2.5 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A 16 mm pin in double shear carries 50 kN. Its average shear stress is about…",
+      "ok": 1,
+      "why": "Two planes: 50,000/(2 × 201.1) = 124.3 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "249 MPa",
+        "124 MPa",
+        "62 MPa",
+        "196 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A 16 mm pin bears on a 10 mm plate with 50 kN. The bearing stress is…",
+      "ok": 0,
+      "why": "50,000/(16 × 10) = 312.5 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "312.5 MPa",
+        "625 MPa",
+        "50 MPa",
+        "124 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A 12 mm bolt in single shear carries 20 kN. τ is about…",
+      "ok": 3,
+      "why": "20,000/(π × 6²) = 176.8 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "88 MPa",
+        "354 MPa",
+        "53 MPa",
+        "177 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A 30 mm × 40 mm bar carries 60 kN in tension. σ = …",
+      "ok": 0,
+      "why": "60,000/1200 = 50 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "50 MPa",
+        "500 MPa",
+        "20 MPa",
+        "2 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A link fails at 250 MPa and works at 100 MPa. Its factor of safety is…",
+      "ok": 2,
+      "why": "250/100 = 2.5",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "0.4",
+        "350",
+        "2.5",
+        "150"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A rod must carry 90 kN with σ<sub>allow</sub> = 150 MPa. The smallest area is…",
+      "ok": 0,
+      "why": "90,000/150 = 600 mm²",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "600 mm²",
+        "60 mm²",
+        "13,500 mm²",
+        "1.67 mm²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A round rod must carry 90 kN in centroidal tension with allowable stress 150 MPa. What is the minimum theoretical diameter for this average-stress check?",
+      "ok": 2,
+      "why": "d = √(4 × 600/π) = 27.6 mm",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "24.5 mm",
+        "13.8 mm",
+        "27.6 mm",
+        "600 mm"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "For a bar in uniaxial tension σ, what is the shear stress magnitude on a plane whose normal is 45° from the bar axis?",
+      "ok": 3,
+      "why": "τ = σ sin 45° cos 45° = σ/2, the largest of any plane",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "0",
+        "2σ",
+        "σ",
+        "σ/2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "A bar carries uniaxial tension of 100 MPa. What is the normal stress on a cut whose normal is 30° from the bar axis?",
+      "ok": 0,
+      "why": "100 cos² 30° = 75 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "75 MPa",
+        "100 MPa",
+        "50 MPa",
+        "86.6 MPa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "In what direction does the normal stress component act relative to a cut plane?",
+      "ok": 0,
+      "why": "Normal and tangential stress components are defined relative to the chosen surface.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "Perpendicular to the plane",
+        "Parallel to the plane",
+        "At 45° to the plane",
+        "Always upward"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "An ideal connector carries the same total load in single or symmetric double shear. The shear-plane areas are identical. What is the average shear stress on each plane in double shear relative to single shear?",
+      "ok": 3,
+      "why": "Each of the two planes carries half the load over the same plane area.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "The same",
+        "One-quarter",
+        "Double",
+        "One-half"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "1 N/mm² is the same as…",
+      "ok": 2,
+      "why": "1 N/mm² = 10⁶ N/m² = 1 MPa",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/1-3-unit-conversion",
+      "srcName": "OpenStax University Physics 1, 1.3",
+      "opts": [
+        "1 GPa",
+        "1 kPa",
+        "1 MPa",
+        "1 Pa"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "Why do designers use a factor of safety?",
+      "ok": 2,
+      "why": "It covers scatter in strength, unexpected loads and simplifications in the analysis.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "stress formulas are exact",
+        "to make parts heavier",
+        "loads, materials and models are uncertain",
+        "it is required only for wood"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "The internal force on a cut is found from…",
+      "ok": 2,
+      "why": "Cut, draw the free-body diagram of one side, and apply ΣF = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams",
+      "srcName": "OpenStax University Physics 1, 5.7",
+      "opts": [
+        "the factor of safety",
+        "the material’s strength",
+        "equilibrium of one piece",
+        "the area alone"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Stress: Normal, Shear and Bearing; Allowable Stress and Factor of Safety",
+      "q": "Which area gives nominal pin bearing stress in a plate of thickness t with a hole of diameter d?",
+      "ok": 3,
+      "why": "Nominal bearing stress uses the projected contact area normal to the force, dt.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3",
+      "opts": [
+        "The full cylindrical hole area πdt",
+        "The net width times t",
+        "The hole’s circular area πd²/4",
+        "The projected area dt"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Normal stress sign",
+      "b": "Under the usual convention, tensile normal stress is positive and compressive normal stress is negative."
+    },
+    {
+      "f": "Shear stress",
+      "b": "τ = V/A."
+    },
+    {
+      "f": "Double shear",
+      "b": "Each plane carries P/2."
+    },
+    {
+      "f": "Bearing stress caveat",
+      "b": "The nominal projected-area estimate does not describe the local peak at the hole edge."
+    },
+    {
+      "f": "Factor of safety",
+      "b": "FS = failure/allowable."
+    },
+    {
+      "f": "MPa",
+      "b": "1 MPa = 1 N/mm²."
+    },
+    {
+      "f": "Centroidal direct-stress assumption",
+      "b": "Use average axial force divided by area away from load introduction, with no eccentric moment."
+    },
+    {
+      "f": "Shear stress pairs",
+      "b": "Shear on one face comes with equal shear on the face at right angles"
+    },
+    {
+      "f": "Single shear",
+      "b": "One shear plane: τ = V/A"
+    },
+    {
+      "f": "Bearing area",
+      "b": "The projected area d × t of the pin or bolt hole"
+    },
+    {
+      "f": "Allowable stress",
+      "b": "σ<sub>allow</sub> = σ<sub>fail</sub>/FS"
+    },
+    {
+      "f": "Net section through a hole",
+      "b": "Subtract the removed projected cross-sectional area before calculating nominal net-section tension."
+    },
+    {
+      "f": "Stress on an inclined plane",
+      "b": "σ<sub>n</sub> = σ cos²θ,  τ<sub>n</sub> = σ sin θ cos θ"
+    },
+    {
+      "f": "Largest shear in uniaxial tension",
+      "b": "σ/2, on planes at 45° to the load"
+    },
+    {
+      "f": "Traction components",
+      "b": "Resolve traction into one normal component and tangential components on the chosen cut."
+    },
+    {
+      "f": "Internal force",
+      "b": "Found by cutting the member and applying equilibrium to one piece"
+    },
+    {
+      "f": "psi and ksi",
+      "b": "1 ksi = 1000 psi ≈ 6.895 MPa"
+    },
+    {
+      "f": "Area of a circle",
+      "b": "A = πd²/4"
+    },
+    {
+      "f": "Saint-Venant’s principle",
+      "b": "Away from where a load is applied, the stress evens out to P/A"
+    },
+    {
+      "f": "Ultimate stress",
+      "b": "The largest stress a material reaches before it breaks"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A stationary sample has equilibrated with a specified environment in temperature, pressure, and composition. What is zero by the dead-state convention?",
+      "opts": [
+        "Its mass",
+        "Its absolute internal energy",
+        "Its absolute entropy",
+        "Its exergy relative to that environment"
+      ],
+      "ok": 3,
+      "why": "The sample has no remaining potential to deliver useful work relative to the specified environment. This does not imply zero energy or entropy.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A 500 K reservoir supplies 250 kJ of heat. The reference environment is 300 K. What exergy accompanies that heat?",
+      "opts": [
+        "250 kJ",
+        "100 kJ",
+        "150 kJ",
+        "400 kJ"
+      ],
+      "ok": 1,
+      "why": "Heat exergy equals 250(1 − 300/500) = 100 kJ. The full 250 kJ is energy, not all available work.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "Two constant-temperature sources each supply 100 kJ, one at 400 K and the other at 600 K. For a 300 K environment, what is the ratio of the hotter source’s heat exergy to the cooler source’s?",
+      "opts": [
+        "2.0",
+        "1.0",
+        "1.5",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "Their exergies are 100(1 − 300/600) = 50 kJ and 100(1 − 300/400) = 25 kJ. The ratio is 2.0.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "What exergy is transferred with 150 kJ of heat exchanged reversibly at the environment temperature, 300 K?",
+      "opts": [
+        "300 kJ",
+        "0 kJ",
+        "75 kJ",
+        "150 kJ"
+      ],
+      "ok": 1,
+      "why": "The heat-transfer multiplier is 1 − 300/300 = 0. Heat at the reference temperature cannot yield work by operating across a temperature difference to that same environment.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A motor delivers 12 kJ of shaft work out of an analysis boundary. How much exergy is transferred out via that work?",
+      "opts": [
+        "0 kJ",
+        "12 kJ",
+        "Less than 12 kJ because heat is always discarded downstream.",
+        "More than 12 kJ because the work can be amplified by machinery."
+      ],
+      "ok": 1,
+      "why": "Shaft work is already useful work, so it carries an equal amount of exergy as it crosses the boundary. Any later degradation lies downstream.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A process generates 0.080 kJ/K of entropy at a site whose reference environment is 310 K. What exergy does it destroy?",
+      "opts": [
+        "3,875 kJ",
+        "310 kJ",
+        "24.8 kJ",
+        "0.000258 kJ"
+      ],
+      "ok": 2,
+      "why": "Gouy–Stodola gives destroyed exergy as T₀ times entropy generation: 310(0.080) = 24.8 kJ.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "Entropy is being generated inside a steady device at 0.040 kW/K. The reference environment is 295 K. What is the rate of exergy destruction?",
+      "opts": [
+        "11.8 kW",
+        "0.040 kW",
+        "7,375 kW",
+        "0.000136 kW"
+      ],
+      "ok": 0,
+      "why": "Multiply reference temperature by entropy generation rate: 295(0.040) = 11.8 kW. The rate is power, not an amount of energy.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "An insulated box contains a small hot block and a cooler block. They exchange heat internally. Relative to a fixed external environment, what happens overall?",
+      "opts": [
+        "Energy is conserved, while exergy falls because the irreversible exchange generates entropy.",
+        "Energy falls, while exergy rises because the cool block warms.",
+        "Exergy is conserved because no heat crosses the outer box wall.",
+        "Energy and exergy both fall by the energy that leaves the hot block."
+      ],
+      "ok": 0,
+      "why": "The isolated outer boundary transfers no energy or exergy. Internal heat flow across a finite temperature difference generates entropy and destroys exergy.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A stream has h = 175 kJ/kg and s = 0.600 kJ/(kg·K). Its reference values at the environment state are h₀ = 80 kJ/kg and s₀ = 0.400 kJ/(kg·K), with T₀ = 300 K. Ignore motion and height. What is its specific physical flow exergy?",
+      "opts": [
+        "155 kJ/kg",
+        "−35 kJ/kg",
+        "95 kJ/kg",
+        "35 kJ/kg"
+      ],
+      "ok": 3,
+      "why": "Subtract the entropy penalty from the enthalpy difference: (175 − 80) − 300(0.600 − 0.400) = 95 − 60 = 35 kJ/kg.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A stream at the environment state for temperature, pressure, and composition still moves at 40 m/s relative to the environment. At the reference elevation, what specific kinetic exergy does its motion contribute?",
+      "opts": [
+        "0.80 kJ/kg",
+        "0 kJ/kg",
+        "1.60 kJ/kg",
+        "800 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "The directed kinetic term is V²/2 = 800 J/kg = 0.80 kJ/kg. The thermodynamic state does not erase motion relative to the surroundings.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A parcel of water is held motionless 20.0 m above the reference elevation. With g = 9.81 m/s², what is the positive specific gravitational contribution to its exergy?",
+      "opts": [
+        "0.981 kJ/kg",
+        "196 kJ/kg",
+        "0.196 kJ/kg",
+        "20.0 kJ/kg"
+      ],
+      "ok": 2,
+      "why": "The direct potential-energy term is gΔz = 196.2 J/kg, or 0.1962 kJ/kg relative to the chosen level.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A steady ideal device admits a stream of 2.0 kg/s at 34 kJ/kg of flow exergy and discharges it at 14 kJ/kg. Assume no exergy enters or leaves with heat. What is the maximum shaft power that can be extracted between those stream states?",
+      "opts": [
+        "96 kW",
+        "20 kW",
+        "40 kW",
+        "68 kW"
+      ],
+      "ok": 2,
+      "why": "With zero destruction, all of the stream exergy drop can appear as shaft work: 2.0(34 − 14) = 40 kW.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "In a steady adiabatic device, stream exergy drops at 45 kW and shaft work is delivered at 34 kW. There are no other exergy transfers. What is the rate of exergy destruction?",
+      "opts": [
+        "34 kW",
+        "11 kW",
+        "79 kW",
+        "45 kW"
+      ],
+      "ok": 1,
+      "why": "The stream loses 45 kW of recoverable work potential. The product is 34 kW, leaving 45 − 34 = 11 kW destroyed.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "If the environment warms but remains below a fixed hot-source temperature, what happens to the work potential of a fixed amount of heat supplied at that source temperature?",
+      "opts": [
+        "It increases.",
+        "It becomes larger than the heat input.",
+        "It stays the same because the heat amount is unchanged.",
+        "It decreases."
+      ],
+      "ok": 3,
+      "why": "With larger T₀ and fixed source temperature, the factor 1 − T₀/T gets smaller, though the transferred energy stays the same.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "An engine has actual thermal efficiency 22%. The reversible efficiency for the specified reservoirs and purpose is 40%. What is the engine’s second-law efficiency relative to that benchmark?",
+      "opts": [
+        "55%",
+        "182%",
+        "18%",
+        "62%"
+      ],
+      "ok": 0,
+      "why": "The actual-to-reversible performance ratio is 0.22/0.40 = 0.55. The 18 percentage-point difference is not this ratio.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A heat pump has actual heating COP 2.8, compared with a reversible heating COP of 7.0 for the same duty and reservoirs. What is its second-law efficiency?",
+      "opts": [
+        "28%",
+        "42%",
+        "40%",
+        "250%"
+      ],
+      "ok": 2,
+      "why": "The ratio of actual to reversible COP is 2.8/7.0 = 0.40; this uses heating COP for both devices.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "Why can a heat pump use less high-grade electrical work than resistance heating for the same room-heating load?",
+      "opts": [
+        "It increases outdoor entropy only by making electrical work negative.",
+        "Its useful product is electrical work rather than indoor heat.",
+        "It converts each joule of electrical work into more than one joule of energy without another input.",
+        "It moves part of the energy from a cooler source and needs work only to drive the transfer."
+      ],
+      "ok": 3,
+      "why": "The heat delivered is supplied by both the electrical work and the heat obtained from the cooler source. Energy conservation still holds.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "When does using rejected heat from electricity generation as a heating supply count as a useful additional product?",
+      "opts": [
+        "Only when the rejected heat can be converted entirely back into shaft work.",
+        "When a nearby heat demand can use that temperature level and the system actually supplies it.",
+        "Only when heat is supplied at exactly the outdoor temperature.",
+        "Whenever any heat is released to ambient air."
+      ],
+      "ok": 1,
+      "why": "Cogeneration credits useful heat delivery, not uncontrolled waste release. A matched demand can benefit from heat too low in temperature to make much work.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A signed heat input of +100 kJ crosses a boundary maintained at 250 K. The reference environment is 300 K. According to the signed transfer term Q(1 − T₀/T), what is the accompanying exergy transfer into the system?",
+      "opts": [
+        "+100 kJ",
+        "+20 kJ",
+        "−120 kJ",
+        "−20 kJ"
+      ],
+      "ok": 3,
+      "why": "The transfer factor is 1 − 300/250 = −0.20. The sign describes the exergy transfer under this convention; it is not negative exergy generation or a claim about the sign of the energy transfer.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    },
+    {
+      "type": "mc",
+      "topic": "Exergy: How Much Energy Is Useful",
+      "q": "A gas enters a device at negligible speed and at reference elevation. Its temperature matches the environment, but its pressure is higher. Which conclusion follows for its physical flow exergy?",
+      "opts": [
+        "Its exergy is negative because its pressure is higher.",
+        "Temperature equality always makes flow exergy vanish.",
+        "It can still provide useful work through its pressure difference.",
+        "Only chemical reactions can provide useful work at environment temperature."
+      ],
+      "ok": 2,
+      "why": "Thermal equality removes the temperature mismatch but not the mechanical mismatch. A controlled reversible relaxation to the environment pressure can yield work.",
+      "src": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/mitres-2-008su22_book.pdf#page=168",
+      "srcName": "Thermodynamics and Climate Change, Online Textbook, §5.3.1: Availability"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reference environment",
+      "b": "The fixed surroundings used to judge what work a system could deliver, usually specified by its temperature, pressure, composition, and motion reference."
+    },
+    {
+      "f": "Dead-state work potential",
+      "b": "A system in full equilibrium with its reference surroundings has no remaining useful-work potential, even though it retains energy."
+    },
+    {
+      "f": "Energy quality",
+      "b": "Equal energy amounts can have different work potential; for heat above ambient, its temperature relative to the environment affects that potential."
+    },
+    {
+      "f": "Heat exergy transfer factor",
+      "b": "At a constant boundary temperature T, a heat transfer carries exergy in the signed proportion 1 − T₀/T."
+    },
+    {
+      "f": "Ambient-temperature heat transfer",
+      "b": "Heat exchanged at the reference temperature carries no exergy, although it still carries energy."
+    },
+    {
+      "f": "Subambient signed heat factor",
+      "b": "For T below T₀ the heat-transfer multiplier is negative; its sign is not the sign of entropy generation."
+    },
+    {
+      "f": "Shaft and electrical work exergy",
+      "b": "Useful work already has work quality, so its exergy transfer equals the work transfer in the same direction."
+    },
+    {
+      "f": "Exergy destroyed versus exergy discharged",
+      "b": "Destruction comes from irreversibility. Exergy that leaves a boundary in a stream or work output is a transfer, not automatically destroyed inside."
+    },
+    {
+      "f": "Gouy–Stodola relationship",
+      "b": "Destroyed exergy equals the reference environment temperature multiplied by entropy generated within the stated boundary."
+    },
+    {
+      "f": "Mechanical flow-exergy terms",
+      "b": "Directed kinetic and gravitational energy contribute directly as V²/2 and gΔz relative to their reference conditions."
+    },
+    {
+      "f": "Nonmechanical physical flow-exergy difference",
+      "b": "The term (h − h₀) − T₀(s − s₀) represents the thermal and pressure mismatch of a stream of the same composition."
+    },
+    {
+      "f": "Pressure-only mismatch",
+      "b": "A system at ambient temperature but not ambient pressure can retain work potential; matching one environmental property is not full equilibrium."
+    },
+    {
+      "f": "Reversible work benchmark",
+      "b": "The largest useful work output, or smallest required useful work input, for specified states, conditions, and task when irreversibilities vanish."
+    },
+    {
+      "f": "Product-to-fuel exergy accounting",
+      "b": "Classify the desired useful-output exergy as product, and the exergy supplied to produce it as fuel. Boundaries and the intended product must be stated."
+    },
+    {
+      "f": "Engine second-law efficiency",
+      "b": "Compare actual and reversible thermal efficiencies for matched heat-input and reservoir conditions to quantify performance relative to the limit."
+    },
+    {
+      "f": "Heat-pump second-law efficiency",
+      "b": "Compare actual and reversible heating COP for the same task and temperatures; both COP values must credit the same product."
+    },
+    {
+      "f": "Recovering useful low-temperature heat",
+      "b": "Heat with modest work potential can still serve a real demand at a lower temperature, reducing the need for higher-grade input."
+    },
+    {
+      "f": "Cogeneration benefit",
+      "b": "An installation can deliver both work and useful heat from one input if a nearby user can actually accept the heat at its delivery temperature."
+    },
+    {
+      "f": "Why cooling a finite source needs an integral",
+      "b": "The exergy per unit heat falls as the source cools, so a single factor at its starting temperature overstates the work available."
+    },
+    {
+      "f": "Change of exergy reference",
+      "b": "The same physical stream can have a different calculated work potential when the reference environment changes; comparisons need consistent references."
+    }
+  ]
+}

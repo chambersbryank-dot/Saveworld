@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "In una virata livellata e coordinata, il fattore di carico è uguale a…",
+      "opts": [
+        "tan φ",
+        "1/cos φ",
+        "cos φ",
+        "1/sin φ"
+      ],
+      "ok": 1,
+      "why": "La parte verticale della portanza deve sempre essere uguale al peso.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Una virata livellata a 45° di rollio ha un fattore di carico di circa…",
+      "opts": [
+        "2.00",
+        "1.41",
+        "1.15",
+        "0.71"
+      ],
+      "ok": 1,
+      "why": "1/cos 45° = 1.414.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Quale forza fa virare un velivolo?",
+      "opts": [
+        "Il peso dell’ala esterna",
+        "La forza sul timone di direzione",
+        "La spinta di un motore",
+        "La parte orizzontale della portanza"
+      ],
+      "ok": 3,
+      "why": "L sin φ punta verso il centro della virata.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Il raggio di una virata livellata e coordinata è…",
+      "opts": [
+        "V²/(g tan φ)",
+        "V² g tan φ",
+        "g tan φ/V²",
+        "V/(g tan φ)"
+      ],
+      "ok": 0,
+      "why": "Segue da L sin φ = mV²/R e L cos φ = mg.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "A parità di angolo di rollio, raddoppiare la velocità moltiplica il raggio di virata per…",
+      "opts": [
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "ok": 2,
+      "why": "R va come V².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "A parità di angolo di rollio, raddoppiare la velocità moltiplica il rateo di virata per…",
+      "opts": [
+        "1",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "ω = g tan φ/V.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Il raggio di virata a 100 m/s e 45° di rollio è circa…",
+      "opts": [
+        "1020 m",
+        "510 m",
+        "2040 m",
+        "102 m"
+      ],
+      "ok": 0,
+      "why": "100²/(9.81 × 1) = 1019 m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Due velivoli virano alla stessa velocità e con lo stesso rollio. Il più pesante ha…",
+      "opts": [
+        "un raggio molto più piccolo",
+        "nessun fattore di carico",
+        "lo stesso raggio di virata",
+        "un raggio di virata doppio"
+      ],
+      "ok": 2,
+      "why": "La massa si semplifica in R = V²/(g tan φ).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "A n = 2.25, la velocità di stallo supera quella in volo livellato del…",
+      "opts": [
+        "125%",
+        "0%",
+        "22.5%",
+        "50%"
+      ],
+      "ok": 3,
+      "why": "√2.25 = 1.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "In una virata livellata, la portanza in più aumenta anche…",
+      "opts": [
+        "la resistenza indotta",
+        "la velocità del suono",
+        "il peso del velivolo",
+        "la superficie alare"
+      ],
+      "ok": 0,
+      "why": "A una data velocità la resistenza indotta va come n², quindi la virata richiede più spinta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "La velocità di manovra è data da…",
+      "opts": [
+        "V<sub>s</sub> n<sub>limit</sub>",
+        "1.3V<sub>s</sub>",
+        "V<sub>s</sub>√n<sub>limit</sub>",
+        "V<sub>s</sub>/√n<sub>limit</sub>"
+      ],
+      "ok": 2,
+      "why": "È il punto in cui la curva di stallo incontra il fattore di carico limite.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Con V<sub>s</sub> = 40 m/s e n<sub>limit</sub> = 3.8, V<sub>A</sub> è circa…",
+      "opts": [
+        "152 m/s",
+        "21 m/s",
+        "52 m/s",
+        "78 m/s"
+      ],
+      "ok": 3,
+      "why": "40 × √3.8 = 78.0 m/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Quando un velivolo è più leggero, la sua velocità di manovra è…",
+      "opts": [
+        "più alta",
+        "la stessa",
+        "più bassa",
+        "uguale alla sua velocità di picchiata"
+      ],
+      "ok": 2,
+      "why": "V<sub>s</sub> va come √W, e V<sub>A</sub> la segue.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Sotto V<sub>A</sub>, in aria calma, una sola cabrata a fondo fa sì che l’ala…",
+      "opts": [
+        "stalli prima di raggiungere il carico limite",
+        "si rompa alla radice",
+        "perda la resistenza indotta",
+        "raggiunga la velocità di picchiata"
+      ],
+      "ok": 0,
+      "why": "V<sub>A</sub> non copre comandi a fondo corsa ripetuti o combinati.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "In un diagramma V-n, il confine curvo a sinistra è…",
+      "opts": [
+        "il fattore di carico limite",
+        "la velocità di picchiata",
+        "la linea di raffica",
+        "il limite di stallo"
+      ],
+      "ok": 3,
+      "why": "È n = (V/V<sub>s</sub>)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "In un diagramma V-n, il confine rettilineo in alto è…",
+      "opts": [
+        "la massima velocità",
+        "la minima velocità",
+        "la tangenza ultima",
+        "il fattore di carico limite positivo"
+      ],
+      "ok": 3,
+      "why": "È fissato dalla resistenza della struttura.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Un velivolo vola al doppio della sua velocità di stallo in volo livellato. Il massimo fattore di carico che l’ala può generare è…",
+      "opts": [
+        "2",
+        "4",
+        "1.41",
+        "8"
+      ],
+      "ok": 1,
+      "why": "n = (V/V<sub>s</sub>)² = 4.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Una raffica che spinge all’improvviso l’aria verso l’alto sull’ala, per prima cosa…",
+      "opts": [
+        "riduce l’angolo d’attacco e il carico",
+        "aumenta l’angolo d’attacco e il carico",
+        "aumenta il peso",
+        "ferma i motori"
+      ],
+      "ok": 1,
+      "why": "Le linee di raffica aggiungono questo carico al diagramma V-n.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Per una virata livellata a 60 m/s con tan φ = 0.50, il rateo di virata è circa…",
+      "opts": [
+        "4.7°/s",
+        "9.4°/s",
+        "0.08°/s",
+        "3.0°/s"
+      ],
+      "ok": 0,
+      "why": "ω = 9.81 × 0.50/60 = 0.0818 rad/s = 4.68°/s.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "La virata e il diagramma V-n",
+      "q": "Nel punto più basso di una richiamata circolare con V²/(gR) = 1.5, il fattore di carico è…",
+      "opts": [
+        "1.5",
+        "2.5",
+        "3.0",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "n = 1 + V²/(gR).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Definizione del fattore di carico",
+      "b": "n = L/W."
+    },
+    {
+      "f": "Fattore di carico in virata livellata",
+      "b": "n = 1/cos φ."
+    },
+    {
+      "f": "Formula del raggio di virata",
+      "b": "R = V²/(g tan φ)."
+    },
+    {
+      "f": "Raggio di virata da n",
+      "b": "R = V²/(g√(n² − 1))."
+    },
+    {
+      "f": "Formula del rateo di virata",
+      "b": "ω = V/R = g tan φ/V, in rad/s."
+    },
+    {
+      "f": "Velocità di stallo sotto carico",
+      "b": "V<sub>s</sub>√n."
+    },
+    {
+      "f": "Fattore di carico a 60° di rollio",
+      "b": "2."
+    },
+    {
+      "f": "Fattore di carico a 30° di rollio",
+      "b": "1.155."
+    },
+    {
+      "f": "Formula della velocità di manovra",
+      "b": "V<sub>A</sub> = V<sub>s</sub>√n<sub>limit</sub>."
+    },
+    {
+      "f": "V<sub>A</sub> e il peso",
+      "b": "Cala come √W."
+    },
+    {
+      "f": "Che cosa V<sub>A</sub> non copre",
+      "b": "Comandi a fondo corsa ripetuti o combinati."
+    },
+    {
+      "f": "Curva di stallo in un diagramma V-n",
+      "b": "n = (V/V<sub>s</sub>)²."
+    },
+    {
+      "f": "Bordo destro di un diagramma V-n",
+      "b": "La velocità di picchiata."
+    },
+    {
+      "f": "Linee di raffica",
+      "b": "Fattore di carico aggiuntivo dovuto a un improvviso moto verticale dell’aria."
+    },
+    {
+      "f": "Fattore di carico nel punto più basso di una richiamata",
+      "b": "n = 1 + V²/(gR)."
+    },
+    {
+      "f": "Virata a rateo standard",
+      "b": "3° al secondo: un giro completo in 2 minuti."
+    },
+    {
+      "f": "Massa e raggio di virata",
+      "b": "Nessun effetto a parità di velocità e rollio."
+    },
+    {
+      "f": "Resistenza in virata",
+      "b": "La resistenza indotta cresce come n² a una data velocità."
+    },
+    {
+      "f": "Virata coordinata",
+      "b": "Senza derapata: la forza che si avverte punta dritta verso il basso attraverso il sedile."
+    },
+    {
+      "f": "Fattore di carico limite",
+      "b": "Il massimo fattore di carico previsto in servizio."
+    }
+  ]
+}

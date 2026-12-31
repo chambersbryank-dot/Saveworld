@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Earth’s J₂ term describes its…",
+      "opts": [
+        "atmosphere",
+        "magnetic field",
+        "bulge at the equator",
+        "orbit around the Sun"
+      ],
+      "ok": 2,
+      "why": "The equator is about 21 km farther from the center than the poles.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "J₂ makes the orbit plane of most satellites…",
+      "opts": [
+        "turn slowly about Earth’s axis",
+        "tilt over the poles",
+        "grow larger",
+        "stop"
+      ],
+      "ok": 0,
+      "why": "The inclination stays nearly the same on average.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "For a prograde orbit, the node moves…",
+      "opts": [
+        "north",
+        "west",
+        "east",
+        "not at all"
+      ],
+      "ok": 1,
+      "why": "cos i is positive, so the rate is negative.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "At i = 90° the nodal rate from J₂ is…",
+      "opts": [
+        "−5° per day",
+        "largest",
+        "0.9856° per day",
+        "0"
+      ],
+      "ok": 3,
+      "why": "cos 90° = 0.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "A sun-synchronous plane turns through 360° in one…",
+      "opts": [
+        "month",
+        "year",
+        "orbit",
+        "day"
+      ],
+      "ok": 1,
+      "why": "That is about 0.9856° per day, toward the east.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Sun-synchronous orbits around Earth need an inclination…",
+      "opts": [
+        "below 30°",
+        "of 63.4°",
+        "above 90°",
+        "of exactly 90°"
+      ],
+      "ok": 2,
+      "why": "The node must move east, so cos i must be negative.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "A sun-synchronous satellite crosses the equator going the same way at nearly the same…",
+      "opts": [
+        "longitude",
+        "local solar time",
+        "distance from the Moon",
+        "sidereal time"
+      ],
+      "ok": 1,
+      "why": "This keeps the lighting similar from image to image.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Going from 500 km to 800 km, the sun-synchronous inclination…",
+      "opts": [
+        "becomes prograde",
+        "stays the same",
+        "rises",
+        "falls"
+      ],
+      "ok": 2,
+      "why": "J₂ is weaker higher up, so a larger tilt past 90° is needed.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Which is true of drag on a circular low orbit?",
+      "opts": [
+        "The orbit grows and the speed falls",
+        "The period gets longer",
+        "The orbit shrinks and the speed rises",
+        "Only the inclination changes"
+      ],
+      "ok": 2,
+      "why": "Lost energy means a smaller a, and v = √(μ/r) goes up.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Drag on an elongated orbit first lowers…",
+      "opts": [
+        "the apogee",
+        "the inclination",
+        "the node",
+        "the perigee"
+      ],
+      "ok": 0,
+      "why": "The satellite slows at perigee, which lowers the far side.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Drag at a given height grows when…",
+      "opts": [
+        "the satellite is over the ocean",
+        "the Sun is more active",
+        "the season changes",
+        "the Moon is full"
+      ],
+      "ok": 1,
+      "why": "Solar activity heats and swells the upper atmosphere.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "At the critical inclination of 63.4°, J₂ does not…",
+      "opts": [
+        "cause drag",
+        "move the node",
+        "act at all",
+        "turn the line from perigee to apogee"
+      ],
+      "ok": 3,
+      "why": "High-latitude orbits use this to keep apogee in place.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "A frozen orbit is chosen so that…",
+      "opts": [
+        "its instruments stay cold",
+        "its node is fixed",
+        "it never moves",
+        "its shape and perigee position stay nearly steady"
+      ],
+      "ok": 3,
+      "why": "It balances gravity terms to keep altitude over each place steady.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "The main cause of slow inclination growth in GEO is…",
+      "opts": [
+        "air drag",
+        "solar panels",
+        "the pull of the Moon and Sun",
+        "J₂ alone"
+      ],
+      "ok": 2,
+      "why": "GEO satellites spend most of their station-keeping on it.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Solar radiation pressure matters most for satellites with…",
+      "opts": [
+        "large area and small mass",
+        "small area and large mass",
+        "low orbits",
+        "no solar panels"
+      ],
+      "ok": 0,
+      "why": "The push is per unit area, and the effect is per unit mass.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "The nodal rate depends on altitude because…",
+      "opts": [
+        "the Sun is closer",
+        "n and (R/r)² both fall with height",
+        "Earth’s mass changes",
+        "J₂ grows with height"
+      ],
+      "ok": 1,
+      "why": "Low orbits drift fastest.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "Two satellites at different altitudes have the same inclination. Over months, their planes…",
+      "opts": [
+        "drift apart",
+        "become polar",
+        "stay aligned",
+        "collide"
+      ],
+      "ok": 0,
+      "why": "Each has its own nodal rate.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "A satellite must gain about 1.1 m/s to climb back 2 km near 400 km. Doing this 50 times costs about…",
+      "opts": [
+        "1.1 m/s",
+        "550 m/s",
+        "2.2 m/s",
+        "55 m/s"
+      ],
+      "ok": 3,
+      "why": "50 × 1.1 = 55.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "NASA lists Landsat 9’s equator crossing as nominally…",
+      "opts": [
+        "10:12 a.m. local time",
+        "noon local time",
+        "10:12 p.m. local time",
+        "a different time each day"
+      ],
+      "ok": 0,
+      "why": "It crosses going south, within about 5 minutes of that time.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    },
+    {
+      "type": "mc",
+      "topic": "Perturbations: Earth’s Bulge, Drag and Sun-Synchronous Orbits",
+      "q": "The sun-synchronous rate of 0.9856° per day comes from…",
+      "opts": [
+        "15 × 24",
+        "365.2422/360",
+        "360/24",
+        "360/365.2422"
+      ],
+      "ok": 3,
+      "why": "One full turn per year.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/chapter5-1/",
+      "srcName": "NASA Basics of Space Flight, Chapter 5: Planetary orbits"
+    }
+  ],
+  "cards": [
+    {
+      "f": "J₂ of Earth",
+      "b": "1.0826 × 10⁻³."
+    },
+    {
+      "f": "Nodal rate from J₂",
+      "b": "−1.5nJ₂(R/p)² cos i."
+    },
+    {
+      "f": "Node direction, i below 90°",
+      "b": "West."
+    },
+    {
+      "f": "Node direction, i above 90°",
+      "b": "East."
+    },
+    {
+      "f": "Sun-synchronous rate",
+      "b": "360° per year, or 0.9856° per day, toward the east."
+    },
+    {
+      "f": "Sun-synchronous inclination at 500 km",
+      "b": "97.4°."
+    },
+    {
+      "f": "Sun-synchronous inclination at 705 km",
+      "b": "98.2°."
+    },
+    {
+      "f": "Sun-synchronous inclination at 800 km",
+      "b": "98.6°."
+    },
+    {
+      "f": "Nodal rate at 400 km and 51.6°",
+      "b": "−5.00° per day."
+    },
+    {
+      "f": "Benefit of a sun-synchronous orbit",
+      "b": "Similar lighting at each pass over a place."
+    },
+    {
+      "f": "Drag and orbit size",
+      "b": "Drag lowers the orbit."
+    },
+    {
+      "f": "Drag and speed on a circular orbit",
+      "b": "The satellite speeds up as it sinks."
+    },
+    {
+      "f": "What makes drag stronger",
+      "b": "Lower altitude, a more active Sun and a larger area for the mass."
+    },
+    {
+      "f": "Critical inclination",
+      "b": "63.4°, where J₂ does not turn the line of apsides."
+    },
+    {
+      "f": "Frozen orbit",
+      "b": "An orbit whose shape and perigee position stay nearly steady."
+    },
+    {
+      "f": "Third-body effect",
+      "b": "The pull of the Moon and Sun. It tilts GEO orbits slowly."
+    },
+    {
+      "f": "Solar radiation pressure",
+      "b": "The gentle push of sunlight."
+    },
+    {
+      "f": "Station-keeping",
+      "b": "Small burns that hold an orbit against perturbations."
+    },
+    {
+      "f": "Small climb: Δv",
+      "b": "About (n/2)Δr for a nearly circular orbit."
+    },
+    {
+      "f": "Using J₂ to change planes",
+      "b": "Wait at another altitude while the nodes drift apart."
+    }
+  ]
+}

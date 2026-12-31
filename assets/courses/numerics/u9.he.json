@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "מהי תבנית בשיטת ההפרשים הסופיים?",
+      "opts": [
+        "דפוס הנקודות שמשמש בעדכון אחד",
+        "רשימת צעדי הזמן",
+        "שפת הרשת",
+        "הפתרון המדויק על הנייר"
+      ],
+      "ok": 0,
+      "why": "במשוואת החום זו נקודה ושתי שכנותיה.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "בממד אחד, הסכמה המפורשת של החום יציבה כאשר…",
+      "opts": [
+        "⁦r ≤ 1⁩",
+        "⁦r ≥ ½⁩",
+        "⁦r ≤ 2⁩",
+        "⁦r ≤ ½⁩"
+      ],
+      "ok": 3,
+      "why": "⁦r = αΔt/Δx².⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "⁦α = 2 × 10⁻⁵ m²/s⁩, ‏⁦Δt = 1 s⁩ ו־⁦Δx = 0.01 m⁩. אז r הוא…",
+      "opts": [
+        "⁦0.02⁩",
+        "⁦0.5⁩",
+        "⁦2⁩",
+        "⁦0.2⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2 × 10⁻⁵ × 1/0.01² = 0.2.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "אתם מקטינים את Δx פי שלושה בסכמה המפורשת של החום. ה־Δt היציב הגדול ביותר נעשה…",
+      "opts": [
+        "גדול פי 9",
+        "⁦1/27⁩ מערכו",
+        "⁦1/9⁩ מערכו",
+        "⁦1/3⁩ מערכו"
+      ],
+      "ok": 2,
+      "why": "Δt פרופורציונלי ל־⁦Δx²⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "ארבע השכנות של נקודה הן ב־10, 20, 30 ו־⁦40 °C⁩. לפי תבנית לפלס בת 5 הנקודות, הנקודה נמצאת ב…",
+      "opts": [
+        "⁦20 °C⁩",
+        "⁦40 °C⁩",
+        "⁦100 °C⁩",
+        "⁦25 °C⁩"
+      ],
+      "ok": 3,
+      "why": "זה הממוצע של הארבע.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "משוואת לפלס מתארת, למשל…",
+      "opts": [
+        "רקטה שמאבדת מסה",
+        "אוכלוסייה שגדלה",
+        "שדה טמפרטורה קבוע בזמן ללא מקורות",
+        "גל שנע לאורך מיתר"
+      ],
+      "ok": 2,
+      "why": "שום דבר בה אינו משתנה עם הזמן.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "תנאי CFL אומר שבצעד זמן אחד גל לא אמור לעבור יותר מ…",
+      "opts": [
+        "מרווח רשת אחד",
+        "הרשת כולה",
+        "חצי צעד הזמן",
+        "עשרה מרווחי רשת"
+      ],
+      "ok": 0,
+      "why": "⁦c Δt ≤ Δx.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "גל נע ב־⁦20 m/s⁩ על רשת עם ⁦Δx = 100 m⁩. הצעד הגדול ביותר עם ⁦cΔt/Δx ≤ 1⁩ הוא…",
+      "opts": [
+        "⁦2000 s⁩",
+        "⁦5 s⁩",
+        "⁦20 s⁩",
+        "⁦0.2 s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦100/20 = 5 s.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "מדוע להשתמש בסכמה סתומה למשוואת החום?",
+      "opts": [
+        "היא תמיד מדויקת יותר",
+        "היא נמנעת מפתרון משוואות",
+        "היא נשארת יציבה בצעדי זמן גדולים",
+        "היא אינה צריכה רשת"
+      ],
+      "ok": 2,
+      "why": "אז היציבות כבר אינה מגבילה את Δt, אבל הדיוק עדיין מגביל.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "למשוואת החום, סכמת קרנק–ניקולסון היא…",
+      "opts": [
+        "לא יציבה לכל Δt",
+        "יציבה רק כאשר ⁦r ≤ ½⁩",
+        "מפורשת ומסדר ראשון",
+        "יציבה לכל Δt, אבל עלולה להתנודד"
+      ],
+      "ok": 3,
+      "why": "צעדים גדולים עלולים להשאיר תנודות מדומות שדועכות לאט.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "מרווח הרשת של מודל נחצה בשני הכיוונים האופקיים, עם צעד שמוגבל לפי CFL. העבודה גדלה בערך פי…",
+      "opts": [
+        "⁦4⁩",
+        "⁦8⁩",
+        "⁦16⁩",
+        "⁦2⁩"
+      ],
+      "ok": 1,
+      "why": "פי 2² עמודות ופי 2 צעדים.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "מרווח הרשת של מודל נחצה בשני הכיוונים האופקיים. מספר העמודות גדל פי…",
+      "opts": [
+        "⁦4⁩",
+        "⁦2⁩",
+        "⁦1⁩",
+        "⁦8⁩"
+      ],
+      "ok": 0,
+      "why": "כפליים בכל אחד משני הכיוונים.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "הרצת חום מפורשת נותנת ערכים שמתחלפים בין חיובי לשלילי וגדלים. מה הסיבה?",
+      "opts": [
+        "r קטן מ־½",
+        "r גדול מ־½",
+        "α הוא אפס",
+        "הקצוות מוחזקים ב־0"
+      ],
+      "ok": 1,
+      "why": "הקטינו את Δt או הגדילו את Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "תנאי שפה אומר לתוכנת הפתרון…",
+      "opts": [
+        "מה קורה בשפות",
+        "באיזו שפה להשתמש",
+        "את התשובה המדויקת בפנים",
+        "כמה מהיר המחשב"
+      ],
+      "ok": 0,
+      "why": "למשל, קצה של מוט שמוחזק ב־⁦0 °C⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "עם ⁦r = 0.25⁩ והערכים 0, 80, 0, הערך האמצעי אחרי צעד מפורש אחד הוא…",
+      "opts": [
+        "⁦20⁩",
+        "⁦60⁩",
+        "⁦40⁩",
+        "⁦80⁩"
+      ],
+      "ok": 2,
+      "why": "⁦80 + 0.25 × (0 − 160 + 0) = 40.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "איזה חלק של ⁦u<sub>t</sub> = αu<sub>xx</sub>⁩ מחליף ההפרש השני במרחב?",
+      "opts": [
+        "⁦u<sub>t</sub>⁩",
+        "⁦u<sub>xx</sub>⁩",
+        "ערכי השפה",
+        "⁦α⁩"
+      ],
+      "ok": 1,
+      "why": "⁦u<sub>xx</sub>⁩ ≈ (שמאל − ⁦2⁩ × אמצע + ימין)/⁦Δx²⁩.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "את הנקודות הפנימיות של רשת לפלס אפשר לפתור בעזרת…",
+      "opts": [
+        "חיפוש חתך הזהב",
+        "איטרציית יעקובי או גאוס–זיידל",
+        "טור טיילור בזמן",
+        "צעד חציה יחיד"
+      ],
+      "ok": 1,
+      "why": "התבנית נותנת משוואה ליניארית אחת לכל נקודה.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "עם אותו מספר שכבות, מעבר ממרווח של ⁦12 km⁩ ל־⁦4 km⁩ כופל את מספר התאים ב…",
+      "opts": [
+        "⁦9⁩",
+        "⁦3⁩",
+        "⁦16⁩",
+        "⁦27⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(12/4)² = 9.⁩",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "מדוע קישרה NOAA רשת GFS עדינה יותר למחשב גדול יותר?",
+      "opts": [
+        "המשוואות משתנות עם הרשת",
+        "רשתות עדינות יותר צריכות פחות צעדים",
+        "תאים קטנים יותר תופסים פחות זיכרון בסך הכול",
+        "יותר עמודות וצעדים קצרים יותר פירושם יותר עבודה"
+      ],
+      "ok": 3,
+      "why": "מ־⁦13 km⁩ ל־⁦9 km⁩ העבודה גדלה בערך פי 3.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואות דיפרנציאליות חלקיות: הפרשים סופיים",
+      "q": "בסכמה המפורשת של החום, מה משלב r?",
+      "opts": [
+        "טמפרטורה, זמן ואורך",
+        "צפיפות, מהירות ולחץ",
+        "דיפוזיביות, צעד זמן ומרווח רשת",
+        "מהירות הגל ומספר השכבות"
+      ],
+      "ok": 2,
+      "why": "ל־⁦r = αΔt/Δx²⁩ אין יחידות.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "סכמת חום מפורשת",
+      "b": "⁦u + r⁩(שמאל − ⁦2u⁩ + ימין)."
+    },
+    {
+      "f": "r בסכמת החום",
+      "b": "⁦αΔt/Δx².⁩"
+    },
+    {
+      "f": "גבול היציבות של סכמת החום המפורשת",
+      "b": "⁦r ≤ ½⁩, בממד מרחבי אחד."
+    },
+    {
+      "f": "חציית Δx בסכמת החום המפורשת",
+      "b": "ה־Δt היציב הגדול ביותר יורד ל־⁦1/4⁩."
+    },
+    {
+      "f": "תבנית בת 5 נקודות למשוואת לפלס",
+      "b": "כל נקודה פנימית היא ממוצע ארבע שכנותיה, על רשת ריבועית."
+    },
+    {
+      "f": "נוסחת תנאי CFL",
+      "b": "⁦cΔt/Δx ≤ 1⁩ בסכמות גלים מפורשות רבות."
+    },
+    {
+      "f": "CFL במילים",
+      "b": "גל לא אמור לחצות יותר מתא אחד בצעד אחד."
+    },
+    {
+      "f": "סכמת חום סתומה",
+      "b": "יציבה לכל Δt, אבל דורשת פתרון מערכת ליניארית בכל צעד."
+    },
+    {
+      "f": "סכמת קרנק–ניקולסון",
+      "b": "מסדר שני בזמן; יציבה למשוואת החום, אבל עלולה להתנודד."
+    },
+    {
+      "f": "העלות של עידון פי k בשני הכיוונים האופקיים",
+      "b": "כ־k³, עם צעד שמוגבל לפי CFL."
+    },
+    {
+      "f": "מ־⁦13 km⁩ ל־⁦9 km⁩: עמודות",
+      "b": "בערך פי 2.09."
+    },
+    {
+      "f": "מ־⁦13 km⁩ ל־⁦9 km⁩: עבודה",
+      "b": "בערך פי 3.01."
+    },
+    {
+      "f": "תנאי שפה",
+      "b": "מה שידוע בשפות התחום."
+    },
+    {
+      "f": "תנאי התחלה",
+      "b": "המצב בזמן ההתחלה."
+    },
+    {
+      "f": "תבנית",
+      "b": "דפוס נקודות הרשת שמשמש בעדכון אחד."
+    },
+    {
+      "f": "סימן להרצה לא יציבה",
+      "b": "ערכים שמחליפים סימן וגדלים."
+    },
+    {
+      "f": "משוואת החום",
+      "b": "⁦u<sub>t</sub> = α u<sub>xx</sub>.⁩"
+    },
+    {
+      "f": "משוואת לפלס",
+      "b": "⁦u<sub>xx</sub> + u<sub>yy</sub> = 0.⁩"
+    },
+    {
+      "f": "עמודות GFS ברשת של ⁦9 km⁩",
+      "b": "כ־6.3 מיליון, לשטח פנים של ⁦5.1 × 10⁸ km²⁩."
+    },
+    {
+      "f": "יציב אינו בהכרח",
+      "b": "מדויק."
+    }
+  ]
+}

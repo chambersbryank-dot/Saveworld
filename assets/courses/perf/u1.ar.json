@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "ما القيم الثلاث عند مستوى سطح البحر التي تحدد بداية ISA؟",
+      "opts": [
+        "⁦288.15 K⁩ و⁦98,000 Pa⁩ و⁦1.000 kg/m³⁩",
+        "⁦273.15 K⁩ و⁦100,000 Pa⁩ و⁦1.275 kg/m³⁩",
+        "⁦298.15 K⁩ و⁦101,325 Pa⁩ و⁦1.184 kg/m³⁩",
+        "⁦288.15 K⁩ و⁦101,325 Pa⁩ و⁦1.225 kg/m³⁩"
+      ],
+      "ok": 3,
+      "why": "هي ⁦15 °C⁩ وضغط جوي قياسي واحد والكثافة الناتجة من ⁦p = ρRT⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "في ISA، درجة الحرارة عند ⁦4000 m⁩ هي…",
+      "opts": [
+        "⁦284.15 K⁩",
+        "⁦288.15 K⁩",
+        "⁦248.15 K⁩",
+        "⁦262.15 K⁩"
+      ],
+      "ok": 3,
+      "why": "⁦288.15 − 0.0065 × 4000 = 262.15 K.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "بين 11 و⁦20 km⁩ في ISA، درجة الحرارة…",
+      "opts": [
+        "تبقى عند ⁦216.65 K⁩",
+        "تنخفض إلى نحو ⁦150 K⁩",
+        "ترتفع ⁦1 K⁩ لكل km",
+        "تنخفض ⁦6.5 K⁩ لكل km"
+      ],
+      "ok": 0,
+      "why": "هذه الطبقة ثابتة الحرارة، وينخفض فيها الضغط والكثافة أُسيًا.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "ما الكمية التي تكفي وحدها لتحديد سرعة الصوت في الهواء بوصفه غازًا مثاليًا؟",
+      "opts": [
+        "الكثافة",
+        "درجة الحرارة",
+        "الرطوبة والرياح",
+        "الضغط"
+      ],
+      "ok": 1,
+      "why": "⁦a = √(γRT)⁩، وγ وR ثابتان.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "يستجيب مؤشر السرعة الجوية للفرق بين…",
+      "opts": [
+        "الضغط الكلي والضغط الساكن",
+        "الضغط الساكن والضغط عند مستوى سطح البحر",
+        "ضغط المقصورة والضغط الخارجي",
+        "الضغط الكلي والصفر"
+      ],
+      "ok": 0,
+      "why": "يعطي أنبوب بيتو الضغط الكلي ويعطي المنفذ الساكن الضغط الساكن.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "أي سرعة جوية مصححة من أخطاء الجهاز والموضع والانضغاطية، لا من الكثافة؟",
+      "opts": [
+        "السرعة الجوية المكافئة",
+        "السرعة الجوية المصححة",
+        "السرعة الجوية المبيَّنة",
+        "السرعة الجوية الحقيقية"
+      ],
+      "ok": 0,
+      "why": "ثم تأتي السرعة الحقيقية من ⁦V = EAS/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "عند ارتفاع فيه ⁦σ = 0.25⁩، تقابل السرعة الحقيقية ⁦200 m/s⁩ سرعةً مكافئة قدرها…",
+      "opts": [
+        "⁦50 m/s⁩",
+        "⁦200 m/s⁩",
+        "⁦100 m/s⁩",
+        "⁦400 m/s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦200 × √0.25 = 100 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "ارتفاع الكثافة هو ارتفاع ISA الذي تكون عنده القيمة نفسها من…",
+      "opts": [
+        "ضغط الهواء الفعلي",
+        "كثافة الهواء الفعلي",
+        "سرعة الصوت في الهواء الفعلي",
+        "درجة حرارة الهواء الفعلي"
+      ],
+      "ok": 1,
+      "why": "هو الارتفاع الذي «تشعر» الطائرة بأنها تطير عنده.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "في مطار معين وعند ضغط ثابت، يجعل اليوم الأشد حرًا ارتفاعَ الكثافة…",
+      "opts": [
+        "أعلى",
+        "أقل",
+        "صفرًا",
+        "مساويًا لارتفاع المطار"
+      ],
+      "ok": 0,
+      "why": "الهواء الحار أقل كثافة، كالهواء الموجود على ارتفاع أعلى في ISA.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "لماذا يطيل ارتفاع الكثافة العالي مسافة الجري عند الإقلاع؟",
+      "opts": [
+        "تتشبث العجلات بالمدرج أقل",
+        "تصبح الطائرة أثقل في الهواء الخفيف",
+        "ينخفض كل من الرفع عند سرعة حقيقية معينة والدفع",
+        "تصبح سرعة الصوت منخفضة جدًا"
+      ],
+      "ok": 2,
+      "why": "سرعة إقلاع حقيقية أعلى ودفع أضعف، وكلاهما يزيد المسافة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "تطير طائرة بسرعة ⁦255 m/s⁩ حيث ⁦a = 300 m/s⁩. عدد ماخ لها هو…",
+      "opts": [
+        "⁦0.45⁩",
+        "⁦1.18⁩",
+        "⁦0.75⁩",
+        "⁦0.85⁩"
+      ],
+      "ok": 3,
+      "why": "⁦M = V/a = 255/300 = 0.85.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "في التروبوسفير، تتغير كثافة ISA بحسب ⁦(T/T₀)⁩ مرفوعًا إلى القوة…",
+      "opts": [
+        "⁦5.26⁩",
+        "⁦4.26⁩",
+        "⁦1.40⁩",
+        "⁦3.50⁩"
+      ],
+      "ok": 1,
+      "why": "أُس الضغط 5.26. وللكثافة قوة أقل بواحدة من T، لأن ⁦ρ = p/(RT)⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "إذا كان الضغط الساكن ⁦70 kPa⁩ و⁦T = 260 K⁩، فكثافة الهواء الجاف نحو…",
+      "opts": [
+        "⁦0.728 kg/m³⁩",
+        "⁦1.225 kg/m³⁩",
+        "⁦9.38 kg/m³⁩",
+        "⁦0.938 kg/m³⁩"
+      ],
+      "ok": 3,
+      "why": "⁦ρ = 70,000/(287 × 260) = 0.938 kg/m³.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "عند ضغط الهواء الجاف ودرجة حرارته نفسيهما يكون الهواء الرطب…",
+      "opts": [
+        "أكثف بمرتين",
+        "بالكثافة نفسها تمامًا",
+        "أقل كثافة بقليل",
+        "أكثف بقليل"
+      ],
+      "ok": 2,
+      "why": "جزيئات الماء أخف من جزيئات النيتروجين والأكسجين التي تحل محلها.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "مقارنةً بـ⁦½ρV²⁩، تكون القراءة ⁦p₀ − p⁩ عند ⁦M = 0.8⁩…",
+      "opts": [
+        "صفرًا",
+        "مساوية",
+        "أكبر",
+        "أصغر"
+      ],
+      "ok": 2,
+      "why": "ينضغط الهواء وهو يتوقف، فيكون ضغطه الكلي أعلى مما تعطيه صيغة السرعات المنخفضة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "عند السرعة المكافئة نفسها، ما الذي يبقى واحدًا على كل الارتفاعات؟",
+      "opts": [
+        "عدد ماخ",
+        "السرعة الجوية الحقيقية",
+        "الضغط الديناميكي ⁦½ρV²⁩",
+        "سرعة الصوت"
+      ],
+      "ok": 2,
+      "why": "تُعرَّف EAS بحيث يكون ⁦½ρ₀(EAS)² = ½ρV²⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "سرعة الصوت في ISA عند ⁦11 km⁩ نحو ⁦295 m/s⁩. وعند مستوى سطح البحر نحو…",
+      "opts": [
+        "⁦340 m/s⁩",
+        "⁦400 m/s⁩",
+        "⁦270 m/s⁩",
+        "⁦295 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦√(1.4 × 287 × 288.15) = 340.3 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "يساوي ارتفاع الضغط في المطار ارتفاعَه عن سطح البحر عندما…",
+      "opts": [
+        "يكون الهواء هناك جافًا تمامًا",
+        "يساوي الضغط هناك قيمة ISA",
+        "تكون الرياح ساكنة على المدرج",
+        "تكون درجة الحرارة هناك ⁦0 °C⁩"
+      ],
+      "ok": 1,
+      "why": "يعتمد ارتفاع الضغط على الضغط وحده.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "لماذا تُعطى مخططات الأداء لغلاف جوي محدد؟",
+      "opts": [
+        "يعتمد وزن الطائرة على درجة الحرارة",
+        "تتغير الجاذبية من يوم إلى آخر",
+        "تتغير مساحة الجناح مع الارتفاع",
+        "يتغير الرفع والسحب والدفع مع كثافة الهواء"
+      ],
+      "ok": 3,
+      "why": "من دون كثافة محددة لا يكون لرقم الإقلاع أو الصعود معنى واضح.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "الغلاف الجوي القياسي والسرعات الجوية وارتفاع الكثافة",
+      "q": "عند ⁦11 km⁩ في ISA، كم تبلغ الكثافة تقريبًا من قيمتها عند مستوى سطح البحر؟",
+      "opts": [
+        "⁦10%⁩",
+        "⁦30%⁩",
+        "⁦55%⁩",
+        "⁦75%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.364/1.225 = 0.297.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "درجة حرارة ISA عند مستوى سطح البحر",
+      "b": "⁦288.15 K (15 °C).⁩"
+    },
+    {
+      "f": "ضغط ISA عند مستوى سطح البحر",
+      "b": "⁦101,325 Pa.⁩"
+    },
+    {
+      "f": "كثافة ISA عند مستوى سطح البحر",
+      "b": "⁦1.225 kg/m³.⁩"
+    },
+    {
+      "f": "معدل التناقص الحراري λ في التروبوسفير",
+      "b": "⁦0.0065 K/m⁩، من 0 إلى ⁦11 km⁩."
+    },
+    {
+      "f": "درجة حرارة ISA من 11 إلى ⁦20 km⁩",
+      "b": "⁦216.65 K⁩، ثابتة."
+    },
+    {
+      "f": "أُس الضغط في التروبوسفير",
+      "b": "⁦g/(λR) = 5.26.⁩"
+    },
+    {
+      "f": "أُس الكثافة في التروبوسفير",
+      "b": "⁦g/(λR) − 1 = 4.26.⁩"
+    },
+    {
+      "f": "نسبة الكثافة σ",
+      "b": "⁦σ = ρ/ρ₀.⁩"
+    },
+    {
+      "f": "صيغة سرعة الصوت",
+      "b": "⁦a = √(γRT)⁩، وT بالكلفن."
+    },
+    {
+      "f": "ما الذي يقارنه عدد ماخ",
+      "b": "السرعة الحقيقية بسرعة الصوت المحلية."
+    },
+    {
+      "f": "السرعة الجوية المبيَّنة",
+      "b": "ما يعرضه الجهاز."
+    },
+    {
+      "f": "السرعة الجوية المصححة",
+      "b": "السرعة المبيَّنة بعد تصحيح أخطاء الجهاز والموضع."
+    },
+    {
+      "f": "صيغة السرعة الجوية المكافئة",
+      "b": "⁦EAS = V√σ⁩، حيث V السرعة الحقيقية."
+    },
+    {
+      "f": "السرعة الجوية الحقيقية",
+      "b": "سرعة الطائرة بالنسبة إلى الهواء المحيط بها."
+    },
+    {
+      "f": "متى يكون ⁦p₀ − p ≈ ½ρV²⁩",
+      "b": "عند عدد ماخ منخفض، دون نحو 0.3."
+    },
+    {
+      "f": "ارتفاع الضغط",
+      "b": "ارتفاع ISA الذي له الضغط المقيس."
+    },
+    {
+      "f": "ما الذي يرفع ارتفاع الكثافة",
+      "b": "مطار مرتفع وحرارة وضغط منخفض ورطوبة."
+    },
+    {
+      "f": "أثر المطار المرتفع الحار",
+      "b": "إقلاع أطول وصعود أضعف."
+    },
+    {
+      "f": "كثافة ISA عند ⁦11 km⁩",
+      "b": "⁦0.364 kg/m³⁩، نحو ⁦30%⁩ من قيمتها عند مستوى سطح البحر."
+    },
+    {
+      "f": "سرعة الصوت في ISA عند ⁦11 km⁩",
+      "b": "⁦295 m/s.⁩"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "The Reynolds number compares…",
+      "opts": [
+        "lift with drag",
+        "inertia with viscous effects",
+        "pressure with gravity",
+        "flow speed with sound speed"
+      ],
+      "ok": 1,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "The average skin-friction coefficient of a laminar flat plate is…",
+      "opts": [
+        "0.664/√Re<sub>L</sub>",
+        "5.0/√Re<sub>L</sub>",
+        "1.328/√Re<sub>L</sub>",
+        "0.074/Re<sub>L</sub>^0.2"
+      ],
+      "ok": 2,
+      "why": "The value 0.664/√Re<sub>x</sub> is the local coefficient at x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "A boundary layer is most likely to separate where the pressure along the surface is…",
+      "opts": [
+        "constant",
+        "falling",
+        "zero",
+        "rising"
+      ],
+      "ok": 3,
+      "why": "Rising (adverse) pressure slows the air near the wall until it reverses.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "The no-slip condition says that fluid touching a wall…",
+      "opts": [
+        "moves with the wall",
+        "moves at the free-stream speed",
+        "has no pressure",
+        "has no viscosity"
+      ],
+      "ok": 0,
+      "why": "On a wall at rest its speed is therefore zero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Air at sea level (μ = 1.789 × 10⁻⁵ kg/(m·s)) flows at 20 m/s past a 0.5 m chord. Re is about…",
+      "opts": [
+        "6.8 × 10⁵",
+        "3.4 × 10⁴",
+        "1.2 × 10⁷",
+        "6.8 × 10³"
+      ],
+      "ok": 0,
+      "why": "Re = (1.225 × 20 × 0.5)/(1.789 × 10⁻⁵) = 6.85 × 10⁵.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "At the same Reynolds number, a turbulent layer on a flat plate compared with a laminar one has…",
+      "opts": [
+        "no skin friction",
+        "less skin friction",
+        "the same skin friction",
+        "more skin friction"
+      ],
+      "ok": 3,
+      "why": "At Re<sub>L</sub> = 10⁶ the averages are 0.00467 and 0.00133.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "The number 5 × 10⁵ for transition on a flat plate is…",
+      "opts": [
+        "valid for every shape",
+        "the start of supersonic flow",
+        "an exact law of nature",
+        "a rule of thumb"
+      ],
+      "ok": 3,
+      "why": "Roughness, noise and pressure gradient move transition a great deal.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Dimples on a golf ball cut its drag because they…",
+      "opts": [
+        "delay separation",
+        "raise the weight",
+        "remove the boundary layer",
+        "make the air stick less"
+      ],
+      "ok": 0,
+      "why": "A turbulent layer stays attached longer, so the wake is narrower.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "At a fixed speed, the laminar boundary-layer thickness on a flat plate grows with distance as…",
+      "opts": [
+        "x²",
+        "1/x",
+        "√x",
+        "x"
+      ],
+      "ok": 2,
+      "why": "δ = 5.0x/√Re<sub>x</sub>, and Re<sub>x</sub> is proportional to x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "A 1/4-scale model in the same air needs what speed to match Reynolds number?",
+      "opts": [
+        "2 times as large",
+        "4 times as large",
+        "1/4 as large",
+        "16 times as large"
+      ],
+      "ok": 1,
+      "why": "V × L must stay the same.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Matching Reynolds number alone is not enough for a wind-tunnel test when…",
+      "opts": [
+        "the tunnel is long",
+        "the air is dry",
+        "the model has the right shape",
+        "the Mach number also matters"
+      ],
+      "ok": 3,
+      "why": "At high speed both Re and M must match, along with the shape and the flow conditions.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Pressure drag of a blunt body comes mainly from…",
+      "opts": [
+        "trailing wing vortices",
+        "the low-pressure wake behind it",
+        "its weight",
+        "the friction on its front"
+      ],
+      "ok": 1,
+      "why": "Separation keeps the pressure from recovering at the back.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Outside a thin, attached boundary layer the flow can usually be treated as…",
+      "opts": [
+        "supersonic",
+        "inviscid",
+        "at rest",
+        "fully separated"
+      ],
+      "ok": 1,
+      "why": "That is why the methods of Units 4 to 7 work.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "The formula C<sub>f</sub> = 0.074/Re<sub>L</sub>^0.2 assumes that the layer is turbulent…",
+      "opts": [
+        "from the leading edge",
+        "only at the trailing edge",
+        "above M = 1",
+        "only in the wake"
+      ],
+      "ok": 0,
+      "why": "If the front part is laminar, the average is lower.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Which list names four kinds of airplane drag?",
+      "opts": [
+        "Laminar, turbulent, viscous, ideal",
+        "Friction, pressure, induced, wave",
+        "Static, dynamic, total, gauge",
+        "Lift, weight, thrust, friction"
+      ],
+      "ok": 1,
+      "why": "Total drag is the sum of these parts.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "If the speed is multiplied by 4 on a laminar plate, the average C<sub>f</sub> is multiplied by…",
+      "opts": [
+        "1/4",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "C<sub>f</sub> goes as 1/√Re<sub>L</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "A falling pressure along a surface tends to make the boundary layer…",
+      "opts": [
+        "disappear",
+        "separate at once",
+        "thinner and more stable",
+        "reverse its flow"
+      ],
+      "ok": 2,
+      "why": "This is called a favorable pressure gradient.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Compared with Euler’s equation, the Navier–Stokes equations add…",
+      "opts": [
+        "the ideal-gas law",
+        "pressure forces",
+        "viscous stresses",
+        "gravity"
+      ],
+      "ok": 2,
+      "why": "Euler’s equation already has pressure and gravity.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Pressurized wind tunnels raise the Reynolds number by raising…",
+      "opts": [
+        "air density",
+        "air viscosity",
+        "the speed of sound",
+        "model size"
+      ],
+      "ok": 0,
+      "why": "Re = ρVL/μ, and viscosity barely changes with pressure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Viscous Flow, Reynolds Number and Boundary Layers",
+      "q": "Plate friction drag on both sides is found with an area equal to…",
+      "opts": [
+        "the plate’s edge area",
+        "the wake area",
+        "twice the plate’s planform area",
+        "half the planform area"
+      ],
+      "ok": 2,
+      "why": "Each side has its own boundary layer.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Reynolds number formula",
+      "b": "Re = ρVL/μ."
+    },
+    {
+      "f": "No-slip condition",
+      "b": "Fluid at a wall moves with the wall."
+    },
+    {
+      "f": "Laminar thickness, flat plate",
+      "b": "δ = 5.0x/√Re<sub>x</sub>."
+    },
+    {
+      "f": "Laminar average C<sub>f</sub>",
+      "b": "1.328/√Re<sub>L</sub>."
+    },
+    {
+      "f": "Laminar local c<sub>f</sub>",
+      "b": "0.664/√Re<sub>x</sub>."
+    },
+    {
+      "f": "Turbulent average C<sub>f</sub>",
+      "b": "0.074/Re<sub>L</sub>^0.2, turbulent from the leading edge."
+    },
+    {
+      "f": "Turbulent thickness",
+      "b": "About 0.37x/Re<sub>x</sub>^0.2."
+    },
+    {
+      "f": "Transition rule of thumb",
+      "b": "Re<sub>x</sub> of about 5 × 10⁵ on a smooth flat plate."
+    },
+    {
+      "f": "What moves transition",
+      "b": "Pressure gradient, roughness and disturbances."
+    },
+    {
+      "f": "Adverse pressure gradient",
+      "b": "Pressure rising along the flow; it can cause separation."
+    },
+    {
+      "f": "Favorable pressure gradient",
+      "b": "Pressure falling along the flow."
+    },
+    {
+      "f": "Pressure drag",
+      "b": "Drag from a wake whose pressure does not recover."
+    },
+    {
+      "f": "Skin friction",
+      "b": "Drag from shear stress at the wall."
+    },
+    {
+      "f": "Why dimples help",
+      "b": "A turbulent layer separates later, so the wake is smaller."
+    },
+    {
+      "f": "Similarity",
+      "b": "Same shape, attitude, roughness, gas properties, wall and stream conditions, and equal governing groups (mainly Re and M) give the same coefficients."
+    },
+    {
+      "f": "Navier–Stokes equations",
+      "b": "Newton’s second law for a viscous fluid."
+    },
+    {
+      "f": "Blasius solution",
+      "b": "The laminar flat-plate boundary layer."
+    },
+    {
+      "f": "Scale model in the same air",
+      "b": "Speed must rise by the scale factor to match Re."
+    },
+    {
+      "f": "Pressurized tunnel",
+      "b": "Raises density, and so Re, at the same speed."
+    },
+    {
+      "f": "δ (99% thickness)",
+      "b": "Where the speed reaches 99% of the outer flow."
+    }
+  ]
+}

@@ -62,6 +62,7 @@ def _script(txt, table, mark):
 
 
 def tex_plain(s):
+    s = s.replace('\\|', '‖')  # \| (a norm) -> ‖  (Dec 14 2026)
     out, i = [], 0
     while i < len(s):
         c = s[i]

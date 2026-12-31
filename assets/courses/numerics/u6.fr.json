@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Pour une fonction régulière, l’erreur de la différence centrée est proportionnelle à…",
+      "opts": [
+        "h²",
+        "√h",
+        "1/h",
+        "h"
+      ],
+      "ok": 0,
+      "why": "Les termes du premier ordre s’annulent par symétrie.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Diviser h par deux dans une différence avant multiplie l’erreur de troncature par environ…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "1/16"
+      ],
+      "ok": 2,
+      "why": "Elle est du premier ordre.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Diviser h par 10 dans une différence centrée multiplie l’erreur de troncature par environ…",
+      "opts": [
+        "1/1000",
+        "1/10",
+        "1/2",
+        "1/100"
+      ],
+      "ok": 3,
+      "why": "Elle est du second ordre : (1/10)².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "f(1) = 4, f(2) = 7 et f(3) = 12. La différence centrée pour f′(2) est…",
+      "opts": [
+        "3",
+        "8",
+        "4",
+        "5"
+      ],
+      "ok": 2,
+      "why": "(12 − 4)/2 = 4.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Une fonction a f(1) = 4, f(2) = 7 et f(3) = 12. La différence seconde pour f″(2) est…",
+      "opts": [
+        "8",
+        "4",
+        "1",
+        "2"
+      ],
+      "ok": 3,
+      "why": "12 − 14 + 4 = 2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Pourquoi l’erreur d’une formule de différences augmente-t-elle quand h est très petit ?",
+      "opts": [
+        "L’erreur d’arrondi est divisée par h",
+        "La fonction cesse d’être régulière",
+        "L’ordre de la formule tombe à zéro",
+        "La série de Taylor cesse de converger"
+      ],
+      "ok": 0,
+      "why": "Le haut de la fraction est une petite différence de nombres arrondis.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "En double précision, le meilleur pas pour une différence avant avec f et x proches de 1 est d’environ…",
+      "opts": [
+        "10⁻²",
+        "10⁻⁸",
+        "1",
+        "10⁻¹⁶"
+      ],
+      "ok": 1,
+      "why": "Il vaut environ √ε = 1.49 × 10⁻⁸.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "En double précision, le meilleur pas pour une différence première centrée avec f et x proches de 1 est d’environ…",
+      "opts": [
+        "6 × 10⁻²",
+        "6 × 10⁻¹²",
+        "6 × 10⁻⁶",
+        "6 × 10⁻¹⁶"
+      ],
+      "ok": 2,
+      "why": "Il vaut environ la racine cubique de ε.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Quelle formule est exacte pour tout polynôme de degré deux, à l’arrondi près ?",
+      "opts": [
+        "La différence centrée",
+        "Aucune des trois",
+        "La différence avant",
+        "La différence arrière"
+      ],
+      "ok": 0,
+      "why": "Son erreur dépend de la dérivée troisième, qui est 0 pour un polynôme de degré deux.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Que fait l’extrapolation de Richardson ?",
+      "opts": [
+        "Elle prévoit au-delà des données",
+        "Elle supprime toute l’erreur d’arrondi",
+        "Elle annule le terme d’erreur dominant",
+        "Elle lisse des mesures bruitées"
+      ],
+      "ok": 2,
+      "why": "Elle combine des résultats pour deux pas.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Des différences centrées donnent D(h) = 2.04 et D(h/2) = 2.01. L’extrapolation de Richardson donne…",
+      "opts": [
+        "2.02",
+        "2.00",
+        "2.03",
+        "1.98"
+      ],
+      "ok": 1,
+      "why": "(4 × 2.01 − 2.04)/3 = 2.00.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Des mesures de position sont bruitées. Qu’est-ce qui aide avant de les dériver ?",
+      "opts": [
+        "Arrondir les données à l’entier",
+        "Ajuster ou lisser d’abord les données",
+        "Dériver deux fois",
+        "Prendre le plus petit pas possible"
+      ],
+      "ok": 1,
+      "why": "Les différences amplifient le bruit, donc réduisez-le d’abord.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "La différence centrée demande les valeurs en…",
+      "opts": [
+        "x et x + h",
+        "x + h et x − h",
+        "x et x − h",
+        "x seulement"
+      ],
+      "ok": 1,
+      "why": "Elle utilise les points des deux côtés.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Le niveau d’un réservoir est 3.00 m à midi et 2.40 m à 2 heures de l’après-midi. La vitesse moyenne de variation est…",
+      "opts": [
+        "−0.60 m/h",
+        "−1.20 m/h",
+        "0.30 m/h",
+        "−0.30 m/h"
+      ],
+      "ok": 3,
+      "why": "(2.40 − 3.00)/2 = −0.30.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "L’erreur d’une formule passe de 0.08 à 0.005 quand on divise h par deux. Quel est son ordre ?",
+      "opts": [
+        "2",
+        "1",
+        "4",
+        "16"
+      ],
+      "ok": 2,
+      "why": "0.08/0.005 = 16 = 2⁴.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "L’erreur d’une formule passe de 0.12 à 0.03 quand on divise h par deux. Quel est son ordre ?",
+      "opts": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "ok": 0,
+      "why": "0.12/0.03 = 4 = 2².",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "À la fin d’une série de données, on peut encore avoir une précision du second ordre avec…",
+      "opts": [
+        "la moyenne de toutes les données",
+        "une simple différence arrière",
+        "la simple différence centrée",
+        "une formule à trois points d’un seul côté"
+      ],
+      "ok": 3,
+      "why": "Elle utilise trois points du côté où il y a des données.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Les résultats du GFS sont enregistrés toutes les 3 heures pour les jours 5 à 16. La différence centrée couvre alors…",
+      "opts": [
+        "3 heures",
+        "6 heures",
+        "12 heures",
+        "1 heure"
+      ],
+      "ok": 1,
+      "why": "Elle utilise les valeurs 3 heures avant et 3 heures après.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "La pression passe de 1012 à 1006 hPa en 3 heures. La tendance estimée est…",
+      "opts": [
+        "−2 hPa par heure",
+        "−6 hPa par heure",
+        "2 hPa par heure",
+        "−3 hPa par heure"
+      ],
+      "ok": 0,
+      "why": "(1006 − 1012)/3 = −2.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    },
+    {
+      "type": "mc",
+      "topic": "Dérivation numérique",
+      "q": "Pour sin x en x = 1 avec h = 0.1, la différence centrée bat la différence avant d’un facteur d’environ…",
+      "opts": [
+        "2",
+        "10",
+        "4",
+        "48"
+      ],
+      "ok": 3,
+      "why": "Les erreurs sont −0.0429 et −0.00090.",
+      "src": "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
+      "srcName": "MIT OpenCourseWare 18.330 Introduction to Numerical Analysis (Spring 2012)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule de la différence avant",
+      "b": "(f(x + h) − f(x))/h."
+    },
+    {
+      "f": "Formule de la différence centrée",
+      "b": "(f(x + h) − f(x − h))/(2h)."
+    },
+    {
+      "f": "Formule de la différence seconde",
+      "b": "(f(x + h) − 2f(x) + f(x − h))/h²."
+    },
+    {
+      "f": "Ordre de la différence avant",
+      "b": "Premier : erreur ∝ h."
+    },
+    {
+      "f": "Ordre de la différence centrée",
+      "b": "Second : erreur ∝ h²."
+    },
+    {
+      "f": "Erreur d’arrondi dans une différence",
+      "b": "Croît comme ε/h quand h diminue."
+    },
+    {
+      "f": "Meilleur pas avant en double précision",
+      "b": "Environ 1.49 × 10⁻⁸, pour f et x proches de 1."
+    },
+    {
+      "f": "Meilleur pas centré en double précision",
+      "b": "Environ 6.06 × 10⁻⁶, pour f et x proches de 1."
+    },
+    {
+      "f": "Formule de Richardson pour les différences centrées",
+      "b": "(4D(h/2) − D(h))/3."
+    },
+    {
+      "f": "Comment mesurer l’ordre d’une formule",
+      "b": "Diviser h par deux : un rapport d’erreurs de 2ᵖ signifie l’ordre p."
+    },
+    {
+      "f": "Prendre des différences de données bruitées",
+      "b": "Amplifie le bruit, encore plus pour les dérivées secondes."
+    },
+    {
+      "f": "Avant de dériver des données bruitées",
+      "b": "Les lisser ou ajuster une courbe."
+    },
+    {
+      "f": "Différence arrière",
+      "b": "(f(x) − f(x − h))/h."
+    },
+    {
+      "f": "Formule du second ordre d’un seul côté",
+      "b": "(3f₀ − 4f₋₁ + f₋₂)/(2h)."
+    },
+    {
+      "f": "Diviser h par deux dans une différence centrée",
+      "b": "L’erreur de troncature tombe à environ 1/4."
+    },
+    {
+      "f": "Diviser h par deux dans une différence avant",
+      "b": "L’erreur de troncature tombe à environ 1/2."
+    },
+    {
+      "f": "Estimation avant de la pente de sin x en 1, h = 0.1",
+      "b": "0.4974, contre cos 1 = 0.5403."
+    },
+    {
+      "f": "Estimation centrée de la pente de sin x en 1, h = 0.1",
+      "b": "0.5394, contre cos 1 = 0.5403."
+    },
+    {
+      "f": "Pourquoi la différence centrée bat celle d’un seul côté",
+      "b": "Les termes d’erreur du premier ordre s’annulent."
+    },
+    {
+      "f": "Espacement des résultats du GFS, jours 5 à 16",
+      "b": "3 heures."
+    }
+  ]
+}

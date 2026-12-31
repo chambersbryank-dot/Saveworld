@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Il lavoro della turbina è uguale a…",
-   "opts": [
-    "il lavoro del compressore",
-    "alla spinta",
-    "l’energia del carburante",
-    "zero"
-   ],
-   "ok": 0,
-   "why": "Albero comune.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "T₄ è limitata da…",
-   "opts": [
-    "Mach",
-    "il colore del carburante",
-    "la quota",
-    "i materiali"
-   ],
-   "ok": 3,
-   "why": "Le pale.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "η_c < 1 significa…",
-   "opts": [
-    "nessun cambiamento",
-    "lavoro gratuito",
-    "serve più lavoro",
-    "meno lavoro"
-   ],
-   "ok": 2,
-   "why": "Perdite.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "I postbruciatori aumentano…",
-   "opts": [
-    "il by-pass",
-    "alla spinta",
-    "il rendimento",
-    "il campo di variazione"
-   ],
-   "ok": 1,
-   "why": "Calore extra.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "La turbina produce la spinta.",
-   "ok": false,
-   "why": "Aziona soprattutto il compressore; la spinta la produce l’ugello.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Si può sempre andare più caldi.",
-   "ok": false,
-   "why": "I materiali limitano T₄.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "I postbruciatori sono efficienti.",
-   "ok": false,
-   "why": "Bruciano carburante a bassa pressione.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Stazioni: flusso indisturbato, presa d’aria, uscita compressore, uscita combustore (ingresso turbina), uscita turbina e uscita ugello.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "La turbina aziona il compressore su un albero comune: c_p(T₄ − T₅) = c_p(T₃ − T₂) per flusso ideale con c_p uguale.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Una temperatura di ingresso turbina più alta dà più spinta specifica e rendimento, entro i limiti dei materiali delle pale e del raffreddamento.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "Compressori e turbine reali hanno rendimenti isentropici inferiori a 1, quindi serve più lavoro e se ne recupera meno.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "I postbruciatori aggiungono carburante dopo la turbina per avere spinta extra a un alto costo in carburante.",
-   "ok": true,
-   "why": "È scritto nell’unità.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Turbogetto»?",
-   "opts": [
-    "Compressore–combustore–turbina–ugello.",
-    "Temperatura di ingresso turbina.",
-    "Turbina = compressore.",
-    "ΔT ideale/reale."
-   ],
-   "ok": 0,
-   "why": "Turbogetto: Compressore–combustore–turbina–ugello.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «T₄»?",
-   "opts": [
-    "Turbina = compressore.",
-    "ΔT ideale/reale.",
-    "Combustione dopo la turbina.",
-    "Temperatura di ingresso turbina."
-   ],
-   "ok": 3,
-   "why": "T₄: Temperatura di ingresso turbina.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Bilancio di lavoro»?",
-   "opts": [
-    "ΔT ideale/reale.",
-    "Combustione dopo la turbina.",
-    "Turbina = compressore.",
-    "Da 0 flusso indisturbato a 9 uscita ugello."
-   ],
-   "ok": 2,
-   "why": "Bilancio di lavoro: Turbina = compressore.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «η_c»?",
-   "opts": [
-    "Combustione dopo la turbina.",
-    "ΔT ideale/reale.",
-    "Da 0 flusso indisturbato a 9 uscita ugello.",
-    "Compressore–combustore–turbina–ugello."
-   ],
-   "ok": 1,
-   "why": "η_c: ΔT ideale/reale.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Postbruciatore»?",
-   "opts": [
-    "Combustione dopo la turbina.",
-    "Da 0 flusso indisturbato a 9 uscita ugello.",
-    "Compressore–combustore–turbina–ugello.",
-    "Temperatura di ingresso turbina."
-   ],
-   "ok": 0,
-   "why": "Postbruciatore: Combustione dopo la turbina.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Che cosa corrisponde a «Numeri di stazione»?",
-   "opts": [
-    "Compressore–combustore–turbina–ugello.",
-    "Temperatura di ingresso turbina.",
-    "Turbina = compressore.",
-    "Da 0 flusso indisturbato a 9 uscita ugello."
-   ],
-   "ok": 3,
-   "why": "Numeri di stazione: Da 0 flusso indisturbato a 9 uscita ugello.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «Compressore–combustore–turbina–ugello.»?",
-   "opts": [
-    "T₄",
-    "Turbogetto",
-    "Bilancio di lavoro",
-    "η_c"
-   ],
-   "ok": 1,
-   "why": "Turbogetto: Compressore–combustore–turbina–ugello.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "Quale termine corrisponde a «Temperatura di ingresso turbina.»?",
-   "opts": [
-    "T₄",
-    "Bilancio di lavoro",
-    "η_c",
-    "Postbruciatore"
-   ],
-   "ok": 0,
-   "why": "T₄: Temperatura di ingresso turbina.",
-   "topic": "Turbogetti: componenti e analisi del ciclo",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  }
- ],
- "cards": [
-  {
-   "f": "Turbogetto",
-   "b": "Compressore–combustore–turbina–ugello."
-  },
-  {
-   "f": "T₄",
-   "b": "Temperatura di ingresso turbina."
-  },
-  {
-   "f": "Bilancio di lavoro",
-   "b": "Turbina = compressore."
-  },
-  {
-   "f": "η_c",
-   "b": "ΔT ideale/reale."
-  },
-  {
-   "f": "Postbruciatore",
-   "b": "Combustione dopo la turbina."
-  },
-  {
-   "f": "Numeri di stazione",
-   "b": "Da 0 flusso indisturbato a 9 uscita ugello."
-  },
-  {
-   "f": "La turbina produce la spinta.",
-   "b": "Aziona soprattutto il compressore; la spinta la produce l’ugello."
-  },
-  {
-   "f": "Si può sempre andare più caldi.",
-   "b": "I materiali limitano T₄."
-  },
-  {
-   "f": "I postbruciatori sono efficienti.",
-   "b": "Bruciano carburante a bassa pressione."
-  },
-  {
-   "f": "Il lavoro della turbina è uguale a…",
-   "b": "il lavoro del compressore"
-  },
-  {
-   "f": "T₄ è limitata da…",
-   "b": "i materiali"
-  },
-  {
-   "f": "η_c < 1 significa…",
-   "b": "serve più lavoro"
-  },
-  {
-   "f": "I postbruciatori aumentano…",
-   "b": "alla spinta"
-  },
-  {
-   "f": "Con un compressore da 475 kJ/kg (unità 2) e ingresso turbina a 1600 K (valore d’esempio), trova la temperatura di uscita turbina.",
-   "b": "T₅ = 1127 K."
-  },
-  {
-   "f": "Trova la spinta di un turbogetto che porta 100 kg/s da 250 a 450 m/s.",
-   "b": "20 kN."
-  },
-  {
-   "f": "Perché raffreddare le pale della turbina?",
-   "b": "Il gas è più caldo di quanto il metallo possa sopportare."
-  },
-  {
-   "f": "Cosa aumenta un postbruciatore?",
-   "b": "V_e e la spinta."
-  },
-  {
-   "f": "Con un compressore da 475 kJ/kg (unità 2) e ingresso turbina a 1600 K (valore d’esempio), trova la temperatura di uscita turbina. Quanto lavoro richiede un compressore reale con η_c = 0.85 per lo stesso rapporto di compressione?",
-   "b": "559 kJ/kg."
-  },
-  {
-   "f": "La turbina aziona il compressore su un albero comune",
-   "b": "c_p(T₄ − T₅) = c_p(T₃ − T₂) per flusso ideale con c_p uguale."
-  },
-  {
-   "f": "Compressore–combustore–turbina–ugello.",
-   "b": "Turbogetto"
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "In un turbogetto, il compito principale della turbina è…",
+      "opts": [
+        "raffreddare i gas di scarico",
+        "azionare il compressore",
+        "pompare il carburante",
+        "produrre la spinta"
+      ],
+      "ok": 1,
+      "why": "Ciò che resta nel gas dopo la turbina forma il getto.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Con c<sub>p</sub> uguale e senza perdite sull’albero, T₄ − T₅ è uguale a…",
+      "opts": [
+        "T₃ + T₂",
+        "T₄ − T₃",
+        "T₃ − T₂",
+        "T₅ − T₂"
+      ],
+      "ok": 2,
+      "why": "Il lavoro della turbina è uguale a quello del compressore.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Nella numerazione abituale dei motori a getto, la stazione 4 è…",
+      "opts": [
+        "il flusso indisturbato",
+        "l’ingresso del compressore",
+        "l’uscita dell’ugello",
+        "l’ingresso della turbina"
+      ],
+      "ok": 3,
+      "why": "È il punto più caldo di un motore senza postbruciatore.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un compressore richiede idealmente 400 kJ/kg e ha η<sub>c</sub> = 0.80. In realtà richiede…",
+      "opts": [
+        "480 kJ/kg",
+        "500 kJ/kg",
+        "320 kJ/kg",
+        "400 kJ/kg"
+      ],
+      "ok": 1,
+      "why": "400/0.80 = 500.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Una turbina potrebbe dare idealmente 600 kJ/kg e ha η<sub>t</sub> = 0.90. In realtà dà…",
+      "opts": [
+        "540 kJ/kg",
+        "510 kJ/kg",
+        "600 kJ/kg",
+        "667 kJ/kg"
+      ],
+      "ok": 0,
+      "why": "600 × 0.90 = 540.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Che cosa limita la temperatura di ingresso turbina?",
+      "opts": [
+        "I materiali delle pale e il raffreddamento",
+        "Il serbatoio di carburante",
+        "Le dimensioni della presa d’aria",
+        "La velocità del suono"
+      ],
+      "ok": 0,
+      "why": "Il gas può superare il punto di fusione del metallo, quindi le pale vengono raffreddate.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un postbruciatore si trova…",
+      "opts": [
+        "dopo la turbina",
+        "dentro la turbina",
+        "nel serbatoio di carburante",
+        "prima del compressore"
+      ],
+      "ok": 0,
+      "why": "Riscalda di nuovo il gas prima dell’ugello.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "La postcombustione è poco efficiente perché il carburante brucia…",
+      "opts": [
+        "ad alta pressione",
+        "a bassa pressione",
+        "solo ad alta quota",
+        "a bassa temperatura"
+      ],
+      "ok": 1,
+      "why": "Il calore fornito a pressione minore si trasforma meno in lavoro.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un postbruciatore richiede un ugello che possa…",
+      "opts": [
+        "ruotare verso il basso",
+        "raffreddare la turbina",
+        "chiudersi del tutto",
+        "aprirsi di più"
+      ],
+      "ok": 3,
+      "why": "Un gas più caldo è meno denso, quindi la stessa portata in massa richiede più area.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "La perdita di pressione nel combustore…",
+      "opts": [
+        "non fa nulla",
+        "raffredda il compressore",
+        "aumenta la spinta",
+        "riduce la spinta"
+      ],
+      "ok": 3,
+      "why": "Resta meno pressione per la turbina e l’ugello.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un combustore scalda l’aria da 638 K a 1400 K. Di quanto carburante, circa, ha bisogno 1 kg d’aria? Usa c<sub>p</sub>ΔT/LHV con c<sub>p</sub> = 1005 J/(kg·K) e 43 MJ/kg.",
+      "opts": [
+        "1.8 kg",
+        "0.0018 kg",
+        "0.18 kg",
+        "0.018 kg"
+      ],
+      "ok": 3,
+      "why": "1005 × (1400 − 638)/43 000 000 = 0.0178.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "I compressori reali scaldano l’aria più di quelli ideali perché…",
+      "opts": [
+        "sono più grandi",
+        "le perdite trasformano lavoro in calore",
+        "aggiungono carburante",
+        "dell’aria sfugge"
+      ],
+      "ok": 1,
+      "why": "Il lavoro in più appare come temperatura in più.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un turbogetto è adatto…",
+      "opts": [
+        "al volo cargo lento",
+        "al volo ad alta velocità",
+        "al volo nello spazio",
+        "al volo a punto fisso"
+      ],
+      "ok": 1,
+      "why": "Il suo getto veloce spreca meno quando anche l’aereo è veloce.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Se il lavoro della turbina fosse maggiore di quello del compressore, l’albero…",
+      "opts": [
+        "rallenterebbe",
+        "girerebbe al contrario",
+        "accelererebbe",
+        "si fermerebbe"
+      ],
+      "ok": 2,
+      "why": "La potenza in eccesso lo accelera. A regime le due si equivalgono.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "T₄ aumenta mentre π resta lo stesso. La spinta specifica…",
+      "opts": [
+        "diminuisce",
+        "diventa nulla",
+        "aumenta",
+        "resta la stessa"
+      ],
+      "ok": 2,
+      "why": "La turbina preleva un salto fisso, quindi resta più energia per l’ugello.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un compressore ha T₂ = 288 K, T₃ₛ = 600 K e T₃ = 648 K. Il suo rendimento è…",
+      "opts": [
+        "1.154",
+        "0.926",
+        "0.867",
+        "0.480"
+      ],
+      "ok": 2,
+      "why": "(600 − 288)/(648 − 288) = 0.867.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Quale parte viene subito dopo il combustore?",
+      "opts": [
+        "Il compressore",
+        "Il postbruciatore",
+        "La turbina",
+        "La presa d’aria"
+      ],
+      "ok": 2,
+      "why": "L’ordine è presa d’aria, compressore, combustore, turbina, ugello.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "NASA Glenn dice che molti caccia moderni usano…",
+      "opts": [
+        "turbofan ad alto by-pass",
+        "turbogetti puri",
+        "turboelica",
+        "turbofan a basso by-pass con postbruciatore"
+      ],
+      "ok": 3,
+      "why": "Volano in crociera in modo efficiente e hanno comunque molta spinta quando serve.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Un turbogetto accelera 100 kg/s da 250 a 450 m/s. La sua spinta è…",
+      "opts": [
+        "20 kN",
+        "2 kN",
+        "70 kN",
+        "45 kN"
+      ],
+      "ok": 0,
+      "why": "100 × 200 = 20 000 N.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "Turbogetti: componenti e analisi del ciclo",
+      "q": "Una pala di turbina nel gas caldo viene raffreddata soprattutto con…",
+      "opts": [
+        "aria prelevata dal compressore",
+        "acqua",
+        "aria esterna raccolta in coda",
+        "carburante"
+      ],
+      "ok": 0,
+      "why": "L’aria spillata costa un po’ di prestazioni, ma permette un gas più caldo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Percorso del flusso in un turbogetto",
+      "b": "Presa d’aria, compressore, combustore, turbina, ugello."
+    },
+    {
+      "f": "Bilancio di lavoro sull’albero",
+      "b": "c<sub>p</sub>(T₄ − T₅) = c<sub>p</sub>(T₃ − T₂), con c<sub>p</sub> uguale e senza perdite sull’albero."
+    },
+    {
+      "f": "Rendimento del compressore",
+      "b": "Aumento ideale di temperatura/aumento reale."
+    },
+    {
+      "f": "Rendimento della turbina",
+      "b": "Salto reale di temperatura/salto ideale."
+    },
+    {
+      "f": "Stazioni 2, 3, 4 e 5",
+      "b": "Ingresso compressore, uscita compressore, ingresso turbina, uscita turbina."
+    },
+    {
+      "f": "T₄",
+      "b": "La temperatura di ingresso turbina, il punto più caldo del nucleo."
+    },
+    {
+      "f": "Perché le perdite pesano due volte",
+      "b": "Il compressore chiede più lavoro e la turbina ne dà meno."
+    },
+    {
+      "f": "Riscaldamento successivo (reheat)",
+      "b": "Un altro nome della postcombustione."
+    },
+    {
+      "f": "Aumento di spinta con la postcombustione, da fermo",
+      "b": "Circa √(T dopo/T prima), a parità di rapporto di pressioni."
+    },
+    {
+      "f": "Ugello ad area variabile",
+      "b": "Un ugello la cui area cambia, necessario con un postbruciatore."
+    },
+    {
+      "f": "Rapporto carburante–aria, prima stima",
+      "b": "c<sub>p</sub>(T₄ − T₃)/LHV."
+    },
+    {
+      "f": "Aria spillata",
+      "b": "Aria prelevata dal compressore per il raffreddamento e altri usi."
+    },
+    {
+      "f": "Compressore da 475 kJ/kg, T₄ = 1600 K",
+      "b": "T₅ = 1127 K."
+    },
+    {
+      "f": "Lavoro reale con η<sub>c</sub> = 0.85 per 475 kJ/kg",
+      "b": "559 kJ/kg."
+    },
+    {
+      "f": "Generatore di gas",
+      "b": "Compressore, combustore e turbina insieme."
+    },
+    {
+      "f": "Ordine per risolvere un turbogetto",
+      "b": "Procedi stazione per stazione, dalla presa d’aria all’ugello."
+    },
+    {
+      "f": "Turbogetto: punti forti e deboli",
+      "b": "Semplice e buono ad alta velocità. Assetato e rumoroso a bassa velocità."
+    },
+    {
+      "f": "Rendimento di combustione",
+      "b": "La quota del calore del carburante liberata nel combustore."
+    },
+    {
+      "f": "Dove agiscono le forze di spinta",
+      "b": "Soprattutto sulle superfici di compressore, combustore e ugello, da cui passano agli attacchi."
+    },
+    {
+      "f": "Controllo del bilancio globale",
+      "b": "Potenza della turbina = potenza del compressore + perdite + potenza prelevata per i sistemi."
+    }
+  ]
 }

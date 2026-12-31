@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "La fatiga es…",
+      "opts": [
+        "un fallo por cargas repetidas, a menudo por debajo del límite elástico",
+        "un flujo lento a alta temperatura",
+        "una pérdida de material por óxido",
+        "un fallo por una sola carga muy grande"
+      ],
+      "ok": 0,
+      "why": "Pequeñas grietas nacen y crecen con cada ciclo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una curva S-N representa…",
+      "opts": [
+        "la velocidad frente al factor de carga",
+        "el esfuerzo frente a los ciclos hasta el fallo",
+        "la deformación frente a la temperatura",
+        "la longitud de grieta frente a la presión"
+      ],
+      "ok": 1,
+      "why": "Sale de muchos ensayos a distintos niveles de esfuerzo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Según la regla de Miner, se predice el fallo cuando la suma de daño llega a…",
+      "opts": [
+        "10",
+        "0.5",
+        "0",
+        "1"
+      ],
+      "ok": 3,
+      "why": "D = Σ n/N = 1.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una pieza ha usado 3000 de 12 000 ciclos en un nivel y 20 000 de 80 000 en otro. Su daño de Miner es…",
+      "opts": [
+        "0.25",
+        "0.75",
+        "0.50",
+        "1.00"
+      ],
+      "ok": 2,
+      "why": "0.25 + 0.25 = 0.50.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una pieza con daño de Miner de 0.6 se carga después solo a un nivel cuya vida es de 50 000 ciclos. Le quedan…",
+      "opts": [
+        "30 000",
+        "20 000",
+        "50 000",
+        "83 000"
+      ],
+      "ok": 1,
+      "why": "(1 − 0.6) × 50 000 = 20 000.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "La regla de Miner deja fuera…",
+      "opts": [
+        "el número de ciclos",
+        "que haya más de un nivel de esfuerzo",
+        "el orden en que se aplican las cargas",
+        "la vida en cada nivel de esfuerzo"
+      ],
+      "ok": 2,
+      "why": "Las vidas reales dependen del orden, así que la regla es una estimación.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "En K = σ√(πa), para una grieta pasante central en una lámina ancha, a es…",
+      "opts": [
+        "el ancho de la lámina",
+        "el espesor de la lámina",
+        "la mitad de la longitud de la grieta",
+        "la longitud total de la grieta"
+      ],
+      "ok": 2,
+      "why": "La grieta mide 2a de punta a punta.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una grieta central de 40 mm de punta a punta está en una lámina ancha a 100 MPa. K es de unos…",
+      "opts": [
+        "12.5 MPa√m",
+        "25.1 MPa√m",
+        "50.1 MPa√m",
+        "35.4 MPa√m"
+      ],
+      "ok": 1,
+      "why": "100 × √(π × 0.020) = 25.1 MPa√m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una grieta se propaga de golpe cuando K alcanza…",
+      "opts": [
+        "el límite elástico",
+        "la tenacidad a la fractura",
+        "la densidad",
+        "el módulo elástico"
+      ],
+      "ok": 1,
+      "why": "En secciones gruesas en deformación plana, ese valor es K<sub>IC</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Duplicar el esfuerzo multiplica la longitud crítica de grieta por…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> va como (K<sub>IC</sub>/σ)².",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Un material con el doble de tenacidad a la fractura tiene, con el mismo esfuerzo, una longitud crítica de grieta que es…",
+      "opts": [
+        "la mitad",
+        "2 veces mayor",
+        "la misma",
+        "4 veces mayor"
+      ],
+      "ok": 3,
+      "why": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "La ley de Paris relaciona el crecimiento de grieta por ciclo…",
+      "opts": [
+        "con el color del óxido",
+        "con el rango de intensidad de esfuerzos ΔK",
+        "con la temperatura media",
+        "solo con el número total de ciclos"
+      ],
+      "ok": 1,
+      "why": "da/dN = C(ΔK)^m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Con m = 3 en la ley de Paris, duplicar ΔK hace crecer la grieta…",
+      "opts": [
+        "2 veces más rápido",
+        "6 veces más rápido",
+        "3 veces más rápido",
+        "8 veces más rápido"
+      ],
+      "ok": 3,
+      "why": "2³ = 8.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una estructura tolerante al daño se diseña para…",
+      "opts": [
+        "no tener nunca ninguna grieta",
+        "fallar con la primera grieta",
+        "seguir siendo segura con una grieta hasta que la inspección la encuentre",
+        "ser reemplazada después de cada vuelo"
+      ],
+      "ok": 2,
+      "why": "Se predice el crecimiento de la grieta y con ello se planifican las inspecciones.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Un diseño a prueba de fallos (fail-safe) tiene…",
+      "opts": [
+        "más de una trayectoria de carga",
+        "una sola pieza muy gruesa",
+        "ninguna necesidad de inspección",
+        "ninguna unión"
+      ],
+      "ok": 0,
+      "why": "Si una pieza se rompe, otras llevan la carga.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Una pieza de vida segura (safe-life) es una pieza…",
+      "opts": [
+        "retirada tras un número fijado de ciclos",
+        "nunca cargada",
+        "conservada hasta que se ve una grieta",
+        "inspeccionada solo una vez por siglo"
+      ],
+      "ok": 0,
+      "why": "Deja el servicio mucho antes de que se esperen grietas.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Los intervalos de inspección se fijan para que una grieta…",
+      "opts": [
+        "pueda encontrarse antes de volverse crítica",
+        "no pueda aparecer nunca",
+        "sea siempre más larga que el tamaño crítico",
+        "crezca lo más rápido posible"
+      ],
+      "ok": 0,
+      "why": "Debe haber más de una oportunidad de encontrarla.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Los agujeros de remache son lugares comunes de grietas por fatiga porque…",
+      "opts": [
+        "no pasa carga cerca de ellos",
+        "están pintados",
+        "el esfuerzo se concentra en sus bordes",
+        "el metal tiene allí menor densidad"
+      ],
+      "ok": 2,
+      "why": "El desgaste por rozamiento y los pequeños arañazos aumentan el efecto.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Comparada con una pieza lisa, una pieza con entalla y el mismo rango de esfuerzo nominal suele tener…",
+      "opts": [
+        "ninguna fatiga",
+        "una vida a fatiga más larga",
+        "la misma vida a fatiga",
+        "una vida a fatiga más corta"
+      ],
+      "ok": 3,
+      "why": "El rango de esfuerzo local en la entalla es mayor.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fatiga, fractura y tolerancia al daño",
+      "q": "Comprobación de unidades: la intensidad de esfuerzos se mide en…",
+      "opts": [
+        "MPa√m",
+        "MPa/m",
+        "MPa",
+        "N·m"
+      ],
+      "ok": 0,
+      "why": "Es un esfuerzo por la raíz cuadrada de una longitud.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fatiga",
+      "b": "Crecimiento de grietas y fallo bajo cargas repetidas."
+    },
+    {
+      "f": "Curva S-N",
+      "b": "Nivel de esfuerzo frente a ciclos hasta el fallo."
+    },
+    {
+      "f": "Regla de Miner",
+      "b": "Se predice el fallo cuando Σ n/N = 1."
+    },
+    {
+      "f": "Límite de la regla de Miner",
+      "b": "Ignora el orden de las cargas."
+    },
+    {
+      "f": "Intensidad de esfuerzos, lámina ancha",
+      "b": "K = σ√(πa), para una grieta pasante central de longitud 2a."
+    },
+    {
+      "f": "Significado de a en una grieta central",
+      "b": "La mitad de la longitud de la grieta."
+    },
+    {
+      "f": "Tenacidad a la fractura K<sub>IC</sub>",
+      "b": "El K crítico para secciones gruesas en deformación plana."
+    },
+    {
+      "f": "Semilongitud crítica",
+      "b": "a<sub>c</sub> = (K<sub>IC</sub>/σ)²/π."
+    },
+    {
+      "f": "Ley de Paris",
+      "b": "da/dN = C(ΔK)^m."
+    },
+    {
+      "f": "ΔK",
+      "b": "El rango de intensidad de esfuerzos en un ciclo."
+    },
+    {
+      "f": "Diseño tolerante al daño",
+      "b": "Sigue siendo seguro con una grieta hasta que la inspección la encuentra."
+    },
+    {
+      "f": "Diseño de vida segura",
+      "b": "Las piezas se retiran tras un número fijado de ciclos."
+    },
+    {
+      "f": "Diseño a prueba de fallos",
+      "b": "Otras trayectorias de carga toman el relevo si una pieza se rompe."
+    },
+    {
+      "f": "El doble de esfuerzo",
+      "b": "Una cuarta parte de la longitud crítica de grieta."
+    },
+    {
+      "f": "Dónde suelen empezar las grietas por fatiga",
+      "b": "En agujeros, entallas y arañazos."
+    },
+    {
+      "f": "Unidad de la intensidad de esfuerzos",
+      "b": "MPa√m."
+    },
+    {
+      "f": "Factor geométrico",
+      "b": "Un número que adapta K = σ√(πa) a una forma real."
+    },
+    {
+      "f": "Intervalo de inspección",
+      "b": "Se fija para hallar una grieta antes de que sea crítica."
+    },
+    {
+      "f": "Semilongitud crítica del ejemplo",
+      "b": "43.6 mm a 100 MPa y 37 MPa√m."
+    },
+    {
+      "f": "Láminas delgadas y tenacidad",
+      "b": "Suelen mostrar una tenacidad mayor que K<sub>IC</sub>."
+    }
+  ]
+}

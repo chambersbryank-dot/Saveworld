@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Perché il profilo di temperatura nella parete di un tubo è curvo e non dritto?",
+      "opts": [
+        "k cambia con la pressione",
+        "L’area di passaggio del calore cresce con il raggio",
+        "L’acqua spinge il calore",
+        "I tubi sono sempre caldi"
+      ],
+      "ok": 1,
+      "why": "Lo stesso calore si distribuisce su un’area maggiore verso l’esterno, quindi la pendenza diminuisce.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "La resistenza termica di una parete cilindrica contiene…",
+      "opts": [
+        "ln(r₂/r₁)",
+        "r₂²",
+        "T⁴",
+        "solo r₂ − r₁"
+      ],
+      "ok": 0,
+      "why": "Integrando 1/r si ottiene un logaritmo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Un isolante ha k = 0.10 W/(m·K) e h = 5 W/(m²·K) all’esterno. Il raggio critico è…",
+      "opts": [
+        "500 mm",
+        "2 mm",
+        "20 mm",
+        "50 mm"
+      ],
+      "ok": 2,
+      "why": "0.10/5 = 0.020 m.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Aggiungere isolante a un filo più sottile del raggio critico all’inizio…",
+      "opts": [
+        "abbassa la perdita di calore",
+        "aumenta la perdita di calore",
+        "non cambia nulla",
+        "ferma la corrente"
+      ],
+      "ok": 1,
+      "why": "La maggiore area esterna aiuta la convezione più di quanto lo strato ostacoli la conduzione.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Dove aiutano di più le alette?",
+      "opts": [
+        "Su isolanti perfetti",
+        "Sul lato con h alto",
+        "Sul lato con h basso",
+        "Dentro un thermos"
+      ],
+      "ok": 2,
+      "why": "L’area in più conviene dove la convezione è il collo di bottiglia.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Un’efficienza dell’aletta del 100% vorrebbe dire che l’aletta…",
+      "opts": [
+        "è ovunque alla temperatura della base",
+        "è infinitamente lunga",
+        "non ha area",
+        "non perde calore"
+      ],
+      "ok": 0,
+      "why": "Le alette reali si raffreddano verso la punta, quindi η è minore di 1.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Allunga un’aletta senza cambiare altro. La sua efficienza…",
+      "opts": [
+        "resta uguale",
+        "diventa negativa",
+        "sale",
+        "scende"
+      ],
+      "ok": 3,
+      "why": "L’estremità si raffredda e lavora meno.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Un’aletta ha η = 0.80 e perderebbe 10 W se fosse tutta alla temperatura della base. In realtà perde…",
+      "opts": [
+        "18 W",
+        "0.8 W",
+        "12.5 W",
+        "8 W"
+      ],
+      "ok": 3,
+      "why": "0.80 × 10 = 8.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Per un’aletta a spillo cilindrica, m² vale…",
+      "opts": [
+        "hk/D",
+        "4h/(kD)",
+        "2h/(kD²)",
+        "kD/(4h)"
+      ],
+      "ok": 1,
+      "why": "hP/(kA<sub>c</sub>) con P = πD e A<sub>c</sub> = πD²/4.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Quale materiale dà l’efficienza più alta a parità di forma e h?",
+      "opts": [
+        "La plastica",
+        "L’acciaio inox",
+        "Il vetro",
+        "Il rame"
+      ],
+      "ok": 3,
+      "why": "Un k più alto dà un m più piccolo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Un’aletta a spillo ha 4 mm di diametro, k = 160 W/(m·K) e h = 40 W/(m²·K). Il suo m è circa…",
+      "opts": [
+        "4.0 m⁻¹",
+        "15.8 m⁻¹",
+        "63 m⁻¹",
+        "250 m⁻¹"
+      ],
+      "ok": 1,
+      "why": "√(4 × 40/(160 × 0.004)) = √250.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "L’isolante di un tubo ha una resistenza di 2.5 K/W per metro con 50 K ai suoi capi. La perdita per metro è…",
+      "opts": [
+        "0.05 W",
+        "125 W",
+        "20 W",
+        "47.5 W"
+      ],
+      "ok": 2,
+      "why": "50/2.5 = 20.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Perché il motore di una moto ha alette all’esterno?",
+      "opts": [
+        "Rendono il motore più leggero",
+        "Riparano dalla pioggia",
+        "Scaldano il carburante",
+        "L’aria ha un h basso, quindi più area aiuta"
+      ],
+      "ok": 3,
+      "why": "Il gas caldo all’interno non ha bisogno di questo aiuto.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Per il calore che attraversa un guscio sferico, la resistenza contiene…",
+      "opts": [
+        "solo L/A",
+        "1/r₁ − 1/r₂",
+        "r₁ + r₂",
+        "ln(r₂/r₁)"
+      ],
+      "ok": 1,
+      "why": "Integrando 1/r² si ottiene 1/r.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Un dissipatore ha 10 alette che smaltiscono 1.5 W ciascuna. Trascurando la base nuda, asporta…",
+      "opts": [
+        "150 W",
+        "6.7 W",
+        "1.5 W",
+        "15 W"
+      ],
+      "ok": 3,
+      "why": "10 × 1.5 = 15.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Nell’equazione dell’aletta, che cosa descrive il perimetro P?",
+      "opts": [
+        "Il bordo da cui il calore esce per convezione",
+        "La pressione dell’aria",
+        "La potenza termica alla base",
+        "La massa dell’aletta"
+      ],
+      "ok": 0,
+      "why": "P per una piccola lunghezza dà l’area a contatto con il fluido.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Due tubi hanno lo stesso spessore di isolante e lo stesso k. Rispetto al tubo largo, quello sottile ha…",
+      "opts": [
+        "nessuna resistenza",
+        "la stessa resistenza per metro",
+        "una resistenza più alta per metro",
+        "una resistenza più bassa per metro"
+      ],
+      "ok": 2,
+      "why": "ln(r₂/r₁) è maggiore quando r₁ è piccolo.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "L’eccesso di temperatura di un’aletta è massimo in questo punto:",
+      "opts": [
+        "base",
+        "bordo",
+        "centro",
+        "punta"
+      ],
+      "ok": 0,
+      "why": "Il calore entra dalla base e si perde lungo il percorso.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Raddoppiare h su un’aletta moltiplica m per…",
+      "opts": [
+        "4",
+        "2",
+        "1.41",
+        "0.5"
+      ],
+      "ok": 2,
+      "why": "m cresce come la radice quadrata di h.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    },
+    {
+      "type": "mc",
+      "topic": "Cilindri, sfere e alette",
+      "q": "Il dissipatore di un chip ha una resistenza di 2 K/W e il chip produce 15 W. Di quanto la base del dissipatore supera l’aria?",
+      "opts": [
+        "30 K",
+        "17 K",
+        "13 K",
+        "7.5 K"
+      ],
+      "ok": 0,
+      "why": "15 × 2 = 30.",
+      "src": "https://ahtt.mit.edu/",
+      "srcName": "A Heat Transfer Textbook, Chapters 2 and 4"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Resistenza di una parete cilindrica",
+      "b": "R = ln(r₂/r₁)/(2πkL)."
+    },
+    {
+      "f": "Resistenza di un guscio sferico",
+      "b": "R = (1/r₁ − 1/r₂)/(4πk)."
+    },
+    {
+      "f": "Raggio critico di un cilindro",
+      "b": "r<sub>cr</sub> = k/h."
+    },
+    {
+      "f": "Sotto il raggio critico",
+      "b": "Più isolante significa più perdita di calore."
+    },
+    {
+      "f": "Parametro d’aletta",
+      "b": "m = √(hP/(kA<sub>c</sub>))."
+    },
+    {
+      "f": "m per uno spillo cilindrico",
+      "b": "√(4h/(kD))."
+    },
+    {
+      "f": "m per un’aletta piana e larga",
+      "b": "√(2h/(kt))."
+    },
+    {
+      "f": "Efficienza di un’aletta",
+      "b": "η = tanh(mL)/(mL)."
+    },
+    {
+      "f": "Calore di un’aletta",
+      "b": "q = ηhA<sub>f</sub> θ<sub>b</sub>."
+    },
+    {
+      "f": "θ<sub>b</sub>",
+      "b": "Temperatura della base meno temperatura del fluido."
+    },
+    {
+      "f": "Lato migliore per le alette",
+      "b": "Il lato con h basso, di solito un gas."
+    },
+    {
+      "f": "Migliori materiali per alette",
+      "b": "k alto: rame e alluminio."
+    },
+    {
+      "f": "Aletta più lunga",
+      "b": "Più area, efficienza più bassa."
+    },
+    {
+      "f": "Profilo nella parete di un tubo",
+      "b": "Logaritmico."
+    },
+    {
+      "f": "Isolante di un tubo, da 50 a 100 mm, k = 0.04",
+      "b": "2.758 K/W per metro."
+    },
+    {
+      "f": "Spillo di alluminio di 5 mm, lungo 20 mm, h = 50",
+      "b": "η = 0.974."
+    },
+    {
+      "f": "La stessa aletta con un eccesso di 50 K",
+      "b": "Smaltisce 0.765 W."
+    },
+    {
+      "f": "Raggio critico, k = 0.04 e h = 8",
+      "b": "5 mm."
+    },
+    {
+      "f": "Il dissipatore in una riga",
+      "b": "Molte alette che condividono una base."
+    },
+    {
+      "f": "Radiatore di un’auto",
+      "b": "Alette sul lato aria, liquido refrigerante nei tubi."
+    }
+  ]
+}

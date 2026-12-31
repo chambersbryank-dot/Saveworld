@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "La interpolación se diferencia del ajuste porque la curva…",
+      "opts": [
+        "ignora el último dato",
+        "tiene la menor pendiente posible",
+        "pasa por todos los datos",
+        "siempre es una recta"
+      ],
+      "ok": 2,
+      "why": "Un ajuste solo tiene que pasar cerca de los puntos.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Tus datos de laboratorio son ruidosos. ¿Cuál es la mejor herramienta?",
+      "opts": [
+        "Interpolación de Lagrange de todos los puntos",
+        "Bisección",
+        "Un polinomio interpolador de grado alto",
+        "Un ajuste por mínimos cuadrados"
+      ],
+      "ok": 3,
+      "why": "La interpolación reproduciría el ruido.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "T = 20 °C en x = 0 y 30 °C en x = 4 m. La interpolación lineal en x = 1 m da…",
+      "opts": [
+        "25.0 °C",
+        "27.5 °C",
+        "21.0 °C",
+        "22.5 °C"
+      ],
+      "ok": 3,
+      "why": "20 + (1/4) × 10 = 22.5.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "¿Cuál es el mayor grado necesario para un polinomio por 5 puntos con valores de x distintos?",
+      "opts": [
+        "10",
+        "5",
+        "4",
+        "6"
+      ],
+      "ok": 2,
+      "why": "Exactamente un polinomio de grado 4 o menor pasa por ellos.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "El fenómeno de Runge es…",
+      "opts": [
+        "la convergencia lenta de la bisección",
+        "oscilaciones violentas cerca de los extremos de un intervalo",
+        "el crecimiento del error en los pasos de tiempo",
+        "la pérdida de cifras en una resta"
+      ],
+      "ok": 1,
+      "why": "Aparece con polinomios de grado alto en puntos equiespaciados.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Un spline cúbico está hecho de…",
+      "opts": [
+        "rectas entre los puntos",
+        "una sola cúbica por todos los puntos",
+        "trozos cúbicos unidos suavemente",
+        "tres parábolas"
+      ],
+      "ok": 2,
+      "why": "La pendiente y la curvatura coinciden donde se unen los trozos.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Los mínimos cuadrados eligen los coeficientes que minimizan…",
+      "opts": [
+        "la pendiente de la recta",
+        "el mayor valor de los datos",
+        "el número de datos",
+        "la suma de los residuos al cuadrado"
+      ],
+      "ok": 3,
+      "why": "Elevar al cuadrado trata igual las desviaciones por encima y por debajo.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Las ecuaciones normales son…",
+      "opts": [
+        "AᵀA c = Aᵀy",
+        "AAᵀ = y",
+        "A c = 0",
+        "c = A y"
+      ],
+      "ok": 0,
+      "why": "Salen de igualar a cero la derivada de la suma de cuadrados.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Una recta ajustada es CO₂ = 317 + 1.6t, con t en años y CO₂ en ppm. Las unidades de 1.6 son…",
+      "opts": [
+        "ppm por año",
+        "años por ppm",
+        "ppm",
+        "sin unidades"
+      ],
+      "ok": 0,
+      "why": "Una pendiente es un cambio de y por cada unidad de x.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Los residuos de un ajuste con una recta forman una U clara. ¿Qué sugiere eso?",
+      "opts": [
+        "Los datos se curvan y necesitan otro término",
+        "Los datos no contienen ruido",
+        "El ajuste es el mejor posible",
+        "La pendiente debería ser cero"
+      ],
+      "ok": 0,
+      "why": "Un patrón en los residuos significa que al modelo le falta algo.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Los datos son 5, 7, 9 y el modelo da 5, 8, 9. La suma de los residuos al cuadrado es…",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "ok": 0,
+      "why": "Solo falla el punto del medio, por 1.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Usar un ajuste para predecir más allá del rango de los datos se llama…",
+      "opts": [
+        "pivoteo",
+        "extrapolación",
+        "cuadratura",
+        "interpolación"
+      ],
+      "ok": 1,
+      "why": "Es más arriesgado, porque nada comprueba la curva allí.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Las medias anuales de NOAA subieron de 390.10 ppm (2010) a 414.21 ppm (2020). El crecimiento medio fue de…",
+      "opts": [
+        "24.1 ppm por año",
+        "1.61 ppm por año",
+        "2.41 ppm por año",
+        "4.02 ppm por año"
+      ],
+      "ok": 2,
+      "why": "24.11 ppm en 10 años.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "¿Por qué una recta ajustada a 1960–2020 da muy poco CO₂ para 2025?",
+      "opts": [
+        "El CO₂ bajó después de 2020",
+        "El ritmo de crecimiento ha ido en aumento",
+        "Los datos se redondearon",
+        "La recta pasa por todos los puntos"
+      ],
+      "ok": 1,
+      "why": "Una recta tiene una pendiente constante, pero el registro se curva hacia arriba.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "¿Cuántas ecuaciones normales necesita un ajuste cuadrático?",
+      "opts": [
+        "3",
+        "2",
+        "6",
+        "Una por cada dato"
+      ],
+      "ok": 0,
+      "why": "Una por cada coeficiente.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Para ajustar y = Ce^(kt) con una recta, grafica…",
+      "opts": [
+        "1/y frente a t",
+        "ln y frente a t",
+        "y² frente a t",
+        "y frente a t²"
+      ],
+      "ok": 1,
+      "why": "ln y = ln C + kt.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "¿Por qué los buenos programas usan una factorización QR en ajustes de grado alto?",
+      "opts": [
+        "Las ecuaciones normales no tienen solución",
+        "QR hace cero los residuos",
+        "Las ecuaciones normales están mal condicionadas",
+        "QR no necesita datos"
+      ],
+      "ok": 2,
+      "why": "Formar AᵀA eleva al cuadrado el número de condición.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "En la forma de Lagrange, el polinomio base del punto i vale…",
+      "opts": [
+        "0 en x<sub>i</sub> y 1 en los demás puntos",
+        "la pendiente en x<sub>i</sub>",
+        "el promedio de todos los valores de x",
+        "1 en x<sub>i</sub> y 0 en los demás puntos"
+      ],
+      "ok": 3,
+      "why": "Por eso la suma ponderada pasa por todos los puntos.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Añadir términos a un ajuste siempre baja la suma de cuadrados con los mismos datos. ¿Por qué eso no siempre es mejor?",
+      "opts": [
+        "Las ecuaciones normales desaparecen",
+        "La curva puede empezar a seguir el ruido",
+        "La computadora se queda enseguida sin cifras",
+        "La pendiente pierde sus unidades"
+      ],
+      "ok": 1,
+      "why": "Esto se llama sobreajuste y empeora las predicciones.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    },
+    {
+      "type": "mc",
+      "topic": "Interpolación, splines y ajuste por mínimos cuadrados",
+      "q": "Una interpolación lineal entre 2010 y 2020 da 402.16 ppm para 2015. La media de NOAA es 401.01 ppm. El registro es…",
+      "opts": [
+        "descendente",
+        "una línea recta",
+        "curvado hacia abajo",
+        "curvado hacia arriba"
+      ],
+      "ok": 3,
+      "why": "Una cuerda queda por encima de una curva que se dobla hacia arriba.",
+      "src": "https://phet.colorado.edu/en/simulations/least-squares-regression",
+      "srcName": "PhET: Least-Squares Regression"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula de la interpolación lineal",
+      "b": "y = y₀ + (x − x₀)(y₁ − y₀)/(x₁ − x₀)."
+    },
+    {
+      "f": "Interpolación",
+      "b": "Una curva que pasa exactamente por los datos."
+    },
+    {
+      "f": "Ajuste por mínimos cuadrados",
+      "b": "Una curva que minimiza la suma de los residuos al cuadrado."
+    },
+    {
+      "f": "Residuo de un dato",
+      "b": "Valor medido menos valor del modelo."
+    },
+    {
+      "f": "Ecuaciones normales",
+      "b": "AᵀA c = Aᵀy."
+    },
+    {
+      "f": "Fenómeno de Runge",
+      "b": "Oscilaciones violentas de una interpolación de grado alto cerca de los extremos."
+    },
+    {
+      "f": "Spline cúbico",
+      "b": "Trozos cúbicos con pendiente y curvatura coincidentes."
+    },
+    {
+      "f": "Polinomio por n + 1 puntos",
+      "b": "Exactamente uno de grado n o menor."
+    },
+    {
+      "f": "Extrapolación",
+      "b": "Usar un modelo fuera del rango de sus datos."
+    },
+    {
+      "f": "Patrón en los residuos",
+      "b": "Al modelo le falta algo."
+    },
+    {
+      "f": "Pendiente de la recta de CO₂ de 1960–2020",
+      "b": "1.613 ppm por año."
+    },
+    {
+      "f": "Predicción de la recta para 2025",
+      "b": "415.0 ppm; NOAA midió 427.35."
+    },
+    {
+      "f": "Predicción de la cuadrática para 2025",
+      "b": "426.0 ppm."
+    },
+    {
+      "f": "Media anual de Mauna Loa, 1960",
+      "b": "316.91 ppm."
+    },
+    {
+      "f": "Media anual de Mauna Loa, 2025",
+      "b": "427.35 ppm."
+    },
+    {
+      "f": "Quién inició el registro de Mauna Loa",
+      "b": "C. David Keeling de Scripps, en marzo de 1958."
+    },
+    {
+      "f": "Ajustar una exponencial",
+      "b": "Ajustar una recta a ln y."
+    },
+    {
+      "f": "Sobreajuste",
+      "b": "Un modelo con tantos términos que sigue el ruido."
+    },
+    {
+      "f": "Polinomio base de Lagrange",
+      "b": "1 en su propio punto y 0 en todos los demás."
+    },
+    {
+      "f": "Mejor que las ecuaciones normales en ajustes difíciles",
+      "b": "Una factorización QR."
+    }
+  ]
+}

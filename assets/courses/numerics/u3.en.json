@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Gaussian elimination turns Ax = b into…",
+      "opts": [
+        "a symmetric system",
+        "an upper-triangular system",
+        "a diagonal system of eigenvalues",
+        "a system with fewer unknowns"
+      ],
+      "ok": 1,
+      "why": "Back substitution then solves it from the bottom up.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Doubling n multiplies the cost of elimination on a large dense matrix by about…",
+      "opts": [
+        "8",
+        "16",
+        "4",
+        "2"
+      ],
+      "ok": 0,
+      "why": "The cost grows like n³.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Tripling n multiplies the cost of elimination on a large dense matrix by about…",
+      "opts": [
+        "9",
+        "81",
+        "27",
+        "3"
+      ],
+      "ok": 2,
+      "why": "3³ = 27.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Partial pivoting chooses the pivot as…",
+      "opts": [
+        "the smallest entry in the row",
+        "the first nonzero entry",
+        "the diagonal entry as it stands",
+        "the entry of largest size in the column"
+      ],
+      "ok": 3,
+      "why": "Large pivots keep the multipliers at or below 1 in size.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Why is LU useful when many right-hand sides share one matrix?",
+      "opts": [
+        "It removes the need to solve",
+        "The costly factorization is done once",
+        "It changes the condition number",
+        "It makes the matrix smaller"
+      ],
+      "ok": 1,
+      "why": "Each new right-hand side costs only two triangular solves.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Solving with ready-made L and U factors costs about…",
+      "opts": [
+        "n",
+        "2n²",
+        "2n³/3",
+        "n!"
+      ],
+      "ok": 1,
+      "why": "Each triangular solve takes about n² operations.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "With row swaps, the factorization is written…",
+      "opts": [
+        "PA = LU",
+        "A = PL",
+        "A = U",
+        "LU = 0"
+      ],
+      "ok": 0,
+      "why": "P records the order of the rows.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "A matrix has κ = 10⁶. In 16-digit arithmetic, you can count on about how many digits?",
+      "opts": [
+        "6",
+        "16",
+        "10",
+        "22"
+      ],
+      "ok": 2,
+      "why": "16 − 6 = 10.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "The condition number of the identity matrix in the 2-norm is…",
+      "opts": [
+        "10",
+        "infinite",
+        "1",
+        "0"
+      ],
+      "ok": 2,
+      "why": "It passes errors through without making them larger.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "What does a large condition number tell you?",
+      "opts": [
+        "The system has no solution",
+        "Small data errors can grow a lot",
+        "Elimination will take longer",
+        "The matrix is very large"
+      ],
+      "ok": 1,
+      "why": "It measures sensitivity, not cost.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "b has a relative error of 10⁻⁴ and κ = 100. The relative error in x is at most about…",
+      "opts": [
+        "10⁻²",
+        "10⁻⁴",
+        "1",
+        "10⁻⁶"
+      ],
+      "ok": 0,
+      "why": "100 × 10⁻⁴ = 10⁻².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "The best way to solve one linear system on a computer is to…",
+      "opts": [
+        "compute every determinant",
+        "guess and check each unknown",
+        "compute the inverse and multiply",
+        "factor the matrix and solve"
+      ],
+      "ok": 3,
+      "why": "The inverse costs more and is usually less accurate.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Row 1 is (2, 1) and row 2 is (6, 5). Which multiplier clears the 6?",
+      "opts": [
+        "1/3",
+        "2",
+        "3",
+        "5"
+      ],
+      "ok": 2,
+      "why": "6/2 = 3, then row 2 − 3 × row 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Solve 2x + y = 5, 3y = 9 by back substitution. x is…",
+      "opts": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "y = 3, then x = (5 − 3)/2 = 1.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "A 2,000-unknown dense solve takes 1 s. On the same machine, 4,000 unknowns take about…",
+      "opts": [
+        "4 s",
+        "8 s",
+        "2 s",
+        "16 s"
+      ],
+      "ok": 1,
+      "why": "Twice the unknowns, 2³ times the work.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "What happens to 0.001 times the identity matrix?",
+      "opts": [
+        "Tiny determinant, but κ = 1",
+        "Tiny determinant and huge κ",
+        "Zero determinant",
+        "It cannot be inverted"
+      ],
+      "ok": 0,
+      "why": "Scaling a matrix does not change its condition number.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "A zero appears in the pivot position. What should you do?",
+      "opts": [
+        "Replace it with machine epsilon",
+        "Delete the column",
+        "Divide by it anyway",
+        "Swap in a row with a nonzero entry"
+      ],
+      "ok": 3,
+      "why": "If the whole column below is zero too, the matrix is singular.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "How many flops does 2n³/3 give for n = 300?",
+      "opts": [
+        "1.8 × 10⁷",
+        "9.0 × 10⁴",
+        "6.0 × 10⁴",
+        "2.7 × 10⁷"
+      ],
+      "ok": 0,
+      "why": "2 × 300³/3 = 1.8 × 10⁷.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "MODFLOW 6 can combine several tightly coupled models into…",
+      "opts": [
+        "a set of separate hand calculations",
+        "one straight-line fit",
+        "a table of random numbers",
+        "a single system of equations"
+      ],
+      "ok": 3,
+      "why": "The USGS calls this a key feature.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Linear Systems: Gaussian Elimination, LU and Conditioning",
+      "q": "Which quantity is the residual of a computed solution?",
+      "opts": [
+        "A⁻¹ − A",
+        "κ(A)",
+        "x − b",
+        "b − Ax"
+      ],
+      "ok": 3,
+      "why": "It shows how well the equations are met.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Gaussian elimination",
+      "b": "Row operations that make a system upper triangular."
+    },
+    {
+      "f": "Back substitution",
+      "b": "Solving an upper-triangular system from the last row up."
+    },
+    {
+      "f": "Cost of elimination",
+      "b": "About 2n³/3 flops for large n."
+    },
+    {
+      "f": "Cost of two triangular solves",
+      "b": "About 2n² flops."
+    },
+    {
+      "f": "LU factorization",
+      "b": "A = LU, or PA = LU with row swaps."
+    },
+    {
+      "f": "Partial pivoting rule",
+      "b": "Use the entry of largest size in the column as the pivot."
+    },
+    {
+      "f": "Condition number formula",
+      "b": "κ(A) = ‖A‖ ‖A⁻¹‖."
+    },
+    {
+      "f": "Digits you can lose",
+      "b": "Up to about log₁₀ κ."
+    },
+    {
+      "f": "Smallest possible 2-norm condition number",
+      "b": "1."
+    },
+    {
+      "f": "Doubling n in elimination",
+      "b": "8 times the work."
+    },
+    {
+      "f": "Multiplier",
+      "b": "Entry to clear divided by the pivot."
+    },
+    {
+      "f": "Why not use the inverse",
+      "b": "It costs more and is usually less accurate than factoring."
+    },
+    {
+      "f": "Singular matrix",
+      "b": "A matrix with no inverse."
+    },
+    {
+      "f": "Small determinant",
+      "b": "Not a test for ill-conditioning; use κ."
+    },
+    {
+      "f": "κ for [[1, 1], [1, 1.0001]]",
+      "b": "About 40,002."
+    },
+    {
+      "f": "Flop",
+      "b": "One floating-point operation."
+    },
+    {
+      "f": "Upper-triangular matrix",
+      "b": "Every entry below the diagonal is 0."
+    },
+    {
+      "f": "Cost for n = 1000",
+      "b": "About 6.67 × 10⁸ flops."
+    },
+    {
+      "f": "Error bound for x",
+      "b": "κ times the relative error in b."
+    },
+    {
+      "f": "MODFLOW 6 parallel map run",
+      "b": "256 coupled model domains on 256 cores."
+    }
+  ]
+}

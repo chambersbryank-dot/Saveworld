@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "X הוא 1 בסיכוי 0.3 ו־0 אחרת. ⁦E[X]⁩ הוא…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦1⁩",
+        "⁦0.7⁩",
+        "⁦0.21⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 × 0.3 + 0 × 0.7 = 0.3.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "ההסתברויות בפונקציית הסתברות חייבות…",
+      "opts": [
+        "להסתכם ב־1",
+        "לגדול עם x",
+        "להסתכם בממוצע",
+        "להיות שוות כולן"
+      ],
+      "ok": 0,
+      "why": "אחד הערכים חייב להתקבל.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "התוחלת של הטלה אחת של קובייה הוגנת היא…",
+      "opts": [
+        "⁦3.5⁩",
+        "⁦4⁩",
+        "⁦6⁩",
+        "⁦3⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(1 + 2 + 3 + 4 + 5 + 6)/6 = 3.5⁩, ערך שאף הטלה אינה יכולה להראות.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "לבינומית ⁦n = 20⁩ ו־⁦p = 0.3⁩. הממוצע שלה הוא…",
+      "opts": [
+        "⁦4.2⁩",
+        "⁦0.3⁩",
+        "⁦6⁩",
+        "⁦14⁩"
+      ],
+      "ok": 2,
+      "why": "⁦np = 6.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "לבינומית ⁦n = 20⁩ ו־⁦p = 0.3⁩. השונות שלה היא…",
+      "opts": [
+        "⁦1.8⁩",
+        "⁦4.2⁩",
+        "⁦6⁩",
+        "⁦2.05⁩"
+      ],
+      "ok": 1,
+      "why": "⁦np(1 − p) = 4.2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "מה דורש מודל בינומי?",
+      "opts": [
+        "לפחות 30 ניסויים",
+        "ערכים שיכולים להיות כל מספר ממשי",
+        "מספר קבוע של ניסויים בלתי תלויים",
+        "קצב קבוע לאורך הזמן"
+      ],
+      "ok": 2,
+      "why": "לכל ניסוי צריך להיות גם אותו סיכוי להצלחה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "למשתנה פואסון ממוצע 9. סטיית התקן שלו היא…",
+      "opts": [
+        "⁦81⁩",
+        "⁦9⁩",
+        "⁦4.5⁩",
+        "⁦3⁩"
+      ],
+      "ok": 3,
+      "why": "השונות שווה לממוצע, ולכן ⁦σ = √9 = 3⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "למשתנה פואסון ממוצע ⁦2. P(X = 0)⁩ הוא…",
+      "opts": [
+        "⁦0.135⁩",
+        "⁦0.5⁩",
+        "⁦0.271⁩",
+        "⁦0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦e⁻² = 0.135.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "מפולות קרקע קורות בממוצע 2 פעמים בשנה ומתפלגות פואסון. המספר הממוצע ב־6 חודשים הוא…",
+      "opts": [
+        "⁦2⁩",
+        "⁦0.5⁩",
+        "⁦4⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "הממוצע הוא הקצב כפול אורך פרק הזמן.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "איזו ספירה סביר ביותר שתהיה קרובה להתפלגות פואסון?",
+      "opts": [
+        "גובה העצים בחלקה",
+        "מספר ה״עץ״ ב־10 הטלות מטבע",
+        "מספר הפגמים בקרב 5 חלקים בדיוק",
+        "מספר המטאורים שנראים בשעה בלילה בהיר"
+      ],
+      "ok": 3,
+      "why": "אירועים בלתי תלויים בקצב קבוע בפרק זמן קבוע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "מודל פואסון נכשל ברעידות משנה בעיקר כי…",
+      "opts": [
+        "האירועים גורמים זה לזה",
+        "הממוצע אינו מספר שלם",
+        "הן קטנות מכדי לספור אותן",
+        "אין מספר קבוע של ניסויים"
+      ],
+      "ok": 0,
+      "why": "המודל דורש אירועים בלתי תלויים בקצב קבוע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "מתי פואסון מקרבת היטב בינומית?",
+      "opts": [
+        "כאשר n קטן ו־p קרוב ל־0.5",
+        "רק כאשר np גדול מ־30",
+        "כאשר n גדול ו־p קטן",
+        "כאשר n ו־p שניהם גדולים"
+      ],
+      "ok": 2,
+      "why": "השתמשו ב־⁦λ = np⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "לאירוע של 5% בשנה יש, במודל הגאומטרי, המתנה ממוצעת של…",
+      "opts": [
+        "95 שנים",
+        "20 שנים",
+        "5 שנים",
+        "19 שנים"
+      ],
+      "ok": 1,
+      "why": "⁦1/0.05 = 20.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "במודל הגאומטרי, השנה הסבירה ביותר לאירוע הראשון היא…",
+      "opts": [
+        "זו ששווה להמתנה הממוצעת",
+        "האחרונה",
+        "הראשונה",
+        "כל השנים במידה שווה"
+      ],
+      "ok": 2,
+      "why": "⁦P⁩(ראשון בשנה k) = ⁦(1 − p)^(k − 1) p⁩, שרק יורד עם k.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "אפשר לחשב את ⁦Var(X)⁩ בתור…",
+      "opts": [
+        "⁦E[X − μ]⁩",
+        "⁦E[X²] − (E[X])²⁩",
+        "⁦E[X]² − E[X²]⁩",
+        "⁦√E[X²]⁩"
+      ],
+      "ok": 1,
+      "why": "ממוצע הריבועים פחות ריבוע הממוצע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "⁦E[3X + 2]⁩ שווה ל…",
+      "opts": [
+        "⁦E[X] + 5⁩",
+        "⁦9E[X] + 2⁩",
+        "⁦3E[X]⁩",
+        "⁦3E[X] + 2⁩"
+      ],
+      "ok": 3,
+      "why": "התוחלת ליניארית.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "⁦Var(3X + 2)⁩ שווה ל…",
+      "opts": [
+        "⁦3 Var(X)⁩",
+        "⁦9 Var(X)⁩",
+        "⁦9 Var(X) + 4⁩",
+        "⁦3 Var(X) + 2⁩"
+      ],
+      "ok": 1,
+      "why": "הזזה אינה מוסיפה פיזור, וגורם של 3 מועלה בריבוע.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "מטילים מטבע הוגן 4 פעמים. הסיכוי לקבל ״עץ״ בדיוק 2 פעמים הוא…",
+      "opts": [
+        "⁦1/16⁩",
+        "⁦3/8⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 1,
+      "why": "⁦C(4, 2)/2⁴ = 6/16 = 3/8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "ב־9 תחזיות בלתי תלויות, הסיכוי שכל 9 ייפלו בתוך עיגולי שני השלישים שלהן הוא בערך…",
+      "opts": [
+        "⁦67%⁩",
+        "⁦27%⁩",
+        "⁦6%⁩",
+        "⁦2.6%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦(2/3)⁹ = 0.026.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "משתנים מקריים בדידים: בינומי ופואסון",
+      "q": "חרוט ההוריקן מראה את המסלול הסביר של…",
+      "opts": [
+        "האזור שיוצף",
+        "האזור עם רוחות מזיקות",
+        "מרכז הסופה",
+        "כל הסופות באותה עונה"
+      ],
+      "ok": 2,
+      "why": "רוח, גשם ונחשול סערה מגיעים לעתים קרובות הרבה מעבר לחרוט.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "משתנה מקרי",
+      "b": "כלל שנותן מספר לכל תוצאה."
+    },
+    {
+      "f": "פונקציית הסתברות",
+      "b": "⁦p(x) = P(X = x)⁩ לכל ערך אפשרי. הערכים מסתכמים ב־1."
+    },
+    {
+      "f": "נוסחת התוחלת",
+      "b": "⁦E[X] = Σ x p(x).⁩"
+    },
+    {
+      "f": "קיצור דרך לשונות",
+      "b": "⁦E[X²] − (E[X])².⁩"
+    },
+    {
+      "f": "משתנה ברנולי",
+      "b": "1 בסיכוי p ו־0 בסיכוי ⁦1 − p⁩."
+    },
+    {
+      "f": "ארבעה תנאים לבינומית",
+      "b": "n קבוע, שתי תוצאות, אותו p וניסויים בלתי תלויים."
+    },
+    {
+      "f": "הסתברות בינומית",
+      "b": "⁦C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ.⁩"
+    },
+    {
+      "f": "ממוצע ושונות של בינומית",
+      "b": "np ו־⁦np(1 − p)⁩."
+    },
+    {
+      "f": "הסתברות פואסון",
+      "b": "⁦e^(−λ)λᵏ/k!.⁩"
+    },
+    {
+      "f": "ממוצע ושונות של פואסון",
+      "b": "שניהם שווים ל־λ."
+    },
+    {
+      "f": "⁦P⁩(אין אירועים) במודל פואסון",
+      "b": "⁦e^(−λ).⁩"
+    },
+    {
+      "f": "תנאים לספירת פואסון",
+      "b": "אירועים בלתי תלויים בקצב ממוצע קבוע."
+    },
+    {
+      "f": "משתנה גאומטרי",
+      "b": "מספר הניסויים עד ההצלחה הראשונה, כולל אותה."
+    },
+    {
+      "f": "הממוצע של ההתפלגות הגאומטרית",
+      "b": "⁦1/p.⁩"
+    },
+    {
+      "f": "⁦P⁩(הצלחה ראשונה בניסוי k)",
+      "b": "⁦(1 − p)^(k − 1) p.⁩"
+    },
+    {
+      "f": "פואסון במקום בינומית",
+      "b": "n גדול, p קטן, ⁦λ = np⁩."
+    },
+    {
+      "f": "⁦E[aX + b]⁩",
+      "b": "⁦aE[X] + b.⁩"
+    },
+    {
+      "f": "⁦Var(aX + b)⁩",
+      "b": "⁦a² Var(X).⁩"
+    },
+    {
+      "f": "התוחלת של קובייה הוגנת",
+      "b": "⁦3.5.⁩"
+    },
+    {
+      "f": "כלל שני השלישים של חרוט ההוריקנים",
+      "b": "כל עיגול מכיל שני שלישים משגיאות התחזית של 5 השנים האחרונות."
+    }
+  ]
+}

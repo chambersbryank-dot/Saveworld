@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "The ideal Δv of a stage depends on its exhaust speed and its…",
+      "opts": [
+        "length",
+        "burn time",
+        "mass ratio",
+        "thrust"
+      ],
+      "ok": 2,
+      "why": "Δv = v<sub>e</sub> ln(m₀/m<sub>f</sub>). Burn time matters only for losses.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "A mass ratio of e = 2.718 gives a Δv equal to…",
+      "opts": [
+        "the exhaust speed",
+        "zero",
+        "the speed of sound",
+        "twice the exhaust speed"
+      ],
+      "ok": 0,
+      "why": "ln e = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Exhaust speed for I<sub>sp</sub> = 300 s is about…",
+      "opts": [
+        "30.6 km/s",
+        "300 m/s",
+        "9.81 km/s",
+        "2.94 km/s"
+      ],
+      "ok": 3,
+      "why": "300 × 9.80665 = 2942 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Specific impulse in seconds means…",
+      "opts": [
+        "the delay before ignition",
+        "the time to reach orbit",
+        "thrust per unit weight flow of propellant",
+        "how long the engine can burn"
+      ],
+      "ok": 2,
+      "why": "Dividing by g₀ is what leaves seconds.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "A stage has m₀ = 100 t and m<sub>f</sub> = 20 t. Its mass ratio is…",
+      "opts": [
+        "80",
+        "120",
+        "5",
+        "0.2"
+      ],
+      "ok": 2,
+      "why": "100/20 = 5.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "A stage with a mass ratio of 5 is what share propellant?",
+      "opts": [
+        "50%",
+        "80%",
+        "20%",
+        "95%"
+      ],
+      "ok": 1,
+      "why": "1 − 1/5 = 0.8.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "To double Δv at the same I<sub>sp</sub>, the mass ratio must be…",
+      "opts": [
+        "halved",
+        "raised by one",
+        "squared",
+        "doubled"
+      ],
+      "ok": 2,
+      "why": "ln(x²) = 2 ln x.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Staging helps mainly because it…",
+      "opts": [
+        "drops empty tanks and engines",
+        "raises the exhaust speed",
+        "cools the engines",
+        "cancels gravity"
+      ],
+      "ok": 0,
+      "why": "Later stages then push less dead mass.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Gravity loss is smaller when the rocket…",
+      "opts": [
+        "spends less time climbing straight up",
+        "launches at night",
+        "carries more payload",
+        "burns more slowly"
+      ],
+      "ok": 0,
+      "why": "It adds up over the time spent fighting gravity.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Drag loss comes mostly from…",
+      "opts": [
+        "orbit insertion",
+        "coasting in space",
+        "stage separation",
+        "the dense lower atmosphere"
+      ],
+      "ok": 3,
+      "why": "Drag grows with air density and with speed squared.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Reaching low Earth orbit takes a Δv of roughly…",
+      "opts": [
+        "3 km/s",
+        "7.7 km/s exactly",
+        "11.2 km/s",
+        "9.3–10 km/s"
+      ],
+      "ok": 3,
+      "why": "About 7.7–7.8 km/s of speed, plus losses, less the boost from Earth’s spin.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "An engine has ṁ = 200 kg/s and v<sub>e</sub> = 3000 m/s. Its thrust is…",
+      "opts": [
+        "15 kN",
+        "6 MN",
+        "600 kN",
+        "60 kN"
+      ],
+      "ok": 2,
+      "why": "200 × 3000 = 600,000 N.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Two stages give 3.5 and 4.6 km/s. The total ideal Δv is…",
+      "opts": [
+        "4.05 km/s",
+        "16.1 km/s",
+        "1.1 km/s",
+        "8.1 km/s"
+      ],
+      "ok": 3,
+      "why": "The Δv values add. The mass ratios multiply.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "An electric thruster has I<sub>sp</sub> = 3000 s and tiny thrust. It suits…",
+      "opts": [
+        "slow transfers in space",
+        "liftoff from Earth",
+        "the first stage of a rocket",
+        "an emergency landing"
+      ],
+      "ok": 0,
+      "why": "It uses little propellant but cannot lift its own weight.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Why does the rocket equation use g₀ even in deep space?",
+      "opts": [
+        "Gravity is the same everywhere",
+        "It only converts units of I<sub>sp</sub>",
+        "It stands for local gravity",
+        "It accounts for drag"
+      ],
+      "ok": 1,
+      "why": "v<sub>e</sub> = I<sub>sp</sub> g₀ is a definition.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "A Δv budget should include…",
+      "opts": [
+        "every planned burn plus a margin",
+        "the payload’s cost",
+        "only the largest burn",
+        "only the launch"
+      ],
+      "ok": 0,
+      "why": "Station-keeping and disposal are easy to forget.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Launching toward the east helps because…",
+      "opts": [
+        "the wind always blows east",
+        "Earth’s surface already moves east",
+        "the Sun rises there",
+        "gravity is weaker there"
+      ],
+      "ok": 1,
+      "why": "The boost is about 465 m/s at the equator.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "Adding payload to a rocket, with the same propellant…",
+      "opts": [
+        "raises the I<sub>sp</sub>",
+        "raises the Δv",
+        "leaves the Δv unchanged",
+        "lowers the Δv"
+      ],
+      "ok": 3,
+      "why": "Both masses grow by the same amount, so their ratio falls.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "NASA’s DART launched on November 24, 2021 (EST) on a…",
+      "opts": [
+        "Saturn V",
+        "SpaceX Falcon 9",
+        "Space Shuttle",
+        "Atlas V"
+      ],
+      "ok": 1,
+      "why": "It left from Vandenberg Space Force Base in California.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    },
+    {
+      "type": "mc",
+      "topic": "Rockets, Δv Budgets and Staging",
+      "q": "NASA gives DART’s collision speed as about 22,530 km/h. In km/s that is about…",
+      "opts": [
+        "0.63",
+        "6.26",
+        "81.1",
+        "22.5"
+      ],
+      "ok": 1,
+      "why": "22,530/3600 = 6.26.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion",
+      "srcName": "OpenStax University Physics Volume 1, 9.7 Rocket propulsion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Tsiolkovsky rocket equation",
+      "b": "Δv = I<sub>sp</sub> g₀ ln(m₀/m<sub>f</sub>)."
+    },
+    {
+      "f": "Exhaust speed from I<sub>sp</sub>",
+      "b": "v<sub>e</sub> = I<sub>sp</sub> g₀."
+    },
+    {
+      "f": "Thrust from mass flow",
+      "b": "F = ṁ v<sub>e</sub>, with the pressure term included in v<sub>e</sub>."
+    },
+    {
+      "f": "Mass ratio",
+      "b": "Mass at ignition/mass at burnout."
+    },
+    {
+      "f": "Propellant fraction",
+      "b": "1 − m<sub>f</sub>/m₀."
+    },
+    {
+      "f": "Mass ratio for a required Δv",
+      "b": "e^(Δv/(I<sub>sp</sub> g₀))."
+    },
+    {
+      "f": "g₀ in the rocket equation",
+      "b": "9.80665 m/s², a fixed constant everywhere."
+    },
+    {
+      "f": "Δv for I<sub>sp</sub> = 300 s and ratio 4",
+      "b": "4.08 km/s."
+    },
+    {
+      "f": "Ratio for 9.4 km/s at 350 s",
+      "b": "15.5, so 93.5% propellant."
+    },
+    {
+      "f": "Reason for staging",
+      "b": "Stop carrying empty tanks and engines."
+    },
+    {
+      "f": "Total Δv of a staged rocket",
+      "b": "The sum of the Δv of each stage."
+    },
+    {
+      "f": "Gravity loss",
+      "b": "Δv spent holding the rocket up while it climbs."
+    },
+    {
+      "f": "Drag loss",
+      "b": "Δv spent pushing through the air."
+    },
+    {
+      "f": "Typical Δv to low orbit",
+      "b": "About 9.3–10 km/s, losses included."
+    },
+    {
+      "f": "Boost from Earth’s spin at the equator",
+      "b": "About 465 m/s for a due-east launch."
+    },
+    {
+      "f": "Mission Δv budget",
+      "b": "All maneuvers added up, plus margin."
+    },
+    {
+      "f": "High I<sub>sp</sub>, low thrust",
+      "b": "Electric propulsion. Efficient but slow."
+    },
+    {
+      "f": "Low I<sub>sp</sub>, high thrust",
+      "b": "Chemical rockets. Needed for launch."
+    },
+    {
+      "f": "Doubling the mass ratio",
+      "b": "Adds v<sub>e</sub> ln 2 to the Δv. It does not double it."
+    },
+    {
+      "f": "DART’s launch vehicle",
+      "b": "SpaceX Falcon 9, November 24, 2021 (EST)."
+    }
+  ]
+}

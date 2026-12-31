@@ -11,7 +11,12 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 SITE = 'https://www.savingplanets.com/'; LANGS = ['en', 'fr', 'es', 'ar', 'it', 'he']
 LOCALE = {'en': 'en_US', 'fr': 'fr_FR', 'es': 'es_ES', 'ar': 'ar_AR', 'it': 'it_IT', 'he': 'he_IL'}
 TWITTER_SITE = '@WeSavingPlanets'
-NOINDEX = {'Project-R.html', '404.html', 'offline.html', 'GLOBE_Review.html'}
+# Pages kept on disk but deliberately out of search (noindex, not in the sitemap). Dec 19 2026: added the archived
+# Careers/Cadets (build-paths.py, Nov 11), Project-Rawane (taken down), Challenge (build-competitive.py builds it noindex),
+# Space_Map and Style_Options (internal), and fixed the old 'Project-R.html' typo, so the post-deploy lint stops
+# reporting them as sitemap-missing / robots / og-missing while still checking that each one carries noindex.
+NOINDEX = {'Project-Rawane.html', '404.html', 'offline.html', 'GLOBE_Review.html', 'Careers.html', 'Cadets.html',
+           'Challenge.html', 'Space_Map.html', 'Style_Options.html'}
 ERROR = {'title-missing', 'title-duplicate', 'desc-missing', 'desc-duplicate', 'hreflang-reciprocity', 'jsonld-invalid'}
 MAIN_TYPES = {'Article', 'NewsArticle', 'BlogPosting', 'WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'FAQPage',
               'LearningResource', 'Course', 'DefinedTermSet', 'SearchResultsPage', 'ItemList', 'Dataset', 'WebApplication'}
@@ -75,7 +80,7 @@ def norm(s): return ' '.join(html.unescape(s or '').replace('\u2019', "'").split
 def main():
     args = sys.argv[1:]
     pages = [p for l in LANGS for p in sorted(glob.glob('*.html' if l == 'en' else f'{l}/*.html'))
-             if not re.match(r'google[0-9a-f]+\.html$', os.path.basename(p))]
+             if not re.match(r'(?:google|yandex_)[0-9a-f]+\.html$', os.path.basename(p))]
     exists = set(pages)
     issues = collections.defaultdict(list)
     def add(k, p, msg=''): issues[k].append(f'{p} {msg}'.strip())
@@ -101,7 +106,10 @@ def main():
         stub = 'http-equiv="refresh"' in raw
         if '9d4cc1c099e74c1e8b66eb937aa58186' not in raw:
             add('beacon-missing', p)
-        if stub or base in NOINDEX:
+        draft = bool(re.search(
+            r'<p class="ts-meta">[^<]*(?:\(draft\)|\(pilot draft\)|Review by a person: pending|fact-checking pending)',
+            raw, re.I))
+        if stub or base in NOINDEX or draft or 'noindex' in rc:
             stats['noindex/redirect'] += 1
             if 'noindex' not in rc: add('robots', p, 'redirect/noindex page should carry noindex')
             if U in sm_urls: add('sitemap-noindex', p)
@@ -158,6 +166,9 @@ def main():
         if img and (w < 1200 or hh < 630): add('og-image-size', p, f'{w}x{hh} declared')
         if img.startswith(SITE):
             f = img[len(SITE):].split('?')[0]
+            if not os.path.exists(f): add('og-image', p, 'file missing ' + f)
+        elif img.startswith('https://media.savingplanets.com/assets/og/'):  # Dec 14: R2 mirror of assets/og/ (r2-og-sync.yml)
+            f = img[len('https://media.savingplanets.com/'):].split('?')[0]
             if not os.path.exists(f): add('og-image', p, 'file missing ' + f)
         if not g1('og:image:alt'): add('og-image-alt', p)
         tw = {m.get('name'): m.get('content', '') for m in soup.find_all('meta') if (m.get('name') or '').startswith('twitter:')}

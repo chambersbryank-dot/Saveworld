@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Que faut-il pour commencer une bissection sur [a, b] ?",
+      "opts": [
+        "f est un polynôme",
+        "f a une dérivée connue",
+        "f est continue et change de signe",
+        "a et b sont tous deux positifs"
+      ],
+      "ok": 2,
+      "why": "Un changement de signe d’une fonction continue signifie qu’une racine est à l’intérieur.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Chaque étape de bissection multiplie la largeur de l’intervalle par…",
+      "opts": [
+        "1/4",
+        "1/2",
+        "1/10",
+        "0.618"
+      ],
+      "ok": 1,
+      "why": "Elle garde la moitié où le signe change.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Combien d’étapes de bissection faut-il à un intervalle de largeur 1 pour passer sous 10⁻³ ?",
+      "opts": [
+        "3",
+        "30",
+        "10",
+        "7"
+      ],
+      "ok": 2,
+      "why": "2¹⁰ = 1024 est la première puissance de 2 au-dessus de 1000.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "La méthode de Newton trouve la valeur suivante là où…",
+      "opts": [
+        "la courbe est la plus haute",
+        "la tangente coupe l’axe des x",
+        "l’intervalle est coupé en deux",
+        "la dérivée seconde est nulle"
+      ],
+      "ok": 1,
+      "why": "Cela donne x − f(x)/f′(x).",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Une étape de Newton sur x² − 9 à partir de x₀ = 4 donne…",
+      "opts": [
+        "3.000",
+        "2.875",
+        "3.5",
+        "3.125"
+      ],
+      "ok": 3,
+      "why": "4 − 7/8 = 3.125.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Près d’une racine simple, l’erreur de Newton passe de 10⁻³ à environ 10⁻⁶, puis à environ…",
+      "opts": [
+        "10⁻⁸",
+        "10⁻⁷",
+        "10⁻⁹",
+        "10⁻¹²"
+      ],
+      "ok": 3,
+      "why": "La convergence quadratique élève à peu près l’erreur au carré à chaque étape.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Quel est le principal avantage de la méthode de la sécante sur celle de Newton ?",
+      "opts": [
+        "Elle n’utilise qu’une valeur de départ",
+        "Elle converge toujours",
+        "Elle n’a pas besoin de la dérivée",
+        "Elle a un ordre plus élevé"
+      ],
+      "ok": 2,
+      "why": "Elle utilise la pente passant par les deux derniers points.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Près d’une racine simple, l’ordre de convergence de la méthode de la sécante est d’environ…",
+      "opts": [
+        "1.618",
+        "1",
+        "2",
+        "3"
+      ],
+      "ok": 0,
+      "why": "Il est entre linéaire et quadratique.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "La méthode de Newton échoue en un point où…",
+      "opts": [
+        "x = 1",
+        "f″(x) = 0",
+        "f(x) = 1",
+        "f′(x) = 0"
+      ],
+      "ok": 3,
+      "why": "L’étape divise par f′(x).",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "L’itération de point fixe x = g(x) converge près de la racine quand…",
+      "opts": [
+        "|g′| > 1 à cet endroit",
+        "|g′| < 1 à cet endroit",
+        "g(0) = 0",
+        "g est une droite"
+      ],
+      "ok": 1,
+      "why": "L’erreur est multipliée par environ |g′| à chaque étape.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Une itération de point fixe a |g′| = 0.5 à la racine. Après 3 étapes de plus, l’erreur est environ quelle fraction de sa taille actuelle ?",
+      "opts": [
+        "1/3",
+        "1/16",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 2,
+      "why": "0.5³ = 1/8.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Quel critère d’arrêt est le plus sûr ?",
+      "opts": [
+        "S’arrêter au premier changement de signe",
+        "Petit pas, petit |f| et nombre d’étapes plafonné",
+        "Un nombre fixe de 5 étapes",
+        "Petit |f| seulement"
+      ],
+      "ok": 1,
+      "why": "Chaque test seul peut être trompé, et le plafond arrête un calcul qui ne se stabilise jamais.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "|f(x)| est minuscule, mais x est loin de la racine. Quelle en est la raison probable ?",
+      "opts": [
+        "f y est très plate",
+        "f y est très raide",
+        "L’ordinateur est en simple précision",
+        "L’intervalle est trop large"
+      ],
+      "ok": 0,
+      "why": "Avec une faible pente, une petite valeur de f peut cacher une grande erreur sur x.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Un solveur sûr utilisé en pratique combine souvent…",
+      "opts": [
+        "la règle de Simpson et des pas d’Euler",
+        "des étapes de Newton avec repli sur la bissection",
+        "deux tableurs différents",
+        "des valeurs au hasard et un arrondi"
+      ],
+      "ok": 1,
+      "why": "Il fait des étapes rapides et garde un intervalle au cas où elles échouent.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Une étape de la sécante sur f(x) = x² − 4 à partir de x₀ = 1 et x₁ = 3 donne…",
+      "opts": [
+        "1.75",
+        "1.50",
+        "2.00",
+        "2.50"
+      ],
+      "ok": 0,
+      "why": "3 − 5 × (3 − 1)/(5 + 3) = 1.75.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Une fonction continue a f(2) = −1 et f(5) = 6. Que sait-on ?",
+      "opts": [
+        "Elle n’a pas de racine sous 2",
+        "Sa racine est en 3.5",
+        "Elle a exactement une racine",
+        "Elle a une racine entre 2 et 5"
+      ],
+      "ok": 3,
+      "why": "Le changement de signe prouve qu’il y a au moins une racine entre les deux.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Combien d’étapes de Newton à partir de x₀ = 1 amènent l’erreur sur √2 sous 10⁻⁵ ?",
+      "opts": [
+        "3",
+        "1",
+        "10",
+        "20"
+      ],
+      "ok": 0,
+      "why": "Les étapes donnent 1.5, 1.41667 et 1.414216.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "MODFLOW-NWT utilise une formulation de Newton-Raphson surtout pour…",
+      "opts": [
+        "les orbites de satellites",
+        "les relevés de température de l’air",
+        "l’écoulement souterrain non confiné",
+        "les vagues de l’océan"
+      ],
+      "ok": 2,
+      "why": "L’épaisseur saturée dépend du niveau d’eau, donc les équations sont non linéaires.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Pour cos x = x, quelle est la première correction de Newton à partir de x₀ = 1 ?",
+      "opts": [
+        "Environ −1.00",
+        "Exactement 0",
+        "Environ +0.25",
+        "Environ −0.25"
+      ],
+      "ok": 3,
+      "why": "x₁ = 0.750364, donc la correction est −0.249636.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    },
+    {
+      "type": "mc",
+      "topic": "Racines d’équations : bissection, Newton et sécante",
+      "q": "Un intervalle de largeur 8 est coupé en deux 4 fois. Sa largeur est maintenant…",
+      "opts": [
+        "0.5",
+        "2",
+        "1",
+        "0.25"
+      ],
+      "ok": 0,
+      "why": "8/2⁴ = 0.5.",
+      "src": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "srcName": "OpenStax Calculus Volume 1, 4.9 Newton’s method"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule du nombre d’étapes de bissection",
+      "b": "n ≥ log₂((b − a)/tol)."
+    },
+    {
+      "f": "Ce que demande la bissection",
+      "b": "Une fonction f continue qui change de signe sur [a, b]."
+    },
+    {
+      "f": "Formule de la méthode de Newton",
+      "b": "x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>)."
+    },
+    {
+      "f": "Convergence quadratique",
+      "b": "L’erreur est à peu près élevée au carré à chaque étape."
+    },
+    {
+      "f": "Ordre de la méthode de la sécante",
+      "b": "Environ 1.618, près d’une racine simple."
+    },
+    {
+      "f": "Idée de la méthode de la sécante",
+      "b": "La méthode de Newton avec la pente passant par les deux derniers points."
+    },
+    {
+      "f": "Itération de point fixe",
+      "b": "Répéter x<sub>n+1</sub> = g(x<sub>n</sub>)."
+    },
+    {
+      "f": "Quand l’itération de point fixe converge",
+      "b": "Quand |g′| < 1 près de la racine."
+    },
+    {
+      "f": "Quand la méthode de Newton peut échouer",
+      "b": "Quand f′ est proche de 0 ou que le départ est loin de la racine."
+    },
+    {
+      "f": "Solveur de Newton sûr",
+      "b": "Étapes de Newton, avec la bissection en repli."
+    },
+    {
+      "f": "Bon critère d’arrêt",
+      "b": "Petit pas, petit |f(x)| et nombre d’étapes plafonné."
+    },
+    {
+      "f": "Étapes de bissection de la largeur 1 à 10⁻⁶",
+      "b": "20."
+    },
+    {
+      "f": "Intervalle d’encadrement",
+      "b": "Un intervalle où f change de signe."
+    },
+    {
+      "f": "Racine de x³ − x − 2",
+      "b": "1.5214."
+    },
+    {
+      "f": "Racine de cos x = x",
+      "b": "0.7391 (radians)."
+    },
+    {
+      "f": "Newton pour √2 à partir de 1",
+      "b": "1.5, 1.41667, 1.414216."
+    },
+    {
+      "f": "Convergence linéaire",
+      "b": "L’erreur diminue d’à peu près le même facteur à chaque étape."
+    },
+    {
+      "f": "Racine simple",
+      "b": "Une racine où f′ n’est pas 0."
+    },
+    {
+      "f": "Gain par étape de bissection",
+      "b": "Un chiffre binaire."
+    },
+    {
+      "f": "MODFLOW-NWT",
+      "b": "Code de l’USGS pour les eaux souterraines, avec une formulation de Newton-Raphson."
+    }
+  ]
+}

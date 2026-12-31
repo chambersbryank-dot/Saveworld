@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "איזו זווית גדלה בקצב קבוע?",
+      "opts": [
+        "האנומליה הממוצעת",
+        "האנומליה האמיתית",
+        "האנומליה האקסצנטרית",
+        "הנטייה"
+      ],
+      "ok": 0,
+      "why": "⁦M = n(t − t<sub>p</sub>)⁩. זה שעון, לא מקום שאפשר להצביע עליו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "משוואת קפלר היא…",
+      "opts": [
+        "⁦E = M − e sin M⁩",
+        "⁦M = E − e sin E⁩",
+        "⁦ν = E − e sin E⁩",
+        "⁦M = E + e cos E⁩"
+      ],
+      "ok": 1,
+      "why": "היא מקשרת זמן, דרך M, למיקום, דרך E.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "במשוואת קפלר הזוויות חייבות להיות ביחידות של…",
+      "opts": [
+        "סיבובים",
+        "מעלות",
+        "שעות",
+        "רדיאנים"
+      ],
+      "ok": 3,
+      "why": "e sin E הוא מספר טהור, ולכן גם E ו־M חייבים להיות כאלה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "עבור ⁦e = 0⁩, שלוש האנומליות…",
+      "opts": [
+        "לא מוגדרות",
+        "כולן אפס",
+        "במרחק ⁦90°⁩ זו מזו",
+        "שוות"
+      ],
+      "ok": 3,
+      "why": "על מעגל, הלוויין עצמו נע בקצב קבוע.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "עם ⁦e = 0.2⁩ ו־⁦E = π/2⁩, ‏M הוא בערך…",
+      "opts": [
+        "⁦0.314 rad⁩",
+        "⁦1.371 rad⁩",
+        "⁦1.771 rad⁩",
+        "⁦1.571 rad⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1.5708 − 0.2 × 1 = 1.371.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "באפואפסיס, M, ‏E ו־ν כולם שווים ל…",
+      "opts": [
+        "⁦π/2⁩",
+        "⁦π⁩",
+        "⁦0⁩",
+        "⁦2π⁩"
+      ],
+      "ok": 1,
+      "why": "האליפסה סימטרית סביב הציר הארוך שלה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "במחצית זמן המחזור, בספירה מהפריאפסיס, הנקודה שבה נמצא הלוויין היא…",
+      "opts": [
+        "⁦ν = 90°⁩",
+        "הצומת העולה",
+        "האפואפסיס",
+        "הפריאפסיס"
+      ],
+      "ok": 2,
+      "why": "שטחים שווים גורמים לשני החצאים להימשך זמן שווה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "התנועה הממוצעת של מסלול שזמן המחזור שלו ⁦6000 s⁩ היא בערך…",
+      "opts": [
+        "⁦1.67 × 10⁻⁴ rad/s⁩",
+        "⁦1.05 rad/s⁩",
+        "⁦6.28 × 10⁻³ rad/s⁩",
+        "⁦1.05 × 10⁻³ rad/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦2π/6000 = 1.047 × 10⁻³.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "מדוע משתמשים בשיטת ניוטון במשוואת קפלר?",
+      "opts": [
+        "M אינו ידוע",
+        "אי אפשר לבודד את E באלגברה",
+        "המסלול אינו סגור",
+        "למשוואה אין פתרון"
+      ],
+      "ok": 1,
+      "why": "E מופיע גם לבדו וגם בתוך סינוס.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "מציאת הזמן מאנומליה אמיתית נתונה דורשת…",
+      "opts": [
+        "שום איטרציה",
+        "מסת הלוויין",
+        "טבלת ערכים",
+        "שיטת ניוטון"
+      ],
+      "ok": 0,
+      "why": "ν נותנת את E, ‏E נותן את M ו־M נותן את t, כל אחד ישירות.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "מציאת המיקום מזמן נתון דורשת…",
+      "opts": [
+        "חילוק אחד בלבד",
+        "פתרון נומרי עבור E",
+        "הנטייה",
+        "שום ידיעה של e"
+      ],
+      "ok": 1,
+      "why": "הכיוון הזה הוא הקשה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "המעבר מהפריאפסיס ל־⁦ν = 90°⁩ נמשך…",
+      "opts": [
+        "מחצית מזמן המחזור",
+        "יותר מרבע מזמן המחזור",
+        "פחות מרבע מזמן המחזור",
+        "בדיוק רבע מזמן המחזור"
+      ],
+      "ok": 2,
+      "why": "הלוויין מהיר ביותר ליד הפריאפסיס. במעגל זה היה בדיוק רבע.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "הנקודה שבה נמדדת האנומליה האקסצנטרית היא…",
+      "opts": [
+        "האפואפסיס",
+        "המוקד",
+        "הלוויין",
+        "מרכז האליפסה"
+      ],
+      "ok": 3,
+      "why": "היא משתמשת במעגל המצויר סביב האליפסה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "כאשר e קטן, ניחוש ראשון טוב עבור E הוא…",
+      "opts": [
+        "⁦E = e⁩",
+        "⁦E = 0⁩",
+        "⁦E = 2π⁩",
+        "⁦E = M⁩"
+      ],
+      "ok": 3,
+      "why": "ההבדל ביניהם הוא לכל היותר e רדיאנים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "אם a מוכפל, התנועה הממוצעת מוכפלת בערך ב…",
+      "opts": [
+        "⁦0.354⁩",
+        "⁦0.5⁩",
+        "⁦0.25⁩",
+        "⁦2.83⁩"
+      ],
+      "ok": 0,
+      "why": "⁦2^(−1.5) = 0.354.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "האנומליה האמיתית מתקבלת מ־E דרך…",
+      "opts": [
+        "נוסחת טנגנס של חצי זווית",
+        "מהירות הבריחה",
+        "החוק השלישי של קפלר",
+        "משוואת הרקטה"
+      ],
+      "ok": 0,
+      "why": "⁦tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "⁦M = 0.6 rad⁩ ו־⁦n = 1.2 × 10⁻³ rad/s⁩. הזמן שעבר מהפריאפסיס הוא…",
+      "opts": [
+        "⁦500 s⁩",
+        "⁦2000 s⁩",
+        "⁦720 s⁩",
+        "⁦0.002 s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦0.6/(1.2 × 10⁻³) = 500.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "לאיזה מסלול ⁦M = E − e sin E⁩ אינה חלה?",
+      "opts": [
+        "מעגל",
+        "מסלול כמעט מעגלי",
+        "היפרבולה",
+        "אליפסה עם ⁦e = 0.9⁩"
+      ],
+      "ok": 2,
+      "why": "בהיפרבולות משתמשים ב־⁦M = e sinh F − F⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "NASA מדדה את השפעת DART בתזמון Dimorphos. זמן המחזור שלו עבר מ־⁦11 h 55 min⁩ ל־⁦11 h 23 min⁩. השינוי הוא…",
+      "opts": [
+        "73 שניות",
+        "12 שעות",
+        "32 דקות",
+        "2 דקות"
+      ],
+      "ok": 2,
+      "why": "⁦715 − 683 = 32.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    },
+    {
+      "type": "mc",
+      "topic": "משוואת קפלר וזמן טיסה",
+      "q": "זמן מחזור קצר יותר אחרי הפגיעה פירושו שהמסלול של Dimorphos נעשה…",
+      "opts": [
+        "היפרבולי",
+        "גדול יותר",
+        "קטן יותר",
+        "ללא שינוי בגודל"
+      ],
+      "ok": 2,
+      "why": "T² פרופורציוני ל־a³.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion",
+      "srcName": "OpenStax University Physics Volume 1, 13.5 Kepler’s laws of planetary motion"
+    }
+  ],
+  "cards": [
+    {
+      "f": "תנועה ממוצעת n",
+      "b": "⁦√(μ/a³)⁩, או ⁦2π/T⁩."
+    },
+    {
+      "f": "אנומליה ממוצעת M",
+      "b": "⁦n(t − t<sub>p</sub>)⁩. היא גדלה בקצב אחיד עם הזמן."
+    },
+    {
+      "f": "משוואת קפלר, לאליפסות",
+      "b": "⁦M = E − e sin E⁩, ברדיאנים."
+    },
+    {
+      "f": "האנומליה האקסצנטרית",
+      "b": "זווית במרכז האליפסה שמקשרת זמן למיקום."
+    },
+    {
+      "f": "מ־E ל־ν",
+      "b": "⁦tan(ν/2) = √((1 + e)/(1 − e)) tan(E/2).⁩"
+    },
+    {
+      "f": "צעד ניוטון למשוואת קפלר",
+      "b": "⁦E ← E − (E − e sin E − M)/(1 − e cos E).⁩"
+    },
+    {
+      "f": "הזמן מהפריאפסיס",
+      "b": "⁦t − t<sub>p</sub> = M/n.⁩"
+    },
+    {
+      "f": "שלושה צעדים מ־ν אל הזמן",
+      "b": "ν ל־E, ‏E ל־M, ‏M ל־t."
+    },
+    {
+      "f": "שלושה צעדים מהזמן אל ν",
+      "b": "t ל־M, ‏M ל־E באיטרציה, E ל־ν."
+    },
+    {
+      "f": "M, ‏E ו־ν בפריאפסיס",
+      "b": "כולם 0."
+    },
+    {
+      "f": "M, ‏E ו־ν באפואפסיס",
+      "b": "כולם π."
+    },
+    {
+      "f": "E עבור ⁦e = 0.3⁩ ו־⁦M = 1 rad⁩",
+      "b": "⁦1.288 rad.⁩"
+    },
+    {
+      "f": "ν עבור אותו E",
+      "b": "⁦1.594 rad⁩, או ⁦91.3°⁩."
+    },
+    {
+      "f": "סדר האנומליות מהפריאפסיס לאפואפסיס",
+      "b": "⁦M < E < ν.⁩"
+    },
+    {
+      "f": "ניחוש ראשון עבור e קטן",
+      "b": "⁦E = M.⁩"
+    },
+    {
+      "f": "הרדיוס מתוך E",
+      "b": "⁦r = a(1 − e cos E).⁩"
+    },
+    {
+      "f": "משוואת קפלר להיפרבולה",
+      "b": "⁦M = e sinh F − F.⁩"
+    },
+    {
+      "f": "הזמן מהפריגאום לאפוגאום",
+      "b": "מחצית מזמן המחזור."
+    },
+    {
+      "f": "כיצד נמדדה ההשפעה של DART",
+      "b": "בתזמון המסלול של Dimorphos מטלסקופים."
+    },
+    {
+      "f": "זמן מחזור קצר יותר, אותו גוף מרכזי",
+      "b": "חצי ציר גדול קטן יותר."
+    }
+  ]
+}

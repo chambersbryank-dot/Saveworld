@@ -3,7 +3,10 @@
 `teacher-sheet-v2-pdf.py --tes` writes next to the PDF in docs/tes/.
 Needs pandoc and python-docx. Usage: python3 scripts/teacher-sheet-tes-docx.py docs/tes/<slug>.html
 Letter page, Arial 11 pt, full-width tables with a repeating header row, and the student pages,
-image cards and Answer Key each starting on a new page (Tes checklist E9a)."""
+image cards and Answer Key each starting on a new page (Tes checklist E9a).
+Dec 16, 2026: Arabic editions (docs/tes/ar/<slug>.html, html lang="ar"): right-to-left paragraphs, tables and
+section, Arabic runs marked right-to-left in Noto Naskh Arabic (Arial for Latin letters and numbers), and the
+left-to-right runs the PDF isolates with <bdi dir="ltr"> kept left-to-right with Unicode LRE/PDF marks."""
 import os, re, subprocess, sys, tempfile
 import docx
 from docx.shared import Pt, Inches, RGBColor
@@ -13,7 +16,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = sys.argv[1]; out = src[:-5] + '.docx'
 html = open(src, encoding='utf8').read().replace('file://' + ROOT + '/', ROOT + '/')
 title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
+AR = bool(re.search(r'<html lang="ar"', html))
+m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
+BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
+if AR:
+    # A plain number (digits, commas, a decimal point) already reads left to right; marking it can break it across lines.
+    # a URL (on its own line in the PDF) becomes one left-to-right run that may break only after "/" or "-" (zero-width space)
+    html = re.sub(r'<span class="ts-url" dir="ltr">(.*?)</span>', lambda m: '\u202a' + m.group(1).replace('<wbr>', '\u200b') + '\u202c', html, flags=re.S)
+    html = re.sub(r'<bdi[^>]*>(.*?)</bdi>', lambda m: m.group(1) if re.fullmatch(r'[\d.,]+', m.group(1)) else '\u202a' + m.group(1) + '\u202c', html, flags=re.S)
 html = re.sub(r'<title>.*?</title>', '', html, flags=re.S)
+# Dec 18, 2026 (owner review of the Phytoplankton and Argo Word files): student writing lines and the Name/Date line
+# become underlined tabs in Word, so every line prints and stays editable (CSS borders and runs of "_" do not carry over well).
+html = re.sub(r'<div class="ts-lines"[^>]*>(.*?)</div>', lambda m: '<p>\u27e6LINE\u27e7</p>' * m.group(1).count('<p>'), html, flags=re.S)
+html = re.sub(r'<p class="ts-namedate">\s*(.*?)\s*_+\s*(?:&nbsp;|\s)*(.*?)\s*_+\s*</p>', lambda m: f'<p>\u27e6ND\u27e7{m.group(1)}\u27e6TAB\u27e7{m.group(2)}\u27e6TAB\u27e7</p>', html, flags=re.S)
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf8') as f: f.write(html); tmp = f.name
 raw = tmp[:-5] + '.docx'
 subprocess.run(['pandoc', tmp, '-f', 'html', '-t', 'docx', '-o', raw, '--resource-path=' + ROOT], check=True)
@@ -33,16 +48,28 @@ for name, size in (('Heading 1', 20), ('Heading 2', 16), ('Heading 3', 14), ('He
     if st is not None:
         st.font.name = 'Arial'; st.font.size = Pt(size); st.font.bold = True; st.font.italic = False
         st.font.color.rgb = RGBColor(0x0B, 0x3D, 0x5C); st.paragraph_format.keep_with_next = True
+if AR:
+    # Dec 16 2026 (review of #772): blank writing lines just before a page break can spill onto a page of their own and leave
+    # it blank (Copernicus page 5, Coral page 6). Drop the empty paragraphs right before each new student page, answer key or card page.
+    ps = D.paragraphs
+    for i, p in enumerate(ps):
+        if p.style.name.startswith('Heading') and p.text.strip().strip('\u202a\u202c') in BREAKS:
+            k = i - 1
+            while k >= 0 and not ps[k].text.replace('\xa0', '').replace('\u27e6LINE\u27e7', '').strip() and not ps[k]._p.xpath('.//w:drawing'):
+                ps[k]._p.getparent().remove(ps[k]._p); k -= 1
 for p in D.paragraphs:
-    if p.style.name.startswith('Heading') and re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()):
+    if p.style.name.startswith('Heading') and (re.match(r'(Student page [A-Z]|Image cards|Answer Key)', p.text.strip()) or p.text.strip().strip('\u202a\u202c') in BREAKS):
         p.paragraph_format.page_break_before = True
 TOTAL, MIN = 10080, 1150
 for t in D.tables:
     rows = t.rows; n = len(t.columns)
     lens = [max(8, min(60, max((len(r.cells[i].text) for r in rows if i < len(r.cells)), default=8))) for i in range(n)]
-    w = [max(MIN, int(TOTAL * l / sum(lens))) for l in lens]
-    extra = sum(w) - TOTAL; big = [i for i, x in enumerate(w) if x > MIN]; bs = sum(w[i] for i in big) or 1
-    for i in big: w[i] -= int(extra * w[i] / bs)
+    # Dec 18, 2026: a column is never narrower than its longest word (bold 11 pt Arial is about 130 twips a letter), so "Elaborate" no longer breaks
+    words = [max((len(wd) for r in rows if i < len(r.cells) for wd in r.cells[i].text.split()), default=4) for i in range(n)]
+    mins = [max(MIN, min(2600, 130 * wl + 260)) for wl in words]
+    w = [max(mins[i], int(TOTAL * l / sum(lens))) for i, l in enumerate(lens)]
+    extra = sum(w) - TOTAL; big = [i for i, x in enumerate(w) if x > mins[i]]; bs = sum(w[i] - mins[i] for i in big) or 1
+    for i in big: w[i] -= int(extra * (w[i] - mins[i]) / bs)
     pr = t._tbl.tblPr
     for tag in ('w:tblW', 'w:tblBorders', 'w:tblLayout'):
         for el in pr.findall(qn(tag)): pr.remove(el)
@@ -62,9 +89,90 @@ for t in D.tables:
                 sh = OxmlElement('w:shd'); sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), 'E8EEF2'); c._tc.get_or_add_tcPr().append(sh)
                 for p in c.paragraphs:
                     for run in p.runs: run.bold = True
+# Dec 18, 2026 (owner review): a table no longer splits from its header or across pages. Rows cannot break, every row
+# but the last keeps with the next, and the paragraph just before the table (its intro line) keeps with the table.
+for t in D.tables:
+    trs = t._tbl.findall(qn('w:tr'))
+    for k, tr in enumerate(trs):
+        trpr = tr.get_or_add_trPr()
+        if trpr.find(qn('w:cantSplit')) is None: trpr.append(OxmlElement('w:cantSplit'))
+        if k < len(trs) - 1:
+            for p in tr.iter(qn('w:p')):
+                ppr = p.get_or_add_pPr()
+                if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
+    prev = t._tbl.getprevious()
+    while prev is not None and prev.tag == qn('w:bookmarkEnd'): prev = prev.getprevious()
+    if prev is not None and prev.tag == qn('w:p'):
+        ppr = prev.get_or_add_pPr()
+        if ppr.find(qn('w:keepNext')) is None: ppr.append(OxmlElement('w:keepNext'))
+WIDTH = 10080   # text width in twips (8.5 in page, 0.75 in margins)
+def _tab_stop(p, pos):
+    ppr = p._p.get_or_add_pPr(); tabs = ppr.find(qn('w:tabs'))
+    if tabs is None: tabs = OxmlElement('w:tabs'); ppr.append(tabs)
+    t = OxmlElement('w:tab'); t.set(qn('w:val'), 'right' if not AR else 'left'); t.set(qn('w:pos'), str(pos)); tabs.append(t)
+def _uline_tab(p):
+    r = p.add_run(); r.font.underline = True; r.font.name = 'Arial'; r._r.append(OxmlElement('w:tab')); return r
+for p in D.paragraphs:
+    txt = p.text
+    if txt.strip() == '\u27e6LINE\u27e7':
+        for r in list(p.runs): r._r.getparent().remove(r._r)
+        p.paragraph_format.space_before = Pt(12); p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.left_indent = p.paragraph_format.right_indent = p.paragraph_format.first_line_indent = Pt(0)
+        p.paragraph_format.keep_together = True
+        _tab_stop(p, WIDTH - 20); _uline_tab(p)
+    elif txt.startswith('\u27e6ND\u27e7'):
+        parts = txt[len('\u27e6ND\u27e7'):].split('\u27e6TAB\u27e7')
+        for r in list(p.runs): r._r.getparent().remove(r._r)
+        _tab_stop(p, 6200); _tab_stop(p, WIDTH)
+        p.add_run(parts[0].strip() + ' '); _uline_tab(p); p.add_run('   ' + parts[1].strip() + ' '); _uline_tab(p)
+leftover = [p.text for p in D.paragraphs if '\u27e6' in p.text]
+if leftover: raise SystemExit(f'writing-line markers left in the Word file: {leftover[:3]}')
+ARABIC = re.compile('[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
+def _set(parent, tag, **attrs):
+    for el in parent.findall(qn(tag)): parent.remove(el)
+    e = OxmlElement(tag)
+    for k, v in attrs.items(): e.set(qn('w:' + k), v)
+    parent.append(e); return e
+if AR:
+    # Right-to-left: styles get the Arabic font for complex script, every paragraph and table runs right to left.
+    for st in D.styles:
+        if st.type != 1: continue
+        rpr = st.element.get_or_add_rPr()
+        rf = rpr.find(qn('w:rFonts'))
+        if rf is None: rf = OxmlElement('w:rFonts'); rpr.insert(0, rf)
+        rf.set(qn('w:cs'), 'Noto Naskh Arabic')
+        if st.font.size: _set(rpr, 'w:szCs', val=str(int(st.font.size.pt * 2)))
+    body = D.element.body
+    for ppr_parent in body.iter(qn('w:p')):
+        ppr = ppr_parent.find(qn('w:pPr'))
+        if ppr is None: ppr = OxmlElement('w:pPr'); ppr_parent.insert(0, ppr)
+        if ppr.find(qn('w:bidi')) is None:
+            b = OxmlElement('w:bidi'); ppr.insert(1 if ppr.find(qn('w:pStyle')) is not None else 0, b)
+    for r in body.iter(qn('w:r')):
+        t = ''.join(x.text or '' for x in r.iter(qn('w:t')))
+        if not ARABIC.search(t): continue
+        rpr = r.find(qn('w:rPr'))
+        if rpr is None: rpr = OxmlElement('w:rPr'); r.insert(0, rpr)
+        if rpr.find(qn('w:rtl')) is None: rpr.append(OxmlElement('w:rtl'))
+        lang = rpr.find(qn('w:lang'))
+        if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+        lang.set(qn('w:bidi'), 'ar-JO')
+    for tbl in body.iter(qn('w:tbl')):
+        pr = tbl.find(qn('w:tblPr'))
+        if pr.find(qn('w:bidiVisual')) is None: pr.insert(1 if pr.find(qn('w:tblStyle')) is not None else 0, OxmlElement('w:bidiVisual'))
+    for sp in body.iter(qn('w:sectPr')):
+        if sp.find(qn('w:bidi')) is None: sp.append(OxmlElement('w:bidi'))
+    st = D.styles.element
+    dflt = st.find(qn('w:docDefaults'))
+    if dflt is not None:
+        rpr = dflt.find(qn('w:rPrDefault') + '/' + qn('w:rPr'))
+        if rpr is not None:
+            lang = rpr.find(qn('w:lang'))
+            if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
+            lang.set(qn('w:bidi'), 'ar-JO')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title) + ': teacher sheet'; cp.author = 'Saving Planets'; cp.language = 'en-US'
-cp.comments = 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'en-US'
+cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).

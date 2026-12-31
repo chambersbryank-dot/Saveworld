@@ -201,10 +201,226 @@ _EXTRA = {
  'diff_3': DIFF_3, 'diff_2a': DIFF_2A, 'diff_2d': DIFF_2D,
 }
 
+# Founder-approved homepage impact, vision and ripple labels (Dec 28). About copy is separate.
+HOME_COPY = {'en': {'impact': 'From the ocean floor to the stars, people are making a difference. Discover real '
+                  'solutions, learn the science behind them, and find your own way to make our world '
+                  'better.',
+        'heading': 'Our Vision',
+        'p1': 'To inspire a generation that turns knowledge into action. Imagine cleaner oceans, thriving '
+              'rivers and lakes, forests growing back, and discoveries that help us protect our planet. '
+              'Whether you remove plastic, plant three trees for every one taken, teach a lesson or '
+              'develop the next breakthrough, your passion matters.',
+        'p2': 'Saving Planets exists to make that journey possible: free education, real solutions and '
+              'meaningful ways to help, accessible to everyone in six languages.',
+        'education': 'free education',
+        'final': 'The next solution could begin with you.'},
+ 'fr': {'impact': 'Du fond des océans jusqu’aux étoiles, des personnes font la différence. Découvrez des '
+                  'solutions concrètes, apprenez à comprendre la science qui les sous-tend et trouvez '
+                  'votre façon d’améliorer notre monde.',
+        'heading': 'Notre vision',
+        'p1': 'Inspirer une génération qui transforme ses connaissances en actions. Imaginez des océans '
+              'plus propres, des rivières et des lacs en bonne santé, des forêts qui se régénèrent et des '
+              'découvertes qui nous aident à protéger notre planète. Que vous retiriez des déchets '
+              'plastiques, plantiez trois arbres pour chaque arbre abattu, donniez un cours ou réalisiez '
+              'la prochaine avancée, votre passion compte.',
+        'p2': 'Saving Planets existe pour rendre ce parcours possible : une éducation gratuite, des '
+              'solutions concrètes et des moyens d’agir qui ont du sens, accessibles à tous en six '
+              'langues.',
+        'education': 'une éducation gratuite',
+        'final': 'La prochaine solution pourrait naître de votre initiative.'},
+ 'es': {'impact': 'Desde el fondo del océano hasta las estrellas, hay personas que marcan la diferencia. '
+                  'Descubre soluciones reales, aprende la ciencia que hay detrás de ellas y encuentra tu '
+                  'propia forma de mejorar nuestro mundo.',
+        'heading': 'Nuestra visión',
+        'p1': 'Inspirar a una generación que transforme el conocimiento en acción. Imagina océanos más '
+              'limpios, ríos y lagos llenos de vida, bosques que se regeneran y descubrimientos que nos '
+              'ayudan a proteger nuestro planeta. Ya sea retirando plásticos, plantando tres árboles por '
+              'cada uno que se tala, impartiendo una clase o desarrollando el próximo avance, tu pasión '
+              'cuenta.',
+        'p2': 'Saving Planets existe para hacer posible ese camino: educación gratuita, soluciones reales '
+              'y formas de ayudar que marcan la diferencia, al alcance de todo el mundo en seis idiomas.',
+        'education': 'educación gratuita',
+        'final': 'La próxima solución podría empezar contigo.'},
+ 'ar': {'impact': 'من قاع المحيط إلى النجوم، يعمل الناس على إحداث فرق. اكتشف حلولًا واقعية، وتعلّم العلم '
+                  'الذي يقف وراءها، وابحث عن طريقتك الخاصة لجعل عالمنا أفضل.',
+        'heading': 'رؤيتنا',
+        'p1': 'أن نُلهم جيلًا يحوّل المعرفة إلى عمل. تخيّل محيطات أنظف، وأنهارًا وبحيرات نابضة بالحياة، '
+              'وغابات تنمو من جديد، واكتشافات تساعدنا على حماية كوكبنا. سواء أزلت البلاستيك، أو زرعت ثلاث '
+              'أشجار مقابل كل شجرة تُقطع، أو قدّمت درسًا، أو ابتكرت إنجازًا علميًا جديدًا، فإن شغفك يصنع '
+              'فرقًا.',
+        'p2': 'نسعى في Saving Planets إلى إتاحة هذه الرحلة من خلال تعليم مجاني، وحلول واقعية، وسبل هادفة '
+              'للمساعدة، متاحة للجميع بست لغات.',
+        'education': 'تعليم مجاني',
+        'final': 'قد يبدأ الحل القادم معك.'},
+ 'it': {'impact': 'Dal fondale oceanico alle stelle, c’è chi fa la differenza. Scopri soluzioni concrete, '
+                  'impara a conoscere la scienza che le rende possibili e trova il tuo modo di rendere '
+                  'migliore il nostro mondo.',
+        'heading': 'La nostra visione',
+        'p1': 'Ispirare una generazione capace di trasformare il sapere in azione. Immagina oceani più '
+              'puliti, fiumi e laghi in buona salute, foreste che ricrescono e scoperte che ci aiutano a '
+              'proteggere il nostro pianeta. Che tu rimuova la plastica, pianti tre alberi per ogni albero '
+              'abbattuto, tenga una lezione o realizzi la prossima grande scoperta, la tua passione conta.',
+        'p2': 'Saving Planets esiste per rendere possibile questo percorso: formazione gratuita, soluzioni '
+              'concrete e modi significativi per dare una mano, accessibili a tutti in sei lingue.',
+        'education': 'formazione gratuita',
+        'final': 'La prossima soluzione potrebbe partire da te.'},
+ 'he': {'impact': 'מקרקעית האוקיינוס ועד לכוכבים, אנשים מחוללים שינוי. גלו פתרונות אמיתיים, למדו את המדע '
+                  'שמאחוריהם ומצאו את הדרך שלכם לשפר את עולמנו.',
+        'heading': 'החזון שלנו',
+        'p1': 'לעורר השראה בדור שהופך ידע למעשים. דמיינו אוקיינוסים נקיים יותר, נהרות ואגמים משגשגים, '
+              'יערות שצומחים מחדש ותגליות המסייעות לנו להגן על כוכב הלכת שלנו. בין שאתם מסלקים פסולת '
+              'פלסטיק, נוטעים שלושה עצים במקום כל עץ שנכרת, מלמדים שיעור או מפתחים את פריצת הדרך הבאה, '
+              'לתשוקה שלכם יש משמעות.',
+        'p2': 'Saving Planets נועד לאפשר את המסע הזה: לימודים ללא תשלום, פתרונות אמיתיים ודרכים משמעותיות '
+              'לעזור, הפתוחים לכולם בשש שפות.',
+        'education': 'לימודים ללא תשלום',
+        'final': 'הפתרון הבא יכול להתחיל בכם.'}}
+
+HOME_ACTION = {'en': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">Every action creates a ripple. What’s '
+       'yours?</h2><div class="home-action-panel"><p class="home-action-intro">Give your time, support an '
+       'independent organization financially, or share a draft or link. Nothing is sent '
+       'automatically.</p><a class="home-action-primary" href="Match.html?help=time,money"><img '
+       'src="assets/brand/river-action-mascot.png" width="216" height="216" alt="" aria-hidden="true" '
+       'loading="lazy" decoding="async"><span>Find my match</span><small '
+       'class="home-action-other-causes">(or choose a cause on the Match page)</small></a><div '
+       'class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> Roll up your sleeves</strong><small>Volunteer</small></span></a><span '
+       'class="home-action-or">or</span><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> Make a difference</strong><small>Donate to an independent '
+       'organization</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> Pass the ripple on</strong><small>Click here to share with a '
+       'friend</small></span></a></div></section><!-- HOME-ACTION:END -->',
+ 'fr': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">Chaque geste crée une onde. Quelle sera la '
+       'vôtre ?</h2><div class="home-action-panel"><p class="home-action-intro">Donnez de votre temps, '
+       'soutenez financièrement une organisation indépendante ou partagez un brouillon de message ou un '
+       'lien. Rien n’est envoyé automatiquement.</p><a class="home-action-primary" '
+       'href="Match.html?help=time,money"><img src="../assets/brand/river-action-mascot.png" width="216" '
+       'height="216" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Trouver mon '
+       'action</span><small class="home-action-other-causes">(ou choisissez une cause sur la page de mise '
+       'en relation)</small></a><div class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> Retroussez vos manches</strong><small>Faire du '
+       'bénévolat</small></span></a><span class="home-action-or">ou</span><a class="btn help-btn '
+       'home-action-link" href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> Faites la différence</strong><small>Faire un don à un organisme '
+       'indépendant</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> Propagez cette onde</strong><small>Cliquez ici pour partager avec un '
+       'proche</small></span></a></div></section><!-- HOME-ACTION:END -->',
+ 'es': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">Cada acción genera una onda. ¿Cuál será la '
+       'tuya?</h2><div class="home-action-panel"><p class="home-action-intro">Dedica tu tiempo, apoya '
+       'económicamente a una organización independiente o comparte un borrador o enlace. No se envía nada '
+       'automáticamente.</p><a class="home-action-primary" href="Match.html?help=time,money"><img '
+       'src="../assets/brand/river-action-mascot.png" width="216" height="216" alt="" aria-hidden="true" '
+       'loading="lazy" decoding="async"><span>Encuentra mi solución</span><small '
+       'class="home-action-other-causes">(o elige una causa en la página de búsqueda de '
+       'soluciones)</small></a><div class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> Ponte manos a la obra</strong><small>Haz '
+       'voluntariado</small></span></a><span class="home-action-or">o</span><a class="btn help-btn '
+       'home-action-link" href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> Marca la diferencia</strong><small>Dona a una organización '
+       'independiente</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> Extiende la onda</strong><small>Haz clic aquí para compartir con un '
+       'amigo</small></span></a></div></section><!-- HOME-ACTION:END -->',
+ 'ar': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">كل خطوة تصنع موجة من التغيير. فما '
+       'خطوتك؟</h2><div class="home-action-panel"><p class="home-action-intro">تطوّع بوقتك، أو ادعم منظمة '
+       'مستقلة ماليًا، أو شارك مسودة رسالة أو رابطًا. لا يُرسل أي شيء تلقائيًا.</p><a '
+       'class="home-action-primary" href="Match.html?help=time,money"><img '
+       'src="../assets/brand/river-action-mascot.png" width="216" height="216" alt="" aria-hidden="true" '
+       'loading="lazy" decoding="async"><span>اعثر على فرصة مناسبة لي</span><small '
+       'class="home-action-other-causes">(أو اختر قضية في صفحة المطابقة)</small></a><div '
+       'class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> شمّر عن ساعديك</strong><small>تطوّع بوقتك</small></span></a><span '
+       'class="home-action-or">أو</span><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> اصنع فرقًا</strong><small>تبرّع لمنظمة '
+       'مستقلة</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> وسّع أثر التغيير</strong><small>انقر هنا للمشاركة مع '
+       'صديق</small></span></a></div></section><!-- HOME-ACTION:END -->',
+ 'it': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">Ogni azione genera un’onda. Quale sarà la '
+       'tua?</h2><div class="home-action-panel"><p class="home-action-intro">Dedica il tuo tempo, sostieni '
+       'economicamente un’organizzazione indipendente oppure condividi una bozza di messaggio o un link. '
+       'Nulla viene inviato automaticamente.</p><a class="home-action-primary" '
+       'href="Match.html?help=time,money"><img src="../assets/brand/river-action-mascot.png" width="216" '
+       'height="216" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Trova la soluzione '
+       'adatta a me</span><small class="home-action-other-causes">(oppure scegli una causa nella pagina di '
+       'ricerca)</small></a><div class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> Rimboccati le maniche</strong><small>Fai '
+       'volontariato</small></span></a><span class="home-action-or">oppure</span><a class="btn help-btn '
+       'home-action-link" href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> Fai la differenza</strong><small>Dona a un’organizzazione '
+       'indipendente</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> Fai viaggiare l’onda</strong><small>Clicca qui per condividere con un '
+       'amico</small></span></a></div></section><!-- HOME-ACTION:END -->',
+ 'he': '<!-- HOME-ACTION:START --><section class="home-action-section" id="home-action" '
+       'aria-labelledby="home-action-h"><h2 id="home-action-h">כל פעולה יוצרת אדווה. מה תהיה האדווה '
+       'שלכם?</h2><div class="home-action-panel"><p class="home-action-intro">הקדישו מזמנכם, תמכו כספית '
+       'בארגון עצמאי או שתפו טיוטת הודעה או קישור. דבר לא נשלח אוטומטית.</p><a class="home-action-primary" '
+       'href="Match.html?help=time,money"><img src="../assets/brand/river-action-mascot.png" width="216" '
+       'height="216" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>מצאו לי דרך '
+       'לעזור</span><small class="home-action-other-causes">(או בחרו נושא בדף ההתאמה)</small></a><div '
+       'class="home-action-links"><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=time"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">🤝</span> הפשילו שרוולים</strong><small>התנדבו</small></span></a><span '
+       'class="home-action-or">או</span><a class="btn help-btn home-action-link" '
+       'href="Match.html?help=money"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💙</span> חוללו שינוי</strong><small>תרמו לארגון '
+       'עצמאי</small></span></a></div><a class="home-action-share" '
+       'href="Match.html?help=time,money,email"><span><strong><span class="home-action-choice-icon" '
+       'aria-hidden="true">💬</span> העבירו את האדווה הלאה</strong><small>לחצו כאן כדי לשתף עם חבר או '
+       'חברה</small></span></a></div></section><!-- HOME-ACTION:END -->'}
+
+HOME_ACTION_CSS = '<style id="home-action-css">\nhtml body.pranjay.toc-home main #home-action{display:block!important;box-sizing:border-box;width:min(900px,calc(100% - 3rem))!important;max-width:900px!important;margin:2.8rem auto 2rem!important;padding:0!important;text-align:center!important;color:#171717!important;background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}\n#home-action::before,#home-action::after{content:none!important;display:none!important}\nhtml body.pranjay.toc-home main #home-action>h2{margin:0 auto .7rem!important;text-align:center!important;color:#111!important}\n#home-action .home-action-panel{display:flex;flex-direction:column;align-items:center;gap:.9rem;min-width:0;margin:0 auto;padding:.25rem 0;text-align:center;background:transparent;border:0;box-shadow:none}\nhtml body.pranjay.toc-home main #home-action .home-action-intro{margin:0 auto;max-width:44rem;line-height:1.55;text-align:center!important;overflow-wrap:break-word;color:#171717!important}\nhtml body.pranjay.toc-home main #home-action .home-action-primary{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;width:max-content!important;max-width:100%!important;min-width:0;min-height:44px;padding:.35rem!important;margin:0 auto;text-align:center!important;color:#0a4f78!important;font-weight:700!important;text-decoration:none!important;line-height:1.3;border:0!important;background:transparent!important;background-image:none!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}\n#home-action .home-action-primary img{display:block;flex:none;inline-size:clamp(110px,20vw,158px);max-inline-size:100%;block-size:auto;object-fit:contain;margin:0 auto;transform-origin:center bottom;background:transparent!important;border:0!important;box-shadow:none!important}\n#home-action .home-action-other-causes{display:block;font-size:.92rem;font-weight:400;line-height:1.35;max-width:30rem;text-align:center;overflow-wrap:anywhere;color:#171717}\n#home-action .home-action-primary span{text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}\n@keyframes home-action-wobble{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-5deg)}50%{transform:translateY(-7px) rotate(5deg)}75%{transform:translateY(-2px) rotate(-3deg)}}\n@media(prefers-reduced-motion:no-preference){#home-action .home-action-primary:is(:hover,:focus-visible) img{animation:home-action-wobble .65s ease-in-out 1}}\n@media(prefers-reduced-motion:reduce){#home-action .home-action-primary img{animation:none!important;transform:none!important}}\n#home-action .home-action-links{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:.55rem;width:min(100%,35rem);min-width:0;margin:0 auto}\n#home-action .home-action-or{align-self:center;font-weight:500;color:#171717}\nhtml body.pranjay.toc-home main #home-action .home-action-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:100%!important;max-width:100%!important;min-width:0!important;min-height:44px!important;padding:.65em .8em!important;white-space:normal!important;text-align:center!important;line-height:1.25!important;border-radius:999px!important;color:#171717!important;text-shadow:none!important;text-decoration:none!important;background:rgba(255,255,255,.55)!important;background-image:none!important;border:1.5px solid rgba(255,255,255,.95)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 14px rgba(255,255,255,.4),0 8px 18px rgba(16,24,40,.08)!important;-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);font:inherit;font-size:1.1rem!important;font-weight:500!important;cursor:pointer;overflow-wrap:anywhere}\n#home-action .home-action-link span{min-width:0;overflow-wrap:anywhere}\n#home-action .home-action-choice-icon{display:block;font-size:1.3em;line-height:1.15;margin-bottom:.25rem}\n#home-action .home-action-link strong{display:block;font-weight:700;line-height:1.15}\n#home-action .home-action-link small{display:block;font-size:.9em;line-height:1.25;margin-top:.22rem}\n#home-action .home-action-share>span{display:block}\n#home-action .home-action-share strong{display:block;font-weight:700;line-height:1.2}\n#home-action .home-action-share small{display:block;font-size:.92em;line-height:1.3;margin-top:.25rem}\nhtml body.pranjay.toc-home main #home-action .home-action-share{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:.15rem .4rem;margin:0 auto;text-align:center!important;white-space:normal;overflow-wrap:anywhere;font-weight:600;color:#0a4f78!important;text-decoration:underline!important;text-underline-offset:.18em;background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important}\nhtml body.pranjay.toc-home main #home-action .home-action-link:hover{background:rgba(255,255,255,.75)!important;color:#0a4f78!important}\nhtml body.pranjay.toc-home main #home-action :is(.home-action-primary,.home-action-share):hover{color:#073957!important}\nhtml body.pranjay.toc-home main #home-action :is(.home-action-primary,.home-action-link,.home-action-share):focus-visible{outline:3px solid #0a4f78!important;outline-offset:3px}\n@media(max-width:600px){html body.pranjay.toc-home main #home-action{width:calc(100% - 2rem)!important;margin-top:2rem!important}#home-action .home-action-links{gap:.35rem}html body.pranjay.toc-home main #home-action .home-action-link{padding:.55em .4em!important;font-size:1rem!important}}\n@media(prefers-reduced-transparency:reduce){html body.pranjay.toc-home main #home-action .home-action-link{background:#fff!important;-webkit-backdrop-filter:none;backdrop-filter:none}}\n@media(forced-colors:active){html body.pranjay.toc-home main #home-action .home-action-link{border:1px solid ButtonText!important;box-shadow:none!important;color:LinkText!important}html body.pranjay.toc-home main #home-action :is(.home-action-primary,.home-action-share){color:LinkText!important}html body.pranjay.toc-home main #home-action :is(.home-action-primary,.home-action-link,.home-action-share):focus-visible{outline-color:Highlight!important}}\n</style>'
+
+def patch_home_hero(s, l):
+    pattern = r'(<p class="hero-example">).*?(</p>)'
+    s, n = re.subn(pattern, lambda m: m.group(1) + E(HOME_COPY[l]['impact']) + m.group(2), s, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f'No homepage impact paragraph: {l}')
+    return s
+
+
+def patch_home_action(s, l):
+    # This is page-local CSS; do not touch shared hub or feedback styles.
+    style_rx = re.compile(r'<style id="home-action-css">.*?</style>', re.S)
+    if style_rx.search(s):
+        s = style_rx.sub(lambda m: HOME_ACTION_CSS, s, count=1)
+    else:
+        s = s.replace('</head>', HOME_ACTION_CSS + '\n</head>', 1)
+    action_rx = re.compile(r'<!-- HOME-ACTION:START -->.*?<!-- HOME-ACTION:END -->', re.S)
+    if action_rx.search(s):
+        return action_rx.sub(lambda m: HOME_ACTION[l], s, count=1)
+    marker = '<!-- SPFB-HUB:START -->'
+    if s.count(marker) != 1:
+        raise SystemExit(f'No unique feedback marker: {l}')
+    return s.replace(marker, HOME_ACTION[l] + '\n' + marker, 1)
+
 def class_inner(l):
     return E(CLASS_A[l]) + f'<a href="Undergraduate_Studies.html">{E(COURSES[l])}</a>' + E(CLASS_B[l])
 
 def class_block(l, about=False):
+    if not about:
+        copy = HOME_COPY[l]
+        education = E(copy['education'])
+        p2 = E(copy['p2']).replace(education, '<a href="Undergraduate_Studies.html">' + education + '</a>', 1)
+        return ('<!-- HV-CLASS:START -->'
+                f'<p class="hv-p">{p2}</p>'
+                f'<p class="hv-p"><strong>{E(HOME_COPY[l]['final'])}</strong></p>'
+                '<!-- HV-CLASS:END -->')
     p = f'<p>{class_inner(l)}</p>' if about else f'<p class="hv-p">{class_inner(l)}</p>'
     mark = 'ABOUT-CLASS' if about else 'HV-CLASS'
     return f'<!-- {mark}:START -->{p}<!-- {mark}:END -->'
@@ -235,6 +451,15 @@ def patch_home(s, l):
     """Insert the classroom paragraph after the live vision paragraph.
     Does not rewrite <!-- VISION:START --> (that marker holds the parked formula scatter)."""
     anchor = re.compile(r'<section class="home-vision" id="vision"[\s\S]*?<p class="hv-p">[\s\S]*?</p>')
+    if l in HOME_COPY:
+        s, n = anchor.subn(lambda m: re.sub(r'(<h2 id="vision-h">).*?(</h2>)',
+                                            lambda h: h.group(1) + E(HOME_COPY[l]['heading']) + h.group(2),
+                                            re.sub(r'(<p class="hv-p">).*?(</p>)',
+                                                   lambda p: p.group(1) + E(HOME_COPY[l]['p1']) + p.group(2),
+                                                   m.group(0), count=1, flags=re.S),
+                                            count=1, flags=re.S), s, count=1)
+        if n != 1:
+            raise SystemExit(f'No homepage vision paragraph: {l}')
     return splice(s, 'HV-CLASS', class_block(l, about=False), anchor)
 
 def patch_about(s, l):
@@ -244,14 +469,17 @@ def patch_about(s, l):
     return splice(s, 'ABOUT-DIFF', diff_block(l), re.compile(r'<!-- ABOUT-CLASS:START -->.*?<!-- ABOUT-CLASS:END -->', re.S))
 
 def block(l):
+    heading = HOME_COPY[l]['heading']
+    first = HOME_COPY[l]['p1']
     note = f'<p class="hv-mt" role="note"><small>\U0001f916 {E(MT[l])}</small></p>' if MT[l] else ''
     return ('<!-- VISION:START -->' + CSS +
-            f'<section class="home-vision" id="vision" aria-labelledby="vision-h"><h2 id="vision-h">{E(T["h"][l])}</h2>'
-            f'<p class="hv-p">{E(T["p"][l])}</p>'
+            f'<section class="home-vision" id="vision" aria-labelledby="vision-h"><h2 id="vision-h">{E(heading)}</h2>'
+            f'<p class="hv-p">{E(first)}</p>'
             + class_block(l) +
             f'<p class="hv-chips"><a class="hv-chip" href="Solutions.html">{E(T["explore"][l])}</a></p>{note}</section><!-- VISION:END -->')
 
 def put(s, l):
+    s = patch_home_action(patch_home_hero(s, l), l)
     # The live vision is the home-vision section inside the hero. Keep it, and only add the
     # classroom paragraph. Replacing <!-- VISION:START --> would wipe the parked formula scatter.
     if 'id="vision"' in s and 'class="home-vision"' in s:
@@ -363,8 +591,15 @@ HA = restamp('About.html')
 # The parked formula scatter inside VISION:START stays put.
 page = open('index.html', encoding='utf8').read()
 about = open('About.html', encoding='utf8').read()
-assert '314 solutions in 11 hubs' in page
-assert 'Every solution on Saving Planets began in a classroom' in page
+for l in LANGS:
+    prefix = '' if l == 'en' else l + '/'
+    home = open(prefix + 'index.html', encoding='utf8').read()
+    copy = HOME_COPY[l]
+    assert E(copy['impact']) in home, l
+    assert '<h2 id="vision-h">' + E(copy['heading']) + '</h2>' in home, l
+    assert E(copy['p1']) in home, l
+    assert '<strong>' + E(copy['final']) + '</strong>' in home, l
+    assert home.count('HOME-ACTION:START') == 1 and home.count('HV-CLASS:START') == 1, l
 assert page.count('HV-CLASS:START') == 1
 assert 'af-note' in page and 'VISION:START' in page
 assert 'beforesavingplanets.com' not in page
@@ -377,5 +612,5 @@ for l, n in (('ar', '305'), ('he', '305'), ('fr', '314'), ('es', '314'), ('it', 
     ab = open(f'{l}/About.html', encoding='utf8').read()
     assert home.count('HV-CLASS:START') == 1, l
     assert ab.count('ABOUT-DIFF:START') == 1, l
-    assert f'{n} ' in home or f'{n} ה' in home or f'{n} حل' in home, (l, 'home count')
+    assert E(HOME_COPY[l]['impact']) in home and HOME_ACTION[l] in home, (l, 'homepage copy')
 print('home vision + about difference: 6 languages, i18n-source', H, HA)

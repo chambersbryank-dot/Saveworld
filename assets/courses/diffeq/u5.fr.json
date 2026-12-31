@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "L{y′} =",
+      "opts": [
+        "sY",
+        "sY − y(0)",
+        "Y/s",
+        "Y − s"
+      ],
+      "ok": 1,
+      "why": "Intégration par parties.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "L{e^(−2t)} =",
+      "opts": [
+        "1/(s − 2)",
+        "1/(s + 2)",
+        "s + 2",
+        "−2/s"
+      ],
+      "ok": 1,
+      "why": "a = −2.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Comment représente-t-on une mise en marche à t = 5 ?",
+      "opts": [
+        "δ(t − 5)",
+        "u(t − 5)",
+        "e^(5t)",
+        "t − 5"
+      ],
+      "ok": 1,
+      "why": "Il s’agit d’un échelon unité.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2"
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "L{δ(t)} =",
+      "opts": [
+        "0",
+        "1",
+        "s",
+        "1/s"
+      ],
+      "ok": 1,
+      "why": "e^(−0s).",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Que vaut ℒ{3t²}(s) pour s > 0 ?",
+      "ok": 2,
+      "why": "La transformée de t² est 2!/s³ ; le facteur 3 se conserve.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "3/s³",
+        "6/s²",
+        "6/s³",
+        "3/s²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Que vaut ℒ{2 cos(3t)}(s) pour s > 0 ?",
+      "ok": 3,
+      "why": "La transformée du cosinus contient s au numérateur et le carré de la pulsation au dénominateur.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "6/(s² + 9)",
+        "2/(s² + 9)",
+        "2s/(s² + 3)",
+        "2s/(s² + 9)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Pour s réel, à quelle condition ∫₀∞ e⁻ˢᵗe⁴ᵗ dt converge-t-elle ?",
+      "ok": 0,
+      "why": "L’exponentielle résultante ne décroît que si s − 4 est strictement positif.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "s > 4",
+        "s ≥ 4",
+        "s > 0",
+        "s < 4"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quelle est la transformée inverse de 2/(s + 3)² ?",
+      "ok": 0,
+      "why": "Utilisez la transformée de t avec le décalage s → s + 3.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "2t e⁻³ᵗ",
+        "2e⁻³ᵗ",
+        "2t e³ᵗ",
+        "t²e⁻³ᵗ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quelle est la transformée inverse de (s + 1)/((s + 1)² + 4) ?",
+      "ok": 2,
+      "why": "Le numérateur de la transformée décalée du cosinus est s + 1 et la pulsation du cosinus vaut 2.",
+      "src": "https://www.jirka.org/diffyqs/html/laplace_section.html",
+      "srcName": "Notes on Diffy Qs, 6.1",
+      "opts": [
+        "eᵗ cos(2t)",
+        "cos(4t)",
+        "e⁻ᵗ cos(2t)",
+        "e⁻ᵗ sin(2t)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Si y(0) = 3 et y′(0) = −2, que vaut ℒ{y″} ?",
+      "ok": 3,
+      "why": "Dans la transformée de la dérivée seconde, on soustrait à la fois s y(0) et y′(0).",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "s²Y − 3s − 2",
+        "s²Y + 3s − 2",
+        "s²Y + 3s + 2",
+        "s²Y − 3s + 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Pour y′ + 3y = 0 avec y(0)=2, que vaut Y(s) ?",
+      "ok": 3,
+      "why": "L’équation transformée est (s + 3)Y − 2 = 0.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "2/(s − 3)",
+        "3/(s + 2)",
+        "2s/(s + 3)",
+        "2/(s + 3)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Que vaut Y(s) pour y″ + 4y = 0, y(0)=3 et y′(0)=0 ?",
+      "ok": 0,
+      "why": "Le déplacement initial fournit le terme 3s après réarrangement de l’équation transformée.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "3s/(s² + 4)",
+        "3/(s² + 4)",
+        "3s/(s² − 4)",
+        "4/(s² + 9)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quelle est la transformée de u(t − 2)(t − 2) ?",
+      "ok": 2,
+      "why": "Toute la rampe est retardée de deux unités de temps ; sa transformée sans retard est donc multipliée par e⁻²ˢ.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "e²ˢ/s²",
+        "1/(s − 2)²",
+        "e⁻²ˢ/s²",
+        "e⁻²ˢ/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quel signal d’entrée vaut 4 pour 2 ≤ t < 5 et zéro hors de cet intervalle ?",
+      "ok": 2,
+      "why": "Le premier échelon active le signal et le second l’annule.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "4[u(t − 2) + u(t − 5)]",
+        "4[u(t − 5) − u(t − 2)]",
+        "4[u(t − 2) − u(t − 5)]",
+        "4u(t − 2)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quelle fonction du temps écoulé faut-il placer à côté de u(t − 3) pour représenter t u(t − 3) ?",
+      "ok": 3,
+      "why": "Si le temps écoulé est τ=t−3, le temps d’origine vaut τ+3.",
+      "src": "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
+      "srcName": "Notes on Diffy Qs, 6.2",
+      "opts": [
+        "t − 3",
+        "(t − 3) − 3",
+        "t + 3",
+        "(t − 3) + 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Les transformées de f et de g sont 1/s et 1/(s + 2). Que vaut ℒ{f ∗ g} ?",
+      "ok": 0,
+      "why": "La convolution dans le temps correspond au produit des transformées.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "1/[s(s + 2)]",
+        "1/[s + (s + 2)]",
+        "1/s + 1/(s + 2)",
+        "1/(s + 2)²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Si f(t)=1 et g(t)=t, que vaut (f ∗ g)(t) pour t ≥ 0 ?",
+      "ok": 1,
+      "why": "Intégrez t−τ de τ=0 à τ=t.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "t³/3",
+        "t²/2",
+        "t",
+        "t²"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Que vaut ℒ{4δ(t − 2)}(s) ?",
+      "ok": 2,
+      "why": "L’impulsion évalue e⁻ˢᵗ en t=2 et multiplie cette valeur par son poids.",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4",
+      "opts": [
+        "4/(s + 2)",
+        "e⁻⁴ˢ",
+        "4e⁻²ˢ",
+        "4e⁻²ˢ/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Pour y′ + 2y = 5δ(t − 1), quel est le saut y(1⁺) − y(1⁻) ?",
+      "ok": 3,
+      "why": "Intégrez sur un intervalle de plus en plus petit autour de 1. Si y est bornée, le terme en y ne contribue pas au saut.",
+      "src": "https://www.jirka.org/diffyqs/html/diracdelta_section.html",
+      "srcName": "Notes on Diffy Qs, 6.4",
+      "opts": [
+        "10",
+        "5/2",
+        "0",
+        "5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Transformées de Laplace",
+      "q": "Quelle opération temporelle correspond à une multiplication par 1/s dans le domaine de Laplace ?",
+      "ok": 0,
+      "why": "La multiplication par 1/s correspond à la convolution avec la constante 1, qui donne l’intégrale de borne supérieure variable.",
+      "src": "https://www.jirka.org/diffyqs/html/convolution_section.html",
+      "srcName": "Notes on Diffy Qs, 6.3",
+      "opts": [
+        "Intégrer de 0 à t",
+        "Dériver une fois",
+        "Retarder d’une unité de temps",
+        "Multiplier la fonction par t"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Transformée de Laplace",
+      "b": "∫₀^∞ e^(−st) f dt."
+    },
+    {
+      "f": "Transformée de la dérivée L{y′}",
+      "b": "sY − y(0)."
+    },
+    {
+      "f": "Transformée de l’exponentielle L{eᵃᵗ}",
+      "b": "1/(s − a)."
+    },
+    {
+      "f": "Échelon unité",
+      "b": "u(t − a) : nul avant la commutation, actif ensuite."
+    },
+    {
+      "f": "Distribution de Dirac",
+      "b": "δ(t − a) : impulsion instantanée ; L = e^(−as)."
+    },
+    {
+      "f": "Convolution",
+      "b": "L{f * g} = FG."
+    },
+    {
+      "f": "Paramètre s de la transformée",
+      "b": "Variable du noyau e⁻ˢᵗ. La région de convergence fait partie de la transformée."
+    },
+    {
+      "f": "Transformée d’une puissance",
+      "b": "ℒ{tⁿ}=n!/sⁿ⁺¹ pour un entier n positif ou nul et pour s>0 réel."
+    },
+    {
+      "f": "Numérateur de la transformée du sinus",
+      "b": "Pour sin(ωt), le numérateur de ω/(s²+ω²) est ω."
+    },
+    {
+      "f": "Numérateur de la transformée du cosinus",
+      "b": "Pour cos(ωt), le numérateur de s/(s²+ω²) est s."
+    },
+    {
+      "f": "Termes initiaux de la transformée de la dérivée seconde",
+      "b": "ℒ{y″}=s²Y−s y(0)−y′(0)."
+    },
+    {
+      "f": "Facteur exponentiel dans le temps",
+      "b": "Multiplier f(t) par eᵃᵗ transforme F(s) en F(s−a)."
+    },
+    {
+      "f": "Retard pur dans le temps",
+      "b": "Remplacer f(t) par u(t−a)f(t−a) ; la transformée est multipliée par e⁻ᵃˢ."
+    },
+    {
+      "f": "Variable de temps écoulé",
+      "b": "Pour une commutation au temps a, utiliser t−a comme argument du signal décalé."
+    },
+    {
+      "f": "Fenêtre obtenue par différence de deux échelons",
+      "b": "u(t−a)−u(t−b) est active entre les temps a et b, pour a<b."
+    },
+    {
+      "f": "Décomposition en éléments simples pour l’inversion",
+      "b": "Décomposer une fraction rationnelle propre en termes plus simples qui correspondent aux transformées du tableau."
+    },
+    {
+      "f": "Pôle réel double et puissance de t",
+      "b": "La transformée inverse de 1/(s+a)² est t e⁻ᵃᵗ."
+    },
+    {
+      "f": "Convolution avec la constante un",
+      "b": "Elle donne l’intégrale de borne supérieure variable ∫₀ᵗf(τ)dτ."
+    },
+    {
+      "f": "Poids d’une impulsion",
+      "b": "Aire totale du signal idéalisé concentré à l’instant de l’événement."
+    },
+    {
+      "f": "Saut d’état sous impulsion au premier ordre",
+      "b": "Si le coefficient de y′ est unitaire, le saut est égal au poids de l’impulsion dès lors que les autres termes n’apportent aucune contribution singulière à l’intégrale."
+    }
+  ]
+}

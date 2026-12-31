@@ -336,7 +336,7 @@ def write_templates():
         if 'hreflang="he"' not in html_page.split('</head>', 1)[0]:
             html_page = html_page.replace('<link rel="alternate" hreflang="x-default"', he + '\n<link rel="alternate" hreflang="x-default"', 1)
         img_lang = lang if os.path.exists(f'assets/og/{lang}/Teachers.jpg') else 'en'
-        img = f'https://www.savingplanets.com/assets/og/{img_lang}/Teachers.jpg'
+        img = f'https://media.savingplanets.com/assets/og/{img_lang}/Teachers.jpg'
         html_page = re.sub(r'(<meta property="og:image" content=")[^"]*"', r'\1' + img + '"', html_page, count=1)
         html_page = re.sub(r'(<meta name="twitter:image" content=")[^"]*"', r'\1' + img + '"', html_page, count=1)
         html_page = re.sub(r'(<meta property="og:image:alt" content=")[^"]*"', r'\1' + E(t['title']) + '"', html_page, count=1)

@@ -1,0 +1,49 @@
+name: IndexNow full submit
+
+# Dec 19: manual "submit the whole site" switch for IndexNow (Bing, Yandex, Naver, Seznam, Yep).
+# Every push to main is ALREADY pinged automatically by the "ping" job in static.yml, which runs
+# scripts/post-deploy.sh -> scripts/indexnow-ping.js --send --wait after the GitHub Pages deploy.
+# A push trigger here would submit every change twice, so this workflow is workflow_dispatch only.
+# Run it from the Actions tab (or: gh workflow run indexnow.yml) to resubmit every URL in the
+# six per-language sitemaps (en/fr/es/ar/it/he) plus the teacher-sheet PDFs.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (list URLs, do not submit)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-full
+  cancel-in-progress: false
+
+jobs:
+  submit-all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Confirm the IndexNow key file is live
+        run: |
+          KEY=aa19429b4f58f36d34c263abe996de09
+          for t in $(seq 1 20); do
+            BODY=$(curl -fsS "https://www.savingplanets.com/$KEY.txt?cb=$(date +%s)" || true)
+            if [ "$BODY" = "$KEY" ]; then echo "Key file live at https://www.savingplanets.com/$KEY.txt"; exit 0; fi
+            echo "Key file not live yet (attempt $t); waiting 15s"; sleep 15
+          done
+          echo "IndexNow key file never became live; not submitting"; exit 1
+
+      - name: List every sitemap URL (dry run)
+        run: node scripts/indexnow-ping.js --all
+
+      - name: Submit every sitemap URL to IndexNow
+        if: ${{ !inputs.dry_run }}
+        run: node scripts/indexnow-ping.js --all --send --wait

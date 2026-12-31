@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "¿Qué condición de vuelo suele fijar el ala más pequeña que puede tener un dron?",
+      "opts": [
+        "El vuelo con la batería vacía",
+        "El vuelo lento justo antes de aterrizar",
+        "El ascenso después del lanzamiento",
+        "El vuelo rápido en las líneas de estudio"
+      ],
+      "ok": 1,
+      "why": "A baja velocidad el ala necesita la mayor superficie para llevar el peso.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un dron se hace más pesado pero conserva su ala. Su velocidad de pérdida…",
+      "opts": [
+        "sigue igual",
+        "sube",
+        "baja",
+        "se hace cero"
+      ],
+      "ok": 1,
+      "why": "Más peso necesita más velocidad con la misma ala.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un dron pesa 40 N y tiene una resistencia de 5 N en vuelo nivelado. Su relación sustentación-resistencia es…",
+      "opts": [
+        "8",
+        "0.125",
+        "35",
+        "200"
+      ],
+      "ok": 0,
+      "why": "En vuelo nivelado la sustentación es igual al peso: 40/5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "La resistencia es de 6 N, la velocidad de 20 m/s y el rendimiento de 0.5. La potencia eléctrica para volar es…",
+      "opts": [
+        "120 W",
+        "240 W",
+        "600 W",
+        "60 W"
+      ],
+      "ok": 1,
+      "why": "6 × 20/0.5 = 240.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Una batería con 200 Wh utilizables alimenta una carga de 150 W. ¿Cuánto dura?",
+      "opts": [
+        "50 minutos",
+        "133 minutos",
+        "45 minutos",
+        "80 minutos"
+      ],
+      "ok": 3,
+      "why": "200/150 = 1.33 h.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "¿Qué pasa con la resistencia que viene de crear sustentación cuando un dron vuela más rápido con el mismo peso?",
+      "opts": [
+        "Aumenta",
+        "Se convierte en empuje",
+        "Sigue igual",
+        "Disminuye"
+      ],
+      "ok": 3,
+      "why": "El ala trabaja menos a mayor velocidad.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Unos paneles dan 20 W a pleno Sol y están en sombra el 40 % de la órbita. Su media, apuntando al Sol, es…",
+      "opts": [
+        "20 W",
+        "14 W",
+        "12 W",
+        "8 W"
+      ],
+      "ok": 2,
+      "why": "20 × (1 − 0.40) = 12.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Unos paneles están girados 60° respecto al Sol. Dan esta parte de su potencia máxima:",
+      "opts": [
+        "87 %",
+        "33 %",
+        "50 %",
+        "60 %"
+      ],
+      "ok": 2,
+      "why": "cos 60° = 0.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un estudio de sensibilidad cambia…",
+      "opts": [
+        "todos los datos de entrada a la vez",
+        "un dato de entrada cada vez en la misma proporción",
+        "el requisito",
+        "solo el resultado"
+      ],
+      "ok": 1,
+      "why": "Solo así puedes comparar los efectos.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Una caída del 10 % en la energía de la batería hace que un diseño no llegue a su objetivo. Un aumento del 10 % en la masa no. ¿Qué hay que ensayar primero?",
+      "opts": [
+        "La cámara",
+        "La báscula",
+        "La pintura",
+        "La batería"
+      ],
+      "ok": 3,
+      "why": "Ensaya primero lo que puede arruinar el diseño.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Las células solares pierden cada año parte de su producción. ¿Para qué día hay que dimensionar los paneles?",
+      "opts": [
+        "El último día de la misión",
+        "El día de la primera imagen",
+        "El día del lanzamiento",
+        "Un día medio"
+      ],
+      "ok": 0,
+      "why": "Si hay suficiente al final de la vida, lo hay antes.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un dron necesita 30 minutos con reserva y tiene 33. Su margen de tiempo es…",
+      "opts": [
+        "9.1 %",
+        "3 %",
+        "10 %",
+        "33 %"
+      ],
+      "ok": 2,
+      "why": "(33 − 30)/30 = 0.10.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "¿Por qué un ascenso necesita más potencia que el vuelo nivelado a la misma velocidad?",
+      "opts": [
+        "El aire se hace más denso con la altura",
+        "La cámara usa más potencia",
+        "El ala deja de funcionar",
+        "El motor también tiene que levantar el peso"
+      ],
+      "ok": 3,
+      "why": "La potencia extra es el peso por la velocidad de ascenso.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un ala tiene una envergadura de 2.0 m y una superficie de 0.50 m². Su alargamiento es…",
+      "opts": [
+        "1",
+        "4",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "2.0²/0.50 = 8.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un modelo predice 43.548 minutos. ¿Qué debe decir el informe?",
+      "opts": [
+        "Unos 44 minutos, con los datos de entrada en que se basa",
+        "Nada hasta que el dron haya volado",
+        "43.548 minutos, porque es exacto",
+        "Al menos 50 minutos"
+      ],
+      "ok": 0,
+      "why": "Los datos de entrada no se conocen con cinco cifras.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "En nuestro modelo de dron, volar más despacio ahorra energía. ¿Qué limita lo lento que puede volar?",
+      "opts": [
+        "Una ráfaga podría hacer que el ala entrara en pérdida",
+        "La batería se congelaría",
+        "La cámara tomaría demasiadas fotos",
+        "Las ondas de radio serían demasiado rápidas"
+      ],
+      "ok": 0,
+      "why": "Por seguridad hay que mantenerse lejos de la velocidad de pérdida.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "¿Cuál es el mejor uso de un punto en el que falla el modelo?",
+      "opts": [
+        "Convertirlo en una norma o un requisito",
+        "Borrarlo de la tabla",
+        "Subir el límite hasta que pase",
+        "Mantenerlo en secreto hasta el final"
+      ],
+      "ok": 0,
+      "why": "Los usuarios necesitan saber dónde está el límite.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un presupuesto de potencia suma 6.0 W de consumo. La placa de potencia entrega el 80 % de lo que recibe. Los paneles deben dar…",
+      "opts": [
+        "6.8 W",
+        "7.5 W",
+        "4.8 W",
+        "7.2 W"
+      ],
+      "ok": 1,
+      "why": "6.0/0.80 = 7.5.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Dos datos de entrada resultan un 10 % peores al mismo tiempo. Comparado con uno solo, el resultado es…",
+      "opts": [
+        "igual",
+        "mejor",
+        "peor",
+        "siempre cero"
+      ],
+      "ok": 2,
+      "why": "Los casos malos se pueden sumar, así que mira también las parejas.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Prestaciones",
+      "q": "Un equipo mejora tres cosas a la vez y el tiempo de vuelo crece. ¿Qué ha perdido?",
+      "opts": [
+        "Ha perdido su requisito",
+        "Ha perdido la batería",
+        "No sabe qué cambio ayudó",
+        "Nada en absoluto"
+      ],
+      "ok": 2,
+      "why": "Un cambio cada vez muestra causa y efecto.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Qué dimensiona el ala",
+      "b": "El vuelo más lento: el aterrizaje con la masa máxima."
+    },
+    {
+      "f": "Superficie del ala",
+      "b": "S ≥ W/(½ρVs² CL,max)."
+    },
+    {
+      "f": "Dos tipos de resistencia",
+      "b": "Una crece con la velocidad. La de la sustentación disminuye con la velocidad."
+    },
+    {
+      "f": "Resistencia a partir de la relación sustentación-resistencia",
+      "b": "D = W/(L/D) en vuelo nivelado."
+    },
+    {
+      "f": "Potencia eléctrica en vuelo",
+      "b": "P = D V/η, más la aviónica."
+    },
+    {
+      "f": "Potencia extra para subir",
+      "b": "Peso × velocidad de ascenso/rendimiento."
+    },
+    {
+      "f": "Alargamiento",
+      "b": "Envergadura²/superficie."
+    },
+    {
+      "f": "Velocidad y pérdida",
+      "b": "Mantente muy por encima de la velocidad de pérdida. Nuestra regla es 1.5 veces."
+    },
+    {
+      "f": "Potencia de un panel solar",
+      "b": "Luz solar × eficiencia × área × cos(ángulo)."
+    },
+    {
+      "f": "Sombra a 520 km",
+      "b": "Hasta 35.7 minutos de cada órbita de 95 minutos."
+    },
+    {
+      "f": "Media orbital",
+      "b": "Potencia al Sol × parte del tiempo al Sol."
+    },
+    {
+      "f": "Dimensiona los paneles para…",
+      "b": "…el último día de la misión."
+    },
+    {
+      "f": "Estudio de sensibilidad",
+      "b": "Cambia un dato de entrada cada vez en la misma proporción y luego ordena."
+    },
+    {
+      "f": "Ensaya primero…",
+      "b": "…lo que más mueve el resultado."
+    },
+    {
+      "f": "Dron: el dato de entrada que más importa",
+      "b": "La energía utilizable de la batería, y después el rendimiento de motor y hélice."
+    },
+    {
+      "f": "Satélite: el dato de entrada que más importa",
+      "b": "La eficiencia de las células solares."
+    },
+    {
+      "f": "Punto de fallo",
+      "b": "La condición en la que el diseño deja de funcionar."
+    },
+    {
+      "f": "Un modelo",
+      "b": "Una cadena de fórmulas desde los datos de entrada hasta las prestaciones."
+    },
+    {
+      "f": "Consumos a través de una placa de potencia",
+      "b": "Potencia necesaria = consumos/rendimiento de la placa."
+    },
+    {
+      "f": "Dos cosas malas a la vez",
+      "b": "Comprueba parejas. Los cambios aislados pueden ocultar el verdadero peligro."
+    }
+  ]
+}

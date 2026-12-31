@@ -2,343 +2,385 @@
   "quiz": [
     {
       "type": "mc",
-      "q": "Doubler la vitesse du jet multiplie la puissance acoustique par…",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Selon la loi en V⁸, diviser par deux la vitesse du jet ramène la puissance acoustique à…",
       "opts": [
-        "256",
+        "1/16",
+        "1/256",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "2⁸ = 256.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Un rapport de puissances de 100 correspond à…",
+      "opts": [
+        "2 dB",
+        "100 dB",
+        "10 dB",
+        "20 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 100 = 20.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Deux sources de bruit égales dépassent le niveau d’une seule de…",
+      "opts": [
+        "le double des décibels",
+        "10 dB",
+        "0 dB",
+        "3 dB"
+      ],
+      "ok": 3,
+      "why": "10 log₁₀ 2 = 3.01.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Les moteurs à fort taux de dilution sont plus silencieux surtout parce que…",
+      "opts": [
+        "leurs soufflantes n’ont pas de pales",
+        "leurs jets sont plus lents",
+        "ils brûlent moins d’oxygène",
+        "ils volent plus haut"
+      ],
+      "ok": 1,
+      "why": "Le bruit de jet croît comme une puissance élevée de la vitesse du jet.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Doubler la distance à une petite source en plein air abaisse son niveau d’environ…",
+      "opts": [
+        "12 dB",
+        "6 dB",
+        "3 dB",
+        "2 dB"
+      ],
+      "ok": 1,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "La vitesse critique est la vitesse d’arbre qui…",
+      "opts": [
+        "fait fondre les aubes",
+        "donne la plus forte poussée",
+        "coïncide avec une fréquence propre",
+        "arrête le moteur"
+      ],
+      "ok": 2,
+      "why": "De petits balourds provoquent alors de fortes vibrations.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Rendre un arbre quatre fois plus raide multiplie sa fréquence propre par…",
+      "opts": [
+        "0.5",
         "2",
-        "4",
-        "8"
+        "16",
+        "4"
+      ],
+      "ok": 1,
+      "why": "f croît comme √k.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Un rotor plus lourd sur le même arbre a une vitesse critique…",
+      "opts": [
+        "plus basse",
+        "la même",
+        "plus élevée",
+        "nulle"
       ],
       "ok": 0,
-      "why": "2⁸.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "f baisse comme 1/√m.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Une masse plus grande…",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Une fréquence propre de 100 Hz correspond à une vitesse d’arbre de…",
       "opts": [
-        "l’augmente",
-        "ne la change pas",
-        "fixe la poussée",
-        "diminue la fréquence propre"
-      ],
-      "ok": 3,
-      "why": "OpenStax.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "À puissance fixée, un V_e plus élevé…",
-      "opts": [
-        "ne change pas la poussée",
-        "augmente gamma",
-        "diminue la poussée",
-        "augmente la poussée"
+        "600 rpm",
+        "60 000 rpm",
+        "6000 rpm",
+        "100 rpm"
       ],
       "ok": 2,
-      "why": "F = 2ηP/V_e.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "100 × 60.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Le MIT 16.522, d’après le syllabus 16.512, couvre…",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Le balourd d’un rotor signifie que…",
       "opts": [
-        "seulement le SAF",
-        "les fusées électriques",
-        "seulement les turboréacteurs à double flux",
-        "seulement la conception des ailes"
-      ],
-      "ok": 1,
-      "why": "Syllabus 16.512.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Le bruit de jet n’augmente qu’avec le carré de la vitesse.",
-      "ok": false,
-      "why": "La revue NASA rapporte la puissance huitième pour cette échelle.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "La vitesse critique est la température de limite rouge.",
-      "ok": false,
-      "why": "Dans ce modèle, c’est le régime de rotation qui égale la fréquence propre.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Une impulsion spécifique plus élevée signifie toujours plus de poussée.",
-      "ok": false,
-      "why": "Pas à puissance fixée. La poussée est 2 η P / V_e.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Une revue NASA de 2021 sur le bruit de jet indique que le son de jet mesuré suivait une loi en puissance huitième : puissance acoustique proportionnelle à ρ₀ A V⁸ / a₀⁵, où ρ₀ et a₀ sont la masse volumique et la célérité du son ambiantes, A l’aire du jet et V la vitesse du jet. Doubler V multiplie cette puissance par 2⁸ = 256, soit 24,1 dB. Cette loi est l’échelle à basse vitesse que ces auteurs rapportent, pas une prévision complète du bruit d’un moteur.",
-      "ok": true,
-      "why": "C’est écrit dans l’unité.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "OpenStax University Physics donne la pulsation d’une masse sur un ressort comme ω = √(k/m), donc la fréquence en hertz est cette valeur divisée par 2π. Le calendrier MIT 16.50 intitule la leçon 33 “Critical speeds and vibration” et la leçon 38 “Rotordynamics of the jet engine.” La vitesse critique dans ce modèle à une masse est le régime de rotation qui égale cette fréquence propre. Un arbre de moteur réel a plus d’une fréquence ; ceci est une première estimation.",
-      "ok": true,
-      "why": "C’est écrit dans l’unité.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "L’unité 9 utilise déjà la poussée limitée par la puissance F = 2 η P / V_e. Le syllabus MIT 16.512 (CC BY-NC-SA) indique qu’un cours compagnon, 16.522, couvre les fusées électriques et les petites fusées chimiques pour la propulsion de satellites. À puissance et rendement fixés, une vitesse d’échappement plus élevée signifie moins de poussée. C’est pourquoi les fusées électriques traitées dans 16.522 servent à de longues combustions à faible poussée, pas au lancement.",
-      "ok": true,
-      "why": "C’est écrit dans l’unité.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "tf",
-      "q": "Les impulsions spécifiques d’exemple ci-dessous (1800 s et 3000 s) sont des valeurs d’exemple pour cette comparaison. Ce ne sont pas les caractéristiques d’un propulseur nommé.",
-      "ok": true,
-      "why": "C’est écrit dans l’unité.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Qu’est-ce qui correspond à « Eighth-power law » ?",
-      "opts": [
-        "La puissance acoustique varie comme V⁸.",
-        "10 log₁₀ d’un rapport de puissances.",
-        "(1/2π) √(k/m).",
-        "Régime de rotation égal à cette fréquence."
-      ],
-      "ok": 0,
-      "why": "Loi en puissance huitième : la puissance acoustique varie comme V⁸.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Qu’est-ce qui correspond à « Decibel step » ?",
-      "opts": [
-        "(1/2π) √(k/m).",
-        "Régime de rotation égal à cette fréquence.",
-        "F = 2ηP/V_e.",
-        "10 log₁₀ d’un rapport de puissances."
+        "il tourne trop lentement",
+        "il a trop d’aubes",
+        "il est trop lourd",
+        "son centre de masse est hors de l’axe"
       ],
       "ok": 3,
-      "why": "Pas en décibels : 10 log₁₀ d’un rapport de puissances.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "Le décalage en rotation secoue les paliers.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Qu’est-ce qui correspond à « Pulsation propre » ?",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Les revêtements du conduit d’un moteur réduisent le bruit en…",
       "opts": [
-        "Régime de rotation égal à cette fréquence.",
-        "F = 2ηP/V_e.",
-        "(1/2π) √(k/m).",
-        "Cours MIT sur les fusées électriques."
+        "accélérant le jet",
+        "ajoutant de la poussée",
+        "refroidissant la soufflante",
+        "absorbant le son"
+      ],
+      "ok": 3,
+      "why": "De petits trous au-dessus de cavités transforment le son en chaleur.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Les chevrons au bord d’une tuyère réduisent le bruit en…",
+      "opts": [
+        "mélangeant le jet plus doucement",
+        "chauffant le jet",
+        "bloquant la soufflante",
+        "fermant la tuyère"
+      ],
+      "ok": 0,
+      "why": "Ils changent la rencontre du jet rapide avec l’air extérieur.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "À puissance fixe, un propulseur à 3000 s donne quelle part de la poussée obtenue à 1800 s ?",
+      "opts": [
+        "167 %",
+        "100 %",
+        "60 %",
+        "36 %"
       ],
       "ok": 2,
-      "why": "Pulsation propre: (1/2π) √(k/m).",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "1800/3000 = 0.60, au même rendement.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Qu’est-ce qui correspond à « Critical speed » ?",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Augmenter la vitesse de 10 % multiplie la puissance de bruit en V⁸ par environ…",
       "opts": [
-        "F = 2ηP/V_e.",
-        "Régime de rotation égal à cette fréquence.",
-        "Cours MIT sur les fusées électriques.",
-        "La puissance acoustique varie comme V⁸."
-      ],
-      "ok": 1,
-      "why": "Vitesse critique : régime de rotation égal à cette fréquence.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Qu’est-ce qui correspond à « Limité par la puissance » ?",
-      "opts": [
-        "F = 2ηP/V_e.",
-        "Cours MIT sur les fusées électriques.",
-        "La puissance acoustique varie comme V⁸.",
-        "10 log₁₀ d’un rapport de puissances."
+        "2.14",
+        "1.10",
+        "1.80",
+        "8.00"
       ],
       "ok": 0,
-      "why": "Limité par la puissance: F = 2ηP/V_e.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "1.1⁸ = 2.14.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Qu’est-ce qui correspond à « 16.522 » ?",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Une baisse de 10 dB signifie que la puissance sonore est…",
       "opts": [
-        "La puissance acoustique varie comme V⁸.",
-        "10 log₁₀ d’un rapport de puissances.",
-        "(1/2π) √(k/m).",
-        "Cours MIT sur les fusées électriques."
+        "réduite de dix pour cent",
+        "divisée par deux",
+        "divisée par dix",
+        "divisée par cent"
       ],
-      "ok": 3,
-      "why": "16.522 : cours MIT sur les fusées électriques.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "ok": 2,
+      "why": "10 log₁₀(1/10) = −10.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Quel terme correspond à « Acoustic power scales as V⁸. » ?",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Beaucoup d’arbres de réacteurs tournent au-dessus de leur première vitesse critique. Ils doivent…",
       "opts": [
-        "Pas en décibels",
-        "Loi en puissance huitième",
-        "Pulsation propre",
-        "Vitesse critique"
-      ],
-      "ok": 1,
-      "why": "Loi en puissance huitième : la puissance acoustique varie comme V⁸.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
-      "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
-    },
-    {
-      "type": "mc",
-      "q": "Quel terme correspond à « 10 log₁₀ of a power ratio. » ?",
-      "opts": [
-        "Pas en décibels",
-        "Pulsation propre",
-        "Vitesse critique",
-        "Limité par la puissance"
+        "la traverser rapidement",
+        "être alourdis en vol",
+        "éviter de tourner",
+        "s’y arrêter pour se reposer"
       ],
       "ok": 0,
-      "why": "Pas en décibels : 10 log₁₀ d’un rapport de puissances.",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "L’amortissement dans les paliers limite les secousses.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
     },
     {
       "type": "mc",
-      "q": "Quel terme correspond à « (1/2π) √(k/m). » ?",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Les amortisseurs à film écrasé des paliers utilisent…",
       "opts": [
-        "Vitesse critique",
-        "Limité par la puissance",
-        "16.522",
-        "Pulsation propre"
+        "des blocs de caoutchouc",
+        "des ressorts de glace",
+        "une fine couche d’huile",
+        "du carburant comprimé"
+      ],
+      "ok": 2,
+      "why": "L’huile résiste aux mouvements rapides et en retire de l’énergie.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "La loi en V⁸ décrit…",
+      "opts": [
+        "les bangs soniques",
+        "le bruit de cellule",
+        "le bruit de soufflante",
+        "le bruit de mélange du jet aux faibles vitesses de jet"
       ],
       "ok": 3,
-      "why": "Pulsation propre: (1/2π) √(k/m).",
-      "topic": "Bruit moteur, dynamique des rotors et fusées électriques",
+      "why": "D’autres sources suivent d’autres lois.",
       "src": "https://ntrs.nasa.gov/citations/20210021068",
-      "srcName": "NASA: Jet noise review (2021)"
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Quelle source domine souvent près du sol quand un avion de ligne moderne atterrit ?",
+      "opts": [
+        "La cabine",
+        "La cellule et la soufflante",
+        "La pompe à carburant",
+        "Le jet seul"
+      ],
+      "ok": 1,
+      "why": "Les moteurs sont au ralenti, donc le train et les volets comptent.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
+    },
+    {
+      "type": "mc",
+      "topic": "Bruit moteur, dynamiques rotoriques et fusées électriques",
+      "q": "Les propulseurs ioniques à grilles et les propulseurs à effet Hall ont tous deux besoin…",
+      "opts": [
+        "d’électricité",
+        "d’un oxydant",
+        "d’air extérieur",
+        "d’une turbopompe"
+      ],
+      "ok": 0,
+      "why": "Des panneaux solaires la fournissent en général.",
+      "src": "https://ntrs.nasa.gov/citations/20210021068",
+      "srcName": "NASA: A history of jet noise research"
     }
   ],
   "cards": [
     {
-      "f": "Loi en puissance huitième",
-      "b": "La puissance acoustique varie comme V⁸."
+      "f": "Loi en V⁸",
+      "b": "La puissance du bruit de mélange croît comme la puissance huit de la vitesse du jet, aux faibles vitesses."
     },
     {
-      "f": "Pas en décibels",
-      "b": "10 log₁₀ d’un rapport de puissances."
+      "f": "Variation de niveau à partir d’un rapport de puissances",
+      "b": "10 log₁₀(P₂/P₁) décibels."
     },
     {
-      "f": "Pulsation propre",
-      "b": "(1/2π) √(k/m)."
+      "f": "Variation de niveau à partir d’un rapport de vitesses selon V⁸",
+      "b": "80 log₁₀(V₂/V₁) décibels."
     },
     {
-      "f": "Vitesse critique",
-      "b": "Régime de rotation égal à cette fréquence."
+      "f": "Doubler la vitesse du jet",
+      "b": "256 fois la puissance, soit +24.1 dB."
     },
     {
-      "f": "Limité par la puissance",
-      "b": "F = 2ηP/V_e."
+      "f": "Deux sources égales",
+      "b": "+3 dB."
     },
     {
-      "f": "16.522",
-      "b": "Cours MIT sur les fusées électriques."
+      "f": "Distance doublée",
+      "b": "−6 dB pour une petite source en plein air."
     },
     {
-      "f": "Le bruit de jet n’augmente qu’avec le carré de la vitesse.",
-      "b": "La revue NASA rapporte la puissance huitième pour cette échelle."
+      "f": "Comment additionner des décibels",
+      "b": "Convertir en puissances, additionner, reconvertir."
     },
     {
-      "f": "La vitesse critique est la température de limite rouge.",
-      "b": "Dans ce modèle, c’est le régime de rotation qui égale la fréquence propre."
+      "f": "Première vitesse critique, une masse",
+      "b": "√(k/m)/(2π) en hertz."
     },
     {
-      "f": "Une impulsion spécifique plus élevée signifie toujours plus de poussée.",
-      "b": "Pas à puissance fixée. La poussée est 2 η P / V_e."
+      "f": "Des hertz aux rpm",
+      "b": "Multiplier par 60."
     },
     {
-      "f": "Doubler la vitesse du jet multiplie la puissance acoustique par…",
-      "b": "256"
+      "f": "k = 1 000 000 N/m et m = 10 kg",
+      "b": "50.3 Hz."
     },
     {
-      "f": "Une masse plus grande…",
-      "b": "diminue la fréquence propre"
+      "f": "Dynamique des rotors",
+      "b": "L’étude de la flexion et des vibrations des arbres en rotation."
     },
     {
-      "f": "À puissance fixée, un V_e plus élevé…",
-      "b": "diminue la poussée"
+      "f": "Équilibrage",
+      "b": "Retirer ou ajouter de petites masses pour que le centre de masse soit sur l’axe."
     },
     {
-      "f": "Le MIT 16.522, d’après le syllabus 16.512, couvre…",
-      "b": "les fusées électriques"
+      "f": "Amortisseur",
+      "b": "Une pièce qui retire de l’énergie à une vibration."
     },
     {
-      "f": "La vitesse d’un jet d’exemple double, et la loi en puissance huitième de la NASA s’applique. Par quel facteur la puissance acoustique augmente-t-elle, et de combien de décibels ?",
-      "b": "256 fois, soit 24,1 dB."
+      "f": "Revêtement acoustique",
+      "b": "Une paroi de conduit qui absorbe le son."
     },
     {
-      "f": "Un disque d’exemple a k = 1 000 000 N/m et m = 10 kg. Trouvez la fréquence propre.",
-      "b": "f = 50.3 Hz."
+      "f": "Chevrons",
+      "b": "Des bords de tuyère en dents de scie qui adoucissent le mélange."
     },
     {
-      "f": "Facteur de puissance acoustique si la vitesse augmente de 10 % selon la loi en puissance huitième ?",
-      "b": "1.1⁸ = 2.14."
+      "f": "Bruit de soufflante",
+      "b": "Des tonalités et un souffle venant des aubes mobiles et fixes."
     },
     {
-      "f": "Un disque plus lourd augmente-t-il ou diminue-t-il la fréquence propre ?",
-      "b": "Il la diminue. La fréquence varie comme 1/√m."
+      "f": "Bruit de cellule",
+      "b": "Le son du train d’atterrissage, des volets et des ailes."
     },
     {
-      "f": "À puissance fixée, quel exemple donne plus de poussée, 1800 s ou 3000 s ?",
-      "b": "1800 s. La poussée diminue quand la vitesse d’échappement augmente."
+      "f": "2.3 kW, η = 0.6, 1800 s et 3000 s",
+      "b": "0.156 N et 0.0938 N."
     },
     {
-      "f": "Que dit le syllabus 16.512 que 16.522 couvre ?",
-      "b": "Les fusées électriques, et les petites fusées chimiques pour la propulsion de satellites."
+      "f": "Vibration latérale",
+      "b": "Flexion d’un arbre d’un côté à l’autre."
     },
     {
-      "f": "La vitesse d’un jet d’exemple double, et la loi en puissance huitième de la NASA s’applique. Par quel facteur la puissance acoustique augmente-t-elle, et de combien de décibels ? La même puissance d’exemple qu’un petit propulseur : 2,3 kW et η = 0,6. Comparez la poussée à des impulsions spécifiques d’exemple de 1800 s et 3000 s.",
-      "b": "0,156 N à 1800 s, et 0,0938 N à 3000 s."
+      "f": "Pourquoi les jets lents gagnent deux fois",
+      "b": "Meilleur rendement propulsif et beaucoup moins de bruit."
     }
   ]
 }

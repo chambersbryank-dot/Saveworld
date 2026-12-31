@@ -1,304 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Atmosphère",
-   "q": "Dans la troposphère, la température baisse d’environ…",
-   "why": "Le gradient de la NASA est de 0.00649 °C/m.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "1 °C/km",
-    "6.5 °C/km",
-    "15 °C/km",
-    "0 °C/km"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Vitesse du son",
-   "q": "La vitesse du son au niveau de la mer est d’environ…",
-   "why": "√(1.4 × 287 × 288).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "100 m/s",
-    "340 m/s",
-    "1,000 m/s",
-    "3,000 m/s"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Atmosphère",
-   "q": "La masse volumique à 11 km représente environ quelle fraction de celle au niveau de la mer ?",
-   "why": "0.366/1.227.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "90%",
-    "60%",
-    "30%",
-    "5%"
-   ],
-   "ok": 2
-  },
-  {
-   "type": "mc",
-   "topic": "Vitesse du son",
-   "q": "Le nombre de Mach est…",
-   "why": "La vitesse divisée par la vitesse locale du son.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "opts": [
-    "V × a",
-    "V/a",
-    "a/V",
-    "V²/a"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "La vitesse du son dépend de la pression.",
-   "why": "Pour un gaz parfait, elle ne dépend que de la température.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "Il fait de plus en plus froid tout le long de la montée.",
-   "why": "La température se stabilise au-dessus de 11 km et remonte plus haut dans la stratosphère.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "Un air plus raréfié aide toujours.",
-   "why": "Il réduit la traînée mais aussi la portance et la poussée des moteurs, donc les ailes doivent voler plus vite ou à des coefficients de portance plus élevés.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Atmosphère",
-   "q": "Un avion de ligne vole à 230 m/s de vitesse vraie à 11 km. Quel est son nombre de Mach ?",
-   "why": "M ≈ 0.78.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 0.78,
-   "tol": 0.02,
-   "unit": ""
-  },
-  {
-   "type": "num",
-   "topic": "Atmosphère",
-   "q": "Trouvez la masse volumique de l’air à 11000 m avec le modèle de la NASA (T = −56.46 °C, p = 22.72 kPa). Donnez la réponse en kg/m³.",
-   "why": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, environ 30% du niveau de la mer.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 0.366,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "num",
-   "topic": "Atmosphère",
-   "q": "Trouvez la température à 1500 m dans le modèle de la NASA. Donnez la réponse en °C.",
-   "why": "T = 15.04 − 9.74 = 5.3 °C.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 5.3,
-   "tol": 0.2,
-   "unit": "°C"
-  },
-  {
-   "type": "num",
-   "topic": "Atmosphère",
-   "q": "Combien vaut Mach 2 au niveau de la mer en m/s ?",
-   "why": "2 × 340 = 680 m/s.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 680,
-   "tol": 5,
-   "unit": "m/s"
-  },
-  {
-   "type": "num",
-   "topic": "Atmosphère",
-   "q": "Trouvez la masse volumique au niveau de la mer à partir de p = 101.40 kPa et T = 15.04 °C. Donnez la réponse en kg/m³.",
-   "why": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": 1.227,
-   "tol": 0.015,
-   "unit": "kg/m³"
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% du niveau de la mer).",
-   "why": "C’est écrit dans l’unité. Trouvez T, p et ρ à 5000 m avec le modèle de la NASA.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "340 m/s et 295 m/s.",
-   "why": "C’est écrit dans l’unité. Trouvez la vitesse du son au niveau de la mer (15 °C) et à 11 km (−56.5 °C).",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "Les avions volent là où se produisent la météo et le climat. La NASA étudie les émissions des avions par la modélisation informatique, des essais de combustion en laboratoire et des essais en vol, car ce que les moteurs rejettent en altitude compte pour l’atmosphère.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "La même physique de l’atmosphère permet aux satellites de transformer le rayonnement qu’ils mesurent en profils de température de l’air.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "Une atmosphère standard est un modèle moyen ajusté à des mesures. Dans le modèle de la NASA, la troposphère va du sol à 11000 m, et la température baisse d’environ 6.5 °C par kilomètre.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "De 11 à 25 km (basse stratosphère), la température du modèle est constante à −56.46 °C, tandis que la pression continue de baisser exponentiellement.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "La masse volumique découle de la loi des gaz parfaits, ρ = p/(RT). À 11 km, l’air a environ 30% de la masse volumique au niveau de la mer.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Atmosphère",
-   "q": "La vitesse du son vaut a = √(γRT), elle ne dépend donc que de la température. Nombre de Mach M = V/a.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
-   "srcName": "NASA Glenn",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Atmosphère standard",
-   "b": "Modèle moyen de T, p, ρ en fonction de l’altitude."
-  },
-  {
-   "f": "Troposphère",
-   "b": "Du sol à ~11 km ; la température baisse avec l’altitude."
-  },
-  {
-   "f": "Gradient thermique",
-   "b": "≈ 6.5 °C par km dans la troposphère."
-  },
-  {
-   "f": "Loi des gaz parfaits",
-   "b": "p = ρRT."
-  },
-  {
-   "f": "Vitesse du son",
-   "b": "a = √(γRT)."
-  },
-  {
-   "f": "Nombre de Mach",
-   "b": "M = V/a."
-  },
-  {
-   "f": "La vitesse du son dépend de la pression.",
-   "b": "Pour un gaz parfait, elle ne dépend que de la température."
-  },
-  {
-   "f": "Il fait de plus en plus froid tout le long de la montée.",
-   "b": "La température se stabilise au-dessus de 11 km et remonte plus haut dans la stratosphère."
-  },
-  {
-   "f": "Un air plus raréfié aide toujours.",
-   "b": "Il réduit la traînée mais aussi la portance et la poussée des moteurs, donc les ailes doivent voler plus vite ou à des coefficients de portance plus élevés."
-  },
-  {
-   "f": "Trouvez T, p et ρ à 5000 m avec le modèle de la NASA.",
-   "b": "T ≈ −17.4 °C, p ≈ 54.1 kPa, ρ ≈ 0.738 kg/m³ (60% du niveau de la mer)."
-  },
-  {
-   "f": "Trouvez la vitesse du son au niveau de la mer (15 °C) et à 11 km (−56.5 °C).",
-   "b": "340 m/s et 295 m/s."
-  },
-  {
-   "f": "Un avion de ligne vole à 230 m/s de vitesse vraie à 11 km. Quel est son nombre de Mach ?",
-   "b": "M ≈ 0.78."
-  },
-  {
-   "f": "Trouvez la masse volumique de l’air à 11000 m avec le modèle de la NASA (T = −56.46 °C, p = 22.72 kPa).",
-   "b": "ρ = 22.72/(0.2869 × 216.64) ≈ 0.366 kg/m³, environ 30% du niveau de la mer."
-  },
-  {
-   "f": "Trouvez la température à 1500 m dans le modèle de la NASA.",
-   "b": "T = 15.04 − 9.74 = 5.3 °C."
-  },
-  {
-   "f": "Combien vaut Mach 2 au niveau de la mer en m/s ?",
-   "b": "2 × 340 = 680 m/s."
-  },
-  {
-   "f": "Trouvez la masse volumique au niveau de la mer à partir de p = 101.40 kPa et T = 15.04 °C.",
-   "b": "ρ = 101.40/(0.2869 × 288.14) ≈ 1.227 kg/m³."
-  },
-  {
-   "f": "Une atmosphère standard est un modèle moyen ajusté à des mesures. Dans le modèle de la NASA, la troposphère va du sol à ____m, et la température baisse d’environ 6.5 °C par kilomètre.",
-   "b": "Une atmosphère standard est un modèle moyen ajusté à des mesures. Dans le modèle de la NASA, la troposphère va du sol à 11000 m, et la température baisse d’environ 6.5 °C par kilomètre."
-  },
-  {
-   "f": "De ____à 25 km (basse stratosphère), la température du modèle est constante à −56.46 °C, tandis que la pression continue de baisser exponentiellement.",
-   "b": "De 11 à 25 km (basse stratosphère), la température du modèle est constante à −56.46 °C, tandis que la pression continue de baisser exponentiellement."
-  },
-  {
-   "f": "La masse volumique découle de la loi des gaz parfaits, ρ = p/(RT). À ____km, l’air a environ 30% de la masse volumique au niveau de la mer.",
-   "b": "La masse volumique découle de la loi des gaz parfaits, ρ = p/(RT). À 11 km, l’air a environ 30% de la masse volumique au niveau de la mer."
-  },
-  {
-   "f": "La vitesse du son vaut a = √(γRT), elle ne dépend donc que de la température. Nombre de Mach M = V/a.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "Un air raréfié signifie moins de traînée à vitesse donnée, c’est pourquoi les avions à réaction volent haut, mais les ailes et les moteurs ont toujours besoin d’assez d’air pour fonctionner.",
-   "b": "C’est écrit dans l’unité."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "Dans la troposphère, la température baisse d’environ…",
+      "why": "Le modèle de la NASA utilise 0.00649 °C par mètre.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "6.5 °C par km",
+        "1 °C par km",
+        "15 °C par km",
+        "100 °C par km"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "La vitesse du son au niveau de la mer (15 °C) est d’environ…",
+      "why": "√(1.4 × 287 × 288) = 340 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "34 m/s",
+        "1 000 m/s",
+        "340 m/s",
+        "3 000 m/s"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "La masse volumique de l’air à 11 km représente environ quelle fraction de sa valeur au niveau de la mer ?",
+      "why": "0.366/1.227 = 0.30.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "5 %",
+        "60 %",
+        "30 %",
+        "90 %"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "Un avion vole à la vitesse vraie V là où la vitesse du son est a. Son nombre de Mach est…",
+      "why": "Le nombre de Mach compare la vitesse de l’avion à la vitesse locale du son.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "V/a",
+        "a/V",
+        "V × a",
+        "V − a"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "Dans l’air, traité comme un gaz parfait, la vitesse du son dépend…",
+      "why": "a = √(γRT), où γ et R sont des constantes pour l’air.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "de la pression seulement",
+        "de la masse volumique seulement",
+        "de la vitesse de l’avion",
+        "de la température seulement"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "Dans le modèle de la NASA, que fait la température entre 11 km et 25 km ?",
+      "why": "C’est la basse stratosphère, à environ −56.5 °C dans le modèle.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Elle baisse plus vite qu’en dessous de 11 km",
+        "Elle reste constante",
+        "Elle remonte à la valeur du niveau de la mer",
+        "Elle oscille de haut en bas"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "Un avion vole dans un air moins dense à la même vitesse et au même angle d’attaque. Que se passe-t-il ?",
+      "why": "Les deux forces sont proportionnelles à la masse volumique de l’air.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "La traînée baisse, et la portance aussi",
+        "La traînée baisse, mais la portance augmente",
+        "La traînée et la portance augmentent toutes deux",
+        "Rien ne change"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "La vitesse du son au niveau de la mer est de 340 m/s. À quelle vitesse correspond Mach 2 à cet endroit ?",
+      "why": "2 × 340 = 680 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "170 m/s",
+        "680 m/s",
+        "342 m/s",
+        "1 360 m/s"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "Quelle formule donne la masse volumique de l’air à partir de la pression et de la température ?",
+      "why": "C’est la loi des gaz parfaits p = ρRT, résolue pour la masse volumique.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "ρ = pRT",
+        "ρ = RT/p",
+        "ρ = p/(RT)",
+        "ρ = p + RT"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "Quelle est la vitesse du son à −56.5 °C (216.7 K) ? Prenez γ = 1.4 et R = 287 J/(kg·K).",
+      "why": "√(1.4 × 287 × 216.7) = 295 m/s. L’air plus froid transmet le son plus lentement.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "340 m/s",
+        "249 m/s",
+        "87 m/s",
+        "295 m/s"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "Comment la pression de l’air change-t-elle du sol jusqu’à 25 km ?",
+      "why": "La pression vient du poids de l’air situé au-dessus, et il y en a toujours moins plus haut.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Elle baisse jusqu’à 11 km, puis reste constante",
+        "Elle augmente tout du long",
+        "Elle est la même à toutes les altitudes",
+        "Elle baisse tout du long"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "La troposphère est…",
+      "why": "La plupart des phénomènes météo ont lieu dans cette couche.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "la couche de 11 à 25 km dans le modèle de la NASA",
+        "la limite de l’espace, à environ 100 km",
+        "la couche la plus basse, jusqu’à environ 11 km dans le modèle de la NASA",
+        "la couche d’ozone seule"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "La masse volumique de l’air est de 0.738 kg/m³ à 5 000 m et de 1.227 kg/m³ au niveau de la mer. Le rapport est d’environ…",
+      "why": "0.738/1.227 = 0.60.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "30 %",
+        "60 %",
+        "74 %",
+        "166 %"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "Un avion à Mach 1.2 vole…",
+      "why": "Au-dessus de Mach 1, le vol est supersonique.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "plus vite que la vitesse locale du son",
+        "plus lentement que la vitesse locale du son",
+        "exactement à la vitesse du son",
+        "à 1.2 m/s"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse du son",
+      "q": "Deux avions à réaction volent à la même vitesse vraie, l’un au niveau de la mer et l’autre à 11 km. Lequel a le plus grand nombre de Mach ?",
+      "why": "La vitesse du son passe d’environ 340 m/s à environ 295 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "Celui au niveau de la mer, car l’air y est plus dense",
+        "Celui à 11 km, car le son est plus lent dans l’air plus froid",
+        "Celui au niveau de la mer, car le son y est plus lent",
+        "Aucun : le nombre de Mach ne dépend que de la vitesse vraie"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Atmosphère",
+      "q": "On chauffe de l’air à pression constante. Sa masse volumique…",
+      "why": "ρ = p/(RT) : un T plus grand donne une masse volumique plus petite. C’est pourquoi, par temps chaud, le décollage demande plus de piste.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "opts": [
+        "augmente",
+        "reste la même",
+        "double",
+        "diminue"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "num",
+      "topic": "Vitesse du son",
+      "q": "Un avion de ligne vole à 230 m/s de vitesse vraie à 11 km, où la vitesse du son est de 295 m/s. Quel est son nombre de Mach ?",
+      "why": "230/295 = 0.78.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.78,
+      "tol": 0.01,
+      "unit": ""
+    },
+    {
+      "type": "num",
+      "topic": "Atmosphère",
+      "q": "Trouvez la masse volumique de l’air à 11 000 m, où T = 216.64 K et p = 22.72 kPa. Prenez R = 0.2869 kJ/(kg·K) et donnez votre réponse en kg/m³.",
+      "why": "22.72/(0.2869 × 216.64) = 0.366 kg/m³, soit environ 30 % de la valeur au niveau de la mer.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 0.366,
+      "tol": 0.004,
+      "unit": "kg/m³"
+    },
+    {
+      "type": "num",
+      "topic": "Atmosphère",
+      "q": "Dans le modèle de la NASA, la température est de 15.04 °C au niveau de la mer et baisse de 0.00649 °C par mètre. Trouvez-la à 1 500 m. Donnez votre réponse en °C.",
+      "why": "15.04 − 0.00649 × 1 500 = 5.3 °C.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 5.3,
+      "tol": 0.1,
+      "unit": "°C"
+    },
+    {
+      "type": "num",
+      "topic": "Atmosphère",
+      "q": "Trouvez la masse volumique de l’air au niveau de la mer à partir de p = 101.40 kPa et T = 288.14 K. Prenez R = 0.2869 kJ/(kg·K) et donnez votre réponse en kg/m³.",
+      "why": "101.40/(0.2869 × 288.14) = 1.227 kg/m³.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "srcName": "NASA Glenn",
+      "ok": 1.227,
+      "tol": 0.01,
+      "unit": "kg/m³"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Atmosphère standard",
+      "b": "Un modèle moyen de la température, de la pression et de la masse volumique à chaque altitude."
+    },
+    {
+      "f": "Troposphère",
+      "b": "La couche la plus basse, du sol à environ 11 km. La température y baisse avec l’altitude."
+    },
+    {
+      "f": "Basse stratosphère dans le modèle de la NASA",
+      "b": "De 11 à 25 km, à −56.46 °C constants."
+    },
+    {
+      "f": "Gradient thermique",
+      "b": "Rapidité de la baisse de température avec l’altitude : environ 6.5 °C par km dans la troposphère."
+    },
+    {
+      "f": "Loi des gaz parfaits pour l’air",
+      "b": "p = ρRT, avec R = 287 J/(kg·K)."
+    },
+    {
+      "f": "Vitesse du son",
+      "b": "a = √(γRT), avec γ = 1.4 pour l’air."
+    },
+    {
+      "f": "Nombre de Mach",
+      "b": "M = V/a : vitesse vraie divisée par la vitesse locale du son."
+    },
+    {
+      "f": "Masse volumique",
+      "b": "Masse d’air dans chaque mètre cube, en kg/m³."
+    },
+    {
+      "f": "De quoi dépend la vitesse du son",
+      "b": "Dans l’air, traité comme un gaz parfait, de la température seule."
+    },
+    {
+      "f": "Pourquoi la pression baisse avec l’altitude",
+      "b": "Moins d’air appuie d’en haut."
+    },
+    {
+      "f": "Masse volumique de l’air au niveau de la mer et à 11 km",
+      "b": "Environ 1.227 et 0.366 kg/m³."
+    },
+    {
+      "f": "Vitesse du son au niveau de la mer et à 11 km",
+      "b": "Environ 340 et 295 m/s."
+    },
+    {
+      "f": "Des degrés Celsius aux kelvins",
+      "b": "Ajouter 273.15. Les lois des gaz exigent des kelvins."
+    },
+    {
+      "f": "Nombre de Mach d’un avion à 230 m/s à 11 km",
+      "b": "230/295 = 0.78."
+    },
+    {
+      "f": "L’air à 5 000 m dans le modèle de la NASA",
+      "b": "Environ −17.4 °C, 54.1 kPa et 0.738 kg/m³."
+    },
+    {
+      "f": "Pourquoi les avions à réaction volent haut",
+      "b": "Un air moins dense signifie moins de traînée à une vitesse donnée."
+    },
+    {
+      "f": "Ce qui empêche de voler toujours plus haut",
+      "b": "Les ailes et les moteurs ont quand même besoin d’assez d’air pour fonctionner."
+    },
+    {
+      "f": "Journée chaude dans un aéroport",
+      "b": "L’air chaud est moins dense : à la même vitesse, les ailes et les moteurs produisent moins de force."
+    },
+    {
+      "f": "Subsonique et supersonique",
+      "b": "En dessous de Mach 1, et au-dessus de Mach 1."
+    },
+    {
+      "f": "Comment la NASA étudie les émissions des avions",
+      "b": "Avec des modèles informatiques, des essais de combustion en laboratoire et des essais en vol."
+    }
+  ]
 }

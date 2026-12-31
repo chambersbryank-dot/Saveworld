@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "Kérosène contre batterie (manuel)…",
-   "opts": [
-    "172×",
-    "2×",
-    "10×",
-    "1000×"
-   ],
-   "ok": 0,
-   "why": "43/0.25.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Le point faible de l’hydrogène…",
-   "opts": [
-    "la masse",
-    "l’énergie",
-    "de la couleur",
-    "volume"
-   ],
-   "ok": 3,
-   "why": "La masse volumique.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Potentiel de biomasse du DOE…",
-   "opts": [
-    "1 million de tonnes",
-    "aucune",
-    ">1 milliard de tonnes par an",
-    "1 tonne"
-   ],
-   "ok": 2,
-   "why": "Billion-Ton Report.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Énergie du SAF du LANL par rapport au kérosène…",
-   "opts": [
-    "+100%",
-    "+12%",
-    "−50%",
-    "reste la même"
-   ],
-   "ok": 1,
-   "why": "DOE.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "L’hydrogène est pauvre en énergie.",
-   "ok": false,
-   "why": "Par kilogramme il dépasse le kérosène ; par litre, non.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Les batteries égaleront bientôt le kérosène.",
-   "ok": false,
-   "why": "L’écart dépasse 100×.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Le SAF exige de nouveaux moteurs.",
-   "ok": false,
-   "why": "Il est conçu pour fonctionner dans les moteurs existants.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "L’énergie spécifique (MJ/kg) détermine la distance qu’un avion peut parcourir par kilogramme emporté ; kérosène ≈ 43 MJ/kg, hydrogène liquide ≈ 120 MJ/kg et bonnes batteries ≈ 0.25 MJ/kg (valeurs de manuel).",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Le SAF est produit à partir de biomasse, de déchets ou de carbone capté et peut être utilisé directement dans les moteurs existants, dans certaines limites de mélange.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "L’hydrogène a une énergie élevée par kilogramme mais une très faible masse volumique : les réservoirs sont donc grands et lourds.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Les batteries conviennent aux vols courts et aux petits avions ; leur faible énergie spécifique limite la distance franchissable.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "tf",
-   "q": "Les émissions sur le cycle de vie dépendent de la façon dont le carburant est produit, pas seulement de ce qui sort du moteur.",
-   "ok": true,
-   "why": "C’est écrit dans l’unité.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « SAF » ?",
-   "opts": [
-    "Carburant d’aviation durable.",
-    "MJ/kg.",
-    "Hydrogène liquide.",
-    "Fonctionne dans les moteurs actuels."
-   ],
-   "ok": 0,
-   "why": "SAF: Carburant d’aviation durable.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Charge spécifique » ?",
-   "opts": [
-    "Hydrogène liquide.",
-    "Fonctionne dans les moteurs actuels.",
-    "De la production à la combustion.",
-    "MJ/kg."
-   ],
-   "ok": 3,
-   "why": "Charge spécifique: MJ/kg.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « LH₂ » ?",
-   "opts": [
-    "Fonctionne dans les moteurs actuels.",
-    "De la production à la combustion.",
-    "Hydrogène liquide.",
-    "Étude du DOE sur la biomasse."
-   ],
-   "ok": 2,
-   "why": "LH₂: Hydrogène liquide.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Carburant de substitution directe » ?",
-   "opts": [
-    "De la production à la combustion.",
-    "Fonctionne dans les moteurs actuels.",
-    "Étude du DOE sur la biomasse.",
-    "Carburant d’aviation durable."
-   ],
-   "ok": 1,
-   "why": "Carburant de substitution directe: Fonctionne dans les moteurs actuels.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Cycle de vie » ?",
-   "opts": [
-    "De la production à la combustion.",
-    "Étude du DOE sur la biomasse.",
-    "Carburant d’aviation durable.",
-    "MJ/kg."
-   ],
-   "ok": 0,
-   "why": "Cycle de vie: De la production à la combustion.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Qu’est-ce qui correspond à « Billion-Ton Report » ?",
-   "opts": [
-    "Carburant d’aviation durable.",
-    "MJ/kg.",
-    "Hydrogène liquide.",
-    "Étude du DOE sur la biomasse."
-   ],
-   "ok": 3,
-   "why": "Billion-Ton Report: Étude du DOE sur la biomasse.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « Carburant d’aviation durable. » ?",
-   "opts": [
-    "Charge spécifique",
-    "SAF",
-    "LH₂",
-    "Carburant de substitution directe"
-   ],
-   "ok": 1,
-   "why": "SAF: Carburant d’aviation durable.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  },
-  {
-   "type": "mc",
-   "q": "Quel terme correspond à « MJ/kg. » ?",
-   "opts": [
-    "Charge spécifique",
-    "LH₂",
-    "Carburant de substitution directe",
-    "Cycle de vie"
-   ],
-   "ok": 0,
-   "why": "Charge spécifique: MJ/kg.",
-   "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
-   "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
-   "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
-  }
- ],
- "cards": [
-  {
-   "f": "SAF",
-   "b": "Carburant d’aviation durable."
-  },
-  {
-   "f": "Charge spécifique",
-   "b": "MJ/kg."
-  },
-  {
-   "f": "LH₂",
-   "b": "Hydrogène liquide."
-  },
-  {
-   "f": "Carburant de substitution directe",
-   "b": "Fonctionne dans les moteurs actuels."
-  },
-  {
-   "f": "Cycle de vie",
-   "b": "De la production à la combustion."
-  },
-  {
-   "f": "Billion-Ton Report",
-   "b": "Étude du DOE sur la biomasse."
-  },
-  {
-   "f": "L’hydrogène est pauvre en énergie.",
-   "b": "Par kilogramme il dépasse le kérosène ; par litre, non."
-  },
-  {
-   "f": "Les batteries égaleront bientôt le kérosène.",
-   "b": "L’écart dépasse 100×."
-  },
-  {
-   "f": "Le SAF exige de nouveaux moteurs.",
-   "b": "Il est conçu pour fonctionner dans les moteurs existants."
-  },
-  {
-   "f": "Kérosène contre batterie (manuel)…",
-   "b": "172×"
-  },
-  {
-   "f": "Le point faible de l’hydrogène…",
-   "b": "volume"
-  },
-  {
-   "f": "Potentiel de biomasse du DOE…",
-   "b": ">1 milliard de tonnes par an"
-  },
-  {
-   "f": "Énergie du SAF du LANL par rapport au kérosène…",
-   "b": "+12%"
-  },
-  {
-   "f": "Combien de fois plus d’énergie par kg le kérosène contient-il qu’une batterie (valeurs de manuel) ?",
-   "b": "172 fois."
-  },
-  {
-   "f": "Comment l’hydrogène liquide se compare-t-il au kérosène par kg ?",
-   "b": "2.79 fois."
-  },
-  {
-   "f": "Le DOE indique qu’un SAF bio-acétone du LANL contient 12% d’énergie de plus que le kérosène classique. En prenant 43 MJ/kg comme base (valeur de manuel), estimez son énergie.",
-   "b": "Environ 48.2 MJ/kg."
-  },
-  {
-   "f": "Masse de batterie pour stocker l’énergie de 1 kg de kérosène ?",
-   "b": "172 kg."
-  },
-  {
-   "f": "Masse d’hydrogène pour l’énergie de 1000 kg de kérosène ?",
-   "b": "358 kg."
-  },
-  {
-   "f": "Citez une matière première de SAF.",
-   "b": "Biomasse, déchets humides ou CO résiduel."
-  },
-  {
-   "f": "Pourquoi l’hydrogène est-il difficile à stocker ?",
-   "b": "Très faible masse volumique ; réservoirs cryogéniques."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "L’énergie massique est l’énergie par…",
+      "opts": [
+        "kilogramme",
+        "litre",
+        "passager",
+        "seconde"
+      ],
+      "ok": 0,
+      "why": "L’énergie par volume s’appelle la densité d’énergie.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Avec des valeurs usuelles, le carburéacteur contient combien de fois l’énergie d’une batterie, par kilogramme ?",
+      "opts": [
+        "1.7",
+        "2.8",
+        "172",
+        "17"
+      ],
+      "ok": 2,
+      "why": "43/0.25.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Par kilogramme, l’hydrogène liquide dépasse le carburéacteur d’un facteur d’environ…",
+      "opts": [
+        "1.2",
+        "2.8",
+        "28",
+        "0.36"
+      ],
+      "ok": 1,
+      "why": "120/43 = 2.79.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Le principal problème de l’hydrogène en avion est…",
+      "opts": [
+        "de fortes émissions de CO₂ à la combustion",
+        "le poids par joule",
+        "une faible énergie par kilogramme",
+        "une faible masse volumique"
+      ],
+      "ok": 3,
+      "why": "Les réservoirs sont gros, froids et lourds.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Le SAF peut réduire les émissions du cycle de vie parce que son carbone…",
+      "opts": [
+        "a été récemment prélevé dans l’air ou provient de déchets",
+        "n’est pas du vrai carbone",
+        "reste dans le moteur sous forme d’une fine couche de suie solide",
+        "disparaît à la combustion"
+      ],
+      "ok": 0,
+      "why": "Le brûler dégage quand même du CO₂.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Un carburant « drop-in »…",
+      "opts": [
+        "exige un nouveau moteur et un réservoir pressurisé",
+        "est largué depuis un avion",
+        "est un solide",
+        "fonctionne dans les moteurs et circuits de carburant actuels"
+      ],
+      "ok": 3,
+      "why": "Il doit respecter la même norme de carburant après mélange.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Brûler de l’hydrogène ne produit pas de CO₂, mais cela produit quand même…",
+      "opts": [
+        "de la suie et du CO",
+        "rien du tout",
+        "de la vapeur d’eau et des NOx",
+        "du dioxyde de soufre"
+      ],
+      "ok": 2,
+      "why": "Les NOx viennent de l’air chaud, pas du carburant.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Un avion à batteries ne s’allège pas en vol, donc sa masse à l’atterrissage est…",
+      "opts": [
+        "égale à sa masse au décollage",
+        "égale au seul carburant, soit zéro",
+        "inférieure à sa masse à vide",
+        "égale à la moitié de sa masse au décollage, une fois la charge épuisée"
+      ],
+      "ok": 0,
+      "why": "Les avions à réaction atterrissent plus légers parce qu’ils brûlent du carburant.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "« Hybride-électrique » signifie…",
+      "opts": [
+        "brûler de l’hydrogène dans des batteries",
+        "voler uniquement sur batteries",
+        "utiliser à la fois du carburant et de l’électricité",
+        "utiliser deux sortes de carburéacteur"
+      ],
+      "ok": 2,
+      "why": "Le concept SUSAN de la NASA en est un exemple.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "43 000 MJ d’énergie demandent combien de batterie à 0.25 MJ/kg ?",
+      "opts": [
+        "10 750 kg",
+        "1720 kg",
+        "172 000 kg",
+        "1000 kg"
+      ],
+      "ok": 2,
+      "why": "43 000/0.25.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Un carburant avec 12 % d’énergie de plus par kilogramme que 43 MJ/kg contient…",
+      "opts": [
+        "55.0 MJ/kg",
+        "48.2 MJ/kg",
+        "37.8 MJ/kg",
+        "43.1 MJ/kg"
+      ],
+      "ok": 1,
+      "why": "1.12 × 43 = 48.16.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Selon le Billion-Ton Report 2023 du DOE, la production de biomasse des États-Unis pourrait…",
+      "opts": [
+        "atteindre 1 million de tonnes par an",
+        "tomber à zéro",
+        "remplacer toutes les cultures alimentaires",
+        "tripler jusqu’à plus de 1 milliard de tonnes par an"
+      ],
+      "ok": 3,
+      "why": "Le DOE estime cela à environ 60 milliards de gallons de biocarburants liquides.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Les émissions du cycle de vie comptent…",
+      "opts": [
+        "la fabrication, le transport et la combustion du carburant",
+        "l’aéroport seulement",
+        "l’exploitation agricole seulement",
+        "le gaz qui sort du moteur en vol seulement"
+      ],
+      "ok": 0,
+      "why": "Elles permettent une comparaison équitable entre carburants.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Quel vecteur d’énergie a la plus faible énergie massique ?",
+      "opts": [
+        "L’hydrogène liquide",
+        "Le carburéacteur",
+        "Le SAF",
+        "La batterie"
+      ],
+      "ok": 3,
+      "why": "Environ 0.25 MJ/kg selon les valeurs usuelles employées ici.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "1 kWh équivaut à…",
+      "opts": [
+        "3.6 MJ",
+        "3600 MJ",
+        "0.36 MJ",
+        "1 MJ"
+      ],
+      "ok": 0,
+      "why": "1000 W × 3600 s.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Les batteries conviennent le mieux…",
+      "opts": [
+        "aux premiers étages de fusée",
+        "aux vols courts de petits avions",
+        "aux avions supersoniques",
+        "aux avions de ligne transocéaniques"
+      ],
+      "ok": 1,
+      "why": "La distance franchissable est limitée par la masse des batteries.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "L’hydrogène vert est fabriqué avec…",
+      "opts": [
+        "du carburéacteur",
+        "du charbon",
+        "de l’électricité renouvelable et de l’eau",
+        "du gaz naturel, avec rejet du CO₂ dans l’air"
+      ],
+      "ok": 2,
+      "why": "D’autres procédés peuvent dégager beaucoup de CO₂.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Un mélange à 50 % d’un carburant aux émissions du cycle de vie inférieures de 70 % réduit les émissions de…",
+      "opts": [
+        "50 %",
+        "35 %",
+        "120 %",
+        "70 %"
+      ],
+      "ok": 1,
+      "why": "0.50 × 0.70 = 0.35.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Un moteur plus efficace aide le SAF parce que…",
+      "opts": [
+        "le SAF ne brûle que dans des moteurs neufs",
+        "le SAF est gratuit",
+        "il peut brûler des carburants contenant beaucoup plus d’eau",
+        "l’offre limitée couvre alors plus de vols"
+      ],
+      "ok": 3,
+      "why": "Moins d’énergie par vol signifie moins de carburant à fabriquer.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    },
+    {
+      "type": "mc",
+      "topic": "Propulsion durable : SAF, hydrogène et vol électrique",
+      "q": "Une pile à combustible utilise de l’hydrogène pour produire…",
+      "opts": [
+        "directement de la poussée",
+        "de l’électricité",
+        "du méthane",
+        "du carburéacteur"
+      ],
+      "ok": 1,
+      "why": "L’électricité entraîne ensuite un moteur et une hélice ou une soufflante.",
+      "src": "https://www.energy.gov/cmei/fuels/sustainable-aviation-fuels",
+      "srcName": "U.S. Department of Energy: Sustainable Aviation Fuels"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Énergie massique",
+      "b": "Énergie par kilogramme, en MJ/kg."
+    },
+    {
+      "f": "Densité d’énergie",
+      "b": "Énergie par volume, en MJ/L ou MJ/m³."
+    },
+    {
+      "f": "Carburéacteur, hydrogène liquide, batterie (valeurs usuelles)",
+      "b": "43, 120 et 0.25 MJ/kg."
+    },
+    {
+      "f": "Masse pour une énergie donnée",
+      "b": "E/e."
+    },
+    {
+      "f": "Équation de distance franchissable électrique",
+      "b": "(η e/g)(L/D)(m<sub>battery</sub>/m)."
+    },
+    {
+      "f": "Pourquoi la distance électrique n’a pas de logarithme",
+      "b": "La masse de l’avion reste constante."
+    },
+    {
+      "f": "Carburant « drop-in »",
+      "b": "Fonctionne dans les moteurs actuels après mélange."
+    },
+    {
+      "f": "Où le SAF économise du carbone",
+      "b": "À la source de son carbone, pas à l’échappement."
+    },
+    {
+      "f": "Matière première",
+      "b": "La matière à partir de laquelle un carburant est fabriqué."
+    },
+    {
+      "f": "Matières premières du SAF citées par le DOE",
+      "b": "La biomasse, les déchets humides et le CO résiduaire, entre autres."
+    },
+    {
+      "f": "Masse volumique de l’hydrogène liquide",
+      "b": "Environ 71 kg/m³, contre environ 800 pour le carburéacteur."
+    },
+    {
+      "f": "Température d’ébullition de l’hydrogène",
+      "b": "Environ −253 °C à la pression du niveau de la mer."
+    },
+    {
+      "f": "Hydrogène équivalent à 1000 kg de carburéacteur",
+      "b": "358 kg, à énergie égale."
+    },
+    {
+      "f": "Batterie équivalente à 1000 kg de carburéacteur",
+      "b": "172 000 kg, à énergie égale."
+    },
+    {
+      "f": "Pile à combustible",
+      "b": "Transforme un combustible en électricité sans flamme."
+    },
+    {
+      "f": "Limite de mélange",
+      "b": "La plus grande part de SAF qu’une norme de carburant autorise."
+    },
+    {
+      "f": "Turboélectrique",
+      "b": "Une turbine à gaz produit de l’électricité qui entraîne des soufflantes."
+    },
+    {
+      "f": "1 kWh en mégajoules",
+      "b": "3.6 MJ."
+    },
+    {
+      "f": "Émissions du cycle de vie",
+      "b": "Les émissions dues à la fabrication, au transport et à la combustion d’un carburant."
+    },
+    {
+      "f": "Meilleur ordre pour réduire les émissions",
+      "b": "Utiliser moins d’énergie, puis une énergie plus propre."
+    }
+  ]
 }

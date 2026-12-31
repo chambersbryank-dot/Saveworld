@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "سرعة الاقتراب عادةً نحو…",
+      "opts": [
+        "⁦1.3V<sub>s</sub>⁩",
+        "⁦1.8V<sub>s</sub>⁩",
+        "⁦2.5V<sub>s</sub>⁩",
+        "⁦1.0V<sub>s</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "V<sub>s</sub> هنا هي سرعة الانهيار في وضع الهبوط.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "مسافة الجري من السرعة V بتباطؤ ثابت a هي…",
+      "opts": [
+        "⁦V²/a⁩",
+        "⁦V²/(2a)⁩",
+        "⁦V/(2a)⁩",
+        "⁦2aV²⁩"
+      ],
+      "ok": 1,
+      "why": "ينتج ذلك من ⁦V² = 2as⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "تهبط طائرة بسرعة ⁦50 m/s⁩ وتتباطأ بمقدار ⁦2.5 m/s²⁩. مسافة جريها…",
+      "opts": [
+        "⁦1000 m⁩",
+        "⁦500 m⁩",
+        "⁦250 m⁩",
+        "⁦20 m⁩"
+      ],
+      "ok": 1,
+      "why": "⁦50²/(2 × 2.5) = 500 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "ملامسة الأرض أسرع من اللازم بنسبة ⁦20%⁩ عند التباطؤ نفسه تطيل مسافة الجري بنسبة…",
+      "opts": [
+        "⁦44%⁩",
+        "⁦20%⁩",
+        "⁦4%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1.2² = 1.44.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "لماذا يرفع الطيارون مفسدات الرفع بعد ملامسة الأرض مباشرة؟",
+      "opts": [
+        "لزيادة دفع المحركات",
+        "لزيادة الرفع من أجل هبوط أنعم",
+        "لوضع الوزن على العجلات وإضافة السحب",
+        "لتبريد المكابح بهواء أكثر"
+      ],
+      "ok": 2,
+      "why": "تحتاج المكابح إلى حمل على الإطارات كي تعمل.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "عندما يكون الوزن كله على العجلات المكبوحة وبلا سحب، يكون التباطؤ…",
+      "opts": [
+        "⁦μ/g⁩",
+        "⁦μg⁩",
+        "⁦μmg⁩",
+        "⁦g/μ⁩"
+      ],
+      "ok": 1,
+      "why": "قوة الاحتكاك μmg، والكتلة تُختصر.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "إذا انخفض μ من 0.4 إلى 0.1 على الجليد، تصبح مسافة الكبح المثالية…",
+      "opts": [
+        "2 مرة قدر ما كانت",
+        "1.5 مرة قدر ما كانت",
+        "4 مرات قدر ما كانت",
+        "16 مرة قدر ما كانت"
+      ],
+      "ok": 2,
+      "why": "⁦s = V²/(2μg)⁩ تتناسب مع ⁦1/μ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "طائرة كتلتها ⁦70,000 kg⁩ تلامس الأرض بسرعة ⁦70 m/s⁩. طاقتها الحركية نحو…",
+      "opts": [
+        "⁦4.9 MJ⁩",
+        "⁦172 MJ⁩",
+        "⁦343 MJ⁩",
+        "⁦17 MJ⁩"
+      ],
+      "ok": 1,
+      "why": "⁦½ × 70,000 × 70² = 171,500,000 J.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "أين يذهب معظم الطاقة الحركية في هبوط بلا دفع عكسي؟",
+      "opts": [
+        "إلى حرارة في المكابح",
+        "إلى رفع على الجناح",
+        "تعود إلى الوقود",
+        "إلى صوت من الإطارات"
+      ],
+      "ok": 0,
+      "why": "يأخذ السحب جزءًا، وتأخذ المكابح معظم الباقي.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "في بيانات الأداء تبدأ مسافة الهبوط عادةً…",
+      "opts": [
+        "حيث تلامس العجلات الأرض أول مرة",
+        "حيث تُستخدم المكابح",
+        "على ارتفاع ⁦15 m⁩ ‏⁦(50 ft)⁩ فوق بداية المدرج",
+        "عند بداية النزول"
+      ],
+      "ok": 2,
+      "why": "تشمل مقطع الاقتراب ورفع المقدمة ومسافة الجري.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "عند السرعة نفسها، ينقل الاقتراب الأشد انحدارًا نقطة الملامسة دون رفع المقدمة…",
+      "opts": [
+        "أبعد على المدرج",
+        "خلف المطار",
+        "لا إلى أي مكان",
+        "أقرب إلى بداية المدرج"
+      ],
+      "ok": 3,
+      "why": "⁦d = h/tan γ⁩ تصغر كلما كبرت γ.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "الهبوط في مطار مرتفع بالسرعة المبيَّنة نفسها يعني أن السرعة الأرضية تكون…",
+      "opts": [
+        "نفسها",
+        "أقل",
+        "أعلى",
+        "صفرًا"
+      ],
+      "ok": 2,
+      "why": "السرعة الحقيقية عند C<sub>L</sub> نفسه تتناسب مع ⁦1/√σ⁩.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "مع رياح معاكسة ⁦6 m/s⁩ أثناء اقتراب بسرعة ⁦66 m/s⁩، تكون السرعة الأرضية عند الملامسة…",
+      "opts": [
+        "⁦6 m/s⁩",
+        "⁦66 m/s⁩",
+        "⁦72 m/s⁩",
+        "⁦60 m/s⁩"
+      ],
+      "ok": 3,
+      "why": "⁦66 − 6 = 60 m/s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "يكون الدفع العكسي أنفع ما يكون…",
+      "opts": [
+        "عندما تكون مفسدات الرفع منخفضة",
+        "بسرعة المشي على مدرج جاف",
+        "قبل أن تلامس العجلات الأرض",
+        "عند السرعات العالية وعلى المدارج الزلقة"
+      ],
+      "ok": 3,
+      "why": "لا يعتمد على احتكاك الإطارات، فيظل يعمل حين لا تستطيع المكابح ذلك.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "تُستخدم قلابات الهبوط الكاملة لأنها…",
+      "opts": [
+        "تخفض سرعة الانهيار وتزيد السحب",
+        "ترفع سرعة الانهيار وتقلل السحب",
+        "تخفض الوزن",
+        "تزيد دفع المحركات"
+      ],
+      "ok": 0,
+      "why": "الاقتراب الأبطأ والأشد انحدارًا يقصّر الهبوط.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "الطائرة الأثقل بالقلابات نفسها تهبط…",
+      "opts": [
+        "بسرعة أعلى",
+        "بلا مكابح",
+        "بسرعة أقل",
+        "بالسرعة نفسها"
+      ],
+      "ok": 0,
+      "why": "تتناسب V<sub>s</sub> مع ⁦√W⁩، وتتبعها V<sub>app</sub>.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "الانزلاق المائي يعني أن…",
+      "opts": [
+        "تهبط الطائرة على بحيرة",
+        "يرفع الماء الإطارات عن سطح المدرج",
+        "تتجمد المكابح مغلقة",
+        "يولد الجناح رفعًا زائدًا"
+      ],
+      "ok": 1,
+      "why": "يكاد الاحتكاك يختفي، فيضعف الكبح والتوجيه.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "عند التباطؤ نفسه، مسافة جري ⁦600 m⁩ من ⁦60 m/s⁩ تصبح من ⁦54 m/s⁩ نحو…",
+      "opts": [
+        "⁦540 m⁩",
+        "⁦600 m⁩",
+        "⁦300 m⁩",
+        "⁦486 m⁩"
+      ],
+      "ok": 3,
+      "why": "⁦600 × (54/60)² = 486 m.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "عند رفع المقدمة قبل الملامسة، فإن الطيار…",
+      "opts": [
+        "يخفض المقدمة لاكتساب السرعة",
+        "يميل بالطائرة لمحاذاة المدرج",
+        "يرفع القلابات لتقليل السحب",
+        "يرفع المقدمة لإبطاء النزول"
+      ],
+      "ok": 3,
+      "why": "يحوّل ذلك النزول إلى ملامسة لطيفة.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الهبوط",
+      "q": "كم يستغرق التوقف من ⁦60 m/s⁩ بتباطؤ ⁦3 m/s²⁩؟",
+      "opts": [
+        "⁦6 s⁩",
+        "⁦10 s⁩",
+        "⁦20 s⁩",
+        "⁦180 s⁩"
+      ],
+      "ok": 2,
+      "why": "⁦t = V/a = 60/3 = 20 s.⁩",
+      "src": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 11: Aircraft Performance"
+    }
+  ],
+  "cards": [
+    {
+      "f": "قاعدة سرعة الاقتراب",
+      "b": "⁦V<sub>app</sub> ≈ 1.3V<sub>s</sub>⁩ في وضع الهبوط."
+    },
+    {
+      "f": "مسافة جري الهبوط",
+      "b": "⁦s = V²/(2a).⁩"
+    },
+    {
+      "f": "تباطؤ الكبح المثالي",
+      "b": "⁦a = μg⁩، والوزن كله على العجلات المكبوحة."
+    },
+    {
+      "f": "الطاقة الحركية عند الملامسة",
+      "b": "⁦½mV².⁩"
+    },
+    {
+      "f": "مقاطع الهبوط الثلاثة",
+      "b": "الاقتراب من ⁦15 m⁩ ورفع المقدمة ومسافة الجري."
+    },
+    {
+      "f": "أسرع من اللازم بنسبة ⁦10%⁩",
+      "b": "مسافة جري أطول بنسبة ⁦21%⁩ عند التباطؤ نفسه."
+    },
+    {
+      "f": "وظيفة مفسدات الرفع بعد الملامسة",
+      "b": "إلغاء الرفع وتحميل العجلات وإضافة السحب."
+    },
+    {
+      "f": "وظيفة الدفع العكسي",
+      "b": "يبطئ الطائرة دون الاعتماد على احتكاك الإطارات."
+    },
+    {
+      "f": "مدرج مبتل أو متجمد",
+      "b": "μ أقل، فتطول مسافة الجري."
+    },
+    {
+      "f": "ارتفاع البداية في بيانات الهبوط",
+      "b": "⁦15 m (50 ft).⁩"
+    },
+    {
+      "f": "رفع المقدمة قبل الملامسة",
+      "b": "رفع المقدمة لإبطاء النزول قبل ملامسة الأرض."
+    },
+    {
+      "f": "رياح خلفية عند الهبوط",
+      "b": "سرعة أرضية أعلى ومسافة جري أطول."
+    },
+    {
+      "f": "هبوط بوزن أكبر",
+      "b": "سرعة اقتراب أعلى وطاقة أكثر يجب امتصاصها."
+    },
+    {
+      "f": "الانزلاق المائي",
+      "b": "تركب الإطارات على الماء وتفقد تماسكها."
+    },
+    {
+      "f": "مسافة الملامسة دون رفع المقدمة من ارتفاع h",
+      "b": "⁦h/tan γ.⁩"
+    },
+    {
+      "f": "خفض التباطؤ إلى النصف",
+      "b": "يضاعف مسافة الجري."
+    },
+    {
+      "f": "الهبوط عند ارتفاع كثافة عالٍ",
+      "b": "السرعة المبيَّنة نفسها، وسرعة حقيقية أعلى، ومسافة جري أطول."
+    },
+    {
+      "f": "سرعة اقتراب طائرة الركاب المثال",
+      "b": "⁦69.5 m/s⁩ مع ⁦C<sub>Lmax</sub> = 2.8⁩."
+    },
+    {
+      "f": "طاقة طائرة الركاب المثال عند الملامسة",
+      "b": "⁦145 MJ⁩ عند ⁦69.5 m/s⁩."
+    },
+    {
+      "f": "زمن التوقف",
+      "b": "⁦V/a.⁩"
+    }
+  ]
+}

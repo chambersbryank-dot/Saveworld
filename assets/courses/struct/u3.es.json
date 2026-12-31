@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En flexión elástica, el esfuerzo normal en una viga varía a lo alto…",
+      "opts": [
+        "con el cuadrado de la altura",
+        "solo cerca de los apoyos",
+        "nada en absoluto",
+        "linealmente con la distancia al eje neutro"
+      ],
+      "ok": 3,
+      "why": "σ = My/I, con M e I fijos en una sección.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En el eje neutro de una viga en flexión pura, el esfuerzo normal es…",
+      "opts": [
+        "el máximo",
+        "igual al límite elástico",
+        "igual a M/A",
+        "cero"
+      ],
+      "ok": 3,
+      "why": "Allí y = 0.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Un momento de 30 kN·m actúa sobre dos alas separadas 0.25 m. La fuerza en cada ala es…",
+      "opts": [
+        "120 kN",
+        "60 kN",
+        "7.5 kN",
+        "240 kN"
+      ],
+      "ok": 0,
+      "why": "F = 30/0.25 = 120 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Un ala lleva 90 kN en un área de 300 mm². Su esfuerzo es…",
+      "opts": [
+        "3.3 MPa",
+        "300 MPa",
+        "270 MPa",
+        "30 MPa"
+      ],
+      "ok": 1,
+      "why": "90 000/300 = 300 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Un cajón de ala se hace el doble de alto. Con el mismo momento y esfuerzo admisible, el área de ala necesaria es…",
+      "opts": [
+        "el doble",
+        "cuatro veces mayor",
+        "la misma",
+        "la mitad"
+      ],
+      "ok": 3,
+      "why": "A = M/(σh).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En la idealización de áreas concentradas y revestimientos, los revestimientos y las almas llevan…",
+      "opts": [
+        "todo el esfuerzo de flexión",
+        "ninguna carga",
+        "solo el flujo de cortante",
+        "solo la presión del combustible"
+      ],
+      "ok": 2,
+      "why": "El esfuerzo normal se asigna a las áreas concentradas.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Dos áreas concentradas de 800 mm² están en y = ±50 mm. Su segundo momento de área es…",
+      "opts": [
+        "1.6 × 10⁷ mm⁴",
+        "4.0 × 10⁶ mm⁴",
+        "2.0 × 10⁶ mm⁴",
+        "8.0 × 10⁴ mm⁴"
+      ],
+      "ok": 1,
+      "why": "2 × 800 × 50² = 4.0 × 10⁶ mm⁴.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En flexión positiva del ala (punta hacia arriba), la cubierta superior del ala está en…",
+      "opts": [
+        "ningún esfuerzo",
+        "solo cortante puro",
+        "compresión",
+        "tracción"
+      ],
+      "ok": 2,
+      "why": "El lado superior se acorta y el inferior se alarga.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "¿Por qué se colocan las alas de larguero tan separadas como permite el perfil?",
+      "opts": [
+        "Aumenta la densidad de las alas",
+        "Hace innecesaria el alma",
+        "El área alejada del eje neutro es la que más suma a I",
+        "Reduce la sustentación del ala"
+      ],
+      "ok": 2,
+      "why": "Cada área cuenta como Ay².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En un rectángulo macizo, duplicar la altura sin cambiar el ancho multiplica I por…",
+      "opts": [
+        "4",
+        "16",
+        "8",
+        "2"
+      ],
+      "ok": 2,
+      "why": "I = bh³/12.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En un rectángulo macizo, duplicar la altura sin cambiar el ancho multiplica el mayor esfuerzo de flexión por…",
+      "opts": [
+        "4",
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "ok": 1,
+      "why": "σ = 6M/(bh²).",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Hay flexión asimétrica cuando…",
+      "opts": [
+        "la viga es de un solo material",
+        "el momento es cero",
+        "la viga tiene dos alas iguales",
+        "el momento no actúa respecto a un eje principal"
+      ],
+      "ok": 3,
+      "why": "Entonces la viga también flexiona respecto al otro eje principal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "¿Por qué un ala delgada suele pesar más para la misma carga?",
+      "opts": [
+        "Vuela con un factor de carga mayor",
+        "Sus revestimientos no llevan nada de cortante",
+        "Siempre tiene más costillas",
+        "Su cajón de poca altura necesita mayores fuerzas en las alas"
+      ],
+      "ok": 3,
+      "why": "F = M/h aumenta al bajar h.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "En un ala de viga, el producto σ × A da su…",
+      "opts": [
+        "fuerza",
+        "medida del momento",
+        "medida del flujo de cortante",
+        "rigidez"
+      ],
+      "ok": 0,
+      "why": "Esfuerzo por área es fuerza.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "La fórmula de flexión σ = My/I supone que…",
+      "opts": [
+        "las secciones planas siguen planas y el material es elástico",
+        "la viga ya ha fluido",
+        "la carga actúa a lo largo de la viga",
+        "el esfuerzo es el mismo en todas partes"
+      ],
+      "ok": 0,
+      "why": "También supone flexión respecto a un eje principal.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Un ala dimensionada para 400 MPa se rehace en un material con esfuerzo admisible de 500 MPa. ¿A qué fracción de la anterior puede bajar su área?",
+      "opts": [
+        "1.25",
+        "0.64",
+        "0.80",
+        "0.50"
+      ],
+      "ok": 2,
+      "why": "400/500 = 0.80.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Un cajón tiene M = 2.4 MN·m y h = 0.4 m. Con σ = 300 MPa, el área de cada ala es…",
+      "opts": [
+        "0.200 m²",
+        "0.020 m²",
+        "0.0032 m²",
+        "0.012 m²"
+      ],
+      "ok": 1,
+      "why": "2.4 × 10⁶/(300 × 10⁶ × 0.4) = 0.020 m².",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "A carga límite, el ala inferior del larguero está a 240 MPa. A carga última, si sigue elástica, está a…",
+      "opts": [
+        "360 MPa",
+        "480 MPa",
+        "240 MPa",
+        "160 MPa"
+      ],
+      "ok": 0,
+      "why": "1.5 × 240 = 360 MPa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "Los larguerillos ayudan a una cubierta de ala en flexión…",
+      "opts": [
+        "añadiendo área lejos del eje neutro y rigidizando el revestimiento",
+        "haciendo menos alto el cajón de ala",
+        "llevando el eje neutro al revestimiento inferior",
+        "quitando el cortante de las almas"
+      ],
+      "ok": 0,
+      "why": "Llevan esfuerzo normal y además retrasan el pandeo del revestimiento.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "Flexión de vigas de pared delgada",
+      "q": "El eje neutro de una sección elástica simétrica en flexión pura pasa por…",
+      "opts": [
+        "su cara superior",
+        "su centroide",
+        "su cara inferior",
+        "solo su centro de cortante"
+      ],
+      "ok": 1,
+      "why": "Las fuerzas normales en la sección deben sumar cero.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula de flexión",
+      "b": "σ = My/I."
+    },
+    {
+      "f": "Eje neutro",
+      "b": "La línea donde el esfuerzo de flexión es cero."
+    },
+    {
+      "f": "Segundo momento de las áreas concentradas",
+      "b": "I = Σ A y²."
+    },
+    {
+      "f": "I de dos alas",
+      "b": "Ah²/2, para dos alas de área A con centroides separados h."
+    },
+    {
+      "f": "Fuerza en un ala",
+      "b": "F = M/h."
+    },
+    {
+      "f": "Área de ala necesaria",
+      "b": "A = M/(σ<sub>allow</sub> h)."
+    },
+    {
+      "f": "Idealización de áreas concentradas",
+      "b": "Las áreas concentradas llevan el esfuerzo normal y los revestimientos el flujo de cortante."
+    },
+    {
+      "f": "Cubierta superior del ala en vuelo",
+      "b": "Sobre todo en compresión."
+    },
+    {
+      "f": "Cubierta inferior del ala en vuelo",
+      "b": "Sobre todo en tracción."
+    },
+    {
+      "f": "I de un rectángulo macizo",
+      "b": "bh³/12."
+    },
+    {
+      "f": "Esfuerzo máximo en un rectángulo macizo",
+      "b": "6M/(bh²)."
+    },
+    {
+      "f": "Cajón más alto",
+      "b": "Menor fuerza en las alas para el mismo momento."
+    },
+    {
+      "f": "Flexión asimétrica",
+      "b": "Flexionar respecto a un eje también causa desviación respecto al otro."
+    },
+    {
+      "f": "Ejes principales",
+      "b": "Los dos ejes respecto a los que la flexión no se acopla."
+    },
+    {
+      "f": "Ala de larguero",
+      "b": "La banda superior o inferior de un larguero."
+    },
+    {
+      "f": "Alma de larguero",
+      "b": "La placa delgada entre las alas que lleva el cortante."
+    },
+    {
+      "f": "Fuerza en el ala del cajón de ala de ejemplo",
+      "b": "15.6 MN a carga última."
+    },
+    {
+      "f": "Área de ala del cajón de ala de ejemplo",
+      "b": "0.0391 m² para 400 MPa."
+    },
+    {
+      "f": "Límites de σ = My/I",
+      "b": "Material elástico, secciones planas, flexión respecto a un eje principal."
+    },
+    {
+      "f": "Esfuerzo de flexión y carga admisible",
+      "b": "En el rango elástico, el esfuerzo es proporcional al momento."
+    }
+  ]
+}

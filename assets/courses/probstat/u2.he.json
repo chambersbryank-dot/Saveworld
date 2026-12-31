@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "⁦P(A) = 0.35⁩. הסיכוי ש־A לא יקרה הוא…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.35⁩",
+        "⁦0.65⁩",
+        "⁦1.35⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1 − 0.35 = 0.65.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "שני מאורעות אינם יכולים לקרות שניהם. הם נקראים…",
+      "opts": [
+        "בלתי תלויים",
+        "מותנים",
+        "משלימים",
+        "זרים"
+      ],
+      "ok": 3,
+      "why": "אז ⁦P⁩(A או B) = ⁦P(A) + P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "A ו־B זרים ולשניהם הסתברות חיובית. האם הם בלתי תלויים?",
+      "opts": [
+        "כן: הם לעולם אינם מפריעים זה לזה",
+        "רק אם הסיכויים שלהם שווים",
+        "לא: אם אחד קורה, האחר אינו יכול",
+        "רק אם סכומם 1"
+      ],
+      "ok": 2,
+      "why": "הידיעה ש־A קרה הופכת את ⁦P(B)⁩ לאפס, ולכן הם תלויים מאוד.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "לשני מאורעות בלתי תלויים סיכויים 0.5 ו־0.4. הסיכוי ששניהם יקרו הוא…",
+      "opts": [
+        "⁦0.1⁩",
+        "⁦0.2⁩",
+        "⁦0.7⁩",
+        "⁦0.9⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.5 × 0.4 = 0.2.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "⁦P(A) = 0.6⁩, ‏⁦P(B) = 0.5⁩ ו־⁦P⁩(A וגם B) = 0.3. אז ⁦P⁩(A או B) הוא…",
+      "opts": [
+        "⁦0.3⁩",
+        "⁦0.8⁩",
+        "⁦0.9⁩",
+        "⁦1.1⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.6 + 0.5 − 0.3 = 0.8.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "⁦P(A) = 0.6⁩, ‏⁦P(B) = 0.5⁩ ו־⁦P⁩(A וגם B) = 0.3. האם A ו־B בלתי תלויים?",
+      "opts": [
+        "לא, כי הסכום גדול מ־1",
+        "כן, כי 0.8 קטן מ־1",
+        "לא, כי הם חופפים",
+        "כן, כי ⁦0.6 × 0.5 = 0.3⁩"
+      ],
+      "ok": 3,
+      "why": "המבחן הוא ⁦P⁩(A וגם B) = ⁦P(A)P(B)⁩.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "מה הסיכוי לשיטפון של 50 שנה בשנה אחת כלשהי?",
+      "opts": [
+        "⁦2%⁩",
+        "⁦5%⁩",
+        "⁦50%⁩",
+        "⁦0.5%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1/50 = 0.02.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "שיטפון של 100 שנה קרה בשנה שעברה. במודל הפשוט, הסיכוי השנה הוא…",
+      "opts": [
+        "⁦0.01%⁩",
+        "⁦1%⁩",
+        "⁦0%⁩",
+        "⁦2%⁩"
+      ],
+      "ok": 1,
+      "why": "מתייחסים לשנים כבלתי תלויות, ולכן דבר אינו משתנה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "הסיכוי להצלחה אחת לפחות ב־n ניסויים בלתי תלויים הוא…",
+      "opts": [
+        "np לכל n",
+        "⁦pⁿ⁩",
+        "⁦(1 − p)ⁿ⁩",
+        "⁦1 − (1 − p)ⁿ⁩"
+      ],
+      "ok": 3,
+      "why": "זה המשלים של אף הצלחה.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "מדוע np שגוי עבור ״לפחות אחד״?",
+      "opts": [
+        "הוא תמיד קטן מדי",
+        "הוא דורש התפלגות נורמלית",
+        "הוא סופר חפיפות כמה פעמים ויכול לעבור את 1",
+        "הוא מתעלם ממספר הניסויים"
+      ],
+      "ok": 2,
+      "why": "עם ⁦p = 0.4⁩ ו־⁦n = 3⁩ הוא היה נותן 1.2.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "בכמה דרכים אפשר לבחור 4 בארות ניסוי מתוך 10?",
+      "opts": [
+        "⁦210⁩",
+        "⁦5040⁩",
+        "⁦24⁩",
+        "⁦40⁩"
+      ],
+      "ok": 0,
+      "why": "⁦C(10, 4) = 210.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "בכמה סדרים אפשר לבדוק 5 דגימות?",
+      "opts": [
+        "⁦25⁩",
+        "⁦5⁩",
+        "⁦120⁩",
+        "⁦60⁩"
+      ],
+      "ok": 2,
+      "why": "⁦5! = 120.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "תמורה שונה מצירוף כי היא…",
+      "opts": [
+        "תמיד קטנה יותר",
+        "צריכה הסתברויות שוות",
+        "מאפשרת חזרות",
+        "סופרת סדרים שונים בנפרד"
+      ],
+      "ok": 3,
+      "why": "לכל בחירה של k פריטים יש k! סדרים.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "⁦C(9, 2)⁩ שווה ל…",
+      "opts": [
+        "⁦C(9, 7)⁩",
+        "⁦C(7, 2)⁩",
+        "⁦C(9, 8)⁩",
+        "⁦C(2, 9)⁩"
+      ],
+      "ok": 0,
+      "why": "לבחור 2 שיישארו זה כמו לבחור 7 שיושמטו. שניהם 36.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "מטילים שתי קוביות הוגנות. הסיכוי שהסכום יהיה 7 הוא…",
+      "opts": [
+        "⁦1/12⁩",
+        "⁦7/36⁩",
+        "⁦1/7⁩",
+        "⁦1/6⁩"
+      ],
+      "ok": 3,
+      "why": "6 מתוך 36 הזוגות שווי ההסתברות מסתכמים ב־7.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "סכום ההסתברויות של כל התוצאות במרחב מדגם הוא…",
+      "opts": [
+        "מספר התוצאות",
+        "⁦100⁩",
+        "⁦1⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 2,
+      "why": "אחת התוצאות חייבת לקרות.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "חישוב נותן הסתברות של 1.2. פירוש הדבר ש…",
+      "opts": [
+        "יש טעות",
+        "הניסויים היו תלויים",
+        "המאורע סביר מאוד",
+        "המאורע ודאי"
+      ],
+      "ok": 0,
+      "why": "הסתברויות נמצאות בין 0 ל־1.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "אם הסיכוי לשנה ללא שיטפון הוא 0.98, מה הסיכוי ל־2 שנים בלתי תלויות ללא שיטפון?",
+      "opts": [
+        "⁦1.96⁩",
+        "⁦0.9604⁩",
+        "⁦0.96⁩",
+        "⁦0.98⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.98² = 0.9604.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "איזו הנחה מאפשרת לכפול סיכויים שנתיים זה בזה?",
+      "opts": [
+        "אי־תלות בין השנים",
+        "סיכויים שווים בכל מקום",
+        "התפלגות נורמלית",
+        "מספר גדול של שנים"
+      ],
+      "ok": 0,
+      "why": "בלעדיה צריך הסתברויות מותנות.",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    },
+    {
+      "type": "mc",
+      "topic": "כללי הסתברות, קומבינטוריקה ואי־תלות",
+      "q": "לאיזה סיכוי שנתי משייכת הטבלה של USGS תקופת חזרה של 500 שנה?",
+      "opts": [
+        "⁦0.02%⁩",
+        "⁦0.2%⁩",
+        "⁦5%⁩",
+        "⁦0.5%⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1/500 = 0.002.⁩",
+      "src": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+      "srcName": "MIT OpenCourseWare 18.05 Introduction to Probability and Statistics (Spring 2022)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "מרחב מדגם",
+      "b": "קבוצת כל התוצאות האפשריות."
+    },
+    {
+      "f": "מאורע",
+      "b": "קבוצה של תוצאות."
+    },
+    {
+      "f": "כלל המשלים",
+      "b": "⁦P⁩(לא A) = ⁦1 − P(A)⁩."
+    },
+    {
+      "f": "כלל החיבור לשני מאורעות",
+      "b": "⁦P⁩(A או B) = ⁦P(A)⁩ + ⁦P(B)⁩ − ⁦P⁩(A וגם B)."
+    },
+    {
+      "f": "מאורעות זרים",
+      "b": "הם אינם יכולים לקרות שניהם, ולכן ⁦P⁩(A וגם B) = ⁦0⁩."
+    },
+    {
+      "f": "מבחן לאי־תלות של שני מאורעות",
+      "b": "⁦P⁩(A וגם B) = ⁦P(A)P(B)⁩."
+    },
+    {
+      "f": "לפחות אחד ב־n ניסויים בלתי תלויים",
+      "b": "⁦1 − (1 − p)ⁿ.⁩"
+    },
+    {
+      "f": "עצרת",
+      "b": "⁦n! = n × (n − 1) ×⁩ … ⁦× 1⁩, מספר הסדרים של n פריטים."
+    },
+    {
+      "f": "נוסחת הצירופים",
+      "b": "⁦C(n, k) = n!/(k!(n − k)!).⁩"
+    },
+    {
+      "f": "נוסחת התמורות",
+      "b": "⁦n!/(n − k)!⁩, מספר הבחירות הסדורות של k פריטים."
+    },
+    {
+      "f": "⁦C(8, 3)⁩",
+      "b": "⁦56.⁩"
+    },
+    {
+      "f": "ביקורים לפי סדר ב־3 מתוך 8 אתרים",
+      "b": "⁦336.⁩"
+    },
+    {
+      "f": "הסיכוי לשיטפון של 1% ב־30 שנה",
+      "b": "כ־⁦26%⁩, אם השנים בלתי תלויות."
+    },
+    {
+      "f": "הסיכוי לשיטפון של 1% ב־100 שנה",
+      "b": "כ־⁦63.4%⁩, לא ⁦100%⁩."
+    },
+    {
+      "f": "יום הולדת משותף בקרב 23 אנשים",
+      "b": "כ־⁦50.7%⁩."
+    },
+    {
+      "f": "הסיכוי השנתי לשיטפון של 10 שנים",
+      "b": "⁦10%.⁩"
+    },
+    {
+      "f": "גבולות של הסתברות",
+      "b": "בין 0 ל־1."
+    },
+    {
+      "f": "טעות נפוצה עם ״או״",
+      "b": "לשכוח להחסיר את החפיפה."
+    },
+    {
+      "f": "כשל המהמר",
+      "b": "האמונה שרצף של החטאות הופך פגיעה לסבירה יותר בניסויים בלתי תלויים."
+    },
+    {
+      "f": "תוצאות שוות הסתברות",
+      "b": "⁦P⁩ = התוצאות הרצויות/כל התוצאות."
+    }
+  ]
+}

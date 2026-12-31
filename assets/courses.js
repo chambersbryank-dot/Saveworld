@@ -45,25 +45,28 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
     /* Dec 8: phones skip the work. mobile-fix.css hides every .sp-fold/.sp-hub back-to-top link below 768px, so
        measuring and toggling them only cost style and layout passes during load (Lighthouse mobile). */
     if(crsPhone&&crsPhone.matches)return;
-    /* Back to top never shows in the first two screens: each link must start more than
-       2 viewport heights below the top of the page. Links are placed top to bottom so that
-       hiding one cannot pull a later one back into the first two screens. */
+    /* Other courses: a link must start more than 2 viewport heights down.
+       AERO 101 (PR #514): more than 3 * window.innerHeight, and .is-past so the
+       page can keep those links hidden on first paint and without JavaScript. */
+    var aero=root.getAttribute('data-course')==='aero101';
     var vh=Math.max(window.innerHeight||0,document.documentElement.clientHeight||0);
-    var limit=2*vh;
+    var limit=aero?3*(window.innerHeight||0):2*vh;
     /* Dec 7: one layout read for all links (was one forced layout per link, slow on the long Template+ pages).
        Show every link, read every position once, then walk top to bottom: a hidden link moves the later
-       ones up by at most its own height plus margins, so subtracting that keeps the two-screen rule safe. */
+       ones up by at most its own height plus margins, so subtracting that keeps the threshold safe. */
     var ps=[].slice.call(root.querySelectorAll('p.sol-top'));
-    ps.forEach(function(p){p.setAttribute('data-top-ok','');p.hidden=false});
+    ps.forEach(function(p){p.setAttribute('data-top-ok','');p.hidden=false;if(aero)p.classList.add('is-past')});
     var sy=window.scrollY||window.pageYOffset||0;
     var m=ps.map(function(p){var a=p.querySelector('a')||p,cs=getComputedStyle(p);
       return{y:a.getBoundingClientRect().top+sy,h:p.offsetHeight+(parseFloat(cs.marginTop)||0)+(parseFloat(cs.marginBottom)||0)}});
     var shift=0;
     ps.forEach(function(p,i){
-      var ok=vh>0&&(m[i].y-shift)>limit;
+      var y=m[i].y-shift;
+      var ok=aero?((window.innerHeight||0)>0&&y>=limit):(vh>0&&y>limit);
       if(!ok)shift+=m[i].h;
       p.hidden=!ok;
       if(ok)p.setAttribute('data-top-ok','');else p.removeAttribute('data-top-ok');
+      if(aero)p.classList.toggle('is-past',ok);
     });
   }
   var crsTopT;
@@ -73,6 +76,30 @@ if(/^(aero101|prop|calc1|phys110|chem110|calc2|calc3|cad101)$/.test(root.getAttr
   if(typeof ResizeObserver==='function'){try{new ResizeObserver(crsPlaceTopsSoon).observe(root)}catch(e){}}
   crsPlaceTops();
 }
+})();
+/* Keep the course Download menu, which uses the nav dropdown rules, inside the
+   screen on a phone. Shift it only when it would paint past the viewport. */
+(function(){
+  var pop=document.getElementById("aero-dl"),btn=document.getElementById("aero-dl-btn");
+  if(!pop||!btn)return;
+  function viewW(){
+    var a=window.innerWidth||0,b=document.documentElement.clientWidth||0;
+    var v=window.visualViewport&&window.visualViewport.width||0,n=[];
+    if(a)n.push(a);if(b)n.push(b);if(v)n.push(v);
+    return Math.min.apply(null,n);
+  }
+  function place(){
+    if(pop.hidden){pop.style.transform="";return}
+    pop.style.transform="";
+    var r=pop.getBoundingClientRect(),m=12,vw=viewW(),dx=0;
+    if(r.left<m)dx=m-r.left;
+    if(r.right+dx>vw-m)dx+=(vw-m)-(r.right+dx);
+    if(r.left+dx<m)dx=m-r.left;
+    if(dx)pop.style.transform="translateX("+dx+"px)";
+  }
+  new MutationObserver(place).observe(pop,{attributes:true,attributeFilter:["hidden"]});
+  window.addEventListener("resize",place);
+  btn.addEventListener("click",function(){requestAnimationFrame(place)});
 })();
 /* Footnote back-links and "Back to text" (Dec 10, Bryan). Superscripts and back-links are plain #hash links, so they work without JS.
    With JS: (1) a click on a superscript remembers which one it was (the current history entry is stamped with its #ref id, then the

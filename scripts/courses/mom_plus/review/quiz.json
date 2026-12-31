@@ -1,0 +1,294 @@
+{
+  "1": {
+    "14": [
+      "In what direction does the normal stress component act relative to a cut plane?",
+      "Perpendicular to the plane",
+      "Parallel to the plane",
+      "Always upward",
+      "At 45° to the plane",
+      "Normal and tangential stress components are defined relative to the chosen surface."
+    ],
+    "15": [
+      "An ideal connector carries the same total load in single or symmetric double shear. The shear-plane areas are identical. What is the average shear stress on each plane in double shear relative to single shear?",
+      "One-half",
+      "The same",
+      "Double",
+      "One-quarter",
+      "Each of the two planes carries half the load over the same plane area."
+    ],
+    "19": [
+      "Which area gives nominal pin bearing stress in a plate of thickness t with a hole of diameter d?",
+      "The projected area dt",
+      "The hole’s circular area πd²/4",
+      "The full cylindrical hole area πdt",
+      "The net width times t",
+      "Nominal bearing stress uses the projected contact area normal to the force, dt."
+    ]
+  },
+  "2": {
+    "10": [
+      "What does removing the entire load from a purely elastic, initially unstressed specimen do?",
+      "Restores its original length",
+      "Leaves all strain permanent",
+      "Leaves half the axial strain",
+      "Leaves it at its maximum extension",
+      "Elastic strain recovers on unloading."
+    ],
+    "11": [
+      "What is engineering ultimate tensile stress?",
+      "The largest engineering stress on the tensile-test curve",
+      "The slope of the initial straight segment",
+      "The transverse stress at yield",
+      "The stress at a fixed strain of 0.2% for every material",
+      "It is the maximum load divided by the original area, not the modulus or the offset-yield definition."
+    ],
+    "16": [
+      "What does a positive Poisson’s ratio imply for a specimen under uniaxial tensile strain in the linear range?",
+      "Its width decreases",
+      "Its width increases",
+      "Its width is unchanged",
+      "It develops nonzero transverse load even when its sides are free",
+      "By definition transverse strain equals −ν times axial strain in this model."
+    ]
+  },
+  "3": {
+    "10": [
+      "What additional relation is needed to solve a statically indeterminate axial-bar problem?",
+      "Deformation compatibility, together with a force–deformation law",
+      "Only an additional units conversion",
+      "Only a new equilibrium equation about the same axis",
+      "An assumption that every reaction vanishes",
+      "The extra relations describe the material response and how the connected parts move together."
+    ],
+    "11": [
+      "A homogeneous bar is heated uniformly and is free to expand. What thermal stress develops in this ideal model?",
+      "Zero",
+      "Tensile stress EαΔT",
+      "Compressive stress of magnitude EαΔT",
+      "Alternating tension and compression along its length",
+      "The bar can undergo its free thermal strain without an opposing reaction."
+    ],
+    "16": [
+      "Two straight bars of different thermal expansion coefficients are joined between common rigid plates that can translate but not rotate. Uniform heating is applied with no external net axial load. What happens?",
+      "The bar with larger free expansion is compressed and the other is in tension",
+      "Both bars are in tension",
+      "Both bars are in compression",
+      "Both are stress-free despite unequal free expansion",
+      "Compatibility enforces a common extension. Free-expansion mismatch produces equal and opposite internal forces with no external axial load."
+    ]
+  },
+  "4": {
+    "11": [
+      "What happens to a plane cross section in elementary torsion of a circular shaft?",
+      "It rotates as a plane without warping",
+      "It must warp into a saddle surface",
+      "It remains unrotated everywhere",
+      "It can twist only if the material yields",
+      "The elementary linear-elastic circular torsion model assumes plane sections remain plane and rotate relative to one another."
+    ],
+    "12": [
+      "A uniform elastic circular shaft carries constant torque. If only its length doubles, what happens to total twist?",
+      "It doubles",
+      "It halves",
+      "It quadruples",
+      "It stays unchanged",
+      "Total twist is TL/(GJ), linear in length under the stated conditions."
+    ],
+    "17": [
+      "Two ideal externally meshing gears have pitch radii r and 2r. Neglect losses. What is the larger gear’s mesh-torque magnitude relative to the smaller gear’s?",
+      "Twice as large",
+      "Half as large",
+      "The same",
+      "Four times as large",
+      "The tangential tooth force magnitudes are equal, so torque scales with pitch radius."
+    ]
+  },
+  "5": {
+    "11": [
+      "What is the shape of a shear diagram over an interval with a nonzero uniform transverse line load and no point loads?",
+      "A sloped straight line",
+      "A flat line",
+      "A quadratic curve",
+      "A step at every point",
+      "The shear slope dV/dx is the negative line-load intensity, a nonzero constant."
+    ],
+    "12": [
+      "Where does a smooth interior bending-moment diagram have a local maximum?",
+      "Where shear changes from positive to negative",
+      "Where positive shear is largest",
+      "Where shear changes from negative to positive",
+      "At every point where the line load is zero",
+      "The local moment slope equals shear; a positive-to-negative slope change produces a local maximum."
+    ],
+    "17": [
+      "Which modeling assumption underlies the elementary elastic flexure formula for a slender beam?",
+      "Plane cross sections remain plane during bending",
+      "Every cross section becomes curved across its depth",
+      "Stress is uniform through the depth of the beam",
+      "The neutral axis must lie on the top surface",
+      "Plane sections imply a linear axial strain profile; linear elasticity then gives a linear stress profile for a homogeneous section."
+    ]
+  },
+  "6": {
+    "9": [
+      "Where is the transverse shear stress largest in a solid rectangular beam under vertical shear, using elementary beam theory?",
+      "At the neutral axis",
+      "At the upper edge",
+      "At the lower edge",
+      "It is uniform over the depth",
+      "The rectangular distribution is parabolic with zeros at the upper and lower free surfaces."
+    ],
+    "10": [
+      "For a slender symmetric I-section under transverse shear, which region usually carries most of the vertical shear?",
+      "The web",
+      "Only the top flange",
+      "Only the bottom flange",
+      "The free air beside the web",
+      "The web spans the central depth where the first moment is high and typically carries most of the resultant transverse shear."
+    ],
+    "16": [
+      "If a beam’s peak bending and shear demands occur at different sections, what should a stress review do?",
+      "Evaluate each mode at its own critical section",
+      "Check only midspan regardless of loading",
+      "Check only the point of peak bending moment",
+      "Check only where there is an applied point load",
+      "Bending and shear demands are different functions of position; a single location need not govern both."
+    ]
+  },
+  "7": {
+    "12": [
+      "Which quantity is invariant when the axes in a plane-stress calculation are rotated in the plane?",
+      "The sum of the two normal stresses",
+      "The value of either normal component separately",
+      "The signed shear stress",
+      "The difference of normal stresses",
+      "The stress trace is invariant; both normal components may change while their sum does not."
+    ],
+    "13": [
+      "What is the swept angle on Mohr’s circle corresponding in magnitude to a physical element rotation of 20°?",
+      "40°",
+      "20°",
+      "10°",
+      "80°",
+      "Mohr’s circle uses twice the physical rotation angle. The plotted sense depends on the chosen shear sign convention."
+    ],
+    "18": [
+      "Why can a material fail under cyclic loading even if the peak nominal stress is below yield?",
+      "Fatigue damage can accumulate over repeated cycles",
+      "Any stress below yield is guaranteed harmless regardless of cycles",
+      "Sub-yield stress implies the stress amplitude is zero",
+      "The static yield strength is always exactly the fatigue limit",
+      "Cyclic crack initiation and growth do not require nominal static yielding."
+    ],
+    "2": [
+      "What is the von Mises equivalent stress for a signed uniaxial normal stress σ?",
+      "|σ|",
+      "−|σ|",
+      "√3|σ|",
+      "Zero",
+      "The equivalent stress is a nonnegative magnitude; in uniaxial loading it equals |σ|."
+    ]
+  },
+  "8": {
+    "10": [
+      "In the ideal thin-wall membrane comparison at equal radius, pressure difference and allowable tensile stress, how does cylindrical hoop thickness compare with spherical thickness?",
+      "Twice as large",
+      "Half as large",
+      "The same",
+      "Four times as large",
+      "The cylinder hoop expression is pr/t; the sphere’s membrane expression is pr/(2t)."
+    ],
+    "11": [
+      "What does the ideal thin-wall membrane approximation neglect in a region far from joints and end effects?",
+      "Variation of membrane stress through the wall thickness",
+      "The normal forces transmitting pressure load",
+      "Circumferential tensile stress",
+      "The pressure difference across the wall",
+      "It approximates the stress as a uniform membrane stress through the thin wall."
+    ],
+    "18": [
+      "In a thin cylindrical membrane under the same pressure difference and thickness, how does doubling the radius change nominal hoop stress?",
+      "It doubles",
+      "It halves",
+      "It stays the same",
+      "It quadruples",
+      "Hoop stress pr/t is proportional to radius at fixed pressure difference and thickness."
+    ],
+    "7": [
+      "An ideal thin cylindrical membrane has radius-to-thickness ratio 30. What is the ratio of hoop stress to pressure difference?",
+      "30",
+      "15",
+      "1/30",
+      "1",
+      "The classroom membrane relation is hoop stress divided by pressure difference = r/t."
+    ],
+    "8": [
+      "For an ideal spherical thin membrane with radius-to-thickness ratio 40, what is the ratio of tangential membrane stress to pressure difference?",
+      "20",
+      "40",
+      "10",
+      "1/40",
+      "The spherical relation gives r/(2t) = 20."
+    ],
+    "16": [
+      "How should the surface stress state of an ideal thin cylindrical membrane be represented when an additional small torque creates torsional stress?",
+      "Keep the membrane normal components and the torsional shear component in the stress tensor",
+      "Add the shear magnitude directly to each normal stress as a scalar",
+      "Discard the hoop component and retain only shear",
+      "Treat torsional shear as a radial pressure",
+      "Normal and shear components are different tensor components; transform the combined stress state after assembling them."
+    ]
+  },
+  "9": {
+    "12": [
+      "An ideal pin supports one end of a conventional beam on a rigid foundation. Which condition does it impose in a vertical-bending model?",
+      "Zero vertical displacement but rotation is allowed",
+      "Zero slope but vertical motion is free",
+      "Zero displacement and zero slope",
+      "Neither displacement nor slope is constrained",
+      "A pin restrains transverse translation in this model but does not clamp the beam against rotation."
+    ],
+    "13": [
+      "What is the midspan slope for a uniform simply supported beam under a symmetric load in the linear model?",
+      "Zero",
+      "Always equal to the maximum slope",
+      "Equal to the midspan deflection",
+      "It depends only on the applied load’s total magnitude",
+      "The symmetric elastic curve has a horizontal tangent at midspan."
+    ],
+    "19": [
+      "Which requirement is a serviceability check rather than a basic strength check?",
+      "Limiting deflection so a floor does not feel excessively flexible",
+      "Checking the peak stress against yield",
+      "Checking short-column crushing strength",
+      "Comparing a slender-column load against a buckling threshold",
+      "A structure can carry the load without failure and still deflect too much for its intended use."
+    ]
+  },
+  "10": {
+    "14": [
+      "Which material property directly enters Euler’s ideal elastic buckling equation?",
+      "Young’s modulus",
+      "Ultimate tensile stress",
+      "Mass density",
+      "Thermal expansion coefficient",
+      "The Euler load is π²EI/(KL)², so the relevant elastic property is E."
+    ],
+    "15": [
+      "Why can the ideal Euler equation overpredict the capacity of a very short column?",
+      "Material yielding or crushing can occur before elastic buckling",
+      "Short columns cannot carry compressive load",
+      "The effective length is always infinite",
+      "Euler buckling does not depend on length",
+      "The Euler prediction applies only if elastic instability governs before the material limit is reached."
+    ],
+    "19": [
+      "Why can real thin-walled shells buckle earlier than an ideal perfect-shell model predicts?",
+      "Initial geometric imperfections can reduce the instability threshold",
+      "Imperfections always raise the critical load",
+      "Shells cannot buckle in compression",
+      "Only the shell’s weight changes the threshold",
+      "Thin-shell instability can be highly sensitive to shape imperfections and boundary conditions."
+    ]
+  }
+}

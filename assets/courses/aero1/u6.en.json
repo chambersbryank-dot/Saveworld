@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "In thin airfoil theory the lift slope is…",
+      "opts": [
+        "2π per degree",
+        "π per radian",
+        "2π per radian",
+        "4π per radian"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), with angles in radians.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Ordinary positive camber makes the zero-lift angle…",
+      "opts": [
+        "negative",
+        "zero",
+        "positive",
+        "45°"
+      ],
+      "ok": 0,
+      "why": "The section already lifts at α = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "In thin airfoil theory the aerodynamic center is at…",
+      "opts": [
+        "quarter chord",
+        "half chord",
+        "the leading edge",
+        "the trailing edge"
+      ],
+      "ok": 0,
+      "why": "The moment about c/4 does not change with α.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Thin airfoil theory replaces the airfoil with…",
+      "opts": [
+        "a single source",
+        "a thick boundary layer",
+        "a vortex sheet on the camber line",
+        "a row of shock waves"
+      ],
+      "ok": 2,
+      "why": "The sheet is chosen so that the camber line is a streamline.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "For a symmetric thin airfoil, c<sub>l</sub> at α = 3° is about…",
+      "opts": [
+        "0.52",
+        "0.33",
+        "18.8",
+        "0.11"
+      ],
+      "ok": 1,
+      "why": "2π × 0.05236 = 0.329.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "A lift slope of 2π per radian is about…",
+      "opts": [
+        "0.01 per degree",
+        "6.28 per degree",
+        "0.11 per degree",
+        "0.57 per degree"
+      ],
+      "ok": 2,
+      "why": "2π × π/180 = 0.1097 per degree.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "In a vortex-sheet model, the Kutta condition requires that at the trailing edge…",
+      "opts": [
+        "γ is infinite",
+        "γ = 0",
+        "the chord is zero",
+        "M = 1"
+      ],
+      "ok": 1,
+      "why": "Then the flow leaves both sides smoothly at the same speed.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "For a symmetric thin airfoil making lift, the moment about quarter chord is…",
+      "opts": [
+        "zero",
+        "+c<sub>l</sub>/4",
+        "−c<sub>l</sub>/4",
+        "2π"
+      ],
+      "ok": 0,
+      "why": "The lift acts at c/4, so it has no arm about that point.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "For a symmetric thin airfoil with c<sub>l</sub> = 0.8, c<sub>m</sub> about the leading edge is…",
+      "opts": [
+        "−0.20",
+        "−0.80",
+        "+0.20",
+        "0"
+      ],
+      "ok": 0,
+      "why": "c<sub>m,LE</sub> = −c<sub>l</sub>/4 = −0.20, nose-down.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "In thin airfoil theory, adding camber changes the lift curve by…",
+      "opts": [
+        "doubling its slope",
+        "making it curved",
+        "removing stall",
+        "shifting it to a lower zero-lift angle"
+      ],
+      "ok": 3,
+      "why": "The slope stays 2π per radian.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Which can thin airfoil theory NOT predict?",
+      "opts": [
+        "The zero-lift angle",
+        "The effect of camber",
+        "The lift slope",
+        "The stall angle"
+      ],
+      "ok": 3,
+      "why": "It has no viscosity, so the flow never separates.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "A thin airfoil has α<sub>L=0</sub> = −2°. At α = 3° its c<sub>l</sub> is about…",
+      "opts": [
+        "0.33",
+        "0.11",
+        "0.22",
+        "0.55"
+      ],
+      "ok": 3,
+      "why": "2π × 5° in radians = 2π × 0.08727 = 0.548.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "What α gives c<sub>l</sub> = 0.6 on a symmetric thin airfoil?",
+      "opts": [
+        "3.0°",
+        "5.5°",
+        "0.6°",
+        "10.9°"
+      ],
+      "ok": 1,
+      "why": "0.6/(2π) = 0.0955 rad = 5.47°.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Panel methods on their own work best for…",
+      "opts": [
+        "attached flow with thin boundary layers",
+        "strong shock waves",
+        "flow inside a wake",
+        "fully stalled wings"
+      ],
+      "ok": 0,
+      "why": "They solve inviscid potential flow and need extra models for the rest.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "The substitution x = c(1 − cos θ)/2 puts the leading edge at…",
+      "opts": [
+        "θ = 2π",
+        "θ = 0",
+        "θ = π",
+        "θ = π/2"
+      ],
+      "ok": 1,
+      "why": "cos 0 = 1 gives x = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Across a vortex sheet, what jumps?",
+      "opts": [
+        "The density of the air",
+        "The temperature of the air",
+        "The velocity through the sheet",
+        "The velocity along the sheet"
+      ],
+      "ok": 3,
+      "why": "The strength γ equals the jump in tangential velocity.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "As the c<sub>l</sub> of a section with positive camber falls toward zero, its center of pressure…",
+      "opts": [
+        "stays at quarter chord",
+        "stops at half chord",
+        "moves far aft",
+        "moves to the leading edge"
+      ],
+      "ok": 2,
+      "why": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub> grows without limit when c<sub>m,c/4</sub> is negative.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Thin airfoil theory assumes the flow is…",
+      "opts": [
+        "fully turbulent",
+        "separated",
+        "inviscid and incompressible",
+        "supersonic"
+      ],
+      "ok": 2,
+      "why": "It also assumes small angles, small camber and small thickness.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "Total circulation from a vortex sheet along the chord is…",
+      "opts": [
+        "∫γ² ds",
+        "∫γ ds",
+        "γ/c",
+        "dγ/ds"
+      ],
+      "ok": 1,
+      "why": "Adding up the sheet strength gives Γ, and L′ = ρVΓ.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Thin Airfoil Theory",
+      "q": "To use c<sub>l</sub> = 2πα with α = 6°, first…",
+      "opts": [
+        "multiply 6 by 2π",
+        "take the sine of 2π",
+        "change 6° to 6 rad",
+        "change 6° to 0.105 rad"
+      ],
+      "ok": 3,
+      "why": "6 × π/180 = 0.1047 rad.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Thin-airfoil lift coefficient",
+      "b": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), α in radians."
+    },
+    {
+      "f": "Lift slope per degree",
+      "b": "0.1097."
+    },
+    {
+      "f": "Lift slope per radian",
+      "b": "2π = 6.28."
+    },
+    {
+      "f": "Vortex sheet",
+      "b": "A line of vortices; tangential velocity jumps by γ across it."
+    },
+    {
+      "f": "Kutta condition for a sheet",
+      "b": "γ = 0 at the trailing edge."
+    },
+    {
+      "f": "Glauert transformation",
+      "b": "x = c(1 − cos θ)/2."
+    },
+    {
+      "f": "Symmetric section, c<sub>m,c/4</sub>",
+      "b": "Zero."
+    },
+    {
+      "f": "Symmetric section, c<sub>m,LE</sub>",
+      "b": "−c<sub>l</sub>/4."
+    },
+    {
+      "f": "Aerodynamic center in this theory",
+      "b": "Quarter chord, with or without camber."
+    },
+    {
+      "f": "What camber does",
+      "b": "Shifts the zero-lift angle and adds a constant moment about c/4."
+    },
+    {
+      "f": "c<sub>m,c/4</sub> from the series",
+      "b": "−(π/4)(A₁ − A₂)."
+    },
+    {
+      "f": "c<sub>l</sub> from the series",
+      "b": "π(2A₀ + A₁)."
+    },
+    {
+      "f": "Center of pressure from c<sub>m</sub>",
+      "b": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub>, for c<sub>l</sub> not zero."
+    },
+    {
+      "f": "What thin airfoil theory assumes",
+      "b": "Thin section, small camber and angle, inviscid, incompressible, attached, 2D."
+    },
+    {
+      "f": "What it cannot predict",
+      "b": "Stall and viscous drag."
+    },
+    {
+      "f": "Panel method",
+      "b": "Many source or vortex panels on the real surface, solved numerically."
+    },
+    {
+      "f": "Limits of panel methods",
+      "b": "No separation, friction or shocks without added models."
+    },
+    {
+      "f": "Circulation of a sheet",
+      "b": "Γ = ∫γ ds."
+    },
+    {
+      "f": "5° in radians",
+      "b": "0.0873."
+    },
+    {
+      "f": "Positive camber, usual signs",
+      "b": "Negative α<sub>L=0</sub> and nose-down c<sub>m,c/4</sub>."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Nel modello più semplice, una semiala è…",
+      "opts": [
+        "una mensola incastrata alla fusoliera",
+        "una trave incernierata ai due estremi",
+        "un cavo in pura trazione",
+        "una colonna caricata nella sua lunghezza"
+      ],
+      "ok": 0,
+      "why": "È fissa alla radice e libera all’estremità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Dove è massimo il momento flettente lungo una semplice ala a sbalzo in volo stabilizzato?",
+      "opts": [
+        "A metà",
+        "È lo stesso ovunque",
+        "All’estremità",
+        "Alla radice"
+      ],
+      "ok": 3,
+      "why": "Tutta la portanza verso l’estremità si somma nel momento in quel punto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Una portanza uniforme di 3 kN/m agisce su una semiapertura di 6 m. Il momento alla radice è…",
+      "opts": [
+        "9 kN·m",
+        "54 kN·m",
+        "18 kN·m",
+        "108 kN·m"
+      ],
+      "ok": 1,
+      "why": "3 × 6²/2 = 54 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Una portanza uniforme di 4 kN/m agisce su una semiapertura di 5 m. Il taglio alla radice è…",
+      "opts": [
+        "10 kN",
+        "20 kN",
+        "0.8 kN",
+        "50 kN"
+      ],
+      "ok": 1,
+      "why": "4 × 5 = 20 kN.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "All’estremità dell’ala, taglio e momento flettente dovuti alla portanza distribuita sono…",
+      "opts": [
+        "entrambi al massimo",
+        "entrambi nulli",
+        "uguali ai valori alla radice",
+        "uguali al peso"
+      ],
+      "ok": 1,
+      "why": "Oltre l’estremità non c’è portanza.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A quale frazione della semiapertura dalla radice si trova il baricentro di una distribuzione ellittica di portanza sulla semiala?",
+      "opts": [
+        "0.785",
+        "0.500",
+        "0.333",
+        "0.424"
+      ],
+      "ok": 3,
+      "why": "4/(3π) = 0.424.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A parità di semiportanza, la portanza ellittica dà un momento alla radice pari a quale frazione del valore con portanza uniforme?",
+      "opts": [
+        "0.849",
+        "1.178",
+        "0.667",
+        "1.000"
+      ],
+      "ok": 0,
+      "why": "8/(3π) = 0.849.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Il carburante nelle ali riduce in volo il momento flettente alla radice perché…",
+      "opts": [
+        "riduce la densità dell’aria",
+        "rende più spessi i rivestimenti dell’ala",
+        "il suo peso agisce contro la portanza",
+        "sposta la portanza verso l’estremità"
+      ],
+      "ok": 2,
+      "why": "Si chiama alleggerimento a flessione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Un aereo di linea ha carburante nelle ali e in un serbatoio centrale nella fusoliera. Per il minimo momento flettente alla radice, quale va bruciato per primo?",
+      "opts": [
+        "Non fa differenza",
+        "Tutto il carburante delle ali",
+        "Il carburante delle ali più vicino alle estremità",
+        "Il carburante del serbatoio centrale"
+      ],
+      "ok": 3,
+      "why": "Il carburante lasciato nelle ali continua ad alleggerire la radice.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A fattore di carico 2, con la stessa distribuzione di portanza e la stessa massa, il momento alla radice rispetto a 1 g è…",
+      "opts": [
+        "lo stesso",
+        "quattro volte più grande",
+        "il doppio",
+        "la metà"
+      ],
+      "ok": 2,
+      "why": "Sia la portanza sia l’alleggerimento scalano con n.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A portanza al metro fissa, raddoppiare la semiapertura moltiplica il momento alla radice per…",
+      "opts": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "M = ws²/2 cresce con il quadrato di s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A portanza totale fissa, raddoppiare la semiapertura di un’ala caricata uniformemente moltiplica il momento alla radice per…",
+      "opts": [
+        "2",
+        "1",
+        "8",
+        "4"
+      ],
+      "ok": 0,
+      "why": "La semiportanza è la stessa e il suo braccio s/2 raddoppia.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "La pendenza del diagramma del taglio in un punto dell’ala è uguale, in valore assoluto, …",
+      "opts": [
+        "al peso totale",
+        "al momento flettente in quel punto",
+        "alla portanza al metro in quel punto",
+        "allo spessore del rivestimento"
+      ],
+      "ok": 2,
+      "why": "dV/dy = −w quando y va dalla radice verso l’estremità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "La pendenza del diagramma del momento flettente è uguale, in valore assoluto, …",
+      "opts": [
+        "alla portanza al metro",
+        "al fattore di carico",
+        "alla forza di taglio",
+        "alla superficie alare"
+      ],
+      "ok": 2,
+      "why": "dM/dy = −V quando y va dalla radice verso l’estremità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Un motore da 20 kN è appeso all’ala a 4 m dalla radice. In volo a 1 g, il suo peso riduce il momento alla radice di…",
+      "opts": [
+        "20 kN·m",
+        "5 kN·m",
+        "40 kN·m",
+        "80 kN·m"
+      ],
+      "ok": 3,
+      "why": "20 × 4 = 80 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "A metà semiapertura di un’ala caricata uniformemente, il momento flettente è quale frazione del valore alla radice?",
+      "opts": [
+        "1/4",
+        "1/8",
+        "1/2",
+        "3/4"
+      ],
+      "ok": 0,
+      "why": "M va come il quadrato della distanza dall’estremità.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Un montante dalla fusoliera a metà dell’ala soprattutto…",
+      "opts": [
+        "aumenta la portanza all’estremità",
+        "riduce il momento flettente alla radice",
+        "raddoppia il peso dell’ala",
+        "elimina il taglio all’estremità"
+      ],
+      "ok": 1,
+      "why": "Dà all’ala un secondo appoggio, quindi meno carico è portato a flessione.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Una semiportanza di 60 kN agisce a 4 m dalla radice. Il momento alla radice è…",
+      "opts": [
+        "240 kN·m",
+        "120 kN·m",
+        "64 kN·m",
+        "15 kN·m"
+      ],
+      "ok": 0,
+      "why": "60 × 4 = 240 kN·m.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Perché una distribuzione ellittica dà un momento alla radice minore di una uniforme con la stessa portanza?",
+      "opts": [
+        "L’ala è più corta",
+        "La portanza totale è minore",
+        "Una parte maggiore della portanza agisce vicino alla radice",
+        "La portanza agisce verso il basso all’estremità"
+      ],
+      "ok": 2,
+      "why": "La risultante si sposta verso l’interno, quindi il suo braccio è più corto.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    },
+    {
+      "type": "mc",
+      "topic": "Carichi di taglio e flessione dell’ala",
+      "q": "Un’ala è a terra con i serbatoi pieni e non genera portanza. Allora il peso dell’ala e del carburante…",
+      "opts": [
+        "flette l’ala verso l’alto",
+        "flette l’ala verso il basso",
+        "torce soltanto l’ala",
+        "non causa flessione"
+      ],
+      "ok": 1,
+      "why": "Senza portanza non c’è nulla da alleggerire, quindi è il peso stesso a caricare l’ala.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+      "srcName": "OpenStax University Physics Volume 1, 12.2 Examples of static equilibrium"
+    }
+  ],
+  "cards": [
+    {
+      "f": "L’ala come trave",
+      "b": "Una mensola incastrata alla radice."
+    },
+    {
+      "f": "Taglio alla radice in volo livellato",
+      "b": "Metà della portanza, prima dell’alleggerimento."
+    },
+    {
+      "f": "Momento alla radice, portanza uniforme",
+      "b": "M = ws²/2."
+    },
+    {
+      "f": "Momento alla radice, portanza ellittica",
+      "b": "M = (L/2) × 4s/(3π)."
+    },
+    {
+      "f": "Baricentro di una semiportanza uniforme",
+      "b": "s/2 dalla radice."
+    },
+    {
+      "f": "Baricentro di una semiportanza ellittica",
+      "b": "4s/(3π) = 0.424s dalla radice."
+    },
+    {
+      "f": "Baricentro di una semiportanza triangolare",
+      "b": "s/3 dalla radice, se è massima alla radice."
+    },
+    {
+      "f": "Rapporto dei momenti, ellittico su uniforme",
+      "b": "8/(3π) = 0.849."
+    },
+    {
+      "f": "Alleggerimento a flessione",
+      "b": "Il peso nell’ala agisce contro la portanza e riduce il momento alla radice."
+    },
+    {
+      "f": "Prima il carburante del serbatoio centrale",
+      "b": "Mantiene carburante nelle ali, dove alleggerisce la radice."
+    },
+    {
+      "f": "Carichi dell’ala e fattore di carico",
+      "b": "Portanza e alleggerimento d’inerzia scalano entrambi con n."
+    },
+    {
+      "f": "Taglio in una sezione",
+      "b": "Il carico totale dalla sezione verso l’estremità."
+    },
+    {
+      "f": "Momento in una sezione",
+      "b": "Il momento di tutti i carichi dalla sezione verso l’estremità."
+    },
+    {
+      "f": "Taglio all’estremità",
+      "b": "Zero."
+    },
+    {
+      "f": "Momento a metà, portanza uniforme",
+      "b": "Un quarto del valore alla radice."
+    },
+    {
+      "f": "w fissa, ala più lunga",
+      "b": "M cresce come s²."
+    },
+    {
+      "f": "Portanza fissa, ala più lunga",
+      "b": "M cresce come s."
+    },
+    {
+      "f": "Ala controventata",
+      "b": "Un montante riduce il momento flettente alla radice."
+    },
+    {
+      "f": "Momento alla radice dell’aereo di linea di esempio a 1 g",
+      "b": "2.50 MN·m con portanza uniforme."
+    },
+    {
+      "f": "Momento di rottura alla radice dell’aereo di linea di esempio",
+      "b": "9.38 MN·m con portanza uniforme."
+    }
+  ]
+}

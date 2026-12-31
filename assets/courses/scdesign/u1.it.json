@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Che cosa trasforma un obiettivo di missione in un requisito?",
+      "opts": [
+        "Un valore misurabile e un modo per verificarlo",
+        "Un budget più grande",
+        "Una firma della società di lancio",
+        "Una descrizione più lunga"
+      ],
+      "ok": 0,
+      "why": "Se nessuno può provarlo, resta solo un desiderio.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Un componente è stimato in 250 kg. Con un margine del 20%, quanta massa si alloca?",
+      "opts": [
+        "300 kg",
+        "312.5 kg",
+        "200 kg",
+        "270 kg"
+      ],
+      "ok": 0,
+      "why": "250 × 1.20 = 300.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Una fotocamera deve riprendere 400 scene al giorno e ne riprende 740. Il suo margine sul requisito è…",
+      "opts": [
+        "85%",
+        "54%",
+        "46%",
+        "185%"
+      ],
+      "ok": 0,
+      "why": "(740 − 400)/400 = 0.85.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Perché di solito i margini di progetto si riducono con l’avanzare del progetto?",
+      "opts": [
+        "I lanciatori diventano più piccoli",
+        "La gravità si indebolisce",
+        "I requisiti spariscono",
+        "Le stime vengono sostituite da componenti misurati"
+      ],
+      "ok": 3,
+      "why": "Meno incertezza richiede meno riserva.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "In uno studio di compromesso pesato, la somma dei pesi deve essere…",
+      "opts": [
+        "il numero di opzioni",
+        "1",
+        "100 kg",
+        "10"
+      ],
+      "ok": 1,
+      "why": "Così il punteggio finale resta sulla stessa scala dei singoli punteggi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Un’opzione ottiene 6 con peso 0.7 e 9 con peso 0.3. Il suo punteggio pesato è…",
+      "opts": [
+        "15",
+        "8.1",
+        "7.5",
+        "6.9"
+      ],
+      "ok": 3,
+      "why": "4.2 + 2.7 = 6.9.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Quale parte di uno studio di compromesso dipende di più dal giudizio?",
+      "opts": [
+        "Sommare i prodotti",
+        "Scegliere i pesi",
+        "Moltiplicare il punteggio per il peso",
+        "Scrivere i nomi delle opzioni"
+      ],
+      "ok": 1,
+      "why": "Cambiare i pesi può cambiare il vincitore.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Quale di queste cose NON si segue di solito con un bilancio del veicolo spaziale?",
+      "opts": [
+        "La potenza",
+        "La massa",
+        "Il colore del logo",
+        "Δv"
+      ],
+      "ok": 2,
+      "why": "I bilanci seguono risorse limitate.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Un sottosistema passa da 90 kg a 108 kg durante il progetto. È cresciuto del…",
+      "opts": [
+        "10%",
+        "83%",
+        "20%",
+        "18%"
+      ],
+      "ok": 2,
+      "why": "18/90 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "«La radio deve trasmettere almeno 100 Mb/s» è un buon requisito perché…",
+      "opts": [
+        "è breve",
+        "spiega come funzionano le radio",
+        "ha un numero, un’unità e una soglia di superamento",
+        "nomina un fornitore"
+      ],
+      "ok": 2,
+      "why": "Una prova può mostrare chiaramente se è superato o no.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Una revisione alla fine di una fase di progetto controlla soprattutto che…",
+      "opts": [
+        "il comunicato stampa è pronto",
+        "la vernice è asciutta",
+        "il progetto rispetta ancora i requisiti",
+        "ogni componente è il più leggero possibile"
+      ],
+      "ok": 2,
+      "why": "I problemi costano meno se corretti prima della fase successiva.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Un lancio consente 1200 kg. La stima è 1000 kg. Il margine sulla stima è…",
+      "opts": [
+        "20%",
+        "12%",
+        "200%",
+        "16.7%"
+      ],
+      "ok": 0,
+      "why": "200/1000 = 0.20.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "La verifica chiede…",
+      "opts": [
+        "Chi lo lancerà?",
+        "Lo abbiamo costruito secondo i requisiti?",
+        "Come si chiama?",
+        "Quanto è costato?"
+      ],
+      "ok": 1,
+      "why": "Prova, analisi, ispezione e dimostrazione sono i metodi abituali.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Secondo la NASA, Landsat 9 è stato progettato per durare almeno…",
+      "opts": [
+        "5 anni",
+        "1 anno",
+        "50 anni",
+        "25 anni"
+      ],
+      "ok": 0,
+      "why": "Porta carburante per almeno 10 anni, quindi potrebbe durare di più.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Quale stima iniziale merita il margine più ampio?",
+      "opts": [
+        "Una copia dell’antenna dell’anno scorso",
+        "Un nuovo strumento che esiste solo sulla carta",
+        "Una staffa sulla bilancia",
+        "Una batteria collaudata in volo e già pesata"
+      ],
+      "ok": 1,
+      "why": "Meno sai, più riserva ti serve.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Due opzioni ottengono 7.1 e 7.0 in uno studio di compromesso. Il passo migliore è…",
+      "opts": [
+        "scegliere il 7.1 e fermarsi",
+        "buttare via lo studio",
+        "fare la media dei due progetti",
+        "controllare come cambia il risultato con i pesi"
+      ],
+      "ok": 3,
+      "why": "Un divario così piccolo può ribaltarsi con una lieve modifica dei pesi.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "L’ultima fase del ciclo di vita di una missione è…",
+      "opts": [
+        "il lancio",
+        "lo studio di concetto",
+        "la prima revisione",
+        "la chiusura e lo smaltimento"
+      ],
+      "ok": 3,
+      "why": "Un buon piano prevede che cosa succede al veicolo alla fine.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Una stima di 500 W con un margine del 30% diventa…",
+      "opts": [
+        "715 W",
+        "650 W",
+        "530 W",
+        "350 W"
+      ],
+      "ok": 1,
+      "why": "500 × 1.30 = 650.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Le masse dei sottosistemi di 220, 180, 160, 40, 60, 50 e 90 kg danno in totale…",
+      "opts": [
+        "760 kg",
+        "700 kg",
+        "900 kg",
+        "800 kg"
+      ],
+      "ok": 3,
+      "why": "Sommale tutte: niente è troppo piccolo per un bilancio di massa.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Requisiti di missione e ingegneria dei sistemi",
+      "q": "Qual è il motivo principale per scrivere i requisiti prima di scegliere i componenti?",
+      "opts": [
+        "Rendono più leggeri i componenti",
+        "Eliminano la necessità di prove",
+        "Ti dicono che cosa significa «abbastanza buono»",
+        "Le impone la fisica"
+      ],
+      "ok": 2,
+      "why": "Senza di essi non si può dire se un progetto è riuscito.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Il requisito in una riga",
+      "b": "Un’esigenza scritta con un numero, un’unità e un modo per controllarla."
+    },
+    {
+      "f": "Massa con margine",
+      "b": "m<sub>alloc</sub> = m<sub>est</sub> (1 + M)."
+    },
+    {
+      "f": "Margine di prestazione",
+      "b": "(Capacità − necessità)/necessità."
+    },
+    {
+      "f": "Punteggio pesato",
+      "b": "S = Σ wᵢsᵢ, con pesi la cui somma è 1."
+    },
+    {
+      "f": "Studio di compromesso",
+      "b": "Un confronto a punteggio delle opzioni secondo criteri pesati."
+    },
+    {
+      "f": "Verifica di sensibilità",
+      "b": "Cambia un po’ i pesi e guarda se cambia il vincitore."
+    },
+    {
+      "f": "Bilancio (ingegneria)",
+      "b": "Un elenco che ripartisce una risorsa limitata tra i sottosistemi."
+    },
+    {
+      "f": "Bilanci comuni di un veicolo spaziale",
+      "b": "Massa, potenza, Δv, dati, puntamento e costo."
+    },
+    {
+      "f": "Margine nelle fasi iniziali",
+      "b": "Spesso 20–30% (valori da manuale)."
+    },
+    {
+      "f": "Perché i margini si riducono",
+      "b": "I componenti misurati sostituiscono le stime."
+    },
+    {
+      "f": "Metodi di verifica",
+      "b": "Prova, analisi, ispezione e dimostrazione."
+    },
+    {
+      "f": "Verifica o validazione?",
+      "b": "Verifica: costruito secondo i requisiti. Validazione: fa ciò che serve agli utenti."
+    },
+    {
+      "f": "Ciclo di vita del progetto",
+      "b": "Concetto, progetto, costruzione e prove, lancio, operazioni, chiusura."
+    },
+    {
+      "f": "Scopo di una revisione di progetto",
+      "b": "Confrontare i progressi con i requisiti prima di proseguire."
+    },
+    {
+      "f": "800 kg con il 20% di margine",
+      "b": "960 kg."
+    },
+    {
+      "f": "Landsat 9: scene richieste e ottenute",
+      "b": "Almeno 400 al giorno richieste; 740 al giorno riprese."
+    },
+    {
+      "f": "Vita di progetto e carburante di Landsat 9",
+      "b": "Progettato per 5 anni, con carburante per almeno 10."
+    },
+    {
+      "f": "Carico utile e piattaforma",
+      "b": "Il carico utile fa la scienza; la piattaforma lo porta e lo tiene in funzione."
+    },
+    {
+      "f": "Crescita della massa",
+      "b": "L’aumento della massa stimata man mano che il progetto diventa più dettagliato."
+    },
+    {
+      "f": "Portatore di interesse",
+      "b": "Chi ha bisogno della missione, la usa, la paga o ne è toccato."
+    }
+  ]
+}

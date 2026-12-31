@@ -1,0 +1,63 @@
+{
+ "sheet": "Blue_Ventures",
+ "source": "data/teacher-sheets/en/Blue_Ventures.json",
+ "note": "Answer spec for the scientific gate. expected is recomputed from inputs and formula; rendered editions are checked for the corrected result, the wrong value, units and citations.",
+ "answers": [
+  {
+   "id": "BV-POS",
+   "ledger_id": "AMD-BV-001",
+   "inputs": {
+    "positive": 27,
+    "closures": 36
+   },
+   "formula": "positive / closures",
+   "units": "fraction",
+   "expected": 0.75,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 0.75,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "75\\s*%|75 percent"
+   ],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "BV-RISE",
+   "ledger_id": "AMD-BV-001",
+   "inputs": {
+    "before": 2.37,
+    "after": 4.42
+   },
+   "formula": "(after - before) / before",
+   "units": "fraction",
+   "expected": 0.8649789029535865,
+   "rounding": {
+    "decimals": 4
+   },
+   "rounded_expected": 0.865,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  },
+  {
+   "id": "BV-MEAN",
+   "ledger_id": "AMD-BV-001",
+   "inputs": {
+    "before": 597,
+    "after": 1407
+   },
+   "formula": "after / before",
+   "units": "ratio",
+   "expected": 2.35678391959799,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 2.36,
+   "wrong_patterns": [],
+   "correct_patterns": [],
+   "require_correct_in_english": false
+  }
+ ]
+}

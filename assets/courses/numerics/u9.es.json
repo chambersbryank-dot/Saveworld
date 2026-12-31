@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "¿Qué es una plantilla en un método de diferencias finitas?",
+      "opts": [
+        "El patrón de puntos usado en una actualización",
+        "La lista de pasos de tiempo",
+        "El borde de la malla",
+        "La solución exacta en papel"
+      ],
+      "ok": 0,
+      "why": "Para la ecuación del calor es un punto y sus dos vecinos.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "En una dimensión, el esquema explícito del calor es estable cuando…",
+      "opts": [
+        "r ≤ 1",
+        "r ≥ ½",
+        "r ≤ 2",
+        "r ≤ ½"
+      ],
+      "ok": 3,
+      "why": "r = αΔt/Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "α = 2 × 10⁻⁵ m²/s, Δt = 1 s y Δx = 0.01 m. Entonces r es…",
+      "opts": [
+        "0.02",
+        "0.5",
+        "2",
+        "0.2"
+      ],
+      "ok": 3,
+      "why": "2 × 10⁻⁵ × 1/0.01² = 0.2.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Divides Δx entre tres en el esquema explícito del calor. El mayor Δt estable pasa a ser…",
+      "opts": [
+        "9 veces mayor",
+        "1/27 de su valor",
+        "1/9 de su valor",
+        "1/3 de su valor"
+      ],
+      "ok": 2,
+      "why": "Δt es proporcional a Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Los cuatro vecinos de un punto están a 10, 20, 30 y 40 °C. Según la plantilla de Laplace de 5 puntos, el punto está a…",
+      "opts": [
+        "20 °C",
+        "40 °C",
+        "100 °C",
+        "25 °C"
+      ],
+      "ok": 3,
+      "why": "Es el promedio de los cuatro.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "La ecuación de Laplace describe, por ejemplo,…",
+      "opts": [
+        "un cohete que pierde masa",
+        "una población que crece",
+        "un campo de temperatura estacionario sin fuentes",
+        "una onda que recorre una cuerda"
+      ],
+      "ok": 2,
+      "why": "Nada en ella cambia con el tiempo.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "La condición CFL dice que en un paso de tiempo una onda no debe recorrer más que…",
+      "opts": [
+        "un espaciado de malla",
+        "la malla entera",
+        "la mitad del paso de tiempo",
+        "diez espaciados de malla"
+      ],
+      "ok": 0,
+      "why": "c Δt ≤ Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Una onda avanza a 20 m/s en una malla con Δx = 100 m. El mayor paso con cΔt/Δx ≤ 1 es…",
+      "opts": [
+        "2000 s",
+        "5 s",
+        "20 s",
+        "0.2 s"
+      ],
+      "ok": 1,
+      "why": "100/20 = 5 s.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "¿Por qué usar un esquema implícito para la ecuación del calor?",
+      "opts": [
+        "Siempre es más preciso",
+        "Evita resolver ecuaciones",
+        "Sigue siendo estable con pasos de tiempo grandes",
+        "No necesita malla"
+      ],
+      "ok": 2,
+      "why": "La estabilidad ya no limita Δt, aunque la precisión sí.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Para la ecuación del calor, el esquema de Crank–Nicolson es…",
+      "opts": [
+        "inestable para todo Δt",
+        "estable solo cuando r ≤ ½",
+        "explícito y de primer orden",
+        "estable para cualquier Δt, pero puede oscilar"
+      ],
+      "ok": 3,
+      "why": "Los pasos grandes pueden dejar ondulaciones falsas que se apagan despacio.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "El espaciado de malla de un modelo se reduce a la mitad en ambas direcciones horizontales, con un paso limitado por CFL. El trabajo se multiplica por unos…",
+      "opts": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "ok": 1,
+      "why": "2² veces las columnas y 2 veces los pasos.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "El espaciado de malla de un modelo se reduce a la mitad en ambas direcciones horizontales. El número de columnas se multiplica por…",
+      "opts": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "ok": 0,
+      "why": "El doble en cada una de las dos direcciones.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Un cálculo explícito del calor da valores que alternan entre positivos y negativos y crecen. ¿Cuál es la causa?",
+      "opts": [
+        "r es menor que ½",
+        "r es mayor que ½",
+        "α es cero",
+        "Los extremos se mantienen en 0"
+      ],
+      "ok": 1,
+      "why": "Reduce Δt o agranda Δx.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Una condición de frontera le dice al programa…",
+      "opts": [
+        "qué ocurre en los bordes",
+        "qué lenguaje usar",
+        "la respuesta exacta en el interior",
+        "lo rápida que es la computadora"
+      ],
+      "ok": 0,
+      "why": "Por ejemplo, un extremo de una barra mantenido a 0 °C.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Con r = 0.25 y los valores 0, 80, 0, el valor central tras un paso explícito es…",
+      "opts": [
+        "20",
+        "60",
+        "40",
+        "80"
+      ],
+      "ok": 2,
+      "why": "80 + 0.25 × (0 − 160 + 0) = 40.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "¿Qué parte de u<sub>t</sub> = αu<sub>xx</sub> sustituye la segunda diferencia en el espacio?",
+      "opts": [
+        "u<sub>t</sub>",
+        "u<sub>xx</sub>",
+        "Los valores de frontera",
+        "α"
+      ],
+      "ok": 1,
+      "why": "u<sub>xx</sub> ≈ (izquierda − 2 × centro + derecha)/Δx².",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Los puntos interiores de una malla de Laplace se pueden resolver con…",
+      "opts": [
+        "búsqueda de la sección áurea",
+        "iteración de Jacobi o de Gauss–Seidel",
+        "una serie de Taylor en el tiempo",
+        "un solo paso de bisección"
+      ],
+      "ok": 1,
+      "why": "La plantilla da una ecuación lineal por cada punto.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "Con el mismo número de capas, pasar de un espaciado de 12 km a 4 km multiplica el número de celdas por…",
+      "opts": [
+        "9",
+        "3",
+        "16",
+        "27"
+      ],
+      "ok": 0,
+      "why": "(12/4)² = 9.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "¿Por qué NOAA vinculó una malla del GFS más fina con una computadora más grande?",
+      "opts": [
+        "Las ecuaciones cambian con la malla",
+        "Las mallas más finas necesitan menos pasos",
+        "Las celdas más pequeñas ocupan menos memoria en total",
+        "Más columnas y pasos más cortos significan más trabajo"
+      ],
+      "ok": 3,
+      "why": "De 13 km a 9 km el trabajo se multiplica por unas 3 veces.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    },
+    {
+      "type": "mc",
+      "topic": "Ecuaciones en derivadas parciales: diferencias finitas",
+      "q": "En el esquema explícito del calor, ¿qué combina r?",
+      "opts": [
+        "La temperatura, el tiempo y la longitud",
+        "La densidad, la velocidad y la presión",
+        "La difusividad, el paso de tiempo y el espaciado de malla",
+        "La velocidad de la onda y el número de capas"
+      ],
+      "ok": 2,
+      "why": "r = αΔt/Δx² no tiene unidades.",
+      "src": "https://ocw.mit.edu/courses/2-086-numerical-computation-for-mechanical-engineers-fall-2014/",
+      "srcName": "MIT OpenCourseWare 2.086 Numerical Computation for Mechanical Engineers (Fall 2014)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Esquema explícito del calor",
+      "b": "u + r(izquierda − 2u + derecha)."
+    },
+    {
+      "f": "r en el esquema del calor",
+      "b": "αΔt/Δx²."
+    },
+    {
+      "f": "Límite de estabilidad del esquema explícito del calor",
+      "b": "r ≤ ½, en una dimensión espacial."
+    },
+    {
+      "f": "Reducir Δx a la mitad en el esquema explícito del calor",
+      "b": "El mayor Δt estable baja a 1/4."
+    },
+    {
+      "f": "Plantilla de 5 puntos para la ecuación de Laplace",
+      "b": "Cada punto interior es el promedio de sus cuatro vecinos, en una malla cuadrada."
+    },
+    {
+      "f": "Fórmula de la condición CFL",
+      "b": "cΔt/Δx ≤ 1 para muchos esquemas de ondas explícitos."
+    },
+    {
+      "f": "CFL en palabras",
+      "b": "Una onda no debe cruzar más de una celda en un paso."
+    },
+    {
+      "f": "Esquema implícito del calor",
+      "b": "Estable para cualquier Δt, pero necesita una resolución lineal en cada paso."
+    },
+    {
+      "f": "Esquema de Crank–Nicolson",
+      "b": "De segundo orden en el tiempo; estable para la ecuación del calor, pero puede oscilar."
+    },
+    {
+      "f": "Costo de refinar k veces en ambas direcciones horizontales",
+      "b": "Unas k³, con un paso limitado por CFL."
+    },
+    {
+      "f": "De 13 km a 9 km: columnas",
+      "b": "Unas 2.09 veces más."
+    },
+    {
+      "f": "De 13 km a 9 km: trabajo",
+      "b": "Unas 3.01 veces más."
+    },
+    {
+      "f": "Condición de frontera",
+      "b": "Lo que se conoce en los bordes de la región."
+    },
+    {
+      "f": "Condición inicial",
+      "b": "El estado en el tiempo inicial."
+    },
+    {
+      "f": "Plantilla",
+      "b": "El patrón de puntos de malla usado en una actualización."
+    },
+    {
+      "f": "Señal de un cálculo inestable",
+      "b": "Valores que cambian de signo y crecen."
+    },
+    {
+      "f": "Ecuación del calor",
+      "b": "u<sub>t</sub> = α u<sub>xx</sub>."
+    },
+    {
+      "f": "Ecuación de Laplace",
+      "b": "u<sub>xx</sub> + u<sub>yy</sub> = 0."
+    },
+    {
+      "f": "Columnas del GFS en una malla de 9 km",
+      "b": "Unos 6.3 millones, para una superficie de 5.1 × 10⁸ km²."
+    },
+    {
+      "f": "Estable no es lo mismo que",
+      "b": "Preciso."
+    }
+  ]
+}

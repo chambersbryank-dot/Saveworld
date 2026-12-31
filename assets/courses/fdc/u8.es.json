@@ -1,1 +1,386 @@
-{"quiz":[{"type":"mc","topic":"Realimentación y control PID","q":"ζ con K = 16…","opts":["0.25","0.7","4","1"],"ok":0,"why":"1/√K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"La acción integral…","opts":["elimina el error permanente","añade amortiguamiento","solo añade ruido","nada"],"ok":0,"why":"PID.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"K_d para ζ = 0.7 con K_p = 16…","opts":["3.6","16","0.7","2"],"ok":0,"why":"Resuelto.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"Error a la rampa K = 16…","opts":["0.125","0","1","2"],"ok":0,"why":"2/K.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"Para K/(s(s + 2)) con K = 25, el lazo cerrado tiene…","ok":0,"why":"s² + 2s + 25: ω_n = 5, ζ = 2/(2 × 5)","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["ω_n = 5, ζ = 0.2","ω_n = 25, ζ = 0.04","ω_n = 5, ζ = 0.4","ω_n = 2, ζ = 0.5"]},{"type":"mc","topic":"Realimentación y control PID","q":"Para K/(s(s + 2)), ¿qué K da ζ = 0,5?","ok":0,"why":"1/√K = 0.5  ⇒  K = 4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","2","1","0.5"]},{"type":"mc","topic":"Realimentación y control PID","q":"El error ante rampa unitaria de K/(s(s + 2)) con K = 4 es…","ok":0,"why":"2/K = 2/4","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.5","0.25","2","0"]},{"type":"mc","topic":"Realimentación y control PID","q":"Control PD (K_p + K_d s) sobre 1/(s(s + 2)) con K_p = 25. ¿Qué K_d da ζ = 0,6?","ok":0,"why":"s² + (2 + K_d)s + 25;  2 + K_d = 2 × 0.6 × 5 = 6","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4","6","3","0.6"]},{"type":"mc","topic":"Realimentación y control PID","q":"El lazo K/(s(s + 2)) es de tipo…","ok":0,"why":"Un integrador 1/s.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["1","0","2","3"]},{"type":"mc","topic":"Realimentación y control PID","q":"Realimentación unitaria alrededor de 4/(s + 2). El error estacionario ante escalón unitario es…","ok":0,"why":"K_pos = G(0) = 2;  1/(1 + 2) = 0.333","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.333","0","0.5","2"]},{"type":"tf","topic":"Realimentación y control PID","q":"Añadir acción integral sube el tipo del sistema en uno.","ok":true,"why":"K_i/s añade un integrador al lazo.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"tf","topic":"Realimentación y control PID","q":"La acción derivativa elimina el error estacionario ante escalón.","ok":false,"why":"Un error constante tiene derivada nula: el término D no actúa sobre él.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"Ganancia proporcional K = 10 sobre 4/(s + 2) con realimentación unitaria. El error ante escalón unitario es aproximadamente…","ok":0,"why":"K_pos = 10 × 2 = 20;  1/21 = 0.048","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["0.048","0.10","0.20","0"]},{"type":"mc","topic":"Realimentación y control PID","q":"¿Qué término del PID responde a lo rápido que cambia el error?","ok":0,"why":"K_d de/dt","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["D","P","I","ninguno"]},{"type":"mc","topic":"Realimentación y control PID","q":"Un piloto automático de cabeceo sufre un momento perturbador constante. ¿Qué término lleva el error de actitud exactamente a cero?","ok":0,"why":"Solo la integral sigue sumando control mientras quede error.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["I","P","D","un P mayor"]},{"type":"mc","topic":"Realimentación y control PID","q":"K_p = 16, K_d = 3,6 sobre 1/(s(s + 2)) da la ecuación característica…","ok":0,"why":"s(s + 2) + 3.6s + 16","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["s² + 5.6s + 16","s² + 2s + 16","s² + 3.6s + 16","s² + 5.6s + 19.6"]},{"type":"tf","topic":"Realimentación y control PID","q":"Para K/(s(s + 2)), subir K de 4 a 100 baja ζ de 0,5 a 0,1.","ok":true,"why":"ζ = 1/√K: 1/2 and 1/10","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"},{"type":"mc","topic":"Realimentación y control PID","q":"Para K/(s(s + 2)) con K = 16, el tiempo de asentamiento al 2 % es aproximadamente…","ok":0,"why":"ζω_n = 1 para todo K > 1, así que t_s ≈ 4/1.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["4 s","1 s","0.25 s","16 s"]},{"type":"mc","topic":"Realimentación y control PID","q":"La constante de error de velocidad K_v de 16/(s(s + 2)) es…","ok":0,"why":"lim s→0 s × 16/(s(s + 2)) = 16/2","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9","opts":["8","16","2","0.125"]},{"type":"tf","topic":"Realimentación y control PID","q":"La ganancia derivativa amplifica el ruido de alta frecuencia del sensor.","ok":true,"why":"La ganancia de K_d s crece con la frecuencia.","src":"https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/","srcName":"MIT OpenCourseWare lecture notes, 16.333 L9"}],"cards":[{"f":"Realimentación","b":"Actuar sobre el error medido."},{"f":"K_p","b":"Ganancia proporcional."},{"f":"K_i","b":"Ganancia integral."},{"f":"K_d","b":"Ganancia derivativa."},{"f":"Tipo de sistema","b":"Número de integradores del lazo."},{"f":"Error en régimen permanente","b":"Error tras los transitorios."},{"f":"Ecuación característica","b":"1 + C(s)G(s) = 0"},{"f":"Acción proporcional","b":"respuesta más rápida, a menudo menos amortiguada"},{"f":"Acción derivativa","b":"añade amortiguamiento"},{"f":"Acción integral","b":"elimina el error estacionario"},{"f":"PID","b":"u = K_p e + K_i∫e dt + K_d de/dt"},{"f":"Error ante escalón, tipo 0","b":"1/(1 + K_pos)"},{"f":"Error ante escalón, tipo 1","b":"0"},{"f":"Error ante rampa, tipo 1","b":"1/K_v"},{"f":"K_pos","b":"lim s→0 CG"},{"f":"K_v","b":"lim s→0 sCG"},{"f":"Ganancia K sobre 1/(s(s + 2))","b":"ω_n = √K,  ζ = 1/√K"},{"f":"Rechazo de perturbaciones","b":"una ganancia de lazo alta reduce el efecto de las perturbaciones"},{"f":"Aumento de estabilidad","b":"realimentación que amortigua un modo del avión"},{"f":"Saturación del integrador (windup)","b":"la integral se acumula mientras el actuador está saturado"}]}
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)) en un lazo unitario con K = 16, ζ es…",
+      "opts": [
+        "0.25",
+        "0.50",
+        "0.125",
+        "4.00"
+      ],
+      "ok": 0,
+      "why": "ω<sub>n</sub> = 4 y 2ζω<sub>n</sub> = 2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "La acción integral se añade sobre todo para…",
+      "opts": [
+        "añadir amortiguamiento",
+        "eliminar el error en régimen permanente",
+        "reducir el ruido de los sensores",
+        "acelerar el actuador"
+      ],
+      "ok": 1,
+      "why": "Sigue añadiendo control mientras quede algún error.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "La planta 1/(s(s + 2)) tiene K<sub>p</sub> = 16. ¿Qué K<sub>d</sub> da ζ = 0.7?",
+      "opts": [
+        "11.2",
+        "5.6",
+        "3.6",
+        "0.7"
+      ],
+      "ok": 2,
+      "why": "2 + K<sub>d</sub> = 2 × 0.7 × 4 = 5.6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)) en un lazo unitario con K = 16, el error ante una rampa unitaria es…",
+      "opts": [
+        "0.0625",
+        "0",
+        "8",
+        "0.125"
+      ],
+      "ok": 3,
+      "why": "2/K = 2/16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)) con K = 25, el lazo cerrado tiene…",
+      "opts": [
+        "ω<sub>n</sub> = 2, ζ = 0.5",
+        "ω<sub>n</sub> = 5, ζ = 0.4",
+        "ω<sub>n</sub> = 5, ζ = 0.2",
+        "ω<sub>n</sub> = 25, ζ = 0.04"
+      ],
+      "ok": 2,
+      "why": "s² + 2s + 25: ω<sub>n</sub> = 5, ζ = 2/(2 × 5).",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)), ¿qué K da ζ = 0.5?",
+      "opts": [
+        "0.5",
+        "2",
+        "1",
+        "4"
+      ],
+      "ok": 3,
+      "why": "1/√K = 0.5  ⇒  K = 4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "El error ante rampa unitaria de K/(s(s + 2)) con K = 4 es…",
+      "opts": [
+        "0.25",
+        "0.5",
+        "2",
+        "0"
+      ],
+      "ok": 1,
+      "why": "2/K = 2/4.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Control PD (K<sub>p</sub> + K<sub>d</sub> s) sobre 1/(s(s + 2)) con K<sub>p</sub> = 25. ¿Qué K<sub>d</sub> da ζ = 0.6?",
+      "opts": [
+        "3",
+        "4",
+        "6",
+        "0.6"
+      ],
+      "ok": 1,
+      "why": "s² + (2 + K<sub>d</sub>)s + 25;  2 + K<sub>d</sub> = 2 × 0.6 × 5 = 6.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "El lazo K/(s(s + 2)) es de tipo…",
+      "opts": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "ok": 1,
+      "why": "Un integrador 1/s.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Realimentación unitaria alrededor de 4/(s + 2). El error estacionario ante escalón unitario es…",
+      "opts": [
+        "0.333",
+        "2",
+        "0",
+        "0.5"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = G(0) = 2;  1/(1 + 2) = 0.333.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Añadir acción integral a un lazo de tipo 0 hace que su error ante un escalón sea…",
+      "opts": [
+        "cero, si el lazo sigue siendo estable",
+        "el doble de grande",
+        "el mismo de antes",
+        "infinito"
+      ],
+      "ok": 0,
+      "why": "El lazo pasa a ser de tipo 1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Un lazo tiene un error constante. El término derivativo aporta entonces…",
+      "opts": [
+        "la mitad del término proporcional",
+        "una oscilación constante",
+        "nada",
+        "una corrección creciente"
+      ],
+      "ok": 2,
+      "why": "La derivada de una constante es cero.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Ganancia proporcional K = 10 sobre 4/(s + 2) con realimentación unitaria. El error ante escalón unitario es aproximadamente…",
+      "opts": [
+        "0.048",
+        "0.10",
+        "0",
+        "0.20"
+      ],
+      "ok": 0,
+      "why": "K<sub>pos</sub> = 10 × 2 = 20;  1/21 = 0.048.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "¿Qué término del PID responde a lo rápido que cambia el error?",
+      "opts": [
+        "ninguno",
+        "I",
+        "P",
+        "D"
+      ],
+      "ok": 3,
+      "why": "K<sub>d</sub> de/dt.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Un piloto automático de cabeceo sufre un momento perturbador constante. ¿Qué término lleva el error de actitud exactamente a cero?",
+      "opts": [
+        "P",
+        "D",
+        "un P mayor",
+        "I"
+      ],
+      "ok": 3,
+      "why": "Solo la integral sigue sumando control mientras quede error.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "K<sub>p</sub> = 16, K<sub>d</sub> = 3.6 sobre 1/(s(s + 2)) da la ecuación característica…",
+      "opts": [
+        "s² + 3.6s + 16",
+        "s² + 2s + 16",
+        "s² + 5.6s + 16",
+        "s² + 5.6s + 19.6"
+      ],
+      "ok": 2,
+      "why": "s(s + 2) + 3.6s + 16.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)), subir K de 4 a 100 cambia ζ de 0.5 a…",
+      "opts": [
+        "0.1",
+        "0.5, sin cambio",
+        "2.5",
+        "0.02"
+      ],
+      "ok": 0,
+      "why": "ζ = 1/√K = 1/10.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Para K/(s(s + 2)) con K = 16, el tiempo de asentamiento al 2 % es aproximadamente…",
+      "opts": [
+        "1 s",
+        "16 s",
+        "4 s",
+        "0.25 s"
+      ],
+      "ok": 2,
+      "why": "ζω<sub>n</sub> = 1 para todo K > 1, así que t<sub>s</sub> ≈ 4/1.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "La constante de error de velocidad K<sub>v</sub> de 16/(s(s + 2)) es…",
+      "opts": [
+        "2",
+        "0.125",
+        "16",
+        "8"
+      ],
+      "ok": 3,
+      "why": "lim s→0 s × 16/(s(s + 2)) = 16/2.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    },
+    {
+      "type": "mc",
+      "topic": "Realimentación y control PID",
+      "q": "Un sensor ruidoso es un problema sobre todo para…",
+      "opts": [
+        "la ganancia integral",
+        "la ganancia derivativa",
+        "la ganancia proporcional",
+        "la señal de consigna"
+      ],
+      "ok": 1,
+      "why": "La ganancia de K<sub>d</sub> s crece con la frecuencia, así que el ruido rápido se amplifica.",
+      "src": "https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/resources/lecture_9/",
+      "srcName": "MIT OpenCourseWare lecture notes, 16.333 L9"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Realimentación",
+      "b": "Actuar sobre el error medido."
+    },
+    {
+      "f": "K<sub>p</sub>",
+      "b": "Ganancia proporcional."
+    },
+    {
+      "f": "K<sub>i</sub>",
+      "b": "Ganancia integral."
+    },
+    {
+      "f": "K<sub>d</sub>",
+      "b": "Ganancia derivativa."
+    },
+    {
+      "f": "Tipo de sistema",
+      "b": "Número de integradores del lazo."
+    },
+    {
+      "f": "Error en régimen permanente",
+      "b": "Error tras los transitorios."
+    },
+    {
+      "f": "Polos en lazo cerrado de un lazo unitario",
+      "b": "Las raíces de 1 + C(s)G(s) = 0."
+    },
+    {
+      "f": "Acción proporcional",
+      "b": "respuesta más rápida, a menudo menos amortiguada"
+    },
+    {
+      "f": "Acción derivativa",
+      "b": "añade amortiguamiento"
+    },
+    {
+      "f": "Acción integral",
+      "b": "elimina el error estacionario"
+    },
+    {
+      "f": "PID",
+      "b": "u = K<sub>p</sub> e + K<sub>i</sub>∫e dt + K<sub>d</sub> de/dt"
+    },
+    {
+      "f": "Error ante escalón, tipo 0",
+      "b": "1/(1 + K<sub>pos</sub>)"
+    },
+    {
+      "f": "Error ante escalón, tipo 1",
+      "b": "0"
+    },
+    {
+      "f": "Error ante rampa, tipo 1",
+      "b": "1/K<sub>v</sub>"
+    },
+    {
+      "f": "K<sub>pos</sub>",
+      "b": "lim s→0 CG"
+    },
+    {
+      "f": "K<sub>v</sub>",
+      "b": "lim s→0 sCG"
+    },
+    {
+      "f": "Ganancia K sobre 1/(s(s + 2))",
+      "b": "ω<sub>n</sub> = √K,  ζ = 1/√K"
+    },
+    {
+      "f": "Rechazo de perturbaciones",
+      "b": "una ganancia de lazo alta reduce el efecto de las perturbaciones"
+    },
+    {
+      "f": "Aumento de estabilidad",
+      "b": "realimentación que amortigua un modo del avión"
+    },
+    {
+      "f": "Saturación del integrador (windup)",
+      "b": "la integral se acumula mientras el actuador está saturado"
+    }
+  ]
+}

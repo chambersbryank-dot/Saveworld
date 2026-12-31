@@ -5,6 +5,9 @@ Also: anim-banners.json entries (multi-photo banner from each module's BANNER/CR
   python3 scripts/build-courses.py           build
   python3 scripts/build-courses.py --check   arithmetic checks (module CHECKS) + every external link must load
 Course module fields: see scripts/courses/chem110.py (the template). Optional: LAB_NAME (lab heading) or LAB_TITLE (whole heading), REF_TITLE/REF_INTRO (the reference-links section; default Periodic table). Oct 24: phys110.py = course 2. Idempotent."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from glossary_dl import glossary_dl  # noqa: E402  (AERO 101 letter-grouped glossary, Dec 14 2026)
 import os, sys, re, json, glob, html, importlib, subprocess, urllib.request
 from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); sys.path.insert(0, 'scripts')
@@ -94,7 +97,7 @@ for f in sorted(glob.glob('scripts/courses/*.py')):
     m = importlib.import_module('courses.' + n)
     if getattr(m, 'STATUS', '') == 'live': MODS.append(m)
 LIVE = {m.ID: m for m in MODS}
-SHELL_COURSES = {'calc1', 'phys110', 'chem110', 'calc2', 'calc3', 'cad101'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
+SHELL_COURSES = {'calc1', 'phys110', 'chem110', 'calc2', 'calc3', 'cad101', 'prog101'}  # courses converted to the AERO 101 shell by scripts/apply-course-shell.py
 DONE = {}  # course ID -> languages it is fully translated (and built) in
 
 def katex(texs):
@@ -571,7 +574,7 @@ def course_page(C):
              f'<h3>{esc("Constants")}</h3>' + table(['Constant', 'Value'], C.CONSTANTS) + f'<p class="crs-src">{esc("Source:")} {ext(*C.CONST_SRC)}</p>' + top() + '</section>')
     o.append(f'<section id="ptable"><h2>{esc(getattr(C, "REF_TITLE", "Periodic table"))}</h2><p>{esc(getattr(C, "REF_INTRO", "Use one of these free interactive tables alongside the course."))}</p><ul class="crs-res">'
              + ''.join(f'<li>{ext(t, h)}: {esc(d)}</li>' for t, h, d in C.PTABLE) + '</ul>' + top() + '</section>')
-    o.append(f'<section id="glossary"><h2>{esc("Glossary")}</h2><dl class="crs-gl">' + ''.join(f'<dt>{esc(a)}</dt><dd>{esc(b)}</dd>' for a, b in C.GLOSSARY) + '</dl>' + top() + '</section>')
+    o.append(f'<section id="glossary"><h2>{esc("Glossary")}</h2>' + glossary_dl([(esc(a), esc(b)) for a, b in C.GLOSSARY]) + top() + '</section>')
     o.append(f'<section id="rubric"><h2>{esc("Self-assessment rubric")}</h2><p>{esc("No grade or credit is given. Use this to judge honestly where you are in each unit.")}</p>'
              + table(['Level', 'What it looks like'], C.RUBRIC) + f'<h3>{esc("Suggested weighting if you want a score")}</h3>' + table(['Part', 'Weight'], C.WEIGHTS)
              + f'<p>{esc("Aim for level 3 or better in every unit before moving to the next course.")}</p>' + top() + '</section>')
@@ -589,7 +592,7 @@ def course_page(C):
                   '.crs-toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;text-decoration:none;color:inherit;background:rgba(255,255,255,.05)}'
                   + AW.CSS + AF.CSS + AR.CSS + NF.CSS + AB.CHECK_CSS + '</style>\n' + AW.JS + '\n'
                   + f'<script src="{pre()}{NF.JS}" defer></script>\n'
-                  + f'<script src="{pre()}assets/courses/check.js?v=20261128d" defer></script>\n')
+                  + f'<script src="{pre()}assets/courses/check.js?v=20261228a" defer></script>\n')
     page = BL.shell(LANG, C.PAGE, _(C.TITLE) + ' (' + C.CODE + ')', _(C.DESC), ''.join(o), extra_head=extra, ld_type='Course', tail=tail())
     return aero_foot(page, C) if quiet else page
 
@@ -702,7 +705,7 @@ def he_card(h):
     if not m: return h
     k = 'assets/og/en/' + m.group(1) + '.jpg'; v = json.load(open('assets/og/manifest.json')).get(k)
     if not v: return h
-    url = 'https://www.savingplanets.com/' + k + '?v=' + v[:8]
+    url = 'https://media.savingplanets.com/' + k + '?v=' + v[:8]  # Dec 14: share images from R2
     return re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"', lambda x: x.group(1) + url + '"', h)
 
 def fix_switch(h):

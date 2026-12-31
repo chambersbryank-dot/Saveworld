@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un cilindro isolato e a tenuta ha un pistone mobile. Come va classificato il gas mentre il pistone si muove?",
+      "opts": [
+        "Aperto, perché l’energia può attraversare il contorno",
+        "Isolato, perché il cilindro è coibentato",
+        "Aperto, perché il suo volume cambia",
+        "Chiuso, ma non necessariamente isolato"
+      ],
+      "ok": 3,
+      "why": "Nessuna massa attraversa il contorno del gas, ma il lavoro può passare attraverso il pistone mobile.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "L’acqua scorre in regime stazionario nell’ugello di un tubo da giardino. Quale scelta del contorno tiene conto direttamente del flusso in ingresso e in uscita?",
+      "opts": [
+        "Un contorno che segue una stessa porzione d’acqua",
+        "Un contorno isolato che nulla attraversa",
+        "Un contorno posto solo sulla sezione d’ingresso",
+        "Una superficie di controllo fissa intorno all’ugello"
+      ],
+      "ok": 3,
+      "why": "Una superficie di controllo che circonda l’ugello comprende le due sezioni in cui l’acqua la attraversa.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un serbatoio rigido e sigillato viene riscaldato attraverso la parete. Che cosa attraversa il contorno del suo contenuto?",
+      "opts": [
+        "Massa, ma non energia",
+        "Energia sotto forma di calore, ma non massa",
+        "Energia, solo come lavoro di contorno",
+        "Né massa né energia"
+      ],
+      "ok": 1,
+      "why": "Il riscaldamento trasferisce energia attraverso la parete, ma la tenuta impedisce il trasferimento di massa e la rigidità impedisce il lavoro di contorno.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un campione uniforme viene diviso in due metà identiche senza cambiarne lo stato di equilibrio. Quale grandezza resta la stessa in ciascuna metà?",
+      "opts": [
+        "Energia interna totale",
+        "Volume totale",
+        "Densità",
+        "Massa"
+      ],
+      "ok": 2,
+      "why": "Massa e volume si dimezzano entrambi, quindi il loro rapporto, la densità, non cambia.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un campione di 12 kg d’acqua occupa 0.012 m³. Qual è il suo volume specifico?",
+      "opts": [
+        "0.144 m³/kg",
+        "1000 m³/kg",
+        "1 m³/kg",
+        "0.001 m³/kg"
+      ],
+      "ok": 3,
+      "why": "Dividi 0.012 m³ per 12 kg. Il reciproco è la densità in kg/m³.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Quale coppia di valori, se indipendenti, fissa lo stato di un gas ideale monofase?",
+      "opts": [
+        "La temperatura e il suo valore convertito in gradi Celsius",
+        "La pressione e il suo valore convertito in pascal",
+        "La temperatura e la pressione assoluta",
+        "La massa totale e il doppio della massa totale"
+      ],
+      "ok": 2,
+      "why": "L’equazione di stato dà il volume specifico una volta note la temperatura e la pressione assolute.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un termometro raggiunge l’equilibrio separatamente con due campioni e dà la stessa lettura. Che cosa segue dal principio zero?",
+      "opts": [
+        "I campioni hanno la stessa pressione",
+        "I campioni hanno la stessa energia interna",
+        "I campioni hanno la stessa massa",
+        "I campioni sono in equilibrio termico tra loro"
+      ],
+      "ok": 3,
+      "why": "Le letture uguali stabiliscono una temperatura comune; non ne segue nessun’altra uguaglianza.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Converti −13.15 °C in kelvin.",
+      "opts": [
+        "−286.30 K",
+        "13.15 K",
+        "260.00 K",
+        "286.30 K"
+      ],
+      "ok": 2,
+      "why": "Aggiungi 273.15 alla lettura in gradi Celsius.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "L’aria si riscalda da 16 °C a 29 °C. Qual è il corrispondente aumento di temperatura in kelvin?",
+      "opts": [
+        "0.0769 K",
+        "286.15 K",
+        "302.15 K",
+        "13 K"
+      ],
+      "ok": 3,
+      "why": "Lo scarto di 273.15 si elide quando si sottraggono le letture.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Due temperature di equilibrio sono 27 °C e 127 °C. Quale espressione dà correttamente il rapporto tra la più calda e la più fredda?",
+      "opts": [
+        "127 ÷ 27",
+        "300.15 ÷ 400.15",
+        "400.15 ÷ 300.15",
+        "100 ÷ 273.15"
+      ],
+      "ok": 2,
+      "why": "I rapporti tra temperature termodinamiche usano temperature assolute, non lo zero arbitrario della scala Celsius.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un manometro per pneumatici segna 210 kPa dove la pressione atmosferica è 98 kPa. Qual è la pressione assoluta?",
+      "opts": [
+        "308 kPa",
+        "98 kPa",
+        "112 kPa",
+        "210 kPa"
+      ],
+      "ok": 0,
+      "why": "La pressione relativa è l’eccesso rispetto alla pressione ambiente; aggiungi la pressione ambiente.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Una forza di 900 N è distribuita perpendicolarmente su 0.030 m². Quale pressione media produce?",
+      "opts": [
+        "30 kPa",
+        "0.030 kPa",
+        "300 kPa",
+        "27 kPa"
+      ],
+      "ok": 0,
+      "why": "La pressione è la forza normale divisa per l’area: 900 ÷ 0.030 = 30 000 Pa.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Quale descrizione si adatta meglio a una trasformazione quasi statica?",
+      "opts": [
+        "Nessuna energia può attraversare il contorno",
+        "Il sistema passa per stati abbastanza vicini all’equilibrio da potervi attribuire proprietà macroscopiche",
+        "Pressione e temperatura devono restare costanti durante la trasformazione",
+        "Lo stato finale deve coincidere con quello iniziale"
+      ],
+      "ok": 1,
+      "why": "Gli stati vicini all’equilibrio possono cambiare gradualmente; il modello non richiede né un ciclo né l’isolamento.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un sistema torna al suo stato di equilibrio iniziale dopo un ciclo. Quale variazione è nulla?",
+      "opts": [
+        "Il calore netto ricevuto",
+        "La variazione di energia interna",
+        "Il lavoro totale compiuto dal sistema",
+        "Ogni singolo trasferimento di energia"
+      ],
+      "ok": 1,
+      "why": "L’energia interna è una funzione di stato, quindi il valore finale è uguale a quello iniziale anche se ci sono stati trasferimenti.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un carrello di 20 kg si muove a 6 m/s. Qual è la sua energia cinetica di traslazione?",
+      "opts": [
+        "720 J",
+        "60 J",
+        "360 J",
+        "120 J"
+      ],
+      "ok": 2,
+      "why": "Usa metà di 20 kg per il quadrato di 6 m/s.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Quanta energia potenziale gravitazionale acquista un oggetto di 50 kg sollevato di 4.0 m? Usa g = 9.8 m/s².",
+      "opts": [
+        "2.00 kJ",
+        "1.96 kJ",
+        "19.6 kJ",
+        "0.196 kJ"
+      ],
+      "ok": 1,
+      "why": "L’aumento è 50 × 9.8 × 4.0 = 1960 J.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un contatore di energia registra 0.75 kWh. Quanto fa in kilojoule?",
+      "opts": [
+        "270 kJ",
+        "2700 kJ",
+        "4800 kJ",
+        "2.7 kJ"
+      ],
+      "ok": 1,
+      "why": "Moltiplica 0.75 per 3600 kJ/kWh.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Un dispositivo fornisce 240 kJ di energia utile da 600 kJ di energia ricevuta. Qual è il suo rendimento?",
+      "opts": [
+        "40%",
+        "250%",
+        "25%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "Dividi l’energia utile per l’energia spesa: 240/600 = 0.40.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Il consumo specifico netto di calore di una centrale termica è 8530 Btu/kWh. Con 1 kWh ≈ 3412 Btu, qual è il suo rendimento netto?",
+      "opts": [
+        "40%",
+        "85.3%",
+        "25%",
+        "60%"
+      ],
+      "ok": 0,
+      "why": "Esprimi l’energia in ingresso e quella netta in uscita nelle stesse unità: 3412/8530 = 0.40.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    },
+    {
+      "type": "mc",
+      "topic": "Sistemi, proprietà, energia e rendimento",
+      "q": "Due centrali forniscono la stessa elettricità netta. La centrale A usa 8000 Btu/kWh e la centrale B 10 000 Btu/kWh. Quanta energia di combustibile in meno usa A rispetto a B?",
+      "opts": [
+        "20% in meno",
+        "80% in meno",
+        "2% in meno",
+        "25% in meno"
+      ],
+      "ok": 0,
+      "why": "Prendi B come riferimento: (10 000 − 8000)/10 000 = 0.20.",
+      "src": "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3",
+      "srcName": "What is the efficiency of different types of power plants?"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Sistema termodinamico",
+      "b": "La materia o la regione scelta per l’analisi."
+    },
+    {
+      "f": "Ambiente esterno",
+      "b": "Tutto ciò che sta fuori dal contorno del sistema."
+    },
+    {
+      "f": "Sistema chiuso",
+      "b": "Quantità fissa di materia il cui contorno consente il trasferimento di energia ma non di massa."
+    },
+    {
+      "f": "Sistema isolato",
+      "b": "Modello senza trasferimento né di massa né di energia attraverso il contorno."
+    },
+    {
+      "f": "Superficie di controllo",
+      "b": "Contorno di un volume di controllo, attraverso cui il fluido può entrare o uscire."
+    },
+    {
+      "f": "Proprietà intensiva",
+      "b": "Proprietà che non dipende dalla quantità di materia in uno stato uniforme."
+    },
+    {
+      "f": "Proprietà estensiva",
+      "b": "Proprietà additiva, proporzionale alla quantità di materia a stato fissato."
+    },
+    {
+      "f": "Volume specifico",
+      "b": "Volume totale per unità di massa; v = V/m, in m³/kg."
+    },
+    {
+      "f": "Principio zero della termodinamica",
+      "b": "Due corpi ciascuno in equilibrio termico con un terzo sono in equilibrio termico tra loro."
+    },
+    {
+      "f": "Equilibrio meccanico",
+      "b": "Condizione priva di azioni non bilanciate che causino un cambiamento meccanico macroscopico."
+    },
+    {
+      "f": "Temperatura assoluta",
+      "b": "Temperatura misurata a partire dallo zero assoluto, di solito in kelvin."
+    },
+    {
+      "f": "Pressione relativa",
+      "b": "Pressione misurata rispetto alla pressione atmosferica locale."
+    },
+    {
+      "f": "Sistema semplice comprimibile",
+      "b": "Sistema modellato senza effetti significativi di lavoro elettrico, magnetico, di superficie o di altro tipo nel definirne lo stato di equilibrio."
+    },
+    {
+      "f": "Energia interna",
+      "b": "Energia immagazzinata legata al moto e alle interazioni microscopiche, esclusa l’energia cinetica d’insieme e quella potenziale gravitazionale."
+    },
+    {
+      "f": "Energia cinetica di traslazione",
+      "b": "Energia legata al moto d’insieme, ½mu² per una massa m a velocità u."
+    },
+    {
+      "f": "Variazione di energia potenziale gravitazionale",
+      "b": "Vicino alla superficie terrestre, la differenza mgΔz con accelerazione di gravità costante."
+    },
+    {
+      "f": "Potenza",
+      "b": "Energia trasferita o convertita per unità di tempo; un watt è un joule al secondo."
+    },
+    {
+      "f": "Produzione elettrica netta",
+      "b": "Elettricità fornita da una centrale al netto di quella usata per il proprio funzionamento."
+    },
+    {
+      "f": "Consumo specifico di calore",
+      "b": "Energia in ingresso per unità di elettricità netta prodotta, di solito in Btu/kWh."
+    },
+    {
+      "f": "Rendimento termico di una centrale",
+      "b": "Energia elettrica netta prodotta divisa per l’energia del combustibile, nelle stesse unità."
+    }
+  ]
+}

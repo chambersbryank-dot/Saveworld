@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Un encendido impulsivo es uno que…",
+      "opts": [
+        "se trata como instantáneo",
+        "no usa propulsante",
+        "dura una órbita completa",
+        "cambia solo la posición"
+      ],
+      "ok": 0,
+      "why": "La velocidad salta mientras la posición sigue igual.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "La elipse de una transferencia de Hohmann toca las dos órbitas circulares…",
+      "opts": [
+        "en ángulo recto",
+        "a 45°",
+        "tangencialmente",
+        "en los nodos"
+      ],
+      "ok": 2,
+      "why": "Las velocidades están alineadas, así que no se pierde Δv en girar.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Para subir una órbita circular con una transferencia de Hohmann, los dos encendidos apuntan…",
+      "opts": [
+        "hacia la Tierra",
+        "hacia delante y luego hacia atrás",
+        "hacia delante",
+        "hacia atrás"
+      ],
+      "ok": 2,
+      "why": "El primero sube el apogeo y el segundo sube el perigeo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Un encendido en el perigeo cambia sobre todo…",
+      "opts": [
+        "el nodo",
+        "la altura del perigeo",
+        "la altura del apogeo",
+        "la inclinación"
+      ],
+      "ok": 2,
+      "why": "La órbita siempre vuelve al punto del encendido.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Una elipse de transferencia une r₁ = 7000 km y r₂ = 9000 km. Su semieje mayor es…",
+      "opts": [
+        "16 000 km",
+        "2000 km",
+        "7937 km",
+        "8000 km"
+      ],
+      "ok": 3,
+      "why": "(7000 + 9000)/2 = 8000.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Las dos velocidades circulares son 7.7 y 7.5 km/s. Tras la transferencia completa, el satélite en la órbita más alta se mueve…",
+      "opts": [
+        "más rápido que antes",
+        "a la velocidad de escape",
+        "a la misma velocidad",
+        "más lento que antes"
+      ],
+      "ok": 3,
+      "why": "Dos encendidos hacia delante acaban igualmente con menos velocidad. La energía se fue a la altura.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Tu objetivo va delante de ti en la misma órbita. Lo primero que debes hacer es…",
+      "opts": [
+        "encender hacia delante",
+        "encender hacia atrás",
+        "esperar",
+        "encender de lado"
+      ],
+      "ok": 1,
+      "why": "Una órbita más baja tiene un periodo más corto, así que ganas terreno al objetivo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Tu objetivo va detrás de ti en la misma órbita. Lo primero que debes hacer es…",
+      "opts": [
+        "encender hacia atrás",
+        "encender hacia delante",
+        "dar la vuelta",
+        "encender hacia abajo"
+      ],
+      "ok": 1,
+      "why": "Un periodo más largo deja que el objetivo te alcance.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "¿Cuántos encendidos usa una transferencia bielíptica?",
+      "opts": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ok": 1,
+      "why": "Ir a un punto alto, subir el extremo bajo y luego circularizar.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Una transferencia bielíptica puede superar a una de Hohmann cuando r₂/r₁ pasa de unos…",
+      "opts": [
+        "11.9",
+        "2",
+        "1.5",
+        "5"
+      ],
+      "ok": 0,
+      "why": "Aun así, el ahorro es pequeño y el viaje largo.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "El tiempo de una transferencia de Hohmann es…",
+      "opts": [
+        "el periodo de la órbita más baja",
+        "un periodo completo de la elipse",
+        "la mitad del periodo de la elipse",
+        "el promedio de los dos periodos"
+      ],
+      "ok": 2,
+      "why": "Va de la periapsis a la apoapsis.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "En la transferencia de 400 km a GEO, el encendido mayor es…",
+      "opts": [
+        "ninguno, son iguales",
+        "el primero, 2.40 km/s",
+        "el segundo, 1.46 km/s",
+        "el segundo, 3.85 km/s"
+      ],
+      "ok": 1,
+      "why": "Es el encendido a 400 km que inicia la elipse.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Al final de su vida, un satélite baja su perigeo a la atmósfera alta. El encendido se hace…",
+      "opts": [
+        "en el nodo, de lado",
+        "en el nuevo perigeo, hacia delante",
+        "en cualquier lugar, hacia la Tierra",
+        "en el lado opuesto de la órbita, hacia atrás"
+      ],
+      "ok": 3,
+      "why": "Frenar en un punto baja el otro lado.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Duplicar el número de vueltas de fase hace que el Δv sea…",
+      "opts": [
+        "alrededor de la mitad",
+        "cero",
+        "cuatro veces mayor",
+        "el doble"
+      ],
+      "ok": 0,
+      "why": "Cada vuelta tiene que ganar entonces solo la mitad.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "El Δv de una transferencia de Hohmann depende de la masa del satélite…",
+      "opts": [
+        "según su raíz cuadrada",
+        "directamente",
+        "inversamente",
+        "nada en absoluto"
+      ],
+      "ok": 3,
+      "why": "El propulsante necesario sí depende de la masa.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "La norma de 5 años de la FCC cuenta desde…",
+      "opts": [
+        "el lanzamiento",
+        "el final de la misión",
+        "el inicio de la construcción",
+        "la primera imagen"
+      ],
+      "ok": 1,
+      "why": "Abarca a los operadores en órbita terrestre baja que regula la FCC.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Dos encendidos son de 84.4 y 83.5 m/s. El Δv total es…",
+      "opts": [
+        "83.9 m/s",
+        "0.9 m/s",
+        "118.7 m/s",
+        "167.9 m/s"
+      ],
+      "ok": 3,
+      "why": "Suma los valores, porque cada encendido cuesta propulsante.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "Una espiral lenta de bajo empuje entre dos órbitas circulares necesita…",
+      "opts": [
+        "más Δv que una transferencia de Hohmann",
+        "menos Δv que una transferencia de Hohmann",
+        "nada de Δv",
+        "el mismo Δv en todos los casos"
+      ],
+      "ok": 0,
+      "why": "Aun así puede ahorrar masa, porque los propulsores eléctricos tienen un impulso específico alto.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "¿Qué ecuación da la velocidad en cada extremo de una elipse de transferencia?",
+      "opts": [
+        "La ecuación vis-viva",
+        "La tercera ley de Newton",
+        "La ecuación del cohete",
+        "La ecuación de Kepler"
+      ],
+      "ok": 0,
+      "why": "v² = μ(2/r − 1/a).",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencias orbitales: Hohmann y más allá",
+      "q": "En el instante de un encendido impulsivo, ¿qué queda igual?",
+      "opts": [
+        "El periodo T",
+        "El semieje mayor a",
+        "El radio r",
+        "La energía ε"
+      ],
+      "ok": 2,
+      "why": "El encendido es demasiado corto para que el satélite se mueva mucho.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA: Basics of Space Flight"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Encendido impulsivo",
+      "b": "Un encendido lo bastante corto para tratarlo como un cambio instantáneo de velocidad."
+    },
+    {
+      "f": "Transferencia de Hohmann: primer encendido",
+      "b": "Hacia delante en la órbita baja, para subir el apogeo."
+    },
+    {
+      "f": "Transferencia de Hohmann: segundo encendido",
+      "b": "Hacia delante en el apogeo, para subir el perigeo."
+    },
+    {
+      "f": "Semieje mayor de una elipse de transferencia",
+      "b": "(r₁ + r₂)/2."
+    },
+    {
+      "f": "Tiempo de una transferencia de Hohmann",
+      "b": "π√(a³/μ), la mitad del periodo de la elipse."
+    },
+    {
+      "f": "De 400 km a GEO: Δv total",
+      "b": "3.85 km/s en un solo plano."
+    },
+    {
+      "f": "De 400 km a GEO: tiempo",
+      "b": "5.29 h."
+    },
+    {
+      "f": "Transferencia bielíptica",
+      "b": "Tres encendidos, pasando por un punto muy alto."
+    },
+    {
+      "f": "Cuándo puede ganar la bielíptica",
+      "b": "Razón de radios por encima de unos 11.9."
+    },
+    {
+      "f": "Órbita de fase",
+      "b": "Una órbita algo distinta que se usa para ganar o perder tiempo respecto a un objetivo."
+    },
+    {
+      "f": "Alcanzar un objetivo que va delante",
+      "b": "Frenar, bajar, dar vueltas más rápido."
+    },
+    {
+      "f": "Dejar que un objetivo que va detrás te alcance",
+      "b": "Acelerar, subir, dar vueltas más despacio."
+    },
+    {
+      "f": "Encuentro orbital",
+      "b": "Reunirse con otra nave con la misma posición y velocidad."
+    },
+    {
+      "f": "Encendido retrógrado",
+      "b": "Un encendido contra el movimiento. Baja el lado opuesto de la órbita."
+    },
+    {
+      "f": "Encendido prógrado",
+      "b": "Un encendido a favor del movimiento. Sube el lado opuesto de la órbita."
+    },
+    {
+      "f": "Desorbitado de 700 km a un perigeo de 200 km",
+      "b": "139 m/s."
+    },
+    {
+      "f": "Por qué el Δv total suma los valores",
+      "b": "Cada encendido usa propulsante, sea cual sea su dirección."
+    },
+    {
+      "f": "Norma de la FCC para la órbita terrestre baja",
+      "b": "Retirada en un plazo de 5 años tras el final de la misión."
+    },
+    {
+      "f": "Lo que no cambia en un encendido",
+      "b": "La posición. Solo salta la velocidad."
+    },
+    {
+      "f": "Encendidos hacia delante, órbita más lenta",
+      "b": "La energía añadida se va a la altura."
+    }
+  ]
+}

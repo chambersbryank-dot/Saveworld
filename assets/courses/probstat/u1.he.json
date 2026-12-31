@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "הממוצע של 3, 5 ו־10 הוא…",
+      "opts": [
+        "⁦5⁩",
+        "⁦6⁩",
+        "⁦18⁩",
+        "⁦9⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(3 + 5 + 10)/3 = 6.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "החציון של 7, 1, 4, 9 ו־3 הוא…",
+      "opts": [
+        "⁦4.8⁩",
+        "⁦7⁩",
+        "⁦4⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "לפי הסדר: 1, 3, 4, 7, 9. הערך האמצעי הוא 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "קריאה אחת בקבוצה הוקלדה גדולה פי עשרה מדי. איזה מדד מסכם משתנה הכי פחות?",
+      "opts": [
+        "הטווח",
+        "החציון",
+        "הממוצע",
+        "השונות"
+      ],
+      "ok": 1,
+      "why": "החציון תלוי בסדר, לא במרחק של ערך הקצה.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "השונות המדגמית מחלקת את סכום ריבועי הסטיות ב…",
+      "opts": [
+        "⁦n − 1⁩",
+        "הממוצע",
+        "⁦n + 1⁩",
+        "⁦2n⁩"
+      ],
+      "ok": 0,
+      "why": "זה מתקן את מדידת הסטיות מ־x̄ ולא מהממוצע האמיתי.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "הנתונים במטרים. היחידה של השונות היא…",
+      "opts": [
+        "ללא יחידות",
+        "מטרים לשנייה",
+        "מטרים רבועים",
+        "מטרים"
+      ],
+      "ok": 2,
+      "why": "היא בנויה מריבועי סטיות. סטיית התקן חוזרת למטרים.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "איזה חלק מהנתונים בערך נמצא בטווח הבין־רבעוני?",
+      "opts": [
+        "כולם",
+        "רבע",
+        "חצי",
+        "⁦95%⁩"
+      ],
+      "ok": 2,
+      "why": "הוא משתרע מהאחוזון ה־25 עד האחוזון ה־75.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "⁦Q1 = 12⁩ ו־⁦Q3 = 20⁩. הגבול העליון בכלל ⁦1.5 IQR⁩ הוא…",
+      "opts": [
+        "⁦20⁩",
+        "⁦32⁩",
+        "⁦24⁩",
+        "⁦28⁩"
+      ],
+      "ok": 1,
+      "why": "⁦20 + 1.5 × 8 = 32.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "לערך מסוים ⁦z = −2⁩. הוא נמצא…",
+      "opts": [
+        "שתי יחידות מתחת לממוצע",
+        "בדיוק באחוזון השני",
+        "שני רבעונים מתחת לחציון",
+        "שתי סטיות תקן מתחת לממוצע"
+      ],
+      "ok": 3,
+      "why": "z סופר סטיות תקן מהממוצע, עם סימן.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "להיסטוגרמה זנב ארוך ימינה. בדרך כלל…",
+      "opts": [
+        "החציון הוא אפס",
+        "הממוצע קטן מהחציון",
+        "הממוצע שווה לחציון",
+        "הממוצע גדול מהחציון"
+      ],
+      "ok": 3,
+      "why": "הערכים הגדולים בזנב מושכים את הממוצע כלפי מעלה.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "מה מראה הקופסה בתרשים קופסה?",
+      "opts": [
+        "את החצי האמצעי של הנתונים",
+        "את כל טווח הנתונים",
+        "את הממוצע וסטיית תקן אחת",
+        "את החריגים"
+      ],
+      "ok": 0,
+      "why": "הקופסה משתרעת מ־Q1 עד Q3, עם קו בחציון.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "כל ערך בקבוצת נתונים עולה ב־5. סטיית התקן…",
+      "opts": [
+        "עולה ב־25",
+        "נשארת כמו שהיא",
+        "מוכפלת ב־5",
+        "עולה ב־5"
+      ],
+      "ok": 1,
+      "why": "הזזה משנה את הממוצע ומשאירה את הפיזור כמו שהוא.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "כל ערך בקבוצת נתונים נעשה כפול. סטיית התקן…",
+      "opts": [
+        "מוכפלת ב־4",
+        "נשארת כמו שהיא",
+        "יורדת לחצי",
+        "נעשית כפולה"
+      ],
+      "ok": 3,
+      "why": "הסטיות מוכפלות, ולכן גם s. השונות מוכפלת ב־4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "ערך חריג שסומן צריך…",
+      "opts": [
+        "למחוק מיד",
+        "לספור פעמיים",
+        "לבדוק לפני כל החלטה",
+        "להחליף בממוצע"
+      ],
+      "ok": 2,
+      "why": "ייתכן שזו טעות, וייתכן שזו הקריאה החשובה ביותר בקבוצה.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "הממוצע השנתי של NOAA במאונה לואה עלה מ־⁦414.21 ppm⁩ ב־2020 ל־⁦427.35 ppm⁩ ב־2025. העלייה היא…",
+      "opts": [
+        "⁦13.14 ppm⁩",
+        "⁦3.53 ppm⁩",
+        "⁦12.14 ppm⁩",
+        "⁦2.63 ppm⁩"
+      ],
+      "ok": 0,
+      "why": "⁦427.35 − 414.21 = 13.14 ppm⁩ בחמש שנים.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "איזה מאלה הוא משתנה קטגורי?",
+      "opts": [
+        "עומק של אגם",
+        "מהירות הרוח",
+        "סוג כיסוי הקרקע",
+        "מספר הסופות"
+      ],
+      "ok": 2,
+      "why": "הוא ממיין פריטים לקבוצות ואין לו גודל מספרי.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "לקבוצת נתונים סטיית תקן 0. אז…",
+      "opts": [
+        "יש רק רעש",
+        "הממוצע הוא אפס",
+        "החציון הוא אפס",
+        "כל הערכים שווים"
+      ],
+      "ok": 3,
+      "why": "כל סטייה מהממוצע חייבת להיות אפס.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "האחוזון ה־90 הוא הערך ש…",
+      "opts": [
+        "כ־⁦90%⁩ מהנתונים אינם עולים עליו",
+        "שווה ל־⁦90%⁩ מהממוצע",
+        "כ־⁦10%⁩ מהנתונים אינם עולים עליו",
+        "שווה ל־⁦90%⁩ מהמקסימום"
+      ],
+      "ok": 0,
+      "why": "אחוזונים הם מיקומים בנתונים הממוינים.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "מדוע לשרטט את הנתונים לפני שמחשבים מדדים מסכמים?",
+      "opts": [
+        "גרפים נותנים יותר ספרות עשרוניות",
+        "לצורות שונות יכולים להיות אותו ממוצע ואותו s",
+        "גרפים מסירים את החריגים",
+        "מדדים מסכמים אינם קיימים בלי גרף"
+      ],
+      "ok": 1,
+      "why": "פערים, אסימטריה וצבירים נעלמים במספר יחיד.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "חיישן מראה תמיד ⁦2 °C⁩ יותר מדי. איסוף קריאות נוספות…",
+      "opts": [
+        "ישאיר את ההטיה הזאת במקומה",
+        "יהפוך את ההטיה לפיזור",
+        "יקטין את ההטיה לחצי",
+        "יבטל את ההטיה במיצוע"
+      ],
+      "ok": 0,
+      "why": "מיצוע מקטין פיזור אקראי, לא היסט קבוע.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "תיאור נתונים: מרכז, פיזור ותרשימים",
+      "q": "עבור 4, 4, 4, 4 ו־9, הממוצע והחציון הם, לפי הסדר הזה…",
+      "opts": [
+        "5 ו־5",
+        "4 ו־4",
+        "4 ו־5",
+        "5 ו־4"
+      ],
+      "ok": 3,
+      "why": "הסכום הוא 25, ולכן הממוצע הוא 5. הערך האמצעי הוא 4.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ממוצע מדגמי",
+      "b": "x̄ ⁦= Σx/n⁩, נקודת שיווי המשקל של הנתונים."
+    },
+    {
+      "f": "איך מוצאים חציון",
+      "b": "למיין את הערכים ולקחת את האמצעי, או את ממוצע שני האמצעיים."
+    },
+    {
+      "f": "סטיית תקן מדגמית",
+      "b": "√(⁦Σ⁩(⁦x − x⁩̄)²/(⁦n − 1⁩)), ביחידות של הנתונים."
+    },
+    {
+      "f": "למה ⁦n − 1⁩",
+      "b": "הסטיות מ־x̄ קצת קטנות מדי, ו־⁦n − 1⁩ מתקן את השונות בממוצע."
+    },
+    {
+      "f": "טווח",
+      "b": "הערך הגדול ביותר פחות הקטן ביותר."
+    },
+    {
+      "f": "טווח בין־רבעוני",
+      "b": "⁦Q3 − Q1⁩, הרוחב של החצי האמצעי."
+    },
+    {
+      "f": "גבולות לחריגים",
+      "b": "⁦Q1 − 1.5 IQR⁩ ו־⁦Q3 + 1.5 IQR⁩."
+    },
+    {
+      "f": "מה z אומר",
+      "b": "במרחק כמה סטיות תקן מהממוצע נמצא הערך."
+    },
+    {
+      "f": "אסימטריה ימינה",
+      "b": "זנב ארוך של ערכים גדולים. הממוצע בדרך כלל מעל החציון."
+    },
+    {
+      "f": "אסימטריה שמאלה",
+      "b": "זנב ארוך של ערכים קטנים. הממוצע בדרך כלל מתחת לחציון."
+    },
+    {
+      "f": "היסטוגרמה",
+      "b": "עמודות שמראות כמה ערכים נופלים בכל קטע."
+    },
+    {
+      "f": "תרשים קופסה",
+      "b": "קופסה מ־Q1 עד Q3 עם קו בחציון ו״שפמים״ לשאר הנתונים."
+    },
+    {
+      "f": "סטטיסטי עמיד",
+      "b": "סטטיסטי שכמה ערכי קיצון כמעט אינם משנים, כמו החציון."
+    },
+    {
+      "f": "ההשפעה של הוספת קבוע",
+      "b": "הממוצע זז והפיזור נשאר כמו שהיה."
+    },
+    {
+      "f": "ההשפעה של כפל בקבוע",
+      "b": "הממוצע ו־s שניהם מוכפלים (בקבוע חיובי). השונות מוכפלת בריבוע."
+    },
+    {
+      "f": "הטיה במדידה",
+      "b": "שגיאה קבועה שקריאות נוספות אינן מסירות."
+    },
+    {
+      "f": "הממוצע של 2, 4, 9",
+      "b": "⁦5.⁩"
+    },
+    {
+      "f": "החציון של 2, 4, 9, 11",
+      "b": "⁦6.5.⁩"
+    },
+    {
+      "f": "העלייה הממוצעת ב־⁦CO₂, 2021–2025⁩",
+      "b": "⁦2.628 ppm⁩ לשנה במאונה לואה, לפי הממוצעים השנתיים של NOAA."
+    },
+    {
+      "f": "הצעד הראשון עם כל נתונים חדשים",
+      "b": "לשרטט אותם."
+    }
+  ]
+}

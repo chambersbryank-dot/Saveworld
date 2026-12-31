@@ -1,338 +1,386 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "q": "η של בריטון אידיאלי תלויה ב…",
-   "opts": [
-    "יחס לחצים",
-    "דלק",
-    "גודל",
-    "הגובה בלבד"
-   ],
-   "ok": 0,
-   "why": "נוסחה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "החום מוסף ב…",
-   "opts": [
-    "נפח קבוע",
-    "T קבועה",
-    "לחץ אפס",
-    "לחץ קבוע"
-   ],
-   "ok": 3,
-   "why": "תא שריפה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "η₀ = …",
-   "opts": [
-    "η_p/η_th",
-    "1",
-    "η_th × η_p",
-    "η_th + η_p"
-   ],
-   "ok": 2,
-   "why": "שרשרת.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "דחיסת אוויר…",
-   "opts": [
-    "מנזילה אותו",
-    "מחממת אותו",
-    "מקררת אותו",
-    "כלום"
-   ],
-   "ok": 1,
-   "why": "איזנטרופי.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "נצילות בריטון תלויה בטמפרטורת השיא.",
-   "ok": false,
-   "why": "הנצילות האידיאלית תלויה רק ב־π.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "כל עבודת המדחס אובדת.",
-   "ok": false,
-   "why": "הטורבינה משיבה אותה מהגז החם.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "הנצילות התרמית היא כל הסיפור.",
-   "ok": false,
-   "why": "הכפילו בנצילות ההנעה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "טורבינת גז פועלת לפי מחזור בריטון: דחיסה איזנטרופית, הוספת חום בלחץ קבוע, התפשטות איזנטרופית ופליטת חום.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "הנצילות התרמית האידיאלית תלויה רק ביחס הלחצים: η_th = 1 − π^(−(γ−1)/γ).",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "דחיסה איזנטרופית מעלה את הטמפרטורה לפי T₂/T₁ = π^((γ−1)/γ).",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "עבודת המדחס לכל kg היא c_p(T₂ − T₁); הטורבינה חייבת לספק אותה לפני שנשאר משהו לסילון.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "tf",
-   "q": "נצילות כוללת η₀ = η_th × η_p: מחום להספק דחף מועיל.",
-   "ok": true,
-   "why": "זה כתוב ביחידה.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„מחזור בריטון”?",
-   "opts": [
-    "דחיסה, בעירה, התפשטות.",
-    "p₂/p₁.",
-    "1 − π^(−0.2857).",
-    "c_pΔT."
-   ],
-   "ok": 0,
-   "why": "מחזור בריטון: דחיסה, בעירה, התפשטות.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„יחס לחצים π”?",
-   "opts": [
-    "1 − π^(−0.2857).",
-    "c_pΔT.",
-    "η_th η_p.",
-    "p₂/p₁."
-   ],
-   "ok": 3,
-   "why": "יחס לחצים π: p₂/p₁.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„η_th”?",
-   "opts": [
-    "c_pΔT.",
-    "η_th η_p.",
-    "1 − π^(−0.2857).",
-    "הפיך ואדיאבטי."
-   ],
-   "ok": 2,
-   "why": "η_th: 1 − π^(−0.2857).",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„עבודת המדחס”?",
-   "opts": [
-    "η_th η_p.",
-    "c_pΔT.",
-    "הפיך ואדיאבטי.",
-    "דחיסה, בעירה, התפשטות."
-   ],
-   "ok": 1,
-   "why": "עבודת המדחס: c_pΔT.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„נצילות כוללת”?",
-   "opts": [
-    "η_th η_p.",
-    "הפיך ואדיאבטי.",
-    "דחיסה, בעירה, התפשטות.",
-    "p₂/p₁."
-   ],
-   "ok": 0,
-   "why": "נצילות כוללת: η_th η_p.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "מה מתאים ל„איזנטרופי”?",
-   "opts": [
-    "דחיסה, בעירה, התפשטות.",
-    "p₂/p₁.",
-    "1 − π^(−0.2857).",
-    "הפיך ואדיאבטי."
-   ],
-   "ok": 3,
-   "why": "איזנטרופי: הפיך ואדיאבטי.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„דחיסה, בעירה, התפשטות.”?",
-   "opts": [
-    "יחס לחצים π",
-    "מחזור בריטון",
-    "η_th",
-    "עבודת המדחס"
-   ],
-   "ok": 1,
-   "why": "מחזור בריטון: דחיסה, בעירה, התפשטות.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  },
-  {
-   "type": "mc",
-   "q": "איזה מונח מתאים ל„p₂/p₁.”?",
-   "opts": [
-    "יחס לחצים π",
-    "η_th",
-    "עבודת המדחס",
-    "נצילות כוללת"
-   ],
-   "ok": 0,
-   "why": "יחס לחצים π: p₂/p₁.",
-   "topic": "מחזור בריטון ונצילות תרמית",
-   "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
-   "srcName": "NASA Glenn Beginner’s Guide: Brayton cycle"
-  }
- ],
- "cards": [
-  {
-   "f": "מחזור בריטון",
-   "b": "דחיסה, בעירה, התפשטות."
-  },
-  {
-   "f": "יחס לחצים π",
-   "b": "p₂/p₁."
-  },
-  {
-   "f": "η_th",
-   "b": "1 − π^(−0.2857)."
-  },
-  {
-   "f": "עבודת המדחס",
-   "b": "c_pΔT."
-  },
-  {
-   "f": "נצילות כוללת",
-   "b": "η_th η_p."
-  },
-  {
-   "f": "איזנטרופי",
-   "b": "הפיך ואדיאבטי."
-  },
-  {
-   "f": "נצילות בריטון תלויה בטמפרטורת השיא.",
-   "b": "הנצילות האידיאלית תלויה רק ב־π."
-  },
-  {
-   "f": "כל עבודת המדחס אובדת.",
-   "b": "הטורבינה משיבה אותה מהגז החם."
-  },
-  {
-   "f": "הנצילות התרמית היא כל הסיפור.",
-   "b": "הכפילו בנצילות ההנעה."
-  },
-  {
-   "f": "η של בריטון אידיאלי תלויה ב…",
-   "b": "יחס לחצים"
-  },
-  {
-   "f": "החום מוסף ב…",
-   "b": "לחץ קבוע"
-  },
-  {
-   "f": "η₀ = …",
-   "b": "η_th × η_p"
-  },
-  {
-   "f": "דחיסת אוויר…",
-   "b": "מחממת אותו"
-  },
-  {
-   "f": "מצאו את נצילות בריטון האידיאלית ליחסי לחצים 10 ו־30 (γ = 1.4).",
-   "b": "48.2% ו־62.2%."
-  },
-  {
-   "f": "אוויר ב־288 K נדחס ביחס 30. מצאו T₂.",
-   "b": "T₂ = 761 K."
-  },
-  {
-   "f": "נצילות ב־π = 20?",
-   "b": "57.5%."
-  },
-  {
-   "f": "נצילות ב־π = 40?",
-   "b": "65.1%."
-  },
-  {
-   "f": "נצילות כוללת עבור η_th = 0.5 ו־η_p = 0.8?",
-   "b": "0.40."
-  },
-  {
-   "f": "למה לא להעלות את π בלי סוף?",
-   "b": "יציאת המדחס נעשית חמה וכבדה מדי; הטורבינה מגבילה."
-  },
-  {
-   "f": "מצאו את נצילות בריטון האידיאלית ליחסי לחצים 10 ו־30 (γ = 1.4). מצאו את עבודת המדחס לכל kg.",
-   "b": "w_c = 475 kJ/kg."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "במחזור בריטון אידיאלי, החום מוסף…",
+      "opts": [
+        "בנפח קבוע",
+        "בלחץ קבוע",
+        "בטמפרטורה קבועה",
+        "באנטרופיה קבועה"
+      ],
+      "ok": 1,
+      "why": "האוויר זורם דרך תא שריפה פתוח.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "עבור ⁦γ = 1.4⁩, המעריך ⁦(γ − 1)/γ⁩ הוא…",
+      "opts": [
+        "⁦0.400⁩",
+        "⁦0.714⁩",
+        "⁦3.50⁩",
+        "⁦0.286⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.4/1.4 = 0.2857.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "העלאת π מ־10 ל־30 מעלה את הנצילות האידיאלית מ־⁦48%⁩ לכ…",
+      "opts": [
+        "⁦144%⁩",
+        "⁦96%⁩",
+        "⁦62%⁩",
+        "⁦55%⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1 − 30^(−0.2857) = 0.622.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "נצילות בריטון האידיאלית תלויה ביחס הלחצים ו…",
+      "opts": [
+        "⁦γ⁩",
+        "בדלק",
+        "בגודל המנוע",
+        "בטמפרטורת הטורבינה"
+      ],
+      "ok": 0,
+      "why": "⁦η<sub>th</sub> = 1 − π^(−(γ−1)/γ).⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "דחיסה מחממת את האוויר כי…",
+      "opts": [
+        "נשרף דלק",
+        "הוא נוגע במתכת חמה",
+        "נעשית עליו עבודה",
+        "החיכוך מאט אותו"
+      ],
+      "ok": 2,
+      "why": "במקרה האידיאלי לא נכנס חום. העבודה מעלה את האנרגיה הפנימית.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "אוויר בטמפרטורה ⁦288 K⁩ נדחס ביחס 30. באופן אידיאלי הוא יוצא בטמפרטורה…",
+      "opts": [
+        "⁦761 K⁩",
+        "⁦475 K⁩",
+        "⁦8640 K⁩",
+        "⁦300 K⁩"
+      ],
+      "ok": 0,
+      "why": "⁦288 × 30^0.2857 = 761.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "עבודת המדחס לקילוגרם היא…",
+      "opts": [
+        "c<sub>p</sub> כפול עליית הטמפרטורה",
+        "c<sub>p</sub> חלקי עליית הטמפרטורה",
+        "π כפול טמפרטורת הכניסה",
+        "הלחץ כפול השטח"
+      ],
+      "ok": 0,
+      "why": "זה נובע ממשוואת האנרגיה לזרימה תמידית.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "הנצילות הכוללת של מנוע היא הנצילות התרמית כפול…",
+      "opts": [
+        "יחס הלחצים",
+        "יחס העקיפה",
+        "נצילות ההנעה",
+        "ספיקת הדלק"
+      ],
+      "ok": 2,
+      "why": "מחום להספק סילון, ואז מהספק סילון להספק דחף.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "עם ⁦η<sub>th</sub> = 0.50⁩ ו־⁦η<sub>p</sub> = 0.80⁩, הנצילות הכוללת היא…",
+      "opts": [
+        "⁦0.30⁩",
+        "⁦0.65⁩",
+        "⁦1.30⁩",
+        "⁦0.40⁩"
+      ],
+      "ok": 3,
+      "why": "⁦0.50 × 0.80 = 0.40.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "העלאת טמפרטורת כניסת הטורבינה במחזור אידיאלי, באותו π, מגדילה…",
+      "opts": [
+        "את עבודת המדחס",
+        "את העבודה נטו לקילוגרם",
+        "את הנצילות התרמית האידיאלית",
+        "את טמפרטורת יציאת המדחס"
+      ],
+      "ok": 1,
+      "why": "נכנס יותר חום ויוצאת יותר עבודה, באותו יחס.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "למה לא להעלות את π בלי סוף?",
+      "opts": [
+        "האוויר הופך לנוזל",
+        "האוויר מתחמם כל כך שאפשר להוסיף רק מעט דלק",
+        "הדלק מפסיק לבעור בלחץ גבוה",
+        "הנצילות מתחילה לרדת במחזור האידיאלי"
+      ],
+      "ok": 1,
+      "why": "אם T₂ מתקרבת לגבול של הטורבינה, נשאר מעט מקום להוספת חום.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "הנצילות התרמית של מנוע אמיתי היא…",
+      "opts": [
+        "שווה לערך האידיאלי",
+        "גבוהה מהערך האידיאלי",
+        "תמיד חצי",
+        "נמוכה מהערך האידיאלי"
+      ],
+      "ok": 3,
+      "why": "למדחסים, לתאי השריפה ולטורבינות יש הפסדים.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "תהליך איזנטרופי הוא הפיך ו…",
+      "opts": [
+        "איטי מאוד",
+        "אדיאבטי",
+        "איזותרמי",
+        "בלחץ קבוע"
+      ],
+      "ok": 1,
+      "why": "שום חום אינו חוצה את הגבול.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "איזה שלב מקבל עבודה מבחוץ או מהטורבינה?",
+      "opts": [
+        "הדחיסה",
+        "ההתפשטות",
+        "הוספת החום",
+        "פליטת החום"
+      ],
+      "ok": 0,
+      "why": "צריך להניע את המדחס.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "במנוע סילון, החום שהמחזור פולט הולך…",
+      "opts": [
+        "אל המדחס",
+        "אל הכנף",
+        "החוצה עם הפליטה",
+        "בחזרה למכל הדלק"
+      ],
+      "ok": 2,
+      "why": "המחזור פתוח. הפליטה החמה יוצאת ואוויר טרי נכנס.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "אוויר כניסה קר יותר באותו π פירושו שהמדחס צריך…",
+      "opts": [
+        "אותה עבודה לקילוגרם",
+        "יותר עבודה לקילוגרם",
+        "אפס עבודה",
+        "פחות עבודה לקילוגרם"
+      ],
+      "ok": 3,
+      "why": "⁦w<sub>c</sub> = c<sub>p</sub>T₁(π^0.2857 − 1)⁩ יחסי ל־T₁.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "יחס לחצים של 1 נותן נצילות אידיאלית של…",
+      "opts": [
+        "⁦0⁩",
+        "⁦0.5⁩",
+        "⁦1⁩",
+        "⁦0.286⁩"
+      ],
+      "ok": 0,
+      "why": "⁦1 − 1 = 0⁩. חימום אוויר בלי לדחוס אותו אינו מפיק עבודה.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "פרויקט HyTEC של NASA עבד על ליבות מנוע קטנות כדי…",
+      "opts": [
+        "להפוך את המנועים לרועשים יותר",
+        "לאפשר צריכת דלק נמוכה יותר",
+        "להחליף את הכנף",
+        "להסיר את המדחס"
+      ],
+      "ok": 1,
+      "why": "בדף של NASA נאמר שהפרויקט הסתיים.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "אם ⁦η<sub>th</sub> = 0.60⁩, כמה מתוך ⁦100 MJ⁩ של חום הדלק יוצא בלי להפוך להספק סילון?",
+      "opts": [
+        "⁦60 MJ⁩",
+        "⁦100 MJ⁩",
+        "⁦6 MJ⁩",
+        "⁦40 MJ⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100 × (1 − 0.60) = 40.⁩",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    },
+    {
+      "type": "mc",
+      "topic": "מחזור בריטון ונצילות תרמית",
+      "q": "למדחס ולטורבינה של מחזור אידיאלי יש אותו ערך של…",
+      "opts": [
+        "שינוי הטמפרטורה",
+        "העבודה",
+        "יחס הלחצים",
+        "טמפרטורת הכניסה"
+      ],
+      "ok": 2,
+      "why": "בלי הפסדים תא השריפה שומר על לחץ קבוע, ולכן היחסים שווים.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/brayton.html",
+      "srcName": "NASA Glenn: Brayton cycle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ארבעת השלבים של מחזור בריטון האידיאלי",
+      "b": "דחיסה, הוספת חום, התפשטות, פליטת חום."
+    },
+    {
+      "f": "נוסחת נצילות בריטון האידיאלית",
+      "b": "⁦1 − π^(−(γ−1)/γ).⁩"
+    },
+    {
+      "f": "יחס טמפרטורות איזנטרופי",
+      "b": "⁦π^((γ−1)/γ).⁩"
+    },
+    {
+      "f": "⁦(γ − 1)/γ⁩ עבור אוויר",
+      "b": "0.2857, כלומר ⁦2/7⁩."
+    },
+    {
+      "f": "העבודה לדחיסת ⁦1 kg⁩",
+      "b": "⁦c<sub>p</sub>(T₂ − T₁).⁩"
+    },
+    {
+      "f": "החום המוסף בתא השריפה לכל kg",
+      "b": "⁦c<sub>p</sub>(T₃ − T₂)⁩, כאשר T₃ היא בכניסה לטורבינה."
+    },
+    {
+      "f": "c<sub>p</sub> של אוויר (ערך מספר הלימוד)",
+      "b": "⁦1005 J/(kg·K).⁩"
+    },
+    {
+      "f": "הנצילות ב־⁦π = 10, 20, 30, 40⁩",
+      "b": "⁦48.2%, 57.5%, 62.2%⁩ ו־⁦65.1%⁩."
+    },
+    {
+      "f": "T₂ החל מ־⁦288 K⁩ ב־⁦π = 30⁩",
+      "b": "⁦761 K.⁩"
+    },
+    {
+      "f": "עבודת המדחס ב־⁦π = 30⁩ החל מ־⁦288 K⁩",
+      "b": "⁦475 kJ/kg.⁩"
+    },
+    {
+      "f": "π שנותן את מרב העבודה נטו",
+      "b": "זה שנותן ⁦T₂ = √(T₁T₃)⁩, כאשר T₃ היא בכניסה לטורבינה."
+    },
+    {
+      "f": "מה מרוויחים מכניסת טורבינה חמה יותר",
+      "b": "יותר עבודה נטו לקילוגרם, ולכן ליבה קטנה יותר."
+    },
+    {
+      "f": "תועלת פוחתת",
+      "b": "כל עלייה ב־π מוסיפה פחות נצילות מקודמתה."
+    },
+    {
+      "f": "הפיך ואדיאבטי",
+      "b": "איזנטרופי: האנטרופיה נשארת קבועה."
+    },
+    {
+      "f": "מחום להספק דחף",
+      "b": "⁦η₀ = η<sub>th</sub> × η<sub>p</sub>.⁩"
+    },
+    {
+      "f": "מחזור פתוח",
+      "b": "אוויר טרי נכנס, הפליטה יוצאת. האטמוספירה סוגרת את המעגל."
+    },
+    {
+      "f": "למה אוויר קר עוזר",
+      "b": "פחות עבודת מדחס לאותו יחס לחצים."
+    },
+    {
+      "f": "העבודה נטו של המחזור",
+      "b": "עבודת הטורבינה פחות עבודת המדחס."
+    },
+    {
+      "f": "⁦HyTEC⁩",
+      "b": "פרויקט של NASA לטכנולוגיית מנועים בעלי ליבה קטנה, שהסתיים."
+    },
+    {
+      "f": "יחס העבודה החוזרת",
+      "b": "החלק מעבודת הטורבינה שהמדחס לוקח."
+    }
+  ]
 }

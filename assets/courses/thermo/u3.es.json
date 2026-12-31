@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Con Q positivo hacia el sistema y W positivo hacia fuera, ¿qué signos tienen el calor perdido por la pared de un tanque y el trabajo que un motor hace sobre el contenido?",
+      "opts": [
+        "Q < 0 y W < 0",
+        "Q > 0 y W > 0",
+        "Q > 0 y W < 0",
+        "Q < 0 y W > 0"
+      ],
+      "ok": 0,
+      "why": "El calor sale del sistema elegido y el trabajo de eje entra en él, así que ambas transferencias son negativas en esta convención.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Un gas se expande de forma cuasiestática de 0.10 a 0.25 m³ a 160 kPa. ¿Cuál es su trabajo de frontera, positivo si lo hace el gas?",
+      "opts": [
+        "+40 kJ",
+        "−24 kJ",
+        "+24 kJ",
+        "+240 kJ"
+      ],
+      "ok": 2,
+      "why": "Multiplica la presión por el aumento de volumen: 160(0.25 − 0.10) = 24 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Un gas se comprime de forma cuasiestática a 180 kPa de 0.35 a 0.15 m³. ¿Cuál es su trabajo de frontera, positivo si lo hace el gas?",
+      "opts": [
+        "+27 kJ",
+        "−36 kJ",
+        "−63 kJ",
+        "+36 kJ"
+      ],
+      "ok": 1,
+      "why": "El cambio de volumen es −0.20 m³, así que el trabajo es 180(−0.20) = −36 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "¿Qué afirmación se aplica a un recipiente rígido y sellado con un calentador eléctrico encendido dentro?",
+      "opts": [
+        "El trabajo eléctrico debe ser cero porque ningún pistón se mueve",
+        "El trabajo de frontera es cero, pero el trabajo eléctrico puede cruzar la frontera del sistema",
+        "El trabajo de frontera es la presión multiplicada por el volumen fijo",
+        "Ninguna transferencia de energía es posible"
+      ],
+      "ok": 1,
+      "why": "La rigidez mantiene dV = 0; la energía eléctrica puede entrar igualmente como trabajo por los cables.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Dos expansiones cuasiestáticas tienen los mismos estados inicial y final. En cada volumen intermedio, la trayectoria A tiene mayor presión que la B. ¿Cuál tiene mayor trabajo de frontera?",
+      "opts": [
+        "La trayectoria B",
+        "La trayectoria A",
+        "Ambos deben ser iguales",
+        "La forma no puede afectar al trabajo"
+      ],
+      "ok": 1,
+      "why": "El trabajo de cada expansión es el área bajo su curva presión–volumen; la curva más alta da un trabajo positivo mayor.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Una trayectoria cuasiestática es vertical en un diagrama con la presión en el eje vertical y el volumen en el horizontal. ¿Cuál es el trabajo de frontera en ese tramo?",
+      "opts": [
+        "Igual al cambio de presión",
+        "Igual al cambio de presión por el volumen fijo",
+        "Igual al pV final",
+        "Cero"
+      ],
+      "ok": 3,
+      "why": "Un tramo vertical no cambia el volumen, así que su integral de p dV es cero.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Un gas se expande 0.20 m³ mientras su presión baja linealmente de 220 a 140 kPa. Halla el trabajo de frontera.",
+      "opts": [
+        "44 kJ",
+        "72 kJ",
+        "36 kJ",
+        "28 kJ"
+      ],
+      "ok": 2,
+      "why": "Usa el área del trapecio: presión media 180 kPa por 0.20 m³.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "En una expansión isotérmica cuasiestática de un gas ideal, mRT = 90 kJ y el volumen final es el triple del inicial. ¿Cuál es el trabajo de frontera, redondeado al kJ?",
+      "opts": [
+        "+180 kJ",
+        "+270 kJ",
+        "−99 kJ",
+        "+99 kJ"
+      ],
+      "ok": 3,
+      "why": "W = mRT ln(V₂/V₁) = 90 ln 3 ≈ 98.9 kJ.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Un proceso isotérmico cuasiestático de un gas ideal tiene V₂ = V₁/2. ¿Cómo se compara su trabajo con el de recorrer esa misma trayectoria al revés?",
+      "opts": [
+        "Misma magnitud, signo opuesto",
+        "Misma magnitud y mismo signo",
+        "Ambos trabajos son cero",
+        "La compresión tiene el doble de magnitud"
+      ],
+      "ok": 0,
+      "why": "Invertir el sentido cambia el signo de la integral; ln(1/2) = −ln 2.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "En una expansión politrópica cuasiestática con n = 2, p₁ = 200 kPa, V₁ = 0.10 m³ y V₂ = 0.20 m³, ¿cuánto vale p₂?",
+      "opts": [
+        "100 kPa",
+        "200 kPa",
+        "50 kPa",
+        "800 kPa"
+      ],
+      "ok": 2,
+      "why": "Usa p₂ = p₁(V₁/V₂)² = 200(0.5)² = 50 kPa.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "¿Qué expresión es válida para el trabajo de frontera cuasiestático cuando pV¹ es constante?",
+      "opts": [
+        "Cero, porque pV es constante",
+        "(p₂V₂ − p₁V₁)/(1 − 1)",
+        "p₁(V₂ − V₁) para cualquier par de extremos",
+        "p₁V₁ ln(V₂/V₁)"
+      ],
+      "ok": 3,
+      "why": "Con exponente uno, p es proporcional a 1/V, así que la integración da un logaritmo.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Un eje gira a 600 rpm y aplica un par de 12 N·m en el sentido de giro. ¿Cuánta potencia transmite aproximadamente?",
+      "opts": [
+        "120 W",
+        "7200 W",
+        "75.4 W",
+        "754 W"
+      ],
+      "ok": 3,
+      "why": "600 rpm = 10 revoluciones/s, o 20π rad/s; multiplica por 12 N·m.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "El motor de un ventilador de 24 V consume 2.5 A durante 4 minutos. ¿Cuánta energía eléctrica entra en el motor?",
+      "opts": [
+        "0.24 kJ",
+        "14.4 kJ",
+        "144 kJ",
+        "60 kJ"
+      ],
+      "ok": 1,
+      "why": "La potencia es VI = 60 W; multiplica por 240 segundos para obtener 14 400 J.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Una rueda de paletas aislada transfiere trabajo a un fluido y eleva su temperatura. ¿La transferencia de energía por el eje se clasifica como calor?",
+      "opts": [
+        "Sí, porque el fluido se calienta",
+        "No, el eje transfiere trabajo mecánico",
+        "Sí, porque el fluido almacena calor",
+        "No, porque ninguna energía cruzó la frontera"
+      ],
+      "ok": 1,
+      "why": "La causa de la transferencia en la frontera distingue el calor del trabajo; el par y el giro del eje transmiten trabajo.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Una pared plana tiene k = 0.06 W/(m·K), área 5 m², espesor 0.15 m y una diferencia estacionaria de 15 K entre sus superficies. ¿Cuál es la magnitud de la tasa de conducción de calor?",
+      "opts": [
+        "30 W",
+        "3 W",
+        "45 W",
+        "4.5 W"
+      ],
+      "ok": 0,
+      "why": "Usa kAΔT/L = 0.06(5)(15)/0.15 = 30 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "En el mismo modelo de conducción estacionaria en pared plana, se duplican el espesor y el área con k y la diferencia de temperatura fijos. ¿Qué ocurre con la tasa?",
+      "opts": [
+        "Se mantiene igual",
+        "Se cuadruplica",
+        "Se duplica",
+        "Se reduce a la mitad"
+      ],
+      "ok": 0,
+      "why": "El área y el espesor aparecen como cociente, así que los dos cambios se cancelan.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "Una placa a 48 °C se enfría con aire a 28 °C. Con h = 15 W/(m²·K) y A = 0.40 m², ¿cuál es la magnitud de la tasa convectiva?",
+      "opts": [
+        "600 W",
+        "12 W",
+        "120 W",
+        "300 W"
+      ],
+      "ok": 2,
+      "why": "Usa hAΔT = 15(0.40)(20) = 120 W.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "El viento aumenta el coeficiente de convección de una superficie, con las temperaturas de la superficie y del aire y el área expuesta fijas. ¿Qué ocurre con la magnitud de la tasa de convección?",
+      "opts": [
+        "Disminuye",
+        "Debe hacerse cero",
+        "No cambia",
+        "Aumenta"
+      ],
+      "ok": 3,
+      "why": "La magnitud hA por la diferencia absoluta de temperatura crece con h en las condiciones dadas.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "¿Qué temperaturas se usan en un cálculo de radiación neta proporcional a T(superficie)⁴ − T(entorno)⁴?",
+      "opts": [
+        "Ambas en grados Celsius",
+        "Solo su diferencia de temperatura, elevada a la cuarta potencia",
+        "Ambas en kelvin",
+        "La superficie en kelvin y el entorno en grados Celsius"
+      ],
+      "ok": 2,
+      "why": "Cada cuarta potencia debe usar una temperatura absoluta; la diferencia de cuartas potencias no es la cuarta potencia de la diferencia.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    },
+    {
+      "type": "mc",
+      "topic": "Transferencia de energía por trabajo y calor",
+      "q": "¿Qué mecanismo de transferencia de calor puede llevar energía de la luz solar a un colector a través del vacío?",
+      "opts": [
+        "Radiación",
+        "Convección",
+        "Conducción a través del aire",
+        "Mezcla de fluidos"
+      ],
+      "ok": 0,
+      "why": "La radiación electromagnética no necesita materia para transportar energía.",
+      "src": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy",
+      "srcName": "Work, Heat, and Internal Energy"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Calor",
+      "b": "Energía transferida a través de la frontera de un sistema únicamente por una diferencia de temperatura."
+    },
+    {
+      "f": "Trabajo",
+      "b": "Transferencia de energía a través de una frontera por mecanismos como el desplazamiento mecánico, el giro de un eje o la corriente eléctrica, y no solo por una diferencia de temperatura."
+    },
+    {
+      "f": "Convención de signos para calor y trabajo",
+      "b": "En este curso el calor que entra al sistema es positivo; el trabajo que sale del sistema es positivo."
+    },
+    {
+      "f": "Función de trayectoria",
+      "b": "Magnitud de transferencia cuyo valor depende de cómo transcurre el proceso, no solo de los estados extremos."
+    },
+    {
+      "f": "Trabajo de frontera",
+      "b": "Trabajo mecánico asociado al movimiento de la frontera del sistema; en un movimiento cuasiestático de pistón es la integral de p dV."
+    },
+    {
+      "f": "Área en el diagrama p–V",
+      "b": "El área bajo una trayectoria presión–volumen da la magnitud del trabajo en un tramo cuasiestático monótono; el sentido determina el signo."
+    },
+    {
+      "f": "Proceso isocórico",
+      "b": "Proceso a volumen constante; un recipiente rígido no puede intercambiar trabajo de frontera móvil."
+    },
+    {
+      "f": "Proceso isobárico",
+      "b": "Proceso a presión constante, que da pΔV para el trabajo de frontera cuasiestático."
+    },
+    {
+      "f": "Trabajo isotérmico de un gas ideal",
+      "b": "Para una trayectoria cuasiestática a temperatura fija, W = mRT ln(V₂/V₁)."
+    },
+    {
+      "f": "Exponente politrópico",
+      "b": "Potencia n de la trayectoria pVⁿ = constante; n = 1 requiere la expresión logarítmica del trabajo."
+    },
+    {
+      "f": "Potencia de eje",
+      "b": "Par por velocidad angular cuando el par actúa según el eje de giro."
+    },
+    {
+      "f": "Trabajo eléctrico a tensión y corriente constantes",
+      "b": "La magnitud de la energía transferida es tensión × corriente × tiempo transcurrido."
+    },
+    {
+      "f": "Conducción",
+      "b": "Transferencia de calor a través de un medio sin que el movimiento global sea el mecanismo de transporte."
+    },
+    {
+      "f": "Convección",
+      "b": "Transferencia de calor entre una superficie y un fluido, con difusión cerca de la superficie y movimiento global del fluido."
+    },
+    {
+      "f": "Radiación",
+      "b": "Transferencia de calor por ondas electromagnéticas."
+    },
+    {
+      "f": "Conductividad térmica",
+      "b": "Coeficiente k del material, en W/(m·K), que rige la conducción de calor."
+    },
+    {
+      "f": "Coeficiente de convección",
+      "b": "Coeficiente efectivo h, en W/(m²·K), que relaciona la tasa de convección con el área y la diferencia de temperatura entre superficie y fluido."
+    },
+    {
+      "f": "Emisividad",
+      "b": "Cociente adimensional entre la radiación emitida por una superficie y la de un cuerpo negro a la misma temperatura."
+    },
+    {
+      "f": "Resistencia térmica de una pared plana",
+      "b": "L/(kA) para conducción estacionaria unidimensional con conductividad térmica constante."
+    },
+    {
+      "f": "Diferencia de temperatura impulsora",
+      "b": "Diferencia de temperatura a través del material en la conducción por una placa, o entre la superficie y el seno del fluido en la convección."
+    }
+  ]
+}

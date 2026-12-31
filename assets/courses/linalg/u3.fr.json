@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quelles sont les dimensions du produit d’une matrice 2 × 3 par une matrice 3 × 5 ?",
+      "opts": [
+        "2 × 5",
+        "3 × 3",
+        "5 × 2",
+        "non défini"
+      ],
+      "ok": 0,
+      "why": "On prend la dimension extérieure de chaque facteur.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Une matrice est inversible si et seulement si elle possède…",
+      "opts": [
+        "aucun zéro",
+        "n pivots",
+        "une ligne nulle",
+        "des coefficients tous égaux"
+      ],
+      "ok": 1,
+      "why": "Il faut un ensemble complet de pivots.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Doubler n multiplie le coût de l’élimination par environ…",
+      "opts": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "ok": 2,
+      "why": "Le terme n³ est multiplié par 2³ = 8.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Dans A = LU, que contient L ?",
+      "opts": [
+        "les pivots",
+        "les multiplicateurs",
+        "l’inverse",
+        "les valeurs propres"
+      ],
+      "ok": 1,
+      "why": "Les multiplicateurs se trouvent sous la diagonale, et les coefficients diagonaux valent un.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4"
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Pour A de taille 4 × 3 et B de taille 3 × 2, quel énoncé est correct ?",
+      "ok": 3,
+      "why": "Les dimensions intérieures 3 coïncident pour AB ; les dimensions intérieures 2 et 4 ne coïncident pas pour BA.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "BA existe et est de taille 2 × 4",
+        "Les deux produits existent",
+        "AB est de taille 3 × 3",
+        "AB existe et est de taille 4 × 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Pour A = [[1, 2], [0, 1]], que vaut A(4, −1)ᵀ ?",
+      "ok": 0,
+      "why": "Les produits ligne-colonne donnent 4 − 2 et −1.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "(2, −1)ᵀ",
+        "(4, −1)ᵀ",
+        "(6, −1)ᵀ",
+        "(2, 1)ᵀ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quelles sont les dimensions de la transposée d’une matrice 2 × 3 ?",
+      "ok": 2,
+      "why": "En échangeant les indices de ligne et de colonne, on échange les dimensions.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Une matrice 2 × 2",
+        "Une matrice 3 × 3",
+        "Une matrice 3 × 2",
+        "Une matrice 2 × 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quelle expression est égale à (ABC)ᵀ ?",
+      "ok": 3,
+      "why": "La transposition d’un produit inverse l’ordre des facteurs.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "AᵀBᵀCᵀ",
+        "CBA",
+        "AᵀCᵀBᵀ",
+        "CᵀBᵀAᵀ"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quelle égalité est vraie pour toute matrice A de taille m × n ?",
+      "ok": 3,
+      "why": "Pour multiplier à gauche, il faut une matrice identité à m lignes et m colonnes.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "AIₘ = A quels que soient m et n",
+        "IₘA = Iₙ",
+        "A + Iₘ = A",
+        "IₘA = A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Si A est inversible et Ax = b, quelle expression est égale à x ?",
+      "ok": 0,
+      "why": "Multipliez à gauche les deux membres de l’équation de départ par A⁻¹.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "A⁻¹b",
+        "Ab",
+        "bA⁻¹",
+        "Aᵀb"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quel est l’inverse de diag(2, 5) ?",
+      "ok": 1,
+      "why": "Chaque coefficient diagonal non nul est remplacé par son inverse.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "diag(2, 5)",
+        "diag(1/2, 1/5)",
+        "diag(5, 2)",
+        "diag(−2, −5)"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Par quelle étape commence la méthode de Gauss–Jordan pour calculer un inverse ?",
+      "ok": 2,
+      "why": "Appliquez les mêmes opérations sur les lignes à A et au bloc identité.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Transposer A seulement",
+        "Décomposer le déterminant en facteurs premiers",
+        "Former la matrice augmentée [A à côté de I]",
+        "Ajouter I à A"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quel système triangulaire résout-on d’abord pour résoudre Ax = b à l’aide de A = LU ?",
+      "ok": 3,
+      "why": "Posez c = Ux ; on obtient Lc = b.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Lx = b",
+        "Uc = b",
+        "Ux = b",
+        "Lc = b"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Pour [[2, 3], [8, 13]], quel est le multiplicateur d’élimination sous le premier pivot ?",
+      "ok": 0,
+      "why": "On soustrait 4 fois la ligne 1 de la ligne 2 pour éliminer 8.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "4",
+        "−4",
+        "3",
+        "8"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Si A = LU est déjà calculé, comment réduire le travail lorsque le second membre change ?",
+      "ok": 1,
+      "why": "Les facteurs dépendent de A, et non de b.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Transposer b pour en faire une ligne",
+        "Réutiliser L et U et résoudre les systèmes triangulaires",
+        "Recalculer tous les multiplicateurs d’élimination depuis le début",
+        "Réutiliser l’ancienne solution avec le nouveau second membre"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Que nous apprend, à lui seul, un coefficient non nul de l’inverse d’une matrice ?",
+      "ok": 2,
+      "why": "Le conditionnement dépend de la façon dont la matrice entière amplifie les perturbations.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "La matrice a une ligne nulle",
+        "Sa transposée est son opposée",
+        "Pas assez pour évaluer le conditionnement du système",
+        "L’inverse est orthogonale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Si n triple, comment évolue le terme dominant n³/3 ?",
+      "ok": 3,
+      "why": "Le facteur d’échelle est 3³ = 27.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Il est multiplié par 3",
+        "Il est multiplié par 9",
+        "Il ne change pas",
+        "Il est multiplié par 27"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Quelle matrice est singulière ?",
+      "ok": 0,
+      "why": "Dans [[1, 3], [2, 6]], la deuxième ligne vaut deux fois la première.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "[[1, 3], [2, 6]]",
+        "[[1, 0], [0, 1]]",
+        "[[2, 1], [0, 3]]",
+        "[[0, 1], [1, 0]]"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Si P est la matrice de permutation dans PA = LU, qu’est-ce qui change lorsqu’on résout Ax = b à l’aide de ces facteurs ?",
+      "ok": 1,
+      "why": "Multipliez les deux membres de Ax = b par P avant les substitutions.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Aucun échange de lignes n’est possible",
+        "Le second membre du premier système triangulaire est Pb",
+        "La dernière inconnue devient Pb",
+        "A est automatiquement diagonale"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Calcul matriciel : produits, inverses et factorisation LU",
+      "q": "Que devient un vecteur lorsqu’on le multiplie par I − 2I ?",
+      "ok": 2,
+      "why": "I − 2I = −I, donc chaque composante change de signe.",
+      "src": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 3.4",
+      "opts": [
+        "Il double",
+        "Il devient nul",
+        "Son signe s’inverse",
+        "Il ne change pas"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Élément neutre du produit matriciel",
+      "b": "AI = IA = A."
+    },
+    {
+      "f": "Inverse",
+      "b": "AA⁻¹ = I."
+    },
+    {
+      "f": "Inverse d’une matrice 2 × 2",
+      "b": "Échanger a et d, changer les signes de b et c, puis diviser par ad − bc."
+    },
+    {
+      "f": "Règle de transposition",
+      "b": "(AB)ᵀ = BᵀAᵀ."
+    },
+    {
+      "f": "LU",
+      "b": "Factorisation A = LU obtenue par élimination."
+    },
+    {
+      "f": "Coût de calcul",
+      "b": "Environ n³/3 opérations pour l’élimination."
+    },
+    {
+      "f": "Dimensions d’une matrice",
+      "b": "Un couple m × n qui donne d’abord le nombre de lignes, puis le nombre de colonnes."
+    },
+    {
+      "f": "Conditions d’existence du produit",
+      "b": "Le produit AB existe si A a autant de colonnes que B a de lignes."
+    },
+    {
+      "f": "Produit matrice-vecteur",
+      "b": "Ax est la combinaison linéaire des colonnes de A dont les coefficients sont les composantes de x."
+    },
+    {
+      "f": "Coefficient du produit obtenu par produit scalaire",
+      "b": "Le coefficient (i, j) de AB est le produit scalaire de la ligne i de A par la colonne j de B."
+    },
+    {
+      "f": "Matrice de permutation",
+      "b": "Matrice identité dont les lignes ont été réordonnées ; en multipliant à gauche, elle réordonne les lignes."
+    },
+    {
+      "f": "Élimination avec pivot",
+      "b": "Permutez les lignes pour obtenir des pivots non nuls ; les permutations peuvent être représentées par P dans PA = LU."
+    },
+    {
+      "f": "Matrice triangulaire inférieure à diagonale unité",
+      "b": "Matrice carrée triangulaire inférieure dont les coefficients diagonaux valent 1."
+    },
+    {
+      "f": "Substitution descendante",
+      "b": "Résolution d’un système triangulaire inférieur de haut en bas."
+    },
+    {
+      "f": "Associativité du produit",
+      "b": "Lorsque les dimensions sont compatibles, (AB)C = A(BC)."
+    },
+    {
+      "f": "Distributivité du produit",
+      "b": "A(B + C) = AB + AC lorsque les sommes et les produits sont définis."
+    },
+    {
+      "f": "Matrice augmentée dans la méthode de Gauss–Jordan",
+      "b": "Si A est inversible, la réduction par opérations sur les lignes transforme [A à côté de I] en [I à côté de A⁻¹]."
+    },
+    {
+      "f": "Inverse d’un produit",
+      "b": "(AB)⁻¹ = B⁻¹A⁻¹ pour des facteurs carrés inversibles de même taille."
+    },
+    {
+      "f": "Matrice symétrique",
+      "b": "Matrice carrée qui vérifie Aᵀ = A."
+    },
+    {
+      "f": "Matrice diagonale",
+      "b": "Matrice carrée dont tous les coefficients hors de la diagonale sont nuls."
+    }
+  ]
+}

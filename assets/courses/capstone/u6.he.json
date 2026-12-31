@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "מה צריך למצוא קודם כשקובעים ממדים לחלק מבני?",
+      "opts": [
+        "תאריך הסקירה",
+        "העומס הקשה ביותר שהוא אי פעם יישא",
+        "צבע הציפוי שלו",
+        "החומר הזול ביותר"
+      ],
+      "ok": 1,
+      "why": "העומס קובע. החומר בא אחריו.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "כטב״ם של ⁦5.0 kg⁩ מושך מעלה במקדם עומס של 3. הכנף חייבת לשאת בערך…",
+      "opts": [
+        "⁦49 N⁩",
+        "⁦15 N⁩",
+        "⁦147 N⁩",
+        "⁦1,470 N⁩"
+      ],
+      "ok": 2,
+      "why": "⁦3 × 5.0 × 9.81 = 147.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "החוזק הוא ⁦300 MPa⁩, המאמץ ⁦100 MPa⁩ ומקדם הבטיחות 1.5. מרווח הבטיחות הוא…",
+      "opts": [
+        "⁦1.0⁩",
+        "⁦2.0⁩",
+        "⁦0.5⁩",
+        "⁦3.0⁩"
+      ],
+      "ok": 0,
+      "why": "⁦300/150 − 1 = 1.0.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "מרווח בטיחות הוא ⁦−0.1⁩. מה זה אומר?",
+      "opts": [
+        "החלק חזק מדי ב־⁦10%⁩",
+        "החלק אינו עומד בתקן",
+        "העומס הושמט",
+        "החלק מתאים בדיוק"
+      ],
+      "ok": 1,
+      "why": "מתחת לאפס, החוזק אינו מכסה את העומס עם המקדם שלו.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "מהיכן צריך לבוא מקדם בטיחות?",
+      "opts": [
+        "מתקן שמצוין בשמו",
+        "מקוד הצבע של החלק",
+        "מההצעה הנמוכה ביותר",
+        "מהעמוד האחרון של הדוח"
+      ],
+      "ok": 0,
+      "why": "אז אחרים יכולים לבדוק שהוא מתאים למקרה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "באיזה חלק של כנף מטוס מומנט הכפיפה בדרך כלל הגדול ביותר?",
+      "opts": [
+        "שפת הזרימה",
+        "הוא זהה בכל מקום",
+        "הקצה",
+        "האמצע, היכן שהחצאים נפגשים"
+      ],
+      "ok": 3,
+      "why": "כל העילוי שרחוק יותר פועל על האמצע.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "תושבת שטוחה נעשית דקה פי שניים. מאמץ הכפיפה שלה נעשה…",
+      "opts": [
+        "גדול פי 4",
+        "קטן בחצי",
+        "גדול פי 8",
+        "גדול פי 2"
+      ],
+      "ok": 0,
+      "why": "המאמץ משתנה לפי ⁦1/t²⁩.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "למה הנסיעה על הרקטה היא לעיתים קרובות הרגע הקשה ביותר ללוויין?",
+      "opts": [
+        "רעידות חזקות מטלטלות כל חלק",
+        "השמש בהירה יותר שם",
+        "הרדיו דולק",
+        "הסוללה ריקה"
+      ],
+      "ok": 0,
+      "why": "אחרי הכניסה למסלול, המבנה כמעט אינו נושא עומס.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "לרעידה יש ⁦10 g rms⁩. השיא שמקובל להשתמש בו בתכן הוא…",
+      "opts": [
+        "⁦10 g⁩",
+        "⁦100 g⁩",
+        "⁦20 g⁩",
+        "⁦30 g⁩"
+      ],
+      "ok": 3,
+      "why": "פי שלושה מערך ה־rms.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "איך לוויין מאבד חום אל החלל הריק?",
+      "opts": [
+        "ברוח",
+        "במגע עם אוויר קר",
+        "בקרינה",
+        "בהרתחת מים"
+      ],
+      "ok": 2,
+      "why": "אין אוויר שיישא את החום הלאה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "לוויין קולט חום באותה מידה שהוא פולט. הטמפרטורה שלו…",
+      "opts": [
+        "מתנודדת בכל שנייה",
+        "עולה בלי סוף",
+        "יורד לאפס",
+        "נשארת קבועה"
+      ],
+      "ok": 3,
+      "why": "איזון חום פירושו טמפרטורה יציבה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "משטח עם פליטות גבוהה…",
+      "opts": [
+        "אינו קולט אור שמש",
+        "אי אפשר לצבוע אותו",
+        "פולט חום היטב",
+        "תמיד שחור"
+      ],
+      "ok": 2,
+      "why": "הפליטות מתארת כמה טוב הוא קורן.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "סוללה מתחממת ב־⁦8 °C⁩ בטיסה, מתחילה ב־⁦30 °C⁩ ויש לה גבול של ⁦60 °C⁩. כמה מקום נשאר?",
+      "opts": [
+        "⁦52 °C⁩",
+        "⁦8 °C⁩",
+        "⁦30 °C⁩",
+        "⁦22 °C⁩"
+      ],
+      "ok": 3,
+      "why": "⁦60 − 38 = 22.⁩",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "מה קובע אם סקירת תכן ראשונית עברה?",
+      "opts": [
+        "כל החלקים נקנו",
+        "בדוח יש 100 עמודים",
+        "הקונספט עומד בדרישות שלו עם מרווח",
+        "איש לא שאל שאלה"
+      ],
+      "ok": 2,
+      "why": "הפרטים באים אחר כך.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "אילו מרווחים ראויים להכי הרבה זמן בסקירה?",
+      "opts": [
+        "הדקים ביותר",
+        "אלה עם המספרים העגולים",
+        "כולם באותה מידה",
+        "הגדולים ביותר"
+      ],
+      "ok": 0,
+      "why": "שם התכן הכי עלול להיכשל.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "קצה כנף מתכופף ⁦10 cm⁩ כלפי מעלה במשיכה חדה, ומרווח הבטיחות הוא 0.3. מה זה אומר לכם?",
+      "opts": [
+        "הכנף עומדת להישבר",
+        "הכנף מתכופפת אבל מחזיקה",
+        "העומס לא הופעל",
+        "הקורה עשויה פלדה"
+      ],
+      "ok": 1,
+      "why": "להתכופף ולהישבר הן שאלות שונות.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "לוויין מתקרר מ־⁦18 °C⁩ ל־⁦1 °C⁩ בכל צל. הסוללה שלו חייבת להישאר מעל ⁦0 °C⁩. מה נבון לעשות?",
+      "opts": [
+        "להסיר את הסוללה",
+        "להוסיף גוף חימום ובידוד",
+        "לשגר אותו בקיץ",
+        "לא לעשות כלום, כי 1 מעל 0"
+      ],
+      "ok": 1,
+      "why": "ההערכה גסה, ומעלה אחת אינה מרווח.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "לצינור נותנים קוטר מעט גדול יותר עם אותו עובי דופן. מה קורה לחוזק הכפיפה שלו?",
+      "opts": [
+        "זה מכפיל את המסה",
+        "הוא גדל, תמורת מעט מסה נוספת",
+        "הוא אינו משתנה",
+        "הוא יורד"
+      ],
+      "ok": 1,
+      "why": "החומר הרחוק מקו המרכז עובד הכי קשה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "לחלקי טיסה ממתכת שנבדקים בעצמם, התקן של NASA דורש מקדם נגד שבירה של…",
+      "opts": [
+        "⁦4.0⁩",
+        "⁦1.0⁩",
+        "⁦1.4⁩",
+        "⁦10⁩"
+      ],
+      "ok": 2,
+      "why": "⁦NASA-STD-5001B⁩ מציין 1.4 לחוזק השבירה.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "מבנה וחום",
+      "q": "בודק שואל על מספר שאינכם יכולים להסביר. מה התשובה הטובה ביותר?",
+      "opts": [
+        "״ככה אומר המחשב.״",
+        "״זה לא חשוב.״",
+        "״בבקשה תשאלו משהו אחר.״",
+        "״אני עוד לא יודע. אברר עד יום שישי.״"
+      ],
+      "ok": 3,
+      "why": "נקודה פתוחה עם תאריך שווה יותר מניחוש.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "השאלה הראשונה למבנה",
+      "b": "מהו הרגע הקשה ביותר?"
+    },
+    {
+      "f": "מקדם עומס",
+      "b": "העומס ככפולה של המשקל."
+    },
+    {
+      "f": "המומנט באמצע הכנף",
+      "b": "⁦(n W/2)⁩ × ⁦4/(3π)⁩ × חצי מוטה, לעילוי אליפטי."
+    },
+    {
+      "f": "מאמץ כפיפה",
+      "b": "⁦σ = M c/I.⁩"
+    },
+    {
+      "f": "מרווח בטיחות",
+      "b": "⁦σallow/(FS × σ) − 1⁩. לא מתחת לאפס."
+    },
+    {
+      "f": "מקדם בטיחות לכלי טיס",
+      "b": "1.5 על חוזק השבירה."
+    },
+    {
+      "f": "המקדמים של NASA לחלקי טיסה ממתכת שנבדקו",
+      "b": "1.25 על כניעה ו־1.4 על שבירה."
+    },
+    {
+      "f": "תושבת דקה",
+      "b": "חצי עובי, פי ארבעה מאמץ."
+    },
+    {
+      "f": "שיא של רעידה",
+      "b": "פי שלושה מערך ה־rms."
+    },
+    {
+      "f": "תדר עצמי",
+      "b": "טלטול בקצב הזה גורם לחלק להתנודד הכי חזק."
+    },
+    {
+      "f": "חום בחלל",
+      "b": "יוצא רק כקרינה."
+    },
+    {
+      "f": "טמפרטורה יציבה",
+      "b": "חום נכנס = חום יוצא: ⁦T = (Q/(ε σSB A))^(1/4)⁩."
+    },
+    {
+      "f": "פליטות ובליעות",
+      "b": "כמה טוב משטח פולט חום, וכמה אור שמש הוא קולט."
+    },
+    {
+      "f": "החלק הרגיש ביותר",
+      "b": "לעיתים קרובות הסוללה."
+    },
+    {
+      "f": "חום בסוללה",
+      "b": "זרם² × התנגדות."
+    },
+    {
+      "f": "עמוד המרווחים",
+      "b": "צורך, ערך ומרווח לכל דרישה עיקרית."
+    },
+    {
+      "f": "סקירת תכן ראשונית",
+      "b": "האם הקונספט הזה יכול לעמוד בדרישות שלו עם מרווח?"
+    },
+    {
+      "f": "המרווחים הדקים ביותר",
+      "b": "ציינו שניים, והביאו תוכנית לכל אחד."
+    },
+    {
+      "f": "״להמשיך, בתנאים״",
+      "b": "תוצאה רגילה של סקירה. כל תנאי מקבל אחראי ותאריך."
+    },
+    {
+      "f": "כנף שמתכופפת",
+      "b": "אינה כנף שנשברת. בדקו את המאמץ."
+    }
+  ]
+}

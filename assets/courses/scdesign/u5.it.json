@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Raddoppiare la temperatura assoluta di un radiatore moltiplica il calore emesso per…",
+      "opts": [
+        "8",
+        "4",
+        "16",
+        "2"
+      ],
+      "ok": 2,
+      "why": "Q cresce come T⁴, e 2⁴ = 16.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Quale scala di temperatura si deve usare in Q = εσAT⁴?",
+      "opts": [
+        "Celsius",
+        "Kelvin",
+        "Fahrenheit",
+        "Una qualsiasi"
+      ],
+      "ok": 1,
+      "why": "La legge conta dallo zero assoluto.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "L’assorbività α descrive quanto bene una superficie…",
+      "opts": [
+        "conduce l’elettricità",
+        "resiste ai graffi",
+        "assorbe la luce solare",
+        "emette calore infrarosso"
+      ],
+      "ok": 2,
+      "why": "L’emissività ε descrive quanto bene irraggia.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Per tenere fresca una superficie in pieno sole, scegli…",
+      "opts": [
+        "α alto ed ε alto",
+        "α basso ed ε alto",
+        "α alto ed ε basso",
+        "α basso ed ε basso"
+      ],
+      "ok": 1,
+      "why": "Così assorbe poca luce solare e smaltisce bene il calore.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Una sfera a 1 UA con α = ε si assesta vicino a…",
+      "opts": [
+        "400 K",
+        "100 K",
+        "278 K",
+        "1361 K"
+      ],
+      "ok": 2,
+      "why": "Sono circa 5 °C.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "L’isolamento multistrato funziona soprattutto riducendo…",
+      "opts": [
+        "l’irraggiamento",
+        "la convezione",
+        "la corrente elettrica",
+        "la gravità"
+      ],
+      "ok": 0,
+      "why": "Molti strati lucidi riflettono ciascuno il calore.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Perché i satelliti hanno dei riscaldatori?",
+      "opts": [
+        "Le parti in ombra possono diventare troppo fredde per funzionare",
+        "Per far bruciare il propellente",
+        "Per caricare le batterie",
+        "Per scaldare la Terra"
+      ],
+      "ok": 0,
+      "why": "Batterie, valvole e propellente hanno tutti una temperatura minima.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Un radiatore smaltisce 200 W a una certa temperatura. Per smaltire 400 W alla stessa temperatura, la sua area deve…",
+      "opts": [
+        "quadruplicare",
+        "dimezzarsi",
+        "restare uguale",
+        "raddoppiare"
+      ],
+      "ok": 3,
+      "why": "Q è proporzionale all’area.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Un radiatore più caldo può essere più piccolo perché…",
+      "opts": [
+        "il metallo si restringe",
+        "la luce solare lo spinge",
+        "ε diventa zero",
+        "il flusso di calore cresce come T⁴"
+      ],
+      "ok": 3,
+      "why": "L’elettronica deve poter funzionare a quella temperatura.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Verso dove deve puntare un radiatore?",
+      "opts": [
+        "Verso lo spazio freddo e buio",
+        "Verso il pannello solare",
+        "Verso uno strumento caldo",
+        "Verso il Sole"
+      ],
+      "ok": 0,
+      "why": "La luce solare assorbita annullerebbe gran parte del suo lavoro.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Il metallo lucido nudo al sole spesso si scalda perché…",
+      "opts": [
+        "il suo colore è scuro",
+        "la sua assorbività è nulla",
+        "la sua emissività è molto bassa",
+        "la sua massa è bassa"
+      ],
+      "ok": 2,
+      "why": "Il suo α è piccolo, ma ε lo è ancora di più, quindi α/ε è alto.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Il rapporto α/ε di una sfera aumenta di un fattore 16. La sua temperatura di equilibrio…",
+      "opts": [
+        "raddoppia",
+        "resta uguale",
+        "aumenta di 16 volte",
+        "aumenta di 4 volte"
+      ],
+      "ok": 0,
+      "why": "16^(1/4) = 2.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Il fattore 4 nella formula della sfera nasce dal confronto tra…",
+      "opts": [
+        "quattro stagioni",
+        "la Terra e la Luna",
+        "i quattro lati di un pannello",
+        "la superficie della sfera e l’area della sua ombra"
+      ],
+      "ok": 3,
+      "why": "Assorbe su πr² ma irraggia su 4πr².",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Oltre alla luce solare diretta, un satellite in orbita bassa è scaldato da…",
+      "opts": [
+        "l’ombra del pannello solare",
+        "il vento",
+        "le onde sonore",
+        "la luce solare riflessa dalla Terra e l’infrarosso della Terra stessa"
+      ],
+      "ok": 3,
+      "why": "La parte riflessa si chiama albedo.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Un tubo di calore trasporta il calore perché…",
+      "opts": [
+        "invia onde radio",
+        "fa evaporare e condensare un fluido",
+        "brucia carburante",
+        "fa girare una ruota"
+      ],
+      "ok": 1,
+      "why": "Trasporta molto calore con una piccola differenza di temperatura e senza pompa.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Lo strumento termico di Landsat 9 osserva un corpo nero e lo spazio profondo per…",
+      "opts": [
+        "ricaricare la batteria",
+        "orientare il satellite",
+        "calibrare le sue misure",
+        "fotografare le stelle"
+      ],
+      "ok": 2,
+      "why": "Due temperature note fissano la scala.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "L’unità della costante di Stefan–Boltzmann è…",
+      "opts": [
+        "W/(m·K)",
+        "W·m²",
+        "J/kg",
+        "W/(m²·K⁴)"
+      ],
+      "ok": 3,
+      "why": "Moltiplica per l’area e per T⁴ per ottenere watt.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Un radiatore a 290 K con ε = 0.85 smaltisce circa 341 W/m² in ombra. Per 1023 W servono…",
+      "opts": [
+        "3.0 m²",
+        "1.5 m²",
+        "0.33 m²",
+        "6.8 m²"
+      ],
+      "ok": 0,
+      "why": "1023/341 = 3.0.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Una prova di vuoto termico controlla un veicolo facendolo…",
+      "opts": [
+        "galleggiare in acqua",
+        "passare tra caldo e freddo in una camera a vuoto",
+        "cadere",
+        "vibrare su un tavolo"
+      ],
+      "ok": 1,
+      "why": "Riproduce a terra le condizioni termiche dello spazio.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    },
+    {
+      "type": "mc",
+      "topic": "Controllo termico",
+      "q": "Il calore passa da una scheda elettronica calda alla parete del veicolo soprattutto per…",
+      "opts": [
+        "la pioggia",
+        "conduzione e irraggiamento",
+        "convezione nell’aria",
+        "magnetismo"
+      ],
+      "ok": 1,
+      "why": "Nel vuoto non c’è aria che lo trasporti.",
+      "src": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "srcName": "NASA Small Spacecraft Technology State of the Art: Thermal Control"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Calore irraggiato da una superficie",
+      "b": "Q = εσAT⁴."
+    },
+    {
+      "f": "Temperatura di una sfera al sole",
+      "b": "T = (αS/(4εσ))^¼."
+    },
+    {
+      "f": "Dimensione del radiatore",
+      "b": "A = Q/(εσT⁴) in ombra."
+    },
+    {
+      "f": "Radiatore al sole",
+      "b": "A = Q/(εσT⁴ − αS) se rivolto al Sole."
+    },
+    {
+      "f": "Sfera nera vicino alla Terra",
+      "b": "Circa 278 K, cioè 5 °C."
+    },
+    {
+      "f": "Assorbività",
+      "b": "La quota di luce solare che una superficie assorbe."
+    },
+    {
+      "f": "Emissività",
+      "b": "Quanto bene irraggia una superficie rispetto a un corpo nero perfetto."
+    },
+    {
+      "f": "Superfici con α/ε basso",
+      "b": "Vernice bianca e specchi a seconda superficie."
+    },
+    {
+      "f": "Superfici con α/ε alto",
+      "b": "Metallo lucido nudo."
+    },
+    {
+      "f": "Effetto del raddoppio di α/ε",
+      "b": "La temperatura aumenta di un fattore 1.189."
+    },
+    {
+      "f": "MLI",
+      "b": "Isolamento multistrato: molti strati sottili riflettenti."
+    },
+    {
+      "f": "Tubo di calore",
+      "b": "Un tubo sigillato che trasporta calore facendo evaporare e condensare un fluido."
+    },
+    {
+      "f": "Persiana termica",
+      "b": "Lamelle che si aprono per far uscire il calore e si chiudono per trattenerlo."
+    },
+    {
+      "f": "Riscaldamento da albedo",
+      "b": "La luce solare che un pianeta riflette sul veicolo."
+    },
+    {
+      "f": "Infrarosso planetario",
+      "b": "Il calore irraggiato dal pianeta stesso."
+    },
+    {
+      "f": "Criorefrigeratore",
+      "b": "Un piccolo frigorifero per i rivelatori."
+    },
+    {
+      "f": "Limiti termici",
+      "b": "Le temperature minima e massima che un’unità sopporta."
+    },
+    {
+      "f": "500 W a 290 K, ε = 0.85",
+      "b": "Un radiatore in ombra di 1.47 m²."
+    },
+    {
+      "f": "Da Celsius a kelvin",
+      "b": "Aggiungi 273.15."
+    },
+    {
+      "f": "Caso caldo e caso freddo",
+      "b": "I due estremi a cui un progetto termico deve resistere."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "En un cilindro delgado presurizado, el esfuerzo circunferencial comparado con el axial es…",
+      "opts": [
+        "el doble",
+        "la mitad",
+        "cuatro veces mayor",
+        "el mismo"
+      ],
+      "ok": 0,
+      "why": "σ<sub>h</sub> = Δp r/t y σ<sub>a</sub> = Δp r/(2t).",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Un cilindro tiene r = 1.5 m, t = 1.5 mm y Δp = 50 kPa. Su esfuerzo circunferencial es…",
+      "opts": [
+        "50 MPa",
+        "25 MPa",
+        "75 MPa",
+        "100 MPa"
+      ],
+      "ok": 0,
+      "why": "50 000 × 1.5/0.0015 = 50 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Una grieta longitudinal del fuselaje la abre sobre todo…",
+      "opts": [
+        "la resistencia del aire sobre el revestimiento",
+        "el peso de los asientos",
+        "el esfuerzo circunferencial",
+        "el esfuerzo axial"
+      ],
+      "ok": 2,
+      "why": "El esfuerzo circunferencial actúa a través de una grieta longitudinal.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Con el mismo radio, presión y espesor, el esfuerzo en una cáscara esférica comparado con el circunferencial de un cilindro es…",
+      "opts": [
+        "el mismo",
+        "la mitad",
+        "una cuarta parte",
+        "el doble"
+      ],
+      "ok": 1,
+      "why": "Una esfera tiene σ = Δp r/(2t) en todas las direcciones.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "¿Por qué los mamparos de presión suelen ser abombados?",
+      "opts": [
+        "Una cúpula no pesa nada",
+        "Una cáscara curva lleva la presión sobre todo estirándose, así que puede ser delgada",
+        "Una placa plana no puede retener nada de aire",
+        "Una cúpula aumenta la presión de la cabina"
+      ],
+      "ok": 1,
+      "why": "Una placa plana tendría que llevar la presión a flexión.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Con la misma presión y espesor de revestimiento, un fuselaje con 1.5 veces el radio tiene un esfuerzo circunferencial…",
+      "opts": [
+        "2.25 veces mayor",
+        "0.67 veces el valor",
+        "el mismo",
+        "1.5 veces mayor"
+      ],
+      "ok": 3,
+      "why": "El esfuerzo circunferencial va como r.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Un agujero redondo pequeño en una lámina ancha con tracción en una dirección eleva el esfuerzo máximo a unas…",
+      "opts": [
+        "10 veces el valor nominal",
+        "3 veces el valor nominal",
+        "1.1 veces el valor nominal",
+        "la mitad del valor nominal"
+      ],
+      "ok": 1,
+      "why": "Es el resultado elástico clásico.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Las esquinas redondeadas de las ventanillas principalmente…",
+      "opts": [
+        "reducen el esfuerzo circunferencial lejos de allí",
+        "aumentan la presión de la cabina",
+        "reducen la concentración de esfuerzos",
+        "hacen más grueso el revestimiento"
+      ],
+      "ok": 2,
+      "why": "Un radio de esquina mayor reparte el esfuerzo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Un refuerzo de chapa (doubler) es…",
+      "opts": [
+        "una segunda cuaderna del fuselaje",
+        "una capa añadida que engrosa localmente el revestimiento",
+        "un par de ventanillas",
+        "una bomba para el aire de la cabina"
+      ],
+      "ok": 1,
+      "why": "Reduce el esfuerzo nominal alrededor de un recorte.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Para la fatiga del revestimiento del fuselaje, un vuelo cuenta sobre todo como…",
+      "opts": [
+        "un rebote del tren de aterrizaje",
+        "una hora de carga",
+        "ninguna carga",
+        "un ciclo de presión"
+      ],
+      "ok": 3,
+      "why": "La cabina se presuriza y se despresuriza una vez.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Un revestimiento se dimensiona por esfuerzo circunferencial. Si el esfuerzo admisible baja un 20 %, el espesor debe subir un…",
+      "opts": [
+        "25 %",
+        "50 %",
+        "20 %",
+        "10 %"
+      ],
+      "ok": 0,
+      "why": "1/0.8 = 1.25.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Las fórmulas de cáscara delgada son buenas cuando…",
+      "opts": [
+        "el radio es al menos unas diez veces el espesor",
+        "la presión es cero",
+        "el espesor es igual al radio",
+        "la cáscara es de acero"
+      ],
+      "ok": 0,
+      "why": "El esfuerzo es entonces casi uniforme a través de la pared.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Una esfera tiene r = 0.5 m, t = 2 mm y Δp = 800 kPa. El esfuerzo en su pared es…",
+      "opts": [
+        "50 MPa",
+        "100 MPa",
+        "400 MPa",
+        "200 MPa"
+      ],
+      "ok": 1,
+      "why": "800 000 × 0.5/(2 × 0.002) = 100 × 10⁶ Pa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "En crucero, el peso del fuselaje y la carga de la cola lo flexionan de modo que la parte superior suele estar en…",
+      "opts": [
+        "compresión",
+        "estado sin esfuerzo",
+        "tracción",
+        "cortante puro"
+      ],
+      "ok": 2,
+      "why": "Delante y detrás del ala el fuselaje cuelga hacia abajo, lo que estira la parte superior.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Las cuadernas del fuselaje principalmente…",
+      "opts": [
+        "contienen el combustible",
+        "generan sustentación",
+        "mantienen la forma redonda y pasan las cargas al revestimiento",
+        "llevan todo el esfuerzo circunferencial"
+      ],
+      "ok": 2,
+      "why": "También sostienen los pisos y reparten las cargas del ala.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Bajar la altitud de cabina (más presión en la cabina) al mismo nivel de vuelo hace que el esfuerzo del revestimiento sea…",
+      "opts": [
+        "igual que antes",
+        "menor",
+        "nulo",
+        "mayor"
+      ],
+      "ok": 3,
+      "why": "Δp crece.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "La fuerza circunferencial por metro de longitud en un cilindro con Δp = 50 kPa y r = 2 m es…",
+      "opts": [
+        "50 kN/m",
+        "25 kN/m",
+        "200 kN/m",
+        "100 kN/m"
+      ],
+      "ok": 3,
+      "why": "Δp r = 50 000 × 2 = 100 000 N/m.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "El origen del esfuerzo axial en un cilindro cerrado es…",
+      "opts": [
+        "el esfuerzo circunferencial que se escapa de lado",
+        "solo el peso del revestimiento",
+        "la fricción del aire",
+        "la presión sobre sus tapas"
+      ],
+      "ok": 3,
+      "why": "La fuerza sobre la tapa, Δp πr², la lleva el área de pared 2πrt.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "Un esfuerzo nominal de 60 MPa con un factor de concentración de 3 da un máximo de…",
+      "opts": [
+        "180 MPa",
+        "63 MPa",
+        "20 MPa",
+        "90 MPa"
+      ],
+      "ok": 0,
+      "why": "3 × 60 = 180 MPa.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    },
+    {
+      "type": "mc",
+      "topic": "Fuselajes presurizados y cáscaras delgadas",
+      "q": "¿Por qué un esfuerzo circunferencial muy por debajo del límite elástico puede fijar aun así el espesor del revestimiento?",
+      "opts": [
+        "El revestimiento debe detener la luz",
+        "La pintura necesita una base gruesa",
+        "Hay que cumplir los requisitos de fatiga y tolerancia al daño durante muchos vuelos",
+        "El esfuerzo circunferencial no afecta al metal"
+      ],
+      "ok": 2,
+      "why": "Los ciclos repetidos pueden hacer crecer grietas con poco esfuerzo.",
+      "src": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "srcName": "FAA Pilot’s Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del esfuerzo circunferencial",
+      "b": "Δp r/t."
+    },
+    {
+      "f": "Esfuerzo axial en un cilindro cerrado",
+      "b": "Δp r/(2t)."
+    },
+    {
+      "f": "Esfuerzo en una cáscara esférica",
+      "b": "Δp r/(2t), en todas las direcciones."
+    },
+    {
+      "f": "Razón circunferencial a axial",
+      "b": "2."
+    },
+    {
+      "f": "Espesor del revestimiento según el esfuerzo circunferencial",
+      "b": "t = Δp r/σ<sub>allow</sub>."
+    },
+    {
+      "f": "Fuerza circunferencial por metro",
+      "b": "Δp r."
+    },
+    {
+      "f": "Límite de cáscara delgada",
+      "b": "Radio de al menos unas diez veces el espesor."
+    },
+    {
+      "f": "Factor de concentración de esfuerzos",
+      "b": "Esfuerzo máximo dividido por el esfuerzo nominal."
+    },
+    {
+      "f": "Agujero redondo, tracción en una dirección",
+      "b": "El esfuerzo máximo es 3 veces el nominal."
+    },
+    {
+      "f": "Por qué las ventanillas son redondeadas",
+      "b": "Para reducir la concentración de esfuerzos."
+    },
+    {
+      "f": "Refuerzo de chapa (doubler)",
+      "b": "Una capa añadida que engrosa localmente el revestimiento."
+    },
+    {
+      "f": "Cuaderna del fuselaje",
+      "b": "Mantiene la forma redonda y reparte las cargas en el revestimiento."
+    },
+    {
+      "f": "Mamparo de presión",
+      "b": "La pared que cierra el extremo de la cabina presurizada."
+    },
+    {
+      "f": "Carga de fatiga de un vuelo",
+      "b": "Sobre todo un ciclo de presión."
+    },
+    {
+      "f": "Grietas longitudinales",
+      "b": "Las abre el esfuerzo circunferencial."
+    },
+    {
+      "f": "Grietas circunferenciales",
+      "b": "Las abre el esfuerzo axial."
+    },
+    {
+      "f": "Flexión del fuselaje",
+      "b": "Aumenta el esfuerzo axial en un lado y lo reduce en el otro."
+    },
+    {
+      "f": "Esfuerzo circunferencial del avión comercial de ejemplo",
+      "b": "68.75 MPa a 55 kPa."
+    },
+    {
+      "f": "Altitud de cabina",
+      "b": "La altitud cuya presión exterior es igual a la de la cabina."
+    },
+    {
+      "f": "Fuselaje de mayor radio",
+      "b": "Aumenta el esfuerzo circunferencial en proporción."
+    }
+  ]
+}

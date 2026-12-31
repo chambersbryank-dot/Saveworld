@@ -1,298 +1,370 @@
 {
- "quiz": [
-  {
-   "type": "mc",
-   "topic": "Orbites",
-   "q": "La vitesse sur orbite circulaire est…",
-   "why": "La gravité fournit la force centripète.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "opts": [
-    "√(μr)",
-    "√(μ/r)",
-    "μ/r²",
-    "2πr"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Orbites",
-   "q": "À 400 km, un engin spatial fait le tour de la Terre environ toutes les…",
-   "why": "≈ 92.4 minutes.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "opts": [
-    "24 h",
-    "92 min",
-    "10 min",
-    "1 semaine"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Orbites",
-   "q": "Un transfert de Hohmann utilise…",
-   "why": "Une à chaque extrémité de l’ellipse de transfert.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "opts": [
-    "une poussée",
-    "deux poussées",
-    "uniquement une poussée continue",
-    "uniquement le freinage atmosphérique"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "mc",
-   "topic": "Orbites",
-   "q": "Rayon géostationnaire ≈",
-   "why": "La troisième loi de Kepler avec un jour sidéral.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "opts": [
-    "6,771 km",
-    "42,164 km",
-    "384,400 km",
-    "20,000 km"
-   ],
-   "ok": 1
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Les astronautes flottent parce qu’il n’y a pas de gravité en orbite.",
-   "why": "À 400 km, la gravité vaut environ 89% de sa valeur en surface ; ils sont en chute libre.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Pour rattraper un engin spatial devant vous, il suffit d’accélérer.",
-   "why": "Accélérer élève votre orbite et diminue votre vitesse angulaire.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": false
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Les orbites plus hautes demandent plus de vitesse.",
-   "why": "La vitesse circulaire diminue avec l’altitude, même si atteindre une orbite plus haute demande plus de Δv au total.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": false
-  },
-  {
-   "type": "num",
-   "topic": "Orbites",
-   "q": "Trouvez la vitesse et la période d’une orbite circulaire à 400 km d’altitude. Donnez la réponse en km/s.",
-   "why": "7.67 km/s et ≈ 92.4 minutes.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": 7.67,
-   "tol": 0.05,
-   "unit": "km/s"
-  },
-  {
-   "type": "num",
-   "topic": "Orbites",
-   "q": "Trouver le rayon géostationnaire. Donnez la réponse en km.",
-   "why": "≈ 42164 km du centre de la Terre (environ 35786 km au-dessus de l’équateur).",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": 42164,
-   "tol": 80,
-   "unit": "km"
-  },
-  {
-   "type": "num",
-   "topic": "Orbites",
-   "q": "Trouvez le Δv de Hohmann d’une orbite circulaire de 300 km au rayon géostationnaire. Donnez la réponse en km/s.",
-   "why": "Total ≈ 3.90 km/s ; transfert ≈ 5.27 heures (sans changement de plan).",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": 3.9,
-   "tol": 0.05,
-   "unit": "km/s"
-  },
-  {
-   "type": "num",
-   "topic": "Orbites",
-   "q": "Trouvez v pour une orbite circulaire à r = 7000 km. Donnez la réponse en m/s.",
-   "why": "√(3.986 × 10¹⁴/7 × 10⁶) ≈ 7,546 m/s.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": 7546,
-   "tol": 30,
-   "unit": "m/s"
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "T ∝ r^(3/2) : 8 fois plus longue.",
-   "why": "C’est écrit dans l’unité. Si le rayon de l’orbite quadruple, comment la période change-t-elle ?",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Ils restent au-dessus d’un même point et peuvent imager en continu le même hémisphère.",
-   "why": "C’est écrit dans l’unité. Pourquoi de nombreux satellites météo sont-ils géostationnaires ?",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "La surveillance du climat dépend du choix de l’orbite. Les orbites héliosynchrones permettent à Landsat d’imager le même lieu sous un éclairage similaire, de sorte que les changements des forêts, des cultures et des glaces ressortent, tandis que les satellites météo géostationnaires observent en continu le développement des tempêtes.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Les orbites demandent aussi du soin : les débris menacent ces missions, si bien que les engins spatiaux sont de plus en plus conçus pour être éliminés en fin de vie.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Sur une orbite circulaire, la gravité fournit la force centripète : v = √(μ/r), avec μ = GM.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Troisième loi de Kepler : T = 2π√(a³/μ). Les orbites plus hautes sont plus lentes et durent plus longtemps.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Une orbite géostationnaire a une période d’un jour sidéral (86164 s) et se situe au-dessus de l’équateur à un rayon d’environ 42164 km.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "Un transfert de Hohmann utilise deux poussées le long d’une ellipse tangente aux deux orbites circulaires ; c’est le transfert à deux impulsions le plus efficace entre orbites circulaires coplanaires.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  },
-  {
-   "type": "tf",
-   "topic": "Orbites",
-   "q": "L’orbite terrestre basse (environ 400 km pour l’ISS), les orbites polaires héliosynchrones pour l’imagerie et l’orbite géostationnaire pour la météo servent chacune des missions différentes.",
-   "why": "C’est écrit dans l’unité.",
-   "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
-   "srcName": "NASA JPL",
-   "ok": true
-  }
- ],
- "cards": [
-  {
-   "f": "Vitesse circulaire",
-   "b": "√(μ/r)."
-  },
-  {
-   "f": "Troisième loi de Kepler",
-   "b": "T = 2π√(a³/μ)."
-  },
-  {
-   "f": "Vis viva",
-   "b": "v² = μ(2/r − 1/a)."
-  },
-  {
-   "f": "Transfert de Hohmann",
-   "b": "Transfert elliptique à deux poussées."
-  },
-  {
-   "f": "GEO",
-   "b": "Période = 1 jour sidéral ; r ≈ 42164 km."
-  },
-  {
-   "f": "Orbite héliosynchrone",
-   "b": "Orbite quasi polaire qui survole chaque lieu à peu près à la même heure locale."
-  },
-  {
-   "f": "Les astronautes flottent parce qu’il n’y a pas de gravité en orbite.",
-   "b": "À 400 km, la gravité vaut environ 89% de sa valeur en surface ; ils sont en chute libre."
-  },
-  {
-   "f": "Pour rattraper un engin spatial devant vous, il suffit d’accélérer.",
-   "b": "Accélérer élève votre orbite et diminue votre vitesse angulaire."
-  },
-  {
-   "f": "Les orbites plus hautes demandent plus de vitesse.",
-   "b": "La vitesse circulaire diminue avec l’altitude, même si atteindre une orbite plus haute demande plus de Δv au total."
-  },
-  {
-   "f": "Trouvez la vitesse et la période d’une orbite circulaire à 400 km d’altitude.",
-   "b": "7.67 km/s et ≈ 92.4 minutes."
-  },
-  {
-   "f": "Trouver le rayon géostationnaire.",
-   "b": "≈ 42164 km du centre de la Terre (environ 35786 km au-dessus de l’équateur)."
-  },
-  {
-   "f": "Trouvez le Δv de Hohmann d’une orbite circulaire de 300 km au rayon géostationnaire.",
-   "b": "Total ≈ 3.90 km/s ; transfert ≈ 5.27 heures (sans changement de plan)."
-  },
-  {
-   "f": "Trouvez v pour une orbite circulaire à r = 7000 km.",
-   "b": "√(3.986 × 10¹⁴/7 × 10⁶) ≈ 7,546 m/s."
-  },
-  {
-   "f": "Si le rayon de l’orbite quadruple, comment la période change-t-elle ?",
-   "b": "T ∝ r^(3/2) : 8 fois plus longue."
-  },
-  {
-   "f": "Pourquoi de nombreux satellites météo sont-ils géostationnaires ?",
-   "b": "Ils restent au-dessus d’un même point et peuvent imager en continu le même hémisphère."
-  },
-  {
-   "f": "Sur une orbite circulaire, la gravité fournit la force centripète",
-   "b": "v = √(μ/r), avec μ = GM."
-  },
-  {
-   "f": "Une orbite géostationnaire a une période d’un jour sidéral (____s) et se situe au-dessus de l’équateur à un rayon d’environ 42164 km.",
-   "b": "Une orbite géostationnaire a une période d’un jour sidéral (86164 s) et se situe au-dessus de l’équateur à un rayon d’environ 42164 km."
-  },
-  {
-   "f": "Un transfert de Hohmann utilise deux poussées le long d’une ellipse tangente aux deux orbites circulaires ; c’est le transfert à deux impulsions le plus efficace entre orbites circulaires coplanaires.",
-   "b": "C’est écrit dans l’unité."
-  },
-  {
-   "f": "L’orbite terrestre basse (environ ____km pour l’ISS), les orbites polaires héliosynchrones pour l’imagerie et l’orbite géostationnaire pour la météo servent chacune des missions différentes.",
-   "b": "L’orbite terrestre basse (environ 400 km pour l’ISS), les orbites polaires héliosynchrones pour l’imagerie et l’orbite géostationnaire pour la météo servent chacune des missions différentes."
-  },
-  {
-   "f": "Les orbites demandent aussi du soin",
-   "b": "les débris menacent ces missions, si bien que les engins spatiaux sont de plus en plus conçus pour être éliminés en fin de vie."
-  }
- ]
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Vitesse et période",
+      "q": "La vitesse sur une orbite circulaire de rayon r est…",
+      "why": "La gravité fournit la force centripète : μ/r² = v²/r.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "μr",
+        "√(μ/r)",
+        "μ/r²",
+        "√(gh)"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse et période",
+      "q": "Un engin spatial en orbite circulaire à 400 km d’altitude fait le tour de la Terre toutes les…",
+      "why": "T = 2π√(r³/μ), soit environ 92.4 minutes.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "24 heures",
+        "9 minutes",
+        "92 minutes",
+        "12 heures"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts",
+      "q": "Un transfert de Hohmann utilise…",
+      "why": "L’une fait entrer sur l’ellipse de transfert, l’autre en fait sortir.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "une seule impulsion",
+        "dix impulsions",
+        "aucune impulsion",
+        "deux impulsions"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "La période d’une orbite géostationnaire est…",
+      "why": "86 164 s, le temps que met la Terre à faire un tour par rapport aux étoiles.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "une heure",
+        "un mois",
+        "un an",
+        "un jour sidéral"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Gravité",
+      "q": "Pourquoi les astronautes flottent-ils dans une station spatiale à 400 km d’altitude ?",
+      "why": "Ils sont en chute libre en permanence.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "Il n’y a pas de gravité à cette altitude",
+        "La pression de l’air les soulève",
+        "Ils tombent autour de la Terre en même temps que la station",
+        "La gravité de la Lune annule celle de la Terre"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts",
+      "q": "Un engin en orbite circulaire veut en rattraper un autre devant lui sur la même orbite. Que se passe-t-il s’il se contente d’accélérer ?",
+      "why": "Un tour prend plus de temps sur une orbite plus haute.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "Il le rattrape aussitôt",
+        "Il monte sur une orbite plus haute et prend du retard",
+        "Il descend sur une orbite plus basse et prend du retard",
+        "Il reste sur la même orbite"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse et période",
+      "q": "Comparez deux orbites circulaires autour de la Terre. Sur la plus haute, un satellite se déplace…",
+      "why": "v = √(μ/r) diminue quand r augmente.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "plus lentement",
+        "plus vite",
+        "à la même vitesse",
+        "vers l’arrière"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse et période",
+      "q": "Le rayon d’une orbite devient 4 fois plus grand. Sa période devient…",
+      "why": "T croît comme r^(3/2), et 4^(3/2) = 8.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "2 fois plus longue",
+        "8 fois plus longue",
+        "4 fois plus longue",
+        "16 fois plus longue"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Vitesse et période",
+      "q": "Le rayon d’une orbite circulaire devient 4 fois plus grand. La vitesse orbitale vaut alors…",
+      "why": "v = √(μ/r), et √(1/4) = 1/2.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "deux fois sa valeur d’avant",
+        "le quart de sa valeur d’avant",
+        "4 fois sa valeur d’avant",
+        "la moitié de sa valeur d’avant"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "Pourquoi beaucoup de satellites météo sont-ils en orbite géostationnaire ?",
+      "why": "Ils tournent avec la Terre, un tour par jour sidéral.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "Ils restent au-dessus d’un même lieu et l’observent en permanence",
+        "Ils passent au-dessus des deux pôles chaque heure",
+        "Ils volent assez bas pour toucher les nuages",
+        "Ils n’y ont pas besoin d’énergie"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "Les satellites Landsat utilisent une orbite héliosynchrone. Qu’apporte-t-elle à leurs images ?",
+      "why": "Les changements des forêts, des cultures et des glaces ressortent alors.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "La vue d’une seule ville",
+        "Des images uniquement de nuit",
+        "Un éclairage semblable à chaque passage",
+        "De la couleur sans lumière du Soleil"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "Pourquoi les concepteurs prévoient-ils ce que devient un satellite en fin de vie ?",
+      "why": "Un satellite en orbite basse peut être redescendu pour se consumer ; d’autres rejoignent une orbite de rebut.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "Pour qu’il puisse devenir une nouvelle planète",
+        "Parce que les satellites ne cessent jamais de fonctionner",
+        "Pour qu’il ne devienne pas un débris qui en menace d’autres",
+        "Pour rendre le lancement moins cher le jour même"
+      ],
+      "ok": 2
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "Un satellite géostationnaire se trouve au-dessus…",
+      "why": "Seule une orbite dans le plan de l’équateur le maintient au-dessus d’un même point.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "de l’équateur",
+        "du pôle Nord",
+        "de n’importe quelle latitude",
+        "du tropique du Cancer"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "mc",
+      "topic": "Gravité",
+      "q": "Par rapport à la surface (à 6 371 km du centre de la Terre), quelle est l’intensité de la gravité à 400 km d’altitude ?",
+      "why": "(6 371/6 771)² = 0.89.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "0 % de sa valeur en surface",
+        "Environ 40 % de sa valeur en surface",
+        "Environ 111 % de sa valeur en surface",
+        "Environ 89 % de sa valeur en surface"
+      ],
+      "ok": 3
+    },
+    {
+      "type": "mc",
+      "topic": "Orbites utilisées",
+      "q": "La Station spatiale internationale, à environ 400 km d’altitude, est en…",
+      "why": "Les satellites géostationnaires sont environ 90 fois plus hauts.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "orbite géostationnaire",
+        "orbite terrestre basse",
+        "orbite autour de la Lune",
+        "orbite autour du Soleil, loin de la Terre"
+      ],
+      "ok": 1
+    },
+    {
+      "type": "mc",
+      "topic": "Transferts",
+      "q": "Un transfert de Hohmann va d’une orbite circulaire de rayon 6 678 km à une autre de 42 164 km autour de la Terre (μ = 3.986 × 10¹⁴ m³/s²). Combien de temps dure le transfert lui-même ?",
+      "why": "La moitié de la période d’une ellipse avec a = 24 421 km : π√(a³/μ) = 5.3 heures.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "opts": [
+        "5.3 heures",
+        "10.5 heures",
+        "1.5 heure",
+        "24 heures"
+      ],
+      "ok": 0
+    },
+    {
+      "type": "num",
+      "topic": "Vitesse et période",
+      "q": "Trouvez la vitesse d’une orbite circulaire à 400 km au-dessus de la Terre. Prenez r = 6 778 km et μ = 3.986 × 10¹⁴ m³/s², et donnez votre réponse en km/s.",
+      "why": "√(3.986 × 10¹⁴/6 778 000) = 7 670 m/s = 7.67 km/s.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "ok": 7.67,
+      "tol": 0.03,
+      "unit": "km/s"
+    },
+    {
+      "type": "num",
+      "topic": "Orbites utilisées",
+      "q": "Trouvez le rayon d’une orbite géostationnaire à partir de T = 86 164 s et μ = 3.986 × 10¹⁴ m³/s². Donnez votre réponse en km.",
+      "why": "r = (μT²/(4π²))^(1/3) = 42 164 km du centre de la Terre.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "ok": 42164,
+      "tol": 150,
+      "unit": "km"
+    },
+    {
+      "type": "num",
+      "topic": "Transferts",
+      "q": "Trouvez le Δv total d’un transfert de Hohmann d’une orbite circulaire de rayon 6 678 km à une autre de rayon 42 164 km autour de la Terre. Prenez μ = 3.986 × 10¹⁴ m³/s² et donnez votre réponse en km/s.",
+      "why": "2.43 km/s au début et 1.47 km/s à la fin : 3.9 km/s, sans changement de plan orbital.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "ok": 3.9,
+      "tol": 0.05,
+      "unit": "km/s"
+    },
+    {
+      "type": "num",
+      "topic": "Vitesse et période",
+      "q": "Trouvez la vitesse d’une orbite circulaire autour de la Terre avec r = 7 000 km. Prenez μ = 3.986 × 10¹⁴ m³/s² et donnez votre réponse en m/s.",
+      "why": "√(3.986 × 10¹⁴/7 000 000) = 7 546 m/s.",
+      "src": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "srcName": "NASA JPL",
+      "ok": 7546,
+      "tol": 40,
+      "unit": "m/s"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Vitesse sur une orbite circulaire",
+      "b": "v = √(μ/r)."
+    },
+    {
+      "f": "Troisième loi de Kepler",
+      "b": "T = 2π√(a³/μ)."
+    },
+    {
+      "f": "Équation de la vis viva",
+      "b": "v² = μ(2/r − 1/a)."
+    },
+    {
+      "f": "μ pour la Terre",
+      "b": "GM = 3.986 × 10¹⁴ m³/s²."
+    },
+    {
+      "f": "Transfert de Hohmann",
+      "b": "Deux impulsions le long d’une ellipse qui touche les deux orbites circulaires."
+    },
+    {
+      "f": "Orbite géostationnaire",
+      "b": "Au-dessus de l’équateur, un tour par jour sidéral, à 42 164 km du centre de la Terre."
+    },
+    {
+      "f": "Altitude d’un satellite géostationnaire",
+      "b": "Environ 35 786 km au-dessus de l’équateur."
+    },
+    {
+      "f": "Jour sidéral",
+      "b": "86 164 s : un tour de la Terre par rapport aux étoiles."
+    },
+    {
+      "f": "Orbite héliosynchrone",
+      "b": "Une orbite presque polaire qui franchit chaque latitude à peu près à la même heure solaire locale."
+    },
+    {
+      "f": "Orbite terrestre basse",
+      "b": "Les orbites les plus proches de la Terre. La Station spatiale est à environ 400 km d’altitude."
+    },
+    {
+      "f": "Chute libre",
+      "b": "Un mouvement sous la seule action de la gravité. C’est pourquoi les astronautes flottent."
+    },
+    {
+      "f": "Gravité à 400 km d’altitude",
+      "b": "Environ 89 % de sa valeur en surface."
+    },
+    {
+      "f": "Vitesse orbitale à 400 km d’altitude",
+      "b": "Environ 7.67 km/s, un tour en 92 minutes environ."
+    },
+    {
+      "f": "Rayon 4 fois plus grand : période",
+      "b": "8 fois plus longue."
+    },
+    {
+      "f": "Rayon 4 fois plus grand : vitesse",
+      "b": "Deux fois plus lente."
+    },
+    {
+      "f": "Accélérer sur une orbite circulaire",
+      "b": "Cela élève l’orbite et allonge la période."
+    },
+    {
+      "f": "Transfert de Hohmann de 300 km à l’orbite géostationnaire",
+      "b": "Environ 3.9 km/s de Δv et 5.3 heures."
+    },
+    {
+      "f": "Débris orbitaux",
+      "b": "Satellites morts et fragments qui menacent les engins en service."
+    },
+    {
+      "f": "Le demi-grand axe a",
+      "b": "La moitié du plus grand diamètre d’une ellipse. Pour un cercle, c’est le rayon."
+    },
+    {
+      "f": "Pourquoi Landsat retrouve le même éclairage",
+      "b": "Les vrais changements au sol ressortent alors d’une image à l’autre."
+    }
+  ]
 }

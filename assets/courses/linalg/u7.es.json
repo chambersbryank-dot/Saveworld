@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Al intercambiar dos filas, el determinante se multiplica por…",
+      "opts": [
+        "0",
+        "1",
+        "−1",
+        "2"
+      ],
+      "ok": 2,
+      "why": "El signo se invierte.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Si det A = 0, A es…",
+      "opts": [
+        "ortogonales",
+        "singular",
+        "simétrica",
+        "la identidad"
+      ],
+      "ok": 1,
+      "why": "La matriz no es invertible.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "El determinante de una matriz triangular es…",
+      "opts": [
+        "la traza",
+        "el producto de la diagonal",
+        "cero",
+        "la suma de la diagonal"
+      ],
+      "ok": 1,
+      "why": "El desarrollo puede hacerse siguiendo la diagonal.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Una transformación con det = 3 multiplica las áreas por un factor de…",
+      "opts": [
+        "1/3",
+        "3",
+        "9",
+        "√3"
+      ],
+      "ok": 1,
+      "why": "|det A|.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1"
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Cuál es el determinante de [[2, 5], [1, 3]]?",
+      "ok": 3,
+      "why": "Los productos de las diagonales son 6 y 5, así que la diferencia es 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "11",
+        "−1",
+        "6",
+        "1"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Cuál es el determinante de [[3, 1], [0, −2]]?",
+      "ok": 0,
+      "why": "El determinante de una matriz triangular es el producto de las entradas de su diagonal.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "−6",
+        "6",
+        "1",
+        "−5"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Qué determinante se obtiene al intercambiar dos filas de una matriz con determinante 7?",
+      "ok": 2,
+      "why": "Un intercambio de filas invierte el signo.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "0",
+        "1/7",
+        "−7",
+        "7"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Si det A = 3 y una fila se multiplica por 4, ¿cuál es el nuevo determinante?",
+      "ok": 3,
+      "why": "Al multiplicar una fila por un escalar, el determinante se multiplica por ese escalar.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "3",
+        "7",
+        "48",
+        "12"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Qué efecto tiene en el determinante sumar a una fila el triple de otra?",
+      "ok": 0,
+      "why": "Sumar a una fila un múltiplo de otra conserva el determinante.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "No lo cambia",
+        "Lo multiplica por 3",
+        "Invierte su signo",
+        "Lo convierte en cero"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Para una matriz 2 × 2 con determinante −2, ¿cuánto vale det(3A)?",
+      "ok": 0,
+      "why": "Escalar ambas filas multiplica el determinante por 3².",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "−18",
+        "−6",
+        "18",
+        "−9"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Si det A = 5 y det B = −2, ¿cuánto vale det(AB)?",
+      "ok": 2,
+      "why": "El determinante de un producto de matrices cuadradas es el producto de sus determinantes.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "10",
+        "−3",
+        "−10",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Cuánto vale det(Aᵀ) si det A = −3?",
+      "ok": 3,
+      "why": "La transposición no cambia el determinante.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "3",
+        "0",
+        "1/3",
+        "−3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Si det A = −1/2, ¿cuánto vale det(A⁻¹)?",
+      "ok": 3,
+      "why": "El producto de det A por det(A⁻¹) es 1.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "2",
+        "−1/2",
+        "1/2",
+        "−2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Qué signo corresponde al cofactor de la fila 2 y la columna 3?",
+      "ok": 0,
+      "why": "El factor de signo es (−1) elevado a 2 + 3, que es un exponente impar.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "Negativo",
+        "Positivo",
+        "Cero",
+        "Lo determinan las entradas de la matriz"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Por qué conviene desarrollar el determinante por una fila con muchos ceros?",
+      "ok": 1,
+      "why": "Las entradas de la fila elegida multiplican a sus cofactores correspondientes.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "El orden de las filas deja de importar",
+        "Cada factor nulo elimina un término",
+        "Desaparecen los signos de los cofactores",
+        "Los menores se convierten en inversas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Una transformación del plano tiene determinante −4. ¿Cómo cambia el área de una región de 3 unidades cuadradas?",
+      "ok": 2,
+      "why": "Multiplica el área por 4; el signo negativo solo indica la orientación.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "Da un área de 3/4 de unidad cuadrada",
+        "Conserva tanto el área como la orientación",
+        "Da un área de 12 unidades cuadradas e invierte la orientación",
+        "Da un área de −12 unidades cuadradas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Qué implica det A = 0 para una matriz cuadrada?",
+      "ok": 3,
+      "why": "Una matriz cuadrada singular tiene un rango inferior a su dimensión.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "Tiene una matriz inversa",
+        "Todas sus entradas son cero",
+        "Su transpuesta cambia el signo del determinante",
+        "Su transformación lineal pierde al menos una dimensión del espacio de entrada"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "En la regla de Cramer para x₂, ¿qué columna se sustituye por b?",
+      "ok": 0,
+      "why": "En el numerador se sustituye la columna asociada a la incógnita buscada.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "La segunda columna de coeficientes",
+        "La primera columna de coeficientes",
+        "La segunda fila",
+        "La última columna, sea cual sea la variable"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "¿Cuál es el volumen del paralelepípedo generado por (1, 0, 0), (0, 4, 0) y (0, 0, −2)?",
+      "ok": 1,
+      "why": "El volumen es el valor absoluto del determinante 1 × 4 × (−2).",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "2 unidades cúbicas",
+        "8 unidades cúbicas",
+        "−8 unidades cúbicas",
+        "7 unidades cúbicas"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Determinantes: propiedades, cofactores, regla de Cramer y volumen",
+      "q": "Si det A no es cero, ¿cuántas soluciones tiene Ax = b para cada b?",
+      "ok": 2,
+      "why": "A es invertible y x = A⁻¹b.",
+      "src": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "srcName": "Georgia Tech Interactive Linear Algebra, 4.1",
+      "opts": [
+        "Ninguna o infinitas",
+        "Exactamente dos",
+        "Exactamente una",
+        "Cero"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "det 2 × 2",
+      "b": "ad − bc"
+    },
+    {
+      "f": "Invertibilidad",
+      "b": "det A ≠ 0."
+    },
+    {
+      "f": "Regla del producto",
+      "b": "det(AB) = det A det B."
+    },
+    {
+      "f": "Intercambio de filas",
+      "b": "Cambia el signo."
+    },
+    {
+      "f": "Regla de Cramer",
+      "b": "xᵢ = det Bᵢ/det A."
+    },
+    {
+      "f": "Factor de área",
+      "b": "|det A|."
+    },
+    {
+      "f": "Dominio del determinante",
+      "b": "En este curso, el determinante se define para matrices cuadradas."
+    },
+    {
+      "f": "Menor",
+      "b": "Determinante de la submatriz que queda al eliminar una fila y una columna."
+    },
+    {
+      "f": "Cofactor",
+      "b": "Un menor multiplicado por (−1) elevado a la suma de los índices de fila y columna."
+    },
+    {
+      "f": "Desarrollo por cofactores",
+      "b": "Suma los productos de las entradas de la fila o columna elegida por sus cofactores correspondientes."
+    },
+    {
+      "f": "Inversión de la orientación",
+      "b": "Una transformación lineal no singular invierte la orientación cuando su determinante es negativo."
+    },
+    {
+      "f": "Conservación de la orientación",
+      "b": "Una transformación lineal no singular conserva la orientación cuando su determinante es positivo."
+    },
+    {
+      "f": "Factor de escala del volumen",
+      "b": "El valor absoluto del determinante es el factor de escala del volumen en n dimensiones de una transformación dada por una matriz cuadrada."
+    },
+    {
+      "f": "Imagen de volumen nulo",
+      "b": "Una matriz singular transforma regiones de dimensión completa en regiones de dimensión menor."
+    },
+    {
+      "f": "Determinante de una matriz triangular",
+      "b": "Producto de las entradas de la diagonal de una matriz cuadrada triangular."
+    },
+    {
+      "f": "Efecto de multiplicar una fila por un escalar",
+      "b": "Al multiplicar una fila por un escalar, el determinante se multiplica por ese factor."
+    },
+    {
+      "f": "Efecto de la sustitución de una fila",
+      "b": "Sumar a una fila un múltiplo de otra no cambia el determinante."
+    },
+    {
+      "f": "Determinante de la transpuesta",
+      "b": "Una matriz y su transpuesta tienen el mismo determinante."
+    },
+    {
+      "f": "Determinante de la inversa",
+      "b": "det(A⁻¹) es el recíproco de det A cuando A es invertible."
+    },
+    {
+      "f": "Multiplicación de toda la matriz por un escalar",
+      "b": "Para una matriz n × n, det(cA) = cⁿ det A."
+    }
+  ]
+}

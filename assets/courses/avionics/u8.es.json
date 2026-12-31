@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Por qué crece el alcance de radio con la altitud?",
+      "opts": [
+        "Las ondas de radio se hacen más fuertes",
+        "La antena ve más lejos sobre la Tierra curva",
+        "La aeronave es más rápida",
+        "El aire está más frío"
+      ],
+      "ok": 1,
+      "why": "La VHF y las frecuencias más altas viajan casi en línea recta.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Alturas de 100 m y 25 m dan un horizonte radioeléctrico de unos…",
+      "opts": [
+        "62 km",
+        "515 km",
+        "6.2 km",
+        "41 km"
+      ],
+      "ok": 0,
+      "why": "4.12 × (10 + 5) = 61.8.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Cuánta pérdida en espacio libre añade duplicar la distancia?",
+      "opts": [
+        "3 dB",
+        "12 dB",
+        "6 dB",
+        "2 dB"
+      ],
+      "ok": 2,
+      "why": "20 log₁₀ 2 = 6.02.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Una frecuencia de 300 MHz tiene una longitud de onda de unos…",
+      "opts": [
+        "1.0 m",
+        "0.1 m",
+        "3.0 m",
+        "10 m"
+      ],
+      "ok": 0,
+      "why": "3 × 10⁸/(3 × 10⁸) = 1.0.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Cuántos dBm son una potencia de 1 W?",
+      "opts": [
+        "10 dBm",
+        "100 dBm",
+        "0 dBm",
+        "30 dBm"
+      ],
+      "ok": 3,
+      "why": "1 W = 1000 mW y 10 log₁₀ 1000 = 30.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Un transmisor envía 40 dBm y la pérdida de trayecto es de 120 dB. Con antenas de 0 dB de ganancia, el receptor obtiene…",
+      "opts": [
+        "−160 dBm",
+        "160 dBm",
+        "−80 dBm",
+        "80 dBm"
+      ],
+      "ok": 2,
+      "why": "40 − 120 = −80.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Un receptor recibe −85 dBm y necesita −95 dBm. El margen de enlace es…",
+      "opts": [
+        "−10 dB",
+        "10 dB",
+        "180 dB",
+        "95 dB"
+      ],
+      "ok": 1,
+      "why": "−85 − (−95) = 10.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Qué hace ADS-B Out?",
+      "opts": [
+        "Pregunta a otras aeronaves su nivel de combustible",
+        "Difunde la posición de la propia aeronave",
+        "Dirige la aeronave",
+        "Imprime un mapa del tiempo"
+      ],
+      "ok": 1,
+      "why": "La posición viene de la navegación por satélite.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Qué aporta ADS-B In a un piloto?",
+      "opts": [
+        "Más potencia de motor",
+        "Una pista más corta",
+        "Un segundo transmisor",
+        "Una vista del tráfico cercano y otra información"
+      ],
+      "ok": 3,
+      "why": "Recibe lo que otros difunden.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "La letra D de ADS-B significa «dependent» (dependiente). ¿De qué fuente se sirve el sistema?",
+      "opts": [
+        "Los datos de navegación de la propia aeronave",
+        "La luz del día",
+        "Un radar en tierra",
+        "Los teléfonos de los pasajeros"
+      ],
+      "ok": 0,
+      "why": "Si la posición a bordo es errónea, el informe también lo es.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "En las normas de EE. UU., ¿qué reglamento nombra el espacio aéreo donde se exige ADS-B Out?",
+      "opts": [
+        "49 CFR 1.1",
+        "14 CFR 91.225",
+        "10 CFR 20",
+        "14 CFR 25.1309"
+      ],
+      "ok": 1,
+      "why": "La FAA lo nombra en su página de ADS-B.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿En qué se diferencia ADS-B de un radar corriente?",
+      "opts": [
+        "No necesita receptor",
+        "Envía pulsos más fuertes",
+        "Funciona solo de noche",
+        "La aeronave informa de su propia posición"
+      ],
+      "ok": 3,
+      "why": "El radar mide la posición desde fuera.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "La FAA atiende más de 44 000 vuelos al día. Promediados en 24 horas, son unos…",
+      "opts": [
+        "1800 por hora",
+        "18 000 por hora",
+        "440 por hora",
+        "180 por hora"
+      ],
+      "ok": 0,
+      "why": "44 000/24 = 1833.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "A un enlace le faltan 3 dB. ¿Qué cambio lo arregla?",
+      "opts": [
+        "Duplicar la frecuencia",
+        "Duplicar la potencia del transmisor",
+        "Reducir a la mitad la ganancia de antena",
+        "Duplicar la distancia"
+      ],
+      "ok": 1,
+      "why": "El doble de potencia son +3 dB.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "A la misma distancia, pasar de 1 GHz a 2 GHz cambia la pérdida en espacio libre en…",
+      "opts": [
+        "−6 dB",
+        "0 dB",
+        "+6 dB",
+        "+3 dB"
+      ],
+      "ok": 2,
+      "why": "La longitud de onda se reduce a la mitad.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Muchas aeronaves comparten una frecuencia y emiten en momentos aleatorios. ¿Qué limita el sistema cuando hay mucho tráfico?",
+      "opts": [
+        "El horizonte se acerca",
+        "La longitud de onda cambia",
+        "Los mensajes se solapan y se pierden",
+        "Las aeronaves se vuelven más pesadas"
+      ],
+      "ok": 2,
+      "why": "Por eso cada aeronave repite su mensaje a menudo.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Los informes de posición de una aeronave a 200 m/s llegan cada 5 s. Entre informes se desplaza…",
+      "opts": [
+        "205 m",
+        "10 km",
+        "1000 m",
+        "40 m"
+      ],
+      "ok": 2,
+      "why": "200 × 5 = 1000.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "¿Por qué podría un sistema de tráfico aéreo mantener algún radar incluso con ADS-B?",
+      "opts": [
+        "Para aumentar la pérdida de trayecto",
+        "Porque el radar no consume energía",
+        "Para calentar las torres",
+        "Como respaldo que no depende de la navegación por satélite"
+      ],
+      "ok": 3,
+      "why": "Los sistemas independientes rara vez fallan juntos.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Un mensaje de 120 bits se envía a 1 Mbit/s. Dura…",
+      "opts": [
+        "1.2 ms",
+        "12 µs",
+        "120 ms",
+        "120 µs"
+      ],
+      "ok": 3,
+      "why": "120/1 000 000 s.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    },
+    {
+      "type": "mc",
+      "topic": "Comunicación y vigilancia: ADS-B",
+      "q": "Un balance de enlace suma ganancias y resta pérdidas porque los decibelios son…",
+      "opts": [
+        "logaritmos de razones",
+        "siempre positivos",
+        "medidos en vatios",
+        "unidades de distancia"
+      ],
+      "ok": 0,
+      "why": "Sumar logaritmos multiplica las razones.",
+      "src": "https://www.faa.gov/air_traffic/technology/adsb",
+      "srcName": "FAA: ADS-B"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Horizonte radioeléctrico",
+      "b": "4.12(√h₁ + √h₂) km, alturas en metros."
+    },
+    {
+      "f": "Pérdida en espacio libre",
+      "b": "20 log₁₀(4πd/λ)."
+    },
+    {
+      "f": "El doble de distancia",
+      "b": "6 dB más de pérdida de trayecto."
+    },
+    {
+      "f": "dBm",
+      "b": "Decibelios respecto a un milivatio."
+    },
+    {
+      "f": "Longitud de onda",
+      "b": "La velocidad de la luz dividida entre la frecuencia."
+    },
+    {
+      "f": "Margen de enlace",
+      "b": "La potencia recibida menos la necesaria, en dB."
+    },
+    {
+      "f": "ADS-B",
+      "b": "Vigilancia dependiente automática por radiodifusión."
+    },
+    {
+      "f": "Quién oye ADS-B Out",
+      "b": "Las estaciones de tierra y las aeronaves con ADS-B In."
+    },
+    {
+      "f": "ADS-B In",
+      "b": "Recibe el tráfico y otra información."
+    },
+    {
+      "f": "Por qué «dependiente»",
+      "b": "Depende de la navegación de la propia aeronave."
+    },
+    {
+      "f": "ADS-B en 1090 MHz: longitud de onda",
+      "b": "0.275 m."
+    },
+    {
+      "f": "Pérdida de trayecto a 1090 MHz en 200 km",
+      "b": "139.2 dB."
+    },
+    {
+      "f": "Horizonte de 10 000 m a una antena a 10 m",
+      "b": "425 km."
+    },
+    {
+      "f": "Visibilidad directa",
+      "b": "La VHF y las frecuencias más altas viajan casi en línea recta."
+    },
+    {
+      "f": "NAS",
+      "b": "El Sistema Nacional del Espacio Aéreo de EE. UU."
+    },
+    {
+      "f": "Potencia recibida en dBm",
+      "b": "Potencia transmitida + ganancias − pérdidas."
+    },
+    {
+      "f": "Carga del canal",
+      "b": "La parte del tiempo en que alguien emite."
+    },
+    {
+      "f": "El doble de potencia",
+      "b": "+3 dB."
+    },
+    {
+      "f": "Tráfico de la FAA, año fiscal 2024",
+      "b": "Más de 44 000 vuelos al día."
+    },
+    {
+      "f": "Ventaja de informes de posición rápidos",
+      "b": "Los virajes y ascensos se ven antes."
+    }
+  ]
+}

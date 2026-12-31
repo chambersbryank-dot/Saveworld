@@ -382,18 +382,20 @@
     });
     return out;
   }
+  function setQueryOption(name, value) {
+    // Compare against existing options; retired or malformed query values are ignored.
+    [].forEach.call(form.querySelectorAll('input[name="' + name + '"]'), function (el) {
+      if (el.value === value) el.checked = true;
+    });
+  }
   function applyQuery() {
     var helpAlias = { donate: 'money', give: 'money', sleeves: 'time', volunteer: 'time' };
     var causeAlias = { earth: 'earth-observation' };
     paramList('cause').forEach(function (v) {
-      v = causeAlias[v] || v;
-      var el = form.querySelector('input[name="cause"][value="' + v + '"]');
-      if (el) el.checked = true;
+      setQueryOption('cause', causeAlias[v] || v);
     });
     paramList('help').forEach(function (v) {
-      v = helpAlias[v] || v;
-      var el = form.querySelector('input[name="help"][value="' + v + '"]');
-      if (el) el.checked = true;
+      setQueryOption('help', helpAlias[v] || v);
     });
     syncValidity();
     syncMail();

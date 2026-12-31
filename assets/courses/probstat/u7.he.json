@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "רמת סמך של ⁦95%⁩ מתארת…",
+      "opts": [
+        "את הסיכוי שהמדגם אקראי",
+        "באיזו תדירות השיטה לוכדת את הערך האמיתי",
+        "את חלק הנתונים שבתוך הרווח",
+        "את הסיכוי שהרווח הזה נכון"
+      ],
+      "ok": 1,
+      "why": "הערך האמיתי קבוע. הרווחים משתנים ממדגם למדגם.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "רווח הוא ⁦40 ± 3⁩. הוא משתרע מ…",
+      "opts": [
+        "40 עד 43",
+        "37 עד 43",
+        "34 עד 46",
+        "38.5 עד 41.5"
+      ],
+      "ok": 1,
+      "why": "החסירו והוסיפו את המרווח.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "עם אותם נתונים, רווח של ⁦99%⁩ בהשוואה לרווח של ⁦95%⁩ הוא…",
+      "opts": [
+        "זהה",
+        "צר יותר",
+        "ממורכז במקום אחר",
+        "רחב יותר"
+      ],
+      "ok": 3,
+      "why": "יותר ביטחון דורש ערך קריטי גדול יותר.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "לממוצע, משתמשים ב־t במקום ב־z כאשר…",
+      "opts": [
+        "σ ידוע במדויק",
+        "n גדול מ־1000",
+        "הנתונים הם פרופורציות",
+        "σ נאמד על ידי s"
+      ],
+      "ok": 3,
+      "why": "ההבדל חשוב בעיקר עבור n קטן.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "למדגם ⁦n = 15⁩. בכמה דרגות חופש משתמש רווח t לממוצע שלו?",
+      "opts": [
+        "⁦13⁩",
+        "⁦15⁩",
+        "⁦16⁩",
+        "⁦14⁩"
+      ],
+      "ok": 3,
+      "why": "⁦n − 1 = 14.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "ככל ש־n גדל, הערך הקריטי t ל־⁦95%⁩…",
+      "opts": [
+        "עולה לקראת 2.776",
+        "יורד לקראת 0",
+        "יורד לקראת 1.96",
+        "נשאר אותו הדבר"
+      ],
+      "ok": 2,
+      "why": "s נעשה אומדן טוב יותר של σ.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "ערך t ל־⁦95%⁩ עם 4 דרגות חופש הוא 2.776. אם ⁦s = 2⁩ ו־⁦n = 5⁩, המרווח הוא בערך…",
+      "opts": [
+        "⁦5.55⁩",
+        "⁦1.11⁩",
+        "⁦2.48⁩",
+        "⁦1.75⁩"
+      ],
+      "ok": 2,
+      "why": "⁦2.776 × 2/√5 = 2.48.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "כדי להקטין מרווח טעות לחצי, קחו…",
+      "opts": [
+        "פי ארבעה נתונים",
+        "חצי מהנתונים",
+        "פי עשרה נתונים",
+        "פי שניים נתונים"
+      ],
+      "ok": 0,
+      "why": "המרווח קטן כמו ⁦1/√n⁩.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "סקר מוצא ⁦52% ± 3% (95%)⁩. מהי הקריאה הטובה ביותר?",
+      "opts": [
+        "הסקר מוטה ב־3%",
+        "הרוב ודאי",
+        "ייתכן שהחלק האמיתי קטן מ־⁦50%⁩",
+        "⁦95%⁩ מהאנשים נשאלו"
+      ],
+      "ok": 2,
+      "why": "⁦49%⁩ עד ⁦55%⁩ כולל ערכים מתחת לחצי.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "מה מרווח הטעות של סקר אינו מכסה?",
+      "opts": [
+        "מדגם שנבחר באופן גרוע",
+        "גודל המדגם",
+        "שגיאת דגימה אקראית",
+        "רמת הסמך"
+      ],
+      "ok": 0,
+      "why": "הוא מניח מדגם אקראי ותשובות כנות.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "איזה p דורש את המדגם הגדול ביותר למרווח נתון?",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦0.01⁩",
+        "⁦0.1⁩",
+        "⁦0.9⁩"
+      ],
+      "ok": 0,
+      "why": "⁦p(1 − p)⁩ הגדול ביותר ב־0.5.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "נוסחת גודל מדגם נותנת ⁦n = 384.2⁩. יש להשתמש ב…",
+      "opts": [
+        "⁦384⁩",
+        "⁦384.2⁩",
+        "⁦385⁩",
+        "⁦380⁩"
+      ],
+      "ok": 2,
+      "why": "עיגול כלפי מטה היה משאיר מרווח מעט רחב מדי.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "הרווח הפשוט לפרופורציה p̂ ⁦± z√⁩(⁦p⁩̂(⁦1 − p⁩̂)/⁦n⁩) אינו אמין כאשר…",
+      "opts": [
+        "n גדול",
+        "p̂ קרוב ל־0.5",
+        "המדגם אקראי",
+        "יש רק מעט הצלחות או כישלונות"
+      ],
+      "ok": 3,
+      "why": "כלל מקובל הוא לפחות 10 מכל סוג.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "NOAA נותנת סיכוי של ⁦70%⁩ שהמספר בעונה ייפול בטווח. בעונות דומות, באיזו תדירות הוא אמור ליפול מחוצה לו?",
+      "opts": [
+        "אף פעם",
+        "פעם 1 מתוך 20",
+        "7 פעמים מתוך 10",
+        "3 פעמים מתוך 10"
+      ],
+      "ok": 3,
+      "why": "⁦1 − 0.70 = 0.30.⁩",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "בונים רווח של ⁦95%⁩ מכל אחד מ־200 מדגמים בלתי תלויים. כמה בערך מחטיאים את הערך האמיתי?",
+      "opts": [
+        "⁦190⁩",
+        "⁦10⁩",
+        "⁦5⁩",
+        "⁦95⁩"
+      ],
+      "ok": 1,
+      "why": "5% מ־200 הם 10.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "רווח של ⁦95%⁩ לעלייה הממוצעת ב־⁦CO₂⁩ הוא 1.93 עד ⁦3.33 ppm⁩ לשנה. נקודת האמצע היא…",
+      "opts": [
+        "⁦1.40⁩",
+        "⁦2.63⁩",
+        "⁦0.70⁩",
+        "⁦3.33⁩"
+      ],
+      "ok": 1,
+      "why": "⁦(1.93 + 3.33)/2 = 2.63⁩, הממוצע המדגמי.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "איזה שינוי מצמצם רווח באותה רמת סמך?",
+      "opts": [
+        "ערך קריטי גבוה יותר",
+        "מדידות פחות משתנות",
+        "פחות קריאות",
+        "s גדול יותר"
+      ],
+      "ok": 1,
+      "why": "המרווח פרופורציונלי ל־s.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "בנתונים שנתיים שעוקבים זה אחר זה מקרוב, ⁦σ/√n⁩ הוא…",
+      "opts": [
+        "קטן מדי",
+        "גדול מדי",
+        "מדויק לגמרי",
+        "שלילי"
+      ],
+      "ok": 0,
+      "why": "ערכים תלויים נושאים פחות מידע ממה שמספרם מרמז.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "הערך הקריטי לרווח z של ⁦90%⁩ הוא…",
+      "opts": [
+        "⁦0.90⁩",
+        "⁦2.576⁩",
+        "⁦1.645⁩",
+        "⁦1.96⁩"
+      ],
+      "ok": 2,
+      "why": "5% נמצאים מעל 1.645 ו־5% מתחת ל־⁦−1.645⁩.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    },
+    {
+      "type": "mc",
+      "topic": "רווחי סמך",
+      "q": "רווח סמך לממוצע אינו אומר לכם…",
+      "opts": [
+        "היכן נמצאים רוב הערכים הבודדים",
+        "עד כמה האומדן מדויק",
+        "את ההשפעה של גודל המדגם",
+        "טווח סביר לממוצע"
+      ],
+      "ok": 0,
+      "why": "הפיזור של ערכים בודדים דורש את s, לא את שגיאת התקן.",
+      "src": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
+      "srcName": "OpenStax Introductory Statistics 2e"
+    }
+  ],
+  "cards": [
+    {
+      "f": "המבנה של רווח סמך",
+      "b": "אומדן ± ערך קריטי × שגיאת תקן."
+    },
+    {
+      "f": "המשמעות של רמת סמך ⁦95%⁩",
+      "b": "כ־⁦95%⁩ מהרווחים שנבנים כך מכילים את הערך האמיתי."
+    },
+    {
+      "f": "מרווח טעות",
+      "b": "ערך קריטי × שגיאת תקן, או חצי מרוחב הרווח."
+    },
+    {
+      "f": "רווח t לממוצע",
+      "b": "x̄ ⁦± t s/√n⁩ עם ⁦n − 1⁩ דרגות חופש."
+    },
+    {
+      "f": "z ל־⁦95%⁩",
+      "b": "⁦1.96.⁩"
+    },
+    {
+      "f": "z ל־⁦90%⁩",
+      "b": "⁦1.645.⁩"
+    },
+    {
+      "f": "z ל־⁦99%⁩",
+      "b": "⁦2.576.⁩"
+    },
+    {
+      "f": "t ל־⁦95%⁩ עם 4 דרגות חופש",
+      "b": "⁦2.776.⁩"
+    },
+    {
+      "f": "t ל־⁦95%⁩ עם 9 דרגות חופש",
+      "b": "⁦2.262.⁩"
+    },
+    {
+      "f": "רווח לפרופורציה",
+      "b": "⁦p̂ ± z√(p̂(1 − p̂)/n).⁩"
+    },
+    {
+      "f": "גודל מדגם לממוצע",
+      "b": "⁦(zσ/E)²⁩, מעוגל כלפי מעלה."
+    },
+    {
+      "f": "גודל מדגם לפרופורציה",
+      "b": "⁦z²p(1 − p)/E²⁩, מעוגל כלפי מעלה."
+    },
+    {
+      "f": "הניחוש הבטוח ביותר ל־p בתכנון",
+      "b": "0.5, שנותן את המדגם הגדול ביותר."
+    },
+    {
+      "f": "ההנחות של רווח t",
+      "b": "נתונים בלתי תלויים, ונורמליים בקירוב כאשר n קטן."
+    },
+    {
+      "f": "יותר ביטחון, אותם נתונים",
+      "b": "רווח רחב יותר."
+    },
+    {
+      "f": "מה רווח סמך אינו מכסה",
+      "b": "הטיה, מדידות גרועות או מדגם לקוי."
+    },
+    {
+      "f": "רווח לעלייה הממוצעת ב־⁦CO₂⁩",
+      "b": "⁦2.63 ± 0.70 ppm⁩ לשנה ב־⁦95%⁩, מחמש שנים."
+    },
+    {
+      "f": "דרגות חופש לממוצע אחד",
+      "b": "⁦n − 1.⁩"
+    },
+    {
+      "f": "המדגם ל־⁦±5%⁩ ב־⁦95%⁩, בלי מושג על p",
+      "b": "⁦385.⁩"
+    },
+    {
+      "f": "קריאת טווח של ⁦70%⁩",
+      "b": "הוא אמור להתקיים בכ־7 מתוך 10 מקרים דומים."
+    }
+  ]
+}

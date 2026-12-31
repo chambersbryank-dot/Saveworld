@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "In a steady glide with no thrust, which force balances drag along the path?",
+      "opts": [
+        "A component of lift",
+        "A component of weight",
+        "The inertia of the air",
+        "Thrust from the wings"
+      ],
+      "ok": 1,
+      "why": "D = W sin γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "For a steady glide, tan γ equals…",
+      "opts": [
+        "D/L",
+        "W/L",
+        "L/D",
+        "L/W"
+      ],
+      "ok": 0,
+      "why": "Divide D = W sin γ by L = W cos γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A glider with L/D = 25 starts from 800 m in still air. It covers about…",
+      "opts": [
+        "25 km",
+        "20 km",
+        "32 km",
+        "3.2 km"
+      ],
+      "ok": 1,
+      "why": "800 × 25 = 20,000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "The greatest still-air glide distance is flown at…",
+      "opts": [
+        "V<sub>mp</sub>",
+        "stall speed",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 2,
+      "why": "V<sub>md</sub> is the speed for (L/D)max.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "The longest time in the air without lift from rising air is found at…",
+      "opts": [
+        "V<sub>A</sub>",
+        "V<sub>mp</sub>",
+        "V<sub>md</sub>",
+        "V<sub>max</sub>"
+      ],
+      "ok": 1,
+      "why": "Sink rate is power required divided by weight, so it is least at V<sub>mp</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A sailplane flies at 36 m/s with L/D = 45. Its sink rate is about…",
+      "opts": [
+        "1.62 m/s",
+        "1.25 m/s",
+        "0.80 m/s",
+        "0.45 m/s"
+      ],
+      "ok": 2,
+      "why": "36/45 = 0.80 m/s.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A glide angle of 2.0° corresponds to an L/D of about…",
+      "opts": [
+        "29",
+        "2",
+        "50",
+        "14"
+      ],
+      "ok": 0,
+      "why": "1/tan 2.0° = 28.6.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "Adding water ballast to a sailplane changes its best glide ratio…",
+      "opts": [
+        "to zero",
+        "hardly at all",
+        "by a factor of 2",
+        "in proportion to weight"
+      ],
+      "ok": 1,
+      "why": "(L/D)max depends on the drag polar, not on weight.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A sailplane 44% heavier has a best-glide speed that is…",
+      "opts": [
+        "20% higher",
+        "44% higher",
+        "20% lower",
+        "the same"
+      ],
+      "ok": 0,
+      "why": "√1.44 = 1.20.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "Why do racing sailplanes carry water ballast on days with strong lift?",
+      "opts": [
+        "To glide at a much better ratio",
+        "To sink more slowly",
+        "To glide at the same ratio but faster",
+        "To lower the stall speed"
+      ],
+      "ok": 2,
+      "why": "The cost is a higher sink rate, which strong lift can pay for.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "In a headwind, the best speed for distance over the ground is…",
+      "opts": [
+        "the stall speed",
+        "slower than V<sub>mp</sub>",
+        "faster than V<sub>md</sub>",
+        "exactly V<sub>md</sub>"
+      ],
+      "ok": 2,
+      "why": "Flying faster cuts the time that the wind has to push the aircraft back.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "Pulling the nose up below best-glide speed makes the glide…",
+      "opts": [
+        "level",
+        "unchanged",
+        "flatter",
+        "steeper"
+      ],
+      "ok": 3,
+      "why": "Induced drag rises, so L/D falls.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "At the same weight and L/D, sink rate at a higher altitude is…",
+      "opts": [
+        "lower, because the air is thinner",
+        "zero above 11 km",
+        "the same at every altitude",
+        "higher, because true airspeed is higher"
+      ],
+      "ok": 3,
+      "why": "w ≈ V/(L/D), and true speed goes as 1/√σ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A glider sinks 1.0 m/s in still air and flies in air that rises at 1.5 m/s. It…",
+      "opts": [
+        "stays level",
+        "sinks at 0.5 m/s",
+        "climbs at 0.5 m/s",
+        "climbs at 2.5 m/s"
+      ],
+      "ok": 2,
+      "why": "Its motion over the ground adds the motion of the air: 1.5 − 1.0 = 0.5.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A powered aircraft with (L/D)max = 17 is at 10 km. In still air it could glide at most about…",
+      "opts": [
+        "58 km",
+        "170 km",
+        "1700 km",
+        "17 km"
+      ],
+      "ok": 1,
+      "why": "10 × 17 = 170 km.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "Best glide ratio in still air can be read from a plot of sink rate against airspeed by…",
+      "opts": [
+        "measuring the area under the curve",
+        "finding the lowest sink rate",
+        "finding the highest speed",
+        "drawing a tangent from the origin"
+      ],
+      "ok": 3,
+      "why": "The tangent gives the smallest w/V, which is the largest L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "The Wright brothers found a glide angle by flying parallel to a dune, because then…",
+      "opts": [
+        "the airspeed equals the wind",
+        "the lift equals the thrust",
+        "the drag becomes zero",
+        "the glide angle equals the slope"
+      ],
+      "ok": 3,
+      "why": "NASA describes this method for their 1900 to 1902 gliders.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A tailwind makes the glide path over the ground…",
+      "opts": [
+        "flatter",
+        "unchanged",
+        "vertical",
+        "steeper"
+      ],
+      "ok": 0,
+      "why": "More ground is covered in the same time.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "A glider weighing 4000 N has a drag of 100 N in a steady glide. Its L/D is about…",
+      "opts": [
+        "40",
+        "400",
+        "100",
+        "4"
+      ],
+      "ok": 0,
+      "why": "For small angles L ≈ W, so 4000/100 = 40.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    },
+    {
+      "type": "mc",
+      "topic": "Gliding Flight",
+      "q": "Which design change lowers the minimum sink rate most directly?",
+      "opts": [
+        "A shorter span",
+        "A higher weight",
+        "A larger C<sub>D0</sub>",
+        "A lower wing loading"
+      ],
+      "ok": 3,
+      "why": "Sink speed goes as √(W/S) for the same drag polar.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/",
+      "srcName": "NASA Glenn: Glide angle"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Glide force balance",
+      "b": "D = W sin γ and L = W cos γ."
+    },
+    {
+      "f": "Glide angle formula",
+      "b": "tan γ = 1/(L/D)."
+    },
+    {
+      "f": "Still-air glide distance",
+      "b": "d = h(L/D)."
+    },
+    {
+      "f": "Sink rate formula",
+      "b": "w ≈ V/(L/D), for small angles."
+    },
+    {
+      "f": "Speed for farthest glide",
+      "b": "V<sub>md</sub>."
+    },
+    {
+      "f": "Speed for longest glide time",
+      "b": "V<sub>mp</sub>."
+    },
+    {
+      "f": "Weight and best glide ratio",
+      "b": "No change; only the speed goes up, as √W."
+    },
+    {
+      "f": "Headwind and glide",
+      "b": "Shorter ground distance; fly somewhat faster than V<sub>md</sub>."
+    },
+    {
+      "f": "Tailwind and glide",
+      "b": "Longer ground distance."
+    },
+    {
+      "f": "Stretching a glide by pulling up",
+      "b": "Does not work below best-glide speed; the path gets steeper."
+    },
+    {
+      "f": "Glide angle at L/D = 40",
+      "b": "1.43°."
+    },
+    {
+      "f": "Glide angle at L/D = 10",
+      "b": "5.71°."
+    },
+    {
+      "f": "Why carry water ballast",
+      "b": "Same glide ratio at a higher speed."
+    },
+    {
+      "f": "Cost of water ballast",
+      "b": "A higher sink rate and stall speed."
+    },
+    {
+      "f": "Wing loading",
+      "b": "Weight divided by wing area, W/S."
+    },
+    {
+      "f": "Tangent on a sink-rate plot",
+      "b": "A tangent from the origin touches at the best-glide speed."
+    },
+    {
+      "f": "Glider in rising air",
+      "b": "Climb rate = air’s upward speed − sink rate."
+    },
+    {
+      "f": "Engine-out glide planning",
+      "b": "Use best-glide speed and keep a margin for turns and wind."
+    },
+    {
+      "f": "Sample airliner glide from 10 km",
+      "b": "166.7 km in still air."
+    },
+    {
+      "f": "C<sub>L</sub> for minimum sink",
+      "b": "√(3C<sub>D0</sub>/K), if the wing can reach it."
+    }
+  ]
+}

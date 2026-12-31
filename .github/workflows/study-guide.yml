@@ -1,0 +1,90 @@
+name: Rebuild a course Study Guide PDF
+
+# Rebuilds a course page's six Study Guide PDFs ("Download PDF") from the pages on this branch and puts them on R2, so
+# no PDF enters the repo and nobody needs the R2 token on their own machine. Added Dec 14 2026 (Calculus II, to the
+# Calculus I #648 standard). Works for any course page whose Download PDF link points at courses/<Page>_Study_Guide*.pdf.
+# - Runs by hand (Actions > Rebuild a course Study Guide PDF > Run workflow, pick a branch, give the page), or on a push
+#   to a branch whose name ends in "study-build" that changes .github/study-build.txt (one line: the page, e.g. Calculus_II.html).
+# - scripts/study-guide-r2.py: headless Chrome print of each language page (every section open), upload only under
+#   content-hashed keys, size checked, then media-manifest.json and the six pages' Download PDF links are updated.
+# - Commits only text results to that branch. Never pushes to main and never deletes anything in R2.
+
+on:
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "Course page (for example Calculus_II.html)"
+        required: true
+  push:
+    branches: ['**study-build']
+    paths: ['.github/study-build.txt']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: study-guide-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      R2_ENDPOINT: https://017fd98a43b32e5e68de9983a419fedf.r2.cloudflarestorage.com
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+
+      - name: Check the R2 credentials are set
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Repo secrets R2_ACCESS_KEY_ID and/or R2_SECRET_ACCESS_KEY are missing."; exit 1
+          fi
+
+      - name: Page
+        id: page
+        env:
+          PAGE_IN: ${{ github.event.inputs.page }}
+        run: |
+          page="$PAGE_IN"
+          [ -n "$page" ] || page="$(grep -vE '^\s*(#|$)' .github/study-build.txt | head -1 | tr -d '[:space:]')"
+          [[ "$page" =~ ^[A-Za-z0-9_]+\.html$ ]] && [ -f "$page" ] || { echo "::error::Bad page '$page'"; exit 1; }
+          echo "page=$page" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Python packages and fonts
+        run: |
+          pip install --quiet pypdf
+          which google-chrome
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core >/dev/null
+
+      - name: Build the PDFs and upload them to R2
+        run: |
+          python3 scripts/study-guide-r2.py "${{ steps.page.outputs.page }}" | tee /tmp/upload.txt
+          { echo "## Study Guide uploads"; echo '```'; cat /tmp/upload.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if grep -q STALE /tmp/upload.txt; then echo "::error::A PDF still has an old film note"; exit 1; fi
+
+      - name: Check the new addresses answer
+        run: |
+          for u in $(grep -o 'courses/[A-Za-z0-9_]*_Study_Guide[a-z_]*\.[0-9a-f]\{12\}\.pdf' /tmp/upload.txt); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -I "https://media.savingplanets.com/$u"); echo "$code $u"
+            [ "$code" = "200" ] || echo "::warning::$u answered $code (the public URL can take a moment)"
+          done
+
+      - name: Commit the results to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/data/media-manifest.json '*.html'
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git diff --cached --stat
+          git commit -q -m "Study Guide PDFs for ${{ steps.page.outputs.page }}: rebuilt on R2, Download PDF links updated (Actions)"
+          git push origin HEAD:${{ github.ref_name }}

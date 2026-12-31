@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "يعتمد انبعاج أويلر لعمود نحيف على…",
+      "opts": [
+        "لون السطح",
+        "E وI والطول الفعال",
+        "إجهاد الخضوع فقط",
+        "الكثافة والطول"
+      ],
+      "ok": 1,
+      "why": "⁦P<sub>cr</sub> = π²EI/(KL)².⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "يُضاعف طول عمود مفصلي الطرفين. يصبح حمل انبعاجه…",
+      "opts": [
+        "ربع ما كان",
+        "ثُمن ما كان",
+        "نصف ما كان",
+        "ضعف ما كان"
+      ],
+      "ok": 0,
+      "why": "يتناسب P<sub>cr</sub> مع ⁦1/L²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "لأطراف مثالية مثبتة ضد الدوران والحركة الجانبية، معامل الطول الفعال K هو…",
+      "opts": [
+        "⁦1⁩",
+        "⁦0.5⁩",
+        "⁦0⁩",
+        "⁦2⁩"
+      ],
+      "ok": 1,
+      "why": "ينبعج العمود عندئذ كعمود مفصلي بنصف الطول.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "عمود مثبت عند القاعدة وحر من الأعلى له ⁦K =⁩…",
+      "opts": [
+        "⁦4⁩",
+        "⁦1⁩",
+        "⁦0.5⁩",
+        "⁦2⁩"
+      ],
+      "ok": 3,
+      "why": "يتصرف كنصف عمود مفصلي أطول بمرتين.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "تغيير عمود من طرفين مفصليين إلى طرفين مثبتين مثاليين يضرب حمل انبعاجه في…",
+      "opts": [
+        "⁦2⁩",
+        "⁦0.25⁩",
+        "⁦4⁩",
+        "⁦16⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/0.5² = 4.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "استبدال سبيكة ألومنيوم بأخرى أمتن لها E نفسه يغير حمل الانبعاج المرن لعمود نحيف بمقدار…",
+      "opts": [
+        "معامل قدره اثنان",
+        "نسبة الكثافتين",
+        "نسبة المتانتين",
+        "لا شيء"
+      ],
+      "ok": 3,
+      "why": "يعتمد الانبعاج المرن على الجساءة لا على المتانة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "يتناسب إجهاد الانبعاج المرن للوح مستوٍ رقيق مع…",
+      "opts": [
+        "⁦b/t⁩",
+        "⁦(b/t)²⁩",
+        "⁦(t/b)²⁩",
+        "⁦t/b⁩"
+      ],
+      "ok": 2,
+      "why": "⁦σ<sub>cr</sub> = kπ²E(t/b)²/(12(1 − ν²)).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "للوح طويل في انضغاط حوافه بسيطة الإسناد، معامل الانبعاج k نحو…",
+      "opts": [
+        "⁦0.5⁩",
+        "⁦4⁩",
+        "⁦12⁩",
+        "⁦1⁩"
+      ],
+      "ok": 1,
+      "why": "هذه أصغر قيمة للوح طويل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "لوح ينبعج عند ⁦40 MPa⁩. إذا زادت سماكته بنسبة ⁦50%⁩، فإنه ينبعج عند…",
+      "opts": [
+        "⁦135 MPa⁩",
+        "⁦40 MPa⁩",
+        "⁦60 MPa⁩",
+        "⁦90 MPa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦40 × 1.5² = 90 MPa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "خفض المسافة بين المقويات الطولية إلى النصف يضرب إجهاد انبعاج الكسوة في…",
+      "opts": [
+        "⁦4⁩",
+        "⁦8⁩",
+        "⁦2⁩",
+        "⁦1/2⁩"
+      ],
+      "ok": 0,
+      "why": "يتناسب مع ⁦1/b²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "بعد أن تنبعج كسوة لوح مقوى انبعاجًا مرنًا بين مقوياته، يستطيع اللوح غالبًا…",
+      "opts": [
+        "أن يصبح أمتن من ذي قبل من كل النواحي",
+        "أن يحمل الشد فقط",
+        "ألا يحمل أي حمل",
+        "أن يحمل مزيدًا من الحمل عبر المقويات الطولية والكسوة المجاورة"
+      ],
+      "ok": 3,
+      "why": "هذه متانة ما بعد الانبعاج.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "نصف قطر التدويم لمقطع هو…",
+      "opts": [
+        "⁦I/A⁩",
+        "⁦√(I/A)⁩",
+        "⁦A/I⁩",
+        "⁦√(A/I)⁩"
+      ],
+      "ok": 1,
+      "why": "يقيس مدى بعد المساحة عن المحور.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "مقطع له ⁦I = 9000 mm⁴⁩ و⁦A = 100 mm²⁩. نصف قطر تدويمه نحو…",
+      "opts": [
+        "⁦3.0 mm⁩",
+        "⁦95 mm⁩",
+        "⁦90 mm⁩",
+        "⁦9.5 mm⁩"
+      ],
+      "ok": 3,
+      "why": "⁦√(9000/100) = 9.49 mm.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "عمود له ⁦KL = 0.6 m⁩ و⁦r = 6 mm⁩. نحافته…",
+      "opts": [
+        "⁦1000⁩",
+        "⁦10⁩",
+        "⁦100⁩",
+        "⁦3.6⁩"
+      ],
+      "ok": 2,
+      "why": "⁦600/6 = 100.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "تتوقع صيغة أويلر متانة أكبر من الحقيقة عندما يكون العمود…",
+      "opts": [
+        "قصيرًا وسميكًا",
+        "محمّلًا ببطء",
+        "مصنوعًا من معدن جاسئ",
+        "طويلًا ونحيفًا"
+      ],
+      "ok": 0,
+      "why": "عندئذ يحدث الخضوع أو الانبعاج الموضعي أولًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "أفضل وصف للانبعاج أنه…",
+      "opts": [
+        "فقدان للاستقرار",
+        "النمو البطيء لشق",
+        "انصهار عند السطح",
+        "تغير كيميائي"
+      ],
+      "ok": 0,
+      "why": "يتوقف الشكل المستقيم عن الاستقرار تحت الحمل.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "ينبعج العمود حول المحور الذي له…",
+      "opts": [
+        "أكبر E",
+        "أصغر I، إذا كان تثبيت الأطراف واحدًا للمحورين",
+        "أكبر I",
+        "أطول اسم"
+      ],
+      "ok": 1,
+      "why": "يُبلغ الحمل الحرج الأقل أولًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "عمود مفصلي ينبعج عند ⁦12 kN⁩. بنصف الطول ينبعج عند…",
+      "opts": [
+        "⁦24 kN⁩",
+        "⁦96 kN⁩",
+        "⁦48 kN⁩",
+        "⁦6 kN⁩"
+      ],
+      "ok": 2,
+      "why": "⁦12 × 2² = 48 kN.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "الانحناءات الأولية الصغيرة في عمود حقيقي عادةً…",
+      "opts": [
+        "ترفع الحمل الذي يستطيع حمله",
+        "لا أثر لها إطلاقًا",
+        "تخفض الحمل الذي يستطيع حمله",
+        "تغير كثافته"
+      ],
+      "ok": 2,
+      "why": "يزداد الانحناء تحت الحمل ويضيف إجهاد انحناء.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    },
+    {
+      "type": "mc",
+      "topic": "انبعاج الأعمدة والمقويات الطولية والألواح",
+      "q": "لماذا تحتاج أغطية الجناح العلوية عادةً إلى مقويات طولية متقاربة؟",
+      "opts": [
+        "تكون في انضغاط أثناء الطيران العادي",
+        "يجب أن تحمل الطلاء",
+        "تكون في شد أثناء الطيران العادي",
+        "لا تحمل أي حمل"
+      ],
+      "ok": 0,
+      "why": "يمكن للانضغاط أن يبعج الكسوة الرقيقة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+      "srcName": "OpenStax University Physics Volume 1, 12.3 Stress, strain and elastic modulus"
+    }
+  ],
+  "cards": [
+    {
+      "f": "حمل انبعاج أويلر",
+      "b": "⁦P<sub>cr</sub> = π²EI/(KL)².⁩"
+    },
+    {
+      "f": "K لطرفين مفصليين",
+      "b": "⁦1.⁩"
+    },
+    {
+      "f": "K لطرفين مثبتين مثاليين",
+      "b": "⁦0.5.⁩"
+    },
+    {
+      "f": "K لعمود كابولي",
+      "b": "⁦2.⁩"
+    },
+    {
+      "f": "الطول الفعال",
+      "b": "⁦KL.⁩"
+    },
+    {
+      "f": "النحافة",
+      "b": "⁦KL/r.⁩"
+    },
+    {
+      "f": "نصف قطر التدويم",
+      "b": "⁦r = √(I/A).⁩"
+    },
+    {
+      "f": "إجهاد أويلر",
+      "b": "⁦π²E/(KL/r)².⁩"
+    },
+    {
+      "f": "إجهاد انبعاج اللوح",
+      "b": "⁦kπ²E(t/b)²/(12(1 − ν²)).⁩"
+    },
+    {
+      "f": "k للوح طويل بسيط الإسناد",
+      "b": "نحو 4 في الانضغاط."
+    },
+    {
+      "f": "ما لا يعتمد عليه الانبعاج المرن",
+      "b": "المتانة."
+    },
+    {
+      "f": "نصف طول العمود",
+      "b": "أربعة أضعاف حمل الانبعاج."
+    },
+    {
+      "f": "ضعف سماكة الكسوة",
+      "b": "أربعة أضعاف إجهاد انبعاج اللوح."
+    },
+    {
+      "f": "متانة ما بعد الانبعاج",
+      "b": "الحمل المحمول بعد انبعاج الكسوة."
+    },
+    {
+      "f": "مجال الشد",
+      "b": "شد قطري يسمح لعصب منبعج بمواصلة حمل القص."
+    },
+    {
+      "f": "متى تفشل صيغة أويلر",
+      "b": "في الأعمدة القصيرة السميكة حيث يحدث الخضوع أولًا."
+    },
+    {
+      "f": "عيب أولي",
+      "b": "انحناء أو إزاحة صغيرة تخفض المتانة الحقيقية للعمود."
+    },
+    {
+      "f": "لماذا تفيد الأضلاع المقويات الطولية",
+      "b": "تقصّر الطول الفعال للمقوي الطولي."
+    },
+    {
+      "f": "محور الانبعاج",
+      "b": "المحور ذو أقل حمل حرج."
+    },
+    {
+      "f": "حمل انبعاج المقوي الطولي المثال",
+      "b": "⁦56.6 kN⁩ عند ⁦0.5 m⁩، مفصلي الطرفين."
+    }
+  ]
+}

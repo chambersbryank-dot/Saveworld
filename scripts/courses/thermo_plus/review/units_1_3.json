@@ -1,0 +1,920 @@
+{
+  "1": {
+    "quiz": [
+      [
+        "An insulated, leak-tight cylinder has a movable piston. How should the gas be classified while the piston moves?",
+        "Closed, but not necessarily isolated",
+        "Open because its volume changes",
+        "Isolated because it is insulated",
+        "Open because energy can cross",
+        "No mass crosses the gas boundary, but work can pass through the moving piston."
+      ],
+      [
+        "For water flowing steadily through a garden nozzle, which boundary choice accounts directly for both inlet and outlet flow?",
+        "A fixed control surface around the nozzle",
+        "A boundary following one fixed parcel of water",
+        "An isolated boundary with no crossings",
+        "A boundary lying only on the inlet face",
+        "A control surface surrounding the nozzle includes the two sections where water crosses it."
+      ],
+      [
+        "A sealed rigid tank is heated through its wall. Which crosses the boundary of its contents?",
+        "Energy as heat, but no mass",
+        "Mass but no energy",
+        "Neither mass nor energy",
+        "Energy as boundary work only",
+        "Heating transfers energy through the wall, but sealing prevents mass transfer and rigidity prevents boundary work."
+      ],
+      [
+        "A uniform sample is split into identical halves without changing its equilibrium state. Which quantity stays the same in each half?",
+        "Density",
+        "Mass",
+        "Total volume",
+        "Total internal energy",
+        "Both mass and volume halve, leaving their ratio, density, unchanged."
+      ],
+      [
+        "A 12 kg water sample occupies 0.012 m³. What is its specific volume?",
+        "0.001 m³/kg",
+        "1 m³/kg",
+        "1000 m³/kg",
+        "0.144 m³/kg",
+        "Divide 0.012 m³ by 12 kg. The reciprocal is its density in kg/m³."
+      ],
+      [
+        "Which pair fixes the state of a single-phase ideal gas when both values are independent?",
+        "Temperature and absolute pressure",
+        "Temperature and its value converted to Celsius",
+        "Pressure and its value converted to pascals",
+        "Total mass and twice total mass",
+        "The equation of state gives specific volume once absolute temperature and pressure are known."
+      ],
+      [
+        "A thermometer separately comes to equilibrium with two samples at the same reading. What follows from the zeroth law?",
+        "The samples are in thermal equilibrium with one another",
+        "The samples have equal internal energies",
+        "The samples have equal pressures",
+        "The samples contain equal masses",
+        "The equal readings establish a common temperature; no other equality follows."
+      ],
+      [
+        "Convert −13.15 °C to kelvin.",
+        "260.00 K",
+        "286.30 K",
+        "13.15 K",
+        "−286.30 K",
+        "Add 273.15 to the Celsius reading."
+      ],
+      [
+        "Air warms from 16 °C to 29 °C. What is the corresponding temperature rise in kelvin?",
+        "13 K",
+        "286.15 K",
+        "302.15 K",
+        "0.0769 K",
+        "The 273.15 offset cancels when subtracting readings."
+      ],
+      [
+        "Two equilibrium temperatures are 27 °C and 127 °C. Which expression correctly gives hotter divided by cooler?",
+        "400.15 ÷ 300.15",
+        "127 ÷ 27",
+        "300.15 ÷ 400.15",
+        "100 ÷ 273.15",
+        "Thermodynamic temperature ratios use absolute temperatures, not the arbitrary Celsius zero."
+      ],
+      [
+        "A tire gauge reads 210 kPa where atmospheric pressure is 98 kPa. What is the absolute pressure?",
+        "308 kPa",
+        "112 kPa",
+        "210 kPa",
+        "98 kPa",
+        "Gauge pressure is the amount above ambient pressure; add ambient pressure."
+      ],
+      [
+        "A force of 900 N is distributed normally over 0.030 m². What mean pressure does it produce?",
+        "30 kPa",
+        "27 kPa",
+        "0.030 kPa",
+        "300 kPa",
+        "Pressure is normal force divided by area: 900 ÷ 0.030 = 30,000 Pa."
+      ],
+      [
+        "Which description best fits a quasi-equilibrium process?",
+        "The system passes through states close enough to equilibrium to assign macroscopic properties",
+        "Pressure and temperature must remain constant through the process",
+        "The final state must equal the initial state",
+        "No energy can cross the boundary",
+        "Near-equilibrium states may change gradually; the model does not require a cycle or isolation."
+      ],
+      [
+        "A system returns to its initial equilibrium state after one cycle. Which change is zero?",
+        "The change in internal energy",
+        "The total work done by the system",
+        "The net heat transferred in",
+        "Every individual energy transfer",
+        "Internal energy is a state property, so its final value equals its initial value even if transfers occurred."
+      ],
+      [
+        "A 20 kg cart moves at 6 m/s. What is its translational kinetic energy?",
+        "360 J",
+        "120 J",
+        "720 J",
+        "60 J",
+        "Use one-half of 20 kg times the square of 6 m/s."
+      ],
+      [
+        "How much gravitational potential energy does a 50 kg object gain when lifted 4.0 m? Use g = 9.8 m/s².",
+        "1.96 kJ",
+        "19.6 kJ",
+        "0.196 kJ",
+        "2.00 kJ",
+        "The increase is 50 × 9.8 × 4.0 = 1960 J."
+      ],
+      [
+        "An energy meter records 0.75 kWh. What is that in kilojoules?",
+        "2700 kJ",
+        "2.7 kJ",
+        "4800 kJ",
+        "270 kJ",
+        "Multiply 0.75 by 3600 kJ/kWh."
+      ],
+      [
+        "A device delivers 240 kJ of useful output from 600 kJ of supplied energy. What is its efficiency?",
+        "40%",
+        "60%",
+        "25%",
+        "250%",
+        "Divide useful output by required input: 240/600 = 0.40."
+      ],
+      [
+        "A thermal power plant's net heat rate is 8530 Btu/kWh. Using 1 kWh ≈ 3412 Btu, what is its net efficiency?",
+        "40%",
+        "25%",
+        "60%",
+        "85.3%",
+        "Express input and net output in the same energy units: 3412/8530 = 0.40."
+      ],
+      [
+        "Two plants deliver the same net electricity. Plant A uses 8000 Btu/kWh and plant B uses 10,000 Btu/kWh. How much less fuel energy does A use than B?",
+        "20% less",
+        "25% less",
+        "2% less",
+        "80% less",
+        "Use B as the baseline: (10,000 − 8000)/10,000 = 0.20."
+      ]
+    ],
+    "cards": [
+      [
+        "Thermodynamic system",
+        "The matter or region chosen for analysis."
+      ],
+      [
+        "Surroundings",
+        "Everything outside the system boundary."
+      ],
+      [
+        "Closed system",
+        "A fixed amount of matter whose boundary allows energy transfer but no mass transfer."
+      ],
+      [
+        "Isolated system",
+        "A model with neither mass transfer nor energy transfer across the boundary."
+      ],
+      [
+        "Control surface",
+        "The boundary of a control volume, across which fluid can enter or leave."
+      ],
+      [
+        "Intensive property",
+        "A property that does not scale with the amount of material in a uniform state."
+      ],
+      [
+        "Extensive property",
+        "An additive property that scales with the amount of material when the state is held fixed."
+      ],
+      [
+        "Specific volume",
+        "Total volume per unit mass; v = V/m, in m³/kg."
+      ],
+      [
+        "Zeroth law of thermodynamics",
+        "Two bodies each in thermal equilibrium with a third are in thermal equilibrium with one another."
+      ],
+      [
+        "Mechanical equilibrium",
+        "A condition without an unbalanced driving force for macroscopic mechanical change."
+      ],
+      [
+        "Absolute temperature",
+        "Temperature measured from absolute zero, commonly in kelvin."
+      ],
+      [
+        "Gauge pressure",
+        "Pressure measured relative to the local atmospheric pressure."
+      ],
+      [
+        "Simple compressible system",
+        "A system modeled without significant electrical, magnetic, surface, or other additional work effects in specifying its equilibrium state."
+      ],
+      [
+        "Internal energy",
+        "Stored energy associated with microscopic motion and interactions, excluding bulk kinetic and gravitational potential energy."
+      ],
+      [
+        "Translational kinetic energy",
+        "Energy associated with bulk motion, ½mu² for mass m at speed u."
+      ],
+      [
+        "Gravitational potential energy change",
+        "Near Earth's surface, the difference mgΔz for constant gravitational acceleration."
+      ],
+      [
+        "Power",
+        "Energy transferred or converted per unit time; one watt is one joule per second."
+      ],
+      [
+        "Net electric generation",
+        "Electricity delivered by a generating plant after subtracting what it uses for its own operations."
+      ],
+      [
+        "Heat rate",
+        "Input energy per unit of net electricity produced, commonly Btu/kWh."
+      ],
+      [
+        "Thermal efficiency of a power plant",
+        "Net electric energy output divided by fuel energy input, with matching units."
+      ]
+    ],
+    "tryits": [
+      [
+        "An irrigation team tracks water as it passes through a pump with one inlet and one outlet. The casing is sealed except at the ports and insulated. Choose a boundary and classify the energy and mass interactions.",
+        "Draw an imaginary surface across both ports and around the casing. Include the drive shaft crossing the surface.",
+        "Use a control volume enclosing the pump. Water and its carried energy enter and leave through the ports. Drive energy enters as shaft work. The insulated casing is modeled as having negligible heat transfer; its sealing does not prevent mass flow at the ports."
+      ],
+      [
+        "A 200 kg cart moving at 5.0 m/s is lifted 3.0 m and comes to rest. Find the changes in kinetic and gravitational potential energy and their sum. Use g = 9.8 m/s².",
+        "Compute each change as final minus initial; convert the results to kJ before adding.",
+        "ΔKE = 0 − ½(200)(5.0²) = −2500 J. ΔPE = (200)(9.8)(3.0) = +5880 J. The net change in these two mechanical storage terms is +3380 J, or +3.38 kJ. No inference about internal energy is needed."
+      ],
+      [
+        "For an illustrative plant delivering 500 kWh, compare fuel input at heat rates of 9750 and 7800 Btu/kWh. Find fuel energy saved, percent saved, and the new net efficiency.",
+        "Multiply each rate by 500 kWh, then compare with the first input. Use 3412 Btu per kWh to calculate efficiency.",
+        "Original input is 4,875,000 Btu; new input is 3,900,000 Btu. Savings are 975,000 Btu, or 20% of original input. New net efficiency is 3412/7800 ≈ 43.7%."
+      ]
+    ],
+    "glossary": [
+      [
+        "System boundary",
+        "Real or imagined surface separating the system from its surroundings."
+      ],
+      [
+        "State",
+        "Condition described by a consistent set of thermodynamic properties."
+      ],
+      [
+        "Path",
+        "The ordered succession of states a system visits during a process."
+      ],
+      [
+        "Cycle",
+        "A process or series of processes that returns a system to its initial state."
+      ],
+      [
+        "Thermal equilibrium",
+        "A condition in which a temperature difference does not drive net heat transfer between bodies in thermal contact."
+      ],
+      [
+        "Quasi-equilibrium process",
+        "A process idealized as a sequence of states arbitrarily close to equilibrium."
+      ],
+      [
+        "Absolute pressure",
+        "Pressure measured relative to a perfect vacuum."
+      ],
+      [
+        "Density",
+        "Mass per unit volume, the reciprocal of specific volume."
+      ],
+      [
+        "Energy conversion efficiency",
+        "Useful energy output divided by the energy required to obtain that output."
+      ]
+    ],
+    "source": [
+      "What is the efficiency of different types of power plants?",
+      "U.S. Energy Information Administration",
+      "https://www.eia.gov/tools/faqs/faq.php?id=107&t=3"
+    ]
+  },
+  "2": {
+    "quiz": [
+      [
+        "Can liquid water and water vapor together count as one pure substance?",
+        "Yes, if both are H₂O with no other chemical constituents",
+        "No, purity requires one phase",
+        "No, vapor is a different chemical species",
+        "Only if the two phases occupy equal volumes",
+        "Purity refers to chemical composition, not the number of phases."
+      ],
+      [
+        "Below the critical point, what does saturation pressure at a specified temperature tell you?",
+        "The pressure at which liquid and vapor of the pure substance can coexist in equilibrium",
+        "The maximum pressure attainable in a liquid",
+        "The pressure of every sample at that temperature",
+        "The pressure below which the ideal-gas law is exact",
+        "At liquid–vapor equilibrium, saturation pressure and saturation temperature are linked."
+      ],
+      [
+        "At a specified pressure, a pure fluid has a saturation temperature of 120 °C. A sample is at 105 °C and in the stable liquid region. How is it classified?",
+        "Compressed liquid",
+        "Saturated vapor",
+        "Superheated vapor",
+        "Saturated liquid–vapor mixture",
+        "The liquid is cooler than the saturation temperature at that pressure."
+      ],
+      [
+        "At a specified pressure, a pure substance boils at 85 °C. What is its stable vapor state at 110 °C called?",
+        "Superheated vapor",
+        "Saturated liquid",
+        "Compressed liquid",
+        "Saturated mixture",
+        "At that pressure the vapor temperature exceeds the saturation temperature."
+      ],
+      [
+        "A rigid vessel contains a pure fluid at a pressure and temperature that match the saturation table. What can those two measurements alone tell you about quality?",
+        "They cannot determine it",
+        "Quality must be 0.50",
+        "Quality must be zero",
+        "Quality must be one",
+        "Pressure and temperature are not independent on the saturation curve. A property such as specific volume can distinguish states there."
+      ],
+      [
+        "A vessel contains 0.30 kg of vapor and 0.90 kg of liquid in equilibrium. What is the quality?",
+        "0.25",
+        "0.30",
+        "0.33",
+        "0.75",
+        "Divide vapor mass by the total, 0.30/(0.30 + 0.90)."
+      ],
+      [
+        "A saturated mixture has a total mass of 8.0 kg and quality 0.125. What is its liquid mass?",
+        "7.0 kg",
+        "1.0 kg",
+        "0.875 kg",
+        "6.0 kg",
+        "The liquid fraction is 1 − 0.125 = 0.875, which gives 7.0 kg."
+      ],
+      [
+        "At a fixed saturation pressure, h of saturated liquid is 300 kJ/kg and h of saturated vapor is 2300 kJ/kg. Find h at quality 0.20.",
+        "700 kJ/kg",
+        "460 kJ/kg",
+        "600 kJ/kg",
+        "1900 kJ/kg",
+        "Weight the two endpoints by their mass fractions: 0.80(300) + 0.20(2300) = 700."
+      ],
+      [
+        "At one saturation pressure, the liquid and vapor specific volumes are 0.002 and 0.502 m³/kg. The mixture specific volume is 0.102 m³/kg. Find its quality.",
+        "0.20",
+        "0.10",
+        "0.40",
+        "0.80",
+        "The fraction of the interval from saturated liquid is (0.102 − 0.002)/(0.502 − 0.002)."
+      ],
+      [
+        "Which liquid–vapor quality value describes saturated vapor at the edge of the mixture region?",
+        "1",
+        "0",
+        "0.50",
+        "An arbitrarily large number",
+        "At the saturated-vapor endpoint, all of the mass is vapor."
+      ],
+      [
+        "How does equilibrium temperature change as a pure liquid boils at a fixed pressure below its critical pressure, before all liquid disappears?",
+        "It stays at the saturation temperature",
+        "It increases steadily while the quality decreases",
+        "It falls in proportion to the liquid fraction",
+        "It equals the critical temperature at every pressure",
+        "The boiling temperature is fixed by pressure while both phases coexist; increasing quality tracks the conversion to vapor."
+      ],
+      [
+        "Within the dome on a standard temperature–specific-volume diagram, what joins the two saturation endpoints at a fixed subcritical temperature?",
+        "A horizontal tie line",
+        "A vertical tie line",
+        "A constant-density curve",
+        "A line representing only compressed liquid",
+        "Temperature is the vertical coordinate, so all equilibrium mixture states at the chosen temperature lie on a horizontal segment."
+      ],
+      [
+        "What happens to the saturated liquid and saturated vapor states as the critical point is approached along the saturation curve?",
+        "Their specific volumes approach the same value",
+        "The saturated vapor density approaches zero",
+        "The vapor quality exceeds one",
+        "Their temperature difference increases",
+        "The liquid and vapor endpoints meet at the critical point."
+      ],
+      [
+        "A single-phase property table at fixed pressure gives y = 320 at 40 °C and y = 380 at 70 °C. What is y at 50 °C by linear interpolation?",
+        "340",
+        "350",
+        "360",
+        "400",
+        "The target is one-third of the interval above 40 °C. Add one-third of 60 to 320."
+      ],
+      [
+        "Which two rows are appropriate for interpolating a superheated-vapor property at a fixed pressure?",
+        "Superheated rows at that pressure bracketing the target temperature",
+        "One subcooled row and one vapor row on opposite sides of saturation",
+        "The most distant temperature rows in the entire table",
+        "Two saturated liquid rows at unrelated pressures",
+        "Interpolate between nearby data in the same phase with the other requested coordinate fixed."
+      ],
+      [
+        "An ideal-gas sample has V = 0.24 m³, R = 0.300 kJ/(kg·K), and T = 320 K. Find its mass at 200 kPa absolute.",
+        "0.50 kg",
+        "2.00 kg",
+        "0.25 kg",
+        "5.00 kg",
+        "m = pV/(RT) = (200 × 0.24)/(0.300 × 320) = 0.50 kg."
+      ],
+      [
+        "A gas has molar mass 28.0 kg/kmol. Use a universal gas constant of 8.314 kJ/(kmol·K). What is the specific gas constant, to three significant figures?",
+        "0.297 kJ/(kg·K)",
+        "3.37 kJ/(kg·K)",
+        "8.31 kJ/(kg·K)",
+        "233 kJ/(kg·K)",
+        "Divide the universal molar constant by molar mass: 8.314/28.0 ≈ 0.297."
+      ],
+      [
+        "An ideal gas in a sealed rigid tank warms from 300 K to 360 K. What happens to its absolute pressure?",
+        "It increases by 20%",
+        "It increases by 60%",
+        "It decreases by 20%",
+        "It stays constant",
+        "Fixed mass and volume give p₂/p₁ = T₂/T₁ = 1.20."
+      ],
+      [
+        "An ideal-gas estimate at a fixed temperature and pressure gives v = 0.80 m³/kg. A table gives an actual v = 0.72 m³/kg. What is Z?",
+        "0.90",
+        "1.11",
+        "0.72",
+        "0.08",
+        "Z = pv/(RT) is the actual specific volume divided by the ideal-gas estimate at the same pressure and temperature."
+      ],
+      [
+        "Which case most calls for checking a real-fluid table instead of assuming Z ≈ 1?",
+        "Dense vapor near saturation",
+        "A very dilute gas far from condensation",
+        "A low-density gas with negligible intermolecular effects",
+        "A gas specifically modeled as ideal",
+        "Near saturation, molecular interactions can make the ideal-gas approximation unreliable."
+      ]
+    ],
+    "cards": [
+      [
+        "Pure substance",
+        "Matter with uniform, fixed chemical composition; more than one phase may be present."
+      ],
+      [
+        "Phase",
+        "A physically homogeneous form of matter, such as liquid or vapor."
+      ],
+      [
+        "Saturation temperature",
+        "Temperature at which liquid and vapor coexist in equilibrium for a specified subcritical pressure."
+      ],
+      [
+        "Saturation pressure",
+        "Pressure at which liquid and vapor coexist in equilibrium for a specified subcritical temperature."
+      ],
+      [
+        "Subcooled liquid",
+        "Liquid below the saturation temperature at its current pressure; also called compressed liquid."
+      ],
+      [
+        "Saturated liquid",
+        "The liquid endpoint of liquid–vapor equilibrium, just before vapor begins to form on heating at fixed pressure."
+      ],
+      [
+        "Saturated vapor",
+        "The vapor endpoint of liquid–vapor equilibrium, just before liquid begins to form on cooling at fixed pressure."
+      ],
+      [
+        "Superheated vapor",
+        "Vapor above the saturation temperature at its current pressure, when such a saturation temperature exists."
+      ],
+      [
+        "Quality",
+        "The vapor mass fraction of a saturated liquid–vapor mixture and its endpoints."
+      ],
+      [
+        "Two-phase lever rule",
+        "A mixture property per unit total mass is the liquid endpoint value plus quality times the difference between vapor and liquid endpoint values."
+      ],
+      [
+        "Vaporization enthalpy",
+        "At a specified saturation state, saturated-vapor specific enthalpy minus saturated-liquid specific enthalpy."
+      ],
+      [
+        "Critical point",
+        "The endpoint of the liquid–vapor coexistence curve, where the two phases cease to be distinct."
+      ],
+      [
+        "Saturation dome",
+        "A region bounded by saturated-liquid and saturated-vapor curves on diagrams such as T–v."
+      ],
+      [
+        "Tie line",
+        "A segment joining the equilibrium liquid and vapor endpoints at one coexistence temperature and pressure."
+      ],
+      [
+        "Linear interpolation",
+        "A local estimate based on assuming the tabulated quantity varies linearly between two bracketing points."
+      ],
+      [
+        "Ideal-gas equation of state",
+        "The relation pv = RT using absolute p and T and a mass-specific R."
+      ],
+      [
+        "Molar mass",
+        "Mass per amount of substance, often expressed in kg/kmol in engineering calculations."
+      ],
+      [
+        "Specific gas constant",
+        "Universal gas constant divided by molar mass in consistent units."
+      ],
+      [
+        "Compressibility factor",
+        "Z = pv/(RT), a dimensionless indicator of how a real gas differs from the ideal-gas relation."
+      ],
+      [
+        "Saturation table selection",
+        "Use a table indexed by the given pressure or temperature; both locate the same coexistence state when units agree."
+      ]
+    ],
+    "tryits": [
+      [
+        "A training tank holds 5.0 kg of liquid and vapor combined, with quality 0.30. For this exercise, use rounded saturated values h(liquid) = 420 kJ/kg and h(vapor) = 2680 kJ/kg. Find vapor mass, mixture specific enthalpy, and total enthalpy.",
+        "Quality weights the vapor term by mass; distinguish kJ/kg from total kJ.",
+        "Vapor mass = 0.30(5.0) = 1.5 kg. Specific enthalpy = 420 + 0.30(2680 − 420) = 1098 kJ/kg. Total enthalpy = 5.0(1098) = 5490 kJ."
+      ],
+      [
+        "At a specified pressure, an illustrative saturation table gives a boiling temperature of 90 °C. A sample is at 105 °C. The same-pressure vapor table gives 2690 kJ/kg at 100 °C and 2730 kJ/kg at 120 °C. Identify the region and estimate h.",
+        "First compare the sampled and saturation temperatures. The bracketing vapor temperatures are 20 K apart.",
+        "The sample is superheated vapor because 105 °C exceeds the boiling temperature at that pressure. It is one-quarter of the way from 100 °C to 120 °C, so h ≈ 2690 + 0.25(2730 − 2690) = 2700 kJ/kg."
+      ],
+      [
+        "A sealed tank contains 0.80 kg of air at 300 K in 0.20 m³. Estimate absolute pressure with the ideal-gas law, then find Z if measured pressure is 345 kPa. Use R = 0.287 kJ/(kg·K).",
+        "Find specific volume or use pV = mRT; at fixed mass, temperature, and volume, Z is measured pressure divided by ideal pressure.",
+        "Ideal p = (0.80)(0.287)(300)/0.20 = 344.4 kPa. Measured Z = 345/344.4 ≈ 1.002. This particular measurement is very close to the ideal-gas estimate."
+      ]
+    ],
+    "glossary": [
+      [
+        "Single-phase state",
+        "A state containing only one phase; two independent intensive properties can specify the state of a simple compressible pure substance."
+      ],
+      [
+        "Liquid–vapor mixture",
+        "A state with both liquid and vapor present together at equilibrium."
+      ],
+      [
+        "Dry saturated vapor",
+        "Vapor at the saturation boundary with no liquid mass remaining."
+      ],
+      [
+        "Latent heat of vaporization",
+        "Energy transferred as heat per unit mass in vaporization at fixed saturation pressure, when pressure–volume work is the only work."
+      ],
+      [
+        "Reference state",
+        "An adopted baseline for tabulated values such as internal energy or enthalpy; use consistent tables when comparing values."
+      ],
+      [
+        "Pressure-indexed steam table",
+        "A water-property table organized using pressure as its reference coordinate."
+      ],
+      [
+        "Extrapolation",
+        "Estimation outside the range covered by nearby table data; less reliable than bracketed interpolation."
+      ],
+      [
+        "Specific enthalpy",
+        "h = u + pv, with internal energy u and flow-work term pv expressed per unit mass."
+      ],
+      [
+        "Real-fluid model",
+        "A property model or table that does not assume pv = RT."
+      ]
+    ],
+    "source": [
+      "Thermophysical Properties of Fluid Systems",
+      "NIST Chemistry WebBook",
+      "https://webbook.nist.gov/chemistry/fluid/"
+    ]
+  },
+  "3": {
+    "quiz": [
+      [
+        "Using Q positive into the system and W positive out, how should heat lost through a tank wall and work done by a motor on the contents be signed?",
+        "Q < 0 and W < 0",
+        "Q > 0 and W > 0",
+        "Q < 0 and W > 0",
+        "Q > 0 and W < 0",
+        "Heat leaves the chosen system and shaft work enters it, so both transfers are negative in the stated convention."
+      ],
+      [
+        "A gas expands quasi-statically from 0.10 to 0.25 m³ at 160 kPa. What is its boundary work, positive by the gas?",
+        "+24 kJ",
+        "−24 kJ",
+        "+40 kJ",
+        "+240 kJ",
+        "Multiply pressure by the volume increase: 160(0.25 − 0.10) = 24 kJ."
+      ],
+      [
+        "A gas is compressed quasi-statically at 180 kPa from 0.35 to 0.15 m³. What is its boundary work, positive by the gas?",
+        "−36 kJ",
+        "+36 kJ",
+        "−63 kJ",
+        "+27 kJ",
+        "The volume change is −0.20 m³, so the work is 180(−0.20) = −36 kJ."
+      ],
+      [
+        "Which statement applies to a rigid, sealed vessel with a working electrical heater inside?",
+        "Boundary work is zero, but electrical work can cross the system boundary",
+        "All energy transfer is impossible",
+        "Electrical work must be zero because no piston moves",
+        "Boundary work is the pressure multiplied by the fixed volume",
+        "Rigidity keeps dV = 0; electrical energy can still enter as work through leads."
+      ],
+      [
+        "Two quasi-static expansions have the same initial and final states. At every intermediate volume, path A has higher pressure than path B. Which has greater boundary work?",
+        "Path A",
+        "Path B",
+        "Both must be equal",
+        "The shapes cannot affect work",
+        "The work of either expansion is the area under its pressure–volume curve; the higher curve gives larger positive work."
+      ],
+      [
+        "A quasi-static path is vertical on a diagram with pressure on the vertical axis and volume on the horizontal axis. What is the boundary work along that segment?",
+        "Zero",
+        "Equal to the pressure change",
+        "Equal to pressure change times the fixed volume",
+        "Equal to the final pV",
+        "A vertical segment has no volume change, so its integral of p dV is zero."
+      ],
+      [
+        "A gas expands by 0.20 m³ while its pressure falls linearly from 220 to 140 kPa. Find the boundary work.",
+        "36 kJ",
+        "72 kJ",
+        "44 kJ",
+        "28 kJ",
+        "Use the trapezoid area: mean pressure 180 kPa times 0.20 m³."
+      ],
+      [
+        "For a quasi-static isothermal ideal-gas expansion, mRT = 90 kJ and the final volume is three times the initial volume. What is the boundary work, to the nearest kJ?",
+        "+99 kJ",
+        "−99 kJ",
+        "+270 kJ",
+        "+180 kJ",
+        "W = mRT ln(V₂/V₁) = 90 ln 3 ≈ 98.9 kJ."
+      ],
+      [
+        "A quasi-static ideal-gas isothermal process has V₂ = V₁/2. How does its work compare with reversing that exact path?",
+        "Same magnitude, opposite sign",
+        "Same magnitude and sign",
+        "Compression has twice the magnitude",
+        "Both works are zero",
+        "Reversal changes the sign of the integral; ln(1/2) = −ln 2."
+      ],
+      [
+        "For a quasi-static polytropic expansion with n = 2, p₁ = 200 kPa, V₁ = 0.10 m³, and V₂ = 0.20 m³, what is p₂?",
+        "50 kPa",
+        "100 kPa",
+        "200 kPa",
+        "800 kPa",
+        "Use p₂ = p₁(V₁/V₂)² = 200(0.5)² = 50 kPa."
+      ],
+      [
+        "Which expression is valid for quasi-static boundary work when pV¹ is constant?",
+        "p₁V₁ ln(V₂/V₁)",
+        "(p₂V₂ − p₁V₁)/(1 − 1)",
+        "p₁(V₂ − V₁) for any endpoints",
+        "Zero because pV is constant",
+        "With exponent one, p is proportional to 1/V, so integration gives a logarithm."
+      ],
+      [
+        "A shaft turns at 600 rpm while applying 12 N·m of torque in the direction of rotation. Approximately how much power does it transmit?",
+        "754 W",
+        "120 W",
+        "7200 W",
+        "75.4 W",
+        "600 rpm = 10 revolutions/s, or 20π rad/s; multiply by 12 N·m."
+      ],
+      [
+        "A 24 V fan motor draws 2.5 A for 4 minutes. How much electrical energy enters the motor?",
+        "14.4 kJ",
+        "0.24 kJ",
+        "60 kJ",
+        "144 kJ",
+        "Power is VI = 60 W; multiply by 240 seconds to obtain 14,400 J."
+      ],
+      [
+        "An insulated paddle wheel transfers work into a fluid, raising its temperature. Is the energy transfer through the shaft classified as heat?",
+        "No, the shaft transfers mechanical work",
+        "Yes, because the fluid warms",
+        "Yes, because the fluid stores heat",
+        "No, because no energy crossed the boundary",
+        "The cause of transfer at the boundary distinguishes heat from work; shaft torque and rotation transmit work."
+      ],
+      [
+        "A plane wall has k = 0.06 W/(m·K), area 5 m², thickness 0.15 m, and a steady 15 K surface temperature difference. What is the conductive heat-transfer rate magnitude?",
+        "30 W",
+        "3 W",
+        "45 W",
+        "4.5 W",
+        "Use kAΔT/L = 0.06(5)(15)/0.15 = 30 W."
+      ],
+      [
+        "In the same steady plane-wall conduction model, both thickness and area are doubled while k and the temperature difference stay fixed. What happens to the rate?",
+        "It stays the same",
+        "It doubles",
+        "It halves",
+        "It quadruples",
+        "Area and thickness appear as a ratio, so the two changes cancel."
+      ],
+      [
+        "A plate at 48 °C is cooled by air at 28 °C. With h = 15 W/(m²·K) and A = 0.40 m², what is the convective rate magnitude?",
+        "120 W",
+        "12 W",
+        "300 W",
+        "600 W",
+        "Use hAΔT = 15(0.40)(20) = 120 W."
+      ],
+      [
+        "Wind increases the convection coefficient at a surface, with surface temperature, air temperature, and exposed area fixed. What happens to the convection rate magnitude?",
+        "It increases",
+        "It decreases",
+        "It does not change",
+        "It must become zero",
+        "The magnitude hA times the absolute temperature difference grows with h under the stated conditions."
+      ],
+      [
+        "Which temperatures belong in a thermal radiation calculation of net exchange proportional to T(surface)⁴ − T(surroundings)⁴?",
+        "Both in kelvin",
+        "Both in Celsius",
+        "The surface in kelvin and the surroundings in Celsius",
+        "Only their temperature difference, raised to the fourth power",
+        "Each fourth power must use an absolute temperature; the difference of fourth powers is not the fourth power of the difference."
+      ],
+      [
+        "Which heat-transfer mechanism can carry energy from sunlight to a collector across a vacuum?",
+        "Radiation",
+        "Convection",
+        "Conduction through air",
+        "Fluid mixing",
+        "Electromagnetic radiation does not require matter to transport energy."
+      ]
+    ],
+    "cards": [
+      [
+        "Heat",
+        "Energy transferred across a system boundary solely because of a temperature difference."
+      ],
+      [
+        "Work",
+        "Energy transfer across a boundary by mechanisms such as mechanical displacement, shaft rotation, or electrical current, rather than solely by a temperature difference."
+      ],
+      [
+        "Heat-and-work sign convention",
+        "In this course heat into the system is positive; work out of the system is positive."
+      ],
+      [
+        "Path function",
+        "A transfer quantity whose value depends on how a process proceeds, not just on the endpoint states."
+      ],
+      [
+        "Boundary work",
+        "Mechanical work associated with a moving system boundary; for quasi-static piston motion it is the integral of p dV."
+      ],
+      [
+        "p–V diagram area",
+        "The area under a pressure–volume path gives work magnitude for a monotonic quasi-static segment; direction determines sign."
+      ],
+      [
+        "Isochoric process",
+        "A constant-volume process; a rigid container cannot exchange moving-boundary work."
+      ],
+      [
+        "Isobaric process",
+        "A constant-pressure process, giving pΔV for quasi-static boundary work."
+      ],
+      [
+        "Isothermal ideal-gas work",
+        "For a quasi-static path at fixed temperature, W = mRT ln(V₂/V₁)."
+      ],
+      [
+        "Polytropic exponent",
+        "The power n in the prescribed path pVⁿ = constant; n = 1 requires the logarithmic work expression."
+      ],
+      [
+        "Shaft power",
+        "Torque times angular speed when torque acts along the rotation axis."
+      ],
+      [
+        "Electrical work at constant voltage and current",
+        "The magnitude of energy transferred is voltage × current × elapsed time."
+      ],
+      [
+        "Conduction",
+        "Heat transfer through a medium without bulk motion being the transport mechanism."
+      ],
+      [
+        "Convection",
+        "Heat transfer between a surface and a fluid, involving diffusion near the surface and bulk motion of the fluid."
+      ],
+      [
+        "Radiation",
+        "Heat transfer by electromagnetic waves."
+      ],
+      [
+        "Thermal conductivity",
+        "Material coefficient k, in W/(m·K), governing conductive heat transfer."
+      ],
+      [
+        "Convection coefficient",
+        "Effective coefficient h, in W/(m²·K), relating convection rate to surface area and the surface-to-fluid temperature difference."
+      ],
+      [
+        "Emissivity",
+        "Dimensionless ratio of radiation emitted by a surface to that of a blackbody at the same temperature."
+      ],
+      [
+        "Thermal resistance of a plane wall",
+        "L/(kA) for steady, one-dimensional conduction with constant thermal conductivity."
+      ],
+      [
+        "Temperature driving difference",
+        "The temperature difference across the material for slab conduction, or between surface and bulk fluid for convection."
+      ]
+    ],
+    "tryits": [
+      [
+        "A reusable air piston expands quasi-statically from 0.20 to 0.50 m³. Pressure falls linearly from 200 to 120 kPa. Compare its work with expanding at 120 kPa over the same volume interval after first dropping pressure at fixed volume.",
+        "The linear p–V segment forms a trapezoid. In the alternate path, the fixed-volume pressure change adds no boundary work.",
+        "Linear path: average pressure 160 kPa times 0.30 m³ gives +48 kJ. Alternate path: zero for the pressure drop, then 120 × 0.30 = +36 kJ. The linear path delivers 12 kJ more boundary work despite identical endpoints."
+      ],
+      [
+        "An air sample is compressed quasi-statically from 0.30 to 0.15 m³, starting at 100 kPa. Model the path as pVⁿ = constant with n = 1.25. Find final pressure and boundary work, with positive work defined as leaving the air.",
+        "First find p₂ from the volume ratio raised to 1.25; then use the polytropic work expression for n ≠ 1.",
+        "p₂ = 100 × [(0.30/0.15) to the power 1.25] ≈ 237.84 kPa. W = [237.84(0.15) − 100(0.30)]/(1 − 1.25) ≈ −22.70 kJ, so 22.70 kJ of boundary work enters the air."
+      ],
+      [
+        "A cold-storage wall has area 12 m², constant k = 0.050 W/(m·K), and a steady 18 K temperature difference across its faces. Compare conductive energy transfer over two hours for insulation thicknesses of 0.12 and 0.18 m.",
+        "Calculate each rate with the same surface temperature difference, and multiply each rate in kW by two hours.",
+        "Thin wall: 0.050(12)(18)/0.12 = 90 W, transferring 0.180 kWh in two hours. Thick wall: 60 W, transferring 0.120 kWh. Under this conduction-only model the thicker wall cuts transfer by 0.060 kWh, or one-third."
+      ]
+    ],
+    "glossary": [
+      [
+        "Quasi-static piston motion",
+        "Movement slow enough for the system pressure to be approximated by a succession of well-defined states."
+      ],
+      [
+        "Expansion",
+        "Increase of system volume, giving positive quasi-static boundary work at positive pressure under the course convention."
+      ],
+      [
+        "Compression",
+        "Decrease of system volume, giving negative quasi-static boundary work at positive pressure under the course convention."
+      ],
+      [
+        "Angular speed",
+        "Rotation rate in radians per second; multiply rpm by 2π/60 to convert."
+      ],
+      [
+        "Torque",
+        "Turning moment; its component along the axis determines the power transferred through a rotating shaft."
+      ],
+      [
+        "Average rate",
+        "Total energy transferred divided by the elapsed time over which transfer occurred."
+      ],
+      [
+        "Steady conduction",
+        "Conduction with a temperature field that does not change with time."
+      ],
+      [
+        "Forced convection",
+        "Convection in which a fan, pump, or other external means drives fluid motion."
+      ],
+      [
+        "Blackbody",
+        "An ideal surface that absorbs all incident radiation and emits the maximum thermal radiation for its temperature."
+      ]
+    ],
+    "source": [
+      "Work, Heat, and Internal Energy",
+      "OpenStax, University Physics Volume 2",
+      "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy"
+    ]
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Qual è la soluzione del modello di Leontief?",
+      "opts": [
+        "x = Ad",
+        "x = (I − A)⁻¹d",
+        "x = A⁻¹d",
+        "x = d − A"
+      ],
+      "ok": 1,
+      "why": "Da x = Ax + d.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Che cosa descrive la colonna j di A?",
+      "opts": [
+        "ciò che vende il settore j",
+        "ciò che acquista il settore j per dollaro di produzione",
+        "la domanda finale",
+        "le emissioni"
+      ],
+      "ok": 1,
+      "why": "Quantità impiegate per unità di produzione.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Come si esprime l’impronta ambientale in un modello esteso?",
+      "opts": [
+        "e·x",
+        "e + x",
+        "det A",
+        "x/e"
+      ],
+      "ok": 0,
+      "why": "Intensità moltiplicata per la produzione, sommata.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Che tipo di operazione è il bilanciamento di un’equazione chimica?",
+      "opts": [
+        "problema non lineare",
+        "sistema lineare omogeneo",
+        "determinante",
+        "problema agli autovalori"
+      ],
+      "ok": 1,
+      "why": "Il conteggio degli atomi dà Ax = 0.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations"
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "In un modello a due settori, a₂₁ = 0.3. Che cosa misura?",
+      "ok": 2,
+      "why": "La riga individua il settore fornitore e la colonna il settore produttore.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "Quantità fornita dal settore 1 per unità di produzione del settore 2",
+        "Produzione totale del settore 1",
+        "Quantità fornita dal settore 2 per unità di produzione del settore 1",
+        "Domanda finale del settore 2"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quale vettore rappresenta la domanda esterna ai settori modellati in x = Ax + d?",
+      "ok": 3,
+      "why": "d indica la domanda finale; Ax rappresenta gli impieghi interni.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "x",
+        "Ax",
+        "x − d",
+        "d"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Se A = 0 nel modello, qual è la produzione lorda x?",
+      "ok": 2,
+      "why": "Non c’è domanda intermedia da aggiungere.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "2d",
+        "−d",
+        "d",
+        "0"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Un settore usa 1/5 della propria produzione come fattore produttivo. Se la domanda finale è di 40 unità, qual è la produzione lorda?",
+      "ok": 3,
+      "why": "Risolvi (1 − 1/5)x = 40.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "32 unità",
+        "40 unità",
+        "48 unità",
+        "50 unità"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Un settore produce 80 unità e ne usa il 25% internamente. Quante ne restano per soddisfare la domanda finale?",
+      "ok": 0,
+      "why": "Gli impieghi interni assorbono 20 unità, lasciandone 60.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "60 unità",
+        "20 unità",
+        "80 unità",
+        "100 unità"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Per un vettore di produzione di esempio di (10, 30) tonnellate e intensità d’impronta corrispondenti di (1, 2) kg per tonnellata, qual è l’impronta totale?",
+      "ok": 2,
+      "why": "Pondera le produzioni dei settori: 10 × 1 + 30 × 2 = 70.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "80 kg",
+        "50 kg",
+        "70 kg",
+        "40 kg"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quale operazione ricava dal vettore di produzione un’impronta scalare con due diverse intensità settoriali?",
+      "ok": 3,
+      "why": "La quantità di ciascun settore è moltiplicata per la propria intensità.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "Aggiungere i due vettori",
+        "Dividere per la somma delle produzioni",
+        "Calcolare il determinante del vettore di produzione",
+        "Calcolarne il prodotto scalare con il vettore delle intensità"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "In un nodo entrano portate di 12 e 8 L/s e ne escono due note di 5 e 7 L/s. In assenza di accumulo, qual è la portata della terza uscita?",
+      "ok": 0,
+      "why": "La portata totale in ingresso è 20; la somma delle portate note in uscita è 12.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "8 L/s",
+        "12 L/s",
+        "20 L/s",
+        "32 L/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Un nodo riceve 10 L/s e ne cede 11 L/s. Trascurando le perdite, qual è il suo tasso istantaneo di accumulo?",
+      "ok": 0,
+      "why": "Il tasso di accumulo è la portata in ingresso meno quella in uscita.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "−1 L/s",
+        "+1 L/s",
+        "0 L/s",
+        "21 L/s"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quanti atomi di ossigeno ci sono in 3CO₂?",
+      "ok": 1,
+      "why": "Ciascuna delle tre molecole contiene due atomi di ossigeno.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "9",
+        "6",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quale lista di coefficienti interi bilancia N₂ + H₂ → NH₃ nell’ordine indicato?",
+      "ok": 2,
+      "why": "Due atomi di azoto richiedono 2NH₃, che contiene sei atomi di idrogeno.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "2, 1, 3",
+        "1, 1, 1",
+        "1, 3, 2",
+        "1, 2, 3"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quando si bilancia una reazione chimica, cosa si può cambiare?",
+      "ok": 3,
+      "why": "I coefficienti modificano le quantità, non la formula chimica della specie.",
+      "src": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "srcName": ". Chemistry 2e, OpenStax. Access for free at openstax.org., Writing and balancing chemical equations",
+      "opts": [
+        "Gli indici atomici nella formula di una specie",
+        "L'identità degli elementi",
+        "Il numero di atomi indicato da un pedice",
+        "I coefficienti davanti alle formule delle specie"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "In una rete chiusa con archi orientati interni, perché la somma delle equazioni di bilancio ai nodi dà zero?",
+      "ok": 0,
+      "why": "I trasferimenti interni si elidono nel bilancio dell’intero sistema.",
+      "src": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+      "srcName": "MIT OpenCourseWare, Lecture 12: Graphs, networks, incidence matrices",
+      "opts": [
+        "Ogni arco compare una volta come flusso in ingresso e una volta come flusso in uscita",
+        "Tutti i flussi sono singolarmente zero",
+        "Ogni arco è contato due volte come flusso in ingresso",
+        "Con una rete non si può definire un’equazione"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Se una matrice dei consumi è non negativa e ogni colonna ha somma minore di 1, che cosa si può concludere?",
+      "ok": 1,
+      "why": "La massima somma per colonna è un limite superiore per il raggio spettrale.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "A = I",
+        "Il suo raggio spettrale è inferiore a 1",
+        "Il suo determinante è negativo",
+        "Deve essere simmetrica"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Se i coefficienti diretti restano fissi e x risolve (I − A)x = d, quale produzione lorda risolve il modello con domanda 2d?",
+      "ok": 2,
+      "why": "Le equazioni di bilancio sono lineari rispetto alla produzione e alla domanda.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "x/2",
+        "x² calcolato componente per componente",
+        "2x",
+        "x + d"
+      ]
+    },
+    {
+      "type": "mc",
+      "topic": "Modelli lineari: economia input–output (Leontief), reti e bilanciamento",
+      "q": "Quale osservazione renderebbe meno attendibile un modello a coefficienti fissi per livelli elevati di produzione?",
+      "ok": 3,
+      "why": "Il modello presuppone gli stessi fattori produttivi per unità in tutto l’intervallo considerato.",
+      "src": "https://www.epa.gov/land-research/us-environmentally-extended-input-output-useeio-models",
+      "srcName": ", U.S. environmentally-extended input-output (USEEIO) models",
+      "opts": [
+        "La domanda e la produzione sono espresse nelle stesse unità",
+        "I rapporti misurati rimangono stabili",
+        "I totali in entrata e in uscita si bilanciano",
+        "Le proporzioni dei fattori produttivi cambiano bruscamente quando si raggiunge il limite di capacità"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "f": "Matrice dei consumi",
+      "b": "Quantità impiegate per dollaro di produzione."
+    },
+    {
+      "f": "Modello di Leontief",
+      "b": "x = Ax + d."
+    },
+    {
+      "f": "Inversa di Leontief",
+      "b": "(I − A)⁻¹, fabbisogni totali."
+    },
+    {
+      "f": "Modello esteso",
+      "b": "impronta = e·x."
+    },
+    {
+      "f": "Bilancio dei flussi",
+      "b": "Ingresso = uscita in ciascun nodo."
+    },
+    {
+      "f": "Sistema omogeneo",
+      "b": "Ax = 0."
+    },
+    {
+      "f": "Domanda finale",
+      "b": "Domanda esterna ai settori produttivi modellati, rappresentata da d."
+    },
+    {
+      "f": "Produzione lorda",
+      "b": "Produzione necessaria per soddisfare sia la domanda finale sia il fabbisogno intermedio del modello."
+    },
+    {
+      "f": "Domanda intermedia",
+      "b": "Fattori impiegati nella produzione all’interno del sistema modellato, rappresentati da Ax."
+    },
+    {
+      "f": "Distinta base in quantità fisiche",
+      "b": "Elenco delle quantità dei fattori diretti necessarie per una quantità di prodotto assegnata."
+    },
+    {
+      "f": "Indice del settore fornitore",
+      "b": "Indice di riga del coefficiente aᵢⱼ."
+    },
+    {
+      "f": "Indice del settore produttore",
+      "b": "Indice di colonna del coefficiente aᵢⱼ."
+    },
+    {
+      "f": "Intensità dell’impronta ambientale",
+      "b": "Impatto stimato dal modello per unità di produzione di un settore, per esempio kg CO₂ per dollaro."
+    },
+    {
+      "f": "Fabbisogni diretti e fabbisogni totali",
+      "b": "I fabbisogni diretti comprendono i fattori impiegati subito; quelli totali comprendono anche i fattori a monte."
+    },
+    {
+      "f": "Legge di conservazione con accumulo",
+      "b": "La portata in ingresso meno quella in uscita dà il tasso di accumulo se non vi sono altri apporti o perdite."
+    },
+    {
+      "f": "Matrice di incidenza",
+      "b": "Matrice con segno che indica quali archi orientati entrano in ciascun nodo o ne escono."
+    },
+    {
+      "f": "Flusso al contorno",
+      "b": "Trasferimento che attraversa il contorno del sistema, anziché collegare due nodi interni al modello."
+    },
+    {
+      "f": "Coefficienti stechiometrici di bilanciamento",
+      "b": "Numeri che moltiplicano le formule invariate delle specie per conservare ogni tipo di atomo."
+    },
+    {
+      "f": "Ipotesi di coefficienti fissi",
+      "b": "Si considerano costanti i rapporti tra i fattori produttivi nell’intervallo operativo studiato."
+    },
+    {
+      "f": "Produzione lorda ammissibile",
+      "b": "Soluzione compatibile con vincoli eventualmente modellati, come produzione non negativa e limiti di capacità."
+    }
+  ]
+}

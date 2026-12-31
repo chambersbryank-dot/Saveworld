@@ -151,7 +151,7 @@ SKIPPED = [
 
 LOCAL = {
     'pace': ('assets/PACE_Spacecraft_KSC.jpg', 'Photo: NASA/Kennedy Space Center.', 'photo', 'https://www.nasa.gov/', 'The PACE spacecraft in a clean room'),
-    'aws': ('assets/Arctic_Weather_Satellite_ESA.jpg', 'Rendering: ESA, Arctic Weather Satellite (CC BY-SA 3.0 IGO).', 'render', 'https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/Arctic_Weather_Satellite', 'ESA rendering of the Arctic Weather Satellite above Earth'),
+    'aws': ('assets/Arctic_Weather_Satellite_ESA.jpg', 'Rendering: ESA, Arctic Weather Satellite (CC BY-SA 3.0 IGO).', 'render', 'https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/arctic-weather-satellite', 'ESA rendering of the Arctic Weather Satellite above Earth'),
     'imap': ('assets/IMAP_Spacecraft_KSC.jpg', 'Photo: NASA/Kennedy Space Center.', 'photo', 'https://www.nasa.gov/', 'The IMAP spacecraft'),
     'alos4': ('assets/ALOS-4_Model_Tsukuba.jpg', 'Photo: Syced, via Wikimedia Commons (CC0). A 1/50 scale model of ALOS-4 at JAXA Tsukuba Space Center.', 'photo', 'https://commons.wikimedia.org/wiki/File:Artefacts_at_Tsukuba_Space_Center_exhibition_hall_55.jpg', 'Scale model of ALOS-4 with its radar antenna'),
     'adras': ('assets/Astroscale_ADRAS-J_H-IIA_Stage.jpg', 'Illustration: Astroscale, via Wikimedia Commons (CC BY-SA 4.0).', 'render', 'https://commons.wikimedia.org/wiki/File:ADRAS-J_Phase_I.png', 'Illustration of ADRAS-J approaching a spent rocket stage'),

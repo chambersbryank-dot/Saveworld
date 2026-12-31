@@ -1,0 +1,622 @@
+{
+  "9": {
+    "source": [
+      "The First Law Applied to Engineering Cycles",
+      "MIT Unified Engineering",
+      "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node21.html"
+    ],
+    "quiz": [
+      [
+        "In an air-standard cycle, what replaces the modeled combustion process?",
+        "Heat transfer into the working air",
+        "Mass leaving through an exhaust valve",
+        "Adiabatic expansion",
+        "Electrical output",
+        "The idealization supplies external heat to a fixed working fluid instead of modeling fuel chemistry."
+      ],
+      [
+        "What assumption does the cold-air-standard model add?",
+        "Specific heats stay constant at room-temperature values",
+        "Air pressure stays at ambient pressure",
+        "Every process is adiabatic",
+        "Heat is rejected at room temperature",
+        "The extra assumption is about the values of the specific heats, not an isothermal constraint."
+      ],
+      [
+        "Which ideal cycle adds heat at constant volume?",
+        "Otto",
+        "Diesel",
+        "Brayton",
+        "All three",
+        "The Otto model treats heat addition as rapid enough that piston displacement during it is neglected."
+      ],
+      [
+        "In the ideal Diesel model, which property rises during constant-pressure heat addition?",
+        "Cylinder volume",
+        "Specific density",
+        "Neither temperature nor volume",
+        "The compression ratio",
+        "At constant pressure, adding heat to an ideal gas raises its temperature and volume."
+      ],
+      [
+        "A piston cycle produces 180 J net work over a swept volume of 0.00060 m³. What is its mean effective pressure?",
+        "300 kPa",
+        "30 kPa",
+        "108 kPa",
+        "1,080 kPa",
+        "Divide 180 J by 0.00060 m³ to get 300,000 Pa."
+      ],
+      [
+        "An Otto-cycle cylinder has maximum and minimum volumes of 540 cm³ and 60 cm³. What is its compression ratio?",
+        "9",
+        "8",
+        "10",
+        "0.111",
+        "Compression ratio uses maximum volume divided by minimum volume, 540/60."
+      ],
+      [
+        "For a cold-air-standard Otto cycle with compression ratio 10 and k = 1.4, what is the ideal efficiency to the nearest percent?",
+        "60%",
+        "40%",
+        "71%",
+        "90%",
+        "Efficiency is 1 − 10⁻⁰·⁴ ≈ 0.602."
+      ],
+      [
+        "Compare ideal Otto and Diesel cycles at equal compression ratio and k, with a Diesel cutoff ratio greater than 1. Which has greater thermal efficiency?",
+        "Otto",
+        "Diesel",
+        "They always tie",
+        "The compression ratio cannot help make the comparison",
+        "The Diesel correction factor exceeds 1, making the subtracted term larger than in the Otto formula at the same compression ratio."
+      ],
+      [
+        "In an ideal Diesel cycle, air begins heat addition at 40 cm³ and ends it at 92 cm³. What is the cutoff ratio?",
+        "2.30",
+        "0.435",
+        "1.30",
+        "3.30",
+        "Cutoff ratio is the end volume divided by the start volume, 92/40."
+      ],
+      [
+        "What is the ideal Brayton process sequence starting at the compressor inlet?",
+        "Isentropic compression, constant-pressure heating, isentropic expansion, constant-pressure cooling",
+        "Isentropic compression, constant-volume heating, isentropic expansion, constant-volume cooling",
+        "Constant-temperature compression, constant-pressure heating, isentropic expansion, constant-volume cooling",
+        "Constant-pressure compression, isentropic heating, constant-pressure expansion, isentropic cooling",
+        "The compressor and turbine are idealized as isentropic, while the heater and cooler have no pressure drop."
+      ],
+      [
+        "In a simple Brayton cycle the compressor requires 210 kJ/kg and the turbine supplies 350 kJ/kg. What is the back-work ratio?",
+        "0.60",
+        "0.40",
+        "1.67",
+        "0.67",
+        "Back-work ratio is compressor input divided by turbine output, 210/350."
+      ],
+      [
+        "An ideal Brayton compressor has 105 kPa at its inlet and 840 kPa at its outlet. What pressure ratio enters the ideal efficiency formula?",
+        "8",
+        "7",
+        "735",
+        "0.125",
+        "The ratio is outlet absolute pressure divided by inlet absolute pressure, 840/105."
+      ],
+      [
+        "What does the constant-k, ideal Brayton efficiency formula predict when pressure ratio rises, within feasible states?",
+        "Efficiency rises",
+        "Efficiency falls",
+        "Efficiency stays fixed",
+        "Efficiency always reaches 100% at a pressure ratio of 10",
+        "As pressure ratio grows, its inverse raised to the positive exponent (k − 1)/k decreases."
+      ],
+      [
+        "At fixed compressor-inlet and turbine-inlet temperatures, why can a higher Brayton pressure ratio fail to increase specific net work?",
+        "Compressor input and turbine output both change, and their difference can shrink",
+        "The compressor work stays exactly fixed",
+        "A pressure increase always removes the need for a turbine",
+        "Thermal efficiency and specific net work are the same quantity",
+        "Thermal efficiency is a ratio; it can rise while the turbine-minus-compressor work falls."
+      ],
+      [
+        "A gas turbine’s exhaust enters a proposed regenerator at 550 K, but the compressor discharge is already 600 K. Can the exhaust preheat the discharge passively?",
+        "No; heat would naturally flow from the compressed air toward the exhaust",
+        "Yes; only the pressures matter",
+        "Yes; heat always flows from the lower-pressure stream",
+        "Yes; changing mass flow reverses the required temperature ordering",
+        "A passive exchanger cannot transfer heat from the colder exhaust to the hotter compressed air."
+      ],
+      [
+        "What is the purpose of intercooling between two compressor stages?",
+        "Reduce compression work by cooling the air before the next stage",
+        "Increase compression work to raise pressure more rapidly",
+        "Heat the turbine exhaust after expansion",
+        "Eliminate the need for heat rejection from the cycle",
+        "Cooler air takes less specific compression work to reach a given pressure ratio under otherwise comparable assumptions."
+      ],
+      [
+        "At fixed total pressure ratio, what does reheating the air between ideal turbine stages generally do to turbine work?",
+        "Increases total turbine work compared with expansion without reheating",
+        "Reduces it because all reheating is heat rejection",
+        "Keeps it fixed because the final pressure is unchanged",
+        "Eliminates work in the second stage",
+        "At a given second-stage pressure ratio, entering that stage at a higher temperature increases the enthalpy drop."
+      ],
+      [
+        "Why does reheat alone not guarantee greater thermal efficiency?",
+        "The added work must be weighed against the extra heat supplied",
+        "The turbine cannot deliver work after reheat",
+        "Reheat always lowers specific turbine work",
+        "Thermal efficiency depends only on the fluid mass",
+        "Efficiency is net work divided by heat input, so increasing both does not establish how their ratio changes."
+      ],
+      [
+        "What links the two cycles in a gas–steam combined-cycle plant?",
+        "A heat-recovery steam generator transfers gas-turbine exhaust heat to the steam cycle",
+        "Hot steam replaces the compressed air inside the gas compressor",
+        "Both turbines must expand the same working fluid",
+        "The steam condenser supplies all gas-turbine heat input",
+        "Recovering exhaust heat to generate steam enables additional electrical work without requiring the two working fluids to mix."
+      ],
+      [
+        "A simple Brayton model takes 510 kJ/kg of heat and rejects 315 kJ/kg. What is its specific net work?",
+        "195 kJ/kg",
+        "315 kJ/kg",
+        "510 kJ/kg",
+        "825 kJ/kg",
+        "The working fluid returns to its initial state, so net work equals net heat in: 510 − 315 = 195 kJ/kg."
+      ]
+    ],
+    "cards": [
+      [
+        "What makes the air-standard model a closed cycle?",
+        "A fixed working fluid circulates; external heating and cooling model combustion and exhaust."
+      ],
+      [
+        "When is constant-specific-heat modeling least reliable for a gas cycle?",
+        "When the modeled temperature range is wide, because specific heats change with temperature."
+      ],
+      [
+        "What exception limits the ideal Otto model as a description of a car engine?",
+        "Real combustion takes time and does not occur entirely at one cylinder volume."
+      ],
+      [
+        "Which ideal Diesel step ends at maximum cylinder volume?",
+        "Isentropic expansion, before constant-volume heat rejection."
+      ],
+      [
+        "How do you calculate heat input in constant-volume heating of an ideal gas with constant specific heats?",
+        "Use cᵥ times the temperature rise per unit mass."
+      ],
+      [
+        "How do you calculate heat input in constant-pressure heating with constant specific heats and no non-flow work?",
+        "Use cₚ times the temperature rise per unit mass for the ideal gas."
+      ],
+      [
+        "What does the area inside a clockwise piston-cycle loop on a pressure–volume diagram represent?",
+        "Net boundary work done by the gas in one cycle."
+      ],
+      [
+        "Mean effective pressure comparison",
+        "Divide cycle net work by displacement volume to compare unlike engine sizes, without implying the pressure stayed constant."
+      ],
+      [
+        "What endpoint temperatures are related by the Otto isentropic-compression formula?",
+        "The compressor stroke temperatures satisfy T₂/T₁ = rᵏ⁻¹ for constant k and absolute temperatures."
+      ],
+      [
+        "How does a higher cutoff ratio affect ideal Diesel efficiency at fixed r and k?",
+        "Increasing the cutoff ratio lowers ideal thermal efficiency within the model’s feasible range."
+      ],
+      [
+        "Which pressure losses are neglected in the simple ideal Brayton model?",
+        "Pressure losses during heat addition and heat rejection."
+      ],
+      [
+        "Why must a fixed turbine-inlet temperature constrain the upper end of feasible Brayton compression?",
+        "The compressor exit must remain below the turbine inlet temperature for a positive heat-addition step."
+      ],
+      [
+        "What happens to net shaft output as Brayton back-work ratio approaches 1?",
+        "The compressor absorbs almost all the turbine output; net shaft work approaches zero for fixed turbine output."
+      ],
+      [
+        "How can you calculate gas-turbine specific output from a measured ideal-gas temperature drop?",
+        "Multiply the drop by cₚ if cₚ is constant and heat transfer and kinetic and potential energy changes are negligible."
+      ],
+      [
+        "How is ideal compressor work related to its inlet and outlet enthalpy?",
+        "For steady adiabatic compression with negligible speed and height changes, input work equals the enthalpy rise."
+      ],
+      [
+        "What separate calculation tells you a plant’s power given specific net work?",
+        "Multiply specific net work by working-fluid mass flow rate."
+      ],
+      [
+        "Why does an ideal regenerator reduce the external heat input?",
+        "Recovered exhaust heat raises the compressed working fluid’s temperature before external heating."
+      ],
+      [
+        "What limits heat recovery in an ideal air regenerator with equal heat-capacity rates and no losses?",
+        "The cold outlet cannot exceed the hot inlet temperature."
+      ],
+      [
+        "Can an intercooler eliminate the heat that the power cycle eventually rejects?",
+        "No. It is an additional heat-rejection location, not a way to avoid heat rejection."
+      ],
+      [
+        "Which cycle is the bottoming cycle in a conventional gas–steam combined plant?",
+        "The steam Rankine cycle, which uses energy recovered from the topping gas-turbine exhaust."
+      ]
+    ],
+    "tryits": [
+      [
+        "A small stationary generator is represented by a cold-air-standard Otto cycle with r = 8, k = 1.4 and heat input of 650 kJ/kg. Estimate thermal efficiency, net work and rejected heat per unit mass.",
+        "Find the efficiency first. The first law then makes the two energy terms add to the heat input.",
+        "Efficiency = 1 − 8⁻⁰·⁴ ≈ 56.5%. Net work = 0.5647 × 650 ≈ 367 kJ/kg. Rejected heat = 650 − 367 ≈ 283 kJ/kg."
+      ],
+      [
+        "In a classroom Diesel-cycle model, the cylinder’s largest volume is 560 cm³, its smallest is 35 cm³ and the volume at the end of heat addition is 70 cm³. With k = 1.4, estimate ideal thermal efficiency.",
+        "Heat addition starts at the minimum volume. Use that volume to compute both ratios.",
+        "The compression ratio is 560/35 = 16, and the cutoff ratio is 70/35 = 2. The Diesel efficiency is 1 − [(2¹·⁴ − 1)/(1.4 × (2 − 1))]/16⁰·⁴ ≈ 61.4%."
+      ],
+      [
+        "A gas-turbine model for a utility generator has air temperatures of 300 K at compressor inlet, 550 K at compressor outlet, 1,150 K at turbine inlet and 790 K at turbine outlet. Use constant cₚ = 1.00 kJ/(kg·K). For these given states, find compressor input, turbine output, net work, back-work ratio and thermal efficiency.",
+        "For each steady-flow device, use the temperature difference on that device, not the total spread around the cycle.",
+        "Compressor input = 550 − 300 = 250 kJ/kg. Turbine output = 1,150 − 790 = 360 kJ/kg. Net work = 110 kJ/kg. Back-work ratio = 250/360 ≈ 0.694. External heat input = 1,150 − 550 = 600 kJ/kg, so efficiency = 110/600 ≈ 18.3%."
+      ]
+    ],
+    "glossary": [
+      [
+        "Air-standard cycle",
+        "A gas power cycle that uses ideal-gas air and models combustion and exhaust as external heat transfer."
+      ],
+      [
+        "Mean effective pressure",
+        "The hypothetical constant net pressure that would produce the actual net work over one swept volume."
+      ],
+      [
+        "Compression ratio",
+        "The maximum cylinder volume divided by its minimum volume."
+      ],
+      [
+        "Cutoff ratio",
+        "In the ideal Diesel model, the volume after constant-pressure heat addition divided by the volume before it."
+      ],
+      [
+        "Pressure ratio",
+        "The ratio of absolute outlet pressure to absolute inlet pressure across the compressor."
+      ],
+      [
+        "Back-work ratio",
+        "The fraction of the turbine’s specific work used to drive the compressor."
+      ],
+      [
+        "Regenerator",
+        "A heat exchanger that transfers heat from turbine exhaust to compressed gas upstream of external heating."
+      ],
+      [
+        "Intercooling",
+        "Cooling the gas between compression stages."
+      ],
+      [
+        "Reheat",
+        "Adding heat between expansion stages."
+      ],
+      [
+        "Combined cycle",
+        "Power cycles linked so that rejected heat from one serves as useful heat input to another."
+      ]
+    ]
+  },
+  "10": {
+    "source": [
+      "Phase Change Energy Conversion II",
+      "MIT OpenCourseWare",
+      "https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/resources/mit8_21s09_lec12/"
+    ],
+    "quiz": [
+      [
+        "Starting at the condenser outlet of a simple ideal Rankine cycle, what device comes next?",
+        "Pump",
+        "Turbine",
+        "Boiler",
+        "Expansion valve",
+        "The pump raises the pressure of the liquid condensate before it enters the boiler."
+      ],
+      [
+        "Why does an ideal Rankine pump generally need much less work than the turbine produces?",
+        "The liquid’s specific volume stays small during compression",
+        "The pump raises the fluid entropy sharply",
+        "The pump receives dry steam",
+        "The condenser powers the pump directly through the cooling water",
+        "The pump work is approximately the small liquid specific volume multiplied by the pressure rise."
+      ],
+      [
+        "The specific volume at a Rankine pump inlet is 0.0010 m³/kg. Estimate pump input for a pressure rise of 4,000 kPa.",
+        "4.0 kJ/kg",
+        "0.0040 kJ/kg",
+        "40 kJ/kg",
+        "4,000 kJ/kg",
+        "Multiply specific volume by pressure rise: 0.0010 × 4,000 = 4.0 kPa·m³/kg = 4.0 kJ/kg."
+      ],
+      [
+        "Steam enters a steady, adiabatic turbine at 3,380 kJ/kg and leaves at 2,480 kJ/kg. Neglect speed and height changes. What does the turbine deliver?",
+        "900 kJ/kg of work",
+        "900 kJ/kg of heat",
+        "5,860 kJ/kg of work",
+        "2,480 kJ/kg of work",
+        "With the stated assumptions, shaft work output is the inlet-to-outlet enthalpy drop."
+      ],
+      [
+        "An ideal Rankine cycle supplies 1,100 kJ/kg of turbine work, uses 8 kJ/kg of pump work, and adds 3,100 kJ/kg of heat. What is its thermal efficiency to the nearest tenth of a percent?",
+        "35.2%",
+        "35.5%",
+        "64.8%",
+        "0.4%",
+        "Subtract pump work before dividing by heat input: (1,100 − 8)/3,100 ≈ 0.3523."
+      ],
+      [
+        "For an ideal Rankine cycle at unchanged turbine-inlet conditions, what wetness trade-off can arise when condenser pressure is reduced?",
+        "The turbine can produce extra work but leave steam with a larger liquid fraction",
+        "Turbine output falls and the exhaust always dries",
+        "The turbine work is unchanged and the pump uses no work",
+        "The condenser no longer transfers heat",
+        "Expansion to a lower pressure at the same inlet entropy can increase the enthalpy drop and move the exit deeper into the two-phase region."
+      ],
+      [
+        "Which change tends to raise the average temperature of heat addition in a simple Rankine cycle at fixed boiler pressure?",
+        "Adding more superheat at the boiler outlet",
+        "Removing the final portion of superheat",
+        "Insulating the shaft coupling",
+        "Lowering the turbine-inlet temperature",
+        "Adding superheat supplies more of the heat at high temperature."
+      ],
+      [
+        "Where does reheating take place in a reheat Rankine cycle?",
+        "Between high- and low-pressure turbine sections",
+        "Between the condenser and its cooling-water source",
+        "Between pump inlet and condenser outlet",
+        "Through an expansion valve just before the pump",
+        "Steam leaving the first expansion is returned to a heater, then expands again in the next turbine section."
+      ],
+      [
+        "How does regenerative feedwater heating obtain its energy in a steam power plant?",
+        "It extracts some partially expanded steam from the turbine",
+        "It converts main-condenser cooling water directly into steam",
+        "It raises the turbine exhaust pressure without work",
+        "It transfers heat from a colder room to the hot boiler",
+        "Bled steam warms feedwater before it reaches the boiler and does not finish the remaining turbine expansion."
+      ],
+      [
+        "At the turbine outlet, the entropy found from isentropic expansion is 6.9 kJ/(kg·K). Saturated liquid and vapor entropies at the outlet pressure are 0.9 and 7.9 kJ/(kg·K). What is the vapor quality?",
+        "0.857",
+        "0.143",
+        "0.873",
+        "0.750",
+        "The entropy lies between the saturation endpoints, so quality = (6.9 − 0.9)/(7.9 − 0.9) ≈ 0.857."
+      ],
+      [
+        "At a known boiler-outlet pressure, an independent temperature exceeds the saturation temperature. Which property table applies?",
+        "Superheated steam table",
+        "Saturated-liquid table only",
+        "Saturated-mixture table with quality fixed at 0.5",
+        "Saturated-vapor table at the given pressure",
+        "Vapor at a temperature above saturation at the specified pressure is superheated."
+      ],
+      [
+        "What is held constant through the ideal refrigeration expansion valve, neglecting heat and kinetic and potential energy changes?",
+        "Specific enthalpy",
+        "Specific entropy",
+        "Pressure",
+        "Vapor quality",
+        "Throttling has no shaft work, so the steady-flow energy balance gives equal inlet and outlet enthalpies."
+      ],
+      [
+        "Which component of a vapor-compression refrigerator takes heat from the cooled space?",
+        "Evaporator",
+        "Compressor",
+        "Condenser",
+        "Expansion valve",
+        "Refrigerant evaporates on the low-pressure side and picks up heat from the cooled space."
+      ],
+      [
+        "A refrigeration cycle has evaporator inlet and outlet enthalpies of 250 and 400 kJ/kg, and a compressor outlet enthalpy of 450 kJ/kg. What is its refrigeration COP?",
+        "3.0",
+        "4.0",
+        "0.33",
+        "1.0",
+        "The evaporator absorbs 150 kJ/kg and the compressor requires 50 kJ/kg, so the COP is 150/50."
+      ],
+      [
+        "A heat pump uses 1.2 kW of compressor power and takes 2.4 kW of heat from outdoors. What heat rate does it deliver indoors?",
+        "3.6 kW",
+        "1.2 kW",
+        "2.4 kW",
+        "4.8 kW",
+        "With no other transfers in this model, delivered heat equals heat absorbed plus work input."
+      ],
+      [
+        "For the same steady cycle, with no unaccounted energy transfers, what is COP for heating when COP for cooling is 2.8?",
+        "3.8",
+        "2.8",
+        "1.8",
+        "0.36",
+        "Heat rejected equals heat absorbed plus work: the heating COP is one more than the cooling COP."
+      ],
+      [
+        "Why is a heat-pump COP of 3 compatible with energy conservation?",
+        "The indoor heat delivery includes energy moved from outdoors as well as work input",
+        "A COP above 1 means the pump creates heat from nothing",
+        "The compressor’s efficiency exceeds 100%",
+        "The surroundings supply no energy",
+        "The numerator includes heat transferred from outside; it is not simply energy converted from work."
+      ],
+      [
+        "A heat pump maintains the same indoor heat delivery while its COP falls from 4 to 2. How does the required electric input change in the simple model?",
+        "It doubles",
+        "It halves",
+        "It is unchanged",
+        "It quadruples",
+        "Work input is delivered heat divided by COP, so halving COP doubles work at fixed heat delivery."
+      ],
+      [
+        "What besides saturation behavior and safety is an important environmental consideration in choosing a refrigerant?",
+        "Global warming potential",
+        "Whether it has a bright color",
+        "Whether it freezes water instantly",
+        "Whether it needs a taller storage cabinet",
+        "Global warming potential helps compare the climate impact of a leak; hazard and compatibility still need separate checks."
+      ],
+      [
+        "What distinguishes cogeneration from power production alone?",
+        "The plant delivers useful heat and work or electricity from the same energy input",
+        "The plant makes electricity while discarding all rejected heat",
+        "The plant has two electrical meters but no heat user",
+        "A refrigerator cools two spaces with independent power supplies",
+        "Cogeneration provides a useful thermal output, such as process heat, in addition to power."
+      ]
+    ],
+    "cards": [
+      [
+        "What enters the pump in a simple ideal Rankine cycle?",
+        "Usually saturated liquid at the condenser pressure."
+      ],
+      [
+        "Why is the simple ideal Rankine condenser modeled at constant pressure?",
+        "The flow assumption neglects pressure losses as steam rejects heat and condenses."
+      ],
+      [
+        "What are the two usual independent properties given at the inlet to a superheated Rankine turbine?",
+        "Pressure and temperature, sufficient to read inlet enthalpy and entropy from a steam table."
+      ],
+      [
+        "Isentropic turbine exit in the vapor dome",
+        "At known exit pressure, obtain quality from entropy before interpolating enthalpy between saturated endpoints."
+      ],
+      [
+        "Reading superheated steam enthalpy",
+        "Use the superheated table at the stated pressure and temperature, rather than interpolating between saturated liquid and vapor by quality."
+      ],
+      [
+        "What can a designer check to decide whether a lower steam condenser pressure is practical?",
+        "Available cooling temperature, condenser conditions and acceptable turbine exhaust moisture."
+      ],
+      [
+        "Why does reheating often leave a drier turbine exhaust?",
+        "Heating between expansions raises the entropy at the low-pressure turbine inlet, which often raises outlet vapor quality at the same exhaust pressure."
+      ],
+      [
+        "What does an open feedwater heater do with extraction steam and pressurized feedwater?",
+        "It mixes them directly at a common pressure."
+      ],
+      [
+        "Why subtract pump input when calculating a plant’s net shaft output?",
+        "Some of the turbine output is needed to recirculate the high-pressure liquid."
+      ],
+      [
+        "Why can useful cogeneration heat be valuable even when electricity output does not increase?",
+        "It can displace separate fuel or electricity otherwise needed to supply the same heat."
+      ],
+      [
+        "What physical condition must the evaporating refrigerant generally satisfy to absorb heat from an enclosure?",
+        "It must be colder than the enclosure or the flowing medium being cooled."
+      ],
+      [
+        "What condition must condensing refrigerant generally meet to warm a building?",
+        "It must be warmer than the indoor medium receiving heat."
+      ],
+      [
+        "What state often leaves the throttling valve in an ideal vapor-compression model?",
+        "A low-pressure liquid–vapor mixture."
+      ],
+      [
+        "What is the usual compressor-inlet idealization in the simple vapor-compression cycle?",
+        "Saturated vapor at the evaporator pressure."
+      ],
+      [
+        "Why avoid sending appreciable liquid refrigerant into a compressor intended for vapor?",
+        "Liquid is nearly incompressible and can damage a vapor compressor."
+      ],
+      [
+        "How does increasing the temperature lift generally affect a heat pump’s COP?",
+        "Operating across a larger source-to-sink temperature difference typically reduces COP."
+      ],
+      [
+        "How do refrigeration load and refrigerating effect determine refrigerant mass flow?",
+        "Divide cooling rate by heat absorbed per kilogram in the evaporator."
+      ],
+      [
+        "Why is COP dimensionless?",
+        "It divides one energy by another, or a heat rate by a power, in consistent units."
+      ],
+      [
+        "Why is the desired heat transfer different for a refrigerator and a heat pump?",
+        "A refrigerator values heat removed from a cold space; a heat pump values heat delivered to a warmer space."
+      ],
+      [
+        "Does a lower refrigerant global warming potential imply it is safer in all equipment?",
+        "No. Toxicity, flammability, working pressures and compatibility need separate assessment."
+      ]
+    ],
+    "tryits": [
+      [
+        "An idealized Rankine plant has condenser-outlet, pump-outlet, boiler-outlet and turbine-outlet enthalpies of 190, 198, 3,250 and 2,220 kJ/kg, respectively. At 3.0 kg/s, find heat input, net shaft power and thermal efficiency.",
+        "Find specific enthalpy differences across the pump, boiler and turbine; multiply by mass flow only when converting to rates.",
+        "Specific heat input = 3,250 − 198 = 3,052 kJ/kg, so the boiler supplies 9,156 kW. Turbine work = 1,030 kJ/kg; pump input = 8 kJ/kg; net work = 1,022 kJ/kg. Net power = 3,066 kW and thermal efficiency = 1,022/3,052 ≈ 33.5%."
+      ],
+      [
+        "For a classroom steam-table exercise, the turbine expands steam isentropically from an inlet entropy of 6.70 kJ/(kg·K). At the exit pressure use rounded illustrative values: saturated liquid entropy 0.65, saturated vapor entropy 8.15 kJ/(kg·K); saturated liquid enthalpy 193 and saturated vapor enthalpy 2,585 kJ/kg. Find the exhaust quality and enthalpy.",
+        "Use conservation of specific entropy for this ideal expansion, then interpolate between saturation endpoints.",
+        "The outlet entropy is 6.70 kJ/(kg·K), within the saturation endpoints. Quality = (6.70 − 0.65)/(8.15 − 0.65) ≈ 0.807. Enthalpy = 193 + 0.8067 × (2,585 − 193) ≈ 2,123 kJ/kg; about 19.3% of the mass is liquid."
+      ],
+      [
+        "A building heat pump has refrigerant enthalpies of 410 kJ/kg at compressor inlet, 460 kJ/kg at compressor outlet, and 265 kJ/kg at condenser outlet. The next device is an ideal throttle. At 0.06 kg/s, calculate compressor power, indoor heating rate, outdoor heat uptake and heating COP.",
+        "The throttle leaves enthalpy unchanged. Distinguish the indoor condenser heat rate from the outdoor evaporator heat rate.",
+        "Compressor power = 0.06 × (460 − 410) = 3.0 kW. Indoor heat = 0.06 × (460 − 265) = 11.7 kW. Outdoor uptake = 0.06 × (410 − 265) = 8.7 kW. The rates balance, and the heating COP is 11.7/3.0 = 3.9."
+      ]
+    ],
+    "glossary": [
+      [
+        "Rankine cycle",
+        "A vapor power cycle that circulates fluid through a pump, boiler, turbine and condenser."
+      ],
+      [
+        "Superheat",
+        "Heating vapor above its saturation temperature at the same pressure."
+      ],
+      [
+        "Steam quality",
+        "The vapor mass fraction in a saturated liquid–vapor mixture."
+      ],
+      [
+        "Condenser pressure",
+        "The pressure at which vapor rejects heat and condenses in an idealized constant-pressure process."
+      ],
+      [
+        "Feedwater heater",
+        "A device that warms boiler feedwater using recovered heat, commonly from steam extracted from the turbine."
+      ],
+      [
+        "Throttling valve",
+        "A flow restriction that lowers pressure approximately at constant enthalpy, without producing shaft work."
+      ],
+      [
+        "Evaporator",
+        "A heat exchanger where refrigerant absorbs heat on the low-pressure side."
+      ],
+      [
+        "Coefficient of performance",
+        "The desired heating or cooling energy divided by the required work input."
+      ],
+      [
+        "Refrigerant",
+        "The working fluid used to absorb and reject heat in a refrigeration or heat-pump system."
+      ],
+      [
+        "Cogeneration",
+        "Production of useful heat and electricity or mechanical power from a shared input."
+      ]
+    ]
+  }
+}

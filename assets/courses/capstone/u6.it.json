@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Che cosa devi trovare per prima cosa quando dimensioni un pezzo strutturale?",
+      "opts": [
+        "La data della revisione",
+        "Il carico più duro che subirà mai",
+        "Il colore del suo rivestimento",
+        "Il materiale più economico"
+      ],
+      "ok": 1,
+      "why": "Decide il carico. Il materiale viene dopo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Un drone di 5.0 kg fa una richiamata con un fattore di carico di 3. L’ala deve reggere circa…",
+      "opts": [
+        "49 N",
+        "15 N",
+        "147 N",
+        "1 470 N"
+      ],
+      "ok": 2,
+      "why": "3 × 5.0 × 9.81 = 147.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "La resistenza è 300 MPa, la tensione 100 MPa e il fattore di sicurezza 1.5. Il margine di sicurezza è…",
+      "opts": [
+        "1.0",
+        "2.0",
+        "0.5",
+        "3.0"
+      ],
+      "ok": 0,
+      "why": "300/150 − 1 = 1.0.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Un margine di sicurezza è −0.1. Che cosa significa?",
+      "opts": [
+        "Il pezzo è del 10% troppo resistente",
+        "Il pezzo non soddisfa la norma",
+        "Il carico è stato tralasciato",
+        "Il pezzo è esattamente giusto"
+      ],
+      "ok": 1,
+      "why": "Sotto zero, la resistenza non copre il carico con il suo fattore.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Da dove deve venire un fattore di sicurezza?",
+      "opts": [
+        "Da una norma citata per nome",
+        "Dal codice colore del pezzo",
+        "Dall’offerta più bassa",
+        "Dall’ultima pagina del rapporto"
+      ],
+      "ok": 0,
+      "why": "Così altri possono verificare che sia adatto al caso.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Quale parte dell’ala di un aereo ha di solito il momento flettente maggiore?",
+      "opts": [
+        "Il bordo d’uscita",
+        "È uguale dappertutto",
+        "L’estremità",
+        "Il centro, dove si uniscono le metà"
+      ],
+      "ok": 3,
+      "why": "Tutta la portanza più esterna agisce sul centro.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Una staffa piatta viene fatta spessa la metà. La sua tensione di flessione diventa…",
+      "opts": [
+        "4 volte maggiore",
+        "la metà",
+        "8 volte maggiore",
+        "2 volte maggiore"
+      ],
+      "ok": 0,
+      "why": "La tensione va come 1/t².",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Perché il viaggio sul razzo è spesso il momento più duro per un satellite?",
+      "opts": [
+        "Forti vibrazioni scuotono ogni pezzo",
+        "Il Sole lì è più luminoso",
+        "La radio è accesa",
+        "La batteria è scarica"
+      ],
+      "ok": 0,
+      "why": "Una volta in orbita, la struttura non regge quasi alcun carico.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Una vibrazione ha 10 g rms. Il picco usato di solito per il progetto è…",
+      "opts": [
+        "10 g",
+        "100 g",
+        "20 g",
+        "30 g"
+      ],
+      "ok": 3,
+      "why": "Tre volte il valore rms.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Come perde calore un satellite verso lo spazio vuoto?",
+      "opts": [
+        "Con il vento",
+        "Per contatto con aria fredda",
+        "Per irraggiamento",
+        "Facendo bollire acqua"
+      ],
+      "ok": 2,
+      "why": "Non c’è aria che porti via il calore.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Un satellite riceve tanto calore quanto ne cede. La sua temperatura…",
+      "opts": [
+        "oscilla ogni secondo",
+        "sale senza fine",
+        "scende a zero",
+        "resta costante"
+      ],
+      "ok": 3,
+      "why": "Un equilibrio di calore significa una temperatura stabile.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Una superficie con alta emissività…",
+      "opts": [
+        "non assorbe luce solare",
+        "non si può verniciare",
+        "cede bene il calore",
+        "è sempre nera"
+      ],
+      "ok": 2,
+      "why": "L’emissività descrive quanto bene irradia.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Una batteria si scalda di 8 °C in volo, parte da 30 °C e ha un limite di 60 °C. Quanto spazio resta?",
+      "opts": [
+        "52 °C",
+        "8 °C",
+        "30 °C",
+        "22 °C"
+      ],
+      "ok": 3,
+      "why": "60 − 38 = 22.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Che cosa decide se una revisione preliminare di progetto è superata?",
+      "opts": [
+        "Tutti i pezzi sono stati comprati",
+        "Il rapporto ha 100 pagine",
+        "Il concetto soddisfa i suoi requisiti con margine",
+        "Nessuno ha fatto domande"
+      ],
+      "ok": 2,
+      "why": "I dettagli vengono dopo.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Quali margini meritano più tempo in una revisione?",
+      "opts": [
+        "I più sottili",
+        "Quelli con numeri tondi",
+        "Tutti allo stesso modo",
+        "I più grandi"
+      ],
+      "ok": 0,
+      "why": "È lì che il progetto rischia di più di fallire.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "L’estremità di un’ala si piega di 10 cm verso l’alto in una richiamata brusca, e il margine di sicurezza è 0.3. Che cosa ti dice?",
+      "opts": [
+        "L’ala sta per rompersi",
+        "L’ala si piega ma regge",
+        "Il carico non è stato applicato",
+        "Il longherone è di acciaio"
+      ],
+      "ok": 1,
+      "why": "Piegarsi e rompersi sono questioni diverse.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Un satellite si raffredda da 18 °C a 1 °C a ogni ombra. La sua batteria deve restare sopra 0 °C. Che cosa è saggio fare?",
+      "opts": [
+        "Togliere la batteria",
+        "Aggiungere un riscaldatore e un isolamento",
+        "Lanciarlo in estate",
+        "Non fare nulla, perché 1 è sopra 0"
+      ],
+      "ok": 1,
+      "why": "La stima è approssimativa, e un grado non è un margine.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "A un tubo si dà un diametro un po’ maggiore con la stessa parete. Che cosa succede alla sua resistenza a flessione?",
+      "opts": [
+        "Raddoppia la massa",
+        "Cresce, con poca massa in più",
+        "Non cambia",
+        "Diminuisce"
+      ],
+      "ok": 1,
+      "why": "Il materiale lontano dall’asse è quello che lavora di più.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Per i pezzi di volo metallici provati direttamente, la norma della NASA chiede un fattore a rottura di…",
+      "opts": [
+        "4.0",
+        "1.0",
+        "1.4",
+        "10"
+      ],
+      "ok": 2,
+      "why": "La NASA-STD-5001B indica 1.4 per la resistenza a rottura.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    },
+    {
+      "type": "mc",
+      "topic": "Struttura e calore",
+      "q": "Chi rivede chiede di un numero che non sai spiegare. Qual è la risposta migliore?",
+      "opts": [
+        "«Lo dice il computer.»",
+        "«Non è importante.»",
+        "«Chiedi qualcos’altro, per favore.»",
+        "«Non lo so ancora. Lo scoprirò entro venerdì.»"
+      ],
+      "ok": 3,
+      "why": "Un punto aperto con una data vale più di un tirare a indovinare.",
+      "src": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "srcName": "NASA Systems Engineering Handbook"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Prima domanda per una struttura",
+      "b": "Qual è il momento più duro?"
+    },
+    {
+      "f": "Fattore di carico",
+      "b": "Il carico come multiplo del peso."
+    },
+    {
+      "f": "Momento al centro di un’ala",
+      "b": "(n W/2) × 4/(3π) × mezza apertura, per portanza ellittica."
+    },
+    {
+      "f": "Tensione di flessione",
+      "b": "σ = M c/I."
+    },
+    {
+      "f": "Margine di sicurezza",
+      "b": "σallow/(FS × σ) − 1. Non sotto zero."
+    },
+    {
+      "f": "Fattore di sicurezza per gli aerei",
+      "b": "1.5 sulla resistenza a rottura."
+    },
+    {
+      "f": "Fattori della NASA per i pezzi di volo metallici provati",
+      "b": "1.25 allo snervamento e 1.4 a rottura."
+    },
+    {
+      "f": "Staffa sottile",
+      "b": "Metà spessore, tensione quadrupla."
+    },
+    {
+      "f": "Picco di una vibrazione",
+      "b": "Tre volte il valore rms."
+    },
+    {
+      "f": "Frequenza naturale",
+      "b": "Scuotere a questo ritmo fa oscillare un pezzo al massimo."
+    },
+    {
+      "f": "Calore nello spazio",
+      "b": "Esce solo per irraggiamento."
+    },
+    {
+      "f": "Temperatura stabile",
+      "b": "Calore in entrata = calore in uscita: T = (Q/(ε σSB A))^(1/4)."
+    },
+    {
+      "f": "Emissività e assorbività",
+      "b": "Quanto bene una superficie cede calore, e quanta luce solare assorbe."
+    },
+    {
+      "f": "Pezzo più sensibile",
+      "b": "Spesso la batteria."
+    },
+    {
+      "f": "Calore in una batteria",
+      "b": "Corrente² × resistenza."
+    },
+    {
+      "f": "Pagina dei margini",
+      "b": "Bisogno, valore e margine per ogni requisito principale."
+    },
+    {
+      "f": "Revisione preliminare di progetto",
+      "b": "Questo concetto può soddisfare i suoi requisiti con margine?"
+    },
+    {
+      "f": "Margini più sottili",
+      "b": "Indicane due, e porta un piano per ciascuno."
+    },
+    {
+      "f": "«Andare avanti, con condizioni»",
+      "b": "Un esito normale di una revisione. Ogni condizione riceve un responsabile e una data."
+    },
+    {
+      "f": "Un’ala che si piega",
+      "b": "Non è un’ala che si rompe. Controlla la tensione."
+    }
+  ]
+}
