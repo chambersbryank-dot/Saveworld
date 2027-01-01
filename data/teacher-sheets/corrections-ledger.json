@@ -1,6 +1,6 @@
 {
  "title": "Saving Planets teacher-sheet corrections ledger",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "baseline": "origin/main ff75a14548",
  "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
  "status_values": {
@@ -2937,6 +2937,116 @@
    "caught": true,
    "fixed": true,
    "replaced": true
+  },
+  {
+   "id": "TOC-001",
+   "sheet": "Ocean_Cleanup",
+   "type": "calculation",
+   "title": "2025 lower bounds treated as exact 56%, 20 million kg, and a record year",
+   "wrong_value": "Task 1 key/rubric asserts actual 56%, earlier 20 million kg, and 2025 exceeding all previous years combined. Task 2.2 prints 36,340 and 59,250 as exact measured masses. Task 3.2 prints ~9% and ~3% as measured percentages.",
+   "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. Task 2.2 uses the central 79,000-tonne estimate as a practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions.",
+   "derivation": {
+    "inputs": {
+     "hyp_2025": 25,
+     "hyp_total": 45,
+     "nets_share": 0.46,
+     "practice_tonnes": 79000,
+     "benchmark": 25000,
+     "river_low_third": 266666.6666666667,
+     "river_high_third": 900000
+    },
+    "formula": "25/45; 45-25; 0.46*79000; 0.75*79000; 25000/(800000/3); 25000/900000",
+    "result": [
+     0.5555555555555556,
+     20,
+     36340,
+     59250,
+     0.09375,
+     0.027777777777777776
+    ],
+    "rounded": "hypothetical 56%; hypothetical 20 million kg; at least 36,340; strictly more than 59,250; about 9%; about 3%"
+   },
+   "wrong_patterns": [
+    "about 56 percent of the total catch came in 2025",
+    "56 percent of the total catch came in 2025",
+    "20 million kilograms before 2025, so 2025 was more than all earlier years together"
+   ],
+   "fixed_patterns": [
+    "hypothetical practice example",
+    "strictly more than 59,250",
+    "illustrative ratios"
+   ],
+   "first_reported": "Issue #871 comment 8275080542, Dec 31, 2026 HST archive receipt",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Ocean_Cleanup.json",
+     "edition": "English source v2.2",
+     "status": "fixed in this PR (pending merge & deploy)"
+    },
+    {
+     "path": "Ocean_Cleanup.html",
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); indexing hold unchanged"
+    },
+    {
+     "path": "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf",
+     "edition": "English site PDF v2.2",
+     "status": "fixed in this PR (pending merge & deploy); sha256 c9adea95db88472e19d2022f22736bd986f33e802dc1978e8686dd89609eba7c; md5 20d2749e9c61fbaaa72c785374c91eaa"
+    },
+    {
+     "path": "ar/Ocean_Cleanup.html",
+     "edition": "Arabic topic page",
+     "status": "no v2 teacher-sheet text; discussion-question teacher block does not include Task 1, Task 2.2 or Task 3.2"
+    },
+    {
+     "path": "es/Ocean_Cleanup.html",
+     "edition": "Spanish topic page",
+     "status": "no v2 teacher-sheet text; discussion-question teacher block does not include Task 1, Task 2.2 or Task 3.2"
+    },
+    {
+     "path": "fr/Ocean_Cleanup.html",
+     "edition": "French topic page",
+     "status": "no v2 teacher-sheet text; discussion-question teacher block does not include Task 1, Task 2.2 or Task 3.2"
+    },
+    {
+     "path": "it/Ocean_Cleanup.html",
+     "edition": "Italian topic page",
+     "status": "no v2 teacher-sheet text; discussion-question teacher block does not include Task 1, Task 2.2 or Task 3.2"
+    },
+    {
+     "path": "he/Ocean_Cleanup.html",
+     "edition": "Hebrew topic page",
+     "status": "no v2 teacher-sheet text; discussion-question teacher block does not include Task 1, Task 2.2 or Task 3.2"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Ocean_Cleanup.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet (currently published PDF md5 b499f585c64eb8fbe509ae0e4decd6cb). Replace after scientific clearance; do not create a new item.",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "Host replacement waits for independent Three-Agent review. Valid arithmetic that does not treat the lower bounds as exact is kept."
   }
  ]
 }

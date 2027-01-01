@@ -81,6 +81,7 @@ class PlantedStaleValueFails(unittest.TestCase):
             (td / lang).mkdir(exist_ok=True)
             for name in (
                 "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
+                "Ocean_Cleanup.html",
                 "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
             ):
@@ -260,6 +261,26 @@ class PlantedStaleValueFails(unittest.TestCase):
             after_he = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
             self.assertNotEqual(after_he.returncode, 0, after_he.stdout[-1500:])
             self.assertIn("he/Phoenix_Islands_Protected_Area.html", after_he.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_exact_56_percent_fails_strict_gate(self):
+        """A corrected Ocean Cleanup sheet must fail if an exact 56 percent claim is planted."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "25 ÷ 45 = 0.556, so about 56 percent of the total catch came in 2025.",
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("56 percent", after.stdout)
         finally:
             shutil.rmtree(td)
 

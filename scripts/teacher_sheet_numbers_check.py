@@ -596,6 +596,44 @@ def check_posidonia_items(root):
     return problems
 
 
+def check_toc_items(root):
+    """Item-bound checks for TOC-001."""
+    problems = []
+    src_path = root / "data/teacher-sheets/en/Ocean_Cleanup.json"
+    if not src_path.exists():
+        return ["TOC-ITEM: English source missing"]
+    data = json.loads(src_path.read_text(encoding="utf-8"))
+    blob = json.dumps(data, ensure_ascii=False)
+    if "about 56 percent of the total catch came in 2025" in blob:
+        problems.append("TOC-ITEM: English source still asserts an actual 56 percent 2025 share")
+    if "20 million kilograms before 2025, so 2025 was more than all earlier years together" in blob:
+        problems.append("TOC-ITEM: English source still asserts that 2025 exceeded all earlier years")
+    for need in ("hypothetical practice example", "more than 25,000", "more than 45,000",
+                 "strictly more than", "59,250", "illustrative ratios", "36,340"):
+        if need not in blob:
+            problems.append(f"TOC-ITEM: English source is missing {need}")
+    share = 25 / 45
+    if abs(share - 0.5555555555555556) > 1e-12 or round(share * 100) != 56:
+        problems.append("TOC-ITEM: hypothetical 25/45 does not round to 56 percent")
+    if abs(0.46 * 79000 - 36340) > 1e-9 or abs(0.75 * 79000 - 59250) > 1e-9:
+        problems.append("TOC-ITEM: 36,340 or 59,250 does not recalculate from the 79,000-tonne practice input")
+    copies = []
+    html_path = root / "Ocean_Cleanup.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        copies.append(("Ocean_Cleanup.html", html_sheet_text(raw) or raw))
+    pdf_path = root / "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path)))
+    for label, text in copies:
+        flat_text = " ".join(text.split())
+        if "about 56 percent of the total catch came in 2025" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still asserts an actual 56 percent 2025 share")
+        if "hypothetical" not in flat_text or "59,250" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} is missing the hypothetical framing or the 59,250 caveat")
+    return problems
+
+
 def check_pipa_items(root):
     """PIPA-002 date check. The 2015 closure was lifted in November 2021; commercial
     fishing was back by 2022. A copy that dates the reversal to 2022 alone, or that
@@ -1097,6 +1135,19 @@ def run(root, args):
                 problems.append(msg)
         else:
             P("  Pass: published copies say the closure was lifted in November 2021 and commercial fishing was back by 2022.")
+
+    # (k) Ocean Cleanup item-bound check. Hypothetical 56 percent must be labeled as
+    # practice, and the 2025 report must stay a pair of strict lower bounds.
+    if not wanted or "Ocean_Cleanup" in wanted:
+        P("")
+        P("== (k) Ocean Cleanup lower bounds, hypothetical 56 percent, and Task 2.2/3.2 caveats ==")
+        toc_problems = check_toc_items(root)
+        if toc_problems:
+            for msg in toc_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: 2025 figures stay lower bounds; 56 percent is hypothetical; Task 2.2 and 3.2 caveats are present.")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")

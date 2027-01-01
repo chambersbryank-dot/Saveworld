@@ -1,0 +1,72 @@
+{
+ "sheet": "Ocean_Cleanup",
+ "source": "data/teacher-sheets/en/Ocean_Cleanup.json",
+ "note": "Answer spec for the scientific gate. The 2025 report gives strict lower bounds. 56 percent and 20 million kg are hypothetical practice results from exact 25 million kg and 45 million kg.",
+ "answers": [
+  {
+   "id": "TOC-HYPO-SHARE",
+   "ledger_id": "TOC-001",
+   "inputs": {
+    "year_2025_million_kg": 25,
+    "total_million_kg": 45
+   },
+   "formula": "year_2025_million_kg / total_million_kg",
+   "units": "fraction",
+   "expected": 0.5555555555555556,
+   "tolerance": 1e-12,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 0.56,
+   "wrong_patterns": [
+    "about 56 percent of the total catch came in 2025",
+    "56 percent of the total catch came in 2025"
+   ],
+   "correct_patterns": [
+    "hypothetical practice example",
+    "about 56 percent"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "TOC-NETS",
+   "ledger_id": "TOC-001",
+   "inputs": {
+    "share": 0.46,
+    "practice_tonnes": 79000
+   },
+   "formula": "share * practice_tonnes",
+   "units": "metric tons",
+   "expected": 36340,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 36340,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "36,340"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "TOC-DENSITY",
+   "ledger_id": "TOC-001",
+   "inputs": {
+    "mass_kg": 79000000,
+    "area_km2": 1600000
+   },
+   "formula": "mass_kg / area_km2",
+   "units": "kg per km2",
+   "expected": 49.375,
+   "rounding": {
+    "decimals": 0
+   },
+   "rounded_expected": 49,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "49 kg per km"
+   ],
+   "require_correct_in_english": true
+  }
+ ]
+}
