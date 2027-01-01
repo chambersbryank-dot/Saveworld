@@ -7,7 +7,9 @@
   --sheet Argo       limit verification (or writing) to one sheet
 
 Content hash is SHA-256 of normalized pdftotext output. Host rows are fields on
-each file record. Unknown host receipts stay null.
+each file record. Unknown host receipts stay null. Recorded receipts in
+data/teacher-sheets/host-receipts.json are reapplied on --write, and a previous
+manifest listing URL is kept when the ledger still says the host is unlisted.
 """
 import argparse
 import hashlib
@@ -21,6 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 MAN = ROOT / "data/teacher-sheets/released-manifest.json"
 LEDGER = ROOT / "data/teacher-sheets/corrections-ledger.json"
+RECEIPTS = ROOT / "data/teacher-sheets/host-receipts.json"
+RECEIPT_FIELDS = ("listing_url", "date_checked", "note", "status", "hosted_content_hash")
 URL_RX = re.compile(r"https://[^\s)>\"]+")
 DATE_RX = re.compile(
     r"(?:(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
@@ -81,10 +85,65 @@ def host_rows_for_sheet(sheet, lang, ledger):
     return rows
 
 
+def load_receipts():
+    if not RECEIPTS.exists():
+        return []
+    data = json.loads(RECEIPTS.read_text(encoding="utf-8"))
+    return data.get("receipts") or []
+
+
+def blank_host_row(host, lang):
+    return {
+        "host": host,
+        "language": lang,
+        "listing_url": None,
+        "hosted_content_hash": None,
+        "date_checked": None,
+        "status": None,
+        "note": None,
+    }
+
+
+def apply_recorded_receipt(row, receipt):
+    for field in RECEIPT_FIELDS:
+        if receipt.get(field) is not None:
+            row[field] = receipt[field]
+    return row
+
+
+def merge_host_rows(sheet, lang, path, ledger, prev_hosts=None, receipts=None):
+    """Seed hosts from the ledger, then keep recorded publication receipts."""
+    rows = host_rows_for_sheet(sheet, lang, ledger)
+    by_key = {(row["host"], row["language"]): row for row in rows}
+    for receipt in receipts or []:
+        if receipt.get("path") != path or receipt.get("language") != lang:
+            continue
+        key = (receipt.get("host"), receipt.get("language"))
+        row = by_key.get(key)
+        if row is None:
+            row = blank_host_row(receipt.get("host"), lang)
+            rows.append(row)
+            by_key[key] = row
+        apply_recorded_receipt(row, receipt)
+    for prev in prev_hosts or []:
+        key = (prev.get("host"), prev.get("language"))
+        if not prev.get("listing_url"):
+            continue
+        row = by_key.get(key)
+        if row is None:
+            rows.append(dict(prev))
+            by_key[key] = rows[-1]
+            continue
+        if not row.get("listing_url"):
+            apply_recorded_receipt(row, prev)
+    return rows
+
+
 def pdfs(old_files=None):
     from teacher_sheet_numbers_check import slug_map, classify_doc
     slugs = slug_map(ROOT)
     ledger = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else {"entries": []}
+    receipts = load_receipts()
     old = {f["path"]: f for f in (old_files or [])}
     rows = []
     paths = sorted((ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"))
@@ -106,7 +165,7 @@ def pdfs(old_files=None):
             "bytes": p.stat().st_size,
             "lifecycle": prev.get("lifecycle") if prev.get("lifecycle") in LIFECYCLE else None,
             "reviewer_gos": prev.get("reviewer_gos") or [],
-            "hosts": host_rows_for_sheet(sheet, lang, ledger),
+            "hosts": merge_host_rows(sheet, lang, rel, ledger, prev.get("hosts"), receipts),
         })
     return rows
 
@@ -127,7 +186,7 @@ def main():
             rows = sorted(keep + rows, key=lambda r: r["path"])
         out = {
             "title": "Released teacher-sheet PDF manifest",
-            "note": "sha256 of PDF bytes and content_sha256 of normalized pdftotext output. Verify with --verify. Host receipts stay null until checked.",
+            "note": "sha256 of PDF bytes and content_sha256 of normalized pdftotext output. Verify with --verify. Unknown host receipts stay null. Recorded receipts are kept on --write.",
             "lifecycle_values": list(LIFECYCLE),
             "files": rows,
         }

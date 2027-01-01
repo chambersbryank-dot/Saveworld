@@ -1523,6 +1523,41 @@ class ReleaseRecordAndGate(unittest.TestCase):
         self.assertNotEqual(r.returncode, 0, r.stdout)
         self.assertIn("two reviewer GOs not recorded", r.stdout)
 
+    def test_jan1_zenodo_receipts_are_recorded_and_survive_regeneration(self):
+        import hashlib
+        from teacher_sheet_manifest import merge_host_rows, load_receipts
+
+        receipts = load_receipts()
+        self.assertEqual(len(receipts), 17)
+        man = json.loads((ROOT / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        by_path = {f["path"]: f for f in man["files"]}
+        for rec in receipts:
+            pdf = ROOT / rec["path"]
+            data = pdf.read_bytes()
+            self.assertEqual(hashlib.md5(data).hexdigest(), rec["md5"], rec["sheet"])
+            self.assertEqual(hashlib.sha256(data).hexdigest(), rec["sha256"], rec["sheet"])
+            row = by_path[rec["path"]]
+            zen = next(h for h in row["hosts"] if h.get("host") == "Zenodo" and h.get("language") == "en")
+            self.assertEqual(zen.get("listing_url"), rec["listing_url"], rec["sheet"])
+            self.assertEqual(zen.get("date_checked"), "2027-01-01", rec["sheet"])
+            self.assertIsNone(zen.get("hosted_content_hash"))
+            self.assertIsNone(zen.get("status"))
+            self.assertIsNone(row.get("lifecycle"))
+
+            regenerated = merge_host_rows(
+                row["sheet"], row["language"], row["path"], ledger, row.get("hosts"), receipts
+            )
+            kept = next(h for h in regenerated if h.get("host") == "Zenodo")
+            self.assertEqual(kept.get("listing_url"), rec["listing_url"], rec["sheet"])
+
+        # Planted drop: ledger-only seeding loses the Argo receipt.
+        argo = by_path["assets/teacher-sheets/Argo-teacher-sheet.pdf"]
+        dropped = merge_host_rows(argo["sheet"], argo["language"], argo["path"], ledger, [], [])
+        zen = next(h for h in dropped if h.get("host") == "Zenodo")
+        self.assertIsNone(zen.get("listing_url"))
+        self.assertIn("not listed", zen.get("note") or "")
+
     def test_teachers_hub_uses_correction_label_in_six_languages(self):
         expected = {
             "Teachers.html": "Correction in progress",
