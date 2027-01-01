@@ -1394,5 +1394,17 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+
+class FrenchHebrewPdfFlags(unittest.TestCase):
+    def test_fr_and_he_flags_fail_closed_without_language_json(self):
+        """--fr and --he are wired, and a missing language JSON must not build an English PDF."""
+        for flag, lang in (("--fr", "fr"), ("--he", "he")):
+            r = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/teacher-sheet-v2-pdf.py"), flag, "Argo.html"],
+                cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn(f"data/teacher-sheets/{lang}/Argo.json", r.stderr + r.stdout)
+            self.assertFalse((ROOT / "docs/tes" / lang / "argo-ocean-floats-temperature-profile-lesson.pdf").exists())
+
 if __name__ == "__main__":
     unittest.main()
