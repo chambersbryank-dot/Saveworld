@@ -151,18 +151,20 @@ One standard. Three agents. Equal accountability. Zero shortcuts on scientific i
 - Outreach emails are drafts only. The owner sends them.
 
 ## Integrity and release standard, Jan 1 2027
-Bryan approved this standard on Jan 1, 2027. It applies to teacher sheets in every language.
+Bryan approved this standard on Jan 1, 2027. It applies to teacher sheets in every language. The CI sentences below are the rule those gate pull requests put in force. Until those pull requests are on `main`, `main` still runs the earlier report-only teacher-sheet workflow.
 
-- Closed corrections are enforced forever. If a closed correction's wrong value returns in any copy, CI fails on any date with `regression of a closed correction <ID>`, and Chief of Staff sends Bryan a root-cause note.
-- Every ledger entry has a planted-error test. The teacher-sheet workflow runs `scripts/teacher_sheet_numbers_check.py --strict` with no `continue-on-error`, and it runs `scripts/quiz-sweep.py`.
-- `data/teacher-sheets/released-manifest.json` is the release record. Do not add a second release tracker.
-- No upload to any host unless `scripts/release_gate.py` passes for that sheet and language at the commit being released. The gate needs two distinct reviewer GOs, from ChatGPT and Claude Duet, on that same commit and artifact. A changed PDF, generator, or shared input clears the previous GOs.
-- A stale translation, an open material correction, or a reviewer NO-GO holds that sheet on every host and in every language until it is refreshed and reviewed again.
-- The existing publishing rule still applies: nothing is published until it meets the platform's standard, the STEM reviewer checks it, and the owner gives final approval. A routine release still needs `release_gate.py` to pass. An exceptional release, a license change, or a disagreement stays with the owner.
-- Correct once, flag every stale copy, rebuild PDFs automatically, and run a linguistic check when a correction changes meaning.
-- Reuse a previous verification only for byte-identical content whose generator and shared inputs are unchanged.
-- Grammar-only fixes are not redistributed to hosts.
-- Lifecycle status lives as fields on existing release records (`in_development`, `independent_review`, `release_ready`, `live_verified`, `redistribution_pending`, `complete`). Do not add a new tracker.
+1. Closed corrections are enforced forever. If a closed correction's wrong value returns in any copy, CI fails on any date with `regression of a closed correction <ID>`, and Chief of Staff sends Bryan a root-cause note.
+2. Every ledger entry has a planted-error test. A new material correction needs a ledger entry with wrong and fixed patterns before a GO.
+3. The teacher-sheet workflow runs `scripts/teacher_sheet_numbers_check.py --strict` with no `continue-on-error`. The allow-list holds only currently open entries and may only shrink. `scripts/quiz-sweep.py` runs in that workflow. Green SEO CI is not scientific approval.
+4. A sheet and language are release ready only when two reviewer GOs are recorded on the same head, that sheet has no open material ledger entry, and the PDF matches the manifest content hash. Reviews check sourced facts. `scripts/release_gate.py` checks those conditions after that script is on `main`.
+5. `data/teacher-sheets/released-manifest.json` is the one release record. Each PDF row keeps the byte hash, the content hash, and a row per host. The Master Listings Tracker and `TRACKER_MIRROR.md` are views of that record, not a second tracker.
+6. Correct once, flag every stale copy, rebuild PDFs automatically, and run a linguistic check when a correction changes meaning. Never mark a stale or unlinked translation `current` or `Reviewed edition`.
+7. Reuse a previous verification only for byte-identical content whose generator and shared inputs are unchanged.
+8. Material fixes are replaced on every host, and each replacement keeps a receipt. Grammar-only fixes are not redistributed to hosts.
+9. Each ledger entry has one named owner.
+10. Bryan gets caught / fixed / replaced reports plus one weekly count.
+
+Lifecycle status lives as fields on the existing release record (`in_development`, `independent_review`, `release_ready`, `live_verified`, `redistribution_pending`, `complete`). Bryan's go-ahead is still needed only for Tes.com publishing and anything that spends money or creates a legal or financial commitment.
 
 ## Never without the owner's written OK
 - Changing Cloudflare or DNS settings, deleting Workers, or deleting storage.
