@@ -1,7 +1,8 @@
 """Rebuild sitemap.xml from the pages on disk (Oct 16 SEO pass; replaces the i18n/pages.txt-only version).
 Every indexable page in en, fr, es, ar, it, he gets a <url> with xhtml:link hreflang alternates for exactly the
 language versions that exist (+ x-default = English). <lastmod> records the last verified substantive
-page change, not shared navigation, shared stylesheet/runtime cache-busting, generated shared critical/layout CSS or copyright-only edits. Unknown dates are omitted.
+page change, not shared navigation, shared stylesheet/runtime cache-busting, generated shared critical/layout CSS, copyright-only edits or
+head keyword-tag maintenance. Unknown dates are omitted.
 Skipped: redirect stubs (meta refresh), robots
 noindex pages, 404, and Search Console verification files. index.html is listed at its directory URL. Idempotent;
 other generators may still append entries, this one runs last. The Pages deploy workflow runs it before upload
@@ -52,11 +53,36 @@ STYLESHEET_RE = re.compile(rb'<link\b[^>]*>', re.I)
 SHARED_STYLE_RE = re.compile(rb'<style\b[^>]*\bid\s*=\s*(["\'])(?:crit|af-gutter)\1[^>]*>.*?</style\s*>', re.I | re.S)
 REL_STYLESHEET_RE = re.compile(rb'\brel\s*=\s*(["\'])stylesheet\1', re.I)
 SCRIPT_TAG_RE = re.compile(rb'<script\b[^>]*>', re.I)
-SHARED_SCRIPT_VERSION_RE = re.compile(rb'(\bsrc\s*=\s*["\'](?:\.\./)?site\.js\?v=)[^"\'&#]+', re.I)
+SHARED_SCRIPT_VERSION_RE = re.compile(rb'(\bsrc\s*=\s*["\'](?:\.\./)?(?:site|footer-v2)\.js\?v=)[^"\'&#]+', re.I)
 CSS_VERSION_RE = re.compile(rb'(\bhref\s*=\s*["\'][^"\'?#]+\.css\?v=)[^"\'&#]+', re.I)
 FOOTER_RE = re.compile(rb'<footer\b[^>]*>.*?</footer\s*>', re.I | re.S)
 FOOTER_NAV_RE = re.compile(rb'<p\b[^>]*\bclass\s*=\s*(["\'])footer-links\1[^>]*>.*?</p\s*>', re.I | re.S)
 COPYRIGHT_RE = re.compile(rb'(?:\xc2\xa9|&copy;|&#169;)\s*20\d{2}(?=\s+Saving Planets)', re.I)
+# Ignore only head meta keywords (including old duplicate tags). They are not
+# lesson content. Keep other metadata, link targets, inline scripts and comments
+# exact, even if they contain text that looks like a keywords tag.
+HEAD_RE = re.compile(rb'<head\b[^>]*>.*?</head\s*>', re.I | re.S)
+HEAD_TOKEN_RE = re.compile(
+    rb'''<!--.*?-->|<(script|style|title|textarea)\b[^>]*>.*?</\1\s*>|'''
+    rb'''<meta\b(?:[^>"']|"[^"]*"|'[^']*')*>[ \t\r\n\f]*''',
+    re.I | re.S)
+META_ATTRIBUTE_RE = re.compile(
+    rb'''\s+([^\s=/<>"']+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'<>='`]+)))?''',
+    re.I)
+
+
+def normalize_head_keywords(match):
+    def token(m):
+        tag = m.group()
+        if not re.match(rb'<meta\b', tag, re.I):
+            return tag
+        names = [next((v.lower() for v in a[1:] if v), b'')
+                 for a in META_ATTRIBUTE_RE.findall(tag[5:])
+                 if a[0].lower() == b'name']
+        return b'' if names == [b'keywords'] else tag
+    return HEAD_TOKEN_RE.sub(token, match.group())
+
+
 MAX_HISTORY_COMMITS = 500
 COURSE_BANK_RE = re.compile(rb'assets/courses/[a-z0-9_-]+/u[0-9]+\.(?:en|fr|es|ar|it|he)\.json')
 
@@ -71,9 +97,10 @@ def significant_signature(raw):
         tag = m.group()
         return CSS_VERSION_RE.sub(rb'\1VERSION', tag) if REL_STYLESHEET_RE.search(tag) else tag
     raw = STYLESHEET_RE.sub(stylesheet, raw)
-    # The shared site.js newsletter/nav runtime is cache-busted sitewide.
+    # The shared site.js and footer-v2.js runtimes are cache-busted sitewide.
     # Do not normalize page-specific script URLs or inline lesson code.
     raw = SCRIPT_TAG_RE.sub(lambda m: SHARED_SCRIPT_VERSION_RE.sub(rb'\1VERSION', m.group()), raw)
+    raw = HEAD_RE.sub(normalize_head_keywords, raw, count=1)
     raw = SHARED_STYLE_RE.sub(lambda m: m.group().split(b'>', 1)[0] + b'></style>', raw)
     # Only the explicit shared footer-links navigation is non-page content;
     # leave individual source/credit/rights sections and all other footer prose intact.

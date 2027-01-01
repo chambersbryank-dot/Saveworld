@@ -28,6 +28,37 @@ class Signature(unittest.TestCase):
         self.assertNotEqual(self.sig(extra='<script>let speed=1</script>'), self.sig(extra='<script>let speed=2</script>'))
         self.assertEqual(self.sig(extra='<style id="crit">.shared{margin:0}</style>'), self.sig(extra='<style id="crit">.shared{margin:5px}</style>'))
         self.assertEqual(self.sig(extra='<style id="af-gutter">body{padding:0}</style>'), self.sig(extra='<style id="af-gutter">body{padding:5px}</style>'))
+    def test_footer_v2_cache_versions_only(self):
+        for prefix in ('', '../'):
+            old = f'<script src="{prefix}footer-v2.js?v=20261128s" defer></script>'
+            new = old.replace('20261128s', '20261230y2027')
+            self.assertEqual(self.sig(extra=old), self.sig(extra=new))
+            self.assertNotEqual(self.sig(extra=old), self.sig(extra=new.replace('footer-v2.js','page-footer.js')))
+            self.assertNotEqual(self.sig(extra=old), self.sig(extra=new.replace('y2027','y2027&amp;mode=lesson')))
+        self.assertNotEqual(self.sig(extra='<script>let x=1</script>'),self.sig(extra='<script>let x=2</script>'))
+
+    def test_head_keyword_tags_ignored_but_other_markup_retained(self):
+        one = '<meta name="keywords" content="ocean, science"/>'
+        duplicate = '<meta content="outdated" name="keywords"/>\n'
+        other = "<meta CONTENT='science > math' NAME='KEYWORDS'>"
+        self.assertEqual(self.sig(extra=one), self.sig(extra=one+duplicate))
+        self.assertEqual(self.sig(extra=one), self.sig(extra=other))
+        self.assertEqual(self.sig(extra=one), self.sig(extra=''))
+        for fragment in (
+            '<meta name="description" content="A">',
+            '<meta data-name="keywords" content="A">',
+            '<meta name="description" content=\'literal A name="keywords"\'>',
+            '<link rel="canonical" href="https://example.com/A">',
+            '<link rel="alternate" hreflang="fr" href="https://example.com/A">',
+            '<script type="application/ld+json">{"name":"A"}</script>',
+            '<script>let x=\'<meta name="keywords" content="A">\'</script>',
+            '<!-- <meta name="keywords" content="A"> -->',
+            '<title>literal <meta name="keywords" content="A"></title>',
+        ):
+            self.assertNotEqual(self.sig(extra=fragment),self.sig(extra=fragment.replace('A','B')))
+        base=html('Original').replace('</main>',one+'</main>').encode()
+        self.assertNotEqual(M.significant_signature(base),M.significant_signature(base.replace(b'ocean, science',b'forest, science')))
+
     def test_shared_footer_navigation_but_not_source_or_credit_changes(self):
         base=html('Original').replace('</footer>','<p class="footer-links"><a href="Press.html">Press</a></p><p>Photo credit: Example</p></footer>').encode()
         nav=base.replace(b'Press.html',b'Myth_vs_Fact.html').replace(b'>Press<',b'>Myth vs Fact<')
@@ -78,6 +109,37 @@ class EndToEnd(unittest.TestCase):
     def test_dates(self):
         dates=M.history_dates(list(self.original_dates),'2026-12-28')
         self.assertEqual(dates,self.original_dates)
+    def test_global_footer_and_duplicate_keywords_preserve_dates(self):
+        # Reproduce the two separate sitewide maintenance commits, then a real
+        # lesson edit mixed with a keywords cleanup in the same commit.
+        for l in M.LANGS:
+            p=M.path(l,'Course.html')
+            a=Path(p).read_text(encoding='utf8')
+            a=a.replace('</head>', '<meta name="keywords" content="science"><meta content="old" name="keywords">\n</head>')
+            a=a.replace('</body>', '<script src="footer-v2.js?v=20261128s"></script></body>')
+            self.write(p,a)
+        self.commit('2026-10-15','introduce shared footer')
+        before=M.history_dates(list(self.original_dates),'2026-12-28')
+        self.assertEqual(set(before.values()),{'2026-10-15'})
+        for l in M.LANGS:
+            p=M.path(l,'Course.html')
+            a=Path(p).read_text(encoding='utf8').replace('© 2027','© 2028')
+            a=a.replace('20261128s','20261230y2027')
+            self.write(p,a)
+        self.commit('2026-11-01','copyright and footer cache version')
+        for l in M.LANGS:
+            p=M.path(l,'Course.html')
+            a=Path(p).read_text(encoding='utf8').replace('<meta content="old" name="keywords">\n','')
+            if l=='it': a=a.replace('Original it','Esempio corretto')
+            self.write(p,a)
+        self.commit('2026-11-02','keyword dedup and Italian lesson edit')
+        expected=dict(before);expected['it/Course.html']='2026-11-02'
+        self.assertEqual(M.history_dates(list(self.original_dates),'2026-12-28'),expected)
+        # Dirty, uncommitted cosmetic changes must also leave the date alone.
+        a=Path('Course.html').read_text().replace('20261230y2027','another-version').replace('content="science"','content="math"')
+        self.write('Course.html',a)
+        self.assertEqual(M.history_dates(list(self.original_dates),'2026-12-28'),expected)
+
     def test_dirty_chrome_only_and_dirty_main(self):
         self.write('Course.html',html('Original en',nav='New nav',version='100',year='2028'))
         self.write('es/Course.html',html('Nuevo ejemplo',nav='All solutions',version='99',year='2027'))
