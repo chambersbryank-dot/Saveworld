@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 import zipfile
 from pathlib import Path
@@ -676,6 +677,52 @@ def _minimal_pdf(text):
     return bytes(out)
 
 
+_PDF_CACHE = {}
+
+
+def unicode_pdf(text):
+    """Print plant text with Chrome so pdftotext can read Latin, Arabic, and Hebrew."""
+    if text in _PDF_CACHE:
+        return _PDF_CACHE[text]
+    chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+    if not chrome:
+        raise AssertionError("Chrome is required to plant readable PDF text")
+    td = Path(tempfile.mkdtemp(prefix="ts-plant-pdf-"))
+    html_path = td / "plant.html"
+    pdf_path = td / "plant.pdf"
+    html_path.write_text(
+        "<!doctype html><meta charset='utf-8'>"
+        "<style>body{font-family:'Noto Sans Hebrew','Noto Sans Arabic','Noto Naskh Arabic',sans-serif;font-size:18px}</style>"
+        f"<p>{escape(text)}</p>",
+        encoding="utf-8",
+    )
+    proc = subprocess.Popen(
+        [chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--no-first-run",
+         f"--user-data-dir={td / 'profile'}", f"--print-to-pdf={pdf_path}", html_path.as_uri()],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+    )
+    try:
+        deadline = time.time() + 30
+        extracted = ""
+        while time.time() < deadline:
+            if pdf_path.exists() and pdf_path.stat().st_size > 0:
+                extracted = subprocess.run(
+                    ["pdftotext", "-layout", str(pdf_path), "-"], capture_output=True
+                ).stdout.decode("utf-8", "replace")
+                if text[:12] in extracted or text.split()[0] in extracted:
+                    break
+            time.sleep(0.2)
+        else:
+            raise AssertionError(f"Chrome PDF did not contain planted text: {extracted[:200]!r}")
+    finally:
+        proc.kill()
+        proc.wait(timeout=10)
+    data = pdf_path.read_bytes()
+    shutil.rmtree(td, ignore_errors=True)
+    _PDF_CACHE[text] = data
+    return data
+
+
 def plant_published_wrong(path, text):
     """Insert plant text into one temporary copy, including PDF and Word editions."""
     path = Path(path)
@@ -691,11 +738,22 @@ def plant_published_wrong(path, text):
         else:
             path.write_text(path.read_text(encoding="utf-8") + "\n" + text + "\n", encoding="utf-8")
         return
-    if suffix in {".html", ".htm", ".txt", ".csv", ".md"}:
+    if suffix in {".html", ".htm"}:
+        raw = path.read_text(encoding="utf-8")
+        match = re.search(r'<section[^>]*class="[^"]*teacher-box[^"]*"', raw)
+        if match:
+            end = raw.find("</section>", match.start())
+            if end > 0 and "ts-" in raw[match.start():end]:
+                raw = raw[:end] + "\n" + text + "\n" + raw[end:]
+                path.write_text(raw, encoding="utf-8")
+                return
+        path.write_text(raw + "\n" + text + "\n", encoding="utf-8")
+        return
+    if suffix in {".txt", ".csv", ".md"}:
         path.write_text(path.read_text(encoding="utf-8") + "\n" + text + "\n", encoding="utf-8")
         return
     if suffix == ".pdf":
-        path.write_bytes(_minimal_pdf(text))
+        path.write_bytes(unicode_pdf(text))
         return
     if suffix == ".docx":
         xml = (
@@ -785,47 +843,109 @@ class GenericLedgerPlantedErrors(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def _copy_paths(self, entry, root):
+        from teacher_sheet_numbers_check import expand_brace_path
+        paths = []
+        for copy in entry.get("copies") or []:
+            raw = copy.get("path") or ""
+            if not raw or copy.get("ref") or " " in raw:
+                continue
+            for rel in expand_brace_path(raw):
+                if (root / rel).is_file():
+                    paths.append(rel)
+        return paths
+
+    def _planted_copy_is_detected(self, entry, root, rel, plant):
+        from teacher_sheet_numbers_check import Copy, docx_text, html_sheet_text, json_strings, ledger_hits, pdf_text
+        path = root / rel
+        lang = "en"
+        match = re.search(r"/(ar|es|it|fr|he)/", "/" + rel)
+        if match:
+            lang = match.group(1)
+        if rel.endswith(".pdf"):
+            text = pdf_text(path)
+        elif rel.endswith(".json"):
+            text = "\n".join(json_strings(json.loads(path.read_text(encoding="utf-8")), []))
+        elif rel.endswith(".html"):
+            raw = path.read_text(encoding="utf-8")
+            text = html_sheet_text(raw) or raw
+        elif rel.endswith(".docx"):
+            text = docx_text(path.read_bytes())
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
+        copy = Copy(entry["sheet"], "planted", "text", rel, text, lang=lang)
+        rows = ledger_hits(entry, [copy])
+        self.assertTrue(rows and rows[0]["state"] == "wrong value present", f"{entry['id']} not detected in {rel}")
+        self.assertEqual(rows[0]["copy"], rel)
+
+    def test_invalid_wrong_pattern_fails_strict_gate(self):
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        td = self._checkout_for_ledger(ledger)
+        try:
+            led_path = td / "data/teacher-sheets/corrections-ledger.json"
+            data = json.loads(led_path.read_text(encoding="utf-8"))
+            for entry in data["entries"]:
+                if entry["id"] == "MOTE-001":
+                    entry["wrong_patterns"] = ["("]
+            led_path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("MOTE-001: invalid wrong_pattern", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
     def test_each_ledger_entry_fails_when_published_wrong_is_planted(self):
-        """Plant each entry's published_wrong (or a matching wrong value) into every listed copy."""
+        """Every ledger entry has a plant. Each copy is planted alone and must be detected."""
         ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(ledger["entries"]), 1)
-        skipped = []
         for entry in ledger["entries"]:
             plant = plant_text_for_entry(entry)
-            if not plant or not pattern_catches_plant(entry, plant):
-                skipped.append(entry["id"])
-                continue
-            if not patterns_catch_published_wrong(entry) and entry["id"] != "AMD-CRW-001":
-                # AMD-CRW-001's published wrong_value is a scope note; its pattern still
-                # matches the older weekly-values sentence, which the plant uses.
-                self.fail(f"{entry['id']} patterns do not catch published_wrong or wrong_value")
+            patternless = not (entry.get("wrong_patterns") or [])
+            if patternless:
+                self.assertTrue(entry.get("fixed_patterns"), f"{entry['id']} has no wrong_patterns or fixed_patterns")
+            else:
+                self.assertTrue(plant and pattern_catches_plant(entry, plant), f"{entry['id']} has no valid plant")
+                if not patterns_catch_published_wrong(entry) and entry["id"] != "AMD-CRW-001":
+                    self.fail(f"{entry['id']} patterns do not catch published_wrong or wrong_value")
             with self.subTest(entry=entry["id"]):
                 td = self._checkout_for_ledger(ledger)
                 try:
-                    planted_paths = []
-                    for copy in entry.get("copies") or []:
-                        rel = copy.get("path") or ""
+                    paths = self._copy_paths(entry, td)
+                    self.assertTrue(paths, f"{entry['id']} listed no existing copies to plant")
+                    if patternless:
+                        src = td / "data/teacher-sheets/en" / f"{entry['sheet']}.json"
+                        original = src.read_text(encoding="utf-8")
+                        removed = original
+                        for pat in entry["fixed_patterns"]:
+                            removed = re.sub(pat, "FIXED_VALUE_REMOVED", removed, flags=re.I)
+                        self.assertNotEqual(removed, original, f"{entry['id']} fixed value was not in the English source")
+                        src.write_text(removed, encoding="utf-8")
+                        after = self.run_gate(td, "--sheet", entry["sheet"])
+                        self.assertNotEqual(after.returncode, 0, after.stdout[-2000:] + after.stderr[-800:])
+                        self.assertIn(f"{entry['id']}: fixed value missing from English source", after.stdout)
+                        self.assertIn(f"data/teacher-sheets/en/{entry['sheet']}.json", after.stdout)
+                        src.write_text(original, encoding="utf-8")
+                        baseline = self.run_gate(td, "--sheet", entry["sheet"])
+                        self.assertNotIn(f"{entry['id']}: fixed value missing from English source", baseline.stdout)
+                        continue
+                    for rel in paths:
                         dest = td / rel
-                        if dest.is_file():
-                            plant_published_wrong(dest, plant)
-                            planted_paths.append(rel)
-                    self.assertTrue(planted_paths, f"{entry['id']} listed no existing copies to plant")
+                        original = dest.read_bytes()
+                        plant_published_wrong(dest, plant)
+                        self._planted_copy_is_detected(entry, td, rel, plant)
+                        dest.write_bytes(original)
+                    # One full gate run proves the strict process fails and names the entry.
+                    plant_published_wrong(td / paths[0], plant)
                     after = self.run_gate(td, "--sheet", entry["sheet"])
                     self.assertNotEqual(after.returncode, 0, after.stdout[-2000:] + after.stderr[-800:])
                     self.assertIn(entry["id"], after.stdout)
+                    self.assertIn(paths[0], after.stdout)
                     if entry.get("status") == "closed":
                         self.assertIn(f"regression of a closed correction {entry['id']}", after.stdout)
                     else:
-                        self.assertTrue(
-                            f"{entry['id']}: wrong value still present" in after.stdout
-                            or f"[OPEN] {entry['id']}" in after.stdout
-                            or "WRONG" in after.stdout,
-                            after.stdout[-2000:],
-                        )
+                        self.assertIn(f"{entry['id']}: wrong value still present", after.stdout)
                 finally:
                     shutil.rmtree(td)
-        # Phrase-less follow-through rows cannot catch a planted string. Keep them visible.
-        self.assertEqual(sorted(skipped), ["AMD-GFW-001", "AMD-ICC-001", "CRF-001"])
 
 
 class NumbersCheckFalsePositives(unittest.TestCase):
