@@ -159,7 +159,7 @@
   "rows": [
    [
     "Calcoli con rapporti e unità",
-    "Conversione di unità, media e ragionamento \"un po' meno\" corretti, con le unità.",
+    "Conversione di unità, media e ragionamento \"strettamente minore del valore non arrotondato\" corretti, con le unità.",
     "Un errore nei passaggi.",
     "Metodo mancante."
    ],
@@ -303,7 +303,7 @@
         "[3][4]"
        ],
        [
-        "Dimensione nativa della griglia (colonne × righe)",
+        "Dimensione della griglia regolare di output (colonne × righe)",
         "4.320 × 2.041",
         "[4]"
        ],
@@ -327,7 +327,7 @@
     {
      "ol": [
       "Converti 15.000 terabyte in megabyte (1 terabyte = 1.000.000 di megabyte). Poi dividi per 11 miliardi di richieste per trovare il download medio per richiesta.",
-      "Il rapporto dice \"quasi\" 15.000 terabyte e \"più di\" 11 miliardi di richieste. La media vera è un po' più alta o un po' più bassa della tua risposta? Spiega.",
+      "Il rapporto dice \"quasi\" 15.000 terabyte e \"più di\" 11 miliardi di richieste. La media vera è più alta o più bassa del valore di riferimento non arrotondato? Spiega.",
       "Dividi 11 miliardi di richieste per 1,6 milioni di visite. Perché non dovresti dire \"ogni visita ha fatto questo numero di richieste\"?"
      ]
     },
@@ -393,7 +393,7 @@
   {
    "ol": [
     "15.000 × 1.000.000 = 15.000.000.000 di megabyte. 15.000.000.000 ÷ 11.000.000.000 ≈ 1,36 megabyte per richiesta.",
-    "Un po' più bassa. Il rapporto dice \"quasi\" 15.000 terabyte, quindi il totale vero è leggermente più piccolo, e \"più di\" 11 miliardi di richieste, quindi il conteggio vero è leggermente più grande [1]. Un totale più piccolo diviso per un conteggio più grande dà un risultato più piccolo.",
+    "Più bassa del valore di riferimento non arrotondato, circa 1,3636 megabyte per richiesta. Il rapporto dice \"quasi\" 15.000 terabyte, quindi il totale vero è più piccolo di 15.000, e \"più di\" 11 miliardi di richieste, quindi il conteggio vero è più grande di 11 miliardi [1]. Un totale più piccolo diviso per un conteggio più grande è strettamente minore di quel valore non arrotondato. Non è necessariamente minore dell'1,36 arrotondato, e non è necessariamente solo un po' più bassa.",
     "11.000.000.000 ÷ 1.600.000 ≈ 6.875. Il rapporto elenca visite e richieste come conteggi separati e non dice che ogni richiesta venga da una visita al sito [1], quindi la divisione non descrive una singola visita."
    ]
   },
@@ -469,6 +469,6 @@
    "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
   }
  },
- "translated_from_source_sha256": "471dbd0c2605b1d4a2009c1770f0e64840584a156277149f1417a53aaf4f816c",
+ "translated_from_source_sha256": "2baef8b6c3ae0008fde07b172a603726ea8a892431188e497bb69eb93e3fc769",
  "translated_from_source_version": "2.1"
 }
