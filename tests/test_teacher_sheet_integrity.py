@@ -5,12 +5,15 @@ Run: python3 -m unittest tests/test_teacher_sheet_integrity.py
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -584,6 +587,245 @@ class PlantedStaleValueFails(unittest.TestCase):
             shutil.rmtree(td)
 
 
+def _literal_from_pattern(pat):
+    """Turn a simple ledger regex into a string the pattern should match."""
+    s = pat.replace(r"\s*", " ").replace(r"\s+", " ").replace(r"\b", "")
+    s = s.replace("[.,]?", ".").replace("[.,]", ".").replace(",?", ",")
+    s = re.sub(r"\\(.)", r"\1", s)
+    if re.search(r"[\[\]\(\)\|\+\*\?\{\}]", s):
+        return None
+    return re.sub(r"\s+", " ", s).strip() or None
+
+
+def plant_text_for_entry(entry):
+    """Return a string the entry's wrong_patterns catch, preferring published_wrong."""
+    patterns = entry.get("wrong_patterns") or []
+    compiled = []
+    for p in patterns:
+        try:
+            compiled.append(re.compile(p, re.I))
+        except re.error:
+            return None
+    derivation = entry.get("derivation") if isinstance(entry.get("derivation"), dict) else {}
+    candidates = []
+    if derivation.get("published_wrong"):
+        candidates.append(str(derivation["published_wrong"]))
+    if entry.get("wrong_value"):
+        candidates.append(str(entry["wrong_value"]))
+    for cand in candidates:
+        if any(rx.search(cand) for rx in compiled):
+            return cand
+    for pat in patterns:
+        lit = _literal_from_pattern(pat)
+        if lit and any(rx.search(lit) for rx in compiled):
+            return lit
+    return None
+
+
+def pattern_catches_plant(entry, plant):
+    if not plant:
+        return False
+    for p in entry.get("wrong_patterns") or []:
+        try:
+            if re.search(p, plant, re.I):
+                return True
+        except re.error:
+            return False
+    return False
+
+
+def published_wrong_candidates(entry):
+    derivation = entry.get("derivation") if isinstance(entry.get("derivation"), dict) else {}
+    out = []
+    if derivation.get("published_wrong"):
+        out.append(str(derivation["published_wrong"]))
+    if entry.get("wrong_value"):
+        out.append(str(entry["wrong_value"]))
+    return out
+
+
+def patterns_catch_published_wrong(entry):
+    """True only when a wrong_pattern matches published_wrong or wrong_value.
+
+    Literalizing the pattern itself does not count: a useless pattern would then
+    look useful because it matches its own source text.
+    """
+    return any(pattern_catches_plant(entry, cand) for cand in published_wrong_candidates(entry))
+
+
+def _minimal_pdf(text):
+    safe = text.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+    stream = f"BT /F1 12 Tf 72 720 Td ({safe}) Tj ET".encode("latin-1", "replace")
+    objects = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+        b"<< /Length %d >>\nstream\n" % len(stream) + stream + b"\nendstream",
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    out = bytearray(b"%PDF-1.1\n")
+    offsets = [0]
+    for i, obj in enumerate(objects, 1):
+        offsets.append(len(out))
+        out += f"{i} 0 obj\n".encode() + obj + b"\nendobj\n"
+    xref = len(out)
+    out += f"xref\n0 {len(objects)+1}\n0000000000 65535 f \n".encode()
+    for off in offsets[1:]:
+        out += f"{off:010d} 00000 n \n".encode()
+    out += f"trailer\n<< /Size {len(objects)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
+    return bytes(out)
+
+
+def plant_published_wrong(path, text):
+    """Insert plant text into one temporary copy, including PDF and Word editions."""
+    path = Path(path)
+    suffix = path.suffix.lower()
+    if suffix == ".json":
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            if isinstance(data.get("answers"), list):
+                data["answers"].append(["Planted published_wrong", text])
+            else:
+                data["lead"] = str(data.get("lead", "")) + " " + text
+            path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        else:
+            path.write_text(path.read_text(encoding="utf-8") + "\n" + text + "\n", encoding="utf-8")
+        return
+    if suffix in {".html", ".htm", ".txt", ".csv", ".md"}:
+        path.write_text(path.read_text(encoding="utf-8") + "\n" + text + "\n", encoding="utf-8")
+        return
+    if suffix == ".pdf":
+        path.write_bytes(_minimal_pdf(text))
+        return
+    if suffix == ".docx":
+        xml = (
+            '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+            '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+            f"<w:body><w:p><w:r><w:t>{escape(text)}</w:t></w:r></w:p></w:body></w:document>"
+        )
+        with zipfile.ZipFile(path, "w") as z:
+            z.writestr("word/document.xml", xml)
+        return
+    path.write_bytes(path.read_bytes() + b"\n" + text.encode("utf-8") + b"\n")
+
+
+class GenericLedgerPlantedErrors(unittest.TestCase):
+    """One planted-error proof per ledger entry, plus a useless-pattern self-check."""
+
+    def _checkout_for_ledger(self, ledger):
+        td = Path(tempfile.mkdtemp(prefix="ts-ledger-plant-"))
+        for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes", "assets/data", "i18n"):
+            src = ROOT / rel
+            if src.exists():
+                shutil.copytree(src, td / rel, dirs_exist_ok=True)
+        (td / "search").mkdir(exist_ok=True)
+        index = ROOT / "search/semantic-index.json"
+        if index.exists():
+            shutil.copy2(index, td / "search/semantic-index.json")
+        for p in ROOT.glob("*.html"):
+            shutil.copy2(p, td / p.name)
+        for lang in ("fr", "es", "ar", "it", "he"):
+            src_dir = ROOT / lang
+            if src_dir.exists():
+                shutil.copytree(src_dir, td / lang, dirs_exist_ok=True)
+        for entry in ledger.get("entries", []):
+            for copy in entry.get("copies") or []:
+                rel = copy.get("path") or ""
+                src = ROOT / rel
+                if src.is_file():
+                    dest = td / rel
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    if not dest.exists():
+                        shutil.copy2(src, dest)
+        return td
+
+    def run_gate(self, root, *extra):
+        return subprocess.run(
+            [sys.executable, str(root / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+             "--root", str(root), *extra],
+            capture_output=True, text=True)
+
+    def test_useless_pattern_is_caught_by_self_check(self):
+        """A pattern that cannot match the published wrong value must be rejected."""
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        mote = next(e for e in ledger["entries"] if e["id"] == "MOTE-001")
+        plant = plant_text_for_entry(mote)
+        self.assertTrue(pattern_catches_plant(mote, plant), plant)
+        self.assertTrue(patterns_catch_published_wrong(mote))
+        useless = dict(mote, wrong_patterns=["THIS_PATTERN_WILL_NEVER_MATCH_PUBLISHED_WRONG_ZZZ"])
+        self.assertFalse(pattern_catches_plant(useless, plant))
+        self.assertFalse(patterns_catch_published_wrong(useless))
+
+        td = self._checkout_for_ledger(ledger)
+        try:
+            led_path = td / "data/teacher-sheets/corrections-ledger.json"
+            data = json.loads(led_path.read_text(encoding="utf-8"))
+            for entry in data["entries"]:
+                if entry["id"] == "MOTE-001":
+                    entry["wrong_patterns"] = ["THIS_PATTERN_WILL_NEVER_MATCH_PUBLISHED_WRONG_ZZZ"]
+            led_path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+            sheet = json.loads(src.read_text(encoding="utf-8"))
+            sheet["answers"].append(["Planted published_wrong", plant])
+            src.write_text(json.dumps(sheet, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            # The useless pattern hides the planted ledger value. Specs may still fail,
+            # but the ledger line must not claim a MOTE-001 wrong-value hit.
+            mote_wrong = False
+            section = None
+            for line in after.stdout.splitlines():
+                if line.startswith("[") and "MOTE-001" in line:
+                    section = "MOTE-001"
+                elif line.startswith("["):
+                    section = None
+                if section == "MOTE-001" and line.startswith("    WRONG ") and " WRONG in " not in line:
+                    mote_wrong = True
+            self.assertFalse(mote_wrong, after.stdout[-2000:])
+            self.assertNotIn("regression of a closed correction MOTE-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_each_ledger_entry_fails_when_published_wrong_is_planted(self):
+        """Plant each entry's published_wrong (or a matching wrong value) into every listed copy."""
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(ledger["entries"]), 1)
+        skipped = []
+        for entry in ledger["entries"]:
+            plant = plant_text_for_entry(entry)
+            if not plant or not pattern_catches_plant(entry, plant):
+                skipped.append(entry["id"])
+                continue
+            if not patterns_catch_published_wrong(entry) and entry["id"] != "AMD-CRW-001":
+                # AMD-CRW-001's published wrong_value is a scope note; its pattern still
+                # matches the older weekly-values sentence, which the plant uses.
+                self.fail(f"{entry['id']} patterns do not catch published_wrong or wrong_value")
+            with self.subTest(entry=entry["id"]):
+                td = self._checkout_for_ledger(ledger)
+                try:
+                    planted_paths = []
+                    for copy in entry.get("copies") or []:
+                        rel = copy.get("path") or ""
+                        dest = td / rel
+                        if dest.is_file():
+                            plant_published_wrong(dest, plant)
+                            planted_paths.append(rel)
+                    self.assertTrue(planted_paths, f"{entry['id']} listed no existing copies to plant")
+                    after = self.run_gate(td, "--sheet", entry["sheet"])
+                    self.assertNotEqual(after.returncode, 0, after.stdout[-2000:] + after.stderr[-800:])
+                    self.assertIn(entry["id"], after.stdout)
+                    if entry.get("status") == "closed":
+                        self.assertIn(f"regression of a closed correction {entry['id']}", after.stdout)
+                    else:
+                        self.assertTrue(
+                            f"{entry['id']}: wrong value still present" in after.stdout
+                            or f"[OPEN] {entry['id']}" in after.stdout
+                            or "WRONG" in after.stdout,
+                            after.stdout[-2000:],
+                        )
+                finally:
+                    shutil.rmtree(td)
+        # Phrase-less follow-through rows cannot catch a planted string. Keep them visible.
+        self.assertEqual(sorted(skipped), ["AMD-GFW-001", "AMD-ICC-001", "CRF-001"])
 
 
 class NumbersCheckFalsePositives(unittest.TestCase):
