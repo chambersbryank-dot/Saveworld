@@ -85,6 +85,8 @@ WEB.update({
     SB15: (*_SBW, 'Chapter 15: Columns', SBT, 'ccncsa'),
     # the other sources the Mechanics of Materials page already links (titles from each page or its link text, Dec 17 2026)
     'https://www.energy.gov/sites/prod/files/2015/12/f27/06%20-%20Lightweight%20Materials.pdf': ('U.S. Department of Energy, Vehicle Technologies Office', '2015', 'Lightweight materials (2015 annual merit review)', '', ''),
+    # Dec 31 2026: the stage A shell still cites the removed DOE page; map the current official page for the rebuild
+    'https://www.energy.gov/cmei/vehicles/materials-technologies': ('U.S. Department of Energy', 'n.d.', 'Materials technologies', '', ''),
     'https://www.energy.gov/eere/articles/wind-turbines-bigger-better': ('U.S. Department of Energy', 'n.d.', 'Wind turbines: The bigger, the better', '', ''),
     'https://www.energy.gov/eere/fuelcells/hydrogen-storage': ('U.S. Department of Energy', 'n.d.', 'Hydrogen storage', '', ''),
     'https://docs.nlr.gov/docs/fy12osti/53581.pdf': ('National Renewable Energy Laboratory', '2012', 'Building state-of-the-art wind technology testing facilities', '(NREL/FS-5000-53581) [Fact sheet]', ''),
@@ -148,6 +150,11 @@ CFG = {
 # the Calculus I master design (scripts/course_ux.py), Dec 16 2026
 CFG['ux'] = __import__('ux_courses').UX['mom']
 
+# Dec 31 2026: Template+ rebuilds from the stage A shell, which still cites DOE's removed lightweight-materials page.
+CFG['base_fix'] = [
+    ('https://www.energy.gov/eere/vehicles/lightweight-materials-cars-and-trucks',
+     'https://www.energy.gov/cmei/vehicles/materials-technologies'),
+]
 CFG['css_v'] = {'courses.css': '20261217a', 'mobile-fix.css': '20261217a'}   # mom added to the Calc I course-id lists
 CFG['spread_ok'] = 'balance'  # right answers spread over the option positions, balanced with the original questions
 CFG['subs'] = True            # σ_h in visible text becomes σ<sub>h</sub>, in the page and in the quiz and card banks
