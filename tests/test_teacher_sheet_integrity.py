@@ -284,6 +284,35 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_stale_ocean_cleanup_approval_on_bumped_version_fails(self):
+        """A bumped Ocean Cleanup edition must fail if Version 2.1 approval is shown as current."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data.pop("candidate_status", None)
+            data["version"] = "2.4"
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html = td / "Ocean_Cleanup.html"
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "Candidate under review. Not cleared or released. December 29, 2026 checklist approval applies to Version 2.1 only.",
+                    "Reviewed by the Founder, December 29, 2026. Checked against the named sources by SI and approved under the Founder’s release checklist, December 29, 2026.",
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertTrue(
+                "candidate" in after.stdout.lower() or "Version 2.1" in after.stdout or "checklist approval" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
     def test_sheet_filter_runs_one_sheet(self):
         td = self._checkout()
         try:

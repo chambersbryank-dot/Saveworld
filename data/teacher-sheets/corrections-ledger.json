@@ -2942,9 +2942,9 @@
    "id": "TOC-001",
    "sheet": "Ocean_Cleanup",
    "type": "calculation",
-   "title": "2025 lower bounds treated as exact 56%, 20 million kg, and a record year",
-   "wrong_value": "Task 1 key/rubric asserts actual 56%, earlier 20 million kg, and 2025 exceeding all previous years combined. Task 2.2 prints 36,340 and 59,250 as exact measured masses. Task 3.2 prints ~9% and ~3% as measured percentages.",
-   "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. Task 2.2 uses the central 79,000-tonne estimate as a practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions.",
+   "title": "2025 lower bounds treated as exact 56%, 20 million kg, and a record year; later scope, goal and provenance wording",
+   "wrong_value": "Task 1 key/rubric asserts actual 56%, earlier 20 million kg, and 2025 exceeding all previous years combined. Task 2.2 prints 36,340 and 59,250 as exact measured masses. Task 3.2 prints ~9% and ~3% as measured percentages. The patch figure is worded as at least 79,000 tonnes, the 2030 aim as exactly one third, and Version 2.4 is shown beside a December 29, 2026 approval.",
+   "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. A 2018 study estimated about 79,000 metric tonnes of floating plastic in the study area (reported range 45,000-129,000 tonnes). Task 2.2 uses that central estimate as a stated practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. The 2030 aim is up to one third of river-borne plastic flow. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions. The exit share is unknown because scopes and periods differ. December 29, 2026 approval applies to Version 2.1 only; the current edition is a candidate under review.",
    "derivation": {
     "inputs": {
      "hyp_2025": 25,
@@ -2969,19 +2969,25 @@
    "wrong_patterns": [
     "about 56 percent of the total catch came in 2025",
     "56 percent of the total catch came in 2025",
-    "20 million kilograms before 2025, so 2025 was more than all earlier years together"
+    "20 million kilograms before 2025, so 2025 was more than all earlier years together",
+    "at least 79",
+    "so the catch is a small share",
+    "one third of riverine pollution"
    ],
    "fixed_patterns": [
     "hypothetical practice example",
     "strictly more than 59,250",
-    "illustrative ratios"
+    "illustrative ratios",
+    "about 79,000 metric tonnes of floating plastic in the study area",
+    "up to one third of river-borne plastic flow",
+    "Candidate under review"
    ],
    "first_reported": "Issue #871 comment 8275080542, Dec 31, 2026 HST archive receipt",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Ocean_Cleanup.json",
-     "edition": "English source v2.3",
+     "edition": "English source v2.4",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -2991,8 +2997,8 @@
     },
     {
      "path": "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf",
-     "edition": "English site PDF v2.3",
-     "status": "fixed in this PR (pending merge & deploy); sha256 c732d85e03c928316fe379d9f458f06840135d7e830fa49377283cfd80876e0e; md5 0db2000de914d679f2bbdd38347e689e"
+     "edition": "English site PDF v2.4",
+     "status": "fixed in this PR (pending merge & deploy); sha256 43198734fb9b882a11d7a06c58ef9ffdf79599d604099f8bb973e6d8c849d063; md5 9227dc3133f06110af504a17f5659d09"
     },
     {
      "path": "ar/Ocean_Cleanup.html",
@@ -3028,6 +3034,11 @@
      "path": "docs/tes/",
      "edition": "Tes PDF/DOCX",
      "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers hub status",
+     "status": "fixed in this PR: Ocean Cleanup edition labeled Candidate under review"
     }
    ],
    "hosts": {
@@ -3046,7 +3057,7 @@
    "caught": true,
    "fixed": false,
    "replaced": false,
-   "note": "Host replacement waits for independent Three-Agent review. Valid arithmetic that does not treat the lower bounds as exact is kept."
+   "note": "Host replacement waits for independent Three-Agent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.4 is a candidate under review; December 29, 2026 approval is Version 2.1 history."
   }
  ]
 }

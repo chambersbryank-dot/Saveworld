@@ -632,6 +632,12 @@ def check_toc_items(root):
     if html_path.exists():
         raw = html_path.read_text(encoding="utf-8")
         copies.append(("Ocean_Cleanup.html", html_sheet_text(raw) or raw))
+        meta_m = re.search(r'<p class="ts-meta">(.*?)</p>', raw, re.S)
+        meta = html.unescape(re.sub(r"<[^>]+>", " ", meta_m.group(1))) if meta_m else ""
+        if "Candidate under review" not in meta or "Version 2.1" not in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta does not show the current edition as a candidate and Version 2.1 as history")
+        if "Reviewed by the Founder" in meta or "approved under the Founder" in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta still shows a prior approval as current clearance")
     pdf_path = root / "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf"
     if pdf_path.exists() and shutil.which("pdftotext"):
         copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path)))
@@ -641,6 +647,42 @@ def check_toc_items(root):
             problems.append(f"TOC-ITEM: {label} still asserts an actual 56 percent 2025 share")
         if "hypothetical" not in flat_text or "59,250" not in flat_text:
             problems.append(f"TOC-ITEM: {label} is missing the hypothetical framing or the 59,250 caveat")
+        if "at least 79" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still treats 79,000 tonnes as a guaranteed minimum")
+        if "catch is a small share" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still concludes that the catch is a small share")
+        if "Candidate under review" not in flat_text or "Version 2.1" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} does not label the current edition as a candidate and Version 2.1 as history")
+        if "Reviewed by the Founder" in flat_text and "Version 2.1" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} still shows a Founder review as current clearance")
+    if "at least 79" in blob:
+        problems.append("TOC-ITEM: English source still treats 79,000 tonnes as a guaranteed minimum")
+    if "about 79,000 metric tonnes of floating plastic in the study area" not in blob:
+        problems.append("TOC-ITEM: English source is missing the 2018 about-79,000-tonne study wording")
+    if "up to one third of river-borne plastic flow" not in blob:
+        problems.append("TOC-ITEM: English source is missing the up-to-one-third 2030 aim")
+    if "more than 25 million kg" not in joined:
+        problems.append("TOC-ITEM: exit prompt must say more than 25 million kg")
+    model = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Exit"))
+    for need in (
+        "The organization reported more than 25 million kg across aquatic environments in 2025.",
+        "The scopes and time periods differ, so these figures do not tell us what share was removed.",
+    ):
+        if need not in model:
+            problems.append("TOC-ITEM: exit model is missing the unknown-share wording")
+    if "catch is a small share" in blob:
+        problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
+    cand = data.get("candidate_status") or {}
+    history = data.get("review_history") or []
+    if cand.get("status") != "candidate under review":
+        problems.append("TOC-ITEM: current edition is not labeled as a candidate under review")
+    if not any(str(h.get("version")) == "2.1" for h in history):
+        problems.append("TOC-ITEM: December 29 approval is not kept as Version 2.1 history")
+    version = str(data.get("version") or "")
+    review = data.get("review") or {}
+    signed = all((review.get(k) or {}).get("date") for k in ("fact_check", "curriculum", "founder"))
+    if version != "2.1" and signed and cand.get("status") != "candidate under review":
+        problems.append("TOC-ITEM: a bumped version still carries a current checklist approval")
     return problems
 
 
