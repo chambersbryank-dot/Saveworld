@@ -284,6 +284,36 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_stale_ocean_cleanup_when_figure_and_exit_citations_fail(self):
+        """The Ocean Cleanup gate must fail if the unverified 2025 figure or uncited exit model returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            for row in data["answers"]:
+                if row and str(row[0]).startswith("Exit"):
+                    row[1] = row[1].replace(" in 2025 [1].", " in 2025.").replace(" in the patch [2].", " in the patch.")
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html = td / "Ocean_Cleanup.html"
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "removed over 25 million kilograms of trash from aquatic environments",
+                    "removed more than 27 million kilograms (27,385,000 kg)",
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertTrue(
+                "27,385,000" in after.stdout or "source numbers" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
     def test_planted_stale_ocean_cleanup_approval_on_bumped_version_fails(self):
         """A bumped Ocean Cleanup edition must fail if Version 2.1 approval is shown as current."""
         td = self._checkout()

@@ -665,11 +665,28 @@ def check_toc_items(root):
         problems.append("TOC-ITEM: exit prompt must say more than 25 million kg")
     model = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Exit"))
     for need in (
-        "The organization reported more than 25 million kg across aquatic environments in 2025.",
+        "The organization reported more than 25 million kg across aquatic environments in 2025 [1].",
+        "A 2018 study modeled about 79,000 metric tonnes of floating plastic in the patch [2].",
         "The scopes and time periods differ, so these figures do not tell us what share was removed.",
     ):
         if need not in model:
-            problems.append("TOC-ITEM: exit model is missing the unknown-share wording")
+            problems.append("TOC-ITEM: exit model is missing the unknown-share wording or source numbers")
+    topic_pages = ["Ocean_Cleanup.html"] + [f"{lang}/Ocean_Cleanup.html" for lang in ("ar", "es", "fr", "it", "he")]
+    july = "https://theoceancleanup.com/press/press-releases/how-we-are-creating-the-largest-ever-database-on-floating-ocean-plastic-using-smart-cameras/"
+    october = "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/"
+    review = "https://theoceancleanup.com/updates/2025-in-review-the-ocean-cleanup/"
+    for rel in topic_pages:
+        path = root / rel
+        if not path.exists():
+            problems.append(f"TOC-ITEM: missing topic page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        if "27,385,000" in text or "27 385 000" in text or "27.385.000" in text:
+            problems.append(f"TOC-ITEM: {rel} still uses the unverified 27,385,000 kg 2025 figure")
+        if review not in text or july not in text or october not in text:
+            problems.append(f"TOC-ITEM: {rel} is missing a dated official source for the 2025 review or the 2026 totals")
+        if "theoceancleanup.com/\"" in text and "65M+ kg, checked Oct 9, 2026" in text:
+            problems.append(f"TOC-ITEM: {rel} still cites the homepage for the October 2026 total")
     if "catch is a small share" in blob:
         problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
     cand = data.get("candidate_status") or {}
