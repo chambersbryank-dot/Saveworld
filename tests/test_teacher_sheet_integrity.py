@@ -284,6 +284,29 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_stale_hwf_source_url_and_diet_claim_fail(self):
+        """The HWF gate must fail if the intermediate report URL or exclusive diet claim returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["sources"][2][2] = "https://www.wildhawaii.org/accomplishments/hwf-2024-impact-report-6-2-25/"
+            data["background"][0][1] = (
+                "It feeds mainly on sea sponges that live on coral reefs, and it is the only sea turtle that can survive on a diet of mostly sponges."
+            )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue(
+                "impact-report" in after.stdout or "sponge-diet" in after.stdout or "direct 2024" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
     def test_planted_stale_hwf_approval_on_bumped_version_fails(self):
         """A bumped Hawaiʻi Wildlife Fund edition must fail if Version 2.1 approval is shown as current."""
         td = self._checkout()

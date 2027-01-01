@@ -781,19 +781,23 @@
     "Use your answers",
     "What problem do you notice when you try to show Hawaiʻi on the same scale?",
     "about 30%",
-    "10 to 25 hawksbills nest"
+    "10 to 25 hawksbills nest",
+    "only sea turtle that can survive",
+    "hwf-2024-impact-report-6-2-25"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
     "94[.,]7 metric tonnes",
     "Kauaʻi",
     "3 ÷ 25 = 12%",
-    "Candidate under review"
+    "Candidate under review",
+    "preferred food in many areas is sea sponges",
+    "HWF-2024-impact-report-6.2.25.pdf"
    ],
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.4",
+     "edition": "English source v2.5",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -803,8 +807,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.4",
-     "status": "fixed in this PR (pending merge & deploy); sha256 06d9f2e6ec41402bbc899992e0936ce184be26e2ebd61932fdf4187752f6d789; md5 09817c59a18a6376c89f08e457d7f7cf"
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -1734,20 +1738,24 @@
     "Use your answers",
     "What problem do you notice when you try to show Hawaiʻi on the same scale?",
     "about 30%",
-    "10 to 25 hawksbills nest"
+    "10 to 25 hawksbills nest",
+    "only sea turtle that can survive",
+    "hwf-2024-impact-report-6-2-25"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
     "94[.,]7 metric tonnes",
     "3 ÷ 25 = 12%",
-    "Candidate under review"
+    "Candidate under review",
+    "preferred food in many areas is sea sponges",
+    "HWF-2024-impact-report-6.2.25.pdf"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.4",
+     "edition": "English source v2.5",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -1757,8 +1765,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.4",
-     "status": "fixed in this PR (pending merge & deploy); sha256 06d9f2e6ec41402bbc899992e0936ce184be26e2ebd61932fdf4187752f6d789; md5 09817c59a18a6376c89f08e457d7f7cf"
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -1814,6 +1822,96 @@
      "path": "Teachers.html hub status",
      "edition": "English Teachers hub",
      "status": "fixed in this PR: Hawaiʻi Wildlife Fund edition labeled Candidate under review"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-hawaii-wildlife-fund-teacher-sheet (currently published PDF md5 9d8046e1c21447544bf19b4696e9b653). Replace after scientific clearance; do not create a new item.",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged."
+  },
+  {
+   "id": "HWF-003",
+   "sheet": "Hawaii_Wildlife_Fund",
+   "type": "wording",
+   "title": "Exclusive sponge-diet claim and intermediate 2024 impact-report URL",
+   "wrong_value": "The hawksbill is the only sea turtle that can survive on a diet of mostly sponges, and it feeds mainly on sea sponges. Source [3] used https://www.wildhawaii.org/accomplishments/hwf-2024-impact-report-6-2-25/.",
+   "correct_value": "NOAA Fisheries: hawksbill turtles are omnivorous, but their preferred food in many areas is sea sponges; in Hawaiʻi they tend to be opportunistic because sponges are limited. Source: https://www.fisheries.noaa.gov/species/hawksbill-turtle. Source [3] is the direct PDF https://www.wildhawaii.org/wp-content/uploads/2025/06/HWF-2024-impact-report-6.2.25.pdf.",
+   "wrong_patterns": [
+    "only sea turtle that can survive",
+    "diet of mostly sponges",
+    "feeds mainly on sea sponges",
+    "hwf-2024-impact-report-6-2-25"
+   ],
+   "fixed_patterns": [
+    "preferred food in many areas is sea sponges",
+    "opportunistic because sponges are limited",
+    "HWF-2024-impact-report-6.2.25.pdf"
+   ],
+   "first_reported": "ChatGPT NO-GO on PR #1040, Jan 1, 2027, comment 8290738212",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
+     "edition": "English source v2.5",
+     "status": "fixed in this PR (pending merge & deploy)"
+    },
+    {
+     "path": "Hawaii_Wildlife_Fund.html",
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); English page remains noindex, follow"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
+    },
+    {
+     "path": "ar/Hawaii_Wildlife_Fund.html",
+     "edition": "Arabic topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "es/Hawaii_Wildlife_Fund.html",
+     "edition": "Spanish topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "fr/Hawaii_Wildlife_Fund.html",
+     "edition": "French topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "it/Hawaii_Wildlife_Fund.html",
+     "edition": "Italian topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "he/Hawaii_Wildlife_Fund.html",
+     "edition": "Hebrew topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
     }
    ],
    "hosts": {

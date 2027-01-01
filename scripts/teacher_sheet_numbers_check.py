@@ -645,6 +645,15 @@ def check_hwf_items(root):
     sources = data.get("sources") or []
     if len(sources) < 3 or "154,150 lb Kauaʻi" not in json.dumps(sources[2], ensure_ascii=False):
         problems.append("HWF-ITEM: source [3] does not credit the Kauaʻi 154,150 lb total")
+    source_blob = json.dumps(sources, ensure_ascii=False)
+    if "https://www.wildhawaii.org/wp-content/uploads/2025/06/HWF-2024-impact-report-6.2.25.pdf" not in source_blob:
+        problems.append("HWF-ITEM: source [3] does not use the direct 2024 impact-report PDF")
+    if "hwf-2024-impact-report-6-2-25" in blob or "hwf-2024-impact-report-6-2-25" in source_blob:
+        problems.append("HWF-ITEM: English source still uses the intermediate impact-report URL")
+    if "only sea turtle that can survive" in blob or "diet of mostly sponges" in blob:
+        problems.append("HWF-ITEM: English source still uses the unsupported exclusive sponge-diet claim")
+    if "preferred food in many areas is sea sponges" not in blob or "opportunistic" not in blob:
+        problems.append("HWF-ITEM: English source is missing the NOAA sponge-diet qualification")
     # Recalculate from first principles.
     share = 54710 / (54710 + 154150)
     tonnes = 208860 * 0.45359237 / 1000
@@ -678,6 +687,14 @@ def check_hwf_items(root):
                 break
         if "94.7" not in text or "Kaua" not in text:
             problems.append(f"HWF-ITEM: {label} is missing Kauaʻi or 94.7 metric tonnes")
+        if "only sea turtle that can survive" in text or "diet of mostly sponges" in text or "feeds mainly on sea sponges" in text:
+            problems.append(f"HWF-ITEM: {label} still uses the unsupported exclusive sponge-diet claim")
+        if "preferred food in many areas is sea sponges" not in text or "opportunistic" not in text:
+            problems.append(f"HWF-ITEM: {label} is missing the NOAA sponge-diet qualification")
+        if "HWF-2024-impact-report-6.2.25.pdf" not in text:
+            problems.append(f"HWF-ITEM: {label} does not use the direct 2024 impact-report PDF")
+        if "hwf-2024-impact-report-6-2-25" in text:
+            problems.append(f"HWF-ITEM: {label} still uses the intermediate impact-report URL")
 
     topic_stale = {
         "en": ("Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons",),
