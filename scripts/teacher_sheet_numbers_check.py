@@ -612,6 +612,16 @@ def check_toc_items(root):
                  "strictly more than", "59,250", "illustrative ratios", "36,340"):
         if need not in blob:
             problems.append(f"TOC-ITEM: English source is missing {need}")
+    prompts = []
+    for task in data.get("tasks") or []:
+        prompts.extend(task[1] if isinstance(task, list) and len(task) > 1 else [])
+    joined = " ".join(prompts)
+    if "same hypothetical exact amounts" in joined or "the range you found" in joined:
+        problems.append("TOC-ITEM: a task still depends on an earlier question")
+    if "25 million kg" not in joined or "45 million kg" not in joined:
+        problems.append("TOC-ITEM: Task 1 prompts must state 25 million kg and 45 million kg")
+    if "267,000" not in joined or "900,000" not in joined:
+        problems.append("TOC-ITEM: Task 3.2 must restate the one-third range")
     share = 25 / 45
     if abs(share - 0.5555555555555556) > 1e-12 or round(share * 100) != 56:
         problems.append("TOC-ITEM: hypothetical 25/45 does not round to 56 percent")

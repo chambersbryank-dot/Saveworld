@@ -178,7 +178,7 @@
       "Task 1: the catch",
       [
         "The 2025 report gives strict lower bounds: over 25 million kilograms in 2025 and over 45 million kilograms in total, which is more than 25,000 and more than 45,000 metric tonnes [1]. These are not exact values. For practice only, use the hypothetical exact amounts 25 million kg and 45 million kg. Change those hypothetical amounts to metric tons (1,000 kilograms = 1 metric ton). What share of that hypothetical total catch would have come in 2025? Round to the nearest percent. Explain why the real 2025 share cannot be found from the report's lower bounds.",
-        "Using the same hypothetical exact amounts, subtract to find the earlier years' catch. In that hypothetical example, was 2025 more or less than all earlier years together? Why can the real earlier amount, share and comparison not be determined from the report's thresholds? Consistent counterexamples are 26 million kg in 2025 and 30 million kg earlier, or 30 million kg in 2025 and 16 million kg earlier.",
+        "Using the hypothetical exact amounts of 25 million kg in 2025 and 45 million kg in total, subtract to find the earlier years' catch. In that hypothetical example, was 2025 more or less than all earlier years together? Why can the real earlier amount, share and comparison not be determined from the report's thresholds of over 25 million kg and over 45 million kg? Consistent counterexamples are 26 million kg in 2025 and 30 million kg earlier, or 30 million kg in 2025 and 16 million kg earlier.",
         "A student treats the total-catch lower bound as exact, divides 45,000 metric tons by the patch estimate (79,000 metric tons) and says \"57 percent of the patch has been removed.\" Give two reasons this is wrong [1][2]."
       ]
     ],
@@ -194,7 +194,7 @@
       "Task 3: rivers and goals",
       [
         "One third of 0.8 to 2.7 million metric tons a year is what range, in metric tons [3]?",
-        "Compare a 25,000 metric tonne benchmark (the 2025 lower bound used as a practice number, from all environments) with the range you found. What percent of each end is that benchmark? These percents are illustrative ratios, not measured shares of river emissions or of the goal. What does that suggest about the size of the task [1][3]?",
+        "Compare a 25,000 metric tonne benchmark (the 2025 lower bound used as a practice number, from all environments) with one third of modeled annual river emissions, about 267,000 to 900,000 metric tons. What percent of each end of that range is the 25,000 metric tonne benchmark? These percents are illustrative ratios, not measured shares of river emissions or of the goal. What does that suggest about the size of the task [1][3]?",
         "The goal is stated as a share of riverine \"pollution\", not as tonnes collected. Why does that matter when you compare it with a haul?"
       ]
     ],
@@ -216,7 +216,7 @@
     ],
     [
       "Task 3",
-      "1. 800,000 ÷ 3 = about 267,000 and 2,700,000 ÷ 3 = 900,000, so about 267,000 to 900,000 metric tons [3]. 2. 25,000 ÷ 267,000 = about 9 percent and 25,000 ÷ 900,000 = about 3 percent. These are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions, not actual measured percentages or a share of the goal achieved. The benchmark is small next to one third of annual river emissions, so the task is very large [1][3]. 3. A goal about pollution is about how much plastic is stopped or reaches the sea, which depends on many things, while a haul is what was physically collected, so they are not the same measure [1]."
+      "1. 800,000 ÷ 3 = about 267,000 and 2,700,000 ÷ 3 = 900,000, so about 267,000 to 900,000 metric tons [3]. 2. Using that range, 25,000 ÷ 267,000 = about 9 percent and 25,000 ÷ 900,000 = about 3 percent. These are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions, not actual measured percentages or a share of the goal achieved. The benchmark is small next to one third of annual river emissions, so the task is very large [1][3]. 3. A goal about pollution is about how much plastic is stopped or reaches the sea, which depends on many things, while a haul is what was physically collected, so they are not the same measure [1]."
     ],
     [
       "Exit task (strong answer)",
@@ -263,7 +263,7 @@
       ],
       [
         "Comparing a haul with a goal",
-        "Gets about 9 and 3 percent as illustrative ratios of the 25,000-tonne benchmark, and notes pollution is not tonnes collected.",
+        "Gets about 9 and 3 percent as illustrative ratios of the 25,000-tonne benchmark to the about 267,000 to 900,000 metric ton range, and notes pollution is not tonnes collected.",
         "Gets the percents only.",
         "Says the goal is almost met."
       ]
@@ -346,7 +346,7 @@
   ],
   "further": "For teachers: source [1] is the group's own report, so its catch figures are self-reported and not independently audited. Sources [2] and [3] are peer-reviewed and used through abstracts, but both list authors connected to the group, which is why the sheet asks students to look at who wrote what. The group says elsewhere in source [1] that an assessment found net environmental benefit from cleaning the patch; this sheet does not use that claim because only its summary was read.",
   "page": "Ocean_Cleanup.html",
-  "version": "2.2",
+  "version": "2.3",
   "sources_checked": "December 6, 2026",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -374,5 +374,5 @@
       "notes": "Version 2.1. No changes requested. Later corrections were checked by SI."
     }
   },
-  "released_pdf_sha256": "c9adea95db88472e19d2022f22736bd986f33e802dc1978e8686dd89609eba7c"
+  "released_pdf_sha256": "c732d85e03c928316fe379d9f458f06840135d7e830fa49377283cfd80876e0e"
 }
