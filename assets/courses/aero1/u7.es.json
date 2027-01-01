@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "El coeficiente de resistencia inducida de un ala es…",
+      "opts": [
+        "C<sub>L</sub>²/(πeAR)",
+        "πeAR/C<sub>L</sub>²",
+        "C<sub>L</sub>/(πeAR)",
+        "C<sub>L</sub>²AR"
+      ],
+      "ok": 0,
+      "why": "Crece con el cuadrado del coeficiente de sustentación.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Con el mismo C<sub>L</sub> y e, duplicar el alargamiento cambia C<sub>Di</sub> por un factor de…",
+      "opts": [
+        "4",
+        "2",
+        "1/2",
+        "1/4"
+      ],
+      "ok": 2,
+      "why": "C<sub>Di</sub> es proporcional a 1/AR.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Para un ala plana de envergadura y sustentación dadas, la resistencia inducida mínima viene de una distribución de sustentación…",
+      "opts": [
+        "rectangular",
+        "triangular",
+        "cargada en las puntas",
+        "elíptica"
+      ],
+      "ok": 3,
+      "why": "Una carga elíptica da la misma deflexión hacia abajo a lo largo de toda la envergadura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "El alargamiento se define como…",
+      "opts": [
+        "S/b",
+        "c/b",
+        "b/S",
+        "b²/S"
+      ],
+      "ok": 3,
+      "why": "Envergadura al cuadrado dividida por la superficie alar.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "La deflexión hacia abajo detrás de un ala que sustenta viene…",
+      "opts": [
+        "del escape de los motores",
+        "del peso del aire",
+        "de los vórtices de salida",
+        "de la fricción superficial"
+      ],
+      "ok": 2,
+      "why": "Los vórtices empujan hacia abajo el aire entre las puntas.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Un ala tiene una envergadura de 20 m y un área de 40 m². Su alargamiento es…",
+      "opts": [
+        "2",
+        "10",
+        "20",
+        "0.5"
+      ],
+      "ok": 1,
+      "why": "20²/40 = 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Comparada con su perfil, un ala finita tiene una pendiente de sustentación…",
+      "opts": [
+        "menor",
+        "mayor",
+        "negativa",
+        "la misma"
+      ],
+      "ok": 0,
+      "why": "La deflexión hacia abajo reduce el ángulo de ataque efectivo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Un ala con carga elíptica, AR = 10 y C<sub>L</sub> = 1.0 tiene un C<sub>Di</sub> de unos…",
+      "opts": [
+        "0.32",
+        "0.0032",
+        "0.10",
+        "0.032"
+      ],
+      "ok": 3,
+      "why": "1/(π × 10) = 0.0318.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Para un ala en vuelo nivelado estacionario con peso y densidad del aire fijos, la resistencia inducida es máxima a…",
+      "opts": [
+        "alta velocidad",
+        "baja velocidad",
+        "la velocidad del sonido",
+        "cualquier velocidad, porque es constante"
+      ],
+      "ok": 1,
+      "why": "Un vuelo más lento exige un C<sub>L</sub> mayor, y D<sub>i</sub> va como 1/V².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "La eficiencia de envergadura e de un ala plana con carga elíptica vale…",
+      "opts": [
+        "1",
+        "0",
+        "π",
+        "AR"
+      ],
+      "ok": 0,
+      "why": "Las demás cargas planas dan e menor que 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "El factor de Oswald de una polar de resistencia suele ser menor que la eficiencia de envergadura porque también incluye…",
+      "opts": [
+        "el peso del ala",
+        "la velocidad del sonido",
+        "el empuje de los motores",
+        "resistencia viscosa que crece con la sustentación"
+      ],
+      "ok": 3,
+      "why": "Ambos se escriben e, así que comprueba cuál quiere decir una fuente.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "La teoría de la línea sustentadora funciona mejor para…",
+      "opts": [
+        "alas en pérdida",
+        "alas muy cortas y rechonchas",
+        "alas a velocidad supersónica",
+        "alas rectas de alargamiento moderado a alto"
+      ],
+      "ok": 3,
+      "why": "Trata cada perfil como casi bidimensional.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "La resistencia inducida aparece incluso sin viscosidad porque…",
+      "opts": [
+        "el aire se pega al ala",
+        "la superficie del ala es rugosa",
+        "la deflexión hacia abajo inclina la sustentación hacia atrás",
+        "se forma una onda de choque"
+      ],
+      "ok": 2,
+      "why": "La inclinación da a la fuerza una componente a lo largo de la trayectoria.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Para una carga elíptica, el ángulo inducido es…",
+      "opts": [
+        "C<sub>L</sub>/(πAR)",
+        "πAR/C<sub>L</sub>",
+        "C<sub>L</sub> AR",
+        "C<sub>L</sub>²/(πAR)"
+      ],
+      "ok": 0,
+      "why": "En radianes, y el mismo a lo largo de toda la envergadura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Los winglets pueden reducir la resistencia inducida. ¿Cuál es un costo de añadirlos?",
+      "opts": [
+        "Una pendiente de sustentación menor",
+        "Peso extra y resistencia de rozamiento",
+        "La pérdida de todos los vórtices del ala",
+        "Una velocidad del sonido menor"
+      ],
+      "ok": 1,
+      "why": "La ganancia debe ser mayor que estos costos en los vuelos que hace el avión.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Con sustentación, envergadura y e fijos, volar al doble de presión dinámica cambia la fuerza de resistencia inducida por un factor de…",
+      "opts": [
+        "1/4",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "ok": 2,
+      "why": "D<sub>i</sub> = L²/(qπeb²), así que va como 1/q.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Los vórtices de salida se forman en las puntas porque el aire fluye…",
+      "opts": [
+        "del borde de salida al borde de ataque",
+        "del intradós al extradós alrededor de la punta",
+        "del extradós al intradós",
+        "solo hacia atrás en línea recta"
+      ],
+      "ok": 1,
+      "why": "La presión debajo del ala es mayor que encima.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Subir C<sub>L</sub> de 0.4 a 0.8 con el mismo AR y e multiplica C<sub>Di</sub> por…",
+      "opts": [
+        "2",
+        "4",
+        "1/2",
+        "8"
+      ],
+      "ok": 1,
+      "why": "C<sub>Di</sub> va como C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Para ver cuánta resistencia inducida ahorra una envergadura mayor, compara dos alas en las que se mantienen iguales…",
+      "opts": [
+        "la sustentación, la presión dinámica y e",
+        "solo la velocidad de pérdida",
+        "el número de motores",
+        "el color y el acabado de la superficie"
+      ],
+      "ok": 0,
+      "why": "Entonces D<sub>i</sub> = L²/(qπeb²) solo cambia con la envergadura b. La resistencia total también depende del rozamiento, de la resistencia de forma y del peso extra del ala más larga.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "Alas finitas y resistencia inducida",
+      "q": "Las alas arriostradas usan puntales sobre todo para que el ala pueda ser…",
+      "opts": [
+        "más corta y más gruesa",
+        "en flecha hacia adelante",
+        "más larga y más delgada",
+        "más pesada"
+      ],
+      "ok": 2,
+      "why": "El puntal soporta parte de la carga de flexión.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coeficiente de resistencia inducida",
+      "b": "C<sub>L</sub>²/(πeAR)."
+    },
+    {
+      "f": "Alargamiento del ala",
+      "b": "AR = b²/S."
+    },
+    {
+      "f": "Ángulo inducido, carga elíptica",
+      "b": "α<sub>i</sub> = C<sub>L</sub>/(πAR), en radianes."
+    },
+    {
+      "f": "Pendiente de sustentación del ala finita",
+      "b": "Unos a₀/(1 + a₀/(πeAR))."
+    },
+    {
+      "f": "Carga elíptica",
+      "b": "Deflexión uniforme hacia abajo y e = 1."
+    },
+    {
+      "f": "Eficiencia de envergadura",
+      "b": "e ≤ 1 para un ala plana."
+    },
+    {
+      "f": "Factor de Oswald",
+      "b": "El e de una polar de resistencia; incluye la resistencia viscosa que crece con la sustentación."
+    },
+    {
+      "f": "Causa de la deflexión hacia abajo",
+      "b": "Vórtices de salida."
+    },
+    {
+      "f": "Vórtices de salida",
+      "b": "Aire que se enrolla desde debajo del ala hacia arriba en las puntas."
+    },
+    {
+      "f": "Duplicar AR",
+      "b": "Reduce C<sub>Di</sub> a la mitad con el mismo C<sub>L</sub> y e."
+    },
+    {
+      "f": "Resistencia inducida y velocidad",
+      "b": "Para un ala con sustentación y densidad del aire fijas, D<sub>i</sub> va como 1/V²."
+    },
+    {
+      "f": "Fuerza de resistencia inducida",
+      "b": "D<sub>i</sub> = L²/(qπeb²), con b la envergadura."
+    },
+    {
+      "f": "Modelo de línea sustentadora",
+      "b": "Un vórtice ligado con una lámina de vórtices de salida."
+    },
+    {
+      "f": "Dónde se aplica la teoría de la línea sustentadora",
+      "b": "Alas rectas, AR moderado a alto, baja velocidad, flujo adherido."
+    },
+    {
+      "f": "Lo que intercambian los winglets",
+      "b": "Menos resistencia inducida a cambio de más peso y resistencia de rozamiento."
+    },
+    {
+      "f": "Ala arriostrada",
+      "b": "Un ala larga y delgada sostenida por puntales."
+    },
+    {
+      "f": "Vórtice ligado",
+      "b": "El vórtice que representa el ala misma."
+    },
+    {
+      "f": "Ángulo de ataque efectivo",
+      "b": "α − α<sub>i</sub>."
+    },
+    {
+      "f": "¿Es viscosa la resistencia inducida?",
+      "b": "No. Viene de inclinar la sustentación."
+    },
+    {
+      "f": "Pendiente de sustentación 2D y 3D",
+      "b": "Un ala finita tiene la menor."
+    }
+  ]
+}

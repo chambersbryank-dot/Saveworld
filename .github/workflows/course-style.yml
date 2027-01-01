@@ -4,7 +4,7 @@ name: Course style check (report only)
 # job summary. Making it blocking needs the owner's OK.
 on:
   pull_request:
-    paths: ['**/*.html', 'assets/**/*.css', '*.css', 'scripts/course-style-check.py']
+    paths: ['**/*.html', 'assets/**/*.css', '*.css', 'scripts/course-style-check.py', 'ar/**', 'he/**', 'scripts/courses/aero1_plus/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,3 +17,7 @@ jobs:
       - name: Course style check
         continue-on-error: true
         run: python3 scripts/course-style-check.py
+      - name: Aerodynamics I right-to-left check
+        run: |
+          python3 scripts/courses/aero1_plus/rtl.py --check
+          python3 scripts/courses/aero1_plus/rtl.py --plant

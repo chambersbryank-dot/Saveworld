@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Le nombre de Reynolds compare…",
+      "opts": [
+        "la portance et la traînée",
+        "l’inertie et les effets visqueux",
+        "la pression à la gravité",
+        "la vitesse de l’écoulement et la vitesse du son"
+      ],
+      "ok": 1,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Le coefficient moyen de frottement de surface d’une plaque plane laminaire est…",
+      "opts": [
+        "0.664/√Re<sub>L</sub>",
+        "5.0/√Re<sub>L</sub>",
+        "1.328/√Re<sub>L</sub>",
+        "0.074/Re<sub>L</sub>^0.2"
+      ],
+      "ok": 2,
+      "why": "La valeur 0.664/√Re<sub>x</sub> est le coefficient local en x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Une couche limite a le plus de chances de se séparer là où la pression le long de la surface est…",
+      "opts": [
+        "constante",
+        "en baisse",
+        "nulle",
+        "en hausse"
+      ],
+      "ok": 3,
+      "why": "Une pression croissante (adverse) ralentit l’air près de la paroi jusqu’à ce qu’il s’inverse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "La condition d’adhérence dit que le fluide qui touche une paroi…",
+      "opts": [
+        "se déplace avec la paroi",
+        "se déplace à la vitesse de l’écoulement libre",
+        "n’a pas de pression",
+        "n’a pas de viscosité"
+      ],
+      "ok": 0,
+      "why": "Sur une paroi au repos, sa vitesse y est donc nulle.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "De l’air au niveau de la mer (μ = 1.789 × 10⁻⁵ kg/(m·s)) s’écoule à 20 m/s le long d’une corde de 0.5 m. Re vaut environ…",
+      "opts": [
+        "6.8 × 10⁵",
+        "3.4 × 10⁴",
+        "1.2 × 10⁷",
+        "6.8 × 10³"
+      ],
+      "ok": 0,
+      "why": "Re = (1.225 × 20 × 0.5)/(1.789 × 10⁻⁵) = 6.85 × 10⁵.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Au même nombre de Reynolds, une couche turbulente sur une plaque plane, comparée à une couche laminaire, a…",
+      "opts": [
+        "aucun frottement de surface",
+        "moins de frottement de surface",
+        "le même frottement de surface",
+        "plus de frottement de surface"
+      ],
+      "ok": 3,
+      "why": "À Re<sub>L</sub> = 10⁶ les moyennes sont 0.00467 et 0.00133.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Le nombre 5 × 10⁵ pour la transition sur une plaque plane est…",
+      "opts": [
+        "valable pour toute forme",
+        "le début de l’écoulement supersonique",
+        "une loi exacte de la nature",
+        "une règle empirique"
+      ],
+      "ok": 3,
+      "why": "La rugosité, le bruit et le gradient de pression déplacent beaucoup la transition.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Les alvéoles d’une balle de golf réduisent sa traînée parce qu’elles…",
+      "opts": [
+        "retardent la séparation",
+        "augmentent le poids",
+        "suppriment la couche limite",
+        "font moins coller l’air"
+      ],
+      "ok": 0,
+      "why": "Une couche turbulente reste attachée plus longtemps, donc le sillage est plus étroit.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "À vitesse fixe, l’épaisseur de la couche limite laminaire sur une plaque plane croît avec la distance comme…",
+      "opts": [
+        "x²",
+        "1/x",
+        "√x",
+        "x"
+      ],
+      "ok": 2,
+      "why": "δ = 5.0x/√Re<sub>x</sub>, et Re<sub>x</sub> est proportionnel à x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Une maquette à l’échelle 1/4 dans le même air a besoin de quelle vitesse pour égaler le nombre de Reynolds ?",
+      "opts": [
+        "2 fois plus grande",
+        "4 fois plus grande",
+        "1/4 aussi grande",
+        "16 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "V × L doit rester le même.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Égaler seulement le nombre de Reynolds ne suffit pas pour un essai en soufflerie quand…",
+      "opts": [
+        "la soufflerie est longue",
+        "l’air est sec",
+        "la maquette a la bonne forme",
+        "le nombre de Mach compte aussi"
+      ],
+      "ok": 3,
+      "why": "À grande vitesse, Re et M doivent tous deux être égalés, avec la forme et les conditions d’écoulement.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "La traînée de pression d’un corps non profilé vient surtout…",
+      "opts": [
+        "des tourbillons de fuite de l’aile",
+        "du sillage à basse pression derrière lui",
+        "de son poids",
+        "du frottement sur l’avant"
+      ],
+      "ok": 1,
+      "why": "La séparation empêche la pression de se rétablir à l’arrière.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Hors d’une couche limite mince et attachée, l’écoulement peut en général être traité comme…",
+      "opts": [
+        "supersonique",
+        "non visqueux",
+        "au repos",
+        "entièrement séparé"
+      ],
+      "ok": 1,
+      "why": "C’est pourquoi les méthodes des unités 4 à 7 marchent.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "La formule C<sub>f</sub> = 0.074/Re<sub>L</sub>^0.2 suppose que la couche est turbulente…",
+      "opts": [
+        "dès le bord d’attaque",
+        "seulement au bord de fuite",
+        "au-dessus de M = 1",
+        "seulement dans le sillage"
+      ],
+      "ok": 0,
+      "why": "Si la partie avant est laminaire, la moyenne est plus basse.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Quelle liste nomme quatre sortes de traînée d’avion ?",
+      "opts": [
+        "Laminaire, turbulent, visqueux, idéal",
+        "Frottement, pression, induite, onde",
+        "Statique, dynamique, totale, relative",
+        "Portance, poids, poussée, frottement"
+      ],
+      "ok": 1,
+      "why": "La traînée totale est la somme de ces parties.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Si la vitesse est multipliée par 4 sur une plaque laminaire, le C<sub>f</sub> moyen est multiplié par…",
+      "opts": [
+        "1/4",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "C<sub>f</sub> varie comme 1/√Re<sub>L</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Une pression qui baisse le long d’une surface tend à…",
+      "opts": [
+        "faire disparaître la couche limite",
+        "faire décoller la couche limite tout de suite",
+        "rendre la couche limite plus mince et plus stable",
+        "inverser l’écoulement dans la couche limite"
+      ],
+      "ok": 2,
+      "why": "Cela s’appelle un gradient de pression favorable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Par rapport à l’équation d’Euler, les équations de Navier–Stokes ajoutent…",
+      "opts": [
+        "la loi des gaz parfaits",
+        "les forces de pression",
+        "les contraintes visqueuses",
+        "la pesanteur"
+      ],
+      "ok": 2,
+      "why": "L’équation d’Euler a déjà la pression et la gravité.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "Les souffleries pressurisées augmentent le nombre de Reynolds en augmentant…",
+      "opts": [
+        "la masse volumique de l’air",
+        "la viscosité de l’air",
+        "la vitesse du son",
+        "la taille de la maquette"
+      ],
+      "ok": 0,
+      "why": "Re = ρVL/μ, et la viscosité change à peine avec la pression.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement visqueux, nombre de Reynolds et couches limites",
+      "q": "La traînée de frottement d’une plaque sur les deux faces se calcule avec une surface égale à…",
+      "opts": [
+        "la surface du bord de la plaque",
+        "la surface du sillage",
+        "deux fois la surface en plan de la plaque",
+        "la moitié de la surface en plan"
+      ],
+      "ok": 2,
+      "why": "Chaque face a sa propre couche limite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formule du nombre de Reynolds",
+      "b": "Re = ρVL/μ."
+    },
+    {
+      "f": "Condition d’adhérence",
+      "b": "Le fluide contre une paroi se déplace avec la paroi."
+    },
+    {
+      "f": "Épaisseur laminaire, plaque plane",
+      "b": "δ = 5.0x/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> laminaire moyen",
+      "b": "1.328/√Re<sub>L</sub>."
+    },
+    {
+      "f": "c<sub>f</sub> laminaire local",
+      "b": "0.664/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> turbulent moyen",
+      "b": "0.074/Re<sub>L</sub>^0.2, turbulent dès le bord d’attaque."
+    },
+    {
+      "f": "Épaisseur turbulente",
+      "b": "Environ 0.37x/Re<sub>x</sub>^0.2."
+    },
+    {
+      "f": "Règle empirique de transition",
+      "b": "Re<sub>x</sub> d’environ 5 × 10⁵ sur une plaque plane lisse."
+    },
+    {
+      "f": "Ce qui déplace la transition",
+      "b": "Gradient de pression, rugosité et perturbations."
+    },
+    {
+      "f": "Gradient de pression adverse",
+      "b": "Pression qui croît le long de l’écoulement ; elle peut causer la séparation."
+    },
+    {
+      "f": "Gradient de pression favorable",
+      "b": "Pression qui baisse le long de l’écoulement."
+    },
+    {
+      "f": "Traînée de pression",
+      "b": "Traînée d’un sillage dont la pression ne se rétablit pas."
+    },
+    {
+      "f": "Le frottement",
+      "b": "Traînée due à la contrainte de cisaillement à la paroi."
+    },
+    {
+      "f": "Pourquoi les alvéoles aident",
+      "b": "Une couche turbulente se sépare plus tard, donc le sillage est plus petit."
+    },
+    {
+      "f": "Similitude",
+      "b": "Même forme, attitude, rugosité, propriétés du gaz, conditions de paroi et d’écoulement, et groupes directeurs égaux (surtout Re et M) donnent les mêmes coefficients."
+    },
+    {
+      "f": "Équations de Navier–Stokes",
+      "b": "Deuxième loi de Newton pour un fluide visqueux."
+    },
+    {
+      "f": "Solution de Blasius",
+      "b": "La couche limite laminaire d’une plaque plane."
+    },
+    {
+      "f": "Maquette dans le même air",
+      "b": "La vitesse doit croître du facteur d’échelle pour égaler Re."
+    },
+    {
+      "f": "Soufflerie pressurisée",
+      "b": "Augmente la masse volumique, donc Re, à la même vitesse."
+    },
+    {
+      "f": "δ (épaisseur à 99 %)",
+      "b": "Là où la vitesse atteint 99 % de l’écoulement extérieur."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "En la teoría del perfil delgado, la pendiente de sustentación es…",
+      "opts": [
+        "2π por grado",
+        "π por radián",
+        "2π por radián",
+        "4π por radián"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), con los ángulos en radianes.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Una curvatura positiva ordinaria hace que el ángulo de sustentación nula sea…",
+      "opts": [
+        "negativo",
+        "cero",
+        "positivo",
+        "45°"
+      ],
+      "ok": 0,
+      "why": "El perfil ya sustenta en α = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "En la teoría del perfil delgado, el centro aerodinámico está…",
+      "opts": [
+        "en el cuarto de cuerda",
+        "en la semicuerda",
+        "en el borde de ataque",
+        "en el borde de salida"
+      ],
+      "ok": 0,
+      "why": "El momento alrededor de c/4 no cambia con α.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "La teoría del perfil delgado sustituye el perfil por…",
+      "opts": [
+        "una sola fuente",
+        "una capa límite gruesa",
+        "una lámina de vórtices sobre la línea de curvatura",
+        "una fila de ondas de choque"
+      ],
+      "ok": 2,
+      "why": "La lámina se elige para que la línea de curvatura sea una línea de corriente.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Para un perfil delgado simétrico, c<sub>l</sub> en α = 3° es de unos…",
+      "opts": [
+        "0.52",
+        "0.33",
+        "18.8",
+        "0.11"
+      ],
+      "ok": 1,
+      "why": "2π × 0.05236 = 0.329.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Una pendiente de sustentación de 2π por radián es de unos…",
+      "opts": [
+        "0.01 por grado",
+        "6.28 por grado",
+        "0.11 por grado",
+        "0.57 por grado"
+      ],
+      "ok": 2,
+      "why": "2π × π/180 = 0.1097 por grado.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "En un modelo de lámina de vórtices, la condición de Kutta exige que en el borde de salida…",
+      "opts": [
+        "γ es infinito",
+        "γ = 0",
+        "la cuerda es cero",
+        "M = 1"
+      ],
+      "ok": 1,
+      "why": "Entonces el flujo deja ambos lados de forma suave, a la misma velocidad.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Para un perfil delgado simétrico que sustenta, el momento alrededor del cuarto de cuerda es…",
+      "opts": [
+        "cero",
+        "+c<sub>l</sub>/4",
+        "−c<sub>l</sub>/4",
+        "2π"
+      ],
+      "ok": 0,
+      "why": "La sustentación actúa en c/4, así que no tiene brazo alrededor de ese punto.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Para un perfil delgado simétrico con c<sub>l</sub> = 0.8, c<sub>m</sub> alrededor del borde de ataque es…",
+      "opts": [
+        "−0.20",
+        "−0.80",
+        "+0.20",
+        "0"
+      ],
+      "ok": 0,
+      "why": "c<sub>m,LE</sub> = −c<sub>l</sub>/4 = −0.20, de picado.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "En la teoría del perfil delgado, añadir curvatura cambia la curva de sustentación al…",
+      "opts": [
+        "duplicar su pendiente",
+        "hacerla curva",
+        "eliminar la pérdida",
+        "desplazarla a un ángulo de sustentación nula más bajo"
+      ],
+      "ok": 3,
+      "why": "La pendiente sigue siendo 2π por radián.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "¿Qué NO puede predecir la teoría del perfil delgado?",
+      "opts": [
+        "El ángulo de sustentación nula",
+        "El efecto de la curvatura",
+        "La pendiente de sustentación",
+        "El ángulo de pérdida"
+      ],
+      "ok": 3,
+      "why": "No tiene viscosidad, así que el flujo nunca se separa.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Un perfil delgado tiene α<sub>L=0</sub> = −2°. En α = 3° su c<sub>l</sub> es de unos…",
+      "opts": [
+        "0.33",
+        "0.11",
+        "0.22",
+        "0.55"
+      ],
+      "ok": 3,
+      "why": "2π × 5° en radianes = 2π × 0.08727 = 0.548.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "¿Qué α da c<sub>l</sub> = 0.6 en un perfil delgado simétrico?",
+      "opts": [
+        "3.0°",
+        "5.5°",
+        "0.6°",
+        "10.9°"
+      ],
+      "ok": 1,
+      "why": "0.6/(2π) = 0.0955 rad = 5.47°.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Los métodos de paneles por sí solos funcionan mejor para…",
+      "opts": [
+        "flujo adherido con capas límite delgadas",
+        "ondas de choque fuertes",
+        "flujo dentro de una estela",
+        "alas totalmente en pérdida"
+      ],
+      "ok": 0,
+      "why": "Resuelven el flujo potencial no viscoso y necesitan modelos extra para el resto.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "La sustitución x = c(1 − cos θ)/2 pone el borde de ataque en…",
+      "opts": [
+        "θ = 2π",
+        "θ = 0",
+        "θ = π",
+        "θ = π/2"
+      ],
+      "ok": 1,
+      "why": "cos 0 = 1 da x = 0.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "A través de una lámina de vórtices, ¿qué salta?",
+      "opts": [
+        "La densidad del aire",
+        "La temperatura del aire",
+        "La velocidad a través de la lámina",
+        "La velocidad a lo largo de la lámina"
+      ],
+      "ok": 3,
+      "why": "La intensidad γ es igual al salto de velocidad tangencial.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Cuando el c<sub>l</sub> de un perfil con curvatura positiva tiende a cero, su centro de presión…",
+      "opts": [
+        "se queda en el cuarto de cuerda",
+        "se detiene en la semicuerda",
+        "se va muy atrás",
+        "va al borde de ataque"
+      ],
+      "ok": 2,
+      "why": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub> crece sin límite cuando c<sub>m,c/4</sub> es negativo.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "La teoría del perfil delgado supone que el flujo es…",
+      "opts": [
+        "totalmente turbulento",
+        "separado",
+        "no viscoso e incompresible",
+        "supersónico"
+      ],
+      "ok": 2,
+      "why": "También supone ángulos pequeños, poca curvatura y poco espesor.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "La circulación total de una lámina de vórtices a lo largo de la cuerda es…",
+      "opts": [
+        "∫γ² ds",
+        "∫γ ds",
+        "γ/c",
+        "dγ/ds"
+      ],
+      "ok": 1,
+      "why": "Sumar la intensidad de la lámina da Γ, y L′ = ρVΓ.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    },
+    {
+      "type": "mc",
+      "topic": "Teoría de perfiles delgados",
+      "q": "Para usar c<sub>l</sub> = 2πα con α = 6°, primero…",
+      "opts": [
+        "multiplicar 6 por 2π",
+        "tomar el seno de 2π",
+        "cambiar 6° a 6 rad",
+        "cambiar 6° a 0.105 rad"
+      ],
+      "ok": 3,
+      "why": "6 × π/180 = 0.1047 rad.",
+      "src": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/",
+      "srcName": "MIT OpenCourseWare 16.100 Aerodynamics (Fall 2005)"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Coeficiente de sustentación del perfil delgado",
+      "b": "c<sub>l</sub> = 2π(α − α<sub>L=0</sub>), α en radianes."
+    },
+    {
+      "f": "Pendiente de sustentación por grado",
+      "b": "0.1097."
+    },
+    {
+      "f": "Pendiente de sustentación por radián",
+      "b": "2π = 6.28."
+    },
+    {
+      "f": "Lámina de vórtices",
+      "b": "Una línea de vórtices; la velocidad tangencial salta en γ a través de ella."
+    },
+    {
+      "f": "Condición de Kutta para una lámina",
+      "b": "γ = 0 en el borde de salida."
+    },
+    {
+      "f": "Transformación de Glauert",
+      "b": "x = c(1 − cos θ)/2."
+    },
+    {
+      "f": "Perfil simétrico, c<sub>m,c/4</sub>",
+      "b": "Cero."
+    },
+    {
+      "f": "Perfil simétrico, c<sub>m,LE</sub>",
+      "b": "−c<sub>l</sub>/4."
+    },
+    {
+      "f": "Centro aerodinámico en esta teoría",
+      "b": "Cuarto de cuerda, con o sin curvatura."
+    },
+    {
+      "f": "Lo que hace la curvatura",
+      "b": "Desplaza el ángulo de sustentación nula y añade un momento constante alrededor de c/4."
+    },
+    {
+      "f": "c<sub>m,c/4</sub> a partir de la serie",
+      "b": "−(π/4)(A₁ − A₂)."
+    },
+    {
+      "f": "c<sub>l</sub> a partir de la serie",
+      "b": "π(2A₀ + A₁)."
+    },
+    {
+      "f": "Centro de presión a partir de c<sub>m</sub>",
+      "b": "x<sub>cp</sub>/c = 0.25 − c<sub>m,c/4</sub>/c<sub>l</sub>, para c<sub>l</sub> distinto de cero."
+    },
+    {
+      "f": "Lo que supone la teoría del perfil delgado",
+      "b": "Perfil delgado, poca curvatura y ángulo pequeño, no viscoso, incompresible, adherido, 2D."
+    },
+    {
+      "f": "Lo que no puede predecir",
+      "b": "La pérdida y la resistencia viscosa."
+    },
+    {
+      "f": "Método de paneles",
+      "b": "Muchos paneles de fuentes o vórtices sobre la superficie real, resueltos numéricamente."
+    },
+    {
+      "f": "Límites de los métodos de paneles",
+      "b": "Sin separación, rozamiento ni choques sin modelos añadidos."
+    },
+    {
+      "f": "Circulación de una lámina",
+      "b": "Γ = ∫γ ds."
+    },
+    {
+      "f": "5° en radianes",
+      "b": "0.0873."
+    },
+    {
+      "f": "Curvatura positiva, signos habituales",
+      "b": "α<sub>L=0</sub> negativo y c<sub>m,c/4</sub> de picado."
+    }
+  ]
+}

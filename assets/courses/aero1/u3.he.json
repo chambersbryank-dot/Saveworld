@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "בזרימה בלתי דחיסה משוואת הרציפות נעשית…",
+      "opts": [
+        "⁦∇×V = 0⁩",
+        "⁦∇·V = 0⁩",
+        "⁦dp/dx = 0⁩",
+        "⁦∇²p = 0⁩"
+      ],
+      "ok": 1,
+      "why": "בצפיפות קבועה, מכל נקודה יוצא נפח זהה לזה שנכנס אליה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "סקר שובל מוצא את הגרר מתוך…",
+      "opts": [
+        "אובדן התנע בשובל",
+        "העילוי על הגוף",
+        "משקל הגוף",
+        "טמפרטורת השובל"
+      ],
+      "ok": 0,
+      "why": "התנע שהאוויר מאבד בכל שנייה שווה לגרר, אחרי שהלחץ חזר לערכו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "בצפיפות ובשטח דיסקה קבועים, ההספק האידיאלי בריחוף גדל עם הדחף כמו…",
+      "opts": [
+        "⁦T²⁩",
+        "⁦T^1.5⁩",
+        "⁦√T⁩",
+        "⁦T⁩"
+      ],
+      "ok": 1,
+      "why": "⁦P = T^(3/2)/√(2ρA).⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "משוואת אוילר מיישמת את החוק השני של ניוטון על חלקיק זורם שאין לו…",
+      "opts": [
+        "מסה",
+        "כוחות לחץ",
+        "תאוצה",
+        "כוחות צמיגות"
+      ],
+      "ok": 3,
+      "why": "רק לחץ וכבידה פועלים עליו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "אוויר ב־⁦1.2 kg/m³⁩ זורם ב־⁦10 m/s⁩ דרך ⁦0.5 m²⁩. ספיקת המסה היא…",
+      "opts": [
+        "⁦0.6 kg/s⁩",
+        "⁦6.0 kg/s⁩",
+        "⁦12 kg/s⁩",
+        "⁦5.0 kg/s⁩"
+      ],
+      "ok": 1,
+      "why": "⁦ṁ = ρAV = 1.2 × 0.5 × 10 = 6.0 kg/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "נפח בקרה הוא…",
+      "opts": [
+        "הנפח של הכנף",
+        "אזור נבחר שהזורם יכול לעבור דרכו",
+        "אזור שבו הלחץ הוא אפס",
+        "כמות קבועה של אותו זורם"
+      ],
+      "ok": 1,
+      "why": "מסכמים את מה שחוצה את פני השטח שלו.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "הכפלת שטח הדיסקה באותו דחף ובאותה צפיפות משנה את ההספק האידיאלי בריחוף פי…",
+      "opts": [
+        "⁦1.41⁩",
+        "⁦2.00⁩",
+        "⁦0.71⁩",
+        "⁦0.50⁩"
+      ],
+      "ok": 2,
+      "why": "P משתנה כמו ⁦1/√A⁩, ו־⁦1/√2 = 0.707⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "סילון של ⁦3 kg/s⁩ ב־⁦20 m/s⁩ פוגע בניצב בלוח שטוח ויוצא לאורך הלוח. הכוח על הלוח הוא…",
+      "opts": [
+        "⁦6.7 N⁩",
+        "⁦30 N⁩",
+        "⁦60 N⁩",
+        "⁦120 N⁩"
+      ],
+      "ok": 2,
+      "why": "כל התנע של הסילון קדימה אובד: ⁦F = ṁV = 3 × 20 = 60 N⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "בלי חום ובלי עבודה בזרימה תמידית, איזה גודל נשאר קבוע לאורך הזרימה (האופקית)?",
+      "opts": [
+        "⁦V²/2⁩ בלבד",
+        "⁦h − V²/2⁩",
+        "⁦p + V⁩",
+        "⁦h + V²/2⁩"
+      ],
+      "ok": 3,
+      "why": "זו משוואת האנרגיה לזרימה תמידית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "אוויר מאיץ בלי חום ובלי עבודה. הטמפרטורה הסטטית שלו…",
+      "opts": [
+        "יורדת",
+        "עולה",
+        "מוכפלת",
+        "נשארת זהה"
+      ],
+      "ok": 0,
+      "why": "⁦T₀ = T + V²/(2c<sub>p</sub>)⁩ נשארת קבועה, ולכן T יורדת כש־V גדלה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "אוויר ב־⁦280 K⁩ נע ב־⁦100 m/s (c<sub>p</sub> = 1004.5 J/(kg·K))⁩. הטמפרטורה הכוללת שלו היא בערך…",
+      "opts": [
+        "⁦280 K⁩",
+        "⁦290 K⁩",
+        "⁦330 K⁩",
+        "⁦285 K⁩"
+      ],
+      "ok": 3,
+      "why": "⁦100²/(2 × 1004.5) = 4.98 K⁩, ולכן ⁦T₀ = 285 K⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "האם הזרימה ב־2D שבה ⁦V = (2x, −2y)⁩ היא בלתי דחיסה?",
+      "opts": [
+        "לא, ⁦∇·V = 4⁩",
+        "רק בראשית הצירים",
+        "כן, ⁦∇·V = 0⁩",
+        "לא, ⁦∇·V = 2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦∂(2x)/∂x + ∂(−2y)/∂y = 2 − 2 = 0.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "נוסחת השובל הפשוטה ⁦D′ = ρ∫u(V∞ − u)dy⁩ דורשת חתך מדידה שבו…",
+      "opts": [
+        "הגוף נוגע בחיישן",
+        "הזרימה על־קולית",
+        "הלחץ חזר ללחץ הסביבה",
+        "המהירות בשובל היא אפס"
+      ],
+      "ok": 2,
+      "why": "קרוב יותר לגוף צריך להוסיף את כוחות הלחץ למאזן התנע.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "בזרימה תמידית, חלקיק זורם…",
+      "opts": [
+        "עדיין יכול להאיץ תוך כדי תנועה",
+        "אף פעם לא משנה מהירות",
+        "תמיד נע בקו ישר",
+        "חסר תנע"
+      ],
+      "ok": 0,
+      "why": "המהירות בכל נקודה קבועה, אבל היא יכולה להשתנות מנקודה לנקודה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "מקדם האיכות של רוטור משווה בין…",
+      "opts": [
+        "מהירות קצה הלהב ומהירות הקול",
+        "עילוי וגרר בשיוט",
+        "משקל הסוללה ומשקל המנוע",
+        "ההספק האידיאלי והספק הציר בפועל בריחוף"
+      ],
+      "ok": 3,
+      "why": "זה ההספק האידיאלי בריחוף חלקי הספק הציר בפועל.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "תורת התנע האידיאלית לריחוף מניחה שהרוטור נמצא…",
+      "opts": [
+        "לבדו ורחוק מהקרקע",
+        "בתוך תעלה",
+        "בנסיקה מהירה",
+        "קרוב מאוד לקרקע"
+      ],
+      "ok": 0,
+      "why": "אפקט הקרקע ורוטורים סמוכים משנים את הזרימה המושרית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "באותו דחף ובאותו שטח דיסקה, ההספק האידיאלי בריחוף באוויר עם ⁦1/4⁩ מהצפיפות הוא…",
+      "opts": [
+        "גדול פי 4",
+        "זהה",
+        "קטן פי 2",
+        "גדול פי 2"
+      ],
+      "ok": 3,
+      "why": "P משתנה כמו ⁦1/√ρ⁩, ו־⁦√4 = 2⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "המהירות המושרית האידיאלית בדיסקה של רוטור מרחף היא…",
+      "opts": [
+        "⁦√(T/(2ρA))⁩",
+        "⁦√(2T/(ρA))⁩",
+        "⁦2T/(ρA)⁩",
+        "⁦T/(2ρA)⁩"
+      ],
+      "ok": 0,
+      "why": "היא נובעת מ־⁦T = 2ρAv²⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "בזרימה תמידית, הכוח השקול על הזורם בנפח בקרה שווה…",
+      "opts": [
+        "לאנרגיה שנכנסת",
+        "לתנע נטו שיוצא בכל שנייה",
+        "למסה שבתוכו",
+        "ללחץ במרכזו"
+      ],
+      "ok": 1,
+      "why": "זו משוואת התנע בצורה אינטגרלית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    },
+    {
+      "type": "mc",
+      "topic": "חוקי שימור: מסה, תנע ואנרגיה; נפחי בקרה ותורת התנע",
+      "q": "הנגזרת החומרית ⁦D/Dt⁩ נותנת את קצב השינוי…",
+      "opts": [
+        "בממוצע על פני שנה",
+        "כפי שנראה בנקודה קבועה בלבד",
+        "כפי שנראה בתנועה עם חלקיק זורם",
+        "של מיקום הכנף"
+      ],
+      "ok": 2,
+      "why": "היא מחברת את השינוי בנקודה עם השינוי שנגרם ממעבר למקום חדש.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+      "srcName": "OpenStax University Physics Volume 1, 14.5 Fluid Dynamics"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ספיקת מסה",
+      "b": "⁦ṁ = ρAV⁩, עבור צפיפות אחידה ו־V המהירות הממוצעת בניצב לחתך. באופן כללי ⁦ṁ = ∫ρV<sub>n</sub> dA⁩."
+    },
+    {
+      "f": "רציפות בזרימה בלתי דחיסה",
+      "b": "⁦∇·V = 0.⁩"
+    },
+    {
+      "f": "משוואת התנע לזרימה תמידית",
+      "b": "⁦ΣF⁩ = התנע נטו שיוצא בכל שנייה."
+    },
+    {
+      "f": "משוואת אוילר",
+      "b": "⁦ρ DV/Dt = −∇p + ρg⁩, ללא צמיגות."
+    },
+    {
+      "f": "גרר שובל ליחידת מוטה",
+      "b": "⁦D′ = ρ∫u(V∞ − u)dy⁩, בזרימה תמידית ובלתי דחיסה ב־2D, כשלחץ השובל חזר ללחץ הסביבה ואין כוח שקול על הצדדים הרחוקים."
+    },
+    {
+      "f": "משוואת האנרגיה לזרימה תמידית",
+      "b": "⁦q − w<sub>s</sub> = Δ(h + V²/2 + gz)⁩, ליחידת מסה."
+    },
+    {
+      "f": "טמפרטורה כוללת",
+      "b": "⁦T₀ = T + V²/(2c<sub>p</sub>).⁩"
+    },
+    {
+      "f": "c<sub>p</sub> של אוויר",
+      "b": "⁦1004.5 J/(kg·K)⁩, מתוך ⁦3.5R⁩."
+    },
+    {
+      "f": "מהירות מושרית בריחוף",
+      "b": "⁦v = √(T/(2ρA)).⁩"
+    },
+    {
+      "f": "הספק אידיאלי בריחוף",
+      "b": "⁦P = T^(3/2)/√(2ρA).⁩"
+    },
+    {
+      "f": "הכפלת הדחף בריחוף",
+      "b": "ההספק האידיאלי גדול פי 2.83."
+    },
+    {
+      "f": "מקדם האיכות",
+      "b": "הספק אידיאלי בריחוף חלקי הספק הציר בפועל."
+    },
+    {
+      "f": "נפח בקרה",
+      "b": "אזור נבחר שזרימה עוברת דרך פני השטח שלו."
+    },
+    {
+      "f": "תיאור אוילריאני",
+      "b": "מתבוננים במה שקורה בנקודות קבועות."
+    },
+    {
+      "f": "תיאור לגרנז׳יאני",
+      "b": "עוקבים אחרי כל חלקיק."
+    },
+    {
+      "f": "נגזרת חומרית",
+      "b": "קצב השינוי שרואה חלקיק נע."
+    },
+    {
+      "f": "סילון על לוח שטוח",
+      "b": "⁦F = ρAV²⁩, כשהסילון יוצא לאורך הלוח."
+    },
+    {
+      "f": "תאוצה קונווקטיבית",
+      "b": "שינוי מהירות בגלל מעבר למקום חדש, גם בזרימה תמידית."
+    },
+    {
+      "f": "צינור זרם",
+      "b": "צינור של קווי זרם; שום זרימה לא חוצה את דפנותיו."
+    },
+    {
+      "f": "רוטור גדול יותר, אותו דחף",
+      "b": "פחות הספק מושרה."
+    }
+  ]
+}

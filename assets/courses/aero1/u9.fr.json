@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Pour l’air (γ = 1.4), T₀/T à M = 1 vaut…",
+      "opts": [
+        "1.4",
+        "1.2",
+        "2.0",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 + 0.2 × 1² = 1.2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Un écoulement supersonique sans pertes accélère dans un conduit qui est…",
+      "opts": [
+        "convergent",
+        "divergent",
+        "fermé",
+        "de section constante"
+      ],
+      "ok": 1,
+      "why": "dA/A = (M² − 1)dV/V, et M² − 1 est positif.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "À travers un choc droit à M₁ = 2 dans l’air, p₂/p₁ vaut…",
+      "opts": [
+        "1.7",
+        "4.5",
+        "2.0",
+        "7.8"
+      ],
+      "ok": 1,
+      "why": "1 + (2.8/2.4) × (4 − 1) = 4.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Les profils supercritiques aident les avions à réaction à voler en croisière…",
+      "opts": [
+        "en affaiblissant le choc au-dessus de l’aile",
+        "en supprimant toute portance",
+        "en empêchant l’air de se comprimer",
+        "en augmentant la vitesse du son"
+      ],
+      "ok": 0,
+      "why": "Un choc plus faible retarde la hausse brutale de la traînée.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "À travers un choc droit, la température totale…",
+      "opts": [
+        "devient nulle",
+        "ne change pas",
+        "diminue",
+        "augmente"
+      ],
+      "ok": 1,
+      "why": "Aucune chaleur ni aucun travail n’est ajouté, donc c<sub>p</sub>T + V²/2 reste inchangé.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "À travers un choc droit, la pression totale…",
+      "opts": [
+        "diminue",
+        "double",
+        "augmente",
+        "ne change pas"
+      ],
+      "ok": 0,
+      "why": "L’entropie augmente, et cela abaisse la pression totale.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Un choc oblique avec M₁ = 2.4 et β = 30° a un nombre de Mach normal de…",
+      "opts": [
+        "2.08",
+        "0.60",
+        "1.20",
+        "2.40"
+      ],
+      "ok": 2,
+      "why": "M<sub>n1</sub> = 2.4 × sin 30° = 1.20.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Derrière un choc oblique faible, l’écoulement est en général…",
+      "opts": [
+        "toujours subsonique",
+        "à l’arrêt",
+        "en mouvement vers l’arrière",
+        "encore supersonique"
+      ],
+      "ok": 3,
+      "why": "Seule la composante perpendiculaire au choc devient subsonique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Une détente de Prandtl–Meyer se produit quand un écoulement supersonique…",
+      "opts": [
+        "se replie sur lui-même",
+        "ralentit sous M = 1",
+        "s’écarte de lui-même",
+        "rencontre un corps émoussé"
+      ],
+      "ok": 2,
+      "why": "Se replier sur lui-même produit plutôt un choc.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "À travers une détente de Prandtl–Meyer, la pression totale…",
+      "opts": [
+        "augmente fortement",
+        "diminue fortement",
+        "tombe à zéro",
+        "ne change pas"
+      ],
+      "ok": 3,
+      "why": "La détente est isentropique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "À travers une détente de Prandtl–Meyer, le nombre de Mach…",
+      "opts": [
+        "augmente",
+        "ne change pas",
+        "tombe à 1",
+        "diminue"
+      ],
+      "ok": 0,
+      "why": "La pression statique, la température et la masse volumique baissent quand l’écoulement accélère.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Le col d’une tuyère atteint M = 1 seulement quand…",
+      "opts": [
+        "la contre-pression est assez basse pour l’amorcer",
+        "l’entrée est supersonique",
+        "la tuyère est très longue",
+        "le gaz est chauffé"
+      ],
+      "ok": 0,
+      "why": "Avec une contre-pression plus élevée, toute la tuyère reste subsonique.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Un rapport de sections A/A* = 1.5 en écoulement isentropique correspond à…",
+      "opts": [
+        "un seul nombre de Mach",
+        "un nombre de Mach subsonique et un nombre de Mach supersonique",
+        "seulement M = 1.5",
+        "aucun nombre de Mach"
+      ],
+      "ok": 1,
+      "why": "Chaque A/A* supérieur à 1 a deux solutions.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "La règle selon laquelle l’air est incompressible sous environ M = 0.3 repose sur des variations de masse volumique inférieures à environ…",
+      "opts": [
+        "0.05 %",
+        "30 %",
+        "50 %",
+        "5 %"
+      ],
+      "ok": 3,
+      "why": "1.018^2.5 = 1.046, soit une variation d’environ 4.6 %.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Le nombre de Mach critique est le nombre de Mach de l’écoulement libre auquel…",
+      "opts": [
+        "l’aile décroche",
+        "tout l’écoulement est supersonique",
+        "la traînée devient nulle",
+        "un point du corps atteint le premier M = 1"
+      ],
+      "ok": 3,
+      "why": "Les chocs et la hausse brutale de traînée apparaissent à des valeurs un peu plus élevées.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Par rapport au nombre de Mach critique, le nombre de Mach de divergence de traînée est en général…",
+      "opts": [
+        "un peu plus élevé",
+        "exactement 1",
+        "nul",
+        "beaucoup plus bas"
+      ],
+      "ok": 0,
+      "why": "Un faible écoulement supersonique local ajoute d’abord peu de traînée.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Pour l’air à M = 2, p₀/p vaut environ…",
+      "opts": [
+        "4.5",
+        "1.7",
+        "7.8",
+        "1.8"
+      ],
+      "ok": 2,
+      "why": "1.8^3.5 = 7.82.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Pour M₁ = 2 dans l’air, le nombre de Mach derrière un choc droit est…",
+      "opts": [
+        "0.50",
+        "1.41",
+        "1.00",
+        "0.58"
+      ],
+      "ok": 3,
+      "why": "M₂ = √(1.8/5.4) = 0.577.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "Si un dièdre fait tourner un écoulement supersonique plus que le plus grand angle d’attachement, le choc…",
+      "opts": [
+        "devient une détente",
+        "disparaît",
+        "se détache et se tient devant le dièdre",
+        "pénètre dans le dièdre"
+      ],
+      "ok": 2,
+      "why": "Un choc en arc courbe se forme alors devant.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Écoulement compressible : relations isentropiques et ondes de choc",
+      "q": "De l’air s’écoule à M = 1.5 avec ν = 11.9°. Après avoir tourné de 10° en s’écartant de lui-même, ν vaut…",
+      "opts": [
+        "1.9°",
+        "119°",
+        "21.9°",
+        "10.0°"
+      ],
+      "ok": 2,
+      "why": "θ = ν(M₂) − ν(M₁), donc ν(M₂) = 11.9 + 10 = 21.9°.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Rapport de température totale",
+      "b": "T₀/T = 1 + 0.2M², pour l’air."
+    },
+    {
+      "f": "Rapport de pression totale",
+      "b": "p₀/p = (1 + 0.2M²)^3.5, air isentropique."
+    },
+    {
+      "f": "Relation section–vitesse",
+      "b": "dA/A = (M² − 1)dV/V."
+    },
+    {
+      "f": "Tuyère amorcée",
+      "b": "M = 1 au col ; il faut une contre-pression assez basse."
+    },
+    {
+      "f": "A/A* supérieur à 1",
+      "b": "Deux nombres de Mach : un subsonique, un supersonique."
+    },
+    {
+      "f": "A/A* à M = 2",
+      "b": "1.6875, pour l’air."
+    },
+    {
+      "f": "Choc droit à M₁ = 2",
+      "b": "M₂ = 0.577, p₂/p₁ = 4.5."
+    },
+    {
+      "f": "Choc droit : ce qui reste le même",
+      "b": "La température totale."
+    },
+    {
+      "f": "Choc droit : ce qui diminue",
+      "b": "Le nombre de Mach et la pression totale."
+    },
+    {
+      "f": "Choc oblique",
+      "b": "Utilisez M₁ sin β dans les relations du choc droit."
+    },
+    {
+      "f": "M₂ derrière un choc oblique",
+      "b": "M<sub>n2</sub>/sin(β − θ)."
+    },
+    {
+      "f": "Choc détaché",
+      "b": "Se forme quand le virage est trop grand pour un choc attaché."
+    },
+    {
+      "f": "Détente de Prandtl–Meyer",
+      "b": "Virage isentropique qui s’écarte de l’écoulement ; M augmente, p diminue."
+    },
+    {
+      "f": "Angle de virage dans une détente",
+      "b": "θ = ν(M₂) − ν(M₁)."
+    },
+    {
+      "f": "ν à M = 1",
+      "b": "Zéro."
+    },
+    {
+      "f": "ν à M = 2",
+      "b": "26.38°, pour l’air."
+    },
+    {
+      "f": "Règle pratique d’incompressibilité",
+      "b": "M inférieur à environ 0.3."
+    },
+    {
+      "f": "Nombre de Mach critique, en mots",
+      "b": "Premier M = 1 local sur le corps."
+    },
+    {
+      "f": "Nombre de Mach de divergence de traînée",
+      "b": "Là où la traînée commence à augmenter fortement ; un peu au-dessus du critique."
+    },
+    {
+      "f": "Moyens de retarder la hausse de traînée",
+      "b": "La flèche de l’aile et les profils supercritiques."
+    }
+  ]
+}

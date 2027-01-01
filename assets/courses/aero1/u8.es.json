@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "El número de Reynolds compara…",
+      "opts": [
+        "la sustentación con la resistencia",
+        "la inercia con los efectos viscosos",
+        "la presión con la gravedad",
+        "la velocidad del flujo con la velocidad del sonido"
+      ],
+      "ok": 1,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "El coeficiente medio de fricción superficial de una placa plana laminar es…",
+      "opts": [
+        "0.664/√Re<sub>L</sub>",
+        "5.0/√Re<sub>L</sub>",
+        "1.328/√Re<sub>L</sub>",
+        "0.074/Re<sub>L</sub>^0.2"
+      ],
+      "ok": 2,
+      "why": "El valor 0.664/√Re<sub>x</sub> es el coeficiente local en x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Una capa límite tiene más probabilidad de separarse donde la presión a lo largo de la superficie está…",
+      "opts": [
+        "constante",
+        "descendente",
+        "cero",
+        "en aumento"
+      ],
+      "ok": 3,
+      "why": "Una presión creciente (adversa) frena el aire cerca de la pared hasta que se invierte.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "La condición de no deslizamiento dice que el fluido que toca una pared…",
+      "opts": [
+        "se mueve con la pared",
+        "se mueve a la velocidad de la corriente libre",
+        "no tiene presión",
+        "no tiene viscosidad"
+      ],
+      "ok": 0,
+      "why": "En una pared en reposo, su velocidad allí es por tanto cero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Aire al nivel del mar (μ = 1.789 × 10⁻⁵ kg/(m·s)) fluye a 20 m/s junto a una cuerda de 0.5 m. Re es de unos…",
+      "opts": [
+        "6.8 × 10⁵",
+        "3.4 × 10⁴",
+        "1.2 × 10⁷",
+        "6.8 × 10³"
+      ],
+      "ok": 0,
+      "why": "Re = (1.225 × 20 × 0.5)/(1.789 × 10⁻⁵) = 6.85 × 10⁵.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Al mismo número de Reynolds, una capa turbulenta sobre una placa plana, comparada con una laminar, tiene…",
+      "opts": [
+        "ninguna fricción superficial",
+        "menos fricción superficial",
+        "la misma fricción superficial",
+        "más fricción superficial"
+      ],
+      "ok": 3,
+      "why": "A Re<sub>L</sub> = 10⁶ los promedios son 0.00467 y 0.00133.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "El número 5 × 10⁵ para la transición sobre una placa plana es…",
+      "opts": [
+        "válido para cualquier forma",
+        "el comienzo del flujo supersónico",
+        "una ley exacta de la naturaleza",
+        "una regla práctica"
+      ],
+      "ok": 3,
+      "why": "La rugosidad, el ruido y el gradiente de presión mueven mucho la transición.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Los hoyuelos de una pelota de golf reducen su resistencia porque…",
+      "opts": [
+        "retrasan la separación",
+        "aumentan el peso",
+        "eliminan la capa límite",
+        "hacen que el aire se pegue menos"
+      ],
+      "ok": 0,
+      "why": "Una capa turbulenta permanece adherida más tiempo, así que la estela es más estrecha.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "A velocidad fija, el espesor de la capa límite laminar sobre una placa plana crece con la distancia como…",
+      "opts": [
+        "x²",
+        "1/x",
+        "√x",
+        "x"
+      ],
+      "ok": 2,
+      "why": "δ = 5.0x/√Re<sub>x</sub>, y Re<sub>x</sub> es proporcional a x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Un modelo a escala 1/4 en el mismo aire, ¿qué velocidad necesita para igualar el número de Reynolds?",
+      "opts": [
+        "2 veces mayor",
+        "4 veces mayor",
+        "1/4 de grande",
+        "16 veces mayor"
+      ],
+      "ok": 1,
+      "why": "V × L debe seguir igual.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Igualar solo el número de Reynolds no basta para un ensayo en túnel cuando…",
+      "opts": [
+        "el túnel es largo",
+        "el aire es seco",
+        "el modelo tiene la forma correcta",
+        "el número de Mach también importa"
+      ],
+      "ok": 3,
+      "why": "A alta velocidad deben igualarse Re y M, junto con la forma y las condiciones del flujo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "La resistencia de presión de un cuerpo romo viene sobre todo…",
+      "opts": [
+        "de los vórtices de salida del ala",
+        "de la estela de baja presión detrás de él",
+        "de su peso",
+        "del rozamiento en su parte delantera"
+      ],
+      "ok": 1,
+      "why": "La separación impide que la presión se recupere atrás.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Fuera de una capa límite delgada y adherida, el flujo suele poder tratarse como…",
+      "opts": [
+        "supersónico",
+        "no viscoso",
+        "en reposo",
+        "totalmente separado"
+      ],
+      "ok": 1,
+      "why": "Por eso funcionan los métodos de las unidades 4 a 7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "La fórmula C<sub>f</sub> = 0.074/Re<sub>L</sub>^0.2 supone que la capa es turbulenta…",
+      "opts": [
+        "desde el borde de ataque",
+        "solo en el borde de salida",
+        "por encima de M = 1",
+        "solo en la estela"
+      ],
+      "ok": 0,
+      "why": "Si la parte delantera es laminar, el promedio es más bajo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "¿Qué lista nombra cuatro tipos de resistencia de avión?",
+      "opts": [
+        "Laminar, turbulento, viscoso, ideal",
+        "Rozamiento, presión, inducida, onda",
+        "Estática, dinámica, total, manométrica",
+        "Sustentación, peso, empuje, rozamiento"
+      ],
+      "ok": 1,
+      "why": "La resistencia total es la suma de estas partes.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Si la velocidad se multiplica por 4 sobre una placa laminar, el C<sub>f</sub> medio se multiplica por…",
+      "opts": [
+        "1/4",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "C<sub>f</sub> va como 1/√Re<sub>L</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Una presión que baja a lo largo de una superficie tiende a…",
+      "opts": [
+        "hacer desaparecer la capa límite",
+        "hacer que la capa límite se separe de inmediato",
+        "hacer la capa límite más delgada y más estable",
+        "invertir el flujo en la capa límite"
+      ],
+      "ok": 2,
+      "why": "Esto se llama un gradiente de presión favorable.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Comparadas con la ecuación de Euler, las ecuaciones de Navier–Stokes añaden…",
+      "opts": [
+        "la ley de los gases ideales",
+        "las fuerzas de presión",
+        "los esfuerzos viscosos",
+        "la gravedad"
+      ],
+      "ok": 2,
+      "why": "La ecuación de Euler ya tiene la presión y la gravedad.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "Los túneles de viento presurizados aumentan el número de Reynolds al aumentar…",
+      "opts": [
+        "la densidad del aire",
+        "la viscosidad del aire",
+        "la velocidad del sonido",
+        "el tamaño del modelo"
+      ],
+      "ok": 0,
+      "why": "Re = ρVL/μ, y la viscosidad casi no cambia con la presión.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo viscoso, número de Reynolds y capas límite",
+      "q": "La resistencia de fricción de una placa por ambos lados se halla con un área igual…",
+      "opts": [
+        "al área del borde de la placa",
+        "al área de la estela",
+        "al doble del área en planta de la placa",
+        "a la mitad del área en planta"
+      ],
+      "ok": 2,
+      "why": "Cada lado tiene su propia capa límite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fórmula del número de Reynolds",
+      "b": "Re = ρVL/μ."
+    },
+    {
+      "f": "Condición de no deslizamiento",
+      "b": "El fluido junto a una pared se mueve con la pared."
+    },
+    {
+      "f": "Espesor laminar, placa plana",
+      "b": "δ = 5.0x/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> laminar medio",
+      "b": "1.328/√Re<sub>L</sub>."
+    },
+    {
+      "f": "c<sub>f</sub> laminar local",
+      "b": "0.664/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> turbulento medio",
+      "b": "0.074/Re<sub>L</sub>^0.2, turbulento desde el borde de ataque."
+    },
+    {
+      "f": "Espesor turbulento",
+      "b": "Unos 0.37x/Re<sub>x</sub>^0.2."
+    },
+    {
+      "f": "Regla práctica de transición",
+      "b": "Re<sub>x</sub> de unos 5 × 10⁵ sobre una placa plana lisa."
+    },
+    {
+      "f": "Lo que mueve la transición",
+      "b": "Gradiente de presión, rugosidad y perturbaciones."
+    },
+    {
+      "f": "Gradiente de presión adverso",
+      "b": "Presión que crece a lo largo del flujo; puede causar separación."
+    },
+    {
+      "f": "Gradiente de presión favorable",
+      "b": "Presión que baja a lo largo del flujo."
+    },
+    {
+      "f": "Resistencia de presión",
+      "b": "Resistencia de una estela cuya presión no se recupera."
+    },
+    {
+      "f": "La fricción superficial",
+      "b": "Resistencia debida al esfuerzo cortante en la pared."
+    },
+    {
+      "f": "Por qué ayudan los hoyuelos",
+      "b": "Una capa turbulenta se separa más tarde, así que la estela es más pequeña."
+    },
+    {
+      "f": "Semejanza",
+      "b": "La misma forma, actitud, rugosidad, propiedades del gas, condiciones de pared y de corriente, y grupos gobernantes iguales (sobre todo Re y M) dan los mismos coeficientes."
+    },
+    {
+      "f": "Ecuaciones de Navier–Stokes",
+      "b": "Segunda ley de Newton para un fluido viscoso."
+    },
+    {
+      "f": "Solución de Blasius",
+      "b": "La capa límite laminar de una placa plana."
+    },
+    {
+      "f": "Modelo en el mismo aire",
+      "b": "La velocidad debe subir en el factor de escala para igualar Re."
+    },
+    {
+      "f": "Túnel de viento presurizado",
+      "b": "Aumenta la densidad, y por tanto Re, a la misma velocidad."
+    },
+    {
+      "f": "δ (espesor al 99 %)",
+      "b": "Donde la velocidad alcanza el 99 % del flujo exterior."
+    }
+  ]
+}

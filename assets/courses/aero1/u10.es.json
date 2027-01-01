@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con una polar de resistencia parabólica y un peso fijo, la resistencia en vuelo horizontal es mínima donde…",
+      "opts": [
+        "el ala entra en pérdida",
+        "la resistencia parásita es cero",
+        "la resistencia inducida es cero",
+        "la resistencia parásita iguala a la inducida"
+      ],
+      "ok": 3,
+      "why": "Una baja con la velocidad mientras la otra sube, y la suma es mínima donde son iguales.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "En un planeo estacionario en aire en reposo sin empuje, la tasa de planeo es igual a…",
+      "opts": [
+        "L/D",
+        "W/S",
+        "D/L",
+        "C<sub>L</sub>"
+      ],
+      "ok": 0,
+      "why": "tan γ = D/L, así que la distancia sobre la altura es L/D.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con V, c y la relación de pesos fijos, el alcance de Breguet para un reactor es proporcional a…",
+      "opts": [
+        "D/L",
+        "(L/D)²",
+        "L/D",
+        "C<sub>D0</sub>"
+      ],
+      "ok": 2,
+      "why": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "En la polar de resistencia, K es igual a…",
+      "opts": [
+        "πeAR",
+        "1/(πeAR)",
+        "C<sub>D0</sub>/C<sub>L</sub>",
+        "e/(πAR)"
+      ],
+      "ok": 1,
+      "why": "Multiplica C<sub>L</sub>² para dar la resistencia debida a la sustentación.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con C<sub>D0</sub> = 0.02 y K = 0.05, C<sub>D</sub> a C<sub>L</sub> = 0.6 es…",
+      "opts": [
+        "0.020",
+        "0.038",
+        "0.032",
+        "0.050"
+      ],
+      "ok": 1,
+      "why": "0.02 + 0.05 × 0.36 = 0.038.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "A la velocidad de resistencia mínima, C<sub>D</sub> es igual a…",
+      "opts": [
+        "2C<sub>D0</sub>",
+        "4C<sub>D0</sub>",
+        "C<sub>D0</sub>",
+        "C<sub>D0</sub>/2"
+      ],
+      "ok": 0,
+      "why": "La parte inducida es igual a C<sub>D0</sub>, así que el total es el doble.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con C<sub>D0</sub> = 0.0225 y K = 0.04, (L/D)max es de unos…",
+      "opts": [
+        "8.3",
+        "33.3",
+        "16.7",
+        "30.0"
+      ],
+      "ok": 2,
+      "why": "1/(2√(0.04 × 0.0225)) = 1/(2 × 0.03) = 16.7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Un planeador con L/D = 30 parte de 1000 m en aire en reposo. Puede alcanzar…",
+      "opts": [
+        "33 km",
+        "30 km",
+        "3 km",
+        "300 km"
+      ],
+      "ok": 1,
+      "why": "1000 × 30 = 30 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con c constante, la autonomía de un reactor es máxima cuando vuela a…",
+      "opts": [
+        "C<sub>L</sub> máximo",
+        "la velocidad máxima",
+        "sustentación nula",
+        "L/D máximo"
+      ],
+      "ok": 3,
+      "why": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), si el ala puede alcanzar ese C<sub>L</sub> sin entrar en pérdida.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "En vuelo horizontal estacionario, la potencia requerida es igual…",
+      "opts": [
+        "al peso por la velocidad",
+        "a la resistencia por la velocidad",
+        "a la resistencia dividida por la velocidad",
+        "a la sustentación por la velocidad"
+      ],
+      "ok": 1,
+      "why": "P = DV.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Para un mismo avión con peso y densidad del aire fijos, comparada con la velocidad de resistencia mínima, la velocidad de potencia mínima es…",
+      "opts": [
+        "supersónica",
+        "la misma",
+        "mayor",
+        "menor"
+      ],
+      "ok": 3,
+      "why": "Es menor por un factor de 3^(−1/4), unos 0.76.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Un reactor vuela a 200 m/s con c = 2 × 10⁻⁴ s⁻¹, L/D = 15 y ln(W<sub>i</sub>/W<sub>f</sub>) = 0.2. Su alcance es…",
+      "opts": [
+        "3000 km",
+        "6000 km",
+        "300 km",
+        "1500 km"
+      ],
+      "ok": 0,
+      "why": "(200/(2 × 10⁻⁴)) × 15 × 0.2 = 3 000 000 m.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "En la ecuación de Breguet para un reactor, c es…",
+      "opts": [
+        "la cuerda del ala",
+        "el peso de combustible quemado por segundo por newton de empuje",
+        "el peso total de combustible",
+        "la velocidad del sonido"
+      ],
+      "ok": 1,
+      "why": "Sus unidades son s⁻¹.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Subir L/D de 16 a 18 con todo lo demás fijo cambia el alcance de Breguet en unos…",
+      "opts": [
+        "+12.5 %",
+        "+2 %",
+        "+26.6 %",
+        "−12.5 %"
+      ],
+      "ok": 0,
+      "why": "18/16 = 1.125.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Reducir la resistencia total un 5 % con la misma sustentación aumenta L/D en unos…",
+      "opts": [
+        "2.5 %",
+        "5.0 %",
+        "10 %",
+        "5.3 %"
+      ],
+      "ok": 3,
+      "why": "1/0.95 = 1.053.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "A velocidades muy por debajo de la de resistencia mínima, la mayor parte de la resistencia es…",
+      "opts": [
+        "la resistencia parásita",
+        "la resistencia del motor",
+        "la resistencia inducida",
+        "la resistencia de onda"
+      ],
+      "ok": 2,
+      "why": "Allí C<sub>L</sub> es alto, y C<sub>Di</sub> va como C<sub>L</sub>².",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Un viento de frente cambia lo lejos que un planeador recorre sobre el suelo desde una altura dada. La distancia es…",
+      "opts": [
+        "más larga",
+        "la misma",
+        "más corta",
+        "cero"
+      ],
+      "ok": 2,
+      "why": "La regla según la cual la distancia = h × L/D vale para aire en reposo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "En vuelo horizontal estacionario, el empuje requerido es igual…",
+      "opts": [
+        "al peso",
+        "a la sustentación dividida por la resistencia",
+        "a la sustentación",
+        "a la resistencia"
+      ],
+      "ok": 3,
+      "why": "No hay aceleración, así que las fuerzas a lo largo de la trayectoria se equilibran.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "La fórmula de alcance de Breguet supone que durante el crucero…",
+      "opts": [
+        "V, c y L/D permanecen constantes",
+        "el peso permanece constante",
+        "el empuje es cero",
+        "el aire no tiene densidad"
+      ],
+      "ok": 0,
+      "why": "El peso baja a medida que se quema el combustible; de eso da cuenta el logaritmo.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "Actuaciones del avión: polar de resistencia, planeo, alcance y autonomía",
+      "q": "Con W<sub>i</sub>/W<sub>f</sub> = 1.25, ln(W<sub>i</sub>/W<sub>f</sub>) es de unos…",
+      "opts": [
+        "1.250",
+        "0.097",
+        "0.223",
+        "0.250"
+      ],
+      "ok": 2,
+      "why": "ln 1.25 = 0.2231. El valor 0.097 es el logaritmo en base 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Polar de resistencia parabólica",
+      "b": "C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>²."
+    },
+    {
+      "f": "Factor de resistencia inducida",
+      "b": "K = 1/(πeAR)."
+    },
+    {
+      "f": "Mejor L/D",
+      "b": "1/(2√(KC<sub>D0</sub>))."
+    },
+    {
+      "f": "C<sub>L</sub> en la mejor L/D",
+      "b": "√(C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "C<sub>D</sub> en la mejor L/D",
+      "b": "2C<sub>D0</sub>."
+    },
+    {
+      "f": "C<sub>L</sub> a potencia mínima",
+      "b": "√(3C<sub>D0</sub>/K)."
+    },
+    {
+      "f": "Empuje requerido",
+      "b": "Igual a la resistencia en vuelo horizontal estacionario."
+    },
+    {
+      "f": "Potencia requerida",
+      "b": "P = DV."
+    },
+    {
+      "f": "Distancia de planeo",
+      "b": "h × L/D, estacionario y en aire en reposo."
+    },
+    {
+      "f": "Ángulo de planeo",
+      "b": "tan γ = D/L."
+    },
+    {
+      "f": "Alcance de Breguet, reactor",
+      "b": "R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)."
+    },
+    {
+      "f": "Autonomía de Breguet, reactor",
+      "b": "E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>), para c y L/D constantes."
+    },
+    {
+      "f": "c en las ecuaciones de Breguet",
+      "b": "Peso de combustible por segundo por newton de empuje, en s⁻¹. No es el flujo de combustible, que baja cuando el avión se aligera."
+    },
+    {
+      "f": "Lo que supone el alcance de Breguet",
+      "b": "V, c y L/D constantes."
+    },
+    {
+      "f": "Potencia mínima y resistencia mínima",
+      "b": "La velocidad de potencia mínima es 0.76 de la velocidad de resistencia mínima, para el mismo peso, densidad y polar parabólica."
+    },
+    {
+      "f": "Resistencia a baja velocidad",
+      "b": "Sobre todo inducida."
+    },
+    {
+      "f": "Resistencia a alta velocidad, por debajo de los choques",
+      "b": "Sobre todo parásita."
+    },
+    {
+      "f": "Resistencia total reducida un 7 %",
+      "b": "L/D sube en 1/0.93 = 1.075."
+    },
+    {
+      "f": "Alcance y L/D",
+      "b": "Proporcionales, si V, c y los pesos son fijos."
+    },
+    {
+      "f": "Mejor autonomía para un reactor",
+      "b": "Vuela a L/D máximo, si c es constante y el ala puede alcanzar ese C<sub>L</sub>."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Il numero di Reynolds confronta…",
+      "opts": [
+        "la portanza con la resistenza",
+        "l’inerzia con gli effetti viscosi",
+        "la pressione con la gravità",
+        "la velocità del flusso con la velocità del suono"
+      ],
+      "ok": 1,
+      "why": "Re = ρVL/μ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Il coefficiente medio di attrito superficiale di una lastra piana laminare è…",
+      "opts": [
+        "0.664/√Re<sub>L</sub>",
+        "5.0/√Re<sub>L</sub>",
+        "1.328/√Re<sub>L</sub>",
+        "0.074/Re<sub>L</sub>^0.2"
+      ],
+      "ok": 2,
+      "why": "Il valore 0.664/√Re<sub>x</sub> è il coefficiente locale in x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Uno strato limite ha più probabilità di separarsi dove la pressione lungo la superficie è…",
+      "opts": [
+        "costante",
+        "in calo",
+        "zero",
+        "in aumento"
+      ],
+      "ok": 3,
+      "why": "Una pressione crescente (avversa) rallenta l’aria vicino alla parete finché si inverte.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "La condizione di aderenza dice che il fluido a contatto con una parete…",
+      "opts": [
+        "si muove con la parete",
+        "si muove alla velocità della corrente libera",
+        "non ha pressione",
+        "non ha viscosità"
+      ],
+      "ok": 0,
+      "why": "Su una parete ferma la sua velocità lì è quindi zero.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Aria al livello del mare (μ = 1.789 × 10⁻⁵ kg/(m·s)) scorre a 20 m/s lungo una corda di 0.5 m. Re è circa…",
+      "opts": [
+        "6.8 × 10⁵",
+        "3.4 × 10⁴",
+        "1.2 × 10⁷",
+        "6.8 × 10³"
+      ],
+      "ok": 0,
+      "why": "Re = (1.225 × 20 × 0.5)/(1.789 × 10⁻⁵) = 6.85 × 10⁵.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Allo stesso numero di Reynolds, uno strato turbolento su una lastra piana, rispetto a uno laminare, ha un attrito superficiale…",
+      "opts": [
+        "nullo",
+        "minore",
+        "uguale",
+        "maggiore"
+      ],
+      "ok": 3,
+      "why": "A Re<sub>L</sub> = 10⁶ le medie sono 0.00467 e 0.00133.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Il numero 5 × 10⁵ per la transizione su una lastra piana è…",
+      "opts": [
+        "valido per ogni forma",
+        "l’inizio del flusso supersonico",
+        "una legge esatta della natura",
+        "una regola pratica"
+      ],
+      "ok": 3,
+      "why": "La rugosità, il rumore e il gradiente di pressione spostano molto la transizione.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Le fossette di una palla da golf riducono la sua resistenza perché…",
+      "opts": [
+        "ritardano la separazione",
+        "aumentano il peso",
+        "tolgono lo strato limite",
+        "fanno aderire meno l’aria"
+      ],
+      "ok": 0,
+      "why": "Uno strato turbolento resta attaccato più a lungo, quindi la scia è più stretta.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "A velocità fissa, lo spessore dello strato limite laminare su una lastra piana cresce con la distanza come…",
+      "opts": [
+        "x²",
+        "1/x",
+        "√x",
+        "x"
+      ],
+      "ok": 2,
+      "why": "δ = 5.0x/√Re<sub>x</sub>, e Re<sub>x</sub> è proporzionale a x.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Un modello in scala 1/4 nella stessa aria, quale velocità serve per eguagliare il numero di Reynolds?",
+      "opts": [
+        "2 volte più grande",
+        "4 volte più grande",
+        "1/4 altrettanto grande",
+        "16 volte più grande"
+      ],
+      "ok": 1,
+      "why": "V × L deve restare lo stesso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Eguagliare solo il numero di Reynolds non basta per una prova in galleria quando…",
+      "opts": [
+        "la galleria è lunga",
+        "l’aria è secca",
+        "il modello ha la forma giusta",
+        "anche il numero di Mach conta"
+      ],
+      "ok": 3,
+      "why": "Ad alta velocità devono coincidere sia Re sia M, insieme alla forma e alle condizioni del flusso.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "La resistenza di pressione di un corpo tozzo viene soprattutto…",
+      "opts": [
+        "dai vortici di scia dell’ala",
+        "dalla scia a bassa pressione dietro di esso",
+        "dal suo peso",
+        "dall’attrito sulla parte anteriore"
+      ],
+      "ok": 1,
+      "why": "La separazione impedisce alla pressione di recuperare dietro.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Fuori da uno strato limite sottile e attaccato, il flusso di solito può essere trattato come…",
+      "opts": [
+        "supersonico",
+        "non viscoso",
+        "fermo",
+        "completamente separato"
+      ],
+      "ok": 1,
+      "why": "Per questo funzionano i metodi delle unità 4 a 7.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "La formula C<sub>f</sub> = 0.074/Re<sub>L</sub>^0.2 assume che lo strato sia turbolento…",
+      "opts": [
+        "dal bordo d’attacco",
+        "solo al bordo d’uscita",
+        "sopra M = 1",
+        "solo nella scia"
+      ],
+      "ok": 0,
+      "why": "Se la parte anteriore è laminare, la media è più bassa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Quale elenco nomina quattro tipi di resistenza di un aereo?",
+      "opts": [
+        "Laminare, turbolento, viscoso, ideale",
+        "Attrito, pressione, indotta, onda",
+        "Statica, dinamica, totale, relativa",
+        "Portanza, peso, spinta, attrito"
+      ],
+      "ok": 1,
+      "why": "La resistenza totale è la somma di queste parti.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Se la velocità si moltiplica per 4 su una lastra laminare, il C<sub>f</sub> medio si moltiplica per…",
+      "opts": [
+        "1/4",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "ok": 3,
+      "why": "C<sub>f</sub> va come 1/√Re<sub>L</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Una pressione che cala lungo una superficie tende a…",
+      "opts": [
+        "far scomparire lo strato limite",
+        "far separare subito lo strato limite",
+        "rendere lo strato limite più sottile e più stabile",
+        "invertire il flusso nello strato limite"
+      ],
+      "ok": 2,
+      "why": "Questo si chiama un gradiente di pressione favorevole.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Rispetto all’equazione di Eulero, le equazioni di Navier–Stokes aggiungono…",
+      "opts": [
+        "la legge dei gas ideali",
+        "le forze di pressione",
+        "gli sforzi viscosi",
+        "la gravità"
+      ],
+      "ok": 2,
+      "why": "L’equazione di Eulero ha già la pressione e la gravità.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "Le gallerie del vento pressurizzate alzano il numero di Reynolds alzando…",
+      "opts": [
+        "la densità dell’aria",
+        "la viscosità dell’aria",
+        "la velocità del suono",
+        "la dimensione del modello"
+      ],
+      "ok": 0,
+      "why": "Re = ρVL/μ, e la viscosità cambia appena con la pressione.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    },
+    {
+      "type": "mc",
+      "topic": "Flusso viscoso, numero di Reynolds e strati limite",
+      "q": "La resistenza d’attrito di una lastra su entrambi i lati si trova con un’area uguale…",
+      "opts": [
+        "all’area del bordo della lastra",
+        "all’area della scia",
+        "al doppio dell’area in pianta della lastra",
+        "alla metà dell’area in pianta"
+      ],
+      "ok": 2,
+      "why": "Ogni lato ha il proprio strato limite.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/boundary-layer/",
+      "srcName": "NASA Glenn: Boundary layer"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Formula del numero di Reynolds",
+      "b": "Re = ρVL/μ."
+    },
+    {
+      "f": "Condizione di aderenza",
+      "b": "Il fluido a contatto con una parete si muove con la parete."
+    },
+    {
+      "f": "Spessore laminare, lastra piana",
+      "b": "δ = 5.0x/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> laminare medio",
+      "b": "1.328/√Re<sub>L</sub>."
+    },
+    {
+      "f": "c<sub>f</sub> laminare locale",
+      "b": "0.664/√Re<sub>x</sub>."
+    },
+    {
+      "f": "C<sub>f</sub> turbolento medio",
+      "b": "0.074/Re<sub>L</sub>^0.2, turbolento dal bordo d’attacco."
+    },
+    {
+      "f": "Spessore turbolento",
+      "b": "Circa 0.37x/Re<sub>x</sub>^0.2."
+    },
+    {
+      "f": "Regola pratica di transizione",
+      "b": "Re<sub>x</sub> di circa 5 × 10⁵ su una lastra piana liscia."
+    },
+    {
+      "f": "Che cosa sposta la transizione",
+      "b": "Gradiente di pressione, rugosità e disturbi."
+    },
+    {
+      "f": "Gradiente di pressione avverso",
+      "b": "Pressione che cresce lungo il flusso; può causare separazione."
+    },
+    {
+      "f": "Gradiente di pressione favorevole",
+      "b": "Pressione che cala lungo il flusso."
+    },
+    {
+      "f": "Resistenza di pressione",
+      "b": "Resistenza di una scia la cui pressione non si recupera."
+    },
+    {
+      "f": "L’attrito superficiale",
+      "b": "Resistenza dovuta allo sforzo di taglio alla parete."
+    },
+    {
+      "f": "Perché le fossette aiutano",
+      "b": "Uno strato turbolento si separa più tardi, quindi la scia è più piccola."
+    },
+    {
+      "f": "Similarità",
+      "b": "Stessa forma, assetto, rugosità, proprietà del gas, condizioni di parete e di corrente, e gruppi governanti uguali (soprattutto Re e M) danno gli stessi coefficienti."
+    },
+    {
+      "f": "Equazioni di Navier–Stokes",
+      "b": "Seconda legge di Newton per un fluido viscoso."
+    },
+    {
+      "f": "Soluzione di Blasius",
+      "b": "Lo strato limite laminare di una lastra piana."
+    },
+    {
+      "f": "Modello nella stessa aria",
+      "b": "La velocità deve salire del fattore di scala per eguagliare Re."
+    },
+    {
+      "f": "Galleria del vento pressurizzata",
+      "b": "Alza la densità, e quindi Re, alla stessa velocità."
+    },
+    {
+      "f": "δ (spessore al 99%)",
+      "b": "Dove la velocità raggiunge il 99% del flusso esterno."
+    }
+  ]
+}

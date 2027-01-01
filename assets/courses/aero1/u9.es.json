@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Para el aire (γ = 1.4), T₀/T a M = 1 es…",
+      "opts": [
+        "1.4",
+        "1.2",
+        "2.0",
+        "1.0"
+      ],
+      "ok": 1,
+      "why": "1 + 0.2 × 1² = 1.2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Un flujo supersónico sin pérdidas se acelera en un conducto que es…",
+      "opts": [
+        "convergente",
+        "divergente",
+        "cerrado",
+        "de área constante"
+      ],
+      "ok": 1,
+      "why": "dA/A = (M² − 1)dV/V, y M² − 1 es positivo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "A través de un choque normal a M₁ = 2 en aire, p₂/p₁ es…",
+      "opts": [
+        "1.7",
+        "4.5",
+        "2.0",
+        "7.8"
+      ],
+      "ok": 1,
+      "why": "1 + (2.8/2.4) × (4 − 1) = 4.5.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Los perfiles supercríticos ayudan a los reactores a volar en crucero…",
+      "opts": [
+        "debilitando el choque sobre el ala",
+        "eliminando toda la sustentación",
+        "impidiendo que el aire se comprima",
+        "aumentando la velocidad del sonido"
+      ],
+      "ok": 0,
+      "why": "Un choque más débil retrasa el aumento brusco de la resistencia.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "A través de un choque normal, la temperatura total…",
+      "opts": [
+        "se vuelve cero",
+        "no cambia",
+        "baja",
+        "sube"
+      ],
+      "ok": 1,
+      "why": "No se añade calor ni trabajo, así que c<sub>p</sub>T + V²/2 no cambia.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "A través de un choque normal, la presión total…",
+      "opts": [
+        "baja",
+        "se duplica",
+        "sube",
+        "no cambia"
+      ],
+      "ok": 0,
+      "why": "La entropía aumenta, y eso baja la presión total.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Un choque oblicuo con M₁ = 2.4 y β = 30° tiene un número de Mach normal de…",
+      "opts": [
+        "2.08",
+        "0.60",
+        "1.20",
+        "2.40"
+      ],
+      "ok": 2,
+      "why": "M<sub>n1</sub> = 2.4 × sin 30° = 1.20.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Detrás de un choque oblicuo débil, el flujo suele ser…",
+      "opts": [
+        "siempre subsónico",
+        "en reposo",
+        "moviéndose hacia atrás",
+        "todavía supersónico"
+      ],
+      "ok": 3,
+      "why": "Solo la componente perpendicular al choque se vuelve subsónica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Una expansión de Prandtl–Meyer ocurre cuando un flujo supersónico…",
+      "opts": [
+        "gira hacia sí mismo",
+        "se ralentiza por debajo de M = 1",
+        "gira alejándose de sí mismo",
+        "encuentra un cuerpo romo"
+      ],
+      "ok": 2,
+      "why": "Girar hacia sí mismo produce en cambio un choque.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "A través de una expansión de Prandtl–Meyer, la presión total…",
+      "opts": [
+        "sube bruscamente",
+        "baja bruscamente",
+        "baja a cero",
+        "no cambia"
+      ],
+      "ok": 3,
+      "why": "La expansión es isentrópica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "A través de una expansión de Prandtl–Meyer, el número de Mach…",
+      "opts": [
+        "sube",
+        "no cambia",
+        "baja a 1",
+        "baja"
+      ],
+      "ok": 0,
+      "why": "La presión estática, la temperatura y la densidad bajan cuando el flujo se acelera.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "La garganta de una tobera alcanza M = 1 solo cuando…",
+      "opts": [
+        "la contrapresión es lo bastante baja para estrangularla",
+        "la entrada es supersónica",
+        "la tobera es muy larga",
+        "el gas se calienta"
+      ],
+      "ok": 0,
+      "why": "Con una contrapresión más alta, toda la tobera permanece subsónica.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Una relación de áreas A/A* = 1.5 en flujo isentrópico corresponde a…",
+      "opts": [
+        "un solo número de Mach",
+        "un número de Mach subsónico y uno supersónico",
+        "solo M = 1.5",
+        "ningún número de Mach"
+      ],
+      "ok": 1,
+      "why": "Cada A/A* mayor que 1 tiene dos soluciones.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "La regla de que el aire es incompresible por debajo de unos M = 0.3 se basa en cambios de densidad inferiores a unos…",
+      "opts": [
+        "0.05 %",
+        "30 %",
+        "50 %",
+        "5 %"
+      ],
+      "ok": 3,
+      "why": "1.018^2.5 = 1.046, un cambio de unos 4.6 %.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "El número de Mach crítico es el número de Mach de la corriente libre en el que…",
+      "opts": [
+        "el ala entra en pérdida",
+        "todo el flujo es supersónico",
+        "la resistencia se vuelve cero",
+        "algún punto del cuerpo alcanza primero M = 1"
+      ],
+      "ok": 3,
+      "why": "Los choques y el aumento brusco de resistencia aparecen a valores algo más altos.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Comparado con el número de Mach crítico, el número de Mach de divergencia de resistencia suele ser…",
+      "opts": [
+        "un poco más alto",
+        "exactamente 1",
+        "cero",
+        "mucho más bajo"
+      ],
+      "ok": 0,
+      "why": "Un flujo supersónico local débil añade al principio poca resistencia.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Para el aire a M = 2, p₀/p es de unos…",
+      "opts": [
+        "4.5",
+        "1.7",
+        "7.8",
+        "1.8"
+      ],
+      "ok": 2,
+      "why": "1.8^3.5 = 7.82.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Para M₁ = 2 en aire, el número de Mach detrás de un choque normal es…",
+      "opts": [
+        "0.50",
+        "1.41",
+        "1.00",
+        "0.58"
+      ],
+      "ok": 3,
+      "why": "M₂ = √(1.8/5.4) = 0.577.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "Si una cuña hace girar un flujo supersónico más que el mayor ángulo de adhesión, el choque…",
+      "opts": [
+        "se convierte en una expansión",
+        "desaparece",
+        "se desprende y se sitúa delante de la cuña",
+        "se mete en la cuña"
+      ],
+      "ok": 2,
+      "why": "Entonces se forma delante un choque de arco curvo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    },
+    {
+      "type": "mc",
+      "topic": "Flujo compresible: relaciones isentrópicas y ondas de choque",
+      "q": "El aire fluye a M = 1.5 con ν = 11.9°. Tras girar 10° alejándose de sí mismo, ν es…",
+      "opts": [
+        "1.9°",
+        "119°",
+        "21.9°",
+        "10.0°"
+      ],
+      "ok": 2,
+      "why": "θ = ν(M₂) − ν(M₁), así que ν(M₂) = 11.9 + 10 = 21.9°.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/normal.html",
+      "srcName": "NASA Glenn: Normal shock wave"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Relación de temperatura total",
+      "b": "T₀/T = 1 + 0.2M², para el aire."
+    },
+    {
+      "f": "Relación de presión total",
+      "b": "p₀/p = (1 + 0.2M²)^3.5, aire isentrópico."
+    },
+    {
+      "f": "Relación área–velocidad",
+      "b": "dA/A = (M² − 1)dV/V."
+    },
+    {
+      "f": "Tobera estrangulada",
+      "b": "M = 1 en la garganta; hace falta una contrapresión lo bastante baja."
+    },
+    {
+      "f": "A/A* mayor que 1",
+      "b": "Dos números de Mach: uno subsónico, uno supersónico."
+    },
+    {
+      "f": "A/A* a M = 2",
+      "b": "1.6875, para el aire."
+    },
+    {
+      "f": "Choque normal a M₁ = 2",
+      "b": "M₂ = 0.577, p₂/p₁ = 4.5."
+    },
+    {
+      "f": "Choque normal: lo que no cambia",
+      "b": "La temperatura total."
+    },
+    {
+      "f": "Choque normal: lo que baja",
+      "b": "El número de Mach y la presión total."
+    },
+    {
+      "f": "Choque oblicuo",
+      "b": "Usa M₁ sin β en las relaciones del choque normal."
+    },
+    {
+      "f": "M₂ detrás de un choque oblicuo",
+      "b": "M<sub>n2</sub>/sin(β − θ)."
+    },
+    {
+      "f": "Choque desprendido",
+      "b": "Se forma cuando el giro es demasiado grande para uno adherido."
+    },
+    {
+      "f": "Expansión de Prandtl–Meyer",
+      "b": "Giro isentrópico que se aleja del flujo; M sube, p baja."
+    },
+    {
+      "f": "Ángulo de giro en una expansión",
+      "b": "θ = ν(M₂) − ν(M₁)."
+    },
+    {
+      "f": "ν a M = 1",
+      "b": "Cero."
+    },
+    {
+      "f": "ν a M = 2",
+      "b": "26.38°, para el aire."
+    },
+    {
+      "f": "Regla práctica de incompresibilidad",
+      "b": "M por debajo de unos 0.3."
+    },
+    {
+      "f": "Número de Mach crítico, en palabras",
+      "b": "Primer M = 1 local en el cuerpo."
+    },
+    {
+      "f": "Número de Mach de divergencia de resistencia",
+      "b": "Donde la resistencia empieza a subir bruscamente; un poco por encima del crítico."
+    },
+    {
+      "f": "Formas de retrasar el aumento de resistencia",
+      "b": "La flecha del ala y los perfiles supercríticos."
+    }
+  ]
+}

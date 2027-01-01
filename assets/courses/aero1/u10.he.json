@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עם קוטבית גרר פרבולית ומשקל קבוע, הגרר בטיסה אופקית הוא הנמוך ביותר כאשר…",
+      "opts": [
+        "הכנף מזדקרת",
+        "הגרר הטפילי הוא אפס",
+        "הגרר המושרה הוא אפס",
+        "הגרר הטפילי שווה לגרר המושרה"
+      ],
+      "ok": 3,
+      "why": "האחד יורד עם המהירות בעוד האחר עולה, והסכום הקטן ביותר הוא במקום שבו הם שווים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "בדאייה תמידית באוויר עומד בלי דחף, יחס הדאייה שווה ל־…",
+      "opts": [
+        "⁦L/D⁩",
+        "⁦W/S⁩",
+        "⁦D/L⁩",
+        "⁦C<sub>L</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "⁦tan γ = D/L⁩, ולכן המרחק חלקי הגובה הוא ⁦L/D⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "כאשר V, c ויחס המשקלים קבועים, טווח ברגה למטוס סילון פרופורציוני ל־…",
+      "opts": [
+        "⁦D/L⁩",
+        "⁦(L/D)²⁩",
+        "⁦L/D⁩",
+        "⁦C<sub>D0</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "⁦R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "בקוטבית הגרר, K שווה ל־…",
+      "opts": [
+        "⁦πeAR⁩",
+        "⁦1/(πeAR)⁩",
+        "⁦C<sub>D0</sub>/C<sub>L</sub>⁩",
+        "⁦e/(πAR)⁩"
+      ],
+      "ok": 1,
+      "why": "הוא מכפיל את ⁦C<sub>L</sub>²⁩ כדי לתת את הגרר הנובע מהעילוי.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עם ⁦C<sub>D0</sub> = 0.02⁩ ו־⁦K = 0.05⁩, ו־C<sub>D</sub> ב־⁦C<sub>L</sub> = 0.6⁩ הוא…",
+      "opts": [
+        "⁦0.020⁩",
+        "⁦0.038⁩",
+        "⁦0.032⁩",
+        "⁦0.050⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.02 + 0.05 × 0.36 = 0.038.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "במהירות הגרר המינימלי, C<sub>D</sub> שווה ל־…",
+      "opts": [
+        "⁦2C<sub>D0</sub>⁩",
+        "⁦4C<sub>D0</sub>⁩",
+        "⁦C<sub>D0</sub>⁩",
+        "⁦C<sub>D0</sub>/2⁩"
+      ],
+      "ok": 0,
+      "why": "החלק המושרה שווה ל־C<sub>D0</sub>, ולכן הסך הוא כפול מזה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עם ⁦C<sub>D0</sub> = 0.0225⁩ ו־⁦K = 0.04⁩, והערך ⁦(L/D)max⁩ הוא בערך…",
+      "opts": [
+        "⁦8.3⁩",
+        "⁦33.3⁩",
+        "⁦16.7⁩",
+        "⁦30.0⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(2√(0.04 × 0.0225)) = 1/(2 × 0.03) = 16.7.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "דאון עם ⁦L/D = 30⁩ מתחיל מ־⁦1000 m⁩ באוויר עומד. הוא יכול להגיע ל־…",
+      "opts": [
+        "⁦33 km⁩",
+        "⁦30 km⁩",
+        "⁦3 km⁩",
+        "⁦300 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1000 × 30 = 30,000 m.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עם c קבוע, משך השהייה של מטוס סילון הוא הגדול ביותר…",
+      "opts": [
+        "ב־C<sub>L</sub> מרבי",
+        "במהירות המרבית",
+        "בעילוי אפס",
+        "ב־⁦L/D⁩ מרבי"
+      ],
+      "ok": 3,
+      "why": "⁦E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩, אם הכנף יכולה להגיע לאותו C<sub>L</sub> בלי להזדקר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "בטיסה אופקית תמידית, ההספק הנדרש שווה…",
+      "opts": [
+        "למשקל כפול המהירות",
+        "לגרר כפול המהירות",
+        "לגרר חלקי המהירות",
+        "לעילוי כפול המהירות"
+      ],
+      "ok": 1,
+      "why": "⁦P = DV.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עבור מטוס אחד במשקל ובצפיפות אוויר קבועים, בהשוואה למהירות הגרר המינימלי, מהירות ההספק המינימלי היא…",
+      "opts": [
+        "על־קולית",
+        "זהה",
+        "גבוהה יותר",
+        "נמוכה יותר"
+      ],
+      "ok": 3,
+      "why": "היא נמוכה יותר בגורם של ⁦3^(−1/4)⁩, בערך 0.76.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "מטוס סילון טס ב־⁦200 m/s⁩ עם ⁦c = 2 × 10⁻⁴ s⁻¹⁩, והיחס ⁦L/D = 15⁩ ו־⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.2⁩. הטווח שלו הוא…",
+      "opts": [
+        "⁦3000 km⁩",
+        "⁦6000 km⁩",
+        "⁦300 km⁩",
+        "⁦1500 km⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(200/(2 × 10⁻⁴)) × 15 × 0.2 = 3,000,000 m.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "במשוואת ברגה למטוס סילון, c הוא…",
+      "opts": [
+        "מיתר הכנף",
+        "משקל הדלק הנשרף בשנייה לכל ניוטון דחף",
+        "משקל הדלק הכולל",
+        "מהירות הקול"
+      ],
+      "ok": 1,
+      "why": "היחידות שלו הן ⁦s⁻¹⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "העלאת ⁦L/D⁩ מ־16 ל־18 כשכל השאר קבוע משנה את טווח ברגה בכ־…",
+      "opts": [
+        "⁦+12.5%⁩",
+        "⁦+2%⁩",
+        "⁦+26.6%⁩",
+        "⁦−12.5%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦18/16 = 1.125.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "הקטנת הגרר הכולל ב־5% באותו עילוי מעלה את ⁦L/D⁩ בכ־…",
+      "opts": [
+        "⁦2.5%⁩",
+        "⁦5.0%⁩",
+        "⁦10%⁩",
+        "⁦5.3%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/0.95 = 1.053.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "במהירויות נמוכות בהרבה ממהירות הגרר המינימלי, רוב הגרר הוא…",
+      "opts": [
+        "גרר טפילי",
+        "גרר המנוע",
+        "הגרר המושרה",
+        "גרר הגלים"
+      ],
+      "ok": 2,
+      "why": "שם C<sub>L</sub> גבוה, ו־C<sub>Di</sub> משתנה כמו ⁦C<sub>L</sub>²⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "רוח נגדית משנה כמה רחוק דאון עובר מעל הקרקע מגובה נתון. המרחק…",
+      "opts": [
+        "ארוך יותר",
+        "זהה",
+        "קצר יותר",
+        "אפס"
+      ],
+      "ok": 2,
+      "why": "הכלל שלפיו המרחק = ⁦h × L/D⁩ תקף לאוויר עומד.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "בטיסה אופקית תמידית, הדחף הנדרש שווה…",
+      "opts": [
+        "למשקל",
+        "לעילוי חלקי הגרר",
+        "לעילוי",
+        "לגרר"
+      ],
+      "ok": 3,
+      "why": "אין תאוצה, ולכן הכוחות לאורך המסלול מתאזנים.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "נוסחת טווח ברגה מניחה שבמהלך השיוט…",
+      "opts": [
+        "V, c ו־⁦L/D⁩ נשארים קבועים",
+        "המשקל נשאר קבוע",
+        "הדחף הוא אפס",
+        "לאוויר אין צפיפות"
+      ],
+      "ok": 0,
+      "why": "המשקל יורד ככל שהדלק נשרף; זה מה שהלוגריתם מתחשב בו.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "ביצועי מטוסים: פולרת גרר, דאייה, טווח וסיבולת",
+      "q": "עם ⁦W<sub>i</sub>/W<sub>f</sub> = 1.25⁩, והערך ⁦ln(W<sub>i</sub>/W<sub>f</sub>)⁩ הוא בערך…",
+      "opts": [
+        "⁦1.250⁩",
+        "⁦0.097⁩",
+        "⁦0.223⁩",
+        "⁦0.250⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ln 1.25 = 0.2231⁩. הערך 0.097 הוא לוגריתם בבסיס 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "קוטבית גרר פרבולית",
+      "b": "⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>².⁩"
+    },
+    {
+      "f": "מקדם גרר מושרה",
+      "b": "⁦K = 1/(πeAR).⁩"
+    },
+    {
+      "f": "ה־⁦L/D⁩ הטוב ביותר",
+      "b": "⁦1/(2√(KC<sub>D0</sub>)).⁩"
+    },
+    {
+      "f": "C<sub>L</sub> ב־⁦L/D⁩ מיטבי",
+      "b": "⁦√(C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "C<sub>D</sub> ב־⁦L/D⁩ מיטבי",
+      "b": "⁦2C<sub>D0</sub>.⁩"
+    },
+    {
+      "f": "C<sub>L</sub> בהספק מינימלי",
+      "b": "⁦√(3C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "דחף נדרש",
+      "b": "שווה לגרר בטיסה אופקית תמידית."
+    },
+    {
+      "f": "הספק נדרש",
+      "b": "⁦P = DV.⁩"
+    },
+    {
+      "f": "מרחק דאייה",
+      "b": "⁦h × L/D⁩, תמידי ובאוויר עומד."
+    },
+    {
+      "f": "זווית דאייה",
+      "b": "⁦tan γ = D/L.⁩"
+    },
+    {
+      "f": "טווח ברגה, סילון",
+      "b": "⁦R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "משך שהייה של ברגה, סילון",
+      "b": "⁦E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩, עבור c ו־⁦L/D⁩ קבועים."
+    },
+    {
+      "f": "c במשוואות ברגה",
+      "b": "משקל דלק בשנייה לכל ניוטון דחף, ב־⁦s⁻¹⁩. זה לא ספיקת הדלק, שיורדת כשהמטוס נעשה קל יותר."
+    },
+    {
+      "f": "מה שמניח טווח ברגה",
+      "b": "V, c ו־⁦L/D⁩ קבועים."
+    },
+    {
+      "f": "הספק מינימלי וגרר מינימלי",
+      "b": "מהירות ההספק המינימלי היא 0.76 ממהירות הגרר המינימלי, עבור אותו משקל, אותה צפיפות ואותה קוטבית פרבולית."
+    },
+    {
+      "f": "גרר במהירות נמוכה",
+      "b": "בעיקר מושרה."
+    },
+    {
+      "f": "גרר במהירות גבוהה, מתחת להלמים",
+      "b": "בעיקר טפילי."
+    },
+    {
+      "f": "גרר כולל שהוקטן ב־7%",
+      "b": "⁦L/D⁩ עולה ב־⁦1/0.93 = 1.075⁩."
+    },
+    {
+      "f": "טווח ו־⁦L/D⁩",
+      "b": "פרופורציוניים, אם V, c והמשקלים קבועים."
+    },
+    {
+      "f": "משך השהייה הטוב ביותר למטוס סילון",
+      "b": "טוסו ב־⁦L/D⁩ מרבי, אם c קבוע והכנף יכולה להגיע לאותו C<sub>L</sub>."
+    }
+  ]
+}

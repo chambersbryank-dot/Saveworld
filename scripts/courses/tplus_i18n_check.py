@@ -136,6 +136,36 @@ def whole_name(w, page, lang, read):
     return tidy(w) == core(two[1]) and core(re.search(r'<title>(.*?)</title>', s, re.S)[1]).startswith(core(two[1]))
 
 
+def split_ops(s, json_text):
+    """∇ and ∮ stay inside one isolate, and an equation is not split at =, <, >, ≈, ≤ or ≥"""
+    bad = []
+    rel = '=<>≈≤≥'
+    if json_text:
+        parts = re.split(r'(\u2066[^\u2069]*\u2069)', s)
+        bare = ''.join(p for i, p in enumerate(parts) if i % 2 == 0)
+        isolates = [re.sub(r'<[^>]+>', '', x) for x in re.findall(r'\u2066([^\u2069]*)\u2069', s)]
+        if '\u2069 \u2066' in s:
+            bad.append('two isolates separated only by a space')
+    else:
+        bare = re.sub(r'<bdi\b[^>]*>.*?</bdi>|<p class="crs-eqtext"[^>]*>.*?</p>|aria-label="[^"]*"|data-eq="[^"]*"', '', s, flags=re.S)
+        isolates = [re.sub(r'<[^>]+>', '', x) for x in re.findall(r'<bdi dir="ltr">(.*?)</bdi>', s, flags=re.S)]
+        if re.search(r'</bdi> <bdi dir="ltr">', s):
+            bad.append('two isolates separated only by a space')
+    for m in re.finditer(r'.{0,18}[∇∮].{0,18}', bare):
+        bad.append(re.sub(r'\s+', ' ', m[0]))
+    # a step may start with "=" ("= 90,000 / 3,600"); a relation at the start is wrong only when its symbol stands just outside
+    lead = rf'[A-Za-z\u0370-\u03ffℓ]\s*(?:<bdi dir="ltr">|\u2066)\s*[{re.escape(rel)}]'
+    if re.search(lead, s):
+        bad.append('a relation starts an isolate while its symbol stands outside')
+    if not json_text and re.search(r'>\s*[=≈]\s*<bdi dir="ltr">', s):
+        bad.append('a continuation step leaves its relation outside the isolate')
+    for inner in isolates:
+        t = inner.strip()
+        if t and t[-1] in rel:
+            bad.append(f'isolate ends with a relation: {t[:40]}')
+    return bad
+
+
 def check(cid, read):
     page_name = name_of(cid)
     bad, n = [], Counter()
@@ -268,6 +298,26 @@ def check(cid, read):
             no('top menu differs from Calculus I')
         if lang == 'it' and 'autoverifica' in s.lower():
             no('self-check label is not "autovalutazione"')
+        if lang in ('ar', 'he'):
+            for m in split_ops(s, json_text=False):
+                no(f'a formula operator stands outside its isolate: {m}')
+            for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}):
+                for m in split_ops(read(f'assets/courses/{cid}/u{u}.{lang}.json'), json_text=True):
+                    no(f'u{u}.{lang}.json: a formula operator stands outside its isolate: {m}')
+        if cid == 'aero1' and lang in ('ar', 'he'):
+            import aero1_plus.rtl as A1RTL
+            for m in A1RTL.check_page(s, lang):
+                no(m)
+            for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}):
+                for m in A1RTL.check_bank(read(f'assets/courses/{cid}/u{u}.{lang}.json'), f'u{u}.{lang}.json'):
+                    no(m)
+        if lang == 'he':   # "per degree" is «לכל מעלה»; «למעלה» alone means "upward"
+            blob = s + ''.join(read(f'assets/courses/{cid}/u{u}.he.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
+            for m in re.finditer(r'(?<!מ)למעלה', blob):
+                ctx = blob[max(0, m.start() - 16):m.end() + 4]
+                if 'חזרה למעלה' in ctx or 'אף למעלה' in ctx:
+                    continue
+                no(f'"per degree" written as upward: {ctx}')
     for i, (ls, start, _) in enumerate(own):
         for lang in ls.split():
             if (i, lang) not in used:
@@ -312,6 +362,13 @@ def plant(cid, read):
         'a course name without its first word': (f'he/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)[^ <,]+ ', r'\1', t, count=1, flags=re.S)),
         'a course name in capitals': (f'it/{name}', lambda t: re.sub(r'(<p class="crs-refresh">.*?<a href="\w+\.html[^"]*">)([^<,]*)', lambda m: m[1] + m[2].upper(), t, count=1, flags=re.S)),
         'a changed formula beside the title': (f'es/{name}', S(r'(<span aria-hidden="true" data-eq=")([^"]*)', r'\1\2)')),
+        'a nabla left outside its isolate': (f'he/{name}', S(r'<bdi dir="ltr">([^<]*∇[^<]*)</bdi>', r'∇<bdi dir="ltr">\1</bdi>')),
+        'a split Euler equation': (f'ar/{name}', lambda t: t.replace('−∇p', '−</bdi>∇<bdi dir="ltr">p', 1)),
+        'a nabla left outside a bank isolate': (f'assets/courses/{cid}/u3.he.json', lambda t: t.replace('\u2066∇', '∇\u2066', 1)),
+        'Euler with its left side outside the isolate': (f'he/{name}', lambda t: t.replace('ρ DV/Dt = −∇p + ρg', '</bdi>ρ DV/Dt <bdi dir="ltr">= −∇p + ρg', 1)),
+        'Laplace split at the equals sign': (f'ar/{name}', lambda t: t.replace('∇²φ = 0', '∇²φ</bdi> <bdi dir="ltr">= 0', 1)),
+        'a continuation step with its equals sign outside': (f'he/{name}', lambda t: t.replace('<bdi dir="ltr">= 90,000 / 3,600</bdi>', '= <bdi dir="ltr">90,000 / 3,600</bdi>', 1)),
+        'Hebrew per degree written as upward': (f'he/{name}', lambda t: t.replace('לכל מעלה', 'למעלה', 1)),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
     if 'data-eq=' not in read(f'es/{name}'):   # a page without formulas beside its title

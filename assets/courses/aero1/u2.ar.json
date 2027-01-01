@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "في جريان مستقر وغير قابل للانضغاط وعديم اللزوجة ودون تغير في الارتفاع، الضغط الكلي يساوي…",
+      "opts": [
+        "⁦p − ½ρV²⁩",
+        "⁦½ρV²⁩ وحده",
+        "⁦p + ½ρV²⁩",
+        "⁦ρRT⁩"
+      ],
+      "ok": 2,
+      "why": "الضغط الكلي هو الضغط الساكن زائد الضغط الديناميكي.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "فتحة أنبوب بيتو المواجهة للجريان تقيس…",
+      "opts": [
+        "كثافة الهواء",
+        "الضغط الساكن",
+        "الضغط الكلي",
+        "درجة حرارة الهواء"
+      ],
+      "ok": 2,
+      "why": "يتوقف الهواء عند الفتحة، لذا يرتفع ضغطه إلى القيمة الكلية.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "مضاعفة السرعة عند الكثافة نفسها تضرب الضغط الديناميكي في…",
+      "opts": [
+        "⁦√2⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦q = ½ρV²⁩، و⁦2² = 4⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "في جريان مستقر وعديم اللزوجة وغير قابل للانضغاط وأفقي، قيمة C<sub>p</sub> عند نقطة الركود هي…",
+      "opts": [
+        "⁦0⁩",
+        "⁦2⁩",
+        "⁦−1⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "هناك ⁦V = 0⁩، لذا ⁦C<sub>p</sub> = 1 − 0 = 1⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "أي من هذه الشروط غير لازم كي يكون ⁦p + ½ρV²⁩ ثابتًا على امتداد خط انسياب أفقي؟",
+      "opts": [
+        "كثافة ثابتة",
+        "سرعة فوق صوتية",
+        "احتكاك مهمل",
+        "جريان مستقر"
+      ],
+      "ok": 1,
+      "why": "الجريان فوق الصوتي يخالف شرط الكثافة الثابتة؛ أما الشروط الثلاثة الأخرى فلازمة.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "أنبوب بيتو الساكن عند مستوى سطح البحر يقرأ ⁦245 Pa⁩ في جريان منخفض السرعة. السرعة هي…",
+      "opts": [
+        "⁦20 m/s⁩",
+        "⁦40 m/s⁩",
+        "⁦14 m/s⁩",
+        "⁦200 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2 × 245/1.225) = 20 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "أي سرعة جوية هي القراءة الخام للجهاز؟",
+      "opts": [
+        "السرعة الجوية المبيَّنة",
+        "السرعة الجوية الحقيقية",
+        "السرعة الجوية المصححة",
+        "السرعة الجوية المكافئة"
+      ],
+      "ok": 0,
+      "why": "تُستنتج السرعات الثلاث الأخرى منها بإضافة التصحيحات واحدًا بعد آخر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "السرعة الجوية المصححة هي قراءة الجهاز بعد تصحيح أثر…",
+      "opts": [
+        "أخطاء الجهاز والموضع",
+        "قابلية الانضغاط",
+        "انخفاض كثافة الهواء",
+        "الرياح"
+      ],
+      "ok": 0,
+      "why": "تأتي قابلية الانضغاط والكثافة لاحقًا، للسرعة المكافئة والسرعة الحقيقية.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "تختلف السرعة الجوية المكافئة عن السرعة المصححة بتصحيح أثر…",
+      "opts": [
+        "خطأ الموضع",
+        "كثافة الهواء",
+        "سرعة الرياح",
+        "قابلية الانضغاط"
+      ],
+      "ok": 3,
+      "why": "عند السرعة المنخفضة والارتفاع المنخفض، يكون هذا التصحيح صغيرًا جدًا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "على ارتفاع عالٍ، السرعة الحقيقية مقارنةً بالسرعة المكافئة تكون…",
+      "opts": [
+        "أعلى",
+        "صفرًا",
+        "أقل",
+        "مساوية لها دائمًا"
+      ],
+      "ok": 0,
+      "why": "⁦V<sub>true</sub> = V<sub>e</sub>√(ρ<sub>SL</sub>/ρ)⁩، وρ أقل من قيمتها عند مستوى سطح البحر.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "يتسارع الهواء من 10 إلى ⁦20 m/s⁩ في مجرى أفقي عند ⁦1.225 kg/m³⁩. دون فواقد، الضغط…",
+      "opts": [
+        "يرتفع بمقدار ⁦184 Pa⁩",
+        "ينخفض بمقدار ⁦61 Pa⁩",
+        "يبقى كما هو",
+        "ينخفض بمقدار ⁦184 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦Δp = ½ × 1.225 × (400 − 100) = 183.75 Pa⁩، وتُقرَّب إلى ⁦184 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "يضيق مجرى إلى ثلث مساحته في جريان غير قابل للانضغاط. تصبح السرعة…",
+      "opts": [
+        "أكبر ⁦√3⁩ مرة",
+        "أكبر 9 مرات",
+        "⁦1/3⁩ من قيمتها",
+        "أكبر 3 مرات"
+      ],
+      "ok": 3,
+      "why": "الاستمرارية: ⁦A₁V₁ = A₂V₂⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "في جريان مستقر وعديم اللزوجة وغير قابل للانضغاط وأفقي وله ضغط كلي واحد، قيمة C<sub>p</sub> حيث السرعة المحلية ضعف ⁦V∞⁩ هي…",
+      "opts": [
+        "⁦−1⁩",
+        "⁦−4⁩",
+        "⁦−3⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "⁦C<sub>p</sub> = 1 − 2² = −3.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "النفخ فوق شريط من الورق يجعله يرتفع. تُظهر هذه التجربة أساسًا…",
+      "opts": [
+        "موجة صدمة",
+        "اختبارًا دقيقًا لمعادلة برنولي",
+        "نفثًا يتبع سطحًا منحنيًا وينعطف معه",
+        "أزمنة عبور متساوية"
+      ],
+      "ok": 2,
+      "why": "للنفث ولهواء الغرفة الساكن ضغطان كليان مختلفان، لذا لا يمكن تطبيق برنولي بينهما.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "لماذا لا تصلح صيغة بيتو للسرعات المنخفضة عند ⁦M = 0.85⁩؟",
+      "opts": [
+        "الضغط الديناميكي يساوي صفرًا",
+        "ينضغط الهواء عندما يتوقف",
+        "ليس للهواء لزوجة",
+        "لا يمكن للأنبوب أن يواجه الجريان"
+      ],
+      "ok": 1,
+      "why": "عندئذ يكون ⁦p₀ − p⁩ أكبر من ⁦½ρV²⁩، ونحتاج إلى العلاقة متساوية الإنتروبيا.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "مانومتر مملوء بالماء يقرأ ⁦100 mm⁩ بين مأخذين على المستوى نفسه. بإهمال وزن الهواء، فرق الضغط نحو…",
+      "opts": [
+        "⁦98.1 Pa⁩",
+        "⁦9810 Pa⁩",
+        "⁦100 Pa⁩",
+        "⁦981 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1000 × 9.81 × 0.100 = 981 Pa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "للضغط الديناميكي وحدات…",
+      "opts": [
+        "الضغط",
+        "السرعة",
+        "القوة",
+        "القدرة"
+      ],
+      "ok": 0,
+      "why": "وحدة ⁦½ρV²⁩ هي ⁦(kg/m³)(m²/s²) = N/m² = Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "تفسير الرفع بتساوي أزمنة العبور خاطئ لأن…",
+      "opts": [
+        "السطح السفلي مستوٍ دائمًا",
+        "لا شيء يجعل التيارين يصلان معًا",
+        "لا يمكن للهواء أن يمر فوق الجناح",
+        "الرفع لا يعتمد على السرعة"
+      ],
+      "ok": 1,
+      "why": "تُظهر القياسات أن التيار العلوي يصل أولًا إلى الحافة الخلفية.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "عند ⁦1/4⁩ من الكثافة وعدد ماخ منخفض، يتطلب الضغط الديناميكي نفسه سرعة…",
+      "opts": [
+        "تساوي نصفها",
+        "أكبر بمرتين",
+        "أكبر 16 مرة",
+        "أكبر 4 مرات"
+      ],
+      "ok": 1,
+      "why": "يبقى ⁦ρV²⁩ كما هو، لذا تزداد V بمعامل ⁦√4 = 2⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "استاتيكا الموائع ومعادلة برنولي وقياس سرعة الهواء",
+      "q": "مأخذ الضغط الساكن في جدار المجرى يقيس…",
+      "opts": [
+        "الضغط الكلي",
+        "الضغط الذي يحمله الهواء المتحرك",
+        "السرعة مباشرةً",
+        "الضغط الديناميكي"
+      ],
+      "ok": 1,
+      "why": "فتحته بمستوى سطح الجدار، لذا لا توقف الجريان.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "برنولي، جريان أفقي",
+      "b": "⁦p + ½ρV² = p₀⁩: مستقر، عديم اللزوجة، غير قابل للانضغاط، دون شغل."
+    },
+    {
+      "f": "الضغط الديناميكي",
+      "b": "⁦q = ½ρV².⁩"
+    },
+    {
+      "f": "صيغة بيتو للسرعات المنخفضة",
+      "b": "⁦V = √(2(p₀ − p)/ρ)⁩، عندما يكون M أقل من نحو 0.3."
+    },
+    {
+      "f": "الاستمرارية في مجرى",
+      "b": "⁦A₁V₁ = A₂V₂⁩ للجريان غير القابل للانضغاط."
+    },
+    {
+      "f": "فنتوري",
+      "b": "مساحة أصغر، سرعة أعلى، ضغط أقل."
+    },
+    {
+      "f": "معامل الضغط",
+      "b": "⁦C<sub>p</sub> = (p − p∞)/q∞.⁩"
+    },
+    {
+      "f": "C<sub>p</sub> من السرعة",
+      "b": "⁦1 − (V/V∞)²⁩، في جريان مستقر وعديم اللزوجة وغير قابل للانضغاط وأفقي وله ضغط كلي واحد."
+    },
+    {
+      "f": "C<sub>p</sub> عند نقطة الركود",
+      "b": "1 في جريان مستقر وعديم اللزوجة وغير قابل للانضغاط وأفقي."
+    },
+    {
+      "f": "السرعة الجوية المبيَّنة",
+      "b": "ما يعرضه الجهاز."
+    },
+    {
+      "f": "السرعة الجوية المصححة",
+      "b": "السرعة المبيَّنة بعد تصحيح أخطاء الجهاز والموضع."
+    },
+    {
+      "f": "السرعة الجوية المكافئة",
+      "b": "السرعة الجوية المصححة بعد تصحيح أثر قابلية الانضغاط."
+    },
+    {
+      "f": "السرعة الجوية الحقيقية",
+      "b": "⁦V<sub>e</sub>√(ρ<sub>SL</sub>/ρ).⁩"
+    },
+    {
+      "f": "الضغط الساكن",
+      "b": "الضغط المحسوس عند التحرك مع الهواء."
+    },
+    {
+      "f": "الضغط الكلي",
+      "b": "الضغط عندما يُوقَف الهواء دون فواقد."
+    },
+    {
+      "f": "المانومتر",
+      "b": "⁦Δp = ρ<sub>liquid</sub> g h⁩ بين مأخذين على المستوى نفسه، بإهمال وزن الهواء."
+    },
+    {
+      "f": "أنبوب بيتو عند عدد ماخ مرتفع",
+      "b": "دون الصوتي: ⁦p₀ − p⁩ أكبر من ⁦½ρV²⁩، لذا استخدم العلاقة متساوية الإنتروبيا. فوق الصوتي: صحّح أيضًا أثر موجة الصدمة أمام الأنبوب."
+    },
+    {
+      "f": "مضاعفة السرعة",
+      "b": "يصبح الضغط الديناميكي أكبر 4 مرات."
+    },
+    {
+      "f": "تساوي زمن العبور",
+      "b": "فكرة خاطئة: التيار العلوي يصل أولًا."
+    },
+    {
+      "f": "تجربة شريط الورق",
+      "b": "تُظهر نفثًا ينعطف مع سطح منحنٍ، وليست إثباتًا لبرنولي."
+    },
+    {
+      "f": "مأخذ الضغط الساكن",
+      "b": "ثقب صغير بمستوى سطح الجدار."
+    }
+  ]
+}

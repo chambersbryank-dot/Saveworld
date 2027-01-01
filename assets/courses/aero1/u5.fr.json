@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Pour une aile, le coefficient de portance se définit par…",
+      "opts": [
+        "L/S",
+        "L/q",
+        "L/(qS)",
+        "qS/L"
+      ],
+      "ok": 2,
+      "why": "La portance est divisée par la pression dynamique multipliée par la surface de référence.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Un profil NACA 2412 a une cambrure maximale de…",
+      "opts": [
+        "24 % de la corde",
+        "4 % de la corde",
+        "12 % de la corde",
+        "2 % de la corde"
+      ],
+      "ok": 3,
+      "why": "Le premier chiffre est la cambrure maximale en pourcentage de la corde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "À basse vitesse, une aile décroche parce que…",
+      "opts": [
+        "l’écoulement se sépare de l’extrados",
+        "le moteur s’arrête",
+        "l’air devient trop raréfié",
+        "l’écoulement forme une onde de choc sur l’aile"
+      ],
+      "ok": 0,
+      "why": "Passé l’angle de décrochage, la couche limite ne peut plus rester attachée.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "La condition de Kutta fixe…",
+      "opts": [
+        "l’épaisseur du profil",
+        "la vitesse du son",
+        "la traînée du profil",
+        "la circulation autour du profil"
+      ],
+      "ok": 3,
+      "why": "Un écoulement lisse quittant le bord de fuite aigu fixe une seule valeur de Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Les deux derniers chiffres de NACA 0012 donnent…",
+      "opts": [
+        "une corde de 12 m",
+        "une pente de portance de 12",
+        "une épaisseur de 12 % de la corde",
+        "une cambrure de 12 % de la corde"
+      ],
+      "ok": 2,
+      "why": "Les deux zéros signifient qu’il n’a pas de cambrure.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Un coefficient de portance de profil c<sub>l</sub> se rapporte à la portance par unité d’envergure et…",
+      "opts": [
+        "la surface alaire",
+        "l’épaisseur",
+        "la corde",
+        "l’envergure"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = L′/(qc).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Un profil à cambrure positive ordinaire a un angle de portance nulle qui est…",
+      "opts": [
+        "positif",
+        "négatif",
+        "90°",
+        "zéro"
+      ],
+      "ok": 1,
+      "why": "Il produit déjà de la portance à α = 0, donc α doit descendre sous zéro pour l’annuler.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "À basse vitesse, le centre aérodynamique d’un profil est près…",
+      "opts": [
+        "de la mi-corde",
+        "du bord de fuite",
+        "du quart de corde",
+        "du bord d’attaque"
+      ],
+      "ok": 2,
+      "why": "Autour de ce point, le moment ne change pas avec α.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "q = 1000 Pa, S = 20 m² et C<sub>L</sub> = 0.4. La portance est…",
+      "opts": [
+        "8000 N",
+        "50 000 N",
+        "800 N",
+        "20 000 N"
+      ],
+      "ok": 0,
+      "why": "L = qSC<sub>L</sub> = 1000 × 20 × 0.4 = 8000 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Si le poids augmente de 21 %, la vitesse de décrochage augmente de…",
+      "opts": [
+        "42 %",
+        "21 %",
+        "4.6 %",
+        "10 %"
+      ],
+      "ok": 3,
+      "why": "V<sub>stall</sub> varie comme √W, et √1.21 = 1.10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Augmenter C<sub>L,max</sub> avec les volets rend la vitesse de décrochage…",
+      "opts": [
+        "inchangée",
+        "plus faible",
+        "zéro",
+        "plus élevée"
+      ],
+      "ok": 1,
+      "why": "V<sub>stall</sub> varie comme 1/√C<sub>L,max</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Pour une aile, la longueur utilisée dans le coefficient de moment est en général…",
+      "opts": [
+        "la longueur du fuselage",
+        "l’envergure",
+        "la corde aérodynamique moyenne",
+        "l’épaisseur"
+      ],
+      "ok": 2,
+      "why": "C<sub>M</sub> = M/(qSc), avec c la corde de référence.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "À portance nulle, le centre de pression d’un profil cambré est…",
+      "opts": [
+        "non défini",
+        "au bord d’attaque",
+        "au quart de corde",
+        "à mi-corde"
+      ],
+      "ok": 0,
+      "why": "Il reste un moment mais aucune force de portance, donc aucun point de la corde ne convient.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Dans un virage horizontal permanent incliné à 60°, le facteur de charge vaut 2. Par rapport au vol à 1 g, la vitesse de décrochage est plus élevée d’un facteur…",
+      "opts": [
+        "2.00",
+        "1.10",
+        "4.00",
+        "1.41"
+      ],
+      "ok": 3,
+      "why": "La portance doit valoir 2W, donc V croît de √2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Juste après l’angle de décrochage, une aile a en général…",
+      "opts": [
+        "aucune traînée du tout",
+        "moins de portance et plus de traînée",
+        "plus de portance et moins de traînée",
+        "la même portance et la même traînée"
+      ],
+      "ok": 1,
+      "why": "La séparation réduit la portance et laisse un large sillage.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Dans un nom NACA à 4 chiffres, le deuxième chiffre donne…",
+      "opts": [
+        "l’angle de portance nulle",
+        "l’épaisseur en pourcentage",
+        "la vitesse de conception",
+        "où se trouve la cambrure maximale, en dixièmes de corde"
+      ],
+      "ok": 3,
+      "why": "Dans 2412, le 4 signifie 40 % de la corde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Dans ce cours, un moment de tangage positif tourne le nez…",
+      "opts": [
+        "vers le bas",
+        "vers le haut",
+        "vers la droite",
+        "vers la gauche"
+      ],
+      "ok": 1,
+      "why": "Une cambrure positive donne en général un moment négatif, à piquer, autour du quart de corde.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "La ligne de corde va…",
+      "opts": [
+        "du bord d’attaque au bord de fuite",
+        "d’un bout d’aile à l’autre",
+        "du nez à la queue de l’avion",
+        "de l’extrados à l’intrados"
+      ],
+      "ok": 0,
+      "why": "L’angle d’attaque se mesure à partir d’elle.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "À C<sub>L</sub>, surface et masse volumique égaux, voler 10 % plus vite donne…",
+      "opts": [
+        "10 % de portance en plus",
+        "21 % de portance en plus",
+        "5 % de portance en plus",
+        "100 % de portance en plus"
+      ],
+      "ok": 1,
+      "why": "1.1² = 1.21.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profils, coefficients de portance, de traînée et de moment",
+      "q": "Un profil symétrique à un petit angle d’attaque positif produit…",
+      "opts": [
+        "une portance positive",
+        "une portance négative",
+        "de la portance seulement au-dessus de M = 1",
+        "aucune portance"
+      ],
+      "ok": 0,
+      "why": "Il ne produit aucune portance seulement à α = 0.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Force de portance de l’aile",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Force de traînée de l’aile",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Coefficient de moment de l’aile",
+      "b": "C<sub>M</sub> = M/(qSc), autour d’un point indiqué."
+    },
+    {
+      "f": "Coefficient de portance de profil",
+      "b": "c<sub>l</sub> = L′/(qc)."
+    },
+    {
+      "f": "Coefficient de moment de profil",
+      "b": "c<sub>m</sub> = M′/(qc²)."
+    },
+    {
+      "f": "Vitesse de décrochage",
+      "b": "√(2W/(ρSC<sub>L</sub>,max)), en vol permanent à 1 g."
+    },
+    {
+      "f": "NACA 2412",
+      "b": "Cambrure de 2 % à 40 % de la corde, épaisseur 12 %."
+    },
+    {
+      "f": "NACA 0012",
+      "b": "Symétrique, épaisseur 12 %."
+    },
+    {
+      "f": "Condition de Kutta",
+      "b": "L’écoulement quitte un bord de fuite aigu de façon lisse."
+    },
+    {
+      "f": "Centre aérodynamique",
+      "b": "Le point où le moment ne change pas avec α."
+    },
+    {
+      "f": "Centre de pression",
+      "b": "Là où agit la force totale ; non défini à portance nulle."
+    },
+    {
+      "f": "Angle de portance nulle",
+      "b": "L’α auquel la portance est nulle ; négatif pour une cambrure positive ordinaire."
+    },
+    {
+      "f": "Décrochage",
+      "b": "L’écoulement se sépare, la portance baisse, la traînée augmente."
+    },
+    {
+      "f": "Ligne de corde",
+      "b": "Droite du bord d’attaque au bord de fuite."
+    },
+    {
+      "f": "Ligne de cambrure moyenne",
+      "b": "La ligne à mi-chemin entre l’extrados et l’intrados."
+    },
+    {
+      "f": "Volets",
+      "b": "Augmentent C<sub>L,max</sub> et abaissent la vitesse de décrochage."
+    },
+    {
+      "f": "Vitesse de décrochage et poids",
+      "b": "Varie comme √W."
+    },
+    {
+      "f": "Facteur de charge",
+      "b": "Portance divisée par le poids."
+    },
+    {
+      "f": "Corde aérodynamique moyenne",
+      "b": "La corde de référence habituelle pour les moments d’aile."
+    },
+    {
+      "f": "Courbe de portance",
+      "b": "Coefficient de portance en fonction de α ; presque droit avant le décrochage."
+    }
+  ]
+}
