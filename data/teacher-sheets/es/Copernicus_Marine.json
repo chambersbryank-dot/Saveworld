@@ -159,7 +159,7 @@
   "rows": [
    [
     "Cálculos con razones y unidades",
-    "Cambio de unidades, media y razonamiento de «un poco menos» correctos, con unidades.",
+    "Cambio de unidades, media y razonamiento de «estrictamente menor que el valor sin redondear» correctos, con unidades.",
     "Un fallo en los pasos.",
     "Falta el método."
    ],
@@ -303,7 +303,7 @@
         "[3][4]"
        ],
        [
-        "Tamaño nativo de la cuadrícula (columnas × filas)",
+        "Tamaño de la cuadrícula regular de salida (columnas × filas)",
         "4.320 × 2.041",
         "[4]"
        ],
@@ -327,7 +327,7 @@
     {
      "ol": [
       "Pasa 15.000 terabytes a megabytes (1 terabyte = 1.000.000 de megabytes). Después divide entre 11.000 millones de solicitudes para hallar la descarga media por solicitud.",
-      "El informe dice «casi» 15.000 terabytes y «más de» 11.000 millones de solicitudes. ¿La media real es un poco mayor o un poco menor que tu respuesta? Explica por qué.",
+      "El informe dice «casi» 15.000 terabytes y «más de» 11.000 millones de solicitudes. ¿La media real es mayor o menor que el valor de referencia sin redondear? Explica por qué.",
       "Divide 11.000 millones de solicitudes entre 1,6 millones de visitas. ¿Por qué no deberías decir «cada visita hizo este número de solicitudes»?"
      ]
     },
@@ -393,7 +393,7 @@
   {
    "ol": [
     "15.000 × 1.000.000 = 15.000.000.000 megabytes. 15.000.000.000 ÷ 11.000.000.000 ≈ 1,36 megabytes por solicitud.",
-    "Un poco menor. El informe dice «casi» 15.000 terabytes, así que el total real es algo menor, y «más de» 11.000 millones de solicitudes, así que el recuento real es algo mayor [1]. Un total menor dividido entre un recuento mayor da un resultado menor.",
+    "Menor que el valor de referencia sin redondear, de unos 1,3636 megabytes por solicitud. El informe dice «casi» 15.000 terabytes, así que el total real es menor que 15.000, y «más de» 11.000 millones de solicitudes, así que el recuento real es mayor que 11.000 millones [1]. Un total menor dividido entre un recuento mayor es estrictamente menor que ese valor sin redondear. No tiene por qué ser menor que el 1,36 redondeado, ni solo un poco menor.",
     "11.000.000.000 ÷ 1.600.000 ≈ 6.875. El informe recoge visitas y solicitudes como recuentos separados y no dice que cada solicitud venga de una visita al sitio web [1], así que la división no describe una visita."
    ]
   },
@@ -469,6 +469,6 @@
    "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
   }
  },
- "translated_from_source_sha256": "471dbd0c2605b1d4a2009c1770f0e64840584a156277149f1417a53aaf4f816c",
+ "translated_from_source_sha256": "2baef8b6c3ae0008fde07b172a603726ea8a892431188e497bb69eb93e3fc769",
  "translated_from_source_version": "2.1"
 }
