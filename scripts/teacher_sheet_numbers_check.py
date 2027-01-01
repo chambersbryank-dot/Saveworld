@@ -596,6 +596,177 @@ def check_posidonia_items(root):
     return problems
 
 
+def check_hwf_items(root):
+    """Item-bound checks for HWF-001 / AMD-HWF-002."""
+    problems = []
+    src_path = root / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+    if not src_path.exists():
+        return ["HWF-ITEM: English source missing"]
+    data = json.loads(src_path.read_text(encoding="utf-8"))
+    blob = json.dumps(data, ensure_ascii=False)
+    if re.search(r"154,150 lb on Maui|lb on Maui", blob):
+        problems.append("HWF-ITEM: English source still puts the 154,150 lb 2024 total on Maui")
+    if "Kauaʻi" not in blob or "Surfrider Foundation Kauaʻi" not in blob:
+        problems.append("HWF-ITEM: English source is missing Kauaʻi and Surfrider Foundation Kauaʻi")
+    if re.search(r"450\s*÷\s*30\s*=\s*15|15 tons a year|15 tons/year|15 tons per year", blob):
+        problems.append("HWF-ITEM: English source still uses the unsupported 15 tons/year rate")
+    key = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Task 3"))
+    rubric = " ".join((data.get("rubric") or {}).get("rows", [[]])[0])
+    prompt = " ".join((data.get("tasks") or [[None, []]])[2][1])
+    for label, text in (("Task 3 prompt", prompt), ("Task 3 key", key), ("math rubric", rubric)):
+        if "94.7" not in text and label != "Task 3 prompt":
+            problems.append(f"HWF-ITEM: {label} is missing 94.7 metric tonnes")
+        if "26.19" not in text and label != "Task 3 prompt":
+            problems.append(f"HWF-ITEM: {label} is missing the 26.19% two-location share")
+    if "0.45359237" not in prompt or "208,860" not in prompt:
+        problems.append("HWF-ITEM: Task 3.2 prompt is missing the 208,860 lb conversion")
+    task_prompts = []
+    for task in data.get("tasks") or []:
+        task_prompts.extend(task[1] if isinstance(task, list) and len(task) > 1 else [])
+    joined = " ".join(task_prompts)
+    if "Use your answers" in joined or "on the same scale?" in joined:
+        problems.append("HWF-ITEM: a task still depends on an earlier question")
+    for need in ("25", "2,000", "8,000", "30%", "0.05%"):
+        if need not in joined:
+            problems.append(f"HWF-ITEM: task prompts are missing {need}")
+    teachers = root / "Teachers.html"
+    if teachers.exists():
+        card = teachers.read_text(encoding="utf-8")
+        if "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris." in card:
+            problems.append("HWF-ITEM: Teachers.html still ties the 1996 founding to the cumulative cleanup total")
+        if "dates its organization from 1996" not in card:
+            problems.append("HWF-ITEM: Teachers.html is missing the separated founding wording")
+    intro = data.get("tasks_intro") or ""
+    if "[3]" not in intro:
+        problems.append("HWF-ITEM: task intro does not cite [3]")
+    note = data.get("alignment_note") or ""
+    if "[4]" not in note or "[5]" not in note or "[3]" in note:
+        problems.append("HWF-ITEM: standards note must cite [4][5], not the impact report [3]")
+    sources = data.get("sources") or []
+    if len(sources) < 3 or "154,150 lb Kauaʻi" not in json.dumps(sources[2], ensure_ascii=False):
+        problems.append("HWF-ITEM: source [3] does not credit the Kauaʻi 154,150 lb total")
+    source_blob = json.dumps(sources, ensure_ascii=False)
+    if "https://www.wildhawaii.org/wp-content/uploads/2025/06/HWF-2024-impact-report-6.2.25.pdf" not in source_blob:
+        problems.append("HWF-ITEM: source [3] does not use the direct 2024 impact-report PDF")
+    if "hwf-2024-impact-report-6-2-25" in blob or "hwf-2024-impact-report-6-2-25" in source_blob:
+        problems.append("HWF-ITEM: English source still uses the intermediate impact-report URL")
+    if "only sea turtle that can survive" in blob or "diet of mostly sponges" in blob:
+        problems.append("HWF-ITEM: English source still uses the unsupported exclusive sponge-diet claim")
+    if "preferred food in many areas is sea sponges" not in blob or "opportunistic" not in blob:
+        problems.append("HWF-ITEM: English source is missing the NOAA sponge-diet qualification")
+    # Recalculate from first principles.
+    share = 54710 / (54710 + 154150)
+    tonnes = 208860 * 0.45359237 / 1000
+    if abs(share - 0.261945801015034) > 1e-12 or round(share * 100, 2) != 26.19:
+        problems.append("HWF-ITEM: 26.19% does not recalculate from 54,710 and 154,150")
+    if abs(tonnes - 94.7373023982) > 1e-9 or round(tonnes, 1) != 94.7:
+        problems.append("HWF-ITEM: 94.7 metric tonnes does not recalculate from 208,860 lb")
+
+    copies = []
+    html_path = root / "Hawaii_Wildlife_Fund.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        copies.append(("Hawaii_Wildlife_Fund.html", html_sheet_text(raw) or raw))
+        if 'content="noindex, follow"' not in raw:
+            problems.append("HWF-ITEM: English Hawaii_Wildlife_Fund.html lost its noindex hold")
+    pdf_path = root / "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path)))
+    stale = (
+        "154,150 lb on Maui",
+        "lb on Maui",
+        "15 tons a year",
+        "15 tons/year",
+        "15 tons per year",
+        "450 ÷ 30 = 15",
+    )
+    for label, text in copies:
+        for phrase in stale:
+            if phrase in text:
+                problems.append(f"HWF-ITEM: {label} still has stale value ({phrase})")
+                break
+        if "94.7" not in text or "Kaua" not in text:
+            problems.append(f"HWF-ITEM: {label} is missing Kauaʻi or 94.7 metric tonnes")
+        if "only sea turtle that can survive" in text or "diet of mostly sponges" in text or "feeds mainly on sea sponges" in text:
+            problems.append(f"HWF-ITEM: {label} still uses the unsupported exclusive sponge-diet claim")
+        if "preferred food in many areas is sea sponges" not in text or "opportunistic" not in text:
+            problems.append(f"HWF-ITEM: {label} is missing the NOAA sponge-diet qualification")
+        if "HWF-2024-impact-report-6.2.25.pdf" not in text:
+            problems.append(f"HWF-ITEM: {label} does not use the direct 2024 impact-report PDF")
+        if "hwf-2024-impact-report-6-2-25" in text:
+            problems.append(f"HWF-ITEM: {label} still uses the intermediate impact-report URL")
+
+    topic_stale = {
+        "en": ("Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons",),
+        "fr": ("450 tonnes de débris marins", "450 tonnes de déchets marins"),
+        "es": ("450 toneladas de desechos marinos", "450 toneladas de residuos marinos"),
+        "it": ("450 tonnellate di detriti marini", "450 tonnellate di rifiuti marini"),
+        "ar": ("450 طنًا من الحطام البحري",),
+        "he": ("450 טונות של פסולת ימית",),
+    }
+    for lang, phrases in topic_stale.items():
+        rel = "Hawaii_Wildlife_Fund.html" if lang == "en" else f"{lang}/Hawaii_Wildlife_Fund.html"
+        path = root / rel
+        if not path.exists():
+            if lang != "en" and not (root / lang).exists():
+                continue
+            problems.append(f"HWF-ITEM: missing topic page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in phrases:
+            if phrase in text:
+                problems.append(f"HWF-ITEM: {rel} still uses the old scope or metric conversion ({phrase})")
+                break
+        if "450 tons" not in text and "450 tons" not in text.replace("\u02bb", "ʻ"):
+            # The organization's reported unit stays "tons" on every language page.
+            if "450 tons" not in text:
+                problems.append(f"HWF-ITEM: {rel} no longer keeps the reported unit tons")
+    exit_model = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Exit"))
+    rubric = " ".join((data.get("rubric") or {}).get("rows", [[]])[-1])
+    if "about 30%" in exit_model or "10 to 25 hawksbills nest" in exit_model:
+        problems.append("HWF-ITEM: exit model still treats about 30% as the change for all hawksbills")
+    for need in ("nesting females", "3 ÷ 10 = 30%", "3 ÷ 25 = 12%"):
+        if need not in exit_model:
+            problems.append(f"HWF-ITEM: exit model is missing {need}")
+        if need not in rubric and need != "nesting females":
+            problems.append(f"HWF-ITEM: reasoning rubric is missing {need}")
+    if "nesting females" not in rubric and "nesting-female" not in rubric:
+        problems.append("HWF-ITEM: reasoning rubric does not say nesting females")
+    if abs(3 / 10 - 0.3) > 1e-12 or abs(3 / 25 - 0.12) > 1e-12:
+        problems.append("HWF-ITEM: 3/10 or 3/25 does not recalculate")
+    cand = data.get("candidate_status") or {}
+    history = data.get("review_history") or []
+    if cand.get("status") != "candidate under review":
+        problems.append("HWF-ITEM: current edition is not labeled as a candidate under review")
+    if not any(str(h.get("version")) == "2.1" for h in history):
+        problems.append("HWF-ITEM: December 29 approval is not kept as Version 2.1 history")
+    version = str(data.get("version") or "")
+    review = data.get("review") or {}
+    signed = all((review.get(k) or {}).get("date") for k in ("fact_check", "curriculum", "founder"))
+    if version != "2.1" and signed and cand.get("status") != "candidate under review":
+        problems.append("HWF-ITEM: a bumped version still carries a current checklist approval")
+    html_path = root / "Hawaii_Wildlife_Fund.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        meta_m = re.search(r'<p class="ts-meta">(.*?)</p>', raw, re.S)
+        meta = html.unescape(re.sub(r"<[^>]+>", " ", meta_m.group(1))) if meta_m else ""
+        if "Candidate under review" not in meta or "Version 2.1" not in meta:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html .ts-meta does not show the current edition as a candidate and Version 2.1 as history")
+        if "approved under the Founder" in meta:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html .ts-meta still shows a prior approval as current clearance")
+        sheet = html_sheet_text(raw) or raw
+        if "3 ÷ 25 = 12%" not in sheet or "nesting females" not in sheet:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html is missing the nesting-female 12% endpoint")
+    pdf_path = root / "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        pdf = " ".join(pdf_text(pdf_path).split())
+        if "Candidate under review" not in pdf or "Version 2.1" not in pdf:
+            problems.append("HWF-ITEM: PDF does not show the current edition as a candidate and Version 2.1 as history")
+        if "3 ÷ 25 = 12%" not in pdf and "3 ÷ 25 = 12 %" not in pdf:
+            problems.append("HWF-ITEM: PDF is missing the nesting-female 12% endpoint")
+    return problems
+
+
 def check_pipa_items(root):
     """PIPA-002 date check. The 2015 closure was lifted in November 2021; commercial
     fishing was back by 2022. A copy that dates the reversal to 2022 alone, or that
@@ -1097,6 +1268,19 @@ def run(root, args):
                 problems.append(msg)
         else:
             P("  Pass: published copies say the closure was lifted in November 2021 and commercial fishing was back by 2022.")
+
+    # (j) Hawaiʻi Wildlife Fund item-bound check. A correct 26.19% elsewhere must not
+    # hide Maui, the unsupported 15 tons/year rate, or a standards note that cites [3].
+    if not wanted or "Hawaii_Wildlife_Fund" in wanted:
+        P("")
+        P("== (j) Hawaiʻi Wildlife Fund Kauaʻi label, 94.7 metric tonnes, and citation destinations ==")
+        hwf_problems = check_hwf_items(root)
+        if hwf_problems:
+            for msg in hwf_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: 2024 totals are Hawaiʻi Island and Kauaʻi; Task 3.2 is 94.7 metric tonnes; standards note cites [4][5].")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")

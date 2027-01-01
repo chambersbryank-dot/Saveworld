@@ -1,6 +1,6 @@
 {
  "title": "Saving Planets teacher-sheet corrections ledger",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "baseline": "origin/main ff75a14548",
  "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
  "status_values": {
@@ -746,10 +746,10 @@
   {
    "id": "HWF-001",
    "sheet": "Hawaii_Wildlife_Fund",
-   "title": "Arnavon Islands row says 'about 2,000 nests' and the task says the number counts nests",
+   "title": "Arnavon count, Maui mislabel, and unsupported 15 tons/year rate; exit percent baseline and candidate provenance",
    "type": "calculation",
-   "wrong_value": "Arnavon Islands, Solomon Islands: about 2,000 nests; 'Note: the Arnavon number counts nests, not females.'",
-   "correct_value": "NOAA Fisheries source [1] says: 'The largest rookery for hawksbill turtles in the South Pacific Ocean is in the Arnavon Islands of the Solomon Islands, where approximately 2,000 hawksbill nest each year.' The figure counts hawksbills (nesting turtles), not nests, so the cell should read 'about 2,000' like the Australia row, and the note should not say it counts nests. No arithmetic changes: Task 2 stays 8,000 : 25 = 320 : 1; 3 ÷ 10 = 30%; 3 ÷ 6,000 = 0.05%.",
+   "wrong_value": "Arnavon Islands 'about 2,000 nests'; 154,150 lb recovered on Maui; 450 ÷ 30 = 15 tons/year; cumulative totals dated as if collected since 1996 and converted from ambiguous tons into metric tonnes.",
+   "correct_value": "NOAA counts about 2,000 hawksbills, not nests. HWF 2024 report: Hawaiʻi Island 54,710 lb + Kauaʻi 154,150 lb (Surfrider Foundation Kauaʻi) = 208,860 lb; Hawaiʻi Island share 26.19% of those two locations, not statewide. 208,860 × 0.45359237 ÷ 1,000 = 94.7373023982 ≈ 94.7 metric tonnes for those two locations in 2024. Organizational founding in 1996 is separate from cumulative cleanup headlines; do not convert ambiguous 'tons' into metric tonnes.",
    "derivation": {
     "inputs": {
      "reef": 8000,
@@ -770,39 +770,119 @@
    "owner": "Chief of Staff",
    "wrong_patterns": [
     "2,000 nests",
-    "counts nests, not females"
+    "counts nests, not females",
+    "154,150 lb on Maui",
+    "154,150 lb recovered on Hawaiʻi Island and 154,150 lb on Maui",
+    "450\\s*÷\\s*30\\s*=\\s*15",
+    "15 tons a year",
+    "15 tons/year",
+    "15 tons per year",
+    "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
+    "Use your answers",
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?",
+    "about 30%",
+    "10 to 25 hawksbills nest",
+    "only sea turtle that can survive",
+    "hwf-2024-impact-report-6-2-25"
    ],
-   "fixed_patterns": [],
+   "fixed_patterns": [
+    "26[.,]19\\s*%",
+    "94[.,]7 metric tonnes",
+    "Kauaʻi",
+    "3 ÷ 25 = 12%",
+    "Candidate under review",
+    "preferred food in many areas is sea sponges",
+    "HWF-2024-impact-report-6.2.25.pdf"
+   ],
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.0 pilot draft",
-     "status": "fixed in PR #976 (pending merge & deploy)"
+     "edition": "English source v2.5",
+     "status": "fixed in this PR (pending merge & deploy)"
     },
     {
      "path": "Hawaii_Wildlife_Fund.html",
-     "edition": "English site page",
-     "status": "fixed in PR #976 (pending merge & deploy)"
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); English page remains noindex, follow"
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF",
-     "status": "fixed in PR #976 (pending merge & deploy)"
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
+    },
+    {
+     "path": "ar/Hawaii_Wildlife_Fund.html",
+     "edition": "Arabic topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "es/Hawaii_Wildlife_Fund.html",
+     "edition": "Spanish topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "fr/Hawaii_Wildlife_Fund.html",
+     "edition": "French topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "it/Hawaii_Wildlife_Fund.html",
+     "edition": "Italian topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "he/Hawaii_Wildlife_Fund.html",
+     "edition": "Hebrew topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.html For Teachers",
+     "edition": "translated teacher blocks",
+     "status": "short discussion-question blocks; they do not include Task 3, the Maui label, or the 15 tons/year key"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers card",
+     "status": "fixed in this PR: founding separated from the cumulative cleanup total"
+    },
+    {
+     "path": "scripts/nov9-build.py",
+     "edition": "Teachers card generator hooks, six languages",
+     "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
+    },
+    {
+     "path": "Teachers.html hub status",
+     "edition": "English Teachers hub",
+     "status": "fixed in this PR: Hawaiʻi Wildlife Fund edition labeled Candidate under review"
     }
    ],
-   "note": "Still present on the open release branch of PR #966 as well (only version/license/sign-off fields changed there).",
+   "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged.",
    "hosts": {
-    "source": "fixed in PR #976",
-    "site": "fixed in PR #976 (pending merge & deploy)",
-    "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows (its 9 OER Commons rows are courses)",
-    "MERLOT": "not listed",
-    "Zenodo": "not listed",
-    "eduki": "not listed",
-    "OpenStuff": "not listed",
-    "jenseigne.fr": "not listed",
-    "Tes": "not listed"
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-hawaii-wildlife-fund-teacher-sheet (currently published PDF md5 9d8046e1c21447544bf19b4696e9b653). Replace after scientific clearance; do not create a new item.",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
    },
-   "status": "open"
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
   },
   {
    "id": "SURF-001",
@@ -1629,46 +1709,125 @@
    "id": "AMD-HWF-002",
    "sheet": "Hawaii_Wildlife_Fund",
    "type": "calculation",
-   "title": "375 ÷ 450 ≈ 83% uses two lower bounds",
-   "wrong_value": "375 ÷ 450 ≈ 0.83, so about five-sixths (about 83%)",
-   "correct_value": "Matched 2024 report counts: 54,710 ÷ (54,710 + 154,150) = 0.26195… = 26.19% of these two island totals, not a statewide share. Keep nests separate from females.",
+   "title": "375 ÷ 450 uses two lower bounds; 2024 other-island total is Kauaʻi, not Maui; Task 3.2 is a unit conversion; exit percent baseline and candidate provenance",
+   "wrong_value": "375 ÷ 450 ≈ 83%; 154,150 lb on Maui; 450 ÷ 30 = 15 tons/year",
+   "correct_value": "Matched 2024 report counts: 54,710 ÷ (54,710 + 154,150) = 0.26195… = 26.19% of these two location totals (Hawaiʻi Island and Kauaʻi), not a statewide share. Task 3.2: 208,860 × 0.45359237 ÷ 1,000 = 94.7 metric tonnes. Keep nests separate from females.",
    "derivation": {
     "inputs": {
      "hawaii_island": 54710,
-     "other_island": 154150
+     "kauai": 154150,
+     "pounds": 208860,
+     "lb_to_kg": 0.45359237
     },
-    "formula": "54710 / (54710 + 154150)",
-    "result": 0.261945801,
-    "rounded": "26.19%"
+    "formula": "54710 / (54710 + 154150); 208860 * 0.45359237 / 1000",
+    "result": [
+     0.261945801015034,
+     94.7373023982
+    ],
+    "rounded": "26.19%; 94.7 metric tonnes"
    },
    "wrong_patterns": [
-    "375\\s*÷\\s*450"
+    "375\\s*÷\\s*450",
+    "154,150 lb on Maui",
+    "lb on Maui",
+    "450\\s*÷\\s*30\\s*=\\s*15",
+    "15 tons a year",
+    "15 tons/year",
+    "15 tons per year",
+    "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
+    "Use your answers",
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?",
+    "about 30%",
+    "10 to 25 hawksbills nest",
+    "only sea turtle that can survive",
+    "hwf-2024-impact-report-6-2-25"
    ],
    "fixed_patterns": [
-    "26[.,]19\\s*%"
+    "26[.,]19\\s*%",
+    "94[.,]7 metric tonnes",
+    "3 ÷ 25 = 12%",
+    "Candidate under review",
+    "preferred food in many areas is sea sponges",
+    "HWF-2024-impact-report-6.2.25.pdf"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "json-en",
-     "status": "fixed in PR #976 (pending merge & deploy)"
-    },
-    {
-     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "site-pdf-en",
-     "status": "fixed in PR #976 (pending merge & deploy)"
+     "edition": "English source v2.5",
+     "status": "fixed in this PR (pending merge & deploy)"
     },
     {
      "path": "Hawaii_Wildlife_Fund.html",
-     "edition": "site-html-en",
-     "status": "fixed in PR #976 (pending merge & deploy)"
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); English page remains noindex, follow"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
+    },
+    {
+     "path": "ar/Hawaii_Wildlife_Fund.html",
+     "edition": "Arabic topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "es/Hawaii_Wildlife_Fund.html",
+     "edition": "Spanish topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "fr/Hawaii_Wildlife_Fund.html",
+     "edition": "French topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "it/Hawaii_Wildlife_Fund.html",
+     "edition": "Italian topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "he/Hawaii_Wildlife_Fund.html",
+     "edition": "Hebrew topic page",
+     "status": "fixed in this PR: founding separated from cumulative totals; 450 tons kept as the organization's unit"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.html For Teachers",
+     "edition": "translated teacher blocks",
+     "status": "short discussion-question blocks; they do not include Task 3, the Maui label, or the 15 tons/year key"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers card",
+     "status": "fixed in this PR: founding separated from the cumulative cleanup total"
+    },
+    {
+     "path": "scripts/nov9-build.py",
+     "edition": "Teachers card generator hooks, six languages",
+     "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
+    },
+    {
+     "path": "Teachers.html hub status",
+     "edition": "English Teachers hub",
+     "status": "fixed in this PR: Hawaiʻi Wildlife Fund edition labeled Candidate under review"
     }
    ],
    "hosts": {
-    "source": "fixed in PR #976",
-    "site": "fixed in PR #976 (pending merge & deploy)",
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-hawaii-wildlife-fund-teacher-sheet (currently published PDF md5 9d8046e1c21447544bf19b4696e9b653). Replace after scientific clearance; do not create a new item.",
     "OER Commons": "not listed in TRACKER_MIRROR.md",
     "MERLOT": "not listed in TRACKER_MIRROR.md",
     "Zenodo": "not listed in TRACKER_MIRROR.md",
@@ -1680,7 +1839,98 @@
    "status": "open",
    "caught": true,
    "fixed": false,
-   "replaced": false
+   "replaced": false,
+   "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged."
+  },
+  {
+   "id": "HWF-003",
+   "sheet": "Hawaii_Wildlife_Fund",
+   "type": "wording",
+   "title": "Exclusive sponge-diet claim and intermediate 2024 impact-report URL",
+   "wrong_value": "The hawksbill is the only sea turtle that can survive on a diet of mostly sponges, and it feeds mainly on sea sponges. Source [3] used https://www.wildhawaii.org/accomplishments/hwf-2024-impact-report-6-2-25/.",
+   "correct_value": "NOAA Fisheries: hawksbill turtles are omnivorous, but their preferred food in many areas is sea sponges; in Hawaiʻi they tend to be opportunistic because sponges are limited. Source: https://www.fisheries.noaa.gov/species/hawksbill-turtle. Source [3] is the direct PDF https://www.wildhawaii.org/wp-content/uploads/2025/06/HWF-2024-impact-report-6.2.25.pdf.",
+   "wrong_patterns": [
+    "only sea turtle that can survive",
+    "diet of mostly sponges",
+    "feeds mainly on sea sponges",
+    "hwf-2024-impact-report-6-2-25"
+   ],
+   "fixed_patterns": [
+    "preferred food in many areas is sea sponges",
+    "opportunistic because sponges are limited",
+    "HWF-2024-impact-report-6.2.25.pdf"
+   ],
+   "first_reported": "ChatGPT NO-GO on PR #1040, Jan 1, 2027, comment 8290738212",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
+     "edition": "English source v2.5",
+     "status": "fixed in this PR (pending merge & deploy)"
+    },
+    {
+     "path": "Hawaii_Wildlife_Fund.html",
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); English page remains noindex, follow"
+    },
+    {
+     "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
+     "edition": "English site PDF v2.5",
+     "status": "fixed in this PR (pending merge & deploy); sha256 2ddb7acd030423147b87a96da83d6d03130288ca6d8b2e88e09f3e28451ef78e; md5 9af7a7ad55b9e97440862d9ecc56628d"
+    },
+    {
+     "path": "ar/Hawaii_Wildlife_Fund.html",
+     "edition": "Arabic topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "es/Hawaii_Wildlife_Fund.html",
+     "edition": "Spanish topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "fr/Hawaii_Wildlife_Fund.html",
+     "edition": "French topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "it/Hawaii_Wildlife_Fund.html",
+     "edition": "Italian topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "he/Hawaii_Wildlife_Fund.html",
+     "edition": "Hebrew topic page",
+     "status": "no diet claim on this topic page; translation hash updated because the English page changed"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-hawaii-wildlife-fund-teacher-sheet (currently published PDF md5 9d8046e1c21447544bf19b4696e9b653). Replace after scientific clearance; do not create a new item.",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged."
   },
   {
    "id": "AMD-BV-001",
