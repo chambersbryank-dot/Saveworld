@@ -776,7 +776,10 @@
     "450\\s*÷\\s*30\\s*=\\s*15",
     "15 tons a year",
     "15 tons/year",
-    "15 tons per year"
+    "15 tons per year",
+    "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
+    "Use your answers",
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
@@ -786,7 +789,7 @@
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.2",
+     "edition": "English source v2.3",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -796,8 +799,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.2",
-     "status": "fixed in this PR (pending merge & deploy); sha256 5db2517a8de08540373e39e6284790cee289ab89174c29ed1d045a7c62d8130b; md5 6b2fc02692701c9753e168ee0dbf5b87"
+     "edition": "English site PDF v2.3",
+     "status": "fixed in this PR (pending merge & deploy); sha256 4a844d0e0d26aafcb5dbd434d4adbaca51de6c693b0d4f079e79444364c8f959; md5 e5eadf64b3ecaaafede087ce61d258f2"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -838,6 +841,16 @@
      "path": "{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.html For Teachers",
      "edition": "translated teacher blocks",
      "status": "short discussion-question blocks; they do not include Task 3, the Maui label, or the 15 tons/year key"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers card",
+     "status": "fixed in this PR: founding separated from the cumulative cleanup total"
+    },
+    {
+     "path": "scripts/nov9-build.py",
+     "edition": "Teachers card generator hooks, six languages",
+     "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
     }
    ],
    "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged.",
@@ -1707,7 +1720,10 @@
     "450\\s*÷\\s*30\\s*=\\s*15",
     "15 tons a year",
     "15 tons/year",
-    "15 tons per year"
+    "15 tons per year",
+    "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
+    "Use your answers",
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
@@ -1718,7 +1734,7 @@
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.2",
+     "edition": "English source v2.3",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -1728,8 +1744,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.2",
-     "status": "fixed in this PR (pending merge & deploy); sha256 5db2517a8de08540373e39e6284790cee289ab89174c29ed1d045a7c62d8130b; md5 6b2fc02692701c9753e168ee0dbf5b87"
+     "edition": "English site PDF v2.3",
+     "status": "fixed in this PR (pending merge & deploy); sha256 4a844d0e0d26aafcb5dbd434d4adbaca51de6c693b0d4f079e79444364c8f959; md5 e5eadf64b3ecaaafede087ce61d258f2"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -1770,6 +1786,16 @@
      "path": "{ar,es,it,fr,he}/Hawaii_Wildlife_Fund.html For Teachers",
      "edition": "translated teacher blocks",
      "status": "short discussion-question blocks; they do not include Task 3, the Maui label, or the 15 tons/year key"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers card",
+     "status": "fixed in this PR: founding separated from the cumulative cleanup total"
+    },
+    {
+     "path": "scripts/nov9-build.py",
+     "edition": "Teachers card generator hooks, six languages",
+     "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
     }
    ],
    "hosts": {

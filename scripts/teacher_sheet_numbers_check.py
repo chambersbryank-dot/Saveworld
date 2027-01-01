@@ -620,6 +620,22 @@ def check_hwf_items(root):
             problems.append(f"HWF-ITEM: {label} is missing the 26.19% two-location share")
     if "0.45359237" not in prompt or "208,860" not in prompt:
         problems.append("HWF-ITEM: Task 3.2 prompt is missing the 208,860 lb conversion")
+    task_prompts = []
+    for task in data.get("tasks") or []:
+        task_prompts.extend(task[1] if isinstance(task, list) and len(task) > 1 else [])
+    joined = " ".join(task_prompts)
+    if "Use your answers" in joined or "on the same scale?" in joined:
+        problems.append("HWF-ITEM: a task still depends on an earlier question")
+    for need in ("25", "2,000", "8,000", "30%", "0.05%"):
+        if need not in joined:
+            problems.append(f"HWF-ITEM: task prompts are missing {need}")
+    teachers = root / "Teachers.html"
+    if teachers.exists():
+        card = teachers.read_text(encoding="utf-8")
+        if "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris." in card:
+            problems.append("HWF-ITEM: Teachers.html still ties the 1996 founding to the cumulative cleanup total")
+        if "dates its organization from 1996" not in card:
+            problems.append("HWF-ITEM: Teachers.html is missing the separated founding wording")
     intro = data.get("tasks_intro") or ""
     if "[3]" not in intro:
         problems.append("HWF-ITEM: task intro does not cite [3]")
