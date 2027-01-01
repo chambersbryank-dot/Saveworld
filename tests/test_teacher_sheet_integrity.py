@@ -441,6 +441,12 @@ class FrenchHebrewPdfFlags(unittest.TestCase):
             self.assertIn(f"data/teacher-sheets/{lang}/Argo.json", r.stderr + r.stdout)
             self.assertFalse((ROOT / "docs/tes" / lang / "argo-ocean-floats-temperature-profile-lesson.pdf").exists())
 
+    def test_workflow_fails_when_a_requested_language_source_is_missing(self):
+        text = (ROOT / ".github/workflows/teacher-sheet-pdf.yml").read_text(encoding="utf-8")
+        self.assertNotIn("skip ${lang}", text)
+        self.assertIn("Requested ${lang} source is missing", text)
+        self.assertIn('git push origin "HEAD:refs/heads/${ref}"', text)
+
 
 if __name__ == "__main__":
     unittest.main()
