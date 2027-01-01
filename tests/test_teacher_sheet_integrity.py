@@ -79,16 +79,8 @@ class PlantedStaleValueFails(unittest.TestCase):
             if not src_dir.exists():
                 continue
             (td / lang).mkdir(exist_ok=True)
-            for name in (
-                "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
-                "Hawaii_Wildlife_Fund.html", "Ocean_Cleanup.html",
-                "Ways_to_Help.html", "Solutions.html",
-                "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
-                "index.html", "Myth_or_Fact_Arcade.html",
-            ):
-                src = src_dir / name
-                if src.exists():
-                    shutil.copy2(src, td / lang / name)
+            for src in src_dir.glob("*.html"):
+                shutil.copy2(src, td / lang / src.name)
         return td
 
     def run_gate(self, root, *extra):
@@ -664,6 +656,89 @@ class LocalizedEditions(unittest.TestCase):
             sentence = next(x for x in d["background"][1][1].split("]") if " 9 " in x) + "]"
             n = int(sentence[sentence.rindex("[") + 1:-1])
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
+
+
+class CopyCoverageAndClosedBaseline(unittest.TestCase):
+    def _checkout(self):
+        return PlantedStaleValueFails()._checkout()
+
+    def run_gate(self, root, *extra):
+        return PlantedStaleValueFails().run_gate(root, *extra)
+
+    def test_unreadable_pdf_fails_strict_gate(self):
+        td = self._checkout()
+        try:
+            pdf = td / "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf"
+            pdf.write_bytes(b"%PDF-1.1\nnot a readable pdf\n")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:] + after.stderr[-800:])
+            self.assertIn("unreadable PDF", after.stdout + after.stderr)
+        finally:
+            shutil.rmtree(td)
+
+    def test_missing_english_sheet_html_fails_strict_gate(self):
+        td = self._checkout()
+        try:
+            (td / "Mote_Marine_Laboratory.html").unlink()
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("missing required copy Mote_Marine_Laboratory.html", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_closed_phrase_on_localized_topic_page_fails(self):
+        td = self._checkout()
+        try:
+            page = td / "ar/Mote_Marine_Laboratory.html"
+            self.assertTrue(page.exists(), "Arabic Mote topic page missing from checkout")
+            page.write_text(page.read_text(encoding="utf-8") + "\nThe spawned set shows variation.\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("regression of a closed correction MOTE-001", after.stdout)
+            self.assertIn("ar/Mote_Marine_Laboratory.html", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_reopened_or_weakened_closed_correction_fails(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "numbers_check", ROOT / "scripts/teacher_sheet_numbers_check.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        baseline = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        reopened = json.loads(json.dumps(baseline))
+        for entry in reopened["entries"]:
+            if entry["id"] == "MOTE-001":
+                entry["status"] = "open"
+        problems = mod.closed_ledger_baseline_problems.__wrapped__ if hasattr(mod.closed_ledger_baseline_problems, "__wrapped__") else None
+        # Compare against an explicit baseline file so the temp tree needs no git history.
+        td = Path(tempfile.mkdtemp(prefix="ts-baseline-"))
+        try:
+            base_path = td / "baseline.json"
+            base_path.write_text(json.dumps(baseline), encoding="utf-8")
+            os_environ = __import__("os").environ
+            old = os_environ.get("INTEGRITY_BASELINE_LEDGER")
+            os_environ["INTEGRITY_BASELINE_LEDGER"] = str(base_path)
+            try:
+                bad = mod.closed_ledger_baseline_problems(td, reopened)
+                self.assertTrue(any("reopened: MOTE-001" in p for p in bad), bad)
+                weakened = json.loads(json.dumps(baseline))
+                for entry in weakened["entries"]:
+                    if entry["id"] == "MOTE-001":
+                        entry["wrong_patterns"] = entry["wrong_patterns"][:1]
+                bad = mod.closed_ledger_baseline_problems(td, weakened)
+                self.assertTrue(any("patterns weakened: MOTE-001" in p for p in bad), bad)
+                removed = json.loads(json.dumps(baseline))
+                removed["entries"] = [e for e in removed["entries"] if e["id"] != "MOTE-001"]
+                bad = mod.closed_ledger_baseline_problems(td, removed)
+                self.assertTrue(any("removed: MOTE-001" in p for p in bad), bad)
+            finally:
+                if old is None:
+                    os_environ.pop("INTEGRITY_BASELINE_LEDGER", None)
+                else:
+                    os_environ["INTEGRITY_BASELINE_LEDGER"] = old
+        finally:
+            shutil.rmtree(td)
 
 
 if __name__ == "__main__":
