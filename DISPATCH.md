@@ -8,6 +8,8 @@
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
 
+- **Aerodynamics I translations (Jan 1, 2027, ~1:08 PM HST):** PR #1026 merged as 77c32bb, completing fr/es/ar/it/he Units 5–10 with RTL display fixes and a blocking RTL CI step; verified live in all six languages, with three follow-ups recorded in NOTES.md.
+
 - **Universal Scientific Verification Checklist (Jan 1, 2027, 12:13 PM HST):** Bryan approved one mandatory checklist in [`AGENTS.md`](AGENTS.md#saving-planets--universal-scientific-verification-checklist) (#1053) for every builder and reviewer (Chief of Staff, ChatGPT, Claude/Duet). Builders provide documented test evidence; re-reviews are targeted to corrected sections and affected dependencies; changes to content, generators or relevant shared inputs invalidate affected approvals; gates fail when required files, checks, hashes or evidence are missing. Hybrid fix-and-merge replaces the 11:24 AM HST rule: an online flagging reviewer confirms the corrected SHA before merge; if offline, Chief of Staff merges and the reviewer confirms after.
 
 - **Upcoming: Mon Jan 4, 2027:** Tes 100-resource limit check. Chief of Staff drafts a request to Tes for an exception to the 100-resource limit, because each English teacher sheet also exists in five other languages (es, it, ar, fr, he) published outside Tes. Bryan reviews and sends it. Tes stays English-only (Bryan, Jan 1, 2027, 8:19 AM HST). There is no Tes ban; the restriction was lifted Dec 9, 2026 (ticket 2730110).
