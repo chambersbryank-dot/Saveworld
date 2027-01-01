@@ -20,7 +20,7 @@ _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>
 # from data["lang"]; every fixed label goes through tl(), which returns the English text unchanged for English sheets.
 # In a right-to-left sheet, runs of Latin letters, numbers, formulas, units and URLs are kept left-to-right in <bdi dir="ltr">.
 _LANG = ['en']
-RTL = ('ar',)
+RTL = ('ar', 'he')
 LBL = {'ar': {
     'Source {0}': 'المصدر {0}',
     'Name:': 'الاسم:', 'Date:': 'التاريخ:',
