@@ -1080,6 +1080,10 @@ def run(root, args):
             P(f"    {mark:5} {r['copy']}  [{r['edition']}]" + (f"  e.g. \"{r['example'][:90]}\"" if r["example"] else ""))
         if bad and status != "closed":
             problems.append(f"{e['id']}: wrong value still present in {len(bad)} copy/copies")
+        if bad and status == "closed":
+            # A closed correction stays closed. If the wrong pattern returns in any copy,
+            # that is a regression, not a note, and the gate must fail.
+            problems.append(f"regression of a closed correction {e['id']}")
         if not rows:
             P("    (no copies of this sheet found)")
 

@@ -13,6 +13,7 @@ Usage
   --sheet Argo            one sheet (repeatable). Default: every English source.
   --check                 (default) build into a temporary folder and compare with the committed
                           editions; report differences; never writes into the repository.
+                          Exit 1 if any generated edition differs or a build fails.
   --write                 write the generated editions into the repository (release step).
   --record-derivatives    write data/teacher-sheets/derivatives.json (keeps any recorded
                           translated_from values already stored there).
@@ -248,7 +249,11 @@ def main():
                     shutil.copy2(page, ROOT / page.name)
                     print(f"     wrote {sheet}.html")
     print(f"differences or errors: {problems}")
-    return 0
+    # --check is the default when --write is not given. Differences must fail the process
+    # so a stale committed edition cannot pass a check that only printed the mismatch.
+    if args.write:
+        return 0
+    return 1 if problems else 0
 
 
 if __name__ == "__main__":

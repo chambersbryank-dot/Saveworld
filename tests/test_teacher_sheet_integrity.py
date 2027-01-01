@@ -167,6 +167,68 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_closed_mote_correction_regression_fails_strict_gate(self):
+        """A closed ledger entry whose wrong pattern reappears is a hard failure.
+
+        MOTE-001 is closed. Planting only the old four-draw claim must fail with
+        'regression of a closed correction MOTE-001', even when no answer-spec
+        equation is planted beside it.
+        """
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+            before = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            self.assertNotIn("regression of a closed correction MOTE-001", before.stdout)
+
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted closed-correction regression",
+                "The spawned set shows variation."
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("regression of a closed correction MOTE-001", after.stdout)
+            self.assertIn("[closed-but-present] MOTE-001", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_generate_check_exits_nonzero_when_html_differs(self):
+        """teacher_sheet_generate.py --check must fail when a committed edition differs."""
+        td = Path(tempfile.mkdtemp(prefix="ts-gen-check-"))
+        try:
+            for rel in ("scripts", "data", "assets", "docs", "fonts", "images", "img"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            for p in ROOT.glob("*.html"):
+                shutil.copy2(p, td / p.name)
+            for p in ROOT.glob("*.css"):
+                shutil.copy2(p, td / p.name)
+            for p in ROOT.glob("*.js"):
+                shutil.copy2(p, td / p.name)
+            before = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_generate.py"),
+                 "--check", "--skip-pdf", "--sheet", "Mote_Marine_Laboratory"],
+                cwd=td, capture_output=True, text=True)
+            self.assertEqual(before.returncode, 0, before.stdout[-1500:] + before.stderr[-800:])
+
+            page = td / "Mote_Marine_Laboratory.html"
+            html = page.read_text(encoding="utf-8")
+            planted = html.replace("four draws do not have to show it",
+                                   "The spawned set shows variation", 1)
+            self.assertNotEqual(planted, html)
+            page.write_text(planted, encoding="utf-8")
+            after = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_generate.py"),
+                 "--check", "--skip-pdf", "--sheet", "Mote_Marine_Laboratory"],
+                cwd=td, capture_output=True, text=True)
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:] + after.stderr[-800:])
+            self.assertIn("differs from source", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
     def test_planted_stale_posidonia_rubric_fails_even_when_key_is_correct(self):
         """A correct Task 1 key must not hide an obsolete rubric value, and a matching
         artifact hash is not a scientific pass. Reuses the narrow Copernicus planted-value pattern."""
