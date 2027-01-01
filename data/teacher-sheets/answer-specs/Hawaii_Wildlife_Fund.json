@@ -8,9 +8,9 @@
    "ledger_id": "AMD-HWF-002",
    "inputs": {
     "hawaii_island": 54710,
-    "other_island": 154150
+    "kauai": 154150
    },
-   "formula": "hawaii_island / (hawaii_island + other_island)",
+   "formula": "hawaii_island / (hawaii_island + kauai)",
    "units": "fraction",
    "expected": 0.261945801015034,
    "rounding": {
@@ -18,10 +18,38 @@
    },
    "rounded_expected": 0.2619,
    "wrong_patterns": [
-    "375\\s*÷\\s*450"
+    "375\\s*÷\\s*450",
+    "154,150 lb on Maui",
+    "154,150 lb recovered on .{0,40}Maui"
    ],
    "correct_patterns": [
     "26[.,]19\\s*%|26[.,]2\\s*%"
+   ],
+   "require_correct_in_english": true
+  },
+  {
+   "id": "HWF-TONNES",
+   "ledger_id": "AMD-HWF-002",
+   "inputs": {
+    "pounds": 208860,
+    "lb_to_kg": 0.45359237
+   },
+   "formula": "pounds * lb_to_kg / 1000",
+   "units": "metric tonnes",
+   "expected": 94.7373023982,
+   "tolerance": 1e-9,
+   "rounding": {
+    "decimals": 1
+   },
+   "rounded_expected": 94.7,
+   "wrong_patterns": [
+    "450\\s*÷\\s*30\\s*=\\s*15",
+    "15 tons a year",
+    "15 tons/year",
+    "15 tons per year"
+   ],
+   "correct_patterns": [
+    "94[.,]7 metric tonnes"
    ],
    "require_correct_in_english": true
   },
@@ -45,6 +73,27 @@
     "2,000"
    ],
    "require_correct_in_english": false
+  },
+  {
+   "id": "HWF-NEST-GROWTH",
+   "ledger_id": "HWF-001",
+   "inputs": {
+    "added": 3,
+    "hawaii_low": 10,
+    "reef_low": 6000
+   },
+   "formula": "added / hawaii_low",
+   "units": "fraction",
+   "expected": 0.3,
+   "rounding": {
+    "decimals": 2
+   },
+   "rounded_expected": 0.3,
+   "wrong_patterns": [],
+   "correct_patterns": [
+    "30%"
+   ],
+   "require_correct_in_english": true
   }
  ]
 }

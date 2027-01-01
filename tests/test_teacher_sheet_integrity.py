@@ -81,6 +81,7 @@ class PlantedStaleValueFails(unittest.TestCase):
             (td / lang).mkdir(exist_ok=True)
             for name in (
                 "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
+                "Hawaii_Wildlife_Fund.html",
                 "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
             ):
@@ -260,6 +261,26 @@ class PlantedStaleValueFails(unittest.TestCase):
             after_he = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
             self.assertNotEqual(after_he.returncode, 0, after_he.stdout[-1500:])
             self.assertIn("he/Phoenix_Islands_Protected_Area.html", after_he.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hwf_maui_and_annual_rate_fails_strict_gate(self):
+        """A corrected Hawaiʻi Wildlife Fund sheet must still fail if Maui or 15 tons/year is planted."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "154,150 lb on Maui. 450 ÷ 30 = 15 tons a year on average.",
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue("Maui" in after.stdout or "15 tons" in after.stdout, after.stdout[-2000:])
         finally:
             shutil.rmtree(td)
 
