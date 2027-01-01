@@ -538,6 +538,23 @@ def isolate(v):
     return {k: isolate(x) for k, x in v.items()} if isinstance(v, dict) else [isolate(x) for x in v] if isinstance(v, list) else v
 
 
+def join_formula_ops(s):
+    """∇ and ∮ belong inside the left-to-right formula. An older isolate left them outside, so the equation broke in two."""
+    s = re.sub(r'</bdi>(\s*[∇∮]\s*)<bdi dir="ltr">', r'\1', s)
+    s = re.sub(r'</bdi>(\s*(?:−)?∮[A-Za-z0-9Α-ω·().+\-−/= ]*?)(?= |<|$)', r'\1</bdi>', s)
+    s = re.sub(r'([∇∮])\s*<bdi dir="ltr">', r'<bdi dir="ltr">\1', s)
+
+    def wrap(m):
+        before = s[:m.start()]
+        if before.rfind('<bdi') > before.rfind('</bdi>'):
+            return m[0]
+        if before.rfind('crs-eqtext') > before.rfind('</p>'):
+            return m[0]
+        return f'<bdi dir="ltr">{m[0]}</bdi>'
+    s = re.sub(r'∇φ|(?:−)?∮[A-Za-z0-9Α-ω·().+\-−/= ]*', wrap, s)
+    return s
+
+
 def finish(s, lang):
     s = B.sub_page(tplus.lazy_katex(s), B.pre) if hasattr(B, 'pre') else tplus.lazy_katex(s)
     s = B.regroup(B.sub_page(tplus.sub_html(s)))
@@ -545,6 +562,7 @@ def finish(s, lang):
     s, k = re.subn(r'(<!-- CRSREL:END -->)</div>(<section class="sp-hub sp-stick crs-sources".*?</section>)', r'\1\2</div>', s, flags=re.S)
     assert k == 1
     if lang in RTL:   # "√W" and "ratio = 2 × 3" between right-to-left words: the root sign stays before its letter, the = beside the word
+        s = join_formula_ops(s)
         a = s.index('<main'); b = s.index('id="sources"')
         parts = re.split(r'(<(?:script|style|template|svg|bdi|p class="crs-eqtext")\b.*?</(?:script|style|template|svg|bdi|p)>|<[^>]*>)', s[a:b], flags=re.S)
         x = ''.join(p if i % 2 else re.sub(BARE, lambda m: f'<bdi dir="ltr">{m[0]}</bdi>', p) for i, p in enumerate(parts))
