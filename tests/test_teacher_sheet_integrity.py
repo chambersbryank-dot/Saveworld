@@ -410,6 +410,77 @@ class PlantedStaleValueFails(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_ocean_cleanup_made_up_practice_intro_fails(self):
+        """The Ocean Cleanup gate must fail if tasks_intro again says practice numbers are made up."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["tasks_intro"] = (
+                'Numbers come from the sources in brackets. Where a task says "practice", '
+                "the number is made up for this lesson."
+            )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("made up", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_ocean_cleanup_exact_mass_answer_fails(self):
+        """The Ocean Cleanup gate must fail if Task 2.2 again states 36,340 and 59,250 as exact masses."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            for row in data["answers"]:
+                if row and row[0] == "Task 2":
+                    row[1] = row[1].replace(
+                        "so at least 36,340 metric tons of nets, and strictly more than 0.75 × 79,000 = 59,250 metric tons of debris over 5 cm. These are not exact measured masses [2].",
+                        "so the nets weigh 36,340 metric tons and the debris over 5 cm weighs 0.75 × 79,000 = 59,250 metric tons [2].",
+                    )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertTrue(
+                "exact measured mass" in after.stdout or "mass caveat" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_ocean_cleanup_short_27m_stat_fails(self):
+        """The Ocean Cleanup gate must fail if the short 27M kg 2025 stat returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            home = td / "index.html"
+            home.write_text(
+                home.read_text(encoding="utf-8").replace("over 25M kg", "27M kg", 1),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("index.html", after.stdout)
+            es_home = td / "es/index.html"
+            es_home.write_text(
+                es_home.read_text(encoding="utf-8").replace("más de 25 M kg", "27 M kg", 1),
+                encoding="utf-8",
+            )
+            after_es = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after_es.returncode, 0, after_es.stdout[-1500:])
+            self.assertIn("es/index.html", after_es.stdout)
+        finally:
+            shutil.rmtree(td)
+
     def test_planted_stale_ocean_cleanup_approval_on_bumped_version_fails(self):
         """A bumped Ocean Cleanup edition must fail if Version 2.1 approval is shown as current."""
         td = self._checkout()

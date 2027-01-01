@@ -775,6 +775,17 @@ def check_toc_items(root):
         return ["TOC-ITEM: English source missing"]
     data = json.loads(src_path.read_text(encoding="utf-8"))
     blob = json.dumps(data, ensure_ascii=False)
+    if "the number is made up for this lesson" in blob:
+        problems.append("TOC-ITEM: English source still says a practice number is made up")
+    intro = data.get("tasks_intro") or ""
+    if "practice input" not in intro or "sourced figure" not in intro:
+        problems.append("TOC-ITEM: tasks_intro must say a practice input is a sourced figure")
+    task2 = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]) == "Task 2")
+    for need in ("at least 36,340", "strictly more than", "not exact measured masses"):
+        if need not in task2:
+            problems.append(f"TOC-ITEM: Task 2 answer is missing the mass caveat ({need})")
+    if "the nets weigh 36,340" in blob:
+        problems.append("TOC-ITEM: Task 2 answer still treats 36,340 as an exact measured mass")
     if "about 56 percent of the total catch came in 2025" in blob:
         problems.append("TOC-ITEM: English source still asserts an actual 56 percent 2025 share")
     if "20 million kilograms before 2025, so 2025 was more than all earlier years together" in blob:
@@ -818,6 +829,12 @@ def check_toc_items(root):
             problems.append(f"TOC-ITEM: {label} still asserts an actual 56 percent 2025 share")
         if "hypothetical" not in flat_text or "59,250" not in flat_text:
             problems.append(f"TOC-ITEM: {label} is missing the hypothetical framing or the 59,250 caveat")
+        if "the number is made up for this lesson" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still says a practice number is made up")
+        if "at least 36,340" not in flat_text or "not exact measured masses" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} is missing the Task 2.2 exact-mass caveat")
+        if "the nets weigh 36,340" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still treats 36,340 as an exact measured mass")
         if "at least 79" in flat_text:
             problems.append(f"TOC-ITEM: {label} still treats 79,000 tonnes as a guaranteed minimum")
         if "catch is a small share" in flat_text:
@@ -865,6 +882,7 @@ def check_toc_items(root):
     published.extend(f"assets/data/export/facts.{lang}.csv" for lang in ("en", "ar", "es", "fr", "it", "he"))
     published.extend(f"i18n/{lang}.json" for lang in ("ar", "es", "fr", "it", "he"))
     stale_figures = ("27,385,000", "27 385 000", "27.385.000", "27 million kilograms alone", "biggest year ever")
+    short_stat = re.compile(r"27\s*M\s*kg|27\s*مليون\s*كغ|27\s*מיליון\s*ק", re.I)
     for rel in published:
         path = root / rel
         if not path.exists():
@@ -878,6 +896,9 @@ def check_toc_items(root):
             if phrase in text:
                 problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 figure ({phrase})")
                 break
+        else:
+            if short_stat.search(text):
+                problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 short stat")
     if "catch is a small share" in blob:
         problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
     cand = data.get("candidate_status") or {}
