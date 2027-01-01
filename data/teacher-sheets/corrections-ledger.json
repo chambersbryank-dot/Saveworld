@@ -3686,6 +3686,553 @@
    "caught": true,
    "fixed": false,
    "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Billion_Oyster_Project",
+   "sheet": "Billion_Oyster_Project",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/billion-oyster-project-reef-restoration-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/billion-oyster-project-reef-restoration-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "dff2030b26f3c17aed5b5f8713a01524cd9a34067cbbe88ac39a9c04fcd31e68"
+    },
+    {
+     "path": "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "f852fda959457a94e930730ec630d133396c76edaba931135f1fe65375b9350e"
+    },
+    {
+     "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/billion-oyster-project-reef-restoration-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/billion-oyster-project-reef-restoration-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "76684303140e85ca6efdba0229eeb3eccf75398d1978d5edac6b2484b0f8949d"
+    },
+    {
+     "path": "docs/tes/it/preview/billion-oyster-project-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "05864a4bb25233a1d43426b8e86e51e739317e832f778770a0d6751836aa6f29"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Copernicus_Marine",
+   "sheet": "Copernicus_Marine",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "c7c9f46599d79deb28718f5ea9010a428fd92c90a56f3ec3709aa6b3fe1b4538"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "fe84632ddd3bc9f1dd64bc6723d72072f615252f07333f4b927fd2e83cf1b92f"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 400-401). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Coral_Reef_Watch",
+   "sheet": "Coral_Reef_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "f0c0f25bd989b92ea97db300f27d68cb26b6e3bdfea012993decbb33c976ae04"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "c99e6c4bbec495048f07b743ebd02a98dbfc9dca0e482f702577ec4032c71cf1"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 402-403). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Global_Fishing_Watch",
+   "sheet": "Global_Fishing_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Global_Fishing_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "09e87e90f4ac5264ad805dac349e006861017a018cbb118d7c2245bdef1dda23"
+    },
+    {
+     "path": "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "9ecc48d47bf6fb38ca217a97b61f1050c53249b4653d2bd77ec0538ebbd24990"
+    },
+    {
+     "path": "data/teacher-sheets/it/Global_Fishing_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "04e46314f530f62716070509fde7f1b676b93c811aeb4f418f3783c66e639a21"
+    },
+    {
+     "path": "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "aae40abb10612f5af727ebcd2ee60e2281028f7d6062d97eb80ca6201cefc4d5"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-International_Coastal_Cleanup",
+   "sheet": "International_Coastal_Cleanup",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "0b65c8272e24d407eab4d36792850eb70dde7aaac702cafa43d6568dcec23740"
+    },
+    {
+     "path": "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "f4c92c20f31732847454b8030b4d20f8ae3323c80551f3abf4791e905622dc68"
+    },
+    {
+     "path": "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "6f63eef763f8aa34a9d6fcbf3d72387c0c18dd0113480b7aac40e3652a32f75b"
+    },
+    {
+     "path": "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "314bdf23fd8bc145efbb7a6f2a7375c56f73cf2ad0097674c69dcf1a7a280458"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Phytoplankton",
+   "sheet": "Phytoplankton",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Phytoplankton.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "19ce1f3ea7a5284f69a29dcf8ee352ae08015113f04af71e5c1d118f10ddeaba"
+    },
+    {
+     "path": "docs/tes/es/preview/phytoplankton-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "6609086f08ddc233254ab97961b5daee0611817fccde858f9b692bfc81904c5e"
+    },
+    {
+     "path": "data/teacher-sheets/it/Phytoplankton.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "4a626d31ba905d22a6095f5f2cb533d57da1e2af5933010bc9bad72a34f45ce2"
+    },
+    {
+     "path": "docs/tes/it/preview/phytoplankton-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "7a576ca1b630f831be1eb5b091d819b1f97ae0d70bc12bc6aafbb6190ff1f50b"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "other hosts": "no eduki, Zenodo or Tes ES/IT row in TRACKER_MIRROR.md",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 412-413). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Sargassum_Watch",
+   "sheet": "Sargassum_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Sargassum_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "fd0df1de8c9b884f534e7172523d43e8a007b62c3bf645dd08f4a85aa9c94123"
+    },
+    {
+     "path": "data/teacher-sheets/it/Sargassum_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "c2aae8d9397b8f1ff98aec53a0e081b25a7a046cfb3ffdf3246f07922f5ccdb4"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 404-405). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Webb_2024_YR4",
+   "sheet": "Webb_2024_YR4",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Webb_2024_YR4.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "cae1f0e4d5df67d83645177b5851d5ed779d3bb0478b0d76a9f1c932fdd43d6b"
+    },
+    {
+     "path": "data/teacher-sheets/it/Webb_2024_YR4.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "b4b7069edd5302c9efc09f979fa3ca5d297e435d0b838a2cfa359d3aa0dbc0cc"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 406-407). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
   }
  ]
 }
