@@ -48,7 +48,11 @@ def normalize_pdf_text(text):
 
 def content_sha256(path):
     p = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True)
+    if p.returncode != 0:
+        raise RuntimeError(f"pdftotext failed for {path}")
     text = normalize_pdf_text(p.stdout.decode("utf-8", "replace"))
+    if not text:
+        raise RuntimeError(f"pdftotext returned empty text for {path}")
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
@@ -163,8 +167,16 @@ def pdfs(old_files=None):
             "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
             "content_sha256": content_sha256(p),
             "bytes": p.stat().st_size,
-            "lifecycle": prev.get("lifecycle") if prev.get("lifecycle") in LIFECYCLE else None,
-            "reviewer_gos": prev.get("reviewer_gos") or [],
+            "lifecycle": (
+                prev.get("lifecycle")
+                if prev.get("lifecycle") in LIFECYCLE and prev.get("content_sha256") == content_sha256(p)
+                else None
+            ),
+            "reviewer_gos": (
+                prev.get("reviewer_gos") or []
+                if prev.get("content_sha256") == content_sha256(p)
+                else []
+            ),
             "hosts": merge_host_rows(sheet, lang, rel, ledger, prev.get("hosts"), receipts),
         })
     return rows
@@ -208,7 +220,11 @@ def main():
             continue
         byte_same = current[path]["sha256"] == f.get("sha256")
         recorded_content = f.get("content_sha256")
-        content_same = recorded_content is None or current[path]["content_sha256"] == recorded_content
+        if not f.get("sha256") or not recorded_content:
+            print("MISSING_HASH", path)
+            bad += 1
+            continue
+        content_same = current[path]["content_sha256"] == recorded_content
         if byte_same and content_same:
             continue
         if (not byte_same) and content_same and recorded_content:

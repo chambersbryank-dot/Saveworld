@@ -1496,8 +1496,12 @@ class ReleaseRecordAndGate(unittest.TestCase):
         for host in mote["hosts"]:
             self.assertIn("host", host)
             self.assertIn("language", host)
-            self.assertIsNone(host.get("hosted_content_hash"))
-            self.assertIsNone(host.get("status"))
+            if host.get("host") == "Zenodo" and host.get("listing_url"):
+                self.assertTrue(host.get("hosted_content_hash"))
+                self.assertEqual(host.get("status"), "live_verified")
+            else:
+                self.assertIsNone(host.get("hosted_content_hash"))
+                self.assertIsNone(host.get("status"))
 
     def test_verify_reports_same_content_new_bytes_separately(self):
         from teacher_sheet_manifest import content_sha256
@@ -1521,7 +1525,11 @@ class ReleaseRecordAndGate(unittest.TestCase):
              "--sheet", "Mote_Marine_Laboratory", "--lang", "en", "--commit", "HEAD"],
             capture_output=True, text=True)
         self.assertNotEqual(r.returncode, 0, r.stdout)
-        self.assertIn("two reviewer GOs not recorded", r.stdout)
+        dirty = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True)
+        if dirty.stdout.strip():
+            self.assertIn("working tree is not clean", r.stdout)
+        else:
+            self.assertIn("two distinct reviewer GOs not recorded", r.stdout)
 
     def test_jan1_zenodo_receipts_are_recorded_and_survive_regeneration(self):
         import hashlib
@@ -1541,8 +1549,8 @@ class ReleaseRecordAndGate(unittest.TestCase):
             zen = next(h for h in row["hosts"] if h.get("host") == "Zenodo" and h.get("language") == "en")
             self.assertEqual(zen.get("listing_url"), rec["listing_url"], rec["sheet"])
             self.assertEqual(zen.get("date_checked"), "2027-01-01", rec["sheet"])
-            self.assertIsNone(zen.get("hosted_content_hash"))
-            self.assertIsNone(zen.get("status"))
+            self.assertEqual(zen.get("hosted_content_hash"), rec.get("hosted_content_hash"), rec["sheet"])
+            self.assertEqual(zen.get("status"), "live_verified", rec["sheet"])
             self.assertIsNone(row.get("lifecycle"))
 
             regenerated = merge_host_rows(
