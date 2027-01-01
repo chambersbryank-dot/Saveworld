@@ -304,6 +304,13 @@ def check(cid, read):
             for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}):
                 for m in split_ops(read(f'assets/courses/{cid}/u{u}.{lang}.json'), json_text=True):
                     no(f'u{u}.{lang}.json: a formula operator stands outside its isolate: {m}')
+        if cid == 'aero1' and lang in ('ar', 'he'):
+            import aero1_plus.rtl as A1RTL
+            for m in A1RTL.check_page(s, lang):
+                no(m)
+            for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}):
+                for m in A1RTL.check_bank(read(f'assets/courses/{cid}/u{u}.{lang}.json'), f'u{u}.{lang}.json'):
+                    no(m)
         if lang == 'he':   # "per degree" is «לכל מעלה»; «למעלה» alone means "upward"
             blob = s + ''.join(read(f'assets/courses/{cid}/u{u}.he.json') for u in sorted({int(x) for x in re.findall(r'<section class="crs-unit" id="u(\d+)"', s)}))
             for m in re.finditer(r'(?<!מ)למעלה', blob):

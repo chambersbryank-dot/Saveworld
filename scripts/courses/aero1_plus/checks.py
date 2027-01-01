@@ -761,6 +761,10 @@ def main():
     rt = routes(); bad += [f'second route: {n}: {a:.6g} against {b:.6g}' for n, a, b, ok in rt if not ok]
     mu_ = mutations(page, banks) if not bad else []; bad += [f'planted error not caught: {n}' for n, ok in mu_ if not ok]
     legacy = A.CHECKS(); bad += [f'aero1.CHECKS {n}: {x:.6g} against {y}' for n, x, y in legacy if abs(x - y) > .006 * abs(y)]
+    import rtl
+    bad += rtl.check()
+    missed, _ = rtl.plant()
+    bad += [f'planted rtl error not caught: {n}' for n in missed]
     if '--table' in sys.argv:
         print('# Aerodynamics I (AERO 310), English: verification table\n\nMade by `python3 scripts/courses/aero1_plus/checks.py --table` from the built page and banks in the same commit. Values are recomputed in checks.py without the formulas in aero1.py.\n')
         print((Path(__file__).parent / 'ledger_rows.md').read_text(encoding='utf-8') + '\n## Values and second methods\n')

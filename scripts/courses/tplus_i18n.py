@@ -659,6 +659,9 @@ def main():
             assert max(fr.values()) == 1, (lang, n, fr.most_common(2))
             (ROOT / f'assets/courses/{B.CID}/u{n}.{lang}.json').write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         print(lang, len(got), 'sources, same order as in English;', len(banks[lang]), 'banks')
+    if CID == 'aero1':   # coordinates, freestream symbols and lab quantities stay left-to-right
+        import aero1_plus.rtl as A1RTL
+        A1RTL.apply(ROOT)
 
 
 if __name__ == '__main__':
