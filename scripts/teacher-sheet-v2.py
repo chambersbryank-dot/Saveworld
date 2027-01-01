@@ -20,7 +20,7 @@ _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>
 # from data["lang"]; every fixed label goes through tl(), which returns the English text unchanged for English sheets.
 # In a right-to-left sheet, runs of Latin letters, numbers, formulas, units and URLs are kept left-to-right in <bdi dir="ltr">.
 _LANG = ['en']
-RTL = ('ar',)
+RTL = ('ar', 'he')
 LBL = {'ar': {
     'Source {0}': 'المصدر {0}',
     'Name:': 'الاسم:', 'Date:': 'التاريخ:',
@@ -206,6 +206,123 @@ LBL['it'].update({
     'Version 2.1. Later corrections were checked by SI.': 'Versione 2.1. Le correzioni successive sono state controllate con strumenti di IA.',
     'Version 2.0 (pilot draft). Later corrections were checked by SI.': 'Versione 2.0 (bozza pilota). Le correzioni successive sono state controllate con strumenti di IA.',
 })
+# Jan 1, 2027: French and Hebrew fixed labels, matching the Spanish and Italian sets.
+LBL['fr'] = {
+    'Source {0}': 'Source {0}', 'Name:': 'Nom :', 'Date:': 'Date :',
+    'How this sheet was made and checked': 'Comment cette fiche a été préparée et vérifiée',
+    'Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ':
+        'Rédigée et structurée par Saving Planets, avec l’aide d’outils d’intelligence artificielle pour la recherche et les premières versions. Chaque fait renvoie à une source numérotée dans « Sources et lectures complémentaires ». ',
+    'Version {0}. Sources checked {1}. {2}': 'Version {0}. Sources vérifiées le {1}. {2}',
+    'Last reviewed': 'Dernière relecture', 'Sources last checked {0}. {1}': 'Sources vérifiées pour la dernière fois le {0}. {1}',
+    'At a glance': 'En un coup d’œil', 'Item': 'Élément', 'Details': 'Détails',
+    'Big question and learning goals': 'Grande question et objectifs d’apprentissage', 'Big question:': 'Grande question :',
+    'By the end of the lesson, students will be able to:': 'À la fin de la leçon, les élèves seront capables de :',
+    'Success criteria, in student words:': 'Critères de réussite, avec les mots des élèves :',
+    'Teacher background': 'Informations pour l’enseignant', 'Words to teach': 'Mots à enseigner',
+    'Word': 'Mot', 'Student-friendly meaning': 'Sens pour les élèves', 'Source': 'Source',
+    'Common mistakes and how to fix them': 'Erreurs fréquentes et comment les corriger',
+    'Skills students should already have:': 'Compétences que les élèves devraient déjà avoir :',
+    'Lesson plan: {0} minutes': 'Plan de la leçon : {0} minutes',
+    'Stage': 'Étape', 'Minutes': 'Minutes', 'What the teacher does': 'Ce que fait l’enseignant', 'What students do and what you see': 'Ce que font les élèves et ce que vous observez',
+    'Before class': 'Avant le cours', 'If you have less time': 'Si vous avez moins de temps',
+    'Optional hands-on extension': 'Prolongement pratique facultatif', 'Optional hands-on extension:': 'Prolongement pratique facultatif :',
+    'Support, challenge and access': 'Soutien, défi et accessibilité', 'Need': 'Besoin', 'What to offer': 'Ce que l’on peut proposer',
+    'How to assess it': 'Comment l’évaluer',
+    'How this helps save planets': 'Comment cette leçon aide à protéger les planètes', 'For people:': 'Pour les personnes :', 'For nature:': 'Pour la nature :',
+    'How this lesson fits the standards': 'Comment cette leçon correspond aux standards',
+    'Standard': 'Standard', 'Official wording': 'Texte officiel (en anglais)', 'How well it fits': 'Degré de correspondance', 'What is and is not covered': 'Ce qui est couvert et ce qui ne l’est pas',
+    'The three dimensions of NGSS learning': 'Les trois dimensions de l’apprentissage NGSS',
+    'Sources and further reading': 'Sources et lectures complémentaires',
+    'Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ':
+        'Chaque source a été ouverte et vérifiée le {0}. Les numéros des sources correspondent aux numéros en exposant de cette fiche : sélectionnez un numéro pour arriver ici, et la flèche à côté d’une source pour revenir au texte. ',
+    'Back to where source {0} is cited': 'Retour à l’endroit où la source {0} est citée', 'Back to the text': 'Retour au texte',
+    '&ldquo;': '« ', ',&rdquo;': ' »,',
+    'How this sheet is designed': 'Comment cette fiche est conçue', 'License and credits': 'Licence et crédits',
+    'On savingplanets.com': 'Sur savingplanets.com',
+    'Curriculum review': 'Relecture du programme', 'Review log': 'Journal des relectures',
+    'Step': 'Étape', 'Who': 'Qui', 'Notes': 'Notes',
+    'Draft and source check': 'Version de travail et vérification des sources', 'SI tools': 'Outils d’IA',
+    'Figures traced to the numbered sources.': 'Chiffres reliés aux sources numérotées.', ' Not yet checked by a person.': ' Pas encore vérifiés par une personne.',
+    'Fact check by a person': 'Vérification des faits par une personne', 'Founder approval': 'Approbation du fondateur', 'Classroom trial': 'Essai en classe',
+    'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)': 'Équipe pédagogique de Saving Planets (cofondateur ; spécialiste des programmes STEM)',
+    'Classroom use and curriculum fit.': 'Usage en classe et adéquation au programme.', 'Not yet trialed.': 'Pas encore essayée.',
+    'fact check': 'vérification des faits', 'curriculum review': 'relecture du programme',
+    'Reviewed by a person: {0} completed {1}.': 'Relue par une personne : {0} terminée le {1}.',
+    'Review by a person: pending.': 'Relecture par une personne : en attente.',
+    'Reviewed by a person: {0}. In progress: {1}.': 'Relue par une personne : {0}. En cours : {1}.',
+    ', ': ', ', ' and ': ' et ', '; ': ' ; ',
+    'Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.':
+        'Vous l’avez essayée en classe ? Dites-nous comment cela s’est passé, ou ce qu’il faut corriger, dans la section Enseignants et écoles de la page Contact. Chaque correction est créditée.',
+    'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.':
+        'Avant publication, l’équipe pédagogique de Saving Planets (cofondateur ; spécialiste des programmes STEM) relit la fiche pour l’usage en classe et l’adéquation au programme. Elle relit et aide à construire le programme ; elle n’est pas l’auteur des contenus scientifiques.',
+    'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.':
+        'Avant publication, une personne vérifie chaque fait avec sa source numérotée, et le fondateur approuve la fiche.',
+    'Checked against the named sources by SI and approved under the Founder’s release checklist, {0}. Teacher feedback is welcome.':
+        'Vérifiée par rapport aux sources citées avec des outils d’IA et approuvée selon la liste de contrôle du fondateur pour la publication, {0}. Les commentaires des enseignants sont les bienvenus.',
+    'Reviewed by the Founder, {0}.': 'Relue par le fondateur, {0}.', 'Reviewed by the Founder.': 'Relue par le fondateur.',
+    'Release check': 'Contrôle avant publication', 'Approved under the Founder’s release checklist.': 'Approuvée selon la liste de contrôle du fondateur pour la publication.',
+    'Founder review': 'Relecture du fondateur', 'Founder': 'Fondateur', 'Date not recorded.': 'Date non enregistrée.',
+    'Version 2.1. Later corrections were checked by SI.': 'Version 2.1. Les corrections ultérieures ont été vérifiées avec des outils d’IA.',
+    'Version 2.0 (pilot draft). Later corrections were checked by SI.': 'Version 2.0 (version pilote). Les corrections ultérieures ont été vérifiées avec des outils d’IA.',
+}
+LBL['he'] = {
+    'Source {0}': 'מקור {0}', 'Name:': 'שם:', 'Date:': 'תאריך:',
+    'How this sheet was made and checked': 'איך הדף הוכן ונבדק',
+    'Written and structured by Saving Planets, with SI support for research and first drafts. Every fact is traced to a numbered source in Sources and further reading. ':
+        'נכתב ונערך בידי Saving Planets, בסיוע כלי בינה מלאכותית למחקר ולטיוטות ראשונות. כל עובדה מפנה למקור ממוספר בסעיף «מקורות וקריאה נוספת». ',
+    'Version {0}. Sources checked {1}. {2}': 'גרסה {0}. המקורות נבדקו ב־{1}. {2}',
+    'Last reviewed': 'נבדק לאחרונה', 'Sources last checked {0}. {1}': 'המקורות נבדקו לאחרונה ב־{0}. {1}',
+    'At a glance': 'במבט אחד', 'Item': 'פריט', 'Details': 'פרטים',
+    'Big question and learning goals': 'השאלה הגדולה ומטרות הלמידה', 'Big question:': 'השאלה הגדולה:',
+    'By the end of the lesson, students will be able to:': 'בסוף השיעור התלמידים יוכלו:',
+    'Success criteria, in student words:': 'קריטריוני הצלחה, במילים של התלמידים:',
+    'Teacher background': 'רקע למורה', 'Words to teach': 'מילים ללמד',
+    'Word': 'מילה', 'Student-friendly meaning': 'משמעות בשפה של התלמידים', 'Source': 'מקור',
+    'Common mistakes and how to fix them': 'טעויות נפוצות ואיך לתקן אותן',
+    'Skills students should already have:': 'מיומנויות שכבר אמורות להיות לתלמידים:',
+    'Lesson plan: {0} minutes': 'מערך השיעור: {0} דקות',
+    'Stage': 'שלב', 'Minutes': 'דקות', 'What the teacher does': 'מה המורה עושה', 'What students do and what you see': 'מה התלמידים עושים ומה רואים',
+    'Before class': 'לפני השיעור', 'If you have less time': 'אם יש פחות זמן',
+    'Optional hands-on extension': 'הרחבה מעשית רשות', 'Optional hands-on extension:': 'הרחבה מעשית רשות:',
+    'Support, challenge and access': 'תמיכה, אתגר ונגישות', 'Need': 'צורך', 'What to offer': 'מה להציע',
+    'How to assess it': 'איך להעריך',
+    'How this helps save planets': 'איך השיעור עוזר לשמור על כוכבי הלכת', 'For people:': 'לאנשים:', 'For nature:': 'לטבע:',
+    'How this lesson fits the standards': 'איך השיעור מתאים לתקנים',
+    'Standard': 'תקן', 'Official wording': 'נוסח רשמי (באנגלית)', 'How well it fits': 'מידת ההתאמה', 'What is and is not covered': 'מה מכוסה ומה לא',
+    'The three dimensions of NGSS learning': 'שלושת ממדי הלמידה של NGSS',
+    'Sources and further reading': 'מקורות וקריאה נוספת',
+    'Each source was opened and checked on {0}. Source numbers match the superscript numbers on this sheet: select a number to jump here, and the arrow beside a source to return to the text. ':
+        'כל מקור נפתח ונבדק ב־{0}. מספרי המקורות תואמים למספרים העיליים בדף: בחרו מספר כדי להגיע לכאן, ואת החץ ליד מקור כדי לחזור לטקסט. ',
+    'Back to where source {0} is cited': 'חזרה למקום שבו מצוטט מקור {0}', 'Back to the text': 'חזרה לטקסט',
+    '&ldquo;': '״', ',&rdquo;': '״,',
+    'How this sheet is designed': 'איך הדף בנוי', 'License and credits': 'רישיון וקרדיטים',
+    'On savingplanets.com': 'באתר savingplanets.com',
+    'Curriculum review': 'בדיקת תוכנית הלימודים', 'Review log': 'יומן הבדיקות',
+    'Step': 'שלב', 'Who': 'מי', 'Notes': 'הערות',
+    'Draft and source check': 'טיוטה ובדיקת מקורות', 'SI tools': 'כלי בינה מלאכותית',
+    'Figures traced to the numbered sources.': 'המספרים מקושרים למקורות הממוספרים.', ' Not yet checked by a person.': ' עדיין לא נבדקו בידי אדם.',
+    'Fact check by a person': 'בדיקת עובדות בידי אדם', 'Founder approval': 'אישור המייסד', 'Classroom trial': 'ניסוי בכיתה',
+    'Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist)': 'צוות תוכנית הלימודים של Saving Planets (מייסד שותף; מומחה לתוכנית STEM)',
+    'Classroom use and curriculum fit.': 'שימוש בכיתה והתאמה לתוכנית הלימודים.', 'Not yet trialed.': 'עדיין לא נוסה.',
+    'fact check': 'בדיקת עובדות', 'curriculum review': 'בדיקת תוכנית הלימודים',
+    'Reviewed by a person: {0} completed {1}.': 'נבדק בידי אדם: {0} הושלם ב־{1}.',
+    'Review by a person: pending.': 'בדיקה בידי אדם: ממתינה.',
+    'Reviewed by a person: {0}. In progress: {1}.': 'נבדק בידי אדם: {0}. בתהליך: {1}.',
+    ', ': ', ', ' and ': ' ו', '; ': '; ',
+    'Tried this in class? Tell us how it went, or what to fix, through the Teachers and Schools section of the Contact page. Corrections are credited.':
+        'ניסיתם את השיעור בכיתה? ספרו לנו איך היה, או מה לתקן, דרך מדור המורים ובתי הספר בדף יצירת הקשר. כל תיקון מקבל קרדיט.',
+    'Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). They review and assist with curriculum buildout. They are not the authors of the science.':
+        'לפני הפרסום, צוות תוכנית הלימודים של Saving Planets (מייסד שותף; מומחה לתוכנית STEM) בודק את הדף לשימוש בכיתה ולהתאמה לתוכנית. הצוות בודק ומסייע בבניית התוכנית; הוא אינו מחבר התוכן המדעי.',
+    'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.':
+        'לפני הפרסום, אדם בודק כל עובדה מול המקור הממוספר שלה, והמייסד מאשר את הדף.',
+    'Checked against the named sources by SI and approved under the Founder’s release checklist, {0}. Teacher feedback is welcome.':
+        'נבדק מול המקורות שצוינו בכלי בינה מלאכותית ואושר לפי רשימת הבדיקה של המייסד לפרסום, {0}. נשמח למשוב ממורים.',
+    'Reviewed by the Founder, {0}.': 'נבדק בידי המייסד, {0}.', 'Reviewed by the Founder.': 'נבדק בידי המייסד.',
+    'Release check': 'בדיקה לפני פרסום', 'Approved under the Founder’s release checklist.': 'אושר לפי רשימת הבדיקה של המייסד לפרסום.',
+    'Founder review': 'בדיקת המייסד', 'Founder': 'המייסד', 'Date not recorded.': 'התאריך לא נרשם.',
+    'Version 2.1. Later corrections were checked by SI.': 'גרסה 2.1. תיקונים מאוחרים יותר נבדקו בכלי בינה מלאכותית.',
+    'Version 2.0 (pilot draft). Later corrections were checked by SI.': 'גרסה 2.0 (טיוטת פיילוט). תיקונים מאוחרים יותר נבדקו בכלי בינה מלאכותית.',
+}
 def url_vis(u):
     """Line-break hints after "/" and "-" in a URL, but not inside "://" or after its last character."""
     return re.sub(r'(?<!:)(?<!:/)([/-])(?!/)(?=.)', r'\1<wbr>', u)
@@ -351,7 +468,7 @@ def by_rule(d):
     return any('checklist rule' in ((r.get(k) or {}).get('who') or '') for k in REQUIRED_REVIEW)
 def local_date(s):
     m = re.fullmatch(r'December (\d{1,2}), (\d{4})', s or '')
-    form = {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}'}.get(_LANG[0]) if _LOCAL[0] else None
+    form = {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}', 'fr': '{0} décembre {1}', 'he': '{0} בדצמבר {1}'}.get(_LANG[0]) if _LOCAL[0] else None
     return form.format(m.group(1), m.group(2)) if m and form else (s or '')
 def rule_status(d):
     r = d['review']; f = r.get('founder_review')

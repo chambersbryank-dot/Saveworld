@@ -1,0 +1,118 @@
+name: Build teacher-sheet PDFs
+
+# Builds one teacher sheet's PDFs in Actions and commits them to the same branch,
+# with an updated released-manifest.json. Modeled on course-guide.yml (Playwright + Chromium).
+# Never pushes to main. Open or update a PR as usual after the branch commit lands.
+#
+# Run by hand: Actions > Build teacher-sheet PDFs > Run workflow, pick a branch, give the sheet id
+# (for example Argo). Optional: languages, a comma list from en,tes,ar,es,it,fr,he.
+
+on:
+  workflow_dispatch:
+    inputs:
+      sheet:
+        description: "Teacher-sheet id (for example Argo)"
+        required: true
+      languages:
+        description: "Comma list: en,tes,ar,es,it,fr,he (default en,tes)"
+        required: false
+        default: "en,tes"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: teacher-sheet-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Python packages, Chromium, fonts, poppler
+        run: |
+          pip install --quiet playwright pypdf pillow
+          python -m playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-noto-core pandoc >/dev/null
+
+      - name: Sheet id
+        id: sheet
+        env:
+          SHEET_IN: ${{ github.event.inputs.sheet }}
+          LANGS_IN: ${{ github.event.inputs.languages }}
+        run: |
+          sheet="$SHEET_IN"
+          [[ "$sheet" =~ ^[A-Za-z0-9_]+$ ]] || { echo "::error::Bad sheet id '$sheet'"; exit 1; }
+          test -f "data/teacher-sheets/en/${sheet}.json" || { echo "::error::Unknown sheet '$sheet'"; exit 1; }
+          echo "sheet=$sheet" >> "$GITHUB_OUTPUT"
+          langs="${LANGS_IN:-en,tes}"
+          echo "langs=$langs" >> "$GITHUB_OUTPUT"
+
+      - name: Build the PDFs
+        env:
+          SHEET: ${{ steps.sheet.outputs.sheet }}
+          LANGS: ${{ steps.sheet.outputs.langs }}
+        run: |
+          IFS=',' read -ra langs <<< "$LANGS"
+          for lang in "${langs[@]}"; do
+            lang="$(echo "$lang" | tr -d '[:space:]')"
+            case "$lang" in
+              en) python3 scripts/teacher-sheet-v2-pdf.py "${SHEET}.html" ;;
+              tes) python3 scripts/teacher-sheet-v2-pdf.py --tes "${SHEET}.html" ;;
+              ar|es|it|fr|he)
+                if [ ! -f "data/teacher-sheets/${lang}/${SHEET}.json" ]; then
+                  echo "::error::Requested ${lang} source is missing: data/teacher-sheets/${lang}/${SHEET}.json"
+                  exit 1
+                fi
+                python3 scripts/teacher-sheet-v2-pdf.py --"$lang" "${SHEET}.html"
+                ;;
+              *) echo "::error::Unknown language '$lang'"; exit 1 ;;
+            esac
+          done
+          python3 scripts/teacher_sheet_manifest.py --write --sheet "$SHEET"
+
+      - name: Integrity checks before commit
+        env:
+          SHEET: ${{ steps.sheet.outputs.sheet }}
+        run: |
+          python3 scripts/teacher_sheet_numbers_check.py --strict --sheet "$SHEET"
+          python3 scripts/teacher_sheet_manifest.py --verify
+          python3 -m unittest tests/test_teacher_sheet_integrity.py
+
+      - name: Commit the PDFs and manifest to this branch
+        env:
+          SHEET: ${{ steps.sheet.outputs.sheet }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u -- assets/teacher-sheets docs/tes data/teacher-sheets/released-manifest.json
+          slug="$(python3 -c "import json; print(json.load(open('data/teacher-sheets/en/${SHEET}.json'))['slug'])")"
+          git add -- "assets/teacher-sheets/${SHEET}-teacher-sheet.pdf" "docs/tes/${slug}.pdf" "docs/tes/${slug}.docx" || true
+          for lang in ar es it fr he; do
+            if [ -f "data/teacher-sheets/${lang}/${SHEET}.json" ]; then
+              lang_slug="$(python3 -c "import json; print(json.load(open('data/teacher-sheets/${lang}/${SHEET}.json')).get('slug',''))")"
+              if [ -n "$lang_slug" ]; then
+                git add -- "docs/tes/${lang}/${lang_slug}.pdf" "docs/tes/${lang}/${lang_slug}.docx" || true
+              fi
+            fi
+          done
+          git add -- data/teacher-sheets/released-manifest.json
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git diff --cached --stat
+          git commit -q -m "Teacher-sheet PDFs for ${SHEET}: rebuilt in Actions with updated manifest"
+          ref="${GITHUB_REF_NAME}"
+          [[ "$ref" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "::error::Bad branch ref"; exit 1; }
+          git push origin "HEAD:refs/heads/${ref}"
+          gh workflow run teacher-sheet-integrity.yml --ref "$ref"
