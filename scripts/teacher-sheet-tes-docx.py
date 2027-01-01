@@ -20,7 +20,10 @@ title = re.search(r'<h1>(.*?)</h1>', html, re.S).group(1)
 AR = bool(re.search(r'<html lang="ar"', html))
 IT = bool(re.search(r'<html lang="it"', html))   # Dec 18, 2026: Italian editions, A4 paper
 ES = bool(re.search(r'<html lang="es"', html))   # Dec 18, 2026: Spanish editions, A4 paper
-A4 = IT or ES
+FR = bool(re.search(r'<html lang="fr"', html))   # Jan 1, 2027: French editions, A4 paper
+HEB = bool(re.search(r'<html lang="he"', html))   # Jan 1, 2027: Hebrew editions, A4 paper, right to left like the Arabic ones
+AR = AR or HEB   # from here on AR means "right-to-left edition"; HEB picks the Hebrew font and language
+A4 = IT or ES or FR or HEB
 if A4: html = re.sub(r'file://[^"\']+/(?=assets/)', ROOT + '/', html)   # the HTML may come from another checkout
 m = re.search(r'<meta name="ts-breaks" content="([^"]*)">', html)
 BREAKS = [__import__('html').unescape(x) for x in m.group(1).split('|')] if m else []
@@ -155,7 +158,7 @@ for p in D.paragraphs:
         p.add_run(parts[0].strip() + ' '); _uline_tab(p); p.add_run('   ' + parts[1].strip() + ' '); _uline_tab(p)
 leftover = [p.text for p in D.paragraphs if '\u27e6' in p.text]
 if leftover: raise SystemExit(f'writing-line markers left in the Word file: {leftover[:3]}')
-ARABIC = re.compile('[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
+ARABIC = re.compile('[\u0590-\u05FF\uFB1D-\uFB4F]' if HEB else '[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
 def _set(parent, tag, **attrs):
     for el in parent.findall(qn(tag)): parent.remove(el)
     e = OxmlElement(tag)
@@ -168,7 +171,7 @@ if AR:
         rpr = st.element.get_or_add_rPr()
         rf = rpr.find(qn('w:rFonts'))
         if rf is None: rf = OxmlElement('w:rFonts'); rpr.insert(0, rf)
-        rf.set(qn('w:cs'), 'Noto Naskh Arabic')
+        rf.set(qn('w:cs'), 'Noto Sans Hebrew' if HEB else 'Noto Naskh Arabic')
         if st.font.size: _set(rpr, 'w:szCs', val=str(int(st.font.size.pt * 2)))
     body = D.element.body
     for ppr_parent in body.iter(qn('w:p')):
@@ -184,7 +187,7 @@ if AR:
         if rpr.find(qn('w:rtl')) is None: rpr.append(OxmlElement('w:rtl'))
         lang = rpr.find(qn('w:lang'))
         if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
-        lang.set(qn('w:bidi'), 'ar-JO')
+        lang.set(qn('w:bidi'), 'he-IL' if HEB else 'ar-JO')
     for tbl in body.iter(qn('w:tbl')):
         pr = tbl.find(qn('w:tblPr'))
         if pr.find(qn('w:bidiVisual')) is None: pr.insert(1 if pr.find(qn('w:tblStyle')) is not None else 0, OxmlElement('w:bidiVisual'))
@@ -197,16 +200,16 @@ if AR:
         if rpr is not None:
             lang = rpr.find(qn('w:lang'))
             if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
-            lang.set(qn('w:bidi'), 'ar-JO')
-if A4:   # Word spelling and grammar checks in Italian or Spanish
+            lang.set(qn('w:bidi'), 'he-IL' if HEB else 'ar-JO')
+if A4 and not HEB:   # Word spelling and grammar checks in Italian, Spanish or French
     rpr = D.styles.element.find(qn('w:docDefaults') + '/' + qn('w:rPrDefault') + '/' + qn('w:rPr'))
     if rpr is not None:
         lang = rpr.find(qn('w:lang'))
         if lang is None: lang = OxmlElement('w:lang'); rpr.append(lang)
-        lang.set(qn('w:val'), 'it-IT' if IT else 'es-ES')
+        lang.set(qn('w:val'), 'it-IT' if IT else 'fr-FR' if FR else 'es-ES')
 cp = D.core_properties
-cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': ورقة المعلّم' if AR else ': scheda per l\u2019insegnante' if IT else ': ficha docente' if ES else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'ar' if AR else 'it-IT' if IT else 'es-ES' if ES else 'en-US'
-cp.comments = 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Scheda per l\u2019insegnante di Saving Planets. CC BY-SA 4.0.' if IT else 'Ficha docente de Saving Planets. CC BY-SA 4.0.' if ES else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
+cp.title = re.sub('<[^>]+>', '', title).strip('\u202a\u202c') + (': דף למורה' if HEB else ': ورقة المعلّم' if AR else ': scheda per l\u2019insegnante' if IT else ': ficha docente' if ES else ': fiche enseignant' if FR else ': teacher sheet'); cp.author = 'Saving Planets'; cp.language = 'he' if HEB else 'ar' if AR else 'it-IT' if IT else 'es-ES' if ES else 'fr-FR' if FR else 'en-US'
+cp.comments = 'דף למורה של Saving Planets. CC BY-SA 4.0.' if HEB else 'ورقة المعلّم من Saving Planets. CC BY-SA 4.0.' if AR else 'Fiche enseignant de Saving Planets. CC BY-SA 4.0.' if FR else 'Scheda per l\u2019insegnante di Saving Planets. CC BY-SA 4.0.' if IT else 'Ficha docente de Saving Planets. CC BY-SA 4.0.' if ES else 'Saving Planets teacher sheet. CC BY-SA 4.0.'
 D.save(out); os.unlink(tmp); os.unlink(raw)
 # Tidy the saved file with the standard library (no zip tool needed): drop directory entries, and replace the
 # picture-file path pandoc leaves in each picture's inner description (pic:cNvPr) with the real alt text (wp:docPr).

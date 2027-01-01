@@ -112,6 +112,36 @@
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
      "edition": "tes-it-docx",
      "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
@@ -121,8 +151,8 @@
     "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
     "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
     "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "OpenStuff": "pending (Chief of Staff): the Hebrew item (?p=25230) is still in moderation and was not public on Jan 1, 2027, so its file could not be checked. Once it can be opened, compare it with docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf (sha256 67fe898938c5ed4e6825f16517915ae3d73984e79c5641a586441821605b8448) and replace it if it differs. Not contacted.",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf (sha256 54ad796f0f262e53699fea073519fe89d7ed36ccc1492c4e26b59cd7cac69a65) and replace it if it differs. Not contacted.",
     "Tes": "replaced: 2026-12-30 HST, Tes 13743418 (https://www.tes.com/teaching-resource/resource-13743418); PDF 1022.87 KB (md5 efae8a01a80ccb196437c0d02f714617) and DOCX 21.42 KB (md5 d1221b169528a57863130982205b949c) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
     "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
     "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
@@ -1442,6 +1472,36 @@
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
      "edition": "tes-it-docx",
      "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
@@ -1451,8 +1511,8 @@
     "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
     "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
     "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "OpenStuff": "pending (Chief of Staff): the Hebrew item (?p=25230) is still in moderation and was not public on Jan 1, 2027, so its file could not be checked. Once it can be opened, compare it with docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf (sha256 67fe898938c5ed4e6825f16517915ae3d73984e79c5641a586441821605b8448) and replace it if it differs. Not contacted.",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf (sha256 54ad796f0f262e53699fea073519fe89d7ed36ccc1492c4e26b59cd7cac69a65) and replace it if it differs. Not contacted.",
     "Tes": "replaced: 2026-12-30 HST, Tes 13743418 (https://www.tes.com/teaching-resource/resource-13743418); PDF 1022.87 KB (md5 efae8a01a80ccb196437c0d02f714617) and DOCX 21.42 KB (md5 d1221b169528a57863130982205b949c) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
     "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
     "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
@@ -3447,6 +3507,36 @@
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
      "edition": "Arabic Tes DOCX",
      "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
