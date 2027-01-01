@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Quelle loi relie la pression, la masse volumique et la température de l’air ?",
+      "opts": [
+        "p = ρRT",
+        "p = RT/ρ",
+        "p = ½ρV²",
+        "p = ρgh"
+      ],
+      "ok": 0,
+      "why": "C’est la loi des gaz parfaits, l’équation d’état de l’air.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "De quoi dépend la vitesse du son dans l’air sec ?",
+      "opts": [
+        "de la masse volumique seule",
+        "de la pression",
+        "de la température",
+        "de la vitesse de vol"
+      ],
+      "ok": 2,
+      "why": "a = √(γRT), et γ et R sont fixes pour l’air sec.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Dans le modèle de la NASA, la température de 11 à 25 km est…",
+      "opts": [
+        "en baisse jusqu’à 0 K",
+        "constante",
+        "en hausse rapide",
+        "en baisse de 6.5 K/km"
+      ],
+      "ok": 1,
+      "why": "Le modèle maintient −56.46 °C dans toute la basse stratosphère.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "À masse volumique deux fois plus faible, la même portance avec les mêmes C<sub>L</sub> et surface demande une vitesse plus élevée d’un facteur…",
+      "opts": [
+        "1.25",
+        "4",
+        "√2",
+        "2"
+      ],
+      "ok": 2,
+      "why": "La portance varie comme ρV², donc V doit être multipliée par √2 = 1.41.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "De l’air est à 100 kPa et 300 K. Sa masse volumique est d’environ…",
+      "opts": [
+        "1.23 kg/m³",
+        "11.6 kg/m³",
+        "0.86 kg/m³",
+        "1.16 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 100 000/(287 × 300) = 1.16 kg/m³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Un avion à réaction vole à 240 m/s là où a = 300 m/s. Son nombre de Mach est…",
+      "opts": [
+        "0.72",
+        "1.25",
+        "0.60",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 240/300 = 0.80.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Pourquoi la pression baisse-t-elle avec l’altitude ?",
+      "opts": [
+        "L’air y est plus froid",
+        "Il y a moins d’air au-dessus",
+        "Le vent est plus fort",
+        "La gravité disparaît vite"
+      ],
+      "ok": 1,
+      "why": "La pression porte le poids de l’air situé au-dessus ; elle baisse donc avec ce poids.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "L’équation de l’hydrostatique pour l’air immobile est…",
+      "opts": [
+        "dp/dh = ρg",
+        "dp/dh = −ρV",
+        "dp/dh = RT",
+        "dp/dh = −ρg"
+      ],
+      "ok": 3,
+      "why": "Une couche d’air est soutenue par une pression un peu plus forte en dessous qu’au-dessus.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Un gradient thermique de 6.5 K/km signifie que sur 2 km la température baisse de…",
+      "opts": [
+        "6.5 K",
+        "26 K",
+        "3.25 K",
+        "13 K"
+      ],
+      "ok": 3,
+      "why": "6.5 × 2 = 13 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "La viscosité cinématique se définit par…",
+      "opts": [
+        "ν = μV",
+        "ν = μ/ρ",
+        "ν = ρ/μ",
+        "ν = μρ"
+      ],
+      "ok": 1,
+      "why": "C’est la viscosité divisée par la masse volumique, en m²/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Si la température absolue de l’air est multipliée par 4, la vitesse du son est multipliée par…",
+      "opts": [
+        "√2",
+        "4",
+        "2",
+        "16"
+      ],
+      "ok": 2,
+      "why": "a varie comme la racine carrée de T, et √4 = 2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Une température de 15 °C est la plus proche de…",
+      "opts": [
+        "273 K",
+        "315 K",
+        "258 K",
+        "288 K"
+      ],
+      "ok": 3,
+      "why": "Ajoutez 273.15 : 15 + 273.15 = 288.15 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Traiter l’air comme un milieu continu est raisonnable quand…",
+      "opts": [
+        "l’air n’a pas de viscosité",
+        "le libre parcours moyen est bien plus petit que le corps",
+        "l’écoulement est plus rapide que le son",
+        "la température est constante"
+      ],
+      "ok": 1,
+      "why": "Le nombre de Knudsen, libre parcours moyen divisé par la taille du corps, est alors bien inférieur à 1, et la pression et la masse volumique sont des moyennes sur un grand nombre de molécules.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "À pression constante, l’air qui se réchauffe devient…",
+      "opts": [
+        "moins dense",
+        "incompressible",
+        "plus visqueux mais tout aussi dense",
+        "plus dense"
+      ],
+      "ok": 0,
+      "why": "ρ = p/(RT), donc la masse volumique baisse quand T augmente.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "À 11 km, quelle part de sa valeur au niveau de la mer la masse volumique de l’air représente-t-elle à peu près ?",
+      "opts": [
+        "3 %",
+        "30 %",
+        "50 %",
+        "70 %"
+      ],
+      "ok": 1,
+      "why": "Le modèle de la NASA donne 0.3652 kg/m³ contre 1.225 kg/m³, soit 29.8 %.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Une vitesse de 100 nœuds vaut environ…",
+      "opts": [
+        "100 m/s",
+        "44.7 m/s",
+        "51.4 m/s",
+        "194 m/s"
+      ],
+      "ok": 2,
+      "why": "100 × 0.514444 = 51.4 m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "À la même vitesse vraie, le nombre de Mach d’un avion dans un air plus froid est…",
+      "opts": [
+        "plus élevé",
+        "le même",
+        "nul",
+        "plus faible"
+      ],
+      "ok": 0,
+      "why": "L’air plus froid a une vitesse du son plus faible ; V/a est donc plus grand.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Quelle grandeur mesure le frottement interne d’un fluide ?",
+      "opts": [
+        "La viscosité",
+        "La pression",
+        "Le nombre de Mach",
+        "Masse volumique"
+      ],
+      "ok": 0,
+      "why": "La viscosité fixe la contrainte de cisaillement entre des couches qui se déplacent à des vitesses différentes.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "À vitesse et coefficient de traînée fixes, la traînée parasite à 30 % de la masse volumique au niveau de la mer vaut…",
+      "opts": [
+        "30 % de sa valeur au niveau de la mer",
+        "inchangée",
+        "9 % de sa valeur au niveau de la mer",
+        "70 % de sa valeur au niveau de la mer"
+      ],
+      "ok": 0,
+      "why": "La traînée vaut ½ρV²SC<sub>D</sub> ; elle est donc proportionnelle à ρ quand le reste est fixe.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propriétés des fluides et atmosphère standard",
+      "q": "Pourquoi voler en croisière dans l’air raréfié ne réduit-il pas toutes les formes de traînée ?",
+      "opts": [
+        "La viscosité devient nulle dans l’air raréfié",
+        "La vitesse du son augmente",
+        "La traînée induite augmente quand la même portance demande un C<sub>L</sub> plus élevé",
+        "Le poids de l’avion augmente"
+      ],
+      "ok": 2,
+      "why": "Pour la même aile à vitesse et portance données, la traînée induite varie comme 1/ρ, alors que la traînée parasite varie comme ρ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Loi des gaz parfaits pour l’air",
+      "b": "p = ρRT, avec R = 287 J/(kg·K)."
+    },
+    {
+      "f": "Vitesse du son",
+      "b": "a = √(γRT), avec T en kelvins."
+    },
+    {
+      "f": "Le nombre de Mach",
+      "b": "M = V/a."
+    },
+    {
+      "f": "Équation de l’hydrostatique",
+      "b": "dp/dh = −ρg."
+    },
+    {
+      "f": "Gradient thermique dans la troposphère",
+      "b": "Environ 6.5 K par kilomètre."
+    },
+    {
+      "f": "Viscosité cinématique",
+      "b": "ν = μ/ρ, en m²/s."
+    },
+    {
+      "f": "γ de l’air sec",
+      "b": "1.4."
+    },
+    {
+      "f": "Masse volumique au niveau de la mer",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Pression au niveau de la mer",
+      "b": "101 325 Pa."
+    },
+    {
+      "f": "Température au niveau de la mer",
+      "b": "288.15 K, soit 15 °C."
+    },
+    {
+      "f": "Vitesse du son au niveau de la mer",
+      "b": "340.3 m/s."
+    },
+    {
+      "f": "Masse volumique à 11 km",
+      "b": "0.3652 kg/m³ dans le modèle de la NASA, environ 30 % de la valeur au niveau de la mer."
+    },
+    {
+      "f": "Degrés Celsius en kelvins",
+      "b": "Ajoutez 273.15."
+    },
+    {
+      "f": "1 nœud",
+      "b": "0.514444 m/s."
+    },
+    {
+      "f": "Milieu continu",
+      "b": "L’air traité comme une matière sans grain. Valable quand le libre parcours moyen est bien plus petit que le corps."
+    },
+    {
+      "f": "Troposphère",
+      "b": "La couche qui va du sol à environ 11 km."
+    },
+    {
+      "f": "Même portance, air plus raréfié",
+      "b": "Volez plus vite d’un facteur √(ρ₁/ρ₂), à C<sub>L</sub> et surface égaux."
+    },
+    {
+      "f": "Traînée parasite et masse volumique",
+      "b": "Proportionnelle à ρ à vitesse et C<sub>D</sub> fixes."
+    },
+    {
+      "f": "Traînée induite et masse volumique",
+      "b": "Proportionnelle à 1/ρ pour la même aile à vitesse et portance fixes."
+    },
+    {
+      "f": "Pourquoi la pression baisse avec l’altitude",
+      "b": "Il y a moins d’air à soutenir au-dessus."
+    }
+  ]
+}

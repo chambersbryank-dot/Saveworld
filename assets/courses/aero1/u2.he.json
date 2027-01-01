@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "בזרימה תמידית, בלתי דחיסה וחסרת צמיגות, ללא שינוי גובה, הלחץ הכולל שווה ל…",
+      "opts": [
+        "⁦p − ½ρV²⁩",
+        "⁦½ρV²⁩ בלבד",
+        "⁦p + ½ρV²⁩",
+        "⁦ρRT⁩"
+      ],
+      "ok": 2,
+      "why": "הלחץ הכולל הוא הלחץ הסטטי ועוד הלחץ הדינמי.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "הפתח של צינור פיטו הפונה אל הזרימה מודד את…",
+      "opts": [
+        "צפיפות האוויר",
+        "הלחץ הסטטי",
+        "הלחץ הכולל",
+        "טמפרטורת האוויר"
+      ],
+      "ok": 2,
+      "why": "האוויר נעצר בפתח, ולכן הלחץ שלו עולה עד לערך הכולל.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "הכפלת מהירות האוויר באותה צפיפות מכפילה את הלחץ הדינמי פי…",
+      "opts": [
+        "⁦√2⁩",
+        "⁦8⁩",
+        "⁦4⁩",
+        "⁦2⁩"
+      ],
+      "ok": 2,
+      "why": "⁦q = ½ρV²⁩, ו־⁦2² = 4⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "בזרימה תמידית, חסרת צמיגות, בלתי דחיסה ואופקית, הערך של C<sub>p</sub> בנקודת סטגנציה הוא…",
+      "opts": [
+        "⁦0⁩",
+        "⁦2⁩",
+        "⁦−1⁩",
+        "⁦1⁩"
+      ],
+      "ok": 3,
+      "why": "שם ⁦V = 0⁩, ולכן ⁦C<sub>p</sub> = 1 − 0 = 1⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "איזה מהתנאים האלה אינו דרוש כדי ש־⁦p + ½ρV²⁩ יהיה קבוע לאורך קו זרם אופקי?",
+      "opts": [
+        "צפיפות קבועה",
+        "מהירות על־קולית",
+        "חיכוך זניח",
+        "זרימה תמידית"
+      ],
+      "ok": 1,
+      "why": "זרימה על־קולית מפרה את תנאי הצפיפות הקבועה; שלושת התנאים האחרים דרושים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "צינור פיטו־סטטי בגובה פני הים מראה ⁦245 Pa⁩ בזרימה במהירות נמוכה. המהירות היא…",
+      "opts": [
+        "⁦20 m/s⁩",
+        "⁦40 m/s⁩",
+        "⁦14 m/s⁩",
+        "⁦200 m/s⁩"
+      ],
+      "ok": 0,
+      "why": "⁦V = √(2 × 245/1.225) = 20 m/s.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "איזו מהירות אוויר היא הקריאה הגולמית של המכשיר?",
+      "opts": [
+        "מהירות אוויר נמדדת",
+        "מהירות אוויר אמיתית",
+        "מהירות אוויר מכוילת",
+        "מהירות אוויר שקולה"
+      ],
+      "ok": 0,
+      "why": "שלוש האחרות מתקבלות ממנה בהוספת התיקונים אחד אחרי השני.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "מהירות אוויר מכוילת היא קריאת המכשיר לאחר תיקון עבור…",
+      "opts": [
+        "שגיאות מכשיר ומיקום",
+        "דחיסות",
+        "צפיפות אוויר נמוכה",
+        "הרוח"
+      ],
+      "ok": 0,
+      "why": "הדחיסות והצפיפות נכנסות בהמשך, במהירות השקולה ובמהירות האמיתית.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "מהירות אוויר שקולה שונה ממהירות אוויר מכוילת בתיקון עבור…",
+      "opts": [
+        "שגיאת מיקום",
+        "צפיפות האוויר",
+        "מהירות הרוח",
+        "דחיסות"
+      ],
+      "ok": 3,
+      "why": "במהירות נמוכה ובגובה נמוך התיקון הזה קטן מאוד.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "בגובה רב, מהירות האוויר האמיתית לעומת המהירות השקולה היא…",
+      "opts": [
+        "גבוהה יותר",
+        "אפס",
+        "נמוכה יותר",
+        "שווה לה תמיד"
+      ],
+      "ok": 0,
+      "why": "⁦V<sub>true</sub> = V<sub>e</sub>√(ρ<sub>SL</sub>/ρ)⁩, ו־ρ נמוכה מערכה בגובה פני הים.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "אוויר מאיץ מ־10 ל־⁦20 m/s⁩ בתעלה אופקית ב־⁦1.225 kg/m³⁩. ללא הפסדים, הלחץ…",
+      "opts": [
+        "עולה ב־⁦184 Pa⁩",
+        "יורד ב־⁦61 Pa⁩",
+        "נשאר זהה",
+        "יורד ב־⁦184 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦Δp = ½ × 1.225 × (400 − 100) = 183.75 Pa⁩, ובעיגול ⁦184 Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "תעלה נצרת לשליש משטח החתך שלה בזרימה בלתי דחיסה. המהירות נעשית…",
+      "opts": [
+        "גדולה פי ⁦√3⁩",
+        "גדולה פי 9",
+        "⁦1/3⁩ מערכה הקודם",
+        "גדולה פי 3"
+      ],
+      "ok": 3,
+      "why": "רציפות: ⁦A₁V₁ = A₂V₂⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "בזרימה תמידית, חסרת צמיגות, בלתי דחיסה ואופקית עם לחץ כולל אחד, הערך של C<sub>p</sub> במקום שבו המהירות המקומית כפולה מ־⁦V∞⁩ הוא…",
+      "opts": [
+        "⁦−1⁩",
+        "⁦−4⁩",
+        "⁦−3⁩",
+        "⁦3⁩"
+      ],
+      "ok": 2,
+      "why": "⁦C<sub>p</sub> = 1 − 2² = −3.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "נשיפה מעל רצועת נייר גורמת לה לעלות. ההדגמה הזאת מראה בעיקר…",
+      "opts": [
+        "גל הלם",
+        "בדיקה מדויקת של משוואת ברנולי",
+        "סילון שנצמד למשטח מעוקל ופונה איתו",
+        "זמני מעבר שווים"
+      ],
+      "ok": 2,
+      "why": "לסילון ולאוויר העומד בחדר יש לחצים כוללים שונים, ולכן אי אפשר להפעיל את ברנולי ביניהם.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "למה נוסחת פיטו למהירות נמוכה נכשלת ב־⁦M = 0.85⁩?",
+      "opts": [
+        "הלחץ הדינמי הוא אפס",
+        "האוויר נדחס כשהוא נעצר",
+        "לאוויר אין צמיגות",
+        "הצינור לא יכול לפנות אל הזרימה"
+      ],
+      "ok": 1,
+      "why": "במצב כזה ⁦p₀ − p⁩ גדול מ־⁦½ρV²⁩, ודרוש הקשר האיזנטרופי.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "מנומטר מלא במים מראה ⁦100 mm⁩ בין שני פתחי לחץ באותו גובה. אם מזניחים את משקל האוויר, הפרש הלחצים הוא בערך…",
+      "opts": [
+        "⁦98.1 Pa⁩",
+        "⁦9810 Pa⁩",
+        "⁦100 Pa⁩",
+        "⁦981 Pa⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1000 × 9.81 × 0.100 = 981 Pa.⁩",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "ללחץ דינמי יש יחידות של…",
+      "opts": [
+        "לחץ",
+        "מהירות",
+        "כוח",
+        "הספק"
+      ],
+      "ok": 0,
+      "why": "היחידות של ⁦½ρV²⁩ הן ⁦(kg/m³)(m²/s²) = N/m² = Pa⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "ההסבר לעילוי לפי זמני מעבר שווים שגוי כי…",
+      "opts": [
+        "המשטח התחתון תמיד שטוח",
+        "שום דבר לא גורם לשני הזרמים להגיע יחד",
+        "אוויר לא יכול לעבור מעל כנף",
+        "העילוי לא תלוי במהירות"
+      ],
+      "ok": 1,
+      "why": "מדידות מראות שהזרם העליון מגיע ראשון לשפת הזרימה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "ב־⁦1/4⁩ מהצפיפות ובמספר מאך נמוך, אותו לחץ דינמי דורש מהירות…",
+      "opts": [
+        "קטנה פי 2",
+        "גדולה פי 2",
+        "גדולה פי 16",
+        "גדולה פי 4"
+      ],
+      "ok": 1,
+      "why": "⁦ρV²⁩ לא משתנה, ולכן V גדלה פי ⁦√4 = 2⁩.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "סטטיקה של זורמים, משוואת ברנולי ומדידת מהירות אוויר",
+      "q": "פתח לחץ סטטי בדופן של תעלה מודד את…",
+      "opts": [
+        "הלחץ הכולל",
+        "הלחץ שיש לאוויר הנע",
+        "המהירות ישירות",
+        "הלחץ הדינמי"
+      ],
+      "ok": 1,
+      "why": "הפתח שלו מיושר עם הדופן, ולכן הוא לא עוצר את הזרימה.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "ברנולי, זרימה אופקית",
+      "b": "⁦p + ½ρV² = p₀⁩: תמידית, חסרת צמיגות, בלתי דחיסה, ללא עבודה."
+    },
+    {
+      "f": "לחץ דינמי",
+      "b": "⁦q = ½ρV².⁩"
+    },
+    {
+      "f": "נוסחת פיטו למהירות נמוכה",
+      "b": "⁦V = √(2(p₀ − p)/ρ)⁩, עבור M קטן מ־0.3 בערך."
+    },
+    {
+      "f": "רציפות בתעלה",
+      "b": "⁦A₁V₁ = A₂V₂⁩ בזרימה בלתי דחיסה."
+    },
+    {
+      "f": "ונטורי",
+      "b": "שטח קטן יותר, מהירות גבוהה יותר, לחץ נמוך יותר."
+    },
+    {
+      "f": "מקדם הלחץ",
+      "b": "⁦C<sub>p</sub> = (p − p∞)/q∞.⁩"
+    },
+    {
+      "f": "C<sub>p</sub> מתוך המהירות",
+      "b": "⁦1 − (V/V∞)²⁩, בזרימה תמידית, חסרת צמיגות, בלתי דחיסה ואופקית עם לחץ כולל אחד."
+    },
+    {
+      "f": "C<sub>p</sub> בנקודת סטגנציה",
+      "b": "1 בזרימה תמידית, חסרת צמיגות, בלתי דחיסה ואופקית."
+    },
+    {
+      "f": "מהירות אוויר נמדדת",
+      "b": "מה שהמכשיר מראה."
+    },
+    {
+      "f": "מהירות אוויר מכוילת",
+      "b": "מהירות אוויר נמדדת לאחר תיקון שגיאות מכשיר ומיקום."
+    },
+    {
+      "f": "מהירות אוויר שקולה",
+      "b": "מהירות אוויר מכוילת לאחר תיקון הדחיסות."
+    },
+    {
+      "f": "מהירות אוויר אמיתית",
+      "b": "⁦V<sub>e</sub>√(ρ<sub>SL</sub>/ρ).⁩"
+    },
+    {
+      "f": "לחץ סטטי",
+      "b": "הלחץ שמרגישים כשנעים עם האוויר."
+    },
+    {
+      "f": "לחץ כולל",
+      "b": "הלחץ כשהאוויר מובא למנוחה ללא הפסדים."
+    },
+    {
+      "f": "מנומטר",
+      "b": "⁦Δp = ρ<sub>liquid</sub> g h⁩ בין פתחי לחץ באותו גובה, בהזנחת משקל האוויר."
+    },
+    {
+      "f": "צינור פיטו במספר מאך גבוה",
+      "b": "תת־קולי: ⁦p₀ − p⁩ גדול מ־⁦½ρV²⁩, ולכן השתמשו בקשר האיזנטרופי. על־קולי: תקנו גם עבור גל ההלם שלפני הצינור."
+    },
+    {
+      "f": "הכפלת המהירות",
+      "b": "הלחץ הדינמי גדול פי 4."
+    },
+    {
+      "f": "זמן מעבר שווה",
+      "b": "מיתוס: הזרם העליון מגיע ראשון."
+    },
+    {
+      "f": "הדגמת רצועת הנייר",
+      "b": "מראה סילון שפונה עם משטח מעוקל, לא הוכחה של ברנולי."
+    },
+    {
+      "f": "פתח לחץ סטטי",
+      "b": "חור קטן המיושר עם הדופן."
+    }
+  ]
+}

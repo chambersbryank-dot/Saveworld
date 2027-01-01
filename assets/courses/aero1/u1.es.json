@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "¿Qué ley relaciona la presión, la densidad y la temperatura del aire?",
+      "opts": [
+        "p = ρRT",
+        "p = RT/ρ",
+        "p = ½ρV²",
+        "p = ρgh"
+      ],
+      "ok": 0,
+      "why": "Es la ley de los gases ideales, la ecuación de estado del aire.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "¿De qué depende la velocidad del sonido en aire seco?",
+      "opts": [
+        "solo de la densidad",
+        "de la presión",
+        "de la temperatura",
+        "de la velocidad de vuelo"
+      ],
+      "ok": 2,
+      "why": "a = √(γRT), y γ y R son fijos para el aire seco.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "En el modelo de la NASA, la temperatura entre 11 y 25 km se mantiene…",
+      "opts": [
+        "en descenso hasta 0 K",
+        "constante",
+        "en rápido aumento",
+        "en descenso de 6.5 K/km"
+      ],
+      "ok": 1,
+      "why": "El modelo mantiene −56.46 °C en toda la baja estratosfera.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Con la mitad de densidad, la misma sustentación con el mismo C<sub>L</sub> y la misma superficie exige una velocidad mayor por un factor de…",
+      "opts": [
+        "1.25",
+        "4",
+        "√2",
+        "2"
+      ],
+      "ok": 2,
+      "why": "La sustentación varía como ρV², así que V debe multiplicarse por √2 = 1.41.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "El aire está a 100 kPa y 300 K. Su densidad es de unos…",
+      "opts": [
+        "1.23 kg/m³",
+        "11.6 kg/m³",
+        "0.86 kg/m³",
+        "1.16 kg/m³"
+      ],
+      "ok": 3,
+      "why": "ρ = 100 000/(287 × 300) = 1.16 kg/m³.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Un reactor vuela a 240 m/s donde a = 300 m/s. Su número de Mach es…",
+      "opts": [
+        "0.72",
+        "1.25",
+        "0.60",
+        "0.80"
+      ],
+      "ok": 3,
+      "why": "M = V/a = 240/300 = 0.80.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "¿Por qué baja la presión con la altitud?",
+      "opts": [
+        "Allí el aire es más frío",
+        "Hay menos aire por encima",
+        "El viento es más fuerte",
+        "La gravedad desaparece pronto"
+      ],
+      "ok": 1,
+      "why": "La presión sostiene el peso del aire de encima, así que baja cuando baja ese peso.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "La ecuación hidrostática para el aire en reposo es…",
+      "opts": [
+        "dp/dh = ρg",
+        "dp/dh = −ρV",
+        "dp/dh = RT",
+        "dp/dh = −ρg"
+      ],
+      "ok": 3,
+      "why": "Una capa de aire se sostiene porque la presión es algo mayor debajo que encima.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Un gradiente térmico de 6.5 K/km significa que en 2 km la temperatura baja…",
+      "opts": [
+        "6.5 K",
+        "26 K",
+        "3.25 K",
+        "13 K"
+      ],
+      "ok": 3,
+      "why": "6.5 × 2 = 13 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "La viscosidad cinemática se define como…",
+      "opts": [
+        "ν = μV",
+        "ν = μ/ρ",
+        "ν = ρ/μ",
+        "ν = μρ"
+      ],
+      "ok": 1,
+      "why": "Es la viscosidad dividida por la densidad, en m²/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Si la temperatura absoluta del aire se multiplica por 4, la velocidad del sonido se multiplica por…",
+      "opts": [
+        "√2",
+        "4",
+        "2",
+        "16"
+      ],
+      "ok": 2,
+      "why": "a varía como la raíz cuadrada de T, y √4 = 2.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Una temperatura de 15 °C es más cercana a…",
+      "opts": [
+        "273 K",
+        "315 K",
+        "258 K",
+        "288 K"
+      ],
+      "ok": 3,
+      "why": "Suma 273.15: 15 + 273.15 = 288.15 K.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Tratar el aire como un medio continuo es razonable cuando…",
+      "opts": [
+        "el aire no tiene viscosidad",
+        "el recorrido libre medio es mucho menor que el cuerpo",
+        "el flujo es más rápido que el sonido",
+        "la temperatura es constante"
+      ],
+      "ok": 1,
+      "why": "El número de Knudsen, recorrido libre medio dividido por el tamaño del cuerpo, es entonces mucho menor que 1, y la presión y la densidad son promedios sobre muchas moléculas.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "A presión constante, el aire que se calienta se vuelve…",
+      "opts": [
+        "menos denso",
+        "incompresible",
+        "más viscoso pero igual de denso",
+        "más denso"
+      ],
+      "ok": 0,
+      "why": "ρ = p/(RT), así que la densidad baja cuando T sube.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "A 11 km, ¿qué parte de su valor al nivel del mar es, más o menos, la densidad del aire?",
+      "opts": [
+        "3 %",
+        "30 %",
+        "50 %",
+        "70 %"
+      ],
+      "ok": 1,
+      "why": "El modelo de la NASA da 0.3652 kg/m³ frente a 1.225 kg/m³, es decir, 29.8 %.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "Una velocidad de 100 nudos es de unos…",
+      "opts": [
+        "100 m/s",
+        "44.7 m/s",
+        "51.4 m/s",
+        "194 m/s"
+      ],
+      "ok": 2,
+      "why": "100 × 0.514444 = 51.4 m/s.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "A la misma velocidad verdadera, el número de Mach de un avión en aire más frío es…",
+      "opts": [
+        "mayor",
+        "el mismo",
+        "cero",
+        "menor"
+      ],
+      "ok": 0,
+      "why": "El aire más frío tiene menor velocidad del sonido, así que V/a es mayor.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "¿Qué magnitud mide el rozamiento interno de un fluido?",
+      "opts": [
+        "La viscosidad",
+        "La presión",
+        "El número de Mach",
+        "Densidad"
+      ],
+      "ok": 0,
+      "why": "La viscosidad fija el esfuerzo cortante entre capas que se mueven a velocidades distintas.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "A velocidad y coeficiente de resistencia fijos, la resistencia parásita con el 30 % de la densidad al nivel del mar es…",
+      "opts": [
+        "30 % de su valor al nivel del mar",
+        "igual que antes",
+        "9 % de su valor al nivel del mar",
+        "70 % de su valor al nivel del mar"
+      ],
+      "ok": 0,
+      "why": "La resistencia es ½ρV²SC<sub>D</sub>, así que es proporcional a ρ cuando lo demás es fijo.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    },
+    {
+      "type": "mc",
+      "topic": "Propiedades de los fluidos y la atmósfera estándar",
+      "q": "¿Por qué volar en crucero en aire poco denso no reduce todos los tipos de resistencia?",
+      "opts": [
+        "La viscosidad se anula en el aire poco denso",
+        "La velocidad del sonido aumenta",
+        "La resistencia inducida aumenta cuando la misma sustentación exige un C<sub>L</sub> mayor",
+        "El peso del avión aumenta"
+      ],
+      "ok": 2,
+      "why": "Para la misma ala a una velocidad y sustentación dadas, la resistencia inducida varía como 1/ρ, mientras que la parásita varía como ρ.",
+      "src": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+      "srcName": "NASA Glenn: Earth atmosphere model"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Ley de los gases ideales para el aire",
+      "b": "p = ρRT, con R = 287 J/(kg·K)."
+    },
+    {
+      "f": "Velocidad del sonido",
+      "b": "a = √(γRT), con T en kelvin."
+    },
+    {
+      "f": "El número de Mach",
+      "b": "M = V/a."
+    },
+    {
+      "f": "Ecuación hidrostática",
+      "b": "dp/dh = −ρg."
+    },
+    {
+      "f": "Gradiente térmico en la troposfera",
+      "b": "Unos 6.5 K por cada kilómetro."
+    },
+    {
+      "f": "Viscosidad cinemática",
+      "b": "ν = μ/ρ, en m²/s."
+    },
+    {
+      "f": "γ del aire seco",
+      "b": "1.4."
+    },
+    {
+      "f": "Densidad al nivel del mar",
+      "b": "1.225 kg/m³."
+    },
+    {
+      "f": "Presión al nivel del mar",
+      "b": "101 325 Pa."
+    },
+    {
+      "f": "Temperatura al nivel del mar",
+      "b": "288.15 K, es decir, 15 °C."
+    },
+    {
+      "f": "Velocidad del sonido al nivel del mar",
+      "b": "340.3 m/s."
+    },
+    {
+      "f": "Densidad a 11 km",
+      "b": "0.3652 kg/m³ en el modelo de la NASA, cerca del 30 % del valor al nivel del mar."
+    },
+    {
+      "f": "De Celsius a kelvin",
+      "b": "Suma 273.15."
+    },
+    {
+      "f": "1 nudo",
+      "b": "0.514444 m/s."
+    },
+    {
+      "f": "Medio continuo",
+      "b": "El aire tratado como un material sin granos. Vale cuando el recorrido libre medio es mucho menor que el cuerpo."
+    },
+    {
+      "f": "Troposfera",
+      "b": "La capa que va del suelo a unos 11 km."
+    },
+    {
+      "f": "Misma sustentación, aire menos denso",
+      "b": "Vuela más rápido por un factor √(ρ₁/ρ₂), con el mismo C<sub>L</sub> y la misma superficie."
+    },
+    {
+      "f": "Resistencia parásita y densidad",
+      "b": "Proporcional a ρ con velocidad y C<sub>D</sub> fijos."
+    },
+    {
+      "f": "Resistencia inducida y densidad",
+      "b": "Proporcional a 1/ρ para la misma ala con velocidad y sustentación fijas."
+    },
+    {
+      "f": "Por qué baja la presión con la altura",
+      "b": "Hay menos aire que sostener por encima."
+    }
+  ]
+}

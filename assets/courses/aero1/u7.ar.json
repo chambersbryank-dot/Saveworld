@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "معامل السحب المستحث لجناح هو…",
+      "opts": [
+        "⁦C<sub>L</sub>²/(πeAR)⁩",
+        "⁦πeAR/C<sub>L</sub>²⁩",
+        "⁦C<sub>L</sub>/(πeAR)⁩",
+        "⁦C<sub>L</sub>²AR⁩"
+      ],
+      "ok": 0,
+      "why": "يزداد مع مربع معامل الرفع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "عند C<sub>L</sub> وe نفسيهما، مضاعفة النسبة الباعية تغيّر C<sub>Di</sub> بعامل…",
+      "opts": [
+        "⁦4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦1/4⁩"
+      ],
+      "ok": 2,
+      "why": "يتناسب C<sub>Di</sub> مع ⁦1/AR⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "لجناح مستوٍ بباع ورفع معلومين، يأتي أدنى سحب مستحث من توزيع رفع…",
+      "opts": [
+        "مستطيل",
+        "مثلثي",
+        "محمّل عند الطرفين",
+        "إهليلجي"
+      ],
+      "ok": 3,
+      "why": "يعطي التحميل الإهليلجي الانحراف الهابط نفسه على امتداد الباع كله.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "تُعرَّف النسبة الباعية بأنها…",
+      "opts": [
+        "⁦S/b⁩",
+        "⁦c/b⁩",
+        "⁦b/S⁩",
+        "⁦b²/S⁩"
+      ],
+      "ok": 3,
+      "why": "مربع الباع مقسومًا على مساحة الجناح.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "يأتي الانحراف الهابط خلف جناح رافع من…",
+      "opts": [
+        "عادم المحركات",
+        "وزن الهواء",
+        "الدوامات الخلفية",
+        "احتكاك السطح"
+      ],
+      "ok": 2,
+      "why": "تدفع الدوامات الهواء بين الطرفين إلى أسفل.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "لجناح باع ⁦20 m⁩ ومساحة ⁦40 m²⁩. نسبته الباعية هي…",
+      "opts": [
+        "⁦2⁩",
+        "⁦10⁩",
+        "⁦20⁩",
+        "⁦0.5⁩"
+      ],
+      "ok": 1,
+      "why": "⁦20²/40 = 10.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "مقارنة بمقطعها، يكون لجناح محدود ميل رفع…",
+      "opts": [
+        "أقل",
+        "أعلى",
+        "سالبًا",
+        "نفسه"
+      ],
+      "ok": 0,
+      "why": "يقلل الانحراف الهابط زاوية الهجوم الفعالة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "جناح بتحميل إهليلجي و⁦AR = 10⁩ و⁦C<sub>L</sub> = 1.0⁩ له C<sub>Di</sub> نحو…",
+      "opts": [
+        "⁦0.32⁩",
+        "⁦0.0032⁩",
+        "⁦0.10⁩",
+        "⁦0.032⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/(π × 10) = 0.0318.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "لجناح واحد في طيران أفقي مستقر عند ثبات الوزن وكثافة الهواء، يكون السحب المستحث أكبر عند…",
+      "opts": [
+        "سرعة عالية",
+        "سرعة منخفضة",
+        "سرعة الصوت",
+        "أي سرعة، لأنها ثابتة"
+      ],
+      "ok": 1,
+      "why": "يحتاج الطيران الأبطأ إلى C<sub>L</sub> أعلى، ويتناسب D<sub>i</sub> مع ⁦1/V²⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "كفاءة الباع e لجناح مستوٍ بتحميل إهليلجي تساوي…",
+      "opts": [
+        "⁦1⁩",
+        "⁦0⁩",
+        "⁦π⁩",
+        "⁦AR⁩"
+      ],
+      "ok": 0,
+      "why": "تعطي التحميلات المستوية الأخرى e أقل من 1.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "يكون معامل أوزوالد في قطبية السحب عادة أقل من كفاءة الباع لأنه يشمل أيضًا…",
+      "opts": [
+        "وزن الجناح",
+        "سرعة الصوت",
+        "دفع المحركات",
+        "سحب لزج يزداد مع الرفع"
+      ],
+      "ok": 3,
+      "why": "يُكتبان كلاهما e، لذا تحقق أيهما تقصده المصدر.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "تعمل نظرية الخط الرافع أفضل ما يكون …",
+      "opts": [
+        "لأجنحة منهارة",
+        "لأجنحة قصيرة جدًا وممتلئة",
+        "لأجنحة بسرعة فوق صوتية",
+        "لأجنحة مستقيمة بنسبة باعية متوسطة إلى عالية"
+      ],
+      "ok": 3,
+      "why": "تعامل كل مقطع على أنه شبه ثنائي الأبعاد.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "يظهر السحب المستحث حتى من دون لزوجة لأن…",
+      "opts": [
+        "يلتصق الهواء بالجناح",
+        "سطح الجناح خشن",
+        "يميل الانحراف الهابط الرفع إلى الخلف",
+        "تتشكل موجة صدمة"
+      ],
+      "ok": 2,
+      "why": "يعطي الميل للقوة مركبة على امتداد مسار الطيران.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "للتحميل الإهليلجي، تكون الزاوية المستحثة…",
+      "opts": [
+        "⁦C<sub>L</sub>/(πAR)⁩",
+        "⁦πAR/C<sub>L</sub>⁩",
+        "⁦C<sub>L</sub> AR⁩",
+        "⁦C<sub>L</sub>²/(πAR)⁩"
+      ],
+      "ok": 0,
+      "why": "بالراديان، وهي نفسها على امتداد الباع كله.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "يمكن للجنيحات الطرفية أن تخفض السحب المستحث. ما تكلفة إضافتها؟",
+      "opts": [
+        "ميل رفع أصغر",
+        "وزن إضافي وسحب احتكاك",
+        "فقدان كل دوامات الجناح",
+        "سرعة صوت أقل"
+      ],
+      "ok": 1,
+      "why": "يجب أن يكون المكسب أكبر من هذه التكاليف في الرحلات التي تقوم بها الطائرة.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "عند ثبات الرفع والباع وe، الطيران بضعف الضغط الديناميكي يغيّر قوة السحب المستحث بعامل…",
+      "opts": [
+        "⁦1/4⁩",
+        "⁦2⁩",
+        "⁦1/2⁩",
+        "⁦4⁩"
+      ],
+      "ok": 2,
+      "why": "⁦D<sub>i</sub> = L²/(qπeb²)⁩، لذا تتناسب مع ⁦1/q⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "تتشكل الدوامات الخلفية عند الطرفين لأن الهواء يجري…",
+      "opts": [
+        "من حافة الخلف إلى حافة الأمام",
+        "من السطح السفلي إلى السطح العلوي حول الطرف",
+        "من السطح العلوي إلى السطح السفلي",
+        "إلى الخلف مباشرة فقط"
+      ],
+      "ok": 1,
+      "why": "الضغط تحت الجناح أعلى منه فوقه.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "رفع C<sub>L</sub> من 0.4 إلى 0.8 عند AR وe نفسيهما يضرب C<sub>Di</sub> في…",
+      "opts": [
+        "⁦2⁩",
+        "⁦4⁩",
+        "⁦1/2⁩",
+        "⁦8⁩"
+      ],
+      "ok": 1,
+      "why": "يتناسب C<sub>Di</sub> مع ⁦C<sub>L</sub>²⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "لمعرفة كم من السحب المستحث يوفره باع أطول، قارن جناحين لهما نفس…",
+      "opts": [
+        "الرفع والضغط الديناميكي وe",
+        "سرعة الانهيار فقط",
+        "عدد المحركات",
+        "اللون وتشطيب السطح"
+      ],
+      "ok": 0,
+      "why": "عندئذ تتغير ⁦D<sub>i</sub> = L²/(qπeb²)⁩ مع الباع b فقط. ويعتمد السحب الكلي أيضًا على الاحتكاك وسحب الشكل والوزن الإضافي للجناح الأطول.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    },
+    {
+      "type": "mc",
+      "topic": "الأجنحة المحدودة والسحب المستحث",
+      "q": "تستخدم الأجنحة المدعمة دعامات أساسًا لكي يكون الجناح…",
+      "opts": [
+        "أقصر وأسمك",
+        "مائلًا إلى الأمام",
+        "أطول وأرفع",
+        "أثقل"
+      ],
+      "ok": 2,
+      "why": "تحمل الدعامة جزءًا من حمل الانحناء.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/",
+      "srcName": "NASA Glenn: Induced drag coefficient"
+    }
+  ],
+  "cards": [
+    {
+      "f": "معامل السحب المستحث",
+      "b": "⁦C<sub>L</sub>²/(πeAR).⁩"
+    },
+    {
+      "f": "النسبة الباعية للجناح",
+      "b": "⁦AR = b²/S.⁩"
+    },
+    {
+      "f": "الزاوية المستحثة، تحميل إهليلجي",
+      "b": "⁦α<sub>i</sub> = C<sub>L</sub>/(πAR)⁩، بالراديان."
+    },
+    {
+      "f": "ميل رفع الجناح المحدود",
+      "b": "نحو ⁦a₀/(1 + a₀/(πeAR))⁩."
+    },
+    {
+      "f": "تحميل إهليلجي",
+      "b": "انحراف هابط منتظم و⁦e = 1⁩."
+    },
+    {
+      "f": "كفاءة الباع",
+      "b": "⁦e ≤ 1⁩ لجناح مستوٍ."
+    },
+    {
+      "f": "معامل أوزوالد",
+      "b": "قيمة e في قطبية السحب؛ وتشمل السحب اللزج الذي يزداد مع الرفع."
+    },
+    {
+      "f": "سبب الانحراف الهابط",
+      "b": "الدوامات الخلفية."
+    },
+    {
+      "f": "الدوامات الخلفية",
+      "b": "هواء يلتف من أسفل الجناح إلى أعلاه عند الطرفين."
+    },
+    {
+      "f": "مضاعفة AR",
+      "b": "ينصّف C<sub>Di</sub> عند C<sub>L</sub> وe نفسيهما."
+    },
+    {
+      "f": "السحب المستحث والسرعة",
+      "b": "لجناح واحد عند ثبات الرفع وكثافة الهواء، يتناسب D<sub>i</sub> مع ⁦1/V²⁩."
+    },
+    {
+      "f": "قوة السحب المستحث",
+      "b": "⁦D<sub>i</sub> = L²/(qπeb²)⁩، حيث b هو الباع."
+    },
+    {
+      "f": "نموذج الخط الرافع",
+      "b": "دوامة مربوطة مع طبقة من الدوامات الخلفية."
+    },
+    {
+      "f": "أين تنطبق نظرية الخط الرافع",
+      "b": "أجنحة مستقيمة، AR متوسط إلى عالٍ، سرعة منخفضة، جريان ملتصق."
+    },
+    {
+      "f": "ما تقايضه الجنيحات الطرفية",
+      "b": "سحب مستحث أقل مقابل وزن أكبر وسحب احتكاك أكبر."
+    },
+    {
+      "f": "جناح مدعم بدعامة",
+      "b": "جناح طويل رفيع تسنده دعامات."
+    },
+    {
+      "f": "دوامة مربوطة",
+      "b": "الدوامة التي تمثل الجناح نفسه."
+    },
+    {
+      "f": "زاوية الهجوم الفعالة",
+      "b": "⁦α − α<sub>i</sub>.⁩"
+    },
+    {
+      "f": "هل السحب المستحث لزج؟",
+      "b": "لا. يأتي من إمالة الرفع."
+    },
+    {
+      "f": "ميل الرفع في 2D و3D",
+      "b": "للجناح المحدود الميل الأصغر."
+    }
+  ]
+}

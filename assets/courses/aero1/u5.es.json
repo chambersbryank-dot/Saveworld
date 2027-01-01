@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Para un ala, el coeficiente de sustentación se define como…",
+      "opts": [
+        "L/S",
+        "L/q",
+        "L/(qS)",
+        "qS/L"
+      ],
+      "ok": 2,
+      "why": "La sustentación se divide por la presión dinámica por el área de referencia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Un perfil NACA 2412 tiene una curvatura máxima de…",
+      "opts": [
+        "24 % de la cuerda",
+        "4 % de la cuerda",
+        "12 % de la cuerda",
+        "2 % de la cuerda"
+      ],
+      "ok": 3,
+      "why": "El primer dígito es la curvatura máxima en porcentaje de la cuerda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "A baja velocidad, un ala entra en pérdida porque…",
+      "opts": [
+        "el flujo se separa del extradós",
+        "el motor se para",
+        "el aire se vuelve demasiado poco denso",
+        "se forma una onda de choque sobre ella"
+      ],
+      "ok": 0,
+      "why": "Pasado el ángulo de pérdida, la capa límite no puede permanecer adherida.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "La condición de Kutta fija…",
+      "opts": [
+        "el espesor del perfil",
+        "la velocidad del sonido",
+        "la resistencia del perfil",
+        "la circulación alrededor del perfil"
+      ],
+      "ok": 3,
+      "why": "Un flujo suave que deja el borde de salida afilado fija un solo valor de Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Los dos últimos dígitos de NACA 0012 dan…",
+      "opts": [
+        "una cuerda de 12 m",
+        "una pendiente de sustentación de 12",
+        "un espesor del 12 % de la cuerda",
+        "una curvatura del 12 % de la cuerda"
+      ],
+      "ok": 2,
+      "why": "Los dos ceros significan que no tiene curvatura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Un coeficiente de sustentación de perfil c<sub>l</sub> se basa en la sustentación por unidad de envergadura y…",
+      "opts": [
+        "la superficie alar",
+        "el espesor",
+        "la cuerda",
+        "la envergadura"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = L′/(qc).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Un perfil con curvatura positiva ordinaria tiene un ángulo de sustentación nula que es…",
+      "opts": [
+        "positivo",
+        "negativo",
+        "90°",
+        "cero"
+      ],
+      "ok": 1,
+      "why": "Ya produce sustentación en α = 0, así que α debe bajar de cero para anularla.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "A baja velocidad, el centro aerodinámico de un perfil está cerca…",
+      "opts": [
+        "de la semicuerda",
+        "del borde de salida",
+        "del cuarto de cuerda",
+        "del borde de ataque"
+      ],
+      "ok": 2,
+      "why": "Alrededor de este punto, el momento no cambia con α.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "q = 1000 Pa, S = 20 m² y C<sub>L</sub> = 0.4. La sustentación es…",
+      "opts": [
+        "8000 N",
+        "50 000 N",
+        "800 N",
+        "20 000 N"
+      ],
+      "ok": 0,
+      "why": "L = qSC<sub>L</sub> = 1000 × 20 × 0.4 = 8000 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Si el peso crece un 21 %, la velocidad de pérdida crece un…",
+      "opts": [
+        "42 %",
+        "21 %",
+        "4.6 %",
+        "10 %"
+      ],
+      "ok": 3,
+      "why": "V<sub>stall</sub> va como √W, y √1.21 = 1.10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Aumentar C<sub>L,max</sub> con los flaps hace que la velocidad de pérdida sea…",
+      "opts": [
+        "igual que antes",
+        "menor",
+        "cero",
+        "mayor"
+      ],
+      "ok": 1,
+      "why": "V<sub>stall</sub> va como 1/√C<sub>L,max</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Para un ala, la longitud usada en el coeficiente de momento suele ser…",
+      "opts": [
+        "la longitud del fuselaje",
+        "la envergadura",
+        "la cuerda aerodinámica media",
+        "el espesor"
+      ],
+      "ok": 2,
+      "why": "C<sub>M</sub> = M/(qSc), con c la cuerda de referencia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "A sustentación nula, el centro de presión de un perfil con curvatura está…",
+      "opts": [
+        "indefinido",
+        "en el borde de ataque",
+        "en el cuarto de cuerda",
+        "en la semicuerda"
+      ],
+      "ok": 0,
+      "why": "Sigue habiendo un momento pero ninguna fuerza de sustentación, así que ningún punto de la cuerda sirve.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "En un viraje horizontal estacionario con 60° de alabeo, el factor de carga es 2. Comparada con el vuelo a 1 g, la velocidad de pérdida es mayor por un factor de…",
+      "opts": [
+        "2.00",
+        "1.10",
+        "4.00",
+        "1.41"
+      ],
+      "ok": 3,
+      "why": "La sustentación debe ser 2W, así que V crece en √2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Justo después del ángulo de pérdida, un ala suele tener…",
+      "opts": [
+        "ninguna resistencia en absoluto",
+        "menos sustentación y más resistencia",
+        "más sustentación y menos resistencia",
+        "la misma sustentación y la misma resistencia"
+      ],
+      "ok": 1,
+      "why": "La separación reduce la sustentación y deja una estela ancha.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "En un nombre NACA de 4 dígitos, el segundo dígito da…",
+      "opts": [
+        "el ángulo de sustentación nula",
+        "el espesor en porcentaje",
+        "la velocidad de diseño",
+        "dónde está la curvatura máxima, en décimas de cuerda"
+      ],
+      "ok": 3,
+      "why": "En 2412, el 4 significa el 40 % de la cuerda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "En este curso, un momento de cabeceo positivo gira el morro…",
+      "opts": [
+        "hacia abajo",
+        "hacia arriba",
+        "hacia la derecha",
+        "hacia la izquierda"
+      ],
+      "ok": 1,
+      "why": "Una curvatura positiva suele dar un momento negativo, de picado, alrededor del cuarto de cuerda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "La línea de cuerda va…",
+      "opts": [
+        "del borde de ataque al borde de salida",
+        "de una punta del ala a la otra",
+        "del morro a la cola del avión",
+        "del extradós al intradós"
+      ],
+      "ok": 0,
+      "why": "El ángulo de ataque se mide desde ella.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Con el mismo C<sub>L</sub>, la misma área y la misma densidad, volar un 10 % más rápido da…",
+      "opts": [
+        "10 % más de sustentación",
+        "21 % más de sustentación",
+        "5 % más de sustentación",
+        "100 % más de sustentación"
+      ],
+      "ok": 1,
+      "why": "1.1² = 1.21.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Perfiles aerodinámicos y coeficientes de sustentación, resistencia y momento",
+      "q": "Un perfil simétrico con un pequeño ángulo de ataque positivo produce…",
+      "opts": [
+        "sustentación positiva",
+        "sustentación negativa",
+        "sustentación solo por encima de M = 1",
+        "ninguna sustentación"
+      ],
+      "ok": 0,
+      "why": "Solo produce sustentación nula en α = 0.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Fuerza de sustentación del ala",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Fuerza de resistencia del ala",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Coeficiente de momento del ala",
+      "b": "C<sub>M</sub> = M/(qSc), alrededor de un punto indicado."
+    },
+    {
+      "f": "Coeficiente de sustentación de perfil",
+      "b": "c<sub>l</sub> = L′/(qc)."
+    },
+    {
+      "f": "Coeficiente de momento de perfil",
+      "b": "c<sub>m</sub> = M′/(qc²)."
+    },
+    {
+      "f": "Velocidad de pérdida",
+      "b": "√(2W/(ρSC<sub>L</sub>,max)), en vuelo estacionario a 1 g."
+    },
+    {
+      "f": "NACA 2412",
+      "b": "Curvatura del 2 % al 40 % de la cuerda, espesor 12 %."
+    },
+    {
+      "f": "NACA 0012",
+      "b": "Simétrico, espesor 12 %."
+    },
+    {
+      "f": "Condición de Kutta",
+      "b": "El flujo deja un borde de salida afilado de forma suave."
+    },
+    {
+      "f": "Centro aerodinámico",
+      "b": "El punto donde el momento no cambia con α."
+    },
+    {
+      "f": "Centro de presión",
+      "b": "Donde actúa la fuerza total; indefinido a sustentación nula."
+    },
+    {
+      "f": "Ángulo de sustentación nula",
+      "b": "El α en el que la sustentación es nula; negativo para una curvatura positiva ordinaria."
+    },
+    {
+      "f": "Pérdida",
+      "b": "El flujo se separa, la sustentación baja, la resistencia sube."
+    },
+    {
+      "f": "Línea de cuerda",
+      "b": "Recta del borde de ataque al borde de salida."
+    },
+    {
+      "f": "Línea de curvatura media",
+      "b": "La línea a medio camino entre el extradós y el intradós."
+    },
+    {
+      "f": "Flaps",
+      "b": "Aumentan C<sub>L,max</sub> y bajan la velocidad de pérdida."
+    },
+    {
+      "f": "Velocidad de pérdida y peso",
+      "b": "Va como √W."
+    },
+    {
+      "f": "Factor de carga",
+      "b": "Sustentación dividida por el peso."
+    },
+    {
+      "f": "Cuerda aerodinámica media",
+      "b": "La cuerda de referencia habitual para los momentos del ala."
+    },
+    {
+      "f": "Curva de sustentación",
+      "b": "Coeficiente de sustentación frente a α; casi recto antes de la pérdida."
+    }
+  ]
+}

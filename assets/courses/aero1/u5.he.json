@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בכנף, מקדם העילוי מוגדר כ־…",
+      "opts": [
+        "⁦L/S⁩",
+        "⁦L/q⁩",
+        "⁦L/(qS)⁩",
+        "⁦qS/L⁩"
+      ],
+      "ok": 2,
+      "why": "העילוי מחולק בלחץ הדינמי כפול שטח הייחוס.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "לפרופיל NACA 2412 קימור מרבי של…",
+      "opts": [
+        "⁦24%⁩ מהמיתר",
+        "4% מהמיתר",
+        "⁦12%⁩ מהמיתר",
+        "2% מהמיתר"
+      ],
+      "ok": 3,
+      "why": "הספרה הראשונה היא הקימור המרבי באחוזים מהמיתר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "במהירות נמוכה, כנף מזדקרת כי…",
+      "opts": [
+        "הזרימה נפרדת מהמשטח העליון",
+        "המנוע נעצר",
+        "האוויר נעשה דליל מדי",
+        "נוצר עליה גל הלם"
+      ],
+      "ok": 0,
+      "why": "מעבר לזווית ההזדקרות שכבת הגבול אינה יכולה להישאר צמודה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "תנאי קוטה קובע…",
+      "opts": [
+        "עובי הפרופיל",
+        "מהירות הקול",
+        "גרר הפרופיל",
+        "הסירקולציה סביב הפרופיל"
+      ],
+      "ok": 3,
+      "why": "זרימה חלקה היוצאת משפת הזרימה החדה קובעת ערך אחד של Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "שתי הספרות האחרונות של NACA 0012 נותנות…",
+      "opts": [
+        "מיתר של ⁦12 m⁩",
+        "שיפוע עילוי של 12",
+        "עובי של ⁦12%⁩ מהמיתר",
+        "קימור של ⁦12%⁩ מהמיתר"
+      ],
+      "ok": 2,
+      "why": "שני האפסים פירושם שאין לו קימור.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "מקדם עילוי של פרופיל c<sub>l</sub> מבוסס על העילוי ליחידת מוטה, וגם על…",
+      "opts": [
+        "שטח הכנף",
+        "העובי",
+        "המיתר",
+        "המוטה"
+      ],
+      "ok": 2,
+      "why": "⁦c<sub>l</sub> = L′/(qc).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "לפרופיל עם קימור חיובי רגיל יש זווית עילוי אפס שהיא…",
+      "opts": [
+        "חיובית",
+        "שלילית",
+        "⁦90°⁩",
+        "אפס"
+      ],
+      "ok": 1,
+      "why": "הוא כבר מפיק עילוי ב־⁦α = 0⁩, ולכן α צריכה לרדת מתחת לאפס כדי לבטלו.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "במהירות נמוכה, המרכז האווירודינמי של פרופיל נמצא ליד…",
+      "opts": [
+        "אמצע המיתר",
+        "שפת הזרימה",
+        "רבע המיתר",
+        "שפת ההתקפה"
+      ],
+      "ok": 2,
+      "why": "סביב נקודה זו המומנט אינו משתנה עם α.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "⁦q = 1000 Pa, S = 20 m²⁩ ו־⁦C<sub>L</sub> = 0.4⁩. העילוי הוא…",
+      "opts": [
+        "⁦8000 N⁩",
+        "⁦50,000 N⁩",
+        "⁦800 N⁩",
+        "⁦20,000 N⁩"
+      ],
+      "ok": 0,
+      "why": "⁦L = qSC<sub>L</sub> = 1000 × 20 × 0.4 = 8000 N.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "אם המשקל גדל ב־⁦21%⁩, מהירות ההזדקרות גדלה ב־…",
+      "opts": [
+        "⁦42%⁩",
+        "⁦21%⁩",
+        "⁦4.6%⁩",
+        "⁦10%⁩"
+      ],
+      "ok": 3,
+      "why": "V<sub>stall</sub> משתנה כמו ⁦√W⁩, ו־⁦√1.21 = 1.10⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "העלאת C<sub>L,max</sub> במדפים: מה קורה למהירות ההזדקרות?",
+      "opts": [
+        "לא משתנה",
+        "נמוכה יותר",
+        "אפס",
+        "גבוהה יותר"
+      ],
+      "ok": 1,
+      "why": "V<sub>stall</sub> משתנה כמו ⁦1/√C<sub>L,max</sub>⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בכנף, האורך המשמש במקדם המומנט הוא בדרך כלל…",
+      "opts": [
+        "אורך גוף המטוס",
+        "המוטה",
+        "המיתר האווירודינמי הממוצע",
+        "העובי"
+      ],
+      "ok": 2,
+      "why": "⁦C<sub>M</sub> = M/(qSc)⁩, כאשר c הוא מיתר הייחוס.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בעילוי אפס, מרכז הלחץ של פרופיל קמור הוא…",
+      "opts": [
+        "לא מוגדר",
+        "בשפת ההתקפה",
+        "ברבע המיתר",
+        "באמצע המיתר"
+      ],
+      "ok": 0,
+      "why": "עדיין יש מומנט אבל אין כוח עילוי, ולכן אף נקודה על המיתר אינה מתאימה.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בפנייה אופקית יציבה בהטיה של ⁦60°⁩ מקדם העומס הוא 2. לעומת טיסה ב־⁦1 g⁩, מהירות ההזדקרות גבוהה יותר בגורם של…",
+      "opts": [
+        "⁦2.00⁩",
+        "⁦1.10⁩",
+        "⁦4.00⁩",
+        "⁦1.41⁩"
+      ],
+      "ok": 3,
+      "why": "העילוי חייב להיות 2W, ולכן V גדלה פי ⁦√2⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "מיד אחרי זווית ההזדקרות, לכנף יש בדרך כלל…",
+      "opts": [
+        "גרר אפס",
+        "פחות עילוי ויותר גרר",
+        "יותר עילוי ופחות גרר",
+        "אותו עילוי ואותו גרר"
+      ],
+      "ok": 1,
+      "why": "ההיפרדות מקטינה את העילוי ומשאירה שובל רחב.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בשם NACA בן 4 ספרות, הספרה השנייה נותנת…",
+      "opts": [
+        "זווית העילוי האפס",
+        "העובי באחוזים",
+        "מהירות התכן",
+        "היכן הקימור המרבי, בעשיריות מיתר"
+      ],
+      "ok": 3,
+      "why": "ב־2412, הספרה 4 פירושה ⁦40%⁩ מהמיתר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "בקורס הזה, מומנט עלרוד חיובי מסובב את האף…",
+      "opts": [
+        "כלפי מטה",
+        "כלפי מעלה",
+        "ימינה",
+        "שמאלה"
+      ],
+      "ok": 1,
+      "why": "קימור חיובי נותן בדרך כלל מומנט שלילי, אף־מטה, סביב רבע המיתר.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "קו המיתר נמשך…",
+      "opts": [
+        "משפת ההתקפה אל שפת הזרימה",
+        "מקצה כנף לקצה כנף",
+        "מאף המטוס אל זנבו",
+        "מהמשטח העליון אל המשטח התחתון"
+      ],
+      "ok": 0,
+      "why": "זווית ההתקפה נמדדת ממנו.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "באותו C<sub>L</sub>, באותו שטח ובאותה צפיפות, טיסה מהירה ב־⁦10%⁩ נותנת…",
+      "opts": [
+        "⁦10%⁩ יותר עילוי",
+        "⁦21%⁩ יותר עילוי",
+        "5% יותר עילוי",
+        "⁦100%⁩ יותר עילוי"
+      ],
+      "ok": 1,
+      "why": "⁦1.1² = 1.21.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "פרופילי כנף ומקדמי עילוי, גרר ומומנט",
+      "q": "פרופיל סימטרי בזווית התקפה חיובית קטנה מפיק…",
+      "opts": [
+        "עילוי חיובי",
+        "עילוי שלילי",
+        "עילוי רק מעל ⁦M = 1⁩",
+        "אפס עילוי"
+      ],
+      "ok": 0,
+      "why": "הוא אינו מפיק עילוי רק ב־⁦α = 0⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "כוח העילוי של הכנף",
+      "b": "⁦L = qSC<sub>L</sub>.⁩"
+    },
+    {
+      "f": "כוח הגרר של הכנף",
+      "b": "⁦D = qSC<sub>D</sub>.⁩"
+    },
+    {
+      "f": "מקדם המומנט של הכנף",
+      "b": "⁦C<sub>M</sub> = M/(qSc)⁩, סביב נקודה נתונה."
+    },
+    {
+      "f": "מקדם עילוי של פרופיל",
+      "b": "⁦c<sub>l</sub> = L′/(qc).⁩"
+    },
+    {
+      "f": "מקדם מומנט של פרופיל",
+      "b": "⁦c<sub>m</sub> = M′/(qc²).⁩"
+    },
+    {
+      "f": "מהירות הזדקרות",
+      "b": "⁦√(2W/(ρSC<sub>L</sub>,max))⁩, בטיסה יציבה ב־⁦1 g⁩."
+    },
+    {
+      "f": "⁦NACA 2412⁩",
+      "b": "קימור 2% ב־⁦40%⁩ מהמיתר, עובי ⁦12%⁩."
+    },
+    {
+      "f": "⁦NACA 0012⁩",
+      "b": "סימטרי, עובי ⁦12%⁩."
+    },
+    {
+      "f": "תנאי קוטה",
+      "b": "הזרימה עוזבת שפת זרימה חדה באופן חלק."
+    },
+    {
+      "f": "מרכז אווירודינמי",
+      "b": "הנקודה שבה המומנט אינו משתנה עם α."
+    },
+    {
+      "f": "מרכז לחץ",
+      "b": "המקום שבו פועל הכוח הכולל; לא מוגדר בעילוי אפס."
+    },
+    {
+      "f": "זווית עילוי אפס",
+      "b": "ה־α שבו העילוי אפס; שלילי לקימור חיובי רגיל."
+    },
+    {
+      "f": "הזדקרות",
+      "b": "הזרימה נפרדת, העילוי יורד, הגרר עולה."
+    },
+    {
+      "f": "קו המיתר",
+      "b": "קו ישר משפת ההתקפה אל שפת הזרימה."
+    },
+    {
+      "f": "קו הקימור הממוצע",
+      "b": "הקו באמצע בין המשטח העליון למשטח התחתון."
+    },
+    {
+      "f": "מדפים",
+      "b": "מעלים את C<sub>L,max</sub> ומורידים את מהירות ההזדקרות."
+    },
+    {
+      "f": "מהירות ההזדקרות והמשקל",
+      "b": "משתנה כמו ⁦√W⁩."
+    },
+    {
+      "f": "מקדם עומס",
+      "b": "עילוי חלקי משקל."
+    },
+    {
+      "f": "מיתר אווירודינמי ממוצע",
+      "b": "מיתר הייחוס הרגיל למומנטי הכנף."
+    },
+    {
+      "f": "עקומת עילוי",
+      "b": "מקדם עילוי מול α; כמעט ישר לפני ההזדקרות."
+    }
+  ]
+}

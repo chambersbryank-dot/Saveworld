@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "مع قطبية سحب مكافئية ووزن ثابت، يكون السحب في الطيران الأفقي أدنى حيث…",
+      "opts": [
+        "ينهار الجناح",
+        "يكون السحب الطفيلي صفرًا",
+        "يكون السحب المستحث صفرًا",
+        "يساوي السحب الطفيلي السحب المستحث"
+      ],
+      "ok": 3,
+      "why": "ينخفض أحدهما مع السرعة بينما يرتفع الآخر، ويكون المجموع أدنى حيث يتساويان.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "في انزلاق مستقر في هواء ساكن بلا دفع، تساوي نسبة الانزلاق…",
+      "opts": [
+        "⁦L/D⁩",
+        "⁦W/S⁩",
+        "⁦D/L⁩",
+        "⁦C<sub>L</sub>⁩"
+      ],
+      "ok": 0,
+      "why": "⁦tan γ = D/L⁩، لذا فالمسافة على الارتفاع هي ⁦L/D⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "عند ثبات V وc ونسبة الوزنين، يتناسب مدى بريغيه لطائرة نفاثة مع…",
+      "opts": [
+        "⁦D/L⁩",
+        "⁦(L/D)²⁩",
+        "⁦L/D⁩",
+        "⁦C<sub>D0</sub>⁩"
+      ],
+      "ok": 2,
+      "why": "⁦R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "في قطبية السحب، يساوي K…",
+      "opts": [
+        "⁦πeAR⁩",
+        "⁦1/(πeAR)⁩",
+        "⁦C<sub>D0</sub>/C<sub>L</sub>⁩",
+        "⁦e/(πAR)⁩"
+      ],
+      "ok": 1,
+      "why": "يضرب ⁦C<sub>L</sub>²⁩ ليعطي السحب الناشئ عن الرفع.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "مع ⁦C<sub>D0</sub> = 0.02⁩ و⁦K = 0.05⁩، تكون C<sub>D</sub> عند ⁦C<sub>L</sub> = 0.6⁩…",
+      "opts": [
+        "⁦0.020⁩",
+        "⁦0.038⁩",
+        "⁦0.032⁩",
+        "⁦0.050⁩"
+      ],
+      "ok": 1,
+      "why": "⁦0.02 + 0.05 × 0.36 = 0.038.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "عند سرعة السحب الأدنى، تساوي C<sub>D</sub>…",
+      "opts": [
+        "⁦2C<sub>D0</sub>⁩",
+        "⁦4C<sub>D0</sub>⁩",
+        "⁦C<sub>D0</sub>⁩",
+        "⁦C<sub>D0</sub>/2⁩"
+      ],
+      "ok": 0,
+      "why": "الجزء المستحث يساوي C<sub>D0</sub>، لذا فالمجموع ضعف ذلك.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "مع ⁦C<sub>D0</sub> = 0.0225⁩ و⁦K = 0.04⁩، تكون ⁦(L/D)max⁩ نحو…",
+      "opts": [
+        "⁦8.3⁩",
+        "⁦33.3⁩",
+        "⁦16.7⁩",
+        "⁦30.0⁩"
+      ],
+      "ok": 2,
+      "why": "⁦1/(2√(0.04 × 0.0225)) = 1/(2 × 0.03) = 16.7.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "طائرة شراعية فيها ⁦L/D = 30⁩ تنطلق من ⁦1000 m⁩ في هواء ساكن. يمكنها أن تصل إلى…",
+      "opts": [
+        "⁦33 km⁩",
+        "⁦30 km⁩",
+        "⁦3 km⁩",
+        "⁦300 km⁩"
+      ],
+      "ok": 1,
+      "why": "⁦1000 × 30 = 30,000 m.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "مع ثبات c، يكون تحمل الطائرة النفاثة أعظم عندما تطير عند…",
+      "opts": [
+        "أقصى C<sub>L</sub>",
+        "السرعة القصوى",
+        "رفع صفري",
+        "أقصى ⁦L/D⁩"
+      ],
+      "ok": 3,
+      "why": "⁦E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩، إذا استطاع الجناح بلوغ ذلك C<sub>L</sub> دون انهيار.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "في طيران أفقي مستقر، تساوي القدرة المطلوبة…",
+      "opts": [
+        "الوزن مضروبًا في السرعة",
+        "السحب مضروبًا في السرعة",
+        "السحب مقسومًا على السرعة",
+        "الرفع مضروبًا في السرعة"
+      ],
+      "ok": 1,
+      "why": "⁦P = DV.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "لطائرة واحدة عند ثبات الوزن وكثافة الهواء، مقارنةً بسرعة السحب الأدنى، تكون سرعة القدرة الدنيا…",
+      "opts": [
+        "فوق صوتية",
+        "نفسها",
+        "أعلى",
+        "أقل"
+      ],
+      "ok": 3,
+      "why": "هي أقل بعامل ⁦3^(−1/4)⁩، أي نحو 0.76.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "تطير طائرة نفاثة بسرعة ⁦200 m/s⁩ مع ⁦c = 2 × 10⁻⁴ s⁻¹⁩ و⁦L/D = 15⁩ و⁦ln(W<sub>i</sub>/W<sub>f</sub>) = 0.2⁩. مداها هو…",
+      "opts": [
+        "⁦3000 km⁩",
+        "⁦6000 km⁩",
+        "⁦300 km⁩",
+        "⁦1500 km⁩"
+      ],
+      "ok": 0,
+      "why": "⁦(200/(2 × 10⁻⁴)) × 15 × 0.2 = 3,000,000 m.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "في معادلة بريغيه لطائرة نفاثة، c هو…",
+      "opts": [
+        "وتر الجناح",
+        "وزن الوقود المحروق في الثانية لكل نيوتن من الدفع",
+        "الوزن الكلي للوقود",
+        "سرعة الصوت"
+      ],
+      "ok": 1,
+      "why": "وحداته ⁦s⁻¹⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "رفع ⁦L/D⁩ من 16 إلى 18 مع ثبات كل ما عداه يغيّر مدى بريغيه بنحو…",
+      "opts": [
+        "⁦+12.5%⁩",
+        "⁦+2%⁩",
+        "⁦+26.6%⁩",
+        "⁦−12.5%⁩"
+      ],
+      "ok": 0,
+      "why": "⁦18/16 = 1.125.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "خفض السحب الكلي بنسبة 5% عند الرفع نفسه يرفع ⁦L/D⁩ بنحو…",
+      "opts": [
+        "⁦2.5%⁩",
+        "⁦5.0%⁩",
+        "⁦10%⁩",
+        "⁦5.3%⁩"
+      ],
+      "ok": 3,
+      "why": "⁦1/0.95 = 1.053.⁩",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "عند سرعات أدنى بكثير من سرعة السحب الأدنى، يكون معظم السحب…",
+      "opts": [
+        "السحب الطفيلي",
+        "سحب المحرك",
+        "السحب المستحث",
+        "السحب الموجي"
+      ],
+      "ok": 2,
+      "why": "يكون C<sub>L</sub> مرتفعًا هناك، ويتناسب C<sub>Di</sub> مع ⁦C<sub>L</sub>²⁩.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "تغيّر الرياح الأمامية المسافة التي تقطعها طائرة شراعية فوق الأرض من ارتفاع معلوم. ماذا يحدث للمسافة فوق الأرض؟",
+      "opts": [
+        "أطول",
+        "نفسها",
+        "أقصر",
+        "صفر"
+      ],
+      "ok": 2,
+      "why": "القاعدة التي تقول إن المسافة = ⁦h × L/D⁩ تخص الهواء الساكن.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "في طيران أفقي مستقر، يساوي الدفع المطلوب…",
+      "opts": [
+        "الوزن",
+        "الرفع مقسومًا على السحب",
+        "الرفع",
+        "السحب"
+      ],
+      "ok": 3,
+      "why": "لا يوجد تسارع، لذا تتوازن القوى على امتداد المسار.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "تفترض صيغة مدى بريغيه أنه أثناء الطيران المستقر…",
+      "opts": [
+        "تبقى V وc و⁦L/D⁩ ثابتة",
+        "يبقى الوزن ثابتًا",
+        "يكون الدفع صفرًا",
+        "ليس للهواء كثافة"
+      ],
+      "ok": 0,
+      "why": "ينخفض الوزن كلما احترق الوقود؛ وهذا ما يراعيه اللوغاريتم.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    },
+    {
+      "type": "mc",
+      "topic": "أداء الطائرات: قطبية السحب والانزلاق والمدى والتحمل",
+      "q": "مع ⁦W<sub>i</sub>/W<sub>f</sub> = 1.25⁩، تكون ⁦ln(W<sub>i</sub>/W<sub>f</sub>)⁩ نحو…",
+      "opts": [
+        "⁦1.250⁩",
+        "⁦0.097⁩",
+        "⁦0.223⁩",
+        "⁦0.250⁩"
+      ],
+      "ok": 2,
+      "why": "⁦ln 1.25 = 0.2231⁩. القيمة 0.097 هي اللوغاريتم للأساس 10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/",
+      "srcName": "NASA Glenn: Lift to drag ratio"
+    }
+  ],
+  "cards": [
+    {
+      "f": "قطبية السحب المكافئية",
+      "b": "⁦C<sub>D</sub> = C<sub>D0</sub> + KC<sub>L</sub>².⁩"
+    },
+    {
+      "f": "معامل السحب المستحث",
+      "b": "⁦K = 1/(πeAR).⁩"
+    },
+    {
+      "f": "أفضل ⁦L/D⁩",
+      "b": "⁦1/(2√(KC<sub>D0</sub>)).⁩"
+    },
+    {
+      "f": "C<sub>L</sub> عند أفضل ⁦L/D⁩",
+      "b": "⁦√(C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "C<sub>D</sub> عند أفضل ⁦L/D⁩",
+      "b": "⁦2C<sub>D0</sub>.⁩"
+    },
+    {
+      "f": "C<sub>L</sub> عند القدرة الدنيا",
+      "b": "⁦√(3C<sub>D0</sub>/K).⁩"
+    },
+    {
+      "f": "الدفع المطلوب",
+      "b": "يساوي السحب في الطيران الأفقي المستقر."
+    },
+    {
+      "f": "القدرة المطلوبة",
+      "b": "⁦P = DV.⁩"
+    },
+    {
+      "f": "مسافة الانزلاق",
+      "b": "⁦h × L/D⁩، مستقر وفي هواء ساكن."
+    },
+    {
+      "f": "زاوية الانزلاق",
+      "b": "⁦tan γ = D/L.⁩"
+    },
+    {
+      "f": "مدى بريغيه، نفاثة",
+      "b": "⁦R = (V/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>).⁩"
+    },
+    {
+      "f": "تحمل بريغيه، نفاثة",
+      "b": "⁦E = (1/c)(L/D) ln(W<sub>i</sub>/W<sub>f</sub>)⁩، لـ c و⁦L/D⁩ ثابتين."
+    },
+    {
+      "f": "c في معادلات بريغيه",
+      "b": "وزن الوقود في الثانية لكل نيوتن من الدفع، بوحدة ⁦s⁻¹⁩. وهو ليس تدفق الوقود، الذي ينخفض كلما خفّت الطائرة."
+    },
+    {
+      "f": "ما يفترضه مدى بريغيه",
+      "b": "V وc و⁦L/D⁩ ثابتة."
+    },
+    {
+      "f": "القدرة الدنيا والسحب الأدنى",
+      "b": "سرعة القدرة الدنيا تساوي 0.76 من سرعة السحب الأدنى، للوزن والكثافة والقطبية المكافئية نفسها."
+    },
+    {
+      "f": "السحب عند السرعة المنخفضة",
+      "b": "مستحث في معظمه."
+    },
+    {
+      "f": "السحب عند السرعة العالية، دون الصدمات",
+      "b": "طفيلي في معظمه."
+    },
+    {
+      "f": "خفض السحب الكلي بنسبة 7%",
+      "b": "يرتفع ⁦L/D⁩ بمقدار ⁦1/0.93 = 1.075⁩."
+    },
+    {
+      "f": "المدى و⁦L/D⁩",
+      "b": "متناسبان، إذا كانت V وc والأوزان ثابتة."
+    },
+    {
+      "f": "أفضل تحمل لطائرة نفاثة",
+      "b": "طِر عند أقصى ⁦L/D⁩، إذا كان c ثابتًا واستطاع الجناح بلوغ ذلك C<sub>L</sub>."
+    }
+  ]
+}

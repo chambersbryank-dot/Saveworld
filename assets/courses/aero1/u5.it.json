@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Per un’ala, il coefficiente di portanza è definito come…",
+      "opts": [
+        "L/S",
+        "L/q",
+        "L/(qS)",
+        "qS/L"
+      ],
+      "ok": 2,
+      "why": "La portanza è divisa per la pressione dinamica per l’area di riferimento.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Un profilo NACA 2412 ha una curvatura massima di…",
+      "opts": [
+        "24% della corda",
+        "4% della corda",
+        "12% della corda",
+        "2% della corda"
+      ],
+      "ok": 3,
+      "why": "La prima cifra è la curvatura massima in percentuale della corda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "A bassa velocità, un’ala stalla perché…",
+      "opts": [
+        "il flusso si separa dal dorso",
+        "il motore si ferma",
+        "l’aria diventa troppo rarefatta",
+        "si forma un’onda d’urto su di essa"
+      ],
+      "ok": 0,
+      "why": "Oltre l’angolo di stallo lo strato limite non riesce a restare attaccato.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "La condizione di Kutta fissa…",
+      "opts": [
+        "lo spessore del profilo",
+        "la velocità del suono",
+        "la resistenza del profilo",
+        "la circuitazione intorno al profilo"
+      ],
+      "ok": 3,
+      "why": "Un flusso regolare che lascia il bordo d’uscita affilato fissa un solo valore di Γ.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Le ultime due cifre di NACA 0012 danno…",
+      "opts": [
+        "una corda di 12 m",
+        "una pendenza di portanza di 12",
+        "uno spessore del 12% della corda",
+        "una curvatura del 12% della corda"
+      ],
+      "ok": 2,
+      "why": "I due zeri significano che non ha curvatura.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Un coefficiente di portanza di profilo c<sub>l</sub> si basa sulla portanza per unità di apertura e…",
+      "opts": [
+        "la superficie alare",
+        "lo spessore",
+        "la corda",
+        "l’apertura"
+      ],
+      "ok": 2,
+      "why": "c<sub>l</sub> = L′/(qc).",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Un profilo con curvatura positiva ordinaria ha un angolo di portanza nulla che è…",
+      "opts": [
+        "positivo",
+        "negativo",
+        "90°",
+        "zero"
+      ],
+      "ok": 1,
+      "why": "Produce già portanza a α = 0, quindi α deve scendere sotto zero per annullarla.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "A bassa velocità, il centro aerodinamico di un profilo è vicino…",
+      "opts": [
+        "alla semicorda",
+        "al bordo d’uscita",
+        "al quarto di corda",
+        "al bordo d’attacco"
+      ],
+      "ok": 2,
+      "why": "Intorno a questo punto il momento non cambia con α.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "q = 1000 Pa, S = 20 m² e C<sub>L</sub> = 0.4. La portanza è…",
+      "opts": [
+        "8000 N",
+        "50 000 N",
+        "800 N",
+        "20 000 N"
+      ],
+      "ok": 0,
+      "why": "L = qSC<sub>L</sub> = 1000 × 20 × 0.4 = 8000 N.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Se il peso cresce del 21%, la velocità di stallo cresce del…",
+      "opts": [
+        "42%",
+        "21%",
+        "4.6%",
+        "10%"
+      ],
+      "ok": 3,
+      "why": "V<sub>stall</sub> va come √W, e √1.21 = 1.10.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Aumentare C<sub>L,max</sub> con i flap rende la velocità di stallo…",
+      "opts": [
+        "invariata",
+        "minore",
+        "zero",
+        "più alta"
+      ],
+      "ok": 1,
+      "why": "V<sub>stall</sub> va come 1/√C<sub>L,max</sub>.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Per un’ala, la lunghezza usata nel coefficiente di momento è di solito…",
+      "opts": [
+        "la lunghezza della fusoliera",
+        "l’apertura",
+        "la corda aerodinamica media",
+        "lo spessore"
+      ],
+      "ok": 2,
+      "why": "C<sub>M</sub> = M/(qSc), con c la corda di riferimento.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "A portanza nulla, il centro di pressione di un profilo con curvatura è…",
+      "opts": [
+        "non definito",
+        "al bordo d’attacco",
+        "al quarto di corda",
+        "a semicorda"
+      ],
+      "ok": 0,
+      "why": "Resta un momento ma nessuna forza di portanza, quindi nessun punto della corda va bene.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "In una virata livellata stazionaria con 60° di inclinazione, il fattore di carico è 2. Rispetto al volo a 1 g, la velocità di stallo è più alta di un fattore…",
+      "opts": [
+        "2.00",
+        "1.10",
+        "4.00",
+        "1.41"
+      ],
+      "ok": 3,
+      "why": "La portanza deve essere 2W, quindi V cresce di √2.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Appena oltre l’angolo di stallo, un’ala ha di solito…",
+      "opts": [
+        "nessuna resistenza",
+        "meno portanza e più resistenza",
+        "più portanza e meno resistenza",
+        "la stessa portanza e la stessa resistenza"
+      ],
+      "ok": 1,
+      "why": "La separazione riduce la portanza e lascia una scia ampia.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "In un nome NACA a 4 cifre, la seconda cifra dà…",
+      "opts": [
+        "l’angolo di portanza nulla",
+        "lo spessore in percentuale",
+        "la velocità di progetto",
+        "dove si trova la curvatura massima, in decimi di corda"
+      ],
+      "ok": 3,
+      "why": "In 2412, il 4 significa il 40% della corda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "In questo corso, un momento di beccheggio positivo ruota il muso…",
+      "opts": [
+        "verso il basso",
+        "verso l’alto",
+        "verso destra",
+        "verso sinistra"
+      ],
+      "ok": 1,
+      "why": "Una curvatura positiva dà di solito un momento negativo, a picchiare, intorno al quarto di corda.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "La linea di corda va…",
+      "opts": [
+        "dal bordo d’attacco al bordo d’uscita",
+        "da un’estremità all’altra dell’ala",
+        "dal muso alla coda dell’aereo",
+        "dal dorso al ventre"
+      ],
+      "ok": 0,
+      "why": "L’angolo di attacco si misura da essa.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "A parità di C<sub>L</sub>, area e densità, volare il 10% più veloce dà…",
+      "opts": [
+        "10% di portanza in più",
+        "21% di portanza in più",
+        "5% di portanza in più",
+        "100% di portanza in più"
+      ],
+      "ok": 1,
+      "why": "1.1² = 1.21.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Profili alari e coefficienti di portanza, resistenza e momento",
+      "q": "Un profilo simmetrico a un piccolo angolo di attacco positivo produce…",
+      "opts": [
+        "portanza positiva",
+        "portanza negativa",
+        "portanza solo sopra M = 1",
+        "nessuna portanza"
+      ],
+      "ok": 0,
+      "why": "Non produce portanza solo a α = 0.",
+      "src": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+      "srcName": "NASA Glenn: The lift equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Forza di portanza dell’ala",
+      "b": "L = qSC<sub>L</sub>."
+    },
+    {
+      "f": "Forza di resistenza dell’ala",
+      "b": "D = qSC<sub>D</sub>."
+    },
+    {
+      "f": "Coefficiente di momento dell’ala",
+      "b": "C<sub>M</sub> = M/(qSc), intorno a un punto indicato."
+    },
+    {
+      "f": "Coefficiente di portanza di profilo",
+      "b": "c<sub>l</sub> = L′/(qc)."
+    },
+    {
+      "f": "Coefficiente di momento di profilo",
+      "b": "c<sub>m</sub> = M′/(qc²)."
+    },
+    {
+      "f": "Velocità di stallo",
+      "b": "√(2W/(ρSC<sub>L</sub>,max)), in volo stazionario a 1 g."
+    },
+    {
+      "f": "NACA 2412",
+      "b": "Curvatura del 2% al 40% della corda, spessore 12%."
+    },
+    {
+      "f": "NACA 0012",
+      "b": "Simmetrico, spessore 12%."
+    },
+    {
+      "f": "Condizione di Kutta",
+      "b": "Il flusso lascia un bordo d’uscita affilato in modo regolare."
+    },
+    {
+      "f": "Centro aerodinamico",
+      "b": "Il punto in cui il momento non cambia con α."
+    },
+    {
+      "f": "Centro di pressione",
+      "b": "Dove agisce la forza totale; non definito a portanza nulla."
+    },
+    {
+      "f": "Angolo di portanza nulla",
+      "b": "L’α a cui la portanza è nulla; negativo per una curvatura positiva ordinaria."
+    },
+    {
+      "f": "Stallo",
+      "b": "Il flusso si separa, la portanza cala, la resistenza sale."
+    },
+    {
+      "f": "Linea di corda",
+      "b": "Retta dal bordo d’attacco al bordo d’uscita."
+    },
+    {
+      "f": "Linea di curvatura media",
+      "b": "La linea a metà tra il dorso e il ventre."
+    },
+    {
+      "f": "Flap",
+      "b": "Aumentano C<sub>L,max</sub> e abbassano la velocità di stallo."
+    },
+    {
+      "f": "Velocità di stallo e peso",
+      "b": "Va come √W."
+    },
+    {
+      "f": "Fattore di carico",
+      "b": "Portanza divisa per il peso."
+    },
+    {
+      "f": "Corda aerodinamica media",
+      "b": "La corda di riferimento abituale per i momenti dell’ala."
+    },
+    {
+      "f": "Curva di portanza",
+      "b": "Coefficiente di portanza in funzione di α; quasi rettilineo prima dello stallo."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "quiz": [
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Dans un écoulement permanent, incompressible, non visqueux et sans changement d’altitude, la pression totale est égale à…",
+      "opts": [
+        "p − ½ρV²",
+        "½ρV² seul",
+        "p + ½ρV²",
+        "ρRT"
+      ],
+      "ok": 2,
+      "why": "La pression totale est la pression statique plus la pression dynamique.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "L’ouverture d’un tube de Pitot placée face à l’écoulement mesure…",
+      "opts": [
+        "la masse volumique de l’air",
+        "la pression statique",
+        "la pression totale",
+        "la température de l’air"
+      ],
+      "ok": 2,
+      "why": "L’air s’arrête à l’ouverture, donc sa pression monte jusqu’à la valeur totale.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Doubler la vitesse à masse volumique égale multiplie la pression dynamique par…",
+      "opts": [
+        "√2",
+        "8",
+        "4",
+        "2"
+      ],
+      "ok": 2,
+      "why": "q = ½ρV², et 2² = 4.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Dans un écoulement permanent, non visqueux, incompressible et horizontal, C<sub>p</sub> en un point d’arrêt vaut…",
+      "opts": [
+        "0",
+        "2",
+        "−1",
+        "1"
+      ],
+      "ok": 3,
+      "why": "V = 0 à cet endroit, donc C<sub>p</sub> = 1 − 0 = 1.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Laquelle de ces conditions n’est PAS nécessaire pour que p + ½ρV² soit constant le long d’une ligne de courant horizontale ?",
+      "opts": [
+        "Masse volumique constante",
+        "Vitesse supersonique",
+        "Frottement négligeable",
+        "Écoulement permanent"
+      ],
+      "ok": 1,
+      "why": "L’écoulement supersonique ne respecte pas la condition de masse volumique constante ; les trois autres sont nécessaires.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Un tube de Pitot statique au niveau de la mer indique 245 Pa dans un écoulement à basse vitesse. La vitesse est de…",
+      "opts": [
+        "20 m/s",
+        "40 m/s",
+        "14 m/s",
+        "200 m/s"
+      ],
+      "ok": 0,
+      "why": "V = √(2 × 245/1.225) = 20 m/s.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Quelle vitesse est la lecture brute de l’instrument ?",
+      "opts": [
+        "Vitesse indiquée",
+        "Vitesse vraie",
+        "Vitesse corrigée",
+        "Vitesse équivalente"
+      ],
+      "ok": 0,
+      "why": "Les trois autres s’en déduisent en ajoutant les corrections une par une.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Quelle correction fait passer de la lecture de l’instrument à la vitesse corrigée ?",
+      "opts": [
+        "les erreurs d’instrument et de position",
+        "la compressibilité",
+        "la faible masse volumique de l’air",
+        "le vent"
+      ],
+      "ok": 0,
+      "why": "La compressibilité et la masse volumique interviennent plus tard, pour la vitesse équivalente et la vitesse vraie.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Quelle correction fait passer de la vitesse corrigée à la vitesse équivalente ?",
+      "opts": [
+        "l’erreur de position",
+        "la masse volumique de l’air",
+        "la vitesse du vent",
+        "la compressibilité"
+      ],
+      "ok": 3,
+      "why": "À basse vitesse et à basse altitude, cette correction est très petite.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "En altitude, la vitesse vraie, comparée à la vitesse équivalente, est…",
+      "opts": [
+        "plus élevée",
+        "nulle",
+        "plus faible",
+        "toujours égale"
+      ],
+      "ok": 0,
+      "why": "V<sub>true</sub> = V<sub>e</sub>√(ρ<sub>SL</sub>/ρ), et ρ est inférieure à sa valeur au niveau de la mer.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "L’air accélère de 10 à 20 m/s dans un conduit horizontal à 1.225 kg/m³. Sans pertes, la pression…",
+      "opts": [
+        "augmente de 184 Pa",
+        "baisse de 61 Pa",
+        "reste le même",
+        "baisse de 184 Pa"
+      ],
+      "ok": 3,
+      "why": "Δp = ½ × 1.225 × (400 − 100) = 183.75 Pa, arrondi à 184 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Un conduit se rétrécit à un tiers de sa section dans un écoulement incompressible. La vitesse devient…",
+      "opts": [
+        "√3 fois plus grande",
+        "9 fois plus grande",
+        "1/3 de sa valeur",
+        "3 fois plus grande"
+      ],
+      "ok": 3,
+      "why": "Continuité : A₁V₁ = A₂V₂.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Dans un écoulement permanent, non visqueux, incompressible et horizontal, avec une seule pression totale, C<sub>p</sub> là où la vitesse locale vaut deux fois V∞ est…",
+      "opts": [
+        "−1",
+        "−4",
+        "−3",
+        "3"
+      ],
+      "ok": 2,
+      "why": "C<sub>p</sub> = 1 − 2² = −3.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Souffler au-dessus d’une bande de papier la fait monter. Cette démonstration montre surtout…",
+      "opts": [
+        "une onde de choc",
+        "une vérification exacte de l’équation de Bernoulli",
+        "un jet qui suit une surface courbe et tourne avec elle",
+        "des temps de parcours égaux"
+      ],
+      "ok": 2,
+      "why": "Le jet et l’air immobile de la pièce ont des pressions totales différentes, donc on ne peut pas appliquer Bernoulli entre les deux.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Pourquoi la formule de Pitot à basse vitesse ne convient-elle plus à M = 0.85 ?",
+      "opts": [
+        "La pression dynamique est nulle",
+        "L’air se comprime en s’arrêtant",
+        "L’air n’a pas de viscosité",
+        "Le tube ne peut pas faire face à l’écoulement"
+      ],
+      "ok": 1,
+      "why": "Alors p₀ − p est supérieur à ½ρV², et il faut la relation isentropique.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Un manomètre rempli d’eau indique 100 mm entre deux prises au même niveau. En négligeant le poids de l’air, la différence de pression est d’environ…",
+      "opts": [
+        "98.1 Pa",
+        "9810 Pa",
+        "100 Pa",
+        "981 Pa"
+      ],
+      "ok": 3,
+      "why": "1000 × 9.81 × 0.100 = 981 Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "La pression dynamique a les mêmes unités que…",
+      "opts": [
+        "la pression",
+        "la vitesse",
+        "la force",
+        "la puissance"
+      ],
+      "ok": 0,
+      "why": "½ρV² est en (kg/m³)(m²/s²) = N/m² = Pa.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "L’explication de la portance par des temps de parcours égaux est fausse, car…",
+      "opts": [
+        "la surface inférieure est toujours plate",
+        "rien n’oblige les deux courants à arriver ensemble",
+        "l’air ne peut pas passer au-dessus d’une aile",
+        "la portance ne dépend pas de la vitesse"
+      ],
+      "ok": 1,
+      "why": "Les mesures montrent que le courant du dessus arrive le premier au bord de fuite.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Avec 1/4 de la masse volumique, à faible nombre de Mach, obtenir la même pression dynamique demande une vitesse…",
+      "opts": [
+        "deux fois plus faible",
+        "2 fois plus grande",
+        "16 fois plus grande",
+        "4 fois plus grande"
+      ],
+      "ok": 1,
+      "why": "ρV² reste le même, donc V est multipliée par √4 = 2.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    },
+    {
+      "type": "mc",
+      "topic": "Statique des fluides, équation de Bernoulli et mesure de la vitesse",
+      "q": "Une prise de pression statique dans la paroi d’un conduit mesure…",
+      "opts": [
+        "la pression totale",
+        "la pression propre de l’air en mouvement",
+        "directement la vitesse",
+        "la pression dynamique"
+      ],
+      "ok": 1,
+      "why": "Son ouverture affleure la paroi, elle n’arrête donc pas l’écoulement.",
+      "src": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+      "srcName": "OpenStax University Physics Volume 1, 14.6 Bernoulli’s Equation"
+    }
+  ],
+  "cards": [
+    {
+      "f": "Bernoulli, écoulement horizontal",
+      "b": "p + ½ρV² = p₀ : permanent, non visqueux, incompressible, sans travail."
+    },
+    {
+      "f": "Pression dynamique",
+      "b": "q = ½ρV²."
+    },
+    {
+      "f": "Formule de Pitot à basse vitesse",
+      "b": "V = √(2(p₀ − p)/ρ), pour M inférieur à environ 0.3."
+    },
+    {
+      "f": "Continuité dans un conduit",
+      "b": "A₁V₁ = A₂V₂ pour un écoulement incompressible."
+    },
+    {
+      "f": "Venturi",
+      "b": "Section plus petite, vitesse plus grande, pression plus basse."
+    },
+    {
+      "f": "Coefficient de pression",
+      "b": "C<sub>p</sub> = (p − p∞)/q∞."
+    },
+    {
+      "f": "C<sub>p</sub> à partir de la vitesse",
+      "b": "1 − (V/V∞)², en écoulement permanent, non visqueux, incompressible et horizontal avec une seule pression totale."
+    },
+    {
+      "f": "C<sub>p</sub> en un point d’arrêt",
+      "b": "1 en écoulement permanent, non visqueux, incompressible et horizontal."
+    },
+    {
+      "f": "Vitesse indiquée",
+      "b": "Ce qu’affiche l’instrument."
+    },
+    {
+      "f": "Vitesse corrigée",
+      "b": "Vitesse indiquée, corrigée des erreurs d’instrument et de position."
+    },
+    {
+      "f": "Vitesse équivalente",
+      "b": "Vitesse corrigée, après correction de la compressibilité."
+    },
+    {
+      "f": "Vitesse vraie",
+      "b": "V<sub>e</sub>√(ρ<sub>SL</sub>/ρ)."
+    },
+    {
+      "f": "Pression statique",
+      "b": "La pression ressentie en se déplaçant avec l’air."
+    },
+    {
+      "f": "Pression totale",
+      "b": "La pression de l’air amené au repos sans pertes."
+    },
+    {
+      "f": "Manomètre",
+      "b": "Δp = ρ<sub>liquid</sub> g h entre deux prises au même niveau, en négligeant le poids de l’air."
+    },
+    {
+      "f": "Tube de Pitot à nombre de Mach élevé",
+      "b": "Subsonique : p₀ − p est supérieur à ½ρV², donc utilisez la relation isentropique. Supersonique : corrigez aussi l’effet du choc en amont du tube."
+    },
+    {
+      "f": "Vitesse doublée",
+      "b": "La pression dynamique est 4 fois plus grande."
+    },
+    {
+      "f": "Temps de parcours égal",
+      "b": "Une idée fausse : le courant du dessus arrive le premier."
+    },
+    {
+      "f": "Démonstration de la bande de papier",
+      "b": "Montre un jet qui tourne avec une surface courbe, pas une preuve de Bernoulli."
+    },
+    {
+      "f": "Prise de pression statique",
+      "b": "Un petit trou affleurant la paroi."
+    }
+  ]
+}
