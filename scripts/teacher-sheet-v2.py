@@ -323,6 +323,13 @@ LBL['he'] = {
     'Version 2.1. Later corrections were checked by SI.': 'גרסה 2.1. תיקונים מאוחרים יותר נבדקו בכלי בינה מלאכותית.',
     'Version 2.0 (pilot draft). Later corrections were checked by SI.': 'גרסה 2.0 (טיוטת פיילוט). תיקונים מאוחרים יותר נבדקו בכלי בינה מלאכותית.',
 }
+# Jan 1, 2027: a new translated edition is a candidate until it is reviewed, so its review log needs these two labels.
+# No es/it/ar sheet is a candidate today, so the es/it/ar lines change no current render; they keep every language's label set equal.
+LBL['es'].update({'Current edition': 'Edición actual', 'Candidate under review. Not cleared or released.': 'Edición candidata en revisión. No aprobada ni publicada.'})
+LBL['it'].update({'Current edition': 'Edizione attuale', 'Candidate under review. Not cleared or released.': 'Edizione candidata in revisione. Non approvata né pubblicata.'})
+LBL['ar'].update({'Current edition': 'الإصدار الحالي', 'Candidate under review. Not cleared or released.': 'إصدار مرشّح قيد المراجعة. لم يُعتمد ولم يُنشر.'})
+LBL['fr'].update({'Current edition': 'Édition actuelle', 'Candidate under review. Not cleared or released.': 'Édition candidate en cours de relecture. Non validée ni publiée.'})
+LBL['he'].update({'Current edition': 'המהדורה הנוכחית', 'Candidate under review. Not cleared or released.': 'מהדורה מועמדת בבדיקה. טרם אושרה או פורסמה.'})
 def url_vis(u):
     """Line-break hints after "/" and "-" in a URL, but not inside "://" or after its last character."""
     return re.sub(r'(?<!:)(?<!:/)([/-])(?!/)(?=.)', r'\1<wbr>', u)
