@@ -557,7 +557,6 @@ def join_formula_ops(s):
     s = re.sub(rf'({sym})\s*<bdi dir="ltr">([=≈<>≤≥][^<]*)</bdi>', r'<bdi dir="ltr">\1 \2</bdi>', s)
     s = re.sub(rf'<bdi dir="ltr">([^<]*[=≈<>≤≥])</bdi>\s*({rhs})', r'<bdi dir="ltr">\1 \2</bdi>', s)
     s = re.sub(r'<bdi dir="ltr">([^<]*)</bdi> <bdi dir="ltr">([^<]*)</bdi>', r'<bdi dir="ltr">\1 \2</bdi>', s)
-    s = re.sub(r'<bdi dir="ltr">= ([^<]*)</bdi>', r'= <bdi dir="ltr">\1</bdi>', s)
     return s
 
 
