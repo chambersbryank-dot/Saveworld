@@ -1,12 +1,14 @@
 # Saving Planets — Multi-Agent Dispatch Board
 
-**Last updated:** Thursday, Dec 31, 2026, HST (Argo #1017 and #1019 live; earlier summary items retain their own dates)
+**Last updated:** Friday, Jan 1, 2027, HST (Jan 4 Tes 100-resource limit check scheduled; earlier summary items retain their own dates)
 
 > **Live source: pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871).** Claude and ChatGPT read that issue and its comments at the start of every run. It holds the current assignments, Bryan's decisions (posted as comments when he makes them) and the audit issue ledger. This file keeps the standing guardrails and the history; Chief of Staff maintains both.
 
 ## Current summary (Sunday, Dec 27, 2026, about 10:55 PM HST)
 
 *Mirror of the pinned issue [Saveworld live dispatch board (#871)](https://github.com/chambersbryank-dot/Saveworld/issues/871), which is the live source. If the two differ, the issue wins.*
+
+- **Upcoming: Mon Jan 4, 2027:** Tes 100-resource limit check. Chief of Staff drafts a request to Tes for an exception to the 100-resource limit, because each English teacher sheet also exists in five other languages (es, it, ar, fr, he) published outside Tes. Bryan reviews and sends it. Tes stays English-only (Bryan, Jan 1, 2027, 8:19 AM HST). There is no Tes ban; the restriction was lifted Dec 9, 2026 (ticket 2730110).
 
 - **Toolkit gate in CI (Dec 31, 2026, 11:50 AM HST):** #1022 merged at `e85fa2d150`; every pull request now runs `scripts/courses/toolkit_core/gate.py` as the read-only `toolkit` check, which must be green before merging. GitHub required-check settings are unchanged.
 
