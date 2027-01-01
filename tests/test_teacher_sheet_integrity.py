@@ -81,7 +81,7 @@ class PlantedStaleValueFails(unittest.TestCase):
             (td / lang).mkdir(exist_ok=True)
             for name in (
                 "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
-                "Ocean_Cleanup.html",
+                "Hawaii_Wildlife_Fund.html", "Ocean_Cleanup.html",
                 "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
                 "index.html", "Myth_or_Fact_Arcade.html",
@@ -262,6 +262,78 @@ class PlantedStaleValueFails(unittest.TestCase):
             after_he = self.run_gate(td, "--sheet", "Phoenix_Islands_Protected_Area")
             self.assertNotEqual(after_he.returncode, 0, after_he.stdout[-1500:])
             self.assertIn("he/Phoenix_Islands_Protected_Area.html", after_he.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hwf_maui_and_annual_rate_fails_strict_gate(self):
+        """A corrected Hawaiʻi Wildlife Fund sheet must still fail if Maui or 15 tons/year is planted."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "154,150 lb on Maui. 450 ÷ 30 = 15 tons a year on average.",
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue("Maui" in after.stdout or "15 tons" in after.stdout, after.stdout[-2000:])
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hwf_source_url_and_diet_claim_fail(self):
+        """The HWF gate must fail if the intermediate report URL or exclusive diet claim returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["sources"][2][2] = "https://www.wildhawaii.org/accomplishments/hwf-2024-impact-report-6-2-25/"
+            data["background"][0][1] = (
+                "It feeds mainly on sea sponges that live on coral reefs, and it is the only sea turtle that can survive on a diet of mostly sponges."
+            )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue(
+                "impact-report" in after.stdout or "sponge-diet" in after.stdout or "direct 2024" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_hwf_approval_on_bumped_version_fails(self):
+        """A bumped Hawaiʻi Wildlife Fund edition must fail if Version 2.1 approval is shown as current."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data.pop("candidate_status", None)
+            data["version"] = "2.4"
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html = td / "Hawaii_Wildlife_Fund.html"
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "Candidate under review. Not cleared or released. December 29, 2026 checklist approval applies to Version 2.1 only.",
+                    "Checked against the named sources by SI and approved under the Founder’s release checklist, December 29, 2026.",
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue(
+                "candidate" in after.stdout.lower() or "Version 2.1" in after.stdout or "checklist approval" in after.stdout,
+                after.stdout[-2000:],
+            )
         finally:
             shutil.rmtree(td)
 

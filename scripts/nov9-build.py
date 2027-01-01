@@ -126,12 +126,12 @@ def hwf_credit():
             print('credit', path)
 
 HOOK = {
-    'en': 'Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.',
-    'fr': 'Depuis 1996, Hawaiʻi Wildlife Fund a protégé plus de 10 300 nouveau-nés de tortue imbriquée et retiré plus de 450 tonnes de déchets marins.',
-    'es': 'Desde 1996, Hawaiʻi Wildlife Fund ha protegido más de 10.300 crías de tortuga carey y ha retirado más de 450 toneladas de residuos marinos.',
-    'ar': 'منذ 1996، حمى Hawaiʻi Wildlife Fund أكثر من 10,300 فرخ من سلاحف منقار الصقر وأزال أكثر من 450 طنًا من الحطام البحري.',
-    'it': 'Dal 1996, Hawaiʻi Wildlife Fund ha protetto più di 10.300 piccoli di tartaruga embricata e ha rimosso più di 450 tonnellate di rifiuti marini.',
-    'he': 'מאז 1996 הגן Hawaiʻi Wildlife Fund על יותר מ-10,300 אבקועים של צב ים קרני והוציא יותר מ-450 טונות של פסולת ימית.',
+    'en': 'Hawaiʻi Wildlife Fund dates its organization from 1996 and has protected more than 10,300 hawksbill hatchlings. Its public site reports removing more than 450 tons of marine debris.',
+    'fr': 'Hawaiʻi Wildlife Fund date son organisation de 1996 et a protégé plus de 10 300 nouveau-nés de tortue imbriquée. Son site public indique le retrait de plus de 450 tons de débris marins.',
+    'es': 'Hawaiʻi Wildlife Fund fecha su organización en 1996 y ha protegido a más de 10.300 crías de tortuga carey. Su sitio público informa de la retirada de más de 450 tons de desechos marinos.',
+    'ar': 'تؤرخ Hawaiʻi Wildlife Fund منظمتها منذ عام 1996 وقد حمت أكثر من 10,300 فرخ من سلاحف منقار الصقر. ويفيد موقعها العام بإزالة أكثر من 450 tons من الحطام البحري.',
+    'it': 'Hawaiʻi Wildlife Fund data la propria organizzazione dal 1996 e ha protetto più di 10.300 piccoli di tartaruga embricata. Il suo sito pubblico riferisce la rimozione di più di 450 tons di detriti marini.',
+    'he': 'Hawaiʻi Wildlife Fund מתארכת את הארגון משנת 1996 והגנה על יותר מ-10,300 אבקועים של צב ים קרני. האתר הציבורי שלה מדווח על הסרה של יותר מ-450 tons של פסולת ימית.',
 }
 TYPE = {'en': 'Sheet', 'fr': 'Fiche', 'es': 'Ficha', 'it': 'Scheda', 'ar': 'ورقة', 'he': 'דף'}
 PRINT = {'en': 'Print', 'fr': 'Imprimer', 'es': 'Imprimir', 'it': 'Stampa', 'ar': 'اطبع', 'he': 'הדפסה'}
