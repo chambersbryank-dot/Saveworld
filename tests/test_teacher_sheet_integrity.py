@@ -1337,6 +1337,50 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_missing_english_source_is_not_treated_as_linked(self):
+        from teacher_sheet_numbers_check import translation_link_state
+        td = Path(tempfile.mkdtemp(prefix="ts-missing-en-"))
+        try:
+            dest = td / "data/teacher-sheets/es"
+            dest.mkdir(parents=True)
+            (dest / "Argo.json").write_text(json.dumps({
+                "translated_from_source_sha256": "abc"
+            }), encoding="utf-8")
+            unlinked, stale = translation_link_state(td)
+            self.assertIn("data/teacher-sheets/es/Argo.json", unlinked)
+            self.assertEqual(stale, [])
+        finally:
+            shutil.rmtree(td)
+
+    def test_allow_list_cannot_grow_past_the_base_branch_list(self):
+        from teacher_sheet_numbers_check import apply_open_allow_list
+        td = Path(tempfile.mkdtemp(prefix="ts-allow-base-"))
+        try:
+            src = ROOT / "data/teacher-sheets"
+            shutil.copytree(src, td / "data/teacher-sheets")
+            base = json.loads((td / "data/teacher-sheets/strict-open-allow-list.json").read_text(encoding="utf-8"))
+            base["ids"] = [i for i in base["ids"] if i != "COP-001"]
+            base_path = td / "base-allow.json"
+            base_path.write_text(json.dumps(base), encoding="utf-8")
+            old = os.environ.get("INTEGRITY_BASELINE_ALLOW_LIST")
+            os.environ["INTEGRITY_BASELINE_ALLOW_LIST"] = str(base_path)
+            try:
+                remaining = apply_open_allow_list(td, [])
+            finally:
+                if old is None:
+                    os.environ.pop("INTEGRITY_BASELINE_ALLOW_LIST", None)
+                else:
+                    os.environ["INTEGRITY_BASELINE_ALLOW_LIST"] = old
+            self.assertTrue(any("grew past the base branch" in p and "COP-001" in p for p in remaining), remaining)
+        finally:
+            shutil.rmtree(td)
+
+    def test_workflow_runs_strict_on_every_pull_request(self):
+        text = (ROOT / ".github/workflows/teacher-sheet-integrity.yml").read_text(encoding="utf-8")
+        self.assertNotIn("continue-on-error", text)
+        self.assertNotIn("paths:", text)
+        self.assertIn("--strict --allow-open-list", text)
+        self.assertIn("scripts/quiz-sweep.py", text)
 
 if __name__ == "__main__":
     unittest.main()

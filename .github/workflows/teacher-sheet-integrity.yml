@@ -2,21 +2,12 @@ name: Teacher-sheet integrity
 # Blocking scientific gate for teacher sheets. --strict fails the build.
 # OPEN ledger IDs and known STALE translations on
 # data/teacher-sheets/strict-open-allow-list.json may still be present; those
-# lists may only shrink. A new stale or unlinked translation stays blocking.
-# Closed-correction regressions always fail.
-# Green SEO CI is not scientific approval.
+# lists may only shrink, including against the base branch. A new stale or
+# unlinked translation stays blocking. Closed-correction regressions always fail.
+# The job runs on every pull request so an HTML-only or quiz-only change cannot
+# skip it. Green SEO CI is not scientific approval.
 on:
   pull_request:
-    paths:
-      - 'data/teacher-sheets/**'
-      - 'docs/tes/**'
-      - 'assets/teacher-sheets/**'
-      - 'scripts/teacher_sheet_*.py'
-      - 'scripts/teacher-sheet-*.py'
-      - 'scripts/quiz-sweep.py'
-      - 'scripts/quiz-sweep-reviewed.json'
-      - 'tests/test_teacher_sheet_integrity.py'
-      - '.github/workflows/teacher-sheet-integrity.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,9 +19,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Fetch the comparison base
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch --no-tags origin "${{ github.base_ref }}"
+          else
+            git fetch --no-tags origin main
+          fi
       - name: Install pdftotext
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Teacher-sheet numbers check (strict)
+        env:
+          INTEGRITY_BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || 'origin/main' }}
+          INTEGRITY_REQUIRE_BASELINE: "1"
         run: python3 scripts/teacher_sheet_numbers_check.py --strict --allow-open-list
       - name: Released manifest
         run: python3 scripts/teacher_sheet_manifest.py --verify

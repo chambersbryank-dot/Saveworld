@@ -1527,11 +1527,15 @@ def run(root, args):
             rec = recorded.get(rel, {}).get("translated_from_source_sha256")
             if not rec:
                 rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
-            if not rec:
+            if not srcp.exists():
+                unlinked += 1
+                P(f"  MISSING SOURCE {rel}: English source data/teacher-sheets/en/{pth.name} is missing")
+                problems.append(f"MISSING SOURCE {rel}: English source is missing")
+            elif not rec:
                 unlinked += 1
                 P(f"  UNLINKED {rel}: translated-from source version not recorded")
                 problems.append(f"UNLINKED {rel}: translated-from source version not recorded")
-            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+            elif rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
                 stale_der += 1
                 P(f"  STALE {rel}: English source changed since this translation was linked")
                 problems.append(f"STALE {rel}: English source changed since this translation was linked")
@@ -1721,11 +1725,28 @@ def translation_link_state(root):
             rec = recorded.get(rel, {}).get("translated_from_source_sha256")
             if not rec:
                 rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
-            if not rec:
+            if not srcp.exists() or not rec:
                 unlinked.append(rel)
-            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+            elif rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
                 stale.append(rel)
     return unlinked, stale
+
+
+def load_baseline_allow_list(root):
+    """Allow-list on the trusted base branch, if that branch already has the file."""
+    override = os.environ.get("INTEGRITY_BASELINE_ALLOW_LIST")
+    if override:
+        path = Path(override)
+        if path.exists():
+            return json.loads(path.read_text(encoding="utf-8"))
+        return None
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:{ALLOW_LIST_PATH}")
+        if blob:
+            return json.loads(blob)
+    return None
 
 
 def apply_open_allow_list(root, problems):
@@ -1746,6 +1767,20 @@ def apply_open_allow_list(root, problems):
     remaining = []
     if extra:
         remaining.append("allow-list grew: " + ", ".join(extra))
+    baseline = load_baseline_allow_list(root)
+    if baseline is not None:
+        base_ids = list(baseline.get("ids") or [])
+        grown = [i for i in allowed if i not in base_ids]
+        if grown:
+            remaining.append("allow-list grew past the base branch: " + ", ".join(grown))
+        base_stale = stale_allow_paths(baseline)
+        stale_grown = [p for p in stale_allow_paths(data) if p not in base_stale]
+        if stale_grown:
+            remaining.append("stale allow-list grew past the base branch: " + ", ".join(stale_grown))
+    elif os.environ.get("INTEGRITY_REQUIRE_BASELINE") == "1":
+        base_ref = os.environ.get("INTEGRITY_BASE_REF") or "origin/main"
+        if not git(root, "rev-parse", "--verify", "-q", base_ref + "^{commit}"):
+            remaining.append("allow-list baseline unavailable")
     ledger = json.loads((root / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
     status = {e["id"]: e.get("status", "open") for e in ledger.get("entries", [])}
     for i in allowed:
