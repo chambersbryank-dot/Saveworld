@@ -81,9 +81,10 @@ class PlantedStaleValueFails(unittest.TestCase):
             (td / lang).mkdir(exist_ok=True)
             for name in (
                 "Posidonia_Meadows.html", "Phoenix_Islands_Protected_Area.html",
-                "Hawaii_Wildlife_Fund.html",
+                "Hawaii_Wildlife_Fund.html", "Ocean_Cleanup.html",
                 "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
+                "index.html", "Myth_or_Fact_Arcade.html",
             ):
                 src = src_dir / name
                 if src.exists():
@@ -329,6 +330,179 @@ class PlantedStaleValueFails(unittest.TestCase):
             after = self.run_gate(td, "--sheet", "Hawaii_Wildlife_Fund")
             self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
             self.assertIn("HWF-ITEM", after.stdout)
+            self.assertTrue(
+                "candidate" in after.stdout.lower() or "Version 2.1" in after.stdout or "checklist approval" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_exact_56_percent_fails_strict_gate(self):
+        """A corrected Ocean Cleanup sheet must fail if an exact 56 percent claim is planted."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append([
+                "Planted stale value",
+                "25 ÷ 45 = 0.556, so about 56 percent of the total catch came in 2025.",
+            ])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("56 percent", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_when_figure_and_exit_citations_fail(self):
+        """The Ocean Cleanup gate must fail if the unverified 2025 figure or uncited exit model returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            for row in data["answers"]:
+                if row and str(row[0]).startswith("Exit"):
+                    row[1] = row[1].replace(" in 2025 [1].", " in 2025.").replace(" in the patch [2].", " in the patch.")
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html = td / "Ocean_Cleanup.html"
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "removed over 25 million kilograms of trash from aquatic environments",
+                    "removed more than 27 million kilograms (27,385,000 kg)",
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertTrue(
+                "27,385,000" in after.stdout or "source numbers" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_homepage_figure_fails(self):
+        """The Ocean Cleanup gate must fail if 27,385,000 kg returns on the homepage."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            home = td / "index.html"
+            home.write_text(
+                home.read_text(encoding="utf-8").replace(
+                    "over 25M kg",
+                    "27M kg (27,385,000 kg)",
+                    1,
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("index.html", after.stdout)
+            self.assertIn("27,385,000", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_ocean_cleanup_made_up_practice_intro_fails(self):
+        """The Ocean Cleanup gate must fail if tasks_intro again says practice numbers are made up."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["tasks_intro"] = (
+                'Numbers come from the sources in brackets. Where a task says "practice", '
+                "the number is made up for this lesson."
+            )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("made up", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_ocean_cleanup_exact_mass_answer_fails(self):
+        """The Ocean Cleanup gate must fail if Task 2.2 again states 36,340 and 59,250 as exact masses."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            for row in data["answers"]:
+                if row and row[0] == "Task 2":
+                    row[1] = row[1].replace(
+                        "so at least 36,340 metric tons of nets, and strictly more than 0.75 × 79,000 = 59,250 metric tons of debris over 5 cm. These are not exact measured masses [2].",
+                        "so the nets weigh 36,340 metric tons and the debris over 5 cm weighs 0.75 × 79,000 = 59,250 metric tons [2].",
+                    )
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertTrue(
+                "exact measured mass" in after.stdout or "mass caveat" in after.stdout,
+                after.stdout[-2000:],
+            )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_ocean_cleanup_short_27m_stat_fails(self):
+        """The Ocean Cleanup gate must fail if the short 27M kg 2025 stat returns."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            home = td / "index.html"
+            home.write_text(
+                home.read_text(encoding="utf-8").replace("over 25M kg", "27M kg", 1),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("index.html", after.stdout)
+            es_home = td / "es/index.html"
+            es_home.write_text(
+                es_home.read_text(encoding="utf-8").replace("más de 25 M kg", "27 M kg", 1),
+                encoding="utf-8",
+            )
+            after_es = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after_es.returncode, 0, after_es.stdout[-1500:])
+            self.assertIn("es/index.html", after_es.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_approval_on_bumped_version_fails(self):
+        """A bumped Ocean Cleanup edition must fail if Version 2.1 approval is shown as current."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            src = td / "data/teacher-sheets/en/Ocean_Cleanup.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data.pop("candidate_status", None)
+            data["version"] = "2.4"
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html = td / "Ocean_Cleanup.html"
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "Candidate under review. Not cleared or released. December 29, 2026 checklist approval applies to Version 2.1 only.",
+                    "Reviewed by the Founder, December 29, 2026. Checked against the named sources by SI and approved under the Founder’s release checklist, December 29, 2026.",
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
             self.assertTrue(
                 "candidate" in after.stdout.lower() or "Version 2.1" in after.stdout or "checklist approval" in after.stdout,
                 after.stdout[-2000:],

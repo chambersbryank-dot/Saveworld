@@ -4,7 +4,7 @@ Read this before changing anything. It applies to every assistant that edits thi
 
 ## Saving Planets — Universal Scientific Verification Checklist
 
-Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief of Staff and ChatGPT. This is the single mandatory standing operating procedure for every builder and every reviewer (Chief of Staff, ChatGPT, Claude/Duet), for every course, sheet and language. Where any earlier verification, review, fix-and-merge or release rule conflicts with this checklist — in this file, `SCIENTIFIC_VERIFICATION_AGREEMENT.md`, `NOTES.md`, `DISPATCH.md`, pinned issue #871 or agent prompts — this checklist controls. It replaces the Jan 1, 2027, 11:24 AM HST fix-and-merge rule (reviewer confirms after merge) with the hybrid rule in section 3, and replaces the fixed ChatGPT-and-Chief-of-Staff reviewer pairing in the Dec 27, 2026 merge rules with two of the three reviewer seats. Other requirements that do not conflict remain in force.
+Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief of Staff and ChatGPT. This is the single mandatory standing operating procedure for every builder and every reviewer (Chief of Staff, ChatGPT, Claude/Duet), for every course, sheet and language. Where any earlier verification, review, fix-and-merge or release rule conflicts with this checklist — in this file, `SCIENTIFIC_VERIFICATION_AGREEMENT.md`, `NOTES.md`, `DISPATCH.md`, pinned issue #871 or agent prompts — this checklist controls. It replaces the Jan 1, 2027, 11:24 AM HST fix-and-merge rule (reviewer confirms after merge) with the hybrid rule in section 3, and replaces the fixed ChatGPT-and-Chief-of-Staff reviewer pairing in the Dec 27, 2026 merge rules with the builder's GO plus one independent GO from another seat (see section 3; builder self-review counts since Bryan's rule of Jan 1, 2027, 1:41 PM HST). Other requirements that do not conflict remain in force.
 
 ### 1. Builder — before requesting review
 - Complete all approved requirements; touch only the files in scope (course PRs = course files only).
@@ -18,8 +18,10 @@ Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief 
 - Fix defects, rerun all affected tests, confirm green CI.
 - Request review with the exact head SHA, PDF hashes and evidence (sources, test output, render checks incl. Arabic/Hebrew RTL).
 - **Documented test evidence:** The builder provides documented test results (output, logs, hashes), not just a statement that the tests passed. If the evidence is incomplete, the work is not ready for review.
+- **Builder self-review counts as GO:** After completing the checklist, fixing every error and retesting, the builder posts the complete readiness report described in section 5 for the exact head SHA. That report is the builder's seat's GO. The builder then sends the work to one independent reviewer.
 
 ### 2. Independent reviewer
+- One independent reviewer from a seat other than the builder's does the final review on the same SHA. Claude and Claude Duet share one seat. When reviewing work you built, post your own readiness report under section 1 and send it to another seat; that report counts as your GO.
 - Verify against the approved requirements at the exact head SHA; if the head moves, re-review the new head under the targeted re-review rule below. If the scope changed, the review restarts.
 - Recalculate independently; post the table: File / Section | Item Checked | Published Value | Recalculated Value | Status (Pass / Fail) | Fix Required
 - Any Fail or any item you could not verify = NO-GO (a verification hold is a NO-GO).
@@ -30,14 +32,22 @@ Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief 
 - **Targeted re-review:** When the scope is unchanged, re-review only the corrected sections and their affected dependencies. Existing verification evidence carries forward for material that is demonstrably unchanged.
 
 ### 3. Release
-- Two GOs from the three seats (Chief of Staff, ChatGPT, Claude/Duet) on the same SHA. All three preferred; the third reviews after merge and anything found becomes a new correction PR.
-- If one seat is offline: two-person validation (Chief of Staff + the online agent); no waiting.
-- **Fix-and-merge (hybrid):** A reviewer's findings go back to the builder, who fixes exactly what was flagged. Every corrective commit creates a new SHA, so the builder retests with documented evidence. If the flagging reviewer is online, they do a targeted confirmation of the corrected SHA BEFORE the merge. If they are offline, Chief of Staff merges and the reviewer confirms AFTER the merge. Any new number or fact beyond the findings needs two GOs again. This replaces the Jan 1, 2027, 11:24 AM HST rule under which the reviewer always confirmed after the merge.
+
+#### Builder self-review counts as GO
+Owner rule set by Bryan on Jan 1, 2027, 1:38–1:41 PM HST: "Yes, self review counts. There isn’t bias when it comes to AI." and "providing the builder reviews its own work based on approved check sheet, fixes errors and retest, they are good to go with sending to next reviewer for final review and merge."
+
+- **First GO — builder:** A builder (ChatGPT, Claude/Claude Duet, or Chief of Staff) that reviews its own work against this approved checklist, fixes every error, retests, and posts the complete readiness report (section 5) for the exact head SHA has given its seat's GO. This applies equally to all three seats, to existing courses and teacher sheets being reviewed for release, and to PRs that Chief of Staff builds.
+- **No GO without a complete report:** A readiness report that is incomplete or missing is not a GO, and the PR goes back to the builder. This includes a report for a different SHA or one with any failing item.
+- **Second GO — one independent reviewer:** One independent reviewer from another seat then does the final review on that same SHA. The builder's readiness report plus that independent GO on the same SHA = release-ready approval, together with green CI, no open material ledger entry, and the manifest hash match, and the PR may merge. No third reviewer is needed; do not wait for or request one. If a third seat is available, it may review after merge; any findings go in a new correction PR.
+- The three seats are Chief of Staff, ChatGPT and Claude/Claude Duet. Throughout this checklist, **two GOs** means the builder's complete readiness report and one independent GO from another seat, on the same SHA. Where an earlier instruction (including any instruction that a builder cannot approve its own work, that two reviewers other than the builder are required, or that a builder should skip work it built) conflicts with this rule, this rule controls.
+
+- If one seat is offline: two-person validation between the two available seats; no waiting. When Chief of Staff works with one other online agent, the builder (whichever of the two built it) gives its GO through its readiness report, and the other seat is the independent reviewer.
+- **Fix-and-merge (hybrid):** A reviewer's findings go back to the builder, who fixes exactly what was flagged. Every corrective commit creates a new SHA, so the builder retests with documented evidence and posts the complete readiness report for the corrected SHA, which counts as the builder's GO for that SHA. If the flagging reviewer is online, they do a targeted confirmation of the corrected SHA BEFORE the merge; that confirmation is the second GO, and no third reviewer is needed. If they are offline, Chief of Staff merges and the reviewer confirms AFTER the merge; if Chief of Staff is the builder, the corrected SHA still needs one independent GO from another seat before merge. Any new number or fact beyond the findings needs two GOs again: the builder's complete readiness report and one independent GO from another seat, on the same corrected SHA. This replaces the Jan 1, 2027, 11:24 AM HST rule under which the reviewer always confirmed after the merge.
 - **Approval invalidation and release record:** Any change to content, generators or relevant shared inputs invalidates the affected approvals. `released-manifest.json` is the authoritative release record; `host-receipts.json` is supporting evidence.
 - No open material ledger entry; all mandatory checks green.
 - **Fail-closed gates:** Gates must fail when required files, checks, hashes or evidence are missing, not only when a value is wrong.
 - Merge one PR at a time: squash with --match-head-commit, run scripts/post-deploy.sh, verify live in all six languages.
-- Release ready = two GOs on the same SHA + no open material ledger entry + PDF matches manifest hash. Only then replace on every host; record each host row.
+- Release ready = two GOs on the same SHA (the builder's complete readiness report + one independent GO from another seat) + green CI + no open material ledger entry + PDF matches manifest hash. Only then replace on every host; record each host row.
 - Bryan's go-ahead is needed only for Tes.com publishing and anything that spends money or creates a legal/financial commitment.
 
 ### 4. Continuous improvement
@@ -47,21 +57,21 @@ Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief 
 - Bryan gets caught / fixed / replaced reports plus one weekly count; interrupt him only for recurrences, blockers or his decisions.
 
 ### Workflow
-- Builder: Build → Test → Fix → Retest → Document evidence.
-- Reviewer: Verify → Challenge → Issue exact-SHA GO or NO-GO.
-- GO: merge and release (two GOs, green CI, verified deployment).
+- Builder: Build → Test → Fix → Retest → Document evidence → complete readiness report for the exact SHA (= builder's GO).
+- Reviewer: One independent reviewer from another seat → Verify → Challenge → Issue exact-SHA final GO or NO-GO.
+- GO: merge and release (two GOs on the same SHA: builder's readiness report + one independent GO; green CI, verified deployment; no third reviewer needed).
 - NO-GO: return to builder, who corrects, retests and gets a targeted re-review.
 
 ### 5. Review Readiness Gate
 Approved by Bryan at 1:11 PM HST on Jan 1, 2027. This section adds to the Universal Scientific Verification Checklist; it does not replace or weaken any existing rule. It applies equally to ChatGPT, Claude (or Claude Duet) and Grok/Chief of Staff, including PRs that Chief of Staff builds.
 
 1. **Phase 1 — Builder ownership.** Build → Verify → Test → Fix → Retest. The builder repeats this internally until every requirement of this checklist passes, before requesting any independent review.
-2. **Phase 2 — Readiness report.** The builder freezes the head and posts ONE readiness report comment on the PR for the exact head SHA, using the `PR readiness report` template below. It covers: scientific calculations and sources; multilingual grammar and terminology; quiz questions and answer keys; Arabic/Hebrew rendering at 390, 768 and 1280 px with screenshots; planted-error tests and blocking CI; artifact hashes and release evidence; and every other requirement of this checklist.
-3. **Evidence required.** Mark each item Pass or Fail and attach evidence (command output, plant results, links). A bare claim is not evidence. If the report is missing, is for a different SHA, or has any missing or failing item, Chief of Staff sends the PR straight back to the builder, and no reviewer time is spent on it.
+2. **Phase 2 — Readiness report.** The builder freezes the head and posts ONE readiness report comment on the PR for the exact head SHA, using the `PR readiness report` template below. It covers: scientific calculations and sources; multilingual grammar and terminology; quiz questions and answer keys; Arabic/Hebrew rendering at 390, 768 and 1280 px with screenshots; planted-error tests and blocking CI; artifact hashes and release evidence; and every other requirement of this checklist. The complete readiness report, with every item passing, is the builder's GO for that SHA ([builder self-review counts as GO](#builder-self-review-counts-as-go)).
+3. **Evidence required.** Mark each item Pass or Fail and attach evidence (command output, plant results, links). A bare claim is not evidence. If the report is incomplete or missing, is for a different SHA, or has any missing or failing item, it is not a GO: Chief of Staff sends the PR straight back to the builder, and no reviewer time is spent on it.
 4. **Independent browser render.** Before reviewers start, Chief of Staff independently renders the builder's exact head SHA and checks the Arabic and Hebrew pages at 390, 768 and 1280 px, posting the screenshots and result on the PR with that SHA. ChatGPT has no browser. A builder without a browser asks Chief of Staff to render the frozen SHA first, then posts its one readiness report linking to those screenshots for the same SHA. A failing render returns the PR to the builder.
-5. **Phase 3 — Independent verification.** After the readiness gate and Chief of Staff's render pass, reviewers work in parallel on the same frozen SHA. The builder does not push while review is in progress. Chief of Staff consolidates all findings into one correction comment for the builder, who fixes them under the existing rules.
-6. **Changed heads and targeted re-review.** Any new push invalidates prior GOs. The builder retests and posts one readiness report for the new exact head SHA; unchanged evidence may be carried forward only as section 2 allows. Targeted re-review covers only changed sections and their affected dependencies, under the rules in sections 2 and 3, including the hybrid fix-and-merge rule, new numbers or facts, and a restart when the scope changes.
-7. **Phase 4 — Release.** Merge → Verify live → Distribute to hosts → Update records, under every requirement in section 3.
+5. **Phase 3 — Independent verification.** After the readiness gate and Chief of Staff's render pass, one independent reviewer from another seat does the final review on the same frozen SHA; the builder's complete readiness report is the first GO. If additional reviewers choose to review, they work in parallel on that SHA, but the merge does not wait for a third seat. The builder does not push while review is in progress. Chief of Staff consolidates all findings into one correction comment for the builder, who fixes them under the existing rules.
+6. **Changed heads and targeted re-review.** Any new push invalidates prior GOs, including the builder's GO. The builder retests and posts one readiness report for the new exact head SHA, which counts as the builder's GO for that new SHA when complete; unchanged evidence may be carried forward only as section 2 allows. Targeted re-review covers only changed sections and their affected dependencies, under the rules in sections 2 and 3, including the hybrid fix-and-merge rule, new numbers or facts, and a restart when the scope changes.
+7. **Phase 4 — Release.** With the builder's complete readiness report and one independent GO from another seat on the same SHA, plus green CI, no open material ledger entry and the manifest hash match, the PR may merge without a third reviewer. Merge → Verify live → Distribute to hosts → Update records, under every requirement in section 3. If a third seat is available, it may review after merge; findings go in a new correction PR.
 8. **Accountability.** If a PR needs a third correction cycle, pause it before further review. Chief of Staff writes a short root-cause note explaining why the builder's readiness checks missed the defect, adds the missed check to the readiness gate or CI, and then resumes the PR after a new readiness gate check. Report this to Bryan in the weekly count unless it blocks something.
 9. **Regression library.** Every defect found in review gets a `corrections-ledger.json` entry and its own planted-error test. The test must fail CI on any future course where the same defect occurs, not only on the course where it was found. Closed corrections remain enforced forever.
 10. **Operational targets.** Baseline: Aerodynamics I (PR #1026) took 8 correction cycles and 9 reviewed commits.
@@ -82,6 +92,7 @@ Builders: copy this template into one PR comment, outside the code block, and fi
 ```text
 PR readiness report
 Builder:
+Builder GO: a complete, passing report below is the builder's GO for the Head SHA.
 Head SHA (full 40 characters):
 Scope / changed files and languages:
 Correction cycle:

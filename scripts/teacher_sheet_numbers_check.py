@@ -782,6 +782,154 @@ def check_hwf_items(root):
     return problems
 
 
+def check_toc_items(root):
+    """Item-bound checks for TOC-001."""
+    problems = []
+    src_path = root / "data/teacher-sheets/en/Ocean_Cleanup.json"
+    if not src_path.exists():
+        return ["TOC-ITEM: English source missing"]
+    data = json.loads(src_path.read_text(encoding="utf-8"))
+    blob = json.dumps(data, ensure_ascii=False)
+    if "the number is made up for this lesson" in blob:
+        problems.append("TOC-ITEM: English source still says a practice number is made up")
+    intro = data.get("tasks_intro") or ""
+    if "practice input" not in intro or "sourced figure" not in intro:
+        problems.append("TOC-ITEM: tasks_intro must say a practice input is a sourced figure")
+    task2 = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]) == "Task 2")
+    for need in ("at least 36,340", "strictly more than", "not exact measured masses"):
+        if need not in task2:
+            problems.append(f"TOC-ITEM: Task 2 answer is missing the mass caveat ({need})")
+    if "the nets weigh 36,340" in blob:
+        problems.append("TOC-ITEM: Task 2 answer still treats 36,340 as an exact measured mass")
+    if "about 56 percent of the total catch came in 2025" in blob:
+        problems.append("TOC-ITEM: English source still asserts an actual 56 percent 2025 share")
+    if "20 million kilograms before 2025, so 2025 was more than all earlier years together" in blob:
+        problems.append("TOC-ITEM: English source still asserts that 2025 exceeded all earlier years")
+    for need in ("hypothetical practice example", "more than 25,000", "more than 45,000",
+                 "strictly more than", "59,250", "illustrative ratios", "36,340"):
+        if need not in blob:
+            problems.append(f"TOC-ITEM: English source is missing {need}")
+    prompts = []
+    for task in data.get("tasks") or []:
+        prompts.extend(task[1] if isinstance(task, list) and len(task) > 1 else [])
+    joined = " ".join(prompts)
+    if "same hypothetical exact amounts" in joined or "the range you found" in joined:
+        problems.append("TOC-ITEM: a task still depends on an earlier question")
+    if "25 million kg" not in joined or "45 million kg" not in joined:
+        problems.append("TOC-ITEM: Task 1 prompts must state 25 million kg and 45 million kg")
+    if "267,000" not in joined or "900,000" not in joined:
+        problems.append("TOC-ITEM: Task 3.2 must restate the one-third range")
+    share = 25 / 45
+    if abs(share - 0.5555555555555556) > 1e-12 or round(share * 100) != 56:
+        problems.append("TOC-ITEM: hypothetical 25/45 does not round to 56 percent")
+    if abs(0.46 * 79000 - 36340) > 1e-9 or abs(0.75 * 79000 - 59250) > 1e-9:
+        problems.append("TOC-ITEM: 36,340 or 59,250 does not recalculate from the 79,000-tonne practice input")
+    copies = []
+    html_path = root / "Ocean_Cleanup.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        copies.append(("Ocean_Cleanup.html", html_sheet_text(raw) or raw))
+        meta_m = re.search(r'<p class="ts-meta">(.*?)</p>', raw, re.S)
+        meta = html.unescape(re.sub(r"<[^>]+>", " ", meta_m.group(1))) if meta_m else ""
+        if "Candidate under review" not in meta or "Version 2.1" not in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta does not show the current edition as a candidate and Version 2.1 as history")
+        if "Reviewed by the Founder" in meta or "approved under the Founder" in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta still shows a prior approval as current clearance")
+    pdf_path = root / "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path)))
+    for label, text in copies:
+        flat_text = " ".join(text.split())
+        if "about 56 percent of the total catch came in 2025" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still asserts an actual 56 percent 2025 share")
+        if "hypothetical" not in flat_text or "59,250" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} is missing the hypothetical framing or the 59,250 caveat")
+        if "the number is made up for this lesson" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still says a practice number is made up")
+        if "at least 36,340" not in flat_text or "not exact measured masses" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} is missing the Task 2.2 exact-mass caveat")
+        if "the nets weigh 36,340" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still treats 36,340 as an exact measured mass")
+        if "at least 79" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still treats 79,000 tonnes as a guaranteed minimum")
+        if "catch is a small share" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still concludes that the catch is a small share")
+        if "Candidate under review" not in flat_text or "Version 2.1" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} does not label the current edition as a candidate and Version 2.1 as history")
+        if "Reviewed by the Founder" in flat_text and "Version 2.1" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} still shows a Founder review as current clearance")
+    if "at least 79" in blob:
+        problems.append("TOC-ITEM: English source still treats 79,000 tonnes as a guaranteed minimum")
+    if "about 79,000 metric tonnes of floating plastic in the study area" not in blob:
+        problems.append("TOC-ITEM: English source is missing the 2018 about-79,000-tonne study wording")
+    if "up to one third of river-borne plastic flow" not in blob:
+        problems.append("TOC-ITEM: English source is missing the up-to-one-third 2030 aim")
+    if "more than 25 million kg" not in joined:
+        problems.append("TOC-ITEM: exit prompt must say more than 25 million kg")
+    model = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Exit"))
+    for need in (
+        "The organization reported more than 25 million kg across aquatic environments in 2025 [1].",
+        "A 2018 study modeled about 79,000 metric tonnes of floating plastic in the patch [2].",
+        "The scopes and time periods differ, so these figures do not tell us what share was removed.",
+    ):
+        if need not in model:
+            problems.append("TOC-ITEM: exit model is missing the unknown-share wording or source numbers")
+    topic_pages = ["Ocean_Cleanup.html"] + [f"{lang}/Ocean_Cleanup.html" for lang in ("ar", "es", "fr", "it", "he")]
+    july = "https://theoceancleanup.com/press/press-releases/how-we-are-creating-the-largest-ever-database-on-floating-ocean-plastic-using-smart-cameras/"
+    october = "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/"
+    review = "https://theoceancleanup.com/updates/2025-in-review-the-ocean-cleanup/"
+    for rel in topic_pages:
+        path = root / rel
+        if not path.exists():
+            problems.append(f"TOC-ITEM: missing topic page {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        if "27,385,000" in text or "27 385 000" in text or "27.385.000" in text:
+            problems.append(f"TOC-ITEM: {rel} still uses the unverified 27,385,000 kg 2025 figure")
+        if review not in text or july not in text or october not in text:
+            problems.append(f"TOC-ITEM: {rel} is missing a dated official source for the 2025 review or the 2026 totals")
+        if "theoceancleanup.com/\"" in text and "65M+ kg, checked Oct 9, 2026" in text:
+            problems.append(f"TOC-ITEM: {rel} still cites the homepage for the October 2026 total")
+    published = []
+    for name in ("index.html", "Amazing_Facts.html", "Myth_or_Fact_Arcade.html"):
+        published.append(name)
+        published.extend(f"{lang}/{name}" for lang in ("ar", "es", "fr", "it", "he"))
+    published.extend(f"assets/data/export/facts.{lang}.csv" for lang in ("en", "ar", "es", "fr", "it", "he"))
+    published.extend(f"i18n/{lang}.json" for lang in ("ar", "es", "fr", "it", "he"))
+    stale_figures = ("27,385,000", "27 385 000", "27.385.000", "27 million kilograms alone", "biggest year ever")
+    short_stat = re.compile(r"27\s*M\s*kg|27\s*مليون\s*كغ|27\s*מיליון\s*ק", re.I)
+    for rel in published:
+        path = root / rel
+        if not path.exists():
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in ("ar", "es", "fr", "it", "he") and not (root / parent).exists():
+                continue
+            problems.append(f"TOC-ITEM: missing published copy {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in stale_figures:
+            if phrase in text:
+                problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 figure ({phrase})")
+                break
+        else:
+            if short_stat.search(text):
+                problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 short stat")
+    if "catch is a small share" in blob:
+        problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
+    cand = data.get("candidate_status") or {}
+    history = data.get("review_history") or []
+    if cand.get("status") != "candidate under review":
+        problems.append("TOC-ITEM: current edition is not labeled as a candidate under review")
+    if not any(str(h.get("version")) == "2.1" for h in history):
+        problems.append("TOC-ITEM: December 29 approval is not kept as Version 2.1 history")
+    version = str(data.get("version") or "")
+    review = data.get("review") or {}
+    signed = all((review.get(k) or {}).get("date") for k in ("fact_check", "curriculum", "founder"))
+    if version != "2.1" and signed and cand.get("status") != "candidate under review":
+        problems.append("TOC-ITEM: a bumped version still carries a current checklist approval")
+    return problems
+
+
 def check_pipa_items(root):
     """PIPA-002 date check. The 2015 closure was lifted in November 2021; commercial
     fishing was back by 2022. A copy that dates the reversal to 2022 alone, or that
@@ -1297,6 +1445,20 @@ def run(root, args):
                 problems.append(msg)
         else:
             P("  Pass: 2024 totals are Hawaiʻi Island and Kauaʻi; Task 3.2 is 94.7 metric tonnes; standards note cites [4][5].")
+
+    # (k) Ocean Cleanup item-bound check. Hypothetical 56 percent must be labeled as
+    # practice, and the 2025 report must stay a pair of strict lower bounds.
+    if not wanted or "Ocean_Cleanup" in wanted:
+        P("")
+        P("== (k) Ocean Cleanup lower bounds, hypothetical 56 percent, and Task 2.2/3.2 caveats ==")
+        toc_problems = check_toc_items(root)
+        if toc_problems:
+            for msg in toc_problems:
+                P(f"  FAIL {msg}")
+                problems.append(msg)
+        else:
+            P("  Pass: 2025 figures stay lower bounds; 56 percent is hypothetical; Task 2.2 and 3.2 caveats are present.")
+
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")

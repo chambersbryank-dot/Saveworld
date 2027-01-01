@@ -4323,6 +4323,159 @@
    "caught": true,
    "fixed": false,
    "replaced": false
+  },
+  {
+   "id": "TOC-001",
+   "sheet": "Ocean_Cleanup",
+   "type": "calculation",
+   "title": "2025 lower bounds treated as exact 56%, 20 million kg, and a record year; later scope, goal, provenance, and practice-wording",
+   "wrong_value": "Task 1 key/rubric asserts actual 56%, earlier 20 million kg, and 2025 exceeding all previous years combined. Task 2.2 prints 36,340 and 59,250 as exact measured masses. Task 3.2 prints ~9% and ~3% as measured percentages. The patch figure is worded as at least 79,000 tonnes, the 2030 aim as exactly one third, and Version 2.4 is shown beside a December 29, 2026 approval.",
+   "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. A 2018 study estimated about 79,000 metric tonnes of floating plastic in the study area (reported range 45,000-129,000 tonnes). Task 2.2 uses that central estimate as a stated practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. The 2030 aim is up to one third of river-borne plastic flow. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions. The exit share is unknown because scopes and periods differ. December 29, 2026 approval applies to Version 2.1 only; the current edition is a candidate under review.",
+   "derivation": {
+    "inputs": {
+     "hyp_2025": 25,
+     "hyp_total": 45,
+     "nets_share": 0.46,
+     "practice_tonnes": 79000,
+     "benchmark": 25000,
+     "river_low_third": 266666.6666666667,
+     "river_high_third": 900000
+    },
+    "formula": "25/45; 45-25; 0.46*79000; 0.75*79000; 25000/(800000/3); 25000/900000",
+    "result": [
+     0.5555555555555556,
+     20,
+     36340,
+     59250,
+     0.09375,
+     0.027777777777777776
+    ],
+    "rounded": "hypothetical 56%; hypothetical 20 million kg; at least 36,340; strictly more than 59,250; about 9%; about 3%"
+   },
+   "wrong_patterns": [
+    "about 56 percent of the total catch came in 2025",
+    "56 percent of the total catch came in 2025",
+    "20 million kilograms before 2025, so 2025 was more than all earlier years together",
+    "at least 79",
+    "so the catch is a small share",
+    "one third of riverine pollution",
+    "27,385,000",
+    "The organization reported more than 25 million kg across aquatic environments in 2025. A 2018 study modeled about 79,000 metric tonnes of floating plastic in the patch.",
+    "the number is made up for this lesson",
+    "the nets weigh 36,340 metric tons",
+    "27M kg",
+    "27 M kg",
+    "27 مليون كغ"
+   ],
+   "fixed_patterns": [
+    "hypothetical practice example",
+    "strictly more than 59,250",
+    "illustrative ratios",
+    "about 79,000 metric tonnes of floating plastic in the study area",
+    "up to one third of river-borne plastic flow",
+    "Candidate under review",
+    "more than 25 million kg across aquatic environments in 2025 [1]",
+    "floating plastic in the patch [2]",
+    "A \"practice input\" or \"practice number\" is a sourced figure",
+    "at least 36,340 metric tons of nets",
+    "These are not exact measured masses"
+   ],
+   "first_reported": "Issue #871 comment 8275080542, Dec 31, 2026 HST archive receipt",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Ocean_Cleanup.json",
+     "edition": "English source v2.6",
+     "status": "fixed in this PR (pending merge & deploy); tasks_intro now says a practice input is a sourced figure, not a made-up number"
+    },
+    {
+     "path": "Ocean_Cleanup.html",
+     "edition": "English site page and For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy); indexing hold unchanged; Five W's When cites dated official sources; tasks_intro no longer says practice numbers are made up"
+    },
+    {
+     "path": "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf",
+     "edition": "English site PDF v2.6",
+     "status": "fixed in this PR (pending merge & deploy); sha256 81722b986ab9f22be1a97a90c2fe9920a402d01fe594eff5efe44c7514bd201c; md5 ba7de7a6797008250930b2917ba97ce5"
+    },
+    {
+     "path": "ar/Ocean_Cleanup.html",
+     "edition": "Arabic topic page",
+     "status": "fixed in this PR: Five W's When cites the December 17, 2025 review for the over-25-million and over-45-million kg thresholds, the July 22, 2026 press release for over 60 million kg, and the October 13, 2026 press release for over 65 million kg; the unverified 27,385,000 kg figure is removed"
+    },
+    {
+     "path": "es/Ocean_Cleanup.html",
+     "edition": "Spanish topic page",
+     "status": "fixed in this PR: Five W's When cites the December 17, 2025 review for the over-25-million and over-45-million kg thresholds, the July 22, 2026 press release for over 60 million kg, and the October 13, 2026 press release for over 65 million kg; the unverified 27,385,000 kg figure is removed"
+    },
+    {
+     "path": "fr/Ocean_Cleanup.html",
+     "edition": "French topic page",
+     "status": "fixed in this PR: Five W's When cites the December 17, 2025 review for the over-25-million and over-45-million kg thresholds, the July 22, 2026 press release for over 60 million kg, and the October 13, 2026 press release for over 65 million kg; the unverified 27,385,000 kg figure is removed"
+    },
+    {
+     "path": "it/Ocean_Cleanup.html",
+     "edition": "Italian topic page",
+     "status": "fixed in this PR: Five W's When cites the December 17, 2025 review for the over-25-million and over-45-million kg thresholds, the July 22, 2026 press release for over 60 million kg, and the October 13, 2026 press release for over 65 million kg; the unverified 27,385,000 kg figure is removed"
+    },
+    {
+     "path": "he/Ocean_Cleanup.html",
+     "edition": "Hebrew topic page",
+     "status": "fixed in this PR: Five W's When cites the December 17, 2025 review for the over-25-million and over-45-million kg thresholds, the July 22, 2026 press release for over 60 million kg, and the October 13, 2026 press release for over 65 million kg; the unverified 27,385,000 kg figure is removed"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Ocean_Cleanup.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet has no translation JSON files"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "Teachers.html",
+     "edition": "English Teachers hub status",
+     "status": "fixed in this PR: Ocean Cleanup edition labeled Candidate under review"
+    },
+    {
+     "path": "index.html and {ar,es,fr,it,he}/index.html",
+     "edition": "homepage stats, six languages",
+     "status": "fixed in this PR: 2025 stat is the December 17, 2025 lower bound, over 25 million kg; the unverified 27,385,000 kg label and biggest-year claim are removed"
+    },
+    {
+     "path": "Amazing_Facts.html and {ar,es,fr,it,he}/Amazing_Facts.html",
+     "edition": "Amazing Facts stats and fact cards, six languages",
+     "status": "fixed in this PR: 2025 stat and source label use the December 17, 2025 lower bound; translated fact cards no longer say 27 million kilograms or biggest year ever"
+    },
+    {
+     "path": "Myth_or_Fact_Arcade.html and {ar,es,fr,it,he}/Myth_or_Fact_Arcade.html",
+     "edition": "arcade fact text, six languages",
+     "status": "fixed in this PR: the 65 million kg sentence no longer claims 2025 was the biggest year with 27 million kilograms"
+    },
+    {
+     "path": "assets/data/export/facts.{en,ar,es,fr,it,he}.csv",
+     "edition": "Amazing Facts CSV exports",
+     "status": "fixed in this PR: the Ocean Cleanup fact sentence uses the sourced October 2026 and December 17, 2025 figures"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge & deploy)",
+    "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet (currently published PDF md5 b499f585c64eb8fbe509ae0e4decd6cb). Replace after scientific clearance; do not create a new item.",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "removed; URL redirects to not-found as of Jan 1, 2027. Historical listing https://www.tes.com/en-ca/teaching-resource/the-ocean-cleanup-free-teacher-sheet-on-systems-that-catch-ocean-plastic-13672657 was an older Five W's edition, indexed Nov 19, 2026. This is distinct from candidate v2.4, v2.5 and v2.6. Do not claim an active listing."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false,
+   "note": "Host replacement waits for independent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.6 is a candidate under review; December 29, 2026 approval is Version 2.1 history. The historical Tes listing is removed and is not an active host copy of v2.4, v2.5 or v2.6. Claude Duet NO-GO on 7ad78680: tasks_intro called sourced practice inputs made up; the gate missed an exact-mass Task 2.2 reversion and the short 27M kg homepage stat."
   }
  ]
 }
