@@ -264,6 +264,8 @@ async def build(pages, variant='web'):
                 if not os.path.exists(src_json):
                     raise SystemExit(f'{src_json}: no {variant} teacher-sheet JSON yet')
                 d = json.load(open(src_json, encoding='utf8'))
+                if d.get('lang') != variant:
+                    raise SystemExit(f'{src_json}: lang is {d.get("lang")!r}, not {variant}')
                 if not T.localized(d): raise SystemExit(f'{variant}/{page}: not converted yet. Add "localized_edition": true to its JSON, rebuild it and check the layout.')
                 slug = d['slug']; out = f'docs/tes/{variant}/{slug}.pdf'; os.makedirs(f'docs/tes/{variant}', exist_ok=True)
             else:
