@@ -18,8 +18,10 @@ reads every copy of every sheet that is in the repository and reports:
       data/teacher-sheets/released-manifest.json.
 
 Modes
-  --report   print the report and always exit 0 (CI runs this for now, non-blocking)
+  --report   print the report and always exit 0 (non-blocking)
   --strict   exit 1 if any ledger, spec, equation or manifest problem is found
+  --allow-open-list  with --strict, ignore findings for OPEN ledger IDs on
+             data/teacher-sheets/strict-open-allow-list.json (the list may only shrink)
   --json F   also write the full machine-readable report to F
   --root D   repository root (default: the parent of this script's folder)
   --sheet S  check one sheet only (repeatable), for per-sheet release batches
@@ -1394,7 +1396,9 @@ def run(root, args):
                 hay = c.text + " " + c.raw
                 if c.kind == "json" and c.where == "main" and (root / c.path).exists():
                     hay += " " + (root / c.path).read_text(encoding="utf-8")  # sources are kept out of the number text
-                if not any(p.search(hay) for p in pats):
+                # pdftotext wraps long URLs after a hyphen; join those wraps before matching.
+                hay_joined = re.sub(r"-\s+", "-", hay)
+                if not any(p.search(hay) or p.search(hay_joined) for p in pats):
                     miss.append(c.id)
             P(f"    citation {cit['id']}: missing in {len(miss)} edition(s)")
             for h in miss:
@@ -1657,6 +1661,8 @@ def main():
     ap.add_argument("--json", help="write the report text is not JSON; reserved")
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
     ap.add_argument("--sheet", action="append", default=[], help="limit to one sheet (repeatable)")
+    ap.add_argument("--allow-open-list", action="store_true",
+                    help="in --strict mode, ignore findings for OPEN ledger IDs on the shrinking allow-list")
     args = ap.parse_args()
     if not args.report and not args.strict:
         args.strict = True
@@ -1671,7 +1677,57 @@ def main():
     print(text)
     if args.report:
         return 0
+    if args.allow_open_list:
+        problems = apply_open_allow_list(Path(args.root).resolve(), problems)
+        if problems:
+            print("Allow-list filtered remaining problem(s):")
+            for p in problems:
+                print(f"  - {p}")
+        else:
+            print("Allow-list: no remaining problems.")
     return 1 if problems else 0
+
+
+ALLOW_LIST_PATH = "data/teacher-sheets/strict-open-allow-list.json"
+
+
+def apply_open_allow_list(root, problems):
+    """Drop findings for currently OPEN ledger IDs named on the shrinking allow-list.
+
+    Closed IDs, unknown IDs, and any ID added after the frozen initial list fail.
+    Non-ledger findings stay blocking.
+    """
+    path = root / ALLOW_LIST_PATH
+    if not path.exists():
+        return problems + [f"allow-list missing: {ALLOW_LIST_PATH}"]
+    data = json.loads(path.read_text(encoding="utf-8"))
+    allowed = list(data.get("ids") or [])
+    initial = list(data.get("initial_ids") or [])
+    extra = [i for i in allowed if i not in initial]
+    remaining = []
+    if extra:
+        remaining.append("allow-list grew: " + ", ".join(extra))
+    ledger = json.loads((root / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+    status = {e["id"]: e.get("status", "open") for e in ledger.get("entries", [])}
+    for i in allowed:
+        if i not in status:
+            remaining.append(f"allow-list names unknown ledger id {i}")
+        elif status[i] != "open":
+            remaining.append(f"allow-list names non-open ledger id {i}")
+    allowed_set = set(allowed)
+    for p in problems:
+        matched = None
+        for i in allowed_set:
+            if p.startswith(i + ":") or p.startswith(i + " ") or f" {i}:" in p or p.startswith(f"regression of a closed correction {i}"):
+                matched = i
+                break
+            if p.startswith(f"spec ") and f"/{i}" in p:
+                matched = i
+                break
+        if matched:
+            continue
+        remaining.append(p)
+    return remaining
 
 
 if __name__ == "__main__":

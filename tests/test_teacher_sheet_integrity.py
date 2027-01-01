@@ -953,6 +953,51 @@ class GenericLedgerPlantedErrors(unittest.TestCase):
                     shutil.rmtree(td)
 
 
+class StrictAllowList(unittest.TestCase):
+    def test_allow_list_only_holds_open_ids_and_may_not_grow(self):
+        allow = json.loads((ROOT / "data/teacher-sheets/strict-open-allow-list.json").read_text(encoding="utf-8"))
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        status = {e["id"]: e.get("status", "open") for e in ledger["entries"]}
+        ids = list(allow["ids"])
+        initial = list(allow["initial_ids"])
+        self.assertTrue(set(ids).issubset(set(initial)), "allow-list grew beyond the frozen initial_ids")
+        for i in ids:
+            self.assertEqual(status.get(i), "open", f"{i} is on the allow-list but is not open")
+        for closed in ("MOTE-001", "PIPA-002", "AMD-POS-001"):
+            self.assertNotIn(closed, ids)
+
+    def test_citation_match_joins_pdf_hyphen_wraps(self):
+        from teacher_sheet_numbers_check import pdf_text
+        if not shutil.which("pdftotext"):
+            self.skipTest("pdftotext not installed")
+        text = pdf_text(ROOT / "assets/teacher-sheets/Papahanaumokuakea-teacher-sheet.pdf")
+        hay = " ".join(text.split())
+        joined = re.sub(r"-\s+", "-", hay)
+        pat = re.compile(r"sanctuaries\.noaa\.gov/news/aug16/president-announced-expansion-of-papahanaumokuakea", re.I)
+        self.assertIsNone(pat.search(hay))
+        self.assertIsNotNone(pat.search(joined))
+
+    def test_allow_list_does_not_hide_a_closed_regression(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-allow-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append(["Planted closed-correction regression", "The spawned set shows variation."])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Mote_Marine_Laboratory"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("regression of a closed correction MOTE-001", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings

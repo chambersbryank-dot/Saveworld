@@ -1,7 +1,8 @@
-name: Teacher-sheet integrity (report only)
-# Scientific gate for teacher sheets. REPORT ONLY for now: the job never fails the build.
-# Green SEO CI is not scientific approval. Switch the check to --strict after the open
-# corrections in data/teacher-sheets/corrections-ledger.json are merged.
+name: Teacher-sheet integrity
+# Blocking scientific gate for teacher sheets. --strict fails the build.
+# OPEN ledger IDs on data/teacher-sheets/strict-open-allow-list.json may still
+# be present; that list may only shrink. Closed-correction regressions always fail.
+# Green SEO CI is not scientific approval.
 on:
   pull_request:
     paths:
@@ -10,26 +11,28 @@ on:
       - 'assets/teacher-sheets/**'
       - 'scripts/teacher_sheet_*.py'
       - 'scripts/teacher-sheet-*.py'
+      - 'scripts/quiz-sweep.py'
+      - 'scripts/quiz-sweep-reviewed.json'
       - 'tests/test_teacher_sheet_integrity.py'
       - '.github/workflows/teacher-sheet-integrity.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  report:
+  strict:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Install pdftotext
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - name: Teacher-sheet numbers check (report mode)
-        continue-on-error: true
-        run: python3 scripts/teacher_sheet_numbers_check.py --report
+      - name: Teacher-sheet numbers check (strict)
+        run: python3 scripts/teacher_sheet_numbers_check.py --strict --allow-open-list
       - name: Released manifest
-        continue-on-error: true
         run: python3 scripts/teacher_sheet_manifest.py --verify
       - name: Overlay and planted-stale tests
         run: python3 -m unittest tests/test_teacher_sheet_integrity.py
+      - name: Quiz shuffle sweep
+        run: python3 scripts/quiz-sweep.py
