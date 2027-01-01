@@ -1530,9 +1530,11 @@ def run(root, args):
             if not rec:
                 unlinked += 1
                 P(f"  UNLINKED {rel}: translated-from source version not recorded")
+                problems.append(f"UNLINKED {rel}: translated-from source version not recorded")
             elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
                 stale_der += 1
                 P(f"  STALE {rel}: English source changed since this translation was linked")
+                problems.append(f"STALE {rel}: English source changed since this translation was linked")
             else:
                 linked += 1
     P(f"  linked and current: {linked}; stale: {stale_der}; unlinked: {unlinked}")
@@ -1691,11 +1693,48 @@ def main():
 ALLOW_LIST_PATH = "data/teacher-sheets/strict-open-allow-list.json"
 
 
-def apply_open_allow_list(root, problems):
-    """Drop findings for currently OPEN ledger IDs named on the shrinking allow-list.
+def stale_allow_paths(data):
+    return [row.get("path") for row in (data.get("stale_translations") or []) if row.get("path")]
 
-    Closed IDs, unknown IDs, and any ID added after the frozen initial list fail.
-    Non-ledger findings stay blocking.
+
+def initial_stale_allow_paths(data):
+    return [row.get("path") for row in (data.get("initial_stale_translations") or []) if row.get("path")]
+
+
+def translation_link_state(root):
+    """Return currently unlinked and stale translation paths."""
+    der = root / "data/teacher-sheets/derivatives.json"
+    recorded = {}
+    if der.exists():
+        for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+            recorded[d["path"]] = d
+    unlinked, stale = [], []
+    for lang in LANGS:
+        if lang == "en":
+            continue
+        folder = root / "data/teacher-sheets" / lang
+        if not folder.exists():
+            continue
+        for pth in sorted(folder.glob("*.json")):
+            rel = str(pth.relative_to(root))
+            srcp = root / "data/teacher-sheets/en" / pth.name
+            rec = recorded.get(rel, {}).get("translated_from_source_sha256")
+            if not rec:
+                rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
+            if not rec:
+                unlinked.append(rel)
+            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                stale.append(rel)
+    return unlinked, stale
+
+
+def apply_open_allow_list(root, problems):
+    """Drop findings for currently OPEN ledger IDs and known stale translations.
+
+    Both lists may only shrink. Closed IDs, unknown IDs, and any ID or stale
+    path added after the frozen initial list fail. A new stale or unlinked
+    translation that is not listed stays blocking. Listed stale translations
+    must not be marked current or Reviewed edition.
     """
     path = root / ALLOW_LIST_PATH
     if not path.exists():
@@ -1714,8 +1753,39 @@ def apply_open_allow_list(root, problems):
             remaining.append(f"allow-list names unknown ledger id {i}")
         elif status[i] != "open":
             remaining.append(f"allow-list names non-open ledger id {i}")
+    stale_allowed = stale_allow_paths(data)
+    stale_initial = initial_stale_allow_paths(data)
+    stale_extra = [p for p in stale_allowed if p not in stale_initial]
+    if stale_extra:
+        remaining.append("stale allow-list grew: " + ", ".join(stale_extra))
+    unlinked, stale = translation_link_state(root)
+    known_bad = set(unlinked) | set(stale)
+    der = {}
+    der_path = root / "data/teacher-sheets/derivatives.json"
+    if der_path.exists():
+        der = {d["path"]: d for d in json.loads(der_path.read_text(encoding="utf-8")).get("derivatives", [])}
+    for rel in stale_allowed:
+        row = next((item for item in data.get("stale_translations") or [] if item.get("path") == rel), {})
+        if row.get("status") != "STALE":
+            remaining.append(f"stale allow-list item is not flagged STALE: {rel}")
+        if row.get("host_release") != "blocked until refreshed":
+            remaining.append(f"stale allow-list item is not blocked from host release: {rel}")
+        if rel not in known_bad:
+            remaining.append(f"stale allow-list must shrink: {rel} is no longer stale or unlinked")
+        link_status = (der.get(rel) or {}).get("link_status") or ""
+        if link_status == "linked, current":
+            remaining.append(f"stale translation marked current: {rel}")
+        file_path = root / rel
+        if file_path.exists() and "Reviewed edition" in file_path.read_text(encoding="utf-8"):
+            remaining.append(f"stale translation marked Reviewed edition: {rel}")
     allowed_set = set(allowed)
+    stale_set = set(stale_allowed)
+    known_listed = known_bad <= stale_set
     for p in problems:
+        if p.startswith("derivatives:") and known_listed:
+            continue
+        if (p.startswith("STALE ") or p.startswith("UNLINKED ")) and any(rel in p for rel in stale_set):
+            continue
         matched = None
         for i in allowed_set:
             if p.startswith(i + ":") or p.startswith(i + " ") or f" {i}:" in p or p.startswith(f"regression of a closed correction {i}"):

@@ -1,7 +1,9 @@
 name: Teacher-sheet integrity
 # Blocking scientific gate for teacher sheets. --strict fails the build.
-# OPEN ledger IDs on data/teacher-sheets/strict-open-allow-list.json may still
-# be present; that list may only shrink. Closed-correction regressions always fail.
+# OPEN ledger IDs and known STALE translations on
+# data/teacher-sheets/strict-open-allow-list.json may still be present; those
+# lists may only shrink. A new stale or unlinked translation stays blocking.
+# Closed-correction regressions always fail.
 # Green SEO CI is not scientific approval.
 on:
   pull_request:

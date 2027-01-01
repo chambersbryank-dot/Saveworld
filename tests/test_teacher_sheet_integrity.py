@@ -965,6 +965,23 @@ class StrictAllowList(unittest.TestCase):
             self.assertEqual(status.get(i), "open", f"{i} is on the allow-list but is not open")
         for closed in ("MOTE-001", "PIPA-002", "AMD-POS-001"):
             self.assertNotIn(closed, ids)
+        stale = [row["path"] for row in allow.get("stale_translations") or []]
+        initial_stale = [row["path"] for row in allow.get("initial_stale_translations") or []]
+        self.assertTrue(set(stale).issubset(set(initial_stale)), "stale allow-list grew beyond the frozen initial paths")
+        self.assertEqual(
+            set(initial_stale),
+            {
+                "data/teacher-sheets/es/Billion_Oyster_Project.json",
+                "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            },
+        )
+        der = {d["path"]: d for d in json.loads((ROOT / "data/teacher-sheets/derivatives.json").read_text(encoding="utf-8"))["derivatives"]}
+        for row in allow.get("stale_translations") or []:
+            self.assertEqual(row.get("status"), "STALE", row["path"])
+            self.assertEqual(row.get("host_release"), "blocked until refreshed", row["path"])
+            self.assertNotEqual(der[row["path"]].get("link_status"), "linked, current", row["path"])
+            text = (ROOT / row["path"]).read_text(encoding="utf-8")
+            self.assertNotIn("Reviewed edition", text, row["path"])
 
     def test_citation_match_joins_pdf_hyphen_wraps(self):
         from teacher_sheet_numbers_check import pdf_text
@@ -1057,6 +1074,39 @@ class StrictAllowList(unittest.TestCase):
             self.assertIn("UNLINKED data/teacher-sheets/es/Argo.json", r.stdout)
         finally:
             shutil.rmtree(td)
+
+    def test_new_stale_translation_not_on_allow_list_fails_strict(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-stale-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            man = td / "data/teacher-sheets/derivatives.json"
+            data = json.loads(man.read_text(encoding="utf-8"))
+            for row in data["derivatives"]:
+                if row.get("path") == "data/teacher-sheets/es/Argo.json":
+                    row["translated_from_source_sha256"] = "0" * 64
+                    row["link_status"] = "linked, source changed since translation"
+            man.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Argo"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("STALE data/teacher-sheets/es/Argo.json", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_known_stale_bop_translations_do_not_fail_allow_list(self):
+        r = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+             "--allow-open-list", "--sheet", "Billion_Oyster_Project"],
+            capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-2000:])
+        self.assertIn("STALE data/teacher-sheets/es/Billion_Oyster_Project.json", r.stdout)
+        self.assertIn("STALE data/teacher-sheets/it/Billion_Oyster_Project.json", r.stdout)
+        self.assertIn("Allow-list: no remaining problems.", r.stdout)
 
 
 class NumbersCheckFalsePositives(unittest.TestCase):

@@ -1,6 +1,6 @@
 {
-  "title": "Teacher-sheet --strict allow-list of currently OPEN ledger IDs",
-  "note": "CI runs scripts/teacher_sheet_numbers_check.py --strict --allow-open-list. Only OPEN ledger IDs may appear here. The list may only shrink: ids must stay a subset of initial_ids. Closed IDs must be removed. Non-ledger findings stay blocking.",
+  "title": "Teacher-sheet --strict allow-list of currently OPEN ledger IDs and known stale translations",
+  "note": "CI runs scripts/teacher_sheet_numbers_check.py --strict --allow-open-list. Only OPEN ledger IDs may appear in ids. Known stale or unlinked translations may appear in stale_translations. Both lists may only shrink. A new stale or unlinked translation that is not listed stays blocking. Listed stale translations must not be marked current or Reviewed edition, and they stay blocked from host release until refreshed.",
   "frozen_at": "2027-01-01",
   "initial_ids": [
     "COP-001",
@@ -53,5 +53,45 @@
     "AMD-WEBB-001",
     "AMD-GFW-001",
     "AMD-ICC-001"
+  ],
+  "initial_stale_translations": [
+    {
+      "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+      "status": "STALE",
+      "translated_from_source_sha256": "ca3b3d9a7a230db3b1ee2c1b88b3c6ab465fbe44d363467643837ada074434e9",
+      "translated_from_commit": "0f36226177f80f1f533393656c2f4897687cfdbc",
+      "reason": "English released_pdf_sha256 changed in #981 after this file was translated from the #973 English hash.",
+      "owner": "ChatGPT/Claude Duet translation refresh",
+      "host_release": "blocked until refreshed"
+    },
+    {
+      "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+      "status": "STALE",
+      "translated_from_source_sha256": "ca3b3d9a7a230db3b1ee2c1b88b3c6ab465fbe44d363467643837ada074434e9",
+      "translated_from_commit": "0f36226177f80f1f533393656c2f4897687cfdbc",
+      "reason": "English released_pdf_sha256 changed in #981 after this file was translated from the #973 English hash.",
+      "owner": "ChatGPT/Claude Duet translation refresh",
+      "host_release": "blocked until refreshed"
+    }
+  ],
+  "stale_translations": [
+    {
+      "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+      "status": "STALE",
+      "translated_from_source_sha256": "ca3b3d9a7a230db3b1ee2c1b88b3c6ab465fbe44d363467643837ada074434e9",
+      "translated_from_commit": "0f36226177f80f1f533393656c2f4897687cfdbc",
+      "reason": "English released_pdf_sha256 changed in #981 after this file was translated from the #973 English hash.",
+      "owner": "ChatGPT/Claude Duet translation refresh",
+      "host_release": "blocked until refreshed"
+    },
+    {
+      "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+      "status": "STALE",
+      "translated_from_source_sha256": "ca3b3d9a7a230db3b1ee2c1b88b3c6ab465fbe44d363467643837ada074434e9",
+      "translated_from_commit": "0f36226177f80f1f533393656c2f4897687cfdbc",
+      "reason": "English released_pdf_sha256 changed in #981 after this file was translated from the #973 English hash.",
+      "owner": "ChatGPT/Claude Duet translation refresh",
+      "host_release": "blocked until refreshed"
+    }
   ]
 }
