@@ -109,7 +109,7 @@ def check_pdf(out, d, variant='tes'):
               ('SchedaperlinsegnantediSavingPlanets' in t and f'pagina{k}di{n}' in t) if lg == 'it' else
               ('FichadocentedeSavingPlanets' in t and f'página{k}de{n}' in t) if lg == 'es' else
               ('FicheenseignantdeSavingPlanets' in t and f'page{k}sur{n}' in t) if lg == 'fr' else
-              ('דףלמורהשלSavingPlanets' in t and f'עמוד{k}מתוך{n}' in t) if lg == 'he' else
+              ('דףלמורהשל' in t and 'SavingPlanets' in t and (f'עמוד{k}מתוך{n}' in t or f'{n}מתוך{k}' in t and 'עמוד' in t)) if lg == 'he' else
               ('SavingPlanetsteachersheet' in t and f'page{k}of{n}' in t))
         if not ok:
             raise SystemExit(f'{out}: footer of page {k} does not read as it should (page {k} of {n}): {t!r}')

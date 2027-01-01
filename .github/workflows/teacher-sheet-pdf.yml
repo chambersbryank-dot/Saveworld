@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: teacher-sheet-pdf-${{ github.ref }}
@@ -33,7 +34,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
+      - name: Fetch the comparison base
+        run: git fetch --no-tags origin main
 
       - uses: actions/setup-python@v7
         with:
@@ -81,9 +84,18 @@ jobs:
           done
           python3 scripts/teacher_sheet_manifest.py --write --sheet "$SHEET"
 
+      - name: Integrity checks before commit
+        env:
+          SHEET: ${{ steps.sheet.outputs.sheet }}
+        run: |
+          INTEGRITY_BASE_REF=origin/main INTEGRITY_REQUIRE_BASELINE=1 python3 scripts/teacher_sheet_numbers_check.py --strict --allow-open-list --sheet "$SHEET"
+          python3 scripts/teacher_sheet_manifest.py --verify
+          python3 -m unittest tests/test_teacher_sheet_integrity.py
+
       - name: Commit the PDFs and manifest to this branch
         env:
           SHEET: ${{ steps.sheet.outputs.sheet }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -105,3 +117,4 @@ jobs:
           ref="${GITHUB_REF_NAME}"
           [[ "$ref" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "::error::Bad branch ref"; exit 1; }
           git push origin "HEAD:refs/heads/${ref}"
+          gh workflow run teacher-sheet-integrity.yml --ref "$ref"
