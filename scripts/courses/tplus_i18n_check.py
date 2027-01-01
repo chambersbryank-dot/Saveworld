@@ -137,15 +137,26 @@ def whole_name(w, page, lang, read):
 
 
 def split_ops(s, json_text):
-    """∇ and ∮ must sit inside one left-to-right isolate, with the rest of that equation"""
+    """∇ and ∮ stay inside one isolate, and an equation is not split at =, <, >, ≈, ≤ or ≥"""
     bad = []
+    rel = '=<>≈≤≥'
     if json_text:
         parts = re.split(r'(\u2066[^\u2069]*\u2069)', s)
         bare = ''.join(p for i, p in enumerate(parts) if i % 2 == 0)
+        isolates = [re.sub(r'<[^>]+>', '', x) for x in re.findall(r'\u2066([^\u2069]*)\u2069', s)]
+        if '\u2069 \u2066' in s:
+            bad.append('two isolates separated only by a space')
     else:
         bare = re.sub(r'<bdi\b[^>]*>.*?</bdi>|<p class="crs-eqtext"[^>]*>.*?</p>|aria-label="[^"]*"|data-eq="[^"]*"', '', s, flags=re.S)
+        isolates = [re.sub(r'<[^>]+>', '', x) for x in re.findall(r'<bdi dir="ltr">(.*?)</bdi>', s, flags=re.S)]
+        if re.search(r'</bdi> <bdi dir="ltr">', s):
+            bad.append('two isolates separated only by a space')
     for m in re.finditer(r'.{0,18}[∇∮].{0,18}', bare):
         bad.append(re.sub(r'\s+', ' ', m[0]))
+    for inner in isolates:
+        t = inner.strip()
+        if t and (t[0] in rel or t[-1] in rel):
+            bad.append(f'isolate starts or ends with a relation: {t[:40]}')
     return bad
 
 
@@ -334,6 +345,8 @@ def plant(cid, read):
         'a nabla left outside its isolate': (f'he/{name}', S(r'<bdi dir="ltr">([^<]*∇[^<]*)</bdi>', r'∇<bdi dir="ltr">\1</bdi>')),
         'a split Euler equation': (f'ar/{name}', lambda t: t.replace('−∇p', '−</bdi>∇<bdi dir="ltr">p', 1)),
         'a nabla left outside a bank isolate': (f'assets/courses/{cid}/u3.he.json', lambda t: t.replace('\u2066∇', '∇\u2066', 1)),
+        'Euler with its left side outside the isolate': (f'he/{name}', lambda t: t.replace('ρ DV/Dt = −∇p + ρg', '</bdi>ρ DV/Dt <bdi dir="ltr">= −∇p + ρg', 1)),
+        'Laplace split at the equals sign': (f'ar/{name}', lambda t: t.replace('∇²φ = 0', '∇²φ</bdi> <bdi dir="ltr">= 0', 1)),
         'a source number removed': (f'es/{name}', S(r'<sup class="crs-cite">.*?</sup>', '')),
     }
     if 'data-eq=' not in read(f'es/{name}'):   # a page without formulas beside its title

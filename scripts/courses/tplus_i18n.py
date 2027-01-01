@@ -552,6 +552,12 @@ def join_formula_ops(s):
             return m[0]
         return f'<bdi dir="ltr">{m[0]}</bdi>'
     s = re.sub(r'∇φ|(?:−)?∮[A-Za-z0-9Α-ω·().+\-−/= ]*', wrap, s)
+    sym = r'[A-Za-zΑ-ωℓ]+'
+    rhs = r'[A-Za-zΑ-ωℓ0-9·/()+\-−]+'
+    s = re.sub(rf'({sym})\s*<bdi dir="ltr">([=≈<>≤≥][^<]*)</bdi>', r'<bdi dir="ltr">\1 \2</bdi>', s)
+    s = re.sub(rf'<bdi dir="ltr">([^<]*[=≈<>≤≥])</bdi>\s*({rhs})', r'<bdi dir="ltr">\1 \2</bdi>', s)
+    s = re.sub(r'<bdi dir="ltr">([^<]*)</bdi> <bdi dir="ltr">([^<]*)</bdi>', r'<bdi dir="ltr">\1 \2</bdi>', s)
+    s = re.sub(r'<bdi dir="ltr">= ([^<]*)</bdi>', r'= <bdi dir="ltr">\1</bdi>', s)
     return s
 
 
