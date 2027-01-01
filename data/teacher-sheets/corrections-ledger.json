@@ -3187,6 +3187,505 @@
    "caught": true,
    "fixed": true,
    "replaced": true
+  },
+  {
+   "id": "Z8-WHALES-001",
+   "sheet": "Whales_Ocean_Gardeners",
+   "type": "wording",
+   "title": "Deep feeding, oxygen share, unsourced kilogram conversion, and strict depletion bounds",
+   "wrong_value": "Whales feed deep; produce half the oxygen we breathe; 1 ton = 1,000 kilograms with 24 kg and 470 kg; At most 20 percent remain; 20,000; at least 5 times.",
+   "correct_value": "Some whale species, like the sperm whale, feed deep (NOAA Fisheries). Phytoplankton produce roughly half of global gross oxygen production. NOAA states tons, not kilograms, so the kilogram conversion is removed. More than 80 percent lost means fewer than 20 percent remain; a whole-number maximum is 19,999, and the multiplier is more than 5 times if some remain.",
+   "derivation": {
+    "inputs": {
+     "original": 100000,
+     "lost_more_than_percent": 80,
+     "tons_per_whale_feeding": 33,
+     "tons_per_whale_year": 12
+    },
+    "formula": "100000 * (1 - 0.80) is a strict upper bound below 20000; 33 / 12 = 2.75; 12 / 500 = 0.024",
+    "result": "fewer than 20 percent remain; at most 19,999 if the count is a whole number; more than 5 times if some remain",
+    "note": "NOAA Fisheries says some whale species, like the sperm whale, dive deep, and gives tons without a kilogram conversion."
+   },
+   "wrong_patterns": [
+    "Whales feed deep",
+    "1 ton = 1,000 kilograms",
+    "At most 20 percent remain"
+   ],
+   "fixed_patterns": [
+    "Some whale species, like the sperm whale, feed deep",
+    "roughly half of global gross oxygen production",
+    "fewer than 20 percent"
+   ],
+   "first_reported": "Issue #871 comment 8291265045, ChatGPT release review, Jan 1, 2027, 11:23 AM HST, commit 8c93fe00544fb2ca27bec9563d73d2e5e721c140",
+   "owner": "Chief of Staff applies the flagged fixes; ChatGPT confirms after merge",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Whales_Ocean_Gardeners.json",
+     "edition": "English source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "Whales_Ocean_Gardeners.html",
+     "edition": "English site page",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "assets/teacher-sheets/Whales_Ocean_Gardeners-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "Zenodo": "not published: draft 25875443 stays unpublished until release ready",
+    "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "Z8-PHY-001",
+   "sheet": "Phytoplankton",
+   "type": "wording",
+   "title": "Prochlorococcus is a genus, not one species",
+   "wrong_value": "One species, Prochlorococcus; one tiny species; Una especie; esa sola especie; Una especie diminuta; questa sola specie; Una sola specie microscopica.",
+   "correct_value": "Prochlorococcus is a genus (NCBI MeSH; Copepedia genus Prochlorococcus, species Prochlorococcus marinus). The flagged phrases say genus, género or genere.",
+   "wrong_patterns": [
+    "One species, Prochlorococcus",
+    "one tiny species",
+    "Una especie,",
+    "esa sola especie",
+    "Una especie diminuta",
+    "questa sola specie",
+    "Una sola specie microscopica"
+   ],
+   "fixed_patterns": [
+    "genus",
+    "género",
+    "genere"
+   ],
+   "first_reported": "Issue #871 comment 8291265045, ChatGPT release review, Jan 1, 2027, 11:23 AM HST, commit 8c93fe00544fb2ca27bec9563d73d2e5e721c140",
+   "owner": "Chief of Staff applies the flagged fixes; ChatGPT confirms after merge",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Phytoplankton.json",
+     "edition": "English source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Phytoplankton.json",
+     "edition": "Spanish source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Phytoplankton.json",
+     "edition": "Italian source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "Phytoplankton.html",
+     "edition": "English site page",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "assets/teacher-sheets/Phytoplankton-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/phytoplankton-ocean-oxygen-claims-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/phytoplankton-ocean-oxygen-claims-lesson.docx",
+     "edition": "English Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.pdf",
+     "edition": "Spanish Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.docx",
+     "edition": "Spanish Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/preview/phytoplankton-preview-student-pages-es.pdf",
+     "edition": "Spanish preview",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.pdf",
+     "edition": "Italian Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.docx",
+     "edition": "Italian Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/preview/phytoplankton-preview-student-pages-it.pdf",
+     "edition": "Italian preview",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "Zenodo": "not published: phytoplankton en/es/it held until release ready",
+    "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "Z8-COP-001",
+   "sheet": "Copernicus_Marine",
+   "type": "wording",
+   "title": "4320 x 2041 is the regular output grid, and the average is strictly below the unrounded benchmark",
+   "wrong_value": "Native grid size; Dimensione nativa della griglia; a little less / Un po' più bassa than the rounded 1.36.",
+   "correct_value": "The manual gives 1/12 degree regular grid, 4320 x 2041, interpolated from the native grid. 15,000 terabytes / 11 billion requests is about 1.3636 megabytes per request. Because the report says almost 15,000 and more than 11 billion, the true average is strictly less than that unrounded benchmark, not necessarily less than rounded 1.36 and not necessarily only a little less.",
+   "derivation": {
+    "inputs": {
+     "terabytes": 15000,
+     "requests_billion": 11,
+     "megabytes_per_terabyte": 1000000
+    },
+    "formula": "15000 * 1000000 / 11000000000",
+    "result": 1.3636363636363635,
+    "rounded": "about 1.3636"
+   },
+   "wrong_patterns": [
+    "Native grid size",
+    "Dimensione nativa della griglia",
+    "A little less\\. The report",
+    "\"a little less\""
+   ],
+   "fixed_patterns": [
+    "Regular output grid size",
+    "unrounded benchmark",
+    "1.3636"
+   ],
+   "first_reported": "Issue #871 comment 8291265045, ChatGPT release review, Jan 1, 2027, 11:23 AM HST, commit 8c93fe00544fb2ca27bec9563d73d2e5e721c140",
+   "owner": "Chief of Staff applies the flagged fixes; ChatGPT confirms after merge",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Copernicus_Marine.json",
+     "edition": "English source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "Spanish source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "Italian source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Copernicus_Marine.json",
+     "edition": "Arabic source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "Copernicus_Marine.html",
+     "edition": "English site page",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/copernicus-marine-ocean-forecast-grid-lesson.docx",
+     "edition": "English Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
+     "edition": "Spanish Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "Spanish Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
+     "edition": "Italian Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "Italian Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.pdf",
+     "edition": "Arabic Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
+     "edition": "Arabic Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "Zenodo": "not published: Italian flagship new version of 25772097 held until release ready",
+    "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "Z8-SARG-001",
+   "sheet": "Sargassum_Watch",
+   "type": "wording",
+   "title": "1.9 is a benchmark only, and satellites see basin and local scales, not individual beaches",
+   "wrong_value": "circa 1,9 volte, e al massimo questo; satellites see le spiagge locali daily; 38 million called la fascia.",
+   "correct_value": "38 / 20 = 1.9 is a benchmark comparison only, not a measured growth rate and not a strict maximum. NASA says satellite observations capture both basin-scale and local-scale impacts daily. The 38 million estimate is for the entire mapped Atlantic, including the Caribbean and the Gulf.",
+   "derivation": {
+    "inputs": {
+     "estimate_2025_million": 38,
+     "threshold_2018_million": 20
+    },
+    "formula": "38 / 20",
+    "result": 1.9
+   },
+   "wrong_patterns": [
+    "and at most that",
+    "e al massimo questo",
+    "le spiagge locali"
+   ],
+   "fixed_patterns": [
+    "benchmark comparison only",
+    "confronto di riferimento",
+    "basin scale"
+   ],
+   "first_reported": "Issue #871 comment 8291265045, ChatGPT release review, Jan 1, 2027, 11:23 AM HST, commit 8c93fe00544fb2ca27bec9563d73d2e5e721c140",
+   "owner": "Chief of Staff applies the flagged fixes; ChatGPT confirms after merge",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Sargassum_Watch.json",
+     "edition": "English source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Sargassum_Watch.json",
+     "edition": "Spanish source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Sargassum_Watch.json",
+     "edition": "Italian source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Sargassum_Watch.json",
+     "edition": "Arabic source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "Sargassum_Watch.html",
+     "edition": "English site page",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "assets/teacher-sheets/Sargassum_Watch-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/sargassum-seaweed-belt-satellite-tracking-lesson.docx",
+     "edition": "English Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.pdf",
+     "edition": "Spanish Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.docx",
+     "edition": "Spanish Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.pdf",
+     "edition": "Italian Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.docx",
+     "edition": "Italian Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/sargassum-seaweed-belt-satellite-tracking-lesson-ar.pdf",
+     "edition": "Arabic Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/sargassum-seaweed-belt-satellite-tracking-lesson-ar.docx",
+     "edition": "Arabic Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "Zenodo": "not published: Italian flagship new version of 25772097 held until release ready",
+    "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "Z8-WEBB-001",
+   "sheet": "Webb_2024_YR4",
+   "type": "wording",
+   "title": "Sunshield area is the enclosing rectangle; heat plus a model gives an estimated size; 60 ± 7 m is from the 2025 paper",
+   "wrong_value": "Qual è la sua area? treated 300.2 m² as the shield area; il calore mostra le sue vere dimensioni; 60 ± 7 m cited to the NASA story, which says about 60 m.",
+   "correct_value": "21.197 × 14.162 = 300.211514, about 300.2 m², is the enclosing rectangle, not the nonrectangular sunshield. Heat combined with a thermal model gives an estimated size. 60 ± 7 m is Rivkin et al., RNAAS, April 1, 2025, DOI 10.3847/2515-5172/adc6f0, added as source 25. The Italian 317 °C difference is left unchanged because 570 °F × 5/9 = 316.67 °C.",
+   "derivation": {
+    "inputs": {
+     "length_m": 21.197,
+     "width_m": 14.162,
+     "fahrenheit_difference": 570
+    },
+    "formula": "21.197 * 14.162; 570 * 5 / 9",
+    "result": [
+     300.211514,
+     316.6666666666667
+    ],
+    "rounded": [
+     "300.2 m²",
+     "about 317 °C"
+    ]
+   },
+   "wrong_patterns": [
+    "mostra le sue vere dimensioni",
+    "shows its true size"
+   ],
+   "fixed_patterns": [
+    "enclosing rectangle",
+    "rettangolo che lo contiene",
+    "adc6f0"
+   ],
+   "first_reported": "Issue #871 comment 8291265045, ChatGPT release review, Jan 1, 2027, 11:23 AM HST, commit 8c93fe00544fb2ca27bec9563d73d2e5e721c140",
+   "owner": "Chief of Staff applies the flagged fixes; ChatGPT confirms after merge",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Webb_2024_YR4.json",
+     "edition": "English source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/es/Webb_2024_YR4.json",
+     "edition": "Spanish source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/it/Webb_2024_YR4.json",
+     "edition": "Italian source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/ar/Webb_2024_YR4.json",
+     "edition": "Arabic source",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "Webb_2024_YR4.html",
+     "edition": "English site page",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "assets/teacher-sheets/Webb_2024_YR4-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.pdf",
+     "edition": "English Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/james-webb-telescope-infrared-asteroid-lesson.docx",
+     "edition": "English Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.pdf",
+     "edition": "Spanish Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.docx",
+     "edition": "Spanish Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.pdf",
+     "edition": "Italian Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.docx",
+     "edition": "Italian Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.pdf",
+     "edition": "Arabic Tes PDF",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "docs/tes/ar/james-webb-telescope-infrared-asteroid-lesson-ar.docx",
+     "edition": "Arabic Tes DOCX",
+     "status": "fixed in this PR (pending merge); host replacement pending"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "Zenodo": "not published: Italian flagship new version of 25772097 held until release ready",
+    "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
   }
  ]
 }
