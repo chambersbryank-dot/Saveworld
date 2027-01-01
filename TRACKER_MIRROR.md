@@ -2,7 +2,7 @@
 
 > **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
 
-**Last synced:** Thu Dec 31, 2026, morning HST (OER Commons published 21 courses; all 28 public)
+**Last synced:** Thu Dec 31, 2026, after 5:45 PM HST (MERLOT per-language course records; 135/135 live). Previous sync: Thu Dec 31, 2026, morning HST (OER Commons published 21 courses; all 28 public)
 
 Source: the Master Listings Tracker kept by Chief of Staff (baseline reconciled Dec 27, 2026, about 9:30 AM HST, against the Master Listings Tracker and the Google Doc mirror; previous reconciliations Dec 25, 2026, about 6:10 AM HST, for existing publication IDs named Dec 24, and Dec 23, 2026, about 4:30 PM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
 
@@ -12,15 +12,15 @@ All times are Pacific/Honolulu (HST).
 
 | Status | Rows |
 | :---- | ----: |
-| Published | 154 |
+| Published | 289 |
 | Pending | 61 |
 | To submit | 6 |
 | On hold | 6 |
 | Kept for later | 12 |
 | Other use | 4 |
-| **Total rows** | **243** |
+| **Total rows** | **378** |
 
-Headline: **154 Published**, **61 Pending**, **243 total rows**. Dec 31, 2026 9:48 AM HST, OER Commons published 21 courses; all 28 public, 0 pending. Dec 30, 2026 evening update (Chief of Staff): corrected PDF and DOCX files replaced on the four existing Tes resources (rows 9–12); Phytoplankton and Argo added as new Tes resources (rows 240–241), bringing Tes to 6 of 100. Capstone Design (AERO 490) published on MERLOT (row 242) and the Internet Archive (row 243); not submitted to OER Commons, held until OER Commons replies. Dec 30, 2026 Internet Archive update (Chief of Staff): 7 remaining Internet Archive courses published between 8:20 and 8:46 AM HST, CC BY-NC-SA 4.0, and moved from To submit to Published (rows 190–196); Internet Archive metadata rechecked at about 8:48 AM HST. All 28 approved Internet Archive courses are now live. Dec 30, 2026 update (Chief of Staff): 7 older OER Commons listings confirmed public again at 8:06 AM HST with their own generated covers and moved from Pending to Published (rows 1–3 and 18–21); 21 OER Commons courses remain pending. 10 translated Physics II and Propulsion OERSI records added to metadata.yml by PR #998 (Arabic, Spanish, Italian, French, Hebrew) were not yet imported at 8:06 AM HST and are recorded as Pending, awaiting import (rows 230–239). OERSI: 38 rows, 28 English Published and 10 translated Pending. Dec 29, 2026 course-listing update (Chief of Staff): 14 MERLOT courses published (rows 164–177); 12 Internet Archive course items live and md5-verified (rows 178–189), with 7 more not yet uploaded after the Internet Archive flagged the upload pace (rows 190–196, To submit, retry Dec 30, 2026); 21 OER Commons courses submitted for review (rows 22 and 23 moved from To submit to Pending, plus new rows 197–215), and the 7 older OER Commons listings moved from Published back to Pending because their generated covers were added on Dec 29 and editing an OER Commons listing re-triggers review; 14 OERSI records added in metadata.yml by PR #991 (28 records in total) and confirmed live in the OERSI index at about 4:25 PM HST (rows 216–229). Excluded: Capstone (in progress) and Aerodynamics I (held until translated). Dec 28, 2026 OERSI reconciliation: 13 English Year 1–2 courses confirmed live in the OERSI index and added as Published rows 151–163 (Calculus II, Calculus III, Differential Equations, General Chemistry I + Lab, Physics I + Lab, AERO 101, ENGR 120, ENGR 130, Statics, Dynamics, Mechanics of Materials, Linear Algebra, Circuits); Calculus I stays row 143, not duplicated. OERSI now has 14 rows, all Published, English (last verified Dec 28, 2026; first verified Dec 23, 2026). Dec 25, 2026 reconciliation recorded three existing items that were missing their own rows: Internet Archive Statics (saving-planets-statics-engr-211, published Dec 19), NCASE #674 (older STEM courses directory entry), and eCampusOntario Thermodynamics receipt #1666 (pending, submitted Dec 22). MERLOT Billion Oyster Project listing ID 824242522 and eduki Italy Billion Oyster material #2649538 were filled in on existing published rows. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+Headline: **289 Published**, **61 Pending**, **378 total rows**. Dec 31, 2026 5:45 PM HST, MERLOT per-language records: es 27, fr 27, it 27, ar 27, he 27 (135/135), RTL titles via RLE/PDF; all live MERLOT language editions are rows 244–378. Dec 31, 2026 9:48 AM HST, OER Commons published 21 courses; all 28 public, 0 pending. Dec 30, 2026 evening update (Chief of Staff): corrected PDF and DOCX files replaced on the four existing Tes resources (rows 9–12); Phytoplankton and Argo added as new Tes resources (rows 240–241), bringing Tes to 6 of 100. Capstone Design (AERO 490) published on MERLOT (row 242) and the Internet Archive (row 243); not submitted to OER Commons, held until OER Commons replies. Dec 30, 2026 Internet Archive update (Chief of Staff): 7 remaining Internet Archive courses published between 8:20 and 8:46 AM HST, CC BY-NC-SA 4.0, and moved from To submit to Published (rows 190–196); Internet Archive metadata rechecked at about 8:48 AM HST. All 28 approved Internet Archive courses are now live. Dec 30, 2026 update (Chief of Staff): 7 older OER Commons listings confirmed public again at 8:06 AM HST with their own generated covers and moved from Pending to Published (rows 1–3 and 18–21); 21 OER Commons courses remain pending. 10 translated Physics II and Propulsion OERSI records added to metadata.yml by PR #998 (Arabic, Spanish, Italian, French, Hebrew) were not yet imported at 8:06 AM HST and are recorded as Pending, awaiting import (rows 230–239). OERSI: 38 rows, 28 English Published and 10 translated Pending. Dec 29, 2026 course-listing update (Chief of Staff): 14 MERLOT courses published (rows 164–177); 12 Internet Archive course items live and md5-verified (rows 178–189), with 7 more not yet uploaded after the Internet Archive flagged the upload pace (rows 190–196, To submit, retry Dec 30, 2026); 21 OER Commons courses submitted for review (rows 22 and 23 moved from To submit to Pending, plus new rows 197–215), and the 7 older OER Commons listings moved from Published back to Pending because their generated covers were added on Dec 29 and editing an OER Commons listing re-triggers review; 14 OERSI records added in metadata.yml by PR #991 (28 records in total) and confirmed live in the OERSI index at about 4:25 PM HST (rows 216–229). Excluded: Capstone (in progress) and Aerodynamics I (held until translated). Dec 28, 2026 OERSI reconciliation: 13 English Year 1–2 courses confirmed live in the OERSI index and added as Published rows 151–163 (Calculus II, Calculus III, Differential Equations, General Chemistry I + Lab, Physics I + Lab, AERO 101, ENGR 120, ENGR 130, Statics, Dynamics, Mechanics of Materials, Linear Algebra, Circuits); Calculus I stays row 143, not duplicated. OERSI now has 14 rows, all Published, English (last verified Dec 28, 2026; first verified Dec 23, 2026). Dec 25, 2026 reconciliation recorded three existing items that were missing their own rows: Internet Archive Statics (saving-planets-statics-engr-211, published Dec 19), NCASE #674 (older STEM courses directory entry), and eCampusOntario Thermodynamics receipt #1666 (pending, submitted Dec 22). MERLOT Billion Oyster Project listing ID 824242522 and eduki Italy Billion Oyster material #2649538 were filled in on existing published rows. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
 
 ## Overview by organization
 
@@ -69,7 +69,7 @@ Headline: **154 Published**, **61 Pending**, **243 total rows**. Dec 31, 2026 9:
 | Kuricula | 1 | 0 | 0 | 1 Kept for later | EN |
 | LibreTexts | 1 | 0 | 0 | 1 Kept for later | EN |
 | MAOR (מאו"ר, IUCC, Israel; via MERLOT login) | 1 | 0 | 0 | 1 On hold | HE |
-| MERLOT | 28 | 28 | 0 | — | EN |
+| MERLOT | 163 | 163 | 0 | — | EN · ES · FR · IT · AR · HE |
 | NAAEE eePRO | 4 | 2 | 2 | — | EN |
 | National Library of Israel (NLI) | 1 | 0 | 1 | — | HE |
 | NCASE (National Coalition for Aviation and Space Education) | 2 | 2 | 0 | — | EN |
@@ -457,6 +457,152 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 176 | Avionics & Systems Engineering (AERO 450) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243083 | CC BY-NC-SA 4.0 | Published Dec 29, 2026 | Published Dec 29, 2026 with its own generated course cover. |
 | 177 | Sustainable Aviation (AERO 470) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243084 | CC BY-NC-SA 4.0 | Published Dec 29, 2026 | Published Dec 29, 2026 with its own generated course cover. |
 | 242 | Capstone Design (AERO 490) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243183 | CC BY-NC-SA 4.0 | Published Dec 30, 2026 HST | Published Dec 30, 2026 with its own generated course cover. |
+
+#### MERLOT per-language course records
+
+**135/135 live.** Completed Dec 31, 2026, 5:45 PM HST: 27 courses × Spanish, French, Italian, Arabic and Hebrew (27 per language). Physics II and Propulsion (AERO 410) are excluded from these translated-language records.
+
+- Arabic and Hebrew titles are wrapped in the invisible Unicode characters U+202B (RLE) and U+202C (PDF) so they read right to left on MERLOT.
+- MERLOT's public pages leave the Creative Commons value blank, but the edit pages keep CC BY-NC-SA 4.0. This is a MERLOT display quirk.
+- [824241250](https://www.merlot.org/merlot/viewMaterial.htm?id=824241250) (rocket propulsion tutorial, Learn_Rocket_Propulsion.html) and [824242244](https://www.merlot.org/merlot/viewMaterial.htm?id=824242244) (AERO 410 course, Propulsion.html) are related but not duplicates. Keep both.
+
+| # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
+| ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 244 | CHEM 110 — General Chemistry I | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243228 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243228. |
+| 245 | CHEM 110 — General Chemistry I | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243259 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243259. |
+| 246 | CHEM 110 — General Chemistry I | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243287 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243287. |
+| 247 | CHEM 110 — General Chemistry I | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243315 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243315. RTL title via RLE/PDF. |
+| 248 | CHEM 110 — General Chemistry I | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243344 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243344. RTL title via RLE/PDF. |
+| 249 | PHYS 110 — Physics I | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243230 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243230. |
+| 250 | PHYS 110 — Physics I | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243260 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243260. |
+| 251 | PHYS 110 — Physics I | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243288 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243288. |
+| 252 | PHYS 110 — Physics I | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243316 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243316. RTL title via RLE/PDF. |
+| 253 | PHYS 110 — Physics I | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243345 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243345. RTL title via RLE/PDF. |
+| 254 | MATH 110 — Calculus I | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243231 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243231. |
+| 255 | MATH 110 — Calculus I | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243261 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243261. |
+| 256 | MATH 110 — Calculus I | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243289 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243289. |
+| 257 | MATH 110 — Calculus I | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243317 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243317. RTL title via RLE/PDF. |
+| 258 | MATH 110 — Calculus I | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243346 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243346. RTL title via RLE/PDF. |
+| 259 | MATH 111 — Calculus II | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243232 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243232. |
+| 260 | MATH 111 — Calculus II | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243262 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243262. |
+| 261 | MATH 111 — Calculus II | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243290 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243290. |
+| 262 | MATH 111 — Calculus II | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243318 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243318. RTL title via RLE/PDF. |
+| 263 | MATH 111 — Calculus II | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243347 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243347. RTL title via RLE/PDF. |
+| 264 | AERO 101 — Intro to Aerospace Engineering | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243233 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243233. |
+| 265 | AERO 101 — Intro to Aerospace Engineering | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243263 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243263. |
+| 266 | AERO 101 — Intro to Aerospace Engineering | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243291 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243291. |
+| 267 | AERO 101 — Intro to Aerospace Engineering | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243319 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243319. RTL title via RLE/PDF. |
+| 268 | AERO 101 — Intro to Aerospace Engineering | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243348 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243348. RTL title via RLE/PDF. |
+| 269 | ENGR 120 — Engineering Graphics & CAD | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243234 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243234. |
+| 270 | ENGR 120 — Engineering Graphics & CAD | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243264 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243264. |
+| 271 | ENGR 120 — Engineering Graphics & CAD | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243292 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243292. |
+| 272 | ENGR 120 — Engineering Graphics & CAD | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243320 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243320. RTL title via RLE/PDF. |
+| 273 | ENGR 120 — Engineering Graphics & CAD | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243349 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243349. RTL title via RLE/PDF. |
+| 274 | ENGR 130 — Intro to Programming | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243235 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243235. |
+| 275 | ENGR 130 — Intro to Programming | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243265 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243265. |
+| 276 | ENGR 130 — Intro to Programming | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243293 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243293. |
+| 277 | ENGR 130 — Intro to Programming | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243321 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243321. RTL title via RLE/PDF. |
+| 278 | ENGR 130 — Intro to Programming | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243350 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243350. RTL title via RLE/PDF. |
+| 279 | MATH 210 — Calculus III | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243236 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243236. |
+| 280 | MATH 210 — Calculus III | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243266 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243266. |
+| 281 | MATH 210 — Calculus III | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243294 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243294. |
+| 282 | MATH 210 — Calculus III | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243322 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243322. RTL title via RLE/PDF. |
+| 283 | MATH 210 — Calculus III | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243351 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243351. RTL title via RLE/PDF. |
+| 284 | MATH 220 — Differential Equations | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243237 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243237. |
+| 285 | MATH 220 — Differential Equations | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243267 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243267. |
+| 286 | MATH 220 — Differential Equations | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243295 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243295. |
+| 287 | MATH 220 — Differential Equations | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243323 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243323. RTL title via RLE/PDF. |
+| 288 | MATH 220 — Differential Equations | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243352 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243352. RTL title via RLE/PDF. |
+| 289 | ENGR 211 — Engineering Mechanics: Statics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243238 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243238. |
+| 290 | ENGR 211 — Engineering Mechanics: Statics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243268 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243268. |
+| 291 | ENGR 211 — Engineering Mechanics: Statics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243296 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243296. |
+| 292 | ENGR 211 — Engineering Mechanics: Statics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243324 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243324. RTL title via RLE/PDF. |
+| 293 | ENGR 211 — Engineering Mechanics: Statics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243353 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243353. RTL title via RLE/PDF. |
+| 294 | ENGR 212 — Dynamics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243239 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243239. |
+| 295 | ENGR 212 — Dynamics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243269 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243269. |
+| 296 | ENGR 212 — Dynamics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243297 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243297. |
+| 297 | ENGR 212 — Dynamics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243326 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243326. RTL title via RLE/PDF. |
+| 298 | ENGR 212 — Dynamics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243355 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243355. RTL title via RLE/PDF. |
+| 299 | ENGR 213 — Mechanics Of Materials | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243241 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243241. |
+| 300 | ENGR 213 — Mechanics Of Materials | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243270 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243270. |
+| 301 | ENGR 213 — Mechanics Of Materials | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243298 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243298. |
+| 302 | ENGR 213 — Mechanics Of Materials | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243327 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243327. RTL title via RLE/PDF. |
+| 303 | ENGR 213 — Mechanics Of Materials | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243356 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243356. RTL title via RLE/PDF. |
+| 304 | MATH 230 — Linear Algebra | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243242 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243242. |
+| 305 | MATH 230 — Linear Algebra | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243271 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243271. |
+| 306 | MATH 230 — Linear Algebra | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243299 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243299. |
+| 307 | MATH 230 — Linear Algebra | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243328 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243328. RTL title via RLE/PDF. |
+| 308 | MATH 230 — Linear Algebra | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243357 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243357. RTL title via RLE/PDF. |
+| 309 | ENGR 214 — Circuits | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243243 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243243. |
+| 310 | ENGR 214 — Circuits | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243272 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243272. |
+| 311 | ENGR 214 — Circuits | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243300 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243300. |
+| 312 | ENGR 214 — Circuits | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243329 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243329. RTL title via RLE/PDF. |
+| 313 | ENGR 214 — Circuits | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243359 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243359. RTL title via RLE/PDF. |
+| 314 | ENGR 320 — Thermodynamics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243244 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243244. |
+| 315 | ENGR 320 — Thermodynamics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243274 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243274. |
+| 316 | ENGR 320 — Thermodynamics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243301 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243301. |
+| 317 | ENGR 320 — Thermodynamics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243330 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243330. RTL title via RLE/PDF. |
+| 318 | ENGR 320 — Thermodynamics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243360 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243360. RTL title via RLE/PDF. |
+| 319 | ENGR 330 — Fluid Mechanics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243246 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243246. |
+| 320 | ENGR 330 — Fluid Mechanics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243275 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243275. |
+| 321 | ENGR 330 — Fluid Mechanics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243302 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243302. |
+| 322 | ENGR 330 — Fluid Mechanics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243331 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243331. RTL title via RLE/PDF. |
+| 323 | ENGR 330 — Fluid Mechanics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243361 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243361. RTL title via RLE/PDF. |
+| 324 | AERO 320 — Aircraft Performance | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243247 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243247. |
+| 325 | AERO 320 — Aircraft Performance | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243276 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243276. |
+| 326 | AERO 320 — Aircraft Performance | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243303 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243303. |
+| 327 | AERO 320 — Aircraft Performance | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243332 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243332. RTL title via RLE/PDF. |
+| 328 | AERO 320 — Aircraft Performance | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243362 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243362. RTL title via RLE/PDF. |
+| 329 | AERO 330 — Aerospace Structures | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243248 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243248. |
+| 330 | AERO 330 — Aerospace Structures | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243277 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243277. |
+| 331 | AERO 330 — Aerospace Structures | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243304 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243304. |
+| 332 | AERO 330 — Aerospace Structures | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243333 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243333. RTL title via RLE/PDF. |
+| 333 | AERO 330 — Aerospace Structures | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243364 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243364. RTL title via RLE/PDF. |
+| 334 | AERO 340 — Orbital Mechanics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243249 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243249. |
+| 335 | AERO 340 — Orbital Mechanics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243278 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243278. |
+| 336 | AERO 340 — Orbital Mechanics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243305 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243305. |
+| 337 | AERO 340 — Orbital Mechanics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243334 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243334. RTL title via RLE/PDF. |
+| 338 | AERO 340 — Orbital Mechanics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243365 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243365. RTL title via RLE/PDF. |
+| 339 | MATH 340 — Numerical Methods | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243250 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243250. |
+| 340 | MATH 340 — Numerical Methods | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243279 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243279. |
+| 341 | MATH 340 — Numerical Methods | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243306 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243306. |
+| 342 | MATH 340 — Numerical Methods | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243335 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243335. RTL title via RLE/PDF. |
+| 343 | MATH 340 — Numerical Methods | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243366 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243366. RTL title via RLE/PDF. |
+| 344 | MATH 350 — Probability & Statistics | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243251 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243251. |
+| 345 | MATH 350 — Probability & Statistics | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243280 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243280. |
+| 346 | MATH 350 — Probability & Statistics | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243307 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243307. |
+| 347 | MATH 350 — Probability & Statistics | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243336 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243336. RTL title via RLE/PDF. |
+| 348 | MATH 350 — Probability & Statistics | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243367 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243367. RTL title via RLE/PDF. |
+| 349 | AERO 420 — Flight Dynamics & Controls | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243252 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243252. |
+| 350 | AERO 420 — Flight Dynamics & Controls | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243281 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243281. |
+| 351 | AERO 420 — Flight Dynamics & Controls | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243308 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243308. |
+| 352 | AERO 420 — Flight Dynamics & Controls | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243337 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243337. RTL title via RLE/PDF. |
+| 353 | AERO 420 — Flight Dynamics & Controls | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243368 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243368. RTL title via RLE/PDF. |
+| 354 | AERO 430 — Spacecraft Design | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243254 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243254. |
+| 355 | AERO 430 — Spacecraft Design | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243282 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243282. |
+| 356 | AERO 430 — Spacecraft Design | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243310 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243310. |
+| 357 | AERO 430 — Spacecraft Design | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243338 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243338. RTL title via RLE/PDF. |
+| 358 | AERO 430 — Spacecraft Design | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243369 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243369. RTL title via RLE/PDF. |
+| 359 | AERO 440 — Heat Transfer | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243255 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243255. |
+| 360 | AERO 440 — Heat Transfer | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243283 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243283. |
+| 361 | AERO 440 — Heat Transfer | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243311 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243311. |
+| 362 | AERO 440 — Heat Transfer | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243339 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243339. RTL title via RLE/PDF. |
+| 363 | AERO 440 — Heat Transfer | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243370 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243370. RTL title via RLE/PDF. |
+| 364 | AERO 450 — Avionics & Systems Engineering | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243256 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243256. |
+| 365 | AERO 450 — Avionics & Systems Engineering | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243284 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243284. |
+| 366 | AERO 450 — Avionics & Systems Engineering | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243312 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243312. |
+| 367 | AERO 450 — Avionics & Systems Engineering | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243340 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243340. RTL title via RLE/PDF. |
+| 368 | AERO 450 — Avionics & Systems Engineering | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243371 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243371. RTL title via RLE/PDF. |
+| 369 | AERO 470 — Sustainable Aviation | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243257 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243257. |
+| 370 | AERO 470 — Sustainable Aviation | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243285 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243285. |
+| 371 | AERO 470 — Sustainable Aviation | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243313 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243313. |
+| 372 | AERO 470 — Sustainable Aviation | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243342 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243342. RTL title via RLE/PDF. |
+| 373 | AERO 470 — Sustainable Aviation | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243372 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243372. RTL title via RLE/PDF. |
+| 374 | AERO 490 — Capstone Design | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243258 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243258. |
+| 375 | AERO 490 — Capstone Design | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243286 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243286. |
+| 376 | AERO 490 — Capstone Design | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243314 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243314. |
+| 377 | AERO 490 — Capstone Design | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243343 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243343. RTL title via RLE/PDF. |
+| 378 | AERO 490 — Capstone Design | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243373 | CC BY-NC-SA 4.0 | Live Dec 31, 2026 | MERLOT ID 824243373. RTL title via RLE/PDF. |
 
 ### NAAEE eePRO
 
