@@ -18,13 +18,16 @@ permissions:
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Install pdftotext
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Install pdftotext and Chromium
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          pip install --quiet playwright pypdf pillow
+          python -m playwright install --with-deps chromium
       - name: Teacher-sheet numbers check (report mode)
         continue-on-error: true
         run: python3 scripts/teacher_sheet_numbers_check.py --report
