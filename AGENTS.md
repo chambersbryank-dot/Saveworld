@@ -154,7 +154,11 @@ One standard. Three agents. Equal accountability. Zero shortcuts on scientific i
 Bryan approved this standard on Jan 1, 2027. It applies to teacher sheets in every language.
 
 - Closed corrections are enforced forever. If a closed correction's wrong value returns in any copy, CI fails on any date with `regression of a closed correction <ID>`, and Chief of Staff sends Bryan a root-cause note.
-- No upload to any host unless `scripts/release_gate.py` passes for that sheet and language at the commit being released.
+- Every ledger entry has a planted-error test. The teacher-sheet workflow runs `scripts/teacher_sheet_numbers_check.py --strict` with no `continue-on-error`, and it runs `scripts/quiz-sweep.py`.
+- `data/teacher-sheets/released-manifest.json` is the release record. Do not add a second release tracker.
+- No upload to any host unless `scripts/release_gate.py` passes for that sheet and language at the commit being released. The gate needs two distinct reviewer GOs, from ChatGPT and Claude Duet, on that same commit and artifact. A changed PDF, generator, or shared input clears the previous GOs.
+- A stale translation, an open material correction, or a reviewer NO-GO holds that sheet on every host and in every language until it is refreshed and reviewed again.
+- The existing publishing rule still applies: nothing is published until it meets the platform's standard, the STEM reviewer checks it, and the owner gives final approval. A routine release still needs `release_gate.py` to pass. An exceptional release, a license change, or a disagreement stays with the owner.
 - Correct once, flag every stale copy, rebuild PDFs automatically, and run a linguistic check when a correction changes meaning.
 - Reuse a previous verification only for byte-identical content whose generator and shared inputs are unchanged.
 - Grammar-only fixes are not redistributed to hosts.
