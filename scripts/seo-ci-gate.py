@@ -522,6 +522,10 @@ def main():
         add(errors, 'argo-cycle', 'scripts/argo-cycle-check.py failed')
         if argo.stderr.strip():
             print(argo.stderr.strip())
+    # Static discovery paths must survive every homepage and sitemap rebuild.
+    from discovery_links import check as check_discovery
+    for message in check_discovery(ROOT):
+        add(errors, 'discovery', message)
     if not errors:
         print('SEO gate: pass')
         return 0
