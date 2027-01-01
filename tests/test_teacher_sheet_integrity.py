@@ -997,6 +997,67 @@ class StrictAllowList(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_translation_links_match_english_blob_at_last_translation_commit(self):
+        import hashlib
+        paths = [
+            "data/teacher-sheets/ar/Copernicus_Marine.json",
+            "data/teacher-sheets/ar/Coral_Reef_Watch.json",
+            "data/teacher-sheets/ar/Sargassum_Watch.json",
+            "data/teacher-sheets/ar/Webb_2024_YR4.json",
+            "data/teacher-sheets/es/Billion_Oyster_Project.json",
+            "data/teacher-sheets/es/Global_Fishing_Watch.json",
+            "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+            "data/teacher-sheets/es/Phytoplankton.json",
+            "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            "data/teacher-sheets/it/Global_Fishing_Watch.json",
+            "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+            "data/teacher-sheets/it/Phytoplankton.json",
+        ]
+        der = json.loads((ROOT / "data/teacher-sheets/derivatives.json").read_text(encoding="utf-8"))
+        by_path = {d["path"]: d for d in der["derivatives"]}
+        for rel in paths:
+            last = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", rel], cwd=ROOT, text=True).strip()
+            src = "data/teacher-sheets/en/" + Path(rel).name
+            english = subprocess.check_output(["git", "show", f"{last}:{src}"], cwd=ROOT)
+            expected = hashlib.sha256(english).hexdigest()
+            recorded = by_path[rel].get("translated_from_source_sha256")
+            self.assertEqual(recorded, expected, rel)
+            current = hashlib.sha256((ROOT / src).read_bytes()).hexdigest()
+            stale_bop = rel in (
+                "data/teacher-sheets/es/Billion_Oyster_Project.json",
+                "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            )
+            if stale_bop:
+                self.assertNotEqual(recorded, current, rel)
+            else:
+                self.assertEqual(recorded, current, rel)
+
+    def test_planted_missing_translation_link_fails_strict(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-deriv-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            man = td / "data/teacher-sheets/derivatives.json"
+            data = json.loads(man.read_text(encoding="utf-8"))
+            for row in data["derivatives"]:
+                if row.get("path") == "data/teacher-sheets/es/Argo.json":
+                    row["translated_from_source_sha256"] = None
+            man.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            argo = td / "data/teacher-sheets/es/Argo.json"
+            body = json.loads(argo.read_text(encoding="utf-8"))
+            body.pop("translated_from_source_sha256", None)
+            argo.write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Argo"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("UNLINKED data/teacher-sheets/es/Argo.json", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
 
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
