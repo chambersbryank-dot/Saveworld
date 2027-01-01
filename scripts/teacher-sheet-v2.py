@@ -741,29 +741,70 @@ def head_seo(src, page, d):
     return head + '</head>' + rest
 
 HUB_RX = re.compile(r'<!-- TS-INDEX:START -->.*?<!-- TS-INDEX:END -->', re.S)
-def hub_block():
+HUB_LABELS = {
+    'en': {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition', 'candidate': 'Candidate under review', 'correction': 'Correction in progress',
+           'h2': 'Full teacher sheets', 'intro': '{n} 60-minute lessons for grades 6 to 8, with numbered sources, an Answer Key and PDF. {d} draft lessons remain available for review, not as approved classroom editions. Check each review status before classroom use.'},
+    'fr': {'draft': 'Brouillon — relecture en attente', 'legacy_in_review': 'Édition existante — relecture du programme en cours', 'reviewed': 'Édition relue', 'candidate': 'Candidat — relecture en cours', 'correction': 'Correction en cours',
+           'h2': 'Fiches enseignants complètes', 'intro': '{n} leçons de 60 minutes pour le collège, avec sources numérotées, corrigé et PDF. {d} brouillons restent disponibles pour relecture, pas comme éditions de classe approuvées. Vérifiez le statut de chaque fiche avant de l’utiliser en classe.'},
+    'es': {'draft': 'Borrador — revisión pendiente', 'legacy_in_review': 'Edición existente — revisión curricular en curso', 'reviewed': 'Edición revisada', 'candidate': 'Candidato — revisión en curso', 'correction': 'Corrección en curso',
+           'h2': 'Fichas docentes completas', 'intro': '{n} lecciones de 60 minutos para secundaria, con fuentes numeradas, clave de respuestas y PDF. {d} borradores siguen disponibles para revisión, no como ediciones de aula aprobadas. Compruebe el estado de cada ficha antes de usarla en clase.'},
+    'ar': {'draft': 'مسودة — المراجعة معلّقة', 'legacy_in_review': 'طبعة قائمة — مراجعة المنهج جارية', 'reviewed': 'طبعة مراجعة', 'candidate': 'مرشّح — المراجعة جارية', 'correction': 'التصحيح جارٍ',
+           'h2': 'أوراق المعلمين الكاملة', 'intro': '{n} دروس مدتها 60 دقيقة للصفوف 6 إلى 8، مع مصادر مرقّمة ومفتاح إجابات وملف PDF. تبقى {d} مسودات متاحة للمراجعة، لا كطبعات صفية معتمدة. تحقق من حالة كل ورقة قبل استخدامها في الصف.'},
+    'it': {'draft': 'Bozza — revisione in sospeso', 'legacy_in_review': 'Edizione esistente — revisione curricolare in corso', 'reviewed': 'Edizione revisionata', 'candidate': 'Candidato — revisione in corso', 'correction': 'Correzione in corso',
+           'h2': 'Schede complete per l’insegnante', 'intro': '{n} lezioni di 60 minuti per la scuola secondaria di primo grado, con fonti numerate, soluzioni e PDF. {d} bozze restano disponibili per la revisione, non come edizioni di classe approvate. Controllare lo stato di ogni scheda prima dell’uso in classe.'},
+    'he': {'draft': 'טיוטה — הבדיקה ממתינה', 'legacy_in_review': 'מהדורה קיימת — בדיקת תוכנית הלימודים בעיצומה', 'reviewed': 'מהדורה שנבדקה', 'candidate': 'מועמד — הבדיקה בעיצומה', 'correction': 'התיקון בעיצומו',
+           'h2': 'דפי מורה מלאים', 'intro': '{n} שיעורים בני 60 דקות לכיתות ו–ח, עם מקורות ממוספרים, מפתח תשובות וקובץ PDF. {d} טיוטות נשארות זמינות לבדיקה, לא כמהדורות כיתה מאושרות. בדקו את מצב כל דף לפני השימוש בכיתה.'},
+}
+MATERIAL_TYPES = {'calculation', 'currency'}
+
+def open_material_sheets():
+    path = 'data/teacher-sheets/corrections-ledger.json'
+    if not os.path.exists(path):
+        return set()
+    ledger = json.load(open(path, encoding='utf8'))
+    return {e['sheet'] for e in ledger.get('entries', [])
+            if e.get('status') == 'open' and e.get('type') in MATERIAL_TYPES}
+
+def hub_block(lang='en'):
+    labels = HUB_LABELS[lang]
+    correcting = open_material_sheets()
     items = []
+    prefix = '' if lang == 'en' else '../'
     for f in sorted(glob.glob('data/teacher-sheets/en/*.json')):
         d = json.load(open(f, encoding='utf8')); pg = d['page']
-        if not os.path.exists(pg): continue
+        sheet = pg.replace('.html', '')
+        local_page = pg if lang == 'en' else (f'{lang}/{pg}' if os.path.exists(f'{lang}/{pg}') else None)
+        if lang == 'en':
+            if not os.path.exists(pg): continue
+        elif local_page is None:
+            continue
         pdf = pdf_path(pg)
         if not os.path.exists(pdf): continue  # only actual full-PDF editions in this collection
         state = 'candidate' if d.get('candidate_status') else pdf_release_state(pdf)
-        items.append((d['title'], pg, pdf, state))
+        if sheet in correcting and state == 'reviewed':
+            state = 'correction'
+        href_page = pg if lang == 'en' else pg
+        href_pdf = pdf if lang == 'en' else prefix + pdf
+        title = d['title']
+        items.append((title, href_page, href_pdf, state))
     items.sort(key=lambda x: x[0].lower())
-    labels = {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition', 'candidate': 'Candidate under review'}
     lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
     drafts = sum(state == 'draft' for _, _, _, state in items)
-    return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
-            f'<h2 id="ts-hub-h">Full teacher sheets</h2><p>{len(items)} 60-minute lessons for grades 6 to 8, with numbered sources, an Answer Key and PDF. {drafts} draft lessons remain available for review, not as approved classroom editions. Check each review status before classroom use.</p>'
+    direction = ' dir="rtl"' if lang in ('ar', 'he') else ''
+    return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"' + direction + '><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'
+            f'<h2 id="ts-hub-h">{labels["h2"]}</h2><p>{labels["intro"].format(n=len(items), d=drafts)}</p>'
             f'<ul>{lis}</ul></section><!-- TS-INDEX:END -->')
-def update_hub(path='Teachers.html'):
+def update_hub(path='Teachers.html', lang='en'):
     s = open(path, encoding='utf8').read()
-    blk = hub_block()
+    blk = hub_block(lang)
     if HUB_RX.search(s): new = HUB_RX.sub(lambda m: blk, s, count=1)
     else: new = s.replace('<!-- TEACHHOME:END -->', '<!-- TEACHHOME:END -->' + blk, 1)
     if new != s: open(path, 'w', encoding='utf8').write(new); print('updated', path)
     else: print('unchanged', path)
+def update_hubs():
+    update_hub('Teachers.html', 'en')
+    for lang in ('fr', 'es', 'ar', 'it', 'he'):
+        update_hub(f'{lang}/Teachers.html', lang)
 
 EARLY = ('<script>/*sheet-early*/(function(){var d=document,e=d.documentElement;'
          'if(!(/[?&]sheet=1\\b/.test(location.search)||/^#sheet\\b/.test(location.hash)))return;'
@@ -806,4 +847,4 @@ if __name__ == '__main__':
     sync_css()
     pages = sys.argv[1:] or [os.path.basename(p).replace('.json', '.html') for p in sorted(glob.glob('data/teacher-sheets/en/*.json'))]
     for p in pages: apply(p)
-    update_hub()
+    update_hubs()

@@ -3,24 +3,89 @@
 
   --write            rewrite the manifest from the PDFs in this checkout
   --verify           exit 1 if any listed PDF changed or disappeared, or a PDF is not listed
+                     Reports 'same content, new bytes' separately from 'content changed'.
   --sheet Argo       limit verification (or writing) to one sheet
 
-Standard library only.
+Content hash is SHA-256 of normalized pdftotext output. Host rows are fields on
+each file record. Unknown host receipts stay null.
 """
 import argparse
 import hashlib
 import json
+import re
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 MAN = ROOT / "data/teacher-sheets/released-manifest.json"
+LEDGER = ROOT / "data/teacher-sheets/corrections-ledger.json"
+URL_RX = re.compile(r"https://[^\s)>\"]+")
+DATE_RX = re.compile(
+    r"(?:(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
+    r"Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|"
+    r"Dec(?:ember)?)\s+\d{1,2},\s+\d{4}|\d{4}-\d{2}-\d{2})"
+)
+SHA256_RX = re.compile(r"\b[a-f0-9]{64}\b")
+LIFECYCLE = (
+    "in_development",
+    "independent_review",
+    "release_ready",
+    "live_verified",
+    "redistribution_pending",
+    "complete",
+)
 
 
-def pdfs():
+def normalize_pdf_text(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def content_sha256(path):
+    p = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True)
+    text = normalize_pdf_text(p.stdout.decode("utf-8", "replace"))
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def language_of(rel):
+    parts = Path(rel).parts
+    if len(parts) >= 3 and parts[0] == "docs" and parts[1] == "tes" and parts[2] in ("ar", "es", "it", "fr", "he"):
+        return parts[2]
+    return "en"
+
+
+def host_rows_for_sheet(sheet, lang, ledger):
+    hosts = {}
+    for entry in ledger.get("entries", []):
+        if entry.get("sheet") != sheet:
+            continue
+        for host, note in (entry.get("hosts") or {}).items():
+            hosts.setdefault(host, note if isinstance(note, str) else "")
+    rows = []
+    for host, note in hosts.items():
+        urls = URL_RX.findall(note or "")
+        dates = DATE_RX.findall(note or "")
+        # Ledger notes may quote a PDF byte hash. That is not a content hash of
+        # normalized pdftotext output, so hosted_content_hash stays null until a
+        # host receipt records the content hash.
+        rows.append({
+            "host": host,
+            "language": lang,
+            "listing_url": urls[0] if urls else None,
+            "hosted_content_hash": None,
+            "date_checked": dates[0] if dates else None,
+            "status": None,
+            "note": note or None,
+        })
+    return rows
+
+
+def pdfs(old_files=None):
     from teacher_sheet_numbers_check import slug_map, classify_doc
     slugs = slug_map(ROOT)
+    ledger = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else {"entries": []}
+    old = {f["path"]: f for f in (old_files or [])}
     rows = []
     paths = sorted((ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"))
     paths += sorted((ROOT / "docs/tes").rglob("*.pdf"))
@@ -30,9 +95,19 @@ def pdfs():
             sheet = p.name[: -len("-teacher-sheet.pdf")]
         else:
             sheet, _, _ = classify_doc(rel, slugs)
-        rows.append({"path": rel, "sheet": sheet,
-                     "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
-                     "bytes": p.stat().st_size})
+        lang = language_of(rel)
+        prev = old.get(rel, {})
+        rows.append({
+            "path": rel,
+            "sheet": sheet,
+            "language": lang,
+            "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+            "content_sha256": content_sha256(p),
+            "bytes": p.stat().st_size,
+            "lifecycle": prev.get("lifecycle") if prev.get("lifecycle") in LIFECYCLE else None,
+            "reviewer_gos": prev.get("reviewer_gos") or [],
+            "hosts": host_rows_for_sheet(sheet, lang, ledger),
+        })
     return rows
 
 
@@ -42,35 +117,50 @@ def main():
     ap.add_argument("--verify", action="store_true")
     ap.add_argument("--sheet", action="append", default=[])
     args = ap.parse_args()
-    rows = pdfs()
+    old = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {"files": []}
+    rows = pdfs(old.get("files"))
     if args.sheet:
         rows = [r for r in rows if r["sheet"] in set(args.sheet)]
     if args.write:
-        old = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {"files": []}
         if args.sheet:
             keep = [f for f in old.get("files", []) if f.get("sheet") not in set(args.sheet)]
             rows = sorted(keep + rows, key=lambda r: r["path"])
-        out = {"title": "Released teacher-sheet PDF manifest",
-               "note": "sha256 of every committed teacher-sheet PDF. Verify with --verify.",
-               "files": rows}
+        out = {
+            "title": "Released teacher-sheet PDF manifest",
+            "note": "sha256 of PDF bytes and content_sha256 of normalized pdftotext output. Verify with --verify. Host receipts stay null until checked.",
+            "lifecycle_values": list(LIFECYCLE),
+            "files": rows,
+        }
         MAN.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"wrote {MAN.relative_to(ROOT)}: {len(rows)} files")
         return 0
     if not MAN.exists():
         print("manifest missing")
         return 1
-    listed = {f["path"]: f for f in json.loads(MAN.read_text(encoding="utf-8"))["files"]}
+    listed = {f["path"]: f for f in old["files"]}
     if args.sheet:
         listed = {k: v for k, v in listed.items() if v.get("sheet") in set(args.sheet)}
     current = {r["path"]: r for r in rows}
     bad = 0
     for path, f in sorted(listed.items()):
         if path not in current:
-            print("MISSING", path); bad += 1
-        elif current[path]["sha256"] != f["sha256"]:
-            print("CHANGED", path); bad += 1
+            print("MISSING", path)
+            bad += 1
+            continue
+        byte_same = current[path]["sha256"] == f.get("sha256")
+        recorded_content = f.get("content_sha256")
+        content_same = recorded_content is None or current[path]["content_sha256"] == recorded_content
+        if byte_same and content_same:
+            continue
+        if (not byte_same) and content_same and recorded_content:
+            print("SAME_CONTENT_NEW_BYTES", path)
+            bad += 1
+        else:
+            print("CONTENT_CHANGED", path)
+            bad += 1
     for path in sorted(set(current) - set(listed)):
-        print("NEW", path); bad += 1
+        print("NEW", path)
+        bad += 1
     print(f"manifest files checked: {len(listed)}; problems: {bad}")
     return 1 if bad else 0
 

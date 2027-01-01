@@ -1483,5 +1483,59 @@ class FrenchHebrewPdfFlags(unittest.TestCase):
         self.assertIn("Requested ${lang} source is missing", text)
         self.assertIn('git push origin "HEAD:refs/heads/${ref}"', text)
 
+
+class ReleaseRecordAndGate(unittest.TestCase):
+    def test_manifest_records_content_hash_and_null_host_receipts(self):
+        man = json.loads((ROOT / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
+        mote = next(f for f in man["files"] if f["path"] == "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf")
+        self.assertTrue(mote.get("content_sha256"))
+        self.assertNotEqual(mote["content_sha256"], mote["sha256"])
+        self.assertIsNone(mote.get("lifecycle"))
+        self.assertEqual(mote.get("reviewer_gos"), [])
+        self.assertTrue(mote.get("hosts"))
+        for host in mote["hosts"]:
+            self.assertIn("host", host)
+            self.assertIn("language", host)
+            self.assertIsNone(host.get("hosted_content_hash"))
+            self.assertIsNone(host.get("status"))
+
+    def test_verify_reports_same_content_new_bytes_separately(self):
+        from teacher_sheet_manifest import content_sha256
+        src = ROOT / "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf"
+        td = Path(tempfile.mkdtemp(prefix="ts-manifest-"))
+        try:
+            copy = td / "mote.pdf"
+            copy.write_bytes(src.read_bytes() + b"\n% planted byte-only change\n")
+            self.assertEqual(content_sha256(src), content_sha256(copy))
+            self.assertNotEqual(src.read_bytes(), copy.read_bytes())
+        finally:
+            shutil.rmtree(td)
+
+        # A content change must not be classified as same content.
+        other = ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"
+        self.assertNotEqual(content_sha256(src), content_sha256(other))
+
+    def test_release_gate_fails_without_two_reviewer_gos(self):
+        r = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/release_gate.py"),
+             "--sheet", "Mote_Marine_Laboratory", "--lang", "en", "--commit", "HEAD"],
+            capture_output=True, text=True)
+        self.assertNotEqual(r.returncode, 0, r.stdout)
+        self.assertIn("two reviewer GOs not recorded", r.stdout)
+
+    def test_teachers_hub_uses_correction_label_in_six_languages(self):
+        expected = {
+            "Teachers.html": "Correction in progress",
+            "fr/Teachers.html": "Correction en cours",
+            "es/Teachers.html": "Corrección en curso",
+            "ar/Teachers.html": "التصحيح جارٍ",
+            "it/Teachers.html": "Correzione in corso",
+            "he/Teachers.html": "התיקון בעיצומו",
+        }
+        for path, label in expected.items():
+            text = (ROOT / path).read_text(encoding="utf-8")
+            self.assertIn(label, text, path)
+            self.assertIn("Hawaiian_Monk_Seal_Recovery.html", text)
+
 if __name__ == "__main__":
     unittest.main()
