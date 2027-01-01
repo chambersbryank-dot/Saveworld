@@ -84,6 +84,7 @@ class PlantedStaleValueFails(unittest.TestCase):
                 "Ocean_Cleanup.html",
                 "Ways_to_Help.html", "Solutions.html",
                 "Oceans.html", "Search.html", "World_Map.html", "Amazing_Facts.html",
+                "index.html", "Myth_or_Fact_Arcade.html",
             ):
                 src = src_dir / name
                 if src.exists():
@@ -311,6 +312,29 @@ class PlantedStaleValueFails(unittest.TestCase):
                 "27,385,000" in after.stdout or "source numbers" in after.stdout,
                 after.stdout[-2000:],
             )
+        finally:
+            shutil.rmtree(td)
+
+    def test_planted_stale_ocean_cleanup_homepage_figure_fails(self):
+        """The Ocean Cleanup gate must fail if 27,385,000 kg returns on the homepage."""
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+            home = td / "index.html"
+            home.write_text(
+                home.read_text(encoding="utf-8").replace(
+                    "over 25M kg",
+                    "27M kg (27,385,000 kg)",
+                    1,
+                ),
+                encoding="utf-8",
+            )
+            after = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("TOC-ITEM", after.stdout)
+            self.assertIn("index.html", after.stdout)
+            self.assertIn("27,385,000", after.stdout)
         finally:
             shutil.rmtree(td)
 

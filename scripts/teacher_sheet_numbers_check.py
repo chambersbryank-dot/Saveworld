@@ -687,6 +687,26 @@ def check_toc_items(root):
             problems.append(f"TOC-ITEM: {rel} is missing a dated official source for the 2025 review or the 2026 totals")
         if "theoceancleanup.com/\"" in text and "65M+ kg, checked Oct 9, 2026" in text:
             problems.append(f"TOC-ITEM: {rel} still cites the homepage for the October 2026 total")
+    published = []
+    for name in ("index.html", "Amazing_Facts.html", "Myth_or_Fact_Arcade.html"):
+        published.append(name)
+        published.extend(f"{lang}/{name}" for lang in ("ar", "es", "fr", "it", "he"))
+    published.extend(f"assets/data/export/facts.{lang}.csv" for lang in ("en", "ar", "es", "fr", "it", "he"))
+    published.extend(f"i18n/{lang}.json" for lang in ("ar", "es", "fr", "it", "he"))
+    stale_figures = ("27,385,000", "27 385 000", "27.385.000", "27 million kilograms alone", "biggest year ever")
+    for rel in published:
+        path = root / rel
+        if not path.exists():
+            parent = rel.split("/", 1)[0]
+            if "/" in rel and parent in ("ar", "es", "fr", "it", "he") and not (root / parent).exists():
+                continue
+            problems.append(f"TOC-ITEM: missing published copy {rel}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in stale_figures:
+            if phrase in text:
+                problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 figure ({phrase})")
+                break
     if "catch is a small share" in blob:
         problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
     cand = data.get("candidate_status") or {}
