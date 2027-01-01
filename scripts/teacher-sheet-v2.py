@@ -340,7 +340,9 @@ def curriculum_review(d): return 'curriculum' in required(d)
 REVIEW_TEXT_STAFF = ('Before release, the sheet is reviewed for classroom use and curriculum fit by Saving Planets curriculum staff (Co-founder; STEM Curriculum Specialist). '
                      'They review and assist with curriculum buildout. They are not the authors of the science.')
 REVIEW_TEXT_FOUNDER = 'Before release, every fact is checked by a person against its numbered source, and the sheet is approved by the Founder.'
-def review_text(d): return '' if by_rule(d) else tl(REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER)
+def review_text(d):
+    if candidate_edition(d): return ''
+    return '' if by_rule(d) else tl(REVIEW_TEXT_STAFF if curriculum_review(d) else REVIEW_TEXT_FOUNDER)
 REVIEW_NAMES = {'fact_check': 'fact check', 'curriculum': 'curriculum review', 'founder': 'Founder approval'}
 # Dec 29, 2026 (Bryan): a sheet released under the Tes-checklist rule was checked by SI, so it must never say "Reviewed by a
 # person". A real founder read-through goes in review["founder_review"]: {"who": "Founder", "date": optional, "notes": optional}.
@@ -357,7 +359,23 @@ def rule_status(d):
     if f:
         out = (tl('Reviewed by the Founder, {0}.').format(local_date(f['date'])) if f.get('date') else tl('Reviewed by the Founder.')) + ' ' + out
     return out
+def candidate_edition(d):
+    return bool(d.get('candidate_status'))
+def candidate_status_text(d):
+    cs = d.get('candidate_status') or {}
+    if cs.get('display'):
+        return cs['display']
+    versions = ', '.join(f"Version {h.get('version')}" for h in (d.get('review_history') or []) if h.get('version'))
+    extra = f" Earlier approval is kept only as history for {versions}." if versions else ''
+    return f"Candidate under review. Not cleared or released.{extra}"
+def candidate_rows(d):
+    rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
+            [tl('Current edition'), '', '', tl('Candidate under review. Not cleared or released.')]]
+    for h in d.get('review_history') or []:
+        rows.append([f"Version {h.get('version', '')} history", h.get('who', ''), local_date(h.get('date', '')), h.get('notes', '')])
+    return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_status(d):
+    if candidate_edition(d): return candidate_status_text(d)
     if by_rule(d): return rule_status(d)
     r = d.get('review') or {}
     req = required(d)
@@ -378,6 +396,7 @@ def rule_rows(d):
     if f: rows.append([tl('Founder review'), tl(f['who']), local_date(f.get('date')), tl(f.get('notes', ''))])
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
+    if candidate_edition(d): return candidate_rows(d)
     if by_rule(d): return rule_rows(d)
     r = d.get('review') or {}
     checked = bool(r.get('fact_check', {}).get('date'))
@@ -612,9 +631,10 @@ def hub_block():
         if not os.path.exists(pg): continue
         pdf = pdf_path(pg)
         if not os.path.exists(pdf): continue  # only actual full-PDF editions in this collection
-        items.append((d['title'], pg, pdf, pdf_release_state(pdf)))
+        state = 'candidate' if d.get('candidate_status') else pdf_release_state(pdf)
+        items.append((d['title'], pg, pdf, state))
     items.sort(key=lambda x: x[0].lower())
-    labels = {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition'}
+    labels = {'draft': 'Draft — review pending', 'legacy_in_review': 'Existing edition — curriculum review in progress', 'reviewed': 'Reviewed edition', 'candidate': 'Candidate under review'}
     lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
     drafts = sum(state == 'draft' for _, _, _, state in items)
     return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'

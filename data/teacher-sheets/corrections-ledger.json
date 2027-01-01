@@ -746,7 +746,7 @@
   {
    "id": "HWF-001",
    "sheet": "Hawaii_Wildlife_Fund",
-   "title": "Arnavon count, Maui mislabel, and unsupported 15 tons/year rate",
+   "title": "Arnavon count, Maui mislabel, and unsupported 15 tons/year rate; exit percent baseline and candidate provenance",
    "type": "calculation",
    "wrong_value": "Arnavon Islands 'about 2,000 nests'; 154,150 lb recovered on Maui; 450 ÷ 30 = 15 tons/year; cumulative totals dated as if collected since 1996 and converted from ambiguous tons into metric tonnes.",
    "correct_value": "NOAA counts about 2,000 hawksbills, not nests. HWF 2024 report: Hawaiʻi Island 54,710 lb + Kauaʻi 154,150 lb (Surfrider Foundation Kauaʻi) = 208,860 lb; Hawaiʻi Island share 26.19% of those two locations, not statewide. 208,860 × 0.45359237 ÷ 1,000 = 94.7373023982 ≈ 94.7 metric tonnes for those two locations in 2024. Organizational founding in 1996 is separate from cumulative cleanup headlines; do not convert ambiguous 'tons' into metric tonnes.",
@@ -779,17 +779,21 @@
     "15 tons per year",
     "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
     "Use your answers",
-    "What problem do you notice when you try to show Hawaiʻi on the same scale?"
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?",
+    "about 30%",
+    "10 to 25 hawksbills nest"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
     "94[.,]7 metric tonnes",
-    "Kauaʻi"
+    "Kauaʻi",
+    "3 ÷ 25 = 12%",
+    "Candidate under review"
    ],
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.3",
+     "edition": "English source v2.4",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -799,8 +803,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.3",
-     "status": "fixed in this PR (pending merge & deploy); sha256 4a844d0e0d26aafcb5dbd434d4adbaca51de6c693b0d4f079e79444364c8f959; md5 e5eadf64b3ecaaafede087ce61d258f2"
+     "edition": "English site PDF v2.4",
+     "status": "fixed in this PR (pending merge & deploy); sha256 06d9f2e6ec41402bbc899992e0936ce184be26e2ebd61932fdf4187752f6d789; md5 09817c59a18a6376c89f08e457d7f7cf"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -851,6 +855,11 @@
      "path": "scripts/nov9-build.py",
      "edition": "Teachers card generator hooks, six languages",
      "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
+    },
+    {
+     "path": "Teachers.html hub status",
+     "edition": "English Teachers hub",
+     "status": "fixed in this PR: Hawaiʻi Wildlife Fund edition labeled Candidate under review"
     }
    ],
    "note": "Host replacement waits for independent Three-Agent review. English HTML noindex hold is unchanged.",
@@ -1696,7 +1705,7 @@
    "id": "AMD-HWF-002",
    "sheet": "Hawaii_Wildlife_Fund",
    "type": "calculation",
-   "title": "375 ÷ 450 uses two lower bounds; 2024 other-island total is Kauaʻi, not Maui; Task 3.2 is a unit conversion",
+   "title": "375 ÷ 450 uses two lower bounds; 2024 other-island total is Kauaʻi, not Maui; Task 3.2 is a unit conversion; exit percent baseline and candidate provenance",
    "wrong_value": "375 ÷ 450 ≈ 83%; 154,150 lb on Maui; 450 ÷ 30 = 15 tons/year",
    "correct_value": "Matched 2024 report counts: 54,710 ÷ (54,710 + 154,150) = 0.26195… = 26.19% of these two location totals (Hawaiʻi Island and Kauaʻi), not a statewide share. Task 3.2: 208,860 × 0.45359237 ÷ 1,000 = 94.7 metric tonnes. Keep nests separate from females.",
    "derivation": {
@@ -1723,18 +1732,22 @@
     "15 tons per year",
     "Since 1996, Hawaiʻi Wildlife Fund has protected more than 10,300 hawksbill hatchlings and removed more than 450 tons of marine debris.",
     "Use your answers",
-    "What problem do you notice when you try to show Hawaiʻi on the same scale?"
+    "What problem do you notice when you try to show Hawaiʻi on the same scale?",
+    "about 30%",
+    "10 to 25 hawksbills nest"
    ],
    "fixed_patterns": [
     "26[.,]19\\s*%",
-    "94[.,]7 metric tonnes"
+    "94[.,]7 metric tonnes",
+    "3 ÷ 25 = 12%",
+    "Candidate under review"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
    "copies": [
     {
      "path": "data/teacher-sheets/en/Hawaii_Wildlife_Fund.json",
-     "edition": "English source v2.3",
+     "edition": "English source v2.4",
      "status": "fixed in this PR (pending merge & deploy)"
     },
     {
@@ -1744,8 +1757,8 @@
     },
     {
      "path": "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf",
-     "edition": "English site PDF v2.3",
-     "status": "fixed in this PR (pending merge & deploy); sha256 4a844d0e0d26aafcb5dbd434d4adbaca51de6c693b0d4f079e79444364c8f959; md5 e5eadf64b3ecaaafede087ce61d258f2"
+     "edition": "English site PDF v2.4",
+     "status": "fixed in this PR (pending merge & deploy); sha256 06d9f2e6ec41402bbc899992e0936ce184be26e2ebd61932fdf4187752f6d789; md5 09817c59a18a6376c89f08e457d7f7cf"
     },
     {
      "path": "ar/Hawaii_Wildlife_Fund.html",
@@ -1796,6 +1809,11 @@
      "path": "scripts/nov9-build.py",
      "edition": "Teachers card generator hooks, six languages",
      "status": "fixed in this PR so a rebuild cannot restore the old founding-plus-total sentence"
+    },
+    {
+     "path": "Teachers.html hub status",
+     "edition": "English Teachers hub",
+     "status": "fixed in this PR: Hawaiʻi Wildlife Fund edition labeled Candidate under review"
     }
    ],
    "hosts": {

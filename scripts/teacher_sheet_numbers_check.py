@@ -704,6 +704,49 @@ def check_hwf_items(root):
             # The organization's reported unit stays "tons" on every language page.
             if "450 tons" not in text:
                 problems.append(f"HWF-ITEM: {rel} no longer keeps the reported unit tons")
+    exit_model = " ".join(row[1] for row in data.get("answers") or [] if row and str(row[0]).startswith("Exit"))
+    rubric = " ".join((data.get("rubric") or {}).get("rows", [[]])[-1])
+    if "about 30%" in exit_model or "10 to 25 hawksbills nest" in exit_model:
+        problems.append("HWF-ITEM: exit model still treats about 30% as the change for all hawksbills")
+    for need in ("nesting females", "3 ÷ 10 = 30%", "3 ÷ 25 = 12%"):
+        if need not in exit_model:
+            problems.append(f"HWF-ITEM: exit model is missing {need}")
+        if need not in rubric and need != "nesting females":
+            problems.append(f"HWF-ITEM: reasoning rubric is missing {need}")
+    if "nesting females" not in rubric and "nesting-female" not in rubric:
+        problems.append("HWF-ITEM: reasoning rubric does not say nesting females")
+    if abs(3 / 10 - 0.3) > 1e-12 or abs(3 / 25 - 0.12) > 1e-12:
+        problems.append("HWF-ITEM: 3/10 or 3/25 does not recalculate")
+    cand = data.get("candidate_status") or {}
+    history = data.get("review_history") or []
+    if cand.get("status") != "candidate under review":
+        problems.append("HWF-ITEM: current edition is not labeled as a candidate under review")
+    if not any(str(h.get("version")) == "2.1" for h in history):
+        problems.append("HWF-ITEM: December 29 approval is not kept as Version 2.1 history")
+    version = str(data.get("version") or "")
+    review = data.get("review") or {}
+    signed = all((review.get(k) or {}).get("date") for k in ("fact_check", "curriculum", "founder"))
+    if version != "2.1" and signed and cand.get("status") != "candidate under review":
+        problems.append("HWF-ITEM: a bumped version still carries a current checklist approval")
+    html_path = root / "Hawaii_Wildlife_Fund.html"
+    if html_path.exists():
+        raw = html_path.read_text(encoding="utf-8")
+        meta_m = re.search(r'<p class="ts-meta">(.*?)</p>', raw, re.S)
+        meta = html.unescape(re.sub(r"<[^>]+>", " ", meta_m.group(1))) if meta_m else ""
+        if "Candidate under review" not in meta or "Version 2.1" not in meta:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html .ts-meta does not show the current edition as a candidate and Version 2.1 as history")
+        if "approved under the Founder" in meta:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html .ts-meta still shows a prior approval as current clearance")
+        sheet = html_sheet_text(raw) or raw
+        if "3 ÷ 25 = 12%" not in sheet or "nesting females" not in sheet:
+            problems.append("HWF-ITEM: Hawaii_Wildlife_Fund.html is missing the nesting-female 12% endpoint")
+    pdf_path = root / "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf"
+    if pdf_path.exists() and shutil.which("pdftotext"):
+        pdf = " ".join(pdf_text(pdf_path).split())
+        if "Candidate under review" not in pdf or "Version 2.1" not in pdf:
+            problems.append("HWF-ITEM: PDF does not show the current edition as a candidate and Version 2.1 as history")
+        if "3 ÷ 25 = 12%" not in pdf and "3 ÷ 25 = 12 %" not in pdf:
+            problems.append("HWF-ITEM: PDF is missing the nesting-female 12% endpoint")
     return problems
 
 
