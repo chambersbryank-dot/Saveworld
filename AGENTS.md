@@ -52,6 +52,56 @@ Approved by Bryan at 12:13 PM HST on Jan 1, 2027, after agreement between Chief 
 - GO: merge and release (two GOs, green CI, verified deployment).
 - NO-GO: return to builder, who corrects, retests and gets a targeted re-review.
 
+### 5. Review Readiness Gate
+Approved by Bryan at 1:11 PM HST on Jan 1, 2027. This section adds to the Universal Scientific Verification Checklist; it does not replace or weaken any existing rule. It applies equally to ChatGPT, Claude (or Claude Duet) and Grok/Chief of Staff, including PRs that Chief of Staff builds.
+
+1. **Phase 1 — Builder ownership.** Build → Verify → Test → Fix → Retest. The builder repeats this internally until every requirement of this checklist passes, before requesting any independent review.
+2. **Phase 2 — Readiness report.** The builder freezes the head and posts ONE readiness report comment on the PR for the exact head SHA, using the `PR readiness report` template below. It covers: scientific calculations and sources; multilingual grammar and terminology; quiz questions and answer keys; Arabic/Hebrew rendering at 390, 768 and 1280 px with screenshots; planted-error tests and blocking CI; artifact hashes and release evidence; and every other requirement of this checklist.
+3. **Evidence required.** Mark each item Pass or Fail and attach evidence (command output, plant results, links). A bare claim is not evidence. If the report is missing, is for a different SHA, or has any missing or failing item, Chief of Staff sends the PR straight back to the builder, and no reviewer time is spent on it.
+4. **Independent browser render.** Before reviewers start, Chief of Staff independently renders the builder's exact head SHA and checks the Arabic and Hebrew pages at 390, 768 and 1280 px, posting the screenshots and result on the PR with that SHA. ChatGPT has no browser. A builder without a browser asks Chief of Staff to render the frozen SHA first, then posts its one readiness report linking to those screenshots for the same SHA. A failing render returns the PR to the builder.
+5. **Phase 3 — Independent verification.** After the readiness gate and Chief of Staff's render pass, reviewers work in parallel on the same frozen SHA. The builder does not push while review is in progress. Chief of Staff consolidates all findings into one correction comment for the builder, who fixes them under the existing rules.
+6. **Changed heads and targeted re-review.** Any new push invalidates prior GOs. The builder retests and posts one readiness report for the new exact head SHA; unchanged evidence may be carried forward only as section 2 allows. Targeted re-review covers only changed sections and their affected dependencies, under the rules in sections 2 and 3, including the hybrid fix-and-merge rule, new numbers or facts, and a restart when the scope changes.
+7. **Phase 4 — Release.** Merge → Verify live → Distribute to hosts → Update records, under every requirement in section 3.
+8. **Accountability.** If a PR needs a third correction cycle, pause it before further review. Chief of Staff writes a short root-cause note explaining why the builder's readiness checks missed the defect, adds the missed check to the readiness gate or CI, and then resumes the PR after a new readiness gate check. Report this to Bryan in the weekly count unless it blocks something.
+9. **Regression library.** Every defect found in review gets a `corrections-ledger.json` entry and its own planted-error test. The test must fail CI on any future course where the same defect occurs, not only on the course where it was found. Closed corrections remain enforced forever.
+10. **Operational targets.** Baseline: Aerodynamics I (PR #1026) took 8 correction cycles and 9 reviewed commits.
+
+| Metric | Target |
+|---|---|
+| Correction cycles | 0–1 normally |
+| Reviewed commits | 1–2 normally |
+| Recurring known defects | 0 |
+| Scientific verification | Full |
+| Readiness report completion | 100% |
+
+These targets are operational only. They are never a reason to overlook a real defect or to reduce scientific verification.
+
+#### PR readiness report
+Builders: copy this template into one PR comment, outside the code block, and fill in every field for the exact head SHA.
+
+```text
+PR readiness report
+Builder:
+Head SHA (full 40 characters):
+Scope / changed files and languages:
+Correction cycle:
+
+Mark every item Pass or Fail and include evidence. No item may be left blank.
+
+| # | Checklist item | Status | Evidence |
+|---|---|---|---|
+| 1 | Scientific calculations and sources | | Recalculation from first principles; primary-source URLs and dates |
+| 2 | Multilingual grammar and terminology | | Checks for every language; authoritative source and regenerated copies; stale-copy search |
+| 3 | Quiz questions and answer keys | | Question and answer-key checks; quiz sweep output across all courses and all six languages |
+| 4 | Arabic/Hebrew rendering at 390, 768 and 1280 px | | Arabic screenshots: 390 px, 768 px, 1280 px; Hebrew screenshots: 390 px, 768 px, 1280 px; rendered SHA |
+| 5 | Planted-error tests and blocking CI | | Normal test command and output; planted-error output showing failure; green CI links for this SHA |
+| 6 | Artifact hashes and release evidence | | File paths and SHA-256 hashes; PDF content hashes matching released-manifest.json; release evidence |
+| 7 | Corrections ledger and regression tests | | Ledger entries and planted-error tests for each correction, or evidence that no correction was needed; ledger status |
+| 8 | All remaining checklist requirements | | Evidence for any remaining section 1 requirements, including scope |
+
+For targeted re-review only — previous SHA, changed sections, affected dependencies, and links to unchanged evidence carried forward:
+```
+
 One standard. Three agents. Equal accountability. Zero shortcuts on scientific integrity.
 
 ## Who edits what
