@@ -150,5 +150,15 @@ One standard. Three agents. Equal accountability. Zero shortcuts on scientific i
 - Nothing is published until it meets the platform's standard and the release requirements of the [Universal Scientific Verification Checklist](#saving-planets--universal-scientific-verification-checklist). Bryan's go-ahead is needed only for Tes.com publishing and anything that spends money or creates a legal/financial commitment.
 - Outreach emails are drafts only. The owner sends them.
 
+## Integrity and release standard, Jan 1 2027
+Bryan approved this standard on Jan 1, 2027. It applies to teacher sheets in every language.
+
+- Closed corrections are enforced forever. If a closed correction's wrong value returns in any copy, CI fails on any date with `regression of a closed correction <ID>`, and Chief of Staff sends Bryan a root-cause note.
+- No upload to any host unless `scripts/release_gate.py` passes for that sheet and language at the commit being released.
+- Correct once, flag every stale copy, rebuild PDFs automatically, and run a linguistic check when a correction changes meaning.
+- Reuse a previous verification only for byte-identical content whose generator and shared inputs are unchanged.
+- Grammar-only fixes are not redistributed to hosts.
+- Lifecycle status lives as fields on existing release records (`in_development`, `independent_review`, `release_ready`, `live_verified`, `redistribution_pending`, `complete`). Do not add a new tracker.
+
 ## Never without the owner's written OK
 - Changing Cloudflare or DNS settings, deleting Workers, or deleting storage.
