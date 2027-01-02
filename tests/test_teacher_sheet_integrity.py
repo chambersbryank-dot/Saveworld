@@ -1150,6 +1150,27 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
             finally:
                 shutil.rmtree(td)
 
+    def test_translated_whales_feed_deep_regression_fails(self):
+        plants = (
+            ("Whales_Ocean_Gardeners.html", "whales feed deep"),
+            ("es/Whales_Ocean_Gardeners.html", "las ballenas se alimentan en profundidad"),
+            ("it/Whales_Ocean_Gardeners.html", "le balene si nutrono in profondità"),
+            ("fr/Whales_Ocean_Gardeners.html", "les baleines se nourrissent en profondeur"),
+            ("ar/Whales_Ocean_Gardeners.html", "تتغذى الحيتان في الأعماق"),
+            ("he/Whales_Ocean_Gardeners.html", "לווייתנים ניזונים בעומק"),
+        )
+        for rel, phrase in plants:
+            td = self._checkout()
+            try:
+                page = td / rel
+                page.write_text(page.read_text(encoding="utf-8") + "\n" + phrase + "\n", encoding="utf-8")
+                after = self.run_gate(td, "--sheet", "Whales_Ocean_Gardeners")
+                self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                self.assertIn("regression of a closed correction Z8-WHALES-001", after.stdout)
+                self.assertIn(rel, after.stdout)
+            finally:
+                shutil.rmtree(td)
+
     def test_missing_manifest_fails_strict_gate(self):
         td = self._checkout()
         try:
