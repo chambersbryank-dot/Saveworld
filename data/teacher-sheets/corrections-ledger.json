@@ -3763,7 +3763,7 @@
         {
           "path": "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf",
           "edition": "English site PDF v2.6 released stamp",
-          "status": "rebuilt in this PR; sha256 0f026688fa7dd7ebaaef9a1c75042359b6c6d0bed794c705f7a7068ab9004e9d; md5 a87c30a02e85e64287a9da3906082617"
+          "status": "rebuilt in PR #1067; sha256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8; md5 8ae1a99d8f30c862c9e05dbb3bbe4789"
         },
         {
           "path": "ar/Ocean_Cleanup.html",
@@ -3840,9 +3840,10 @@
       },
       "status": "open",
       "caught": true,
-      "fixed": false,
+      "fixed": true,
       "replaced": false,
-      "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. This follow-up removes candidate_status so the generator marks the sheet released, matching other released sheets. Hawaii_Wildlife_Fund still carries candidate_status and is not changed here. Host replacement of the rebuilt PDF waits for review."
+      "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). No unresolved material content defect remains; status stays open with replaced=false solely until post-merge Internet Archive host replacement is verified.",
+      "content_disposition": "verified_fixed"
     }
   ]
 }
