@@ -1394,5 +1394,94 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+
+class FrenchHebrewPdfFlags(unittest.TestCase):
+    def test_fr_and_he_flags_fail_closed_without_language_json(self):
+        """--fr and --he are wired, and a missing language JSON must not build an English PDF."""
+        for flag, lang in (("--fr", "fr"), ("--he", "he")):
+            r = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/teacher-sheet-v2-pdf.py"), flag, "Argo.html"],
+                cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn(f"data/teacher-sheets/{lang}/Argo.json", r.stderr + r.stdout)
+            self.assertFalse((ROOT / "docs/tes" / lang / "argo-ocean-floats-temperature-profile-lesson.pdf").exists())
+
+    def test_french_and_hebrew_renders_do_not_keep_english_fixed_labels(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("tsv2", ROOT / "scripts/teacher-sheet-v2.py")
+        sheet = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sheet)
+        pdf_spec = importlib.util.spec_from_file_location("tspdf", ROOT / "scripts/teacher-sheet-v2-pdf.py")
+        pdf = importlib.util.module_from_spec(pdf_spec)
+        pdf_spec.loader.exec_module(pdf)
+        data = json.loads((ROOT / "data/teacher-sheets/es/Argo.json").read_text(encoding="utf-8"))
+        banned = ("Name:", "Date:", "Optional hands-on extension", "Lesson plan", "Review log")
+        needed = {"fr": ("Nom :", "Date :", "Plan de la leçon"), "he": ("שם:", "תאריך:", "מערך השיעור")}
+        for lang in ("fr", "he"):
+            rendered = dict(data)
+            rendered["lang"] = lang
+            rendered["localized_edition"] = True
+            html = pdf.doc("Argo.html", rendered, "tes")
+            for label in banned:
+                self.assertNotIn(label, html, f"{lang} render still has English label {label}")
+            for label in needed[lang]:
+                self.assertIn(label, html, f"{lang} render is missing {label}")
+            self.assertEqual(set(sheet.LBL[lang]), set(sheet.LBL["es"]))
+
+    def test_hebrew_pdf_footer_check_passes_and_fails_when_changed(self):
+        try:
+            import playwright  # noqa: F401
+        except ImportError:
+            self.fail("playwright is required to build the Hebrew footer proof")
+        src = ROOT / "data/teacher-sheets/es/Argo.json"
+        dest_dir = ROOT / "data/teacher-sheets/he"
+        dest = dest_dir / "Argo.json"
+        raw = src.read_text(encoding="utf-8").replace("es/Argo.html", "he/Argo.html")
+        data = json.loads(raw)
+        data["lang"] = "he"
+        data["localized_edition"] = True
+        slug = data["slug"]
+        pdf_path = ROOT / "docs/tes/he" / f"{slug}.pdf"
+        created_dir = not dest_dir.exists()
+        dest_dir.mkdir(parents=True, exist_ok=True)
+        dest.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        try:
+            built = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/teacher-sheet-v2-pdf.py"), "--he", "Argo.html"],
+                cwd=ROOT, capture_output=True, text=True)
+            self.assertEqual(built.returncode, 0, built.stdout[-1500:] + built.stderr[-1500:])
+            self.assertTrue(pdf_path.exists())
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("tspdf", ROOT / "scripts/teacher-sheet-v2-pdf.py")
+            pdf = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(pdf)
+            pdf.check_pdf(str(pdf_path), data, "tes")
+            with self.assertRaises(SystemExit):
+                pdf.check_pdf(str(ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"), data, "tes")
+            english = subprocess.run(
+                ["pdftotext", "-layout", str(ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"), "-"],
+                capture_output=True, text=True, check=True).stdout
+            self.assertNotIn("דף למורה", english)
+            self.assertNotIn("עמוד", english)
+        finally:
+            if dest.exists():
+                dest.unlink()
+            if pdf_path.exists():
+                pdf_path.unlink()
+            html_path = pdf_path.with_suffix(".html")
+            if html_path.exists():
+                html_path.unlink()
+            if created_dir and dest_dir.exists() and not any(dest_dir.iterdir()):
+                dest_dir.rmdir()
+            tes_dir = ROOT / "docs/tes/he"
+            if tes_dir.exists() and not any(tes_dir.iterdir()):
+                tes_dir.rmdir()
+
+    def test_workflow_fails_when_a_requested_language_source_is_missing(self):
+        text = (ROOT / ".github/workflows/teacher-sheet-pdf.yml").read_text(encoding="utf-8")
+        self.assertNotIn("skip ${lang}", text)
+        self.assertIn("Requested ${lang} source is missing", text)
+        self.assertIn('git push origin "HEAD:refs/heads/${ref}"', text)
+
 if __name__ == "__main__":
     unittest.main()
