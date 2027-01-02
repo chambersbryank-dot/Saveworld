@@ -4010,6 +4010,74 @@
    "replaced": false,
    "content_disposition": "fixed_pending_review",
    "note": "Open until independent review. Planted test: test_review_stamp_unbinds_when_edition_changes."
+  },
+  {
+   "id": "TS-DATE-003",
+   "sheet": "shared-generator",
+   "title": "Date checks must read the teacher-sheet LearningResource block, not the topic-page Article block",
+   "type": "release-metadata",
+   "wrong_value": "checker reads the first JSON-LD dates, which can be the Article block while LearningResource still uses sources_checked",
+   "correct_value": "html_jsonld_dates reads only the LearningResource block. Published LearningResource datePublished and dateModified must match publication-dates.json.",
+   "first_reported": "Chief of Staff readiness check on PR #1073 head 5f70b59beba818d4b01a24157c9d94bed1fdff75, Jan 2, 2027 HST",
+   "owner": "Chief of Staff",
+   "wrong_patterns": [
+    "LearningResource dates still equal sources_checked"
+   ],
+   "fixed_patterns": [
+    "html_jsonld_dates reads only the LearningResource block"
+   ],
+   "copies": [
+    {
+     "path": "scripts/teacher_sheet_release.py",
+     "edition": "shared generator",
+     "status": "fixed in this PR: LearningResource dates checked separately from Article dates"
+    },
+    {
+     "path": "GLOBE_Program.html",
+     "edition": "English LearningResource JSON-LD",
+     "status": "fixed in this PR: datePublished 2026-10-16 and dateModified 2026-11-10 restored"
+    }
+   ],
+   "status": "open",
+   "caught": true,
+   "fixed": true,
+   "replaced": false,
+   "content_disposition": "fixed_pending_review",
+   "note": "Open until independent review. Planted test: test_planted_stale_learning_resource_dates_fail."
+  },
+  {
+   "id": "TS-REL-003",
+   "sheet": "shared-generator",
+   "title": "A PDF whose bytes no longer match the approved hash must stay off the teacher-sheet sitemap",
+   "type": "release-gate",
+   "wrong_value": "unmatched reviewed PDF remains sitemap-listed",
+   "correct_value": "pdf_sitemap_eligible is false when the PDF hash does not match released_pdf_sha256, and check_invariants fails if that PDF is listed.",
+   "first_reported": "Chief of Staff readiness check on PR #1073 head 5f70b59beba818d4b01a24157c9d94bed1fdff75, Jan 2, 2027 HST",
+   "owner": "Chief of Staff",
+   "wrong_patterns": [
+    "unmatched reviewed PDF remains sitemap-listed"
+   ],
+   "fixed_patterns": [
+    "ineligible PDF is listed in sitemap-teacher-sheets.xml"
+   ],
+   "copies": [
+    {
+     "path": "sitemap-teacher-sheets.xml",
+     "edition": "teacher-sheet PDF sitemap",
+     "status": "fixed in this PR: unmatched Copernicus, Phytoplankton, Sargassum, Webb and Whales PDFs removed"
+    },
+    {
+     "path": "scripts/teacher_sheet_release.py",
+     "edition": "shared generator",
+     "status": "fixed in this PR: listed ineligible PDFs fail --check"
+    }
+   ],
+   "status": "open",
+   "caught": true,
+   "fixed": true,
+   "replaced": false,
+   "content_disposition": "fixed_pending_review",
+   "note": "Hashes were not rewritten. Open until independent review. Planted test: test_planted_unmatched_pdf_sitemap_listing_fails."
   }
  ]
 }

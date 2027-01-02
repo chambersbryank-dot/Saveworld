@@ -745,5 +745,81 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
         import teacher_sheet_release as tsr
         self.assertEqual(tsr.check_invariants(ROOT), [])
 
+    def test_learning_resource_dates_match_publication_record(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        dates = tsr.load_publication_dates(ROOT)
+        html = (ROOT / "GLOBE_Program.html").read_text(encoding="utf-8")
+        published, modified = tsr.html_jsonld_dates(html)
+        self.assertEqual(published, "October 16, 2026")
+        self.assertEqual(modified, "November 10, 2026")
+        self.assertEqual(published, dates["GLOBE_Program"]["date_published"])
+        self.assertNotEqual(published, "December 18, 2026")
+
+    def test_planted_stale_learning_resource_dates_fail(self):
+        """Article dates can stay correct while LearningResource dates reset."""
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            shutil.copytree(ROOT / "scripts", tmp / "scripts")
+            shutil.copytree(ROOT / "data/teacher-sheets", tmp / "data/teacher-sheets")
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            for pdf in (ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+                shutil.copy2(pdf, tmp / "assets/teacher-sheets" / pdf.name)
+            for page in (ROOT / "data/teacher-sheets/en").glob("*.json"):
+                html_name = json.loads(page.read_text(encoding="utf-8"))["page"]
+                shutil.copy2(ROOT / html_name, tmp / html_name)
+            shutil.copy2(ROOT / "sitemap-teacher-sheets.xml", tmp / "sitemap-teacher-sheets.xml")
+            html_path = tmp / "GLOBE_Program.html"
+            html = html_path.read_text(encoding="utf-8")
+            html = html.replace(
+                '"@type": "LearningResource"',
+                '"@type": "LearningResource"',
+                1,
+            )
+            # Reset only the teacher-sheet LearningResource dates.
+            marker = '"@id": "https://www.savingplanets.com/GLOBE_Program.html#teacher-sheet"'
+            start = html.find(marker)
+            self.assertGreater(start, 0)
+            end = html.find("</script>", start)
+            block = html[start:end]
+            planted = block.replace('"datePublished": "2026-10-16"', '"datePublished": "2026-12-18"', 1)
+            planted = planted.replace('"dateModified": "2026-11-10"', '"dateModified": "2026-12-18"', 1)
+            html_path.write_text(html[:start] + planted + html[end:], encoding="utf-8")
+            problems = tsr.check_invariants(tmp)
+            self.assertTrue(any("published datePublished" in p for p in problems), problems)
+
+    def test_unmatched_pdf_is_sitemap_ineligible(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        pdf = "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf"
+        self.assertEqual(tsr.pdf_release_state(pdf), "draft")
+        self.assertFalse(tsr.pdf_sitemap_eligible(pdf))
+        sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
+        self.assertNotIn("Copernicus_Marine-teacher-sheet.pdf", sitemap)
+
+    def test_planted_unmatched_pdf_sitemap_listing_fails(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            shutil.copytree(ROOT / "scripts", tmp / "scripts")
+            shutil.copytree(ROOT / "data/teacher-sheets", tmp / "data/teacher-sheets")
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            for pdf in (ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+                shutil.copy2(pdf, tmp / "assets/teacher-sheets" / pdf.name)
+            for page in (ROOT / "data/teacher-sheets/en").glob("*.json"):
+                html_name = json.loads(page.read_text(encoding="utf-8"))["page"]
+                shutil.copy2(ROOT / html_name, tmp / html_name)
+            sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
+            sitemap = sitemap.replace(
+                "</urlset>",
+                '  <url><loc>https://www.savingplanets.com/assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf</loc></url>\n</urlset>',
+            )
+            (tmp / "sitemap-teacher-sheets.xml").write_text(sitemap, encoding="utf-8")
+            problems = tsr.check_invariants(tmp)
+            self.assertTrue(any("ineligible PDF is listed" in p for p in problems), problems)
+
 if __name__ == "__main__":
     unittest.main()

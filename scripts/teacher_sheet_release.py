@@ -38,6 +38,10 @@ METADATA_KEYS = {
     'translated_from_source_sha256', 'translated_from_source_version',
     'reviewed_edition_sha256',
 }
+LR_BLOCK = re.compile(
+    r'<script type="application/ld\+json">(\{(?:(?!</script>).)*?"@type":\s*"LearningResource"(?:(?!</script>).)*?)</script>',
+    re.S,
+)
 LR_DATES = re.compile(
     r'"datePublished":\s*"([^"]+)".*?"dateModified":\s*"([^"]+)"',
     re.S,
@@ -143,9 +147,17 @@ def load_release_bindings(root=None):
 
 
 def html_jsonld_dates(src):
+    """Read dates from the teacher-sheet LearningResource block only.
+
+    The topic-page Article JSON-LD can keep the original dates while the
+    LearningResource block has already been reset to a later sources_checked.
+    """
     if not src:
         return None, None
-    match = LR_DATES.search(src)
+    block = LR_BLOCK.search(src)
+    if not block:
+        return None, None
+    match = LR_DATES.search(block.group(1))
     if not match:
         return None, None
     return _long_date(match.group(1)), _long_date(match.group(2))
@@ -287,11 +299,17 @@ def check_invariants(root='.'):
             if html_mod and recorded.get('date_modified') and html_mod != _long_date(recorded.get('date_modified')):
                 problems.append(f'{stem}: published dateModified {html_mod} != recorded {recorded.get("date_modified")}')
         pdf = base / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
+        sitemap = base / 'sitemap-teacher-sheets.xml'
+        listed = sitemap.exists() and f'{stem}-teacher-sheet.pdf' in sitemap.read_text(encoding='utf-8')
+        if pdf.exists():
+            pdf_arg = str(pdf.relative_to(base)) if base.resolve() == Path('.').resolve() else str(pdf)
+            eligible = pdf_sitemap_eligible(pdf_arg) if base.resolve() == Path('.').resolve() else pdf_release_state(pdf) != 'draft'
+            if listed and not eligible:
+                problems.append(f'{stem}: ineligible PDF is listed in sitemap-teacher-sheets.xml')
         if data.get('candidate_status'):
             if pdf.exists() and base.resolve() == Path('.').resolve() and pdf_sitemap_eligible(str(pdf.relative_to(base)) if base.resolve() == Path('.').resolve() else pdf):
                 problems.append(f'{stem}: candidate edition is eligible for released stamp or sitemap')
-            sitemap = base / 'sitemap-teacher-sheets.xml'
-            if sitemap.exists() and f'{stem}-teacher-sheet.pdf' in sitemap.read_text(encoding='utf-8'):
+            if listed:
                 problems.append(f'{stem}: candidate PDF is listed in sitemap-teacher-sheets.xml')
             continue
         binding = bindings.get(stem) or {}
