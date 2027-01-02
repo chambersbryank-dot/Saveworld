@@ -18,8 +18,10 @@ reads every copy of every sheet that is in the repository and reports:
       data/teacher-sheets/released-manifest.json.
 
 Modes
-  --report   print the report and always exit 0 (CI runs this for now, non-blocking)
+  --report   print the report and always exit 0 (non-blocking)
   --strict   exit 1 if any ledger, spec, equation or manifest problem is found
+  --allow-open-list  with --strict, ignore findings for OPEN ledger IDs on
+             data/teacher-sheets/strict-open-allow-list.json (the list may only shrink)
   --json F   also write the full machine-readable report to F
   --root D   repository root (default: the parent of this script's folder)
   --sheet S  check one sheet only (repeatable), for per-sheet release batches
@@ -1394,7 +1396,9 @@ def run(root, args):
                 hay = c.text + " " + c.raw
                 if c.kind == "json" and c.where == "main" and (root / c.path).exists():
                     hay += " " + (root / c.path).read_text(encoding="utf-8")  # sources are kept out of the number text
-                if not any(p.search(hay) for p in pats):
+                # pdftotext wraps long URLs after a hyphen; join those wraps before matching.
+                hay_joined = re.sub(r"-\s+", "-", hay)
+                if not any(p.search(hay) or p.search(hay_joined) for p in pats):
                     miss.append(c.id)
             P(f"    citation {cit['id']}: missing in {len(miss)} edition(s)")
             for h in miss:
@@ -1508,9 +1512,16 @@ def run(root, args):
     P("== (f) Translation derivatives linked to the English source version ==")
     der = root / "data/teacher-sheets/derivatives.json"
     recorded = {}
-    if der.exists():
+    if not der.exists():
+        P("  derivatives.json missing")
+        problems.append("derivatives.json missing")
+    else:
         for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
             recorded[d["path"]] = d
+    missing_derivatives = missing_derivative_paths(root, recorded)
+    for rel in missing_derivatives:
+        P(f"  MISSING DERIVATIVE {rel}")
+        problems.append(f"MISSING DERIVATIVE {rel}")
     unlinked = stale_der = linked = 0
     for lang in LANGS:
         if lang == "en":
@@ -1523,12 +1534,18 @@ def run(root, args):
             rec = recorded.get(rel, {}).get("translated_from_source_sha256")
             if not rec:
                 rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
-            if not rec:
+            if not srcp.exists():
+                unlinked += 1
+                P(f"  MISSING SOURCE {rel}: English source data/teacher-sheets/en/{pth.name} is missing")
+                problems.append(f"MISSING SOURCE {rel}: English source is missing")
+            elif not rec:
                 unlinked += 1
                 P(f"  UNLINKED {rel}: translated-from source version not recorded")
-            elif srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                problems.append(f"UNLINKED {rel}: translated-from source version not recorded")
+            elif rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
                 stale_der += 1
                 P(f"  STALE {rel}: English source changed since this translation was linked")
+                problems.append(f"STALE {rel}: English source changed since this translation was linked")
             else:
                 linked += 1
     P(f"  linked and current: {linked}; stale: {stale_der}; unlinked: {unlinked}")
@@ -1657,6 +1674,8 @@ def main():
     ap.add_argument("--json", help="write the report text is not JSON; reserved")
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
     ap.add_argument("--sheet", action="append", default=[], help="limit to one sheet (repeatable)")
+    ap.add_argument("--allow-open-list", action="store_true",
+                    help="in --strict mode, ignore findings for OPEN ledger IDs on the shrinking allow-list")
     args = ap.parse_args()
     if not args.report and not args.strict:
         args.strict = True
@@ -1671,7 +1690,178 @@ def main():
     print(text)
     if args.report:
         return 0
+    if args.allow_open_list:
+        problems = apply_open_allow_list(Path(args.root).resolve(), problems)
+        if problems:
+            print("Allow-list filtered remaining problem(s):")
+            for p in problems:
+                print(f"  - {p}")
+        else:
+            print("Allow-list: no remaining problems.")
     return 1 if problems else 0
+
+
+ALLOW_LIST_PATH = "data/teacher-sheets/strict-open-allow-list.json"
+
+
+def stale_allow_paths(data):
+    return [row.get("path") for row in (data.get("stale_translations") or []) if row.get("path")]
+
+
+def initial_stale_allow_paths(data):
+    return [row.get("path") for row in (data.get("initial_stale_translations") or []) if row.get("path")]
+
+
+def missing_derivative_paths(root, recorded=None):
+    """Recorded derivative files, and derivatives on the base branch, must still exist."""
+    paths = set(recorded or {})
+    if recorded is None:
+        der = root / "data/teacher-sheets/derivatives.json"
+        if der.exists():
+            for row in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+                if row.get("path"):
+                    paths.add(row["path"])
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:data/teacher-sheets/derivatives.json")
+        if not blob:
+            continue
+        for row in json.loads(blob).get("derivatives", []):
+            if row.get("path"):
+                paths.add(row["path"])
+        break
+    return sorted(rel for rel in paths if rel and not (root / rel).exists())
+
+
+def translation_link_state(root):
+    """Return currently unlinked and stale translation paths."""
+    der = root / "data/teacher-sheets/derivatives.json"
+    recorded = {}
+    if der.exists():
+        for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+            recorded[d["path"]] = d
+    unlinked, stale = [], []
+    for lang in LANGS:
+        if lang == "en":
+            continue
+        folder = root / "data/teacher-sheets" / lang
+        if not folder.exists():
+            continue
+        for pth in sorted(folder.glob("*.json")):
+            rel = str(pth.relative_to(root))
+            srcp = root / "data/teacher-sheets/en" / pth.name
+            rec = recorded.get(rel, {}).get("translated_from_source_sha256")
+            if not rec:
+                rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
+            if not srcp.exists() or not rec:
+                unlinked.append(rel)
+            elif rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                stale.append(rel)
+    return unlinked, stale
+
+
+def load_baseline_allow_list(root):
+    """Allow-list on the trusted base branch, if that branch already has the file."""
+    override = os.environ.get("INTEGRITY_BASELINE_ALLOW_LIST")
+    if override:
+        path = Path(override)
+        if path.exists():
+            return json.loads(path.read_text(encoding="utf-8"))
+        return None
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:{ALLOW_LIST_PATH}")
+        if blob:
+            return json.loads(blob)
+    return None
+
+
+def apply_open_allow_list(root, problems):
+    """Drop findings for currently OPEN ledger IDs and known stale translations.
+
+    Both lists may only shrink. Closed IDs, unknown IDs, and any ID or stale
+    path added after the frozen initial list fail. A new stale or unlinked
+    translation that is not listed stays blocking. Listed stale translations
+    must not be marked current or Reviewed edition.
+    """
+    path = root / ALLOW_LIST_PATH
+    if not path.exists():
+        return problems + [f"allow-list missing: {ALLOW_LIST_PATH}"]
+    data = json.loads(path.read_text(encoding="utf-8"))
+    allowed = list(data.get("ids") or [])
+    initial = list(data.get("initial_ids") or [])
+    extra = [i for i in allowed if i not in initial]
+    remaining = []
+    if extra:
+        remaining.append("allow-list grew: " + ", ".join(extra))
+    baseline = load_baseline_allow_list(root)
+    if baseline is not None:
+        base_ids = list(baseline.get("ids") or [])
+        grown = [i for i in allowed if i not in base_ids]
+        if grown:
+            remaining.append("allow-list grew past the base branch: " + ", ".join(grown))
+        base_stale = stale_allow_paths(baseline)
+        stale_grown = [p for p in stale_allow_paths(data) if p not in base_stale]
+        if stale_grown:
+            remaining.append("stale allow-list grew past the base branch: " + ", ".join(stale_grown))
+    elif os.environ.get("INTEGRITY_REQUIRE_BASELINE") == "1":
+        base_ref = os.environ.get("INTEGRITY_BASE_REF") or "origin/main"
+        if not git(root, "rev-parse", "--verify", "-q", base_ref + "^{commit}"):
+            remaining.append("allow-list baseline unavailable")
+    ledger = json.loads((root / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+    status = {e["id"]: e.get("status", "open") for e in ledger.get("entries", [])}
+    for i in allowed:
+        if i not in status:
+            remaining.append(f"allow-list names unknown ledger id {i}")
+        elif status[i] != "open":
+            remaining.append(f"allow-list names non-open ledger id {i}")
+    stale_allowed = stale_allow_paths(data)
+    stale_initial = initial_stale_allow_paths(data)
+    stale_extra = [p for p in stale_allowed if p not in stale_initial]
+    if stale_extra:
+        remaining.append("stale allow-list grew: " + ", ".join(stale_extra))
+    unlinked, stale = translation_link_state(root)
+    known_bad = set(unlinked) | set(stale)
+    der = {}
+    der_path = root / "data/teacher-sheets/derivatives.json"
+    if der_path.exists():
+        der = {d["path"]: d for d in json.loads(der_path.read_text(encoding="utf-8")).get("derivatives", [])}
+    for rel in stale_allowed:
+        row = next((item for item in data.get("stale_translations") or [] if item.get("path") == rel), {})
+        if row.get("status") != "STALE":
+            remaining.append(f"stale allow-list item is not flagged STALE: {rel}")
+        if row.get("host_release") != "blocked until refreshed":
+            remaining.append(f"stale allow-list item is not blocked from host release: {rel}")
+        if rel not in known_bad:
+            remaining.append(f"stale allow-list must shrink: {rel} is no longer stale or unlinked")
+        link_status = (der.get(rel) or {}).get("link_status") or ""
+        if link_status == "linked, current":
+            remaining.append(f"stale translation marked current: {rel}")
+        file_path = root / rel
+        if file_path.exists() and "Reviewed edition" in file_path.read_text(encoding="utf-8"):
+            remaining.append(f"stale translation marked Reviewed edition: {rel}")
+    allowed_set = set(allowed)
+    stale_set = set(stale_allowed)
+    known_listed = known_bad <= stale_set
+    for p in problems:
+        if p.startswith("derivatives:") and known_listed:
+            continue
+        if (p.startswith("STALE ") or p.startswith("UNLINKED ")) and any(rel in p for rel in stale_set):
+            continue
+        matched = None
+        for i in allowed_set:
+            if p.startswith(i + ":") or p.startswith(i + " ") or f" {i}:" in p or p.startswith(f"regression of a closed correction {i}"):
+                matched = i
+                break
+            if p.startswith(f"spec ") and f"/{i}" in p:
+                matched = i
+                break
+        if matched:
+            continue
+        remaining.append(p)
+    return remaining
 
 
 if __name__ == "__main__":

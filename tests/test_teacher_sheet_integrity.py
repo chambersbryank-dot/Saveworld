@@ -953,6 +953,162 @@ class GenericLedgerPlantedErrors(unittest.TestCase):
                     shutil.rmtree(td)
 
 
+class StrictAllowList(unittest.TestCase):
+    def test_allow_list_only_holds_open_ids_and_may_not_grow(self):
+        allow = json.loads((ROOT / "data/teacher-sheets/strict-open-allow-list.json").read_text(encoding="utf-8"))
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        status = {e["id"]: e.get("status", "open") for e in ledger["entries"]}
+        ids = list(allow["ids"])
+        initial = list(allow["initial_ids"])
+        self.assertTrue(set(ids).issubset(set(initial)), "allow-list grew beyond the frozen initial_ids")
+        for i in ids:
+            self.assertEqual(status.get(i), "open", f"{i} is on the allow-list but is not open")
+        for closed in ("MOTE-001", "PIPA-002", "AMD-POS-001"):
+            self.assertNotIn(closed, ids)
+        stale = [row["path"] for row in allow.get("stale_translations") or []]
+        initial_stale = [row["path"] for row in allow.get("initial_stale_translations") or []]
+        self.assertTrue(set(stale).issubset(set(initial_stale)), "stale allow-list grew beyond the frozen initial paths")
+        self.assertEqual(
+            set(initial_stale),
+            {
+                "data/teacher-sheets/es/Billion_Oyster_Project.json",
+                "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            },
+        )
+        der = {d["path"]: d for d in json.loads((ROOT / "data/teacher-sheets/derivatives.json").read_text(encoding="utf-8"))["derivatives"]}
+        for row in allow.get("stale_translations") or []:
+            self.assertEqual(row.get("status"), "STALE", row["path"])
+            self.assertEqual(row.get("host_release"), "blocked until refreshed", row["path"])
+            self.assertNotEqual(der[row["path"]].get("link_status"), "linked, current", row["path"])
+            text = (ROOT / row["path"]).read_text(encoding="utf-8")
+            self.assertNotIn("Reviewed edition", text, row["path"])
+
+    def test_citation_match_joins_pdf_hyphen_wraps(self):
+        from teacher_sheet_numbers_check import pdf_text
+        if not shutil.which("pdftotext"):
+            self.skipTest("pdftotext not installed")
+        text = pdf_text(ROOT / "assets/teacher-sheets/Papahanaumokuakea-teacher-sheet.pdf")
+        hay = " ".join(text.split())
+        joined = re.sub(r"-\s+", "-", hay)
+        pat = re.compile(r"sanctuaries\.noaa\.gov/news/aug16/president-announced-expansion-of-papahanaumokuakea", re.I)
+        self.assertIsNone(pat.search(hay))
+        self.assertIsNotNone(pat.search(joined))
+
+    def test_allow_list_does_not_hide_a_closed_regression(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-allow-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            src = td / "data/teacher-sheets/en/Mote_Marine_Laboratory.json"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            data["answers"].append(["Planted closed-correction regression", "The spawned set shows variation."])
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Mote_Marine_Laboratory"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("regression of a closed correction MOTE-001", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_translation_links_match_english_blob_at_last_translation_commit(self):
+        import hashlib
+        paths = [
+            "data/teacher-sheets/ar/Copernicus_Marine.json",
+            "data/teacher-sheets/ar/Coral_Reef_Watch.json",
+            "data/teacher-sheets/ar/Sargassum_Watch.json",
+            "data/teacher-sheets/ar/Webb_2024_YR4.json",
+            "data/teacher-sheets/es/Billion_Oyster_Project.json",
+            "data/teacher-sheets/es/Global_Fishing_Watch.json",
+            "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+            "data/teacher-sheets/es/Phytoplankton.json",
+            "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            "data/teacher-sheets/it/Global_Fishing_Watch.json",
+            "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+            "data/teacher-sheets/it/Phytoplankton.json",
+        ]
+        der = json.loads((ROOT / "data/teacher-sheets/derivatives.json").read_text(encoding="utf-8"))
+        by_path = {d["path"]: d for d in der["derivatives"]}
+        for rel in paths:
+            last = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", rel], cwd=ROOT, text=True).strip()
+            src = "data/teacher-sheets/en/" + Path(rel).name
+            english = subprocess.check_output(["git", "show", f"{last}:{src}"], cwd=ROOT)
+            expected = hashlib.sha256(english).hexdigest()
+            recorded = by_path[rel].get("translated_from_source_sha256")
+            self.assertEqual(recorded, expected, rel)
+            current = hashlib.sha256((ROOT / src).read_bytes()).hexdigest()
+            stale_bop = rel in (
+                "data/teacher-sheets/es/Billion_Oyster_Project.json",
+                "data/teacher-sheets/it/Billion_Oyster_Project.json",
+            )
+            if stale_bop:
+                self.assertNotEqual(recorded, current, rel)
+            else:
+                self.assertEqual(recorded, current, rel)
+
+    def test_planted_missing_translation_link_fails_strict(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-deriv-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            man = td / "data/teacher-sheets/derivatives.json"
+            data = json.loads(man.read_text(encoding="utf-8"))
+            for row in data["derivatives"]:
+                if row.get("path") == "data/teacher-sheets/es/Argo.json":
+                    row["translated_from_source_sha256"] = None
+            man.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            argo = td / "data/teacher-sheets/es/Argo.json"
+            body = json.loads(argo.read_text(encoding="utf-8"))
+            body.pop("translated_from_source_sha256", None)
+            argo.write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Argo"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("UNLINKED data/teacher-sheets/es/Argo.json", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_new_stale_translation_not_on_allow_list_fails_strict(self):
+        td = Path(tempfile.mkdtemp(prefix="ts-stale-"))
+        try:
+            for rel in ("scripts", "data/teacher-sheets", "assets/teacher-sheets", "docs/tes"):
+                src = ROOT / rel
+                if src.exists():
+                    shutil.copytree(src, td / rel, dirs_exist_ok=True)
+            man = td / "data/teacher-sheets/derivatives.json"
+            data = json.loads(man.read_text(encoding="utf-8"))
+            for row in data["derivatives"]:
+                if row.get("path") == "data/teacher-sheets/es/Argo.json":
+                    row["translated_from_source_sha256"] = "0" * 64
+                    row["link_status"] = "linked, source changed since translation"
+            man.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+            r = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+                 "--allow-open-list", "--root", str(td), "--sheet", "Argo"],
+                capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0, r.stdout[-1500:])
+            self.assertIn("STALE data/teacher-sheets/es/Argo.json", r.stdout)
+        finally:
+            shutil.rmtree(td)
+
+    def test_known_stale_bop_translations_do_not_fail_allow_list(self):
+        r = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+             "--allow-open-list", "--sheet", "Billion_Oyster_Project"],
+            capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-2000:])
+        self.assertIn("STALE data/teacher-sheets/es/Billion_Oyster_Project.json", r.stdout)
+        self.assertIn("STALE data/teacher-sheets/it/Billion_Oyster_Project.json", r.stdout)
+        self.assertIn("Allow-list: no remaining problems.", r.stdout)
+
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings
@@ -1181,6 +1337,62 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_missing_english_source_is_not_treated_as_linked(self):
+        from teacher_sheet_numbers_check import translation_link_state
+        td = Path(tempfile.mkdtemp(prefix="ts-missing-en-"))
+        try:
+            dest = td / "data/teacher-sheets/es"
+            dest.mkdir(parents=True)
+            (dest / "Argo.json").write_text(json.dumps({
+                "translated_from_source_sha256": "abc"
+            }), encoding="utf-8")
+            unlinked, stale = translation_link_state(td)
+            self.assertIn("data/teacher-sheets/es/Argo.json", unlinked)
+            self.assertEqual(stale, [])
+        finally:
+            shutil.rmtree(td)
+
+    def test_allow_list_cannot_grow_past_the_base_branch_list(self):
+        from teacher_sheet_numbers_check import apply_open_allow_list
+        td = Path(tempfile.mkdtemp(prefix="ts-allow-base-"))
+        try:
+            src = ROOT / "data/teacher-sheets"
+            shutil.copytree(src, td / "data/teacher-sheets")
+            base = json.loads((td / "data/teacher-sheets/strict-open-allow-list.json").read_text(encoding="utf-8"))
+            base["ids"] = [i for i in base["ids"] if i != "COP-001"]
+            base_path = td / "base-allow.json"
+            base_path.write_text(json.dumps(base), encoding="utf-8")
+            old = os.environ.get("INTEGRITY_BASELINE_ALLOW_LIST")
+            os.environ["INTEGRITY_BASELINE_ALLOW_LIST"] = str(base_path)
+            try:
+                remaining = apply_open_allow_list(td, [])
+            finally:
+                if old is None:
+                    os.environ.pop("INTEGRITY_BASELINE_ALLOW_LIST", None)
+                else:
+                    os.environ["INTEGRITY_BASELINE_ALLOW_LIST"] = old
+            self.assertTrue(any("grew past the base branch" in p and "COP-001" in p for p in remaining), remaining)
+        finally:
+            shutil.rmtree(td)
+
+    def test_workflow_runs_strict_on_every_pull_request(self):
+        text = (ROOT / ".github/workflows/teacher-sheet-integrity.yml").read_text(encoding="utf-8")
+        self.assertNotIn("continue-on-error", text)
+        self.assertNotIn("paths:", text)
+        self.assertIn("--strict --allow-open-list", text)
+        self.assertIn("scripts/quiz-sweep.py", text)
+
+    def test_deleted_recorded_translation_fails_strict_gate(self):
+        td = self._checkout()
+        try:
+            target = td / "data/teacher-sheets/es/Argo.json"
+            self.assertTrue(target.exists())
+            target.unlink()
+            after = self.run_gate(td, "--strict", "--allow-open-list", "--sheet", "Argo")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("MISSING DERIVATIVE data/teacher-sheets/es/Argo.json", after.stdout)
+        finally:
+            shutil.rmtree(td)
 
 if __name__ == "__main__":
     unittest.main()
