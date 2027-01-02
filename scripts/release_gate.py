@@ -5,9 +5,11 @@
 
 Exit 0 only when the sheet+language is release_ready at the given commit:
   * the checkout is that commit and the checked files are clean
-  * no open material ledger entry for that sheet
+  * no open ledger entry for that sheet
+  * the strict numbers check passes for that sheet
   * manifest byte hash and content hash match the built PDF
-  * two distinct reviewer GOs are recorded for that same commit
+  * the builder readiness report and one independent GO are recorded
+  * the same seat does not approve twice
   * a translation for that language is linked to the current English source
 
 Unknown receipts stay unknown. This script never invents a GO or a host hash.
@@ -23,8 +25,15 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from teacher_sheet_manifest import content_sha256  # noqa: E402
 
-MATERIAL_TYPES = {"calculation", "currency"}
-AUTHORIZED_REVIEWERS = {"ChatGPT", "Claude Duet"}
+AUTHORIZED_REVIEWERS = {"Chief of Staff", "Claude", "Claude Duet", "ChatGPT"}
+SEAT_OF = {
+    "Chief of Staff": "Chief of Staff",
+    "ChatGPT": "ChatGPT",
+    "Claude": "Claude",
+    "Claude Duet": "Claude",
+}
+BUILDER_ROLES = {"builder", "readiness", "builder readiness report"}
+INDEPENDENT_ROLES = {"independent", "independent GO"}
 
 
 def git(*args):
@@ -51,6 +60,65 @@ def go_verdict(entry):
     return ""
 
 
+def go_role(entry):
+    if isinstance(entry, dict):
+        return str(entry.get("role") or "").strip().lower()
+    return ""
+
+
+def seat_of(name):
+    return SEAT_OF.get(name, "")
+
+
+def commit_pin_ok(recorded, commit):
+    if recorded == commit:
+        return True
+    parent = git("rev-parse", commit + "^")
+    if parent.returncode != 0 or recorded != parent.stdout.strip():
+        return False
+    changed = git("diff", "--name-only", recorded, commit)
+    names = [line for line in changed.stdout.splitlines() if line.strip()]
+    return names == ["data/teacher-sheets/released-manifest.json"]
+
+
+def open_entry_problems(ledger, sheet):
+    open_ids = [
+        e["id"] for e in ledger.get("entries", [])
+        if e.get("sheet") == sheet and e.get("status") == "open"
+    ]
+    if open_ids:
+        return ["open ledger entries: " + ", ".join(open_ids)]
+    return []
+
+
+def approval_problems(gos, commit, path):
+    problems = []
+    seats = []
+    roles = []
+    names = []
+    for entry in gos:
+        name = reviewer_name(entry)
+        if name not in AUTHORIZED_REVIEWERS:
+            problems.append(f"reviewer GO is not an authorized reviewer for {path}: {name or 'empty'}")
+            continue
+        if go_verdict(entry) != "GO":
+            problems.append(f"reviewer entry is not a GO for {path}: {name}")
+            continue
+        if not commit_pin_ok(go_commit(entry), commit):
+            problems.append(f"reviewer GO for {name} is not pinned to {commit[:10]}")
+            continue
+        names.append(name)
+        seats.append(seat_of(name))
+        roles.append(go_role(entry))
+    if len(names) != len(set(names)) or len(seats) != len(set(seats)):
+        problems.append(f"same seat approved twice for {path}")
+    builder = [role for role in roles if role in BUILDER_ROLES]
+    independent = [role for role in roles if role in INDEPENDENT_ROLES]
+    if len(set(seats)) < 2 or not builder or not independent:
+        problems.append(f"builder readiness report and one independent GO not recorded for {path}")
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sheet", required=True)
@@ -73,17 +141,17 @@ def main():
         return 1
 
     ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
-    open_material = [
-        e["id"] for e in ledger.get("entries", [])
-        if e.get("sheet") == args.sheet
-        and e.get("status") == "open"
-        and e.get("type") in MATERIAL_TYPES
-    ]
+    open_entries = open_entry_problems(ledger, args.sheet)
     man = json.loads((ROOT / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
     rows = [f for f in man.get("files", []) if f.get("sheet") == args.sheet and f.get("language", "en") == args.lang]
     problems = []
-    if open_material:
-        problems.append("open material ledger entries: " + ", ".join(open_material))
+    problems.extend(open_entries)
+    strict = subprocess.run(
+        [sys.executable, str(ROOT / "scripts/teacher_sheet_numbers_check.py"),
+         "--strict", "--allow-open-list", "--sheet", args.sheet],
+        cwd=ROOT, capture_output=True, text=True)
+    if strict.returncode != 0:
+        problems.append(f"strict gate failed for {args.sheet}")
     if args.lang != "en":
         trans = ROOT / "data/teacher-sheets" / args.lang / f"{args.sheet}.json"
         english = ROOT / "data/teacher-sheets/en" / f"{args.sheet}.json"
@@ -125,25 +193,7 @@ def main():
             problems.append(f"manifest content hash missing for {row['path']}")
         elif current != recorded:
             problems.append(f"manifest content hash does not match built PDF {row['path']}")
-        gos = row.get("reviewer_gos") or []
-        names = []
-        for entry in gos:
-            name = reviewer_name(entry)
-            if name not in AUTHORIZED_REVIEWERS:
-                problems.append(f"reviewer GO is not an authorized reviewer for {row['path']}: {name or 'empty'}")
-                continue
-            if go_verdict(entry) != "GO":
-                problems.append(f"reviewer entry is not a GO for {row['path']}: {name}")
-                continue
-            recorded_commit = go_commit(entry)
-            if recorded_commit != commit:
-                problems.append(f"reviewer GO for {name} is not pinned to {commit[:10]}")
-                continue
-            names.append(name)
-        if len(set(names)) < 2:
-            problems.append(f"two distinct reviewer GOs not recorded for {row['path']}")
-        if len(names) != len(set(names)):
-            problems.append(f"duplicate reviewer GO for {row['path']}")
+        problems.extend(approval_problems(row.get("reviewer_gos") or [], commit, row["path"]))
         life = row.get("lifecycle")
         if life != "release_ready":
             problems.append(f"{row['path']} lifecycle is {life!r}, not release_ready")

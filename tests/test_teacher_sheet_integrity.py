@@ -1529,7 +1529,27 @@ class ReleaseRecordAndGate(unittest.TestCase):
         if dirty.stdout.strip():
             self.assertIn("working tree is not clean", r.stdout)
         else:
-            self.assertIn("two distinct reviewer GOs not recorded", r.stdout)
+            self.assertIn("builder readiness report and one independent GO not recorded", r.stdout)
+
+    def test_self_recorded_approvals_do_not_release_open_whales(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("release_gate", ROOT / "scripts/release_gate.py")
+        gate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gate)
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+        whales = next(e for e in ledger["entries"] if e["id"] == "Z8-WHALES-001")
+        whales["status"] = "open"
+        open_ids = [e["id"] for e in ledger["entries"] if e.get("sheet") == "Whales_Ocean_Gardeners" and e.get("status") == "open"]
+        self.assertIn("Z8-WHALES-001", open_ids)
+        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        same_seat = [
+            {"reviewer": "Chief of Staff", "verdict": "GO", "commit": head, "role": "builder"},
+            {"reviewer": "Chief of Staff", "verdict": "GO", "commit": head, "role": "independent"},
+        ]
+        problems = gate.approval_problems(same_seat, head, "assets/teacher-sheets/Whales_Ocean_Gardeners-teacher-sheet.pdf")
+        self.assertTrue(any("same seat approved twice" in p for p in problems), problems)
+        blocked = gate.open_entry_problems(ledger, "Whales_Ocean_Gardeners")
+        self.assertTrue(any("Z8-WHALES-001" in p for p in blocked), blocked)
 
     def test_jan1_zenodo_receipts_are_recorded_and_survive_regeneration(self):
         import hashlib
