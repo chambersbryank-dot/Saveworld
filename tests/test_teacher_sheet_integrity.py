@@ -587,6 +587,12 @@ class PlantedStaleValueFails(unittest.TestCase):
                             row["translated_from_source_sha256"] = None
                             row["translated_from_source_version"] = None
                     dp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+                    for lang in ("es", "it"):
+                        src = td / "data/teacher-sheets" / lang / f"{sheet}.json"
+                        data = json.loads(src.read_text(encoding="utf-8"))
+                        data["translated_from_source_sha256"] = None
+                        data["translated_from_source_version"] = None
+                        src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                     after = self.run_gate(td, "--sheet", sheet)
                     self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
                     self.assertIn("unlinked: 2", after.stdout)
