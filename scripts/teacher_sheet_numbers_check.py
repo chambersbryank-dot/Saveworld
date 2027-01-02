@@ -1444,6 +1444,19 @@ def run(root, args):
             P("  Pass: 2025 figures stay lower bounds; 56 percent is hypothetical; Task 2.2 and 3.2 caveats are present.")
 
 
+    # Task-specific source/prompt/answer and rendered-copy verification (#1059).
+    from teacher_sheet_task_alignment import SHEETS, check_task_alignment
+    for sheet in SHEETS:
+        if wanted and sheet not in wanted:
+            continue
+        P(f"== Task alignment: {sheet} ==")
+        findings = check_task_alignment(root, sheet)
+        for msg in findings:
+            P(f"  FAIL {msg}")
+            problems.append(msg)
+        if not findings:
+            P("  Pass: corrected tasks, keys and rendered copies align.")
+
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")
     for p in problems:

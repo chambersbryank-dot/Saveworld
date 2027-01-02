@@ -53,7 +53,7 @@
     ],
     [
       "The bigger picture",
-      "A peer-reviewed study of 192 coastal countries estimated that 275 million metric tons of plastic waste were generated in 2010 and that 4.8 to 12.7 million metric tons of it entered the ocean [2]. Surfrider says its cleanups are a first step, and that the data help it work toward laws that reduce single-use plastics, such as California's plastic bag ban [1]."
+      "A peer-reviewed study of 192 coastal countries estimated that 275 million metric tons of plastic waste were generated in 2010 and that 4.8 to 12.7 million metric tons of it entered the ocean [2]. Surfrider says cleanups reduce plastic reaching waterways and the ocean. It also brings volunteers into coastal conservation, gives practical lessons about pollution, and uses cleanup data to help reduce single-use plastics through policies such as California’s plastic bag ban [1]."
     ]
   ],
   "words": [
@@ -185,7 +185,7 @@
       "Task 2: the top ten",
       [
         "Add the top-ten counts. What share of \"more than 800,000\" items is that? Why is the share \"at most\" this number [1]?",
-        "Cigarette butts are 196,283 items. What share of 800,000 is that? Smoking waste is 25 percent of items cataloged. What is the smallest number of cataloged items that fits both facts (divide 196,283 by 0.25) [1]?",
+        "Cigarette butts are 196,283 items. What share of the 800,000 reference count is that? Assume for practice that the reported 25 percent smoking-waste share is exact and that all cigarette butts are in that category. Divide 196,283 by 0.25 to find a conditional lower bound on the number of items. Does this establish the actual minimum when the report also says more than 800,000 items [1]?",
         "Practice: if 800,000 items were cataloged and 85 percent were plastic, how many were plastic, and how many were not [1]?"
       ]
     ],
@@ -211,11 +211,11 @@
     ],
     [
       "Task 2",
-      "1. The sum is 585,687. 585,687 ÷ 800,000 = 0.73, so at most about 73 percent, because the true total is more than 800,000 and a larger total gives a smaller share [1]. 2. 196,283 ÷ 800,000 = 0.245, so at most about 24.5 percent. 196,283 ÷ 0.25 = 785,132 cataloged items at the smallest, which fits \"more than 800,000\" [1]. 3. 800,000 × 0.85 = 680,000 plastic items and 120,000 other items [1]."
+      "1. The sum is 585,687. 585,687 ÷ 800,000 = 0.73, so at most about 73 percent, because the true total is more than 800,000 and a larger total gives a smaller share [1]. 2. 196,283 ÷ 800,000 = 0.245, so at most about 24.5 percent. 196,283 ÷ 0.25 = 785,132 cataloged items under the stated practice assumption. It is a conditional lower bound, not the actual minimum: the reported total exceeds 800,000, and the reported percentage may be rounded [1]. 3. 800,000 × 0.85 = 680,000 plastic items and 120,000 other items [1]."
     ],
     [
       "Task 3",
-      "1. 154 ÷ 4,800,000 ≈ 0.000032, or about 0.003 percent; 154 ÷ 12,700,000 ≈ 0.000012, or about 0.001 percent [2]. 2. Surfrider says cleanups bring new people into the community, give hands-on learning, and produce data that point to problem items and support policies such as California's plastic bag ban [1]. 3. 4.5 ÷ 6 = 0.75, so 75 percent. It is an estimate, because the report says \"an estimated six trillion\" [1]."
+      "1. 154 ÷ 4,800,000 ≈ 0.000032, or about 0.003 percent; 154 ÷ 12,700,000 ≈ 0.000012, or about 0.001 percent [2]. 2. Any two reasons from the background: cleanups reduce plastic reaching waterways and the ocean; bring volunteers into coastal conservation; give practical lessons about pollution; or provide cleanup data to support policies such as California’s plastic bag ban [1]. 3. 4.5 ÷ 6 = 0.75, so 75 percent. It is an estimate, because the report says \"an estimated six trillion\" [1]."
     ],
     [
       "Exit task (strong answer)",
@@ -256,7 +256,7 @@
       ],
       [
         "Shares from a \"more than\" total",
-        "73 percent and 24.5 percent given as \"at most\", with 785,132 and 680,000 correct.",
+        "73 percent and 24.5 percent given as approximate upper reference shares, with 785,132 a conditional lower bound (not the actual minimum) and 680,000 correct.",
         "Correct numbers without \"at most\".",
         "Method missing."
       ],
@@ -304,13 +304,13 @@
       "Surfrider's 2025 Beach Cleanup Report: The Power of Beach Cleanups (July 14, 2026)",
       "Surfrider Foundation",
       "https://www.surfrider.org/news/surfriders-2025-beach-cleanup-report-the-power-of-beach-cleanups",
-      "Report summary by the organization that ran the cleanups; figures quoted factually; page read December 6, 2026"
+      "Report summary by the organization that ran the cleanups; figures quoted factually; page read January 1, 2027"
     ],
     [
       "Marine pollution. Plastic waste inputs from land into the ocean (Science, 2015)",
       "Jambeck and colleagues",
       "https://doi.org/10.1126/science.1260352",
-      "Abstract read through PubMed; figures quoted factually"
+      "Abstract checked January 1, 2027 (PubMed PMID 25678662); figures reported factually."
     ],
     [
       "MS-ESS3-3 Earth and Human Activity",
@@ -339,8 +339,8 @@
   ],
   "further": "For teachers: source [1] is the organization's own summary of its report, so its totals are not independently audited; source [2] is independent peer-reviewed research and is used through its abstract. The ocean-input estimate is for 2010, so it is a scale check, not a current figure. Treat the shares in Task 2 as approximate, because the report says \"more than 800,000\" items.",
   "page": "Surfrider_Foundation.html",
-  "version": "2.1",
-  "sources_checked": "December 6, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "review_required": [
@@ -348,24 +348,23 @@
     "curriculum",
     "founder"
   ],
-  "review": {
-    "fact_check": {
+  "review": {},
+  "review_history": [
+    {
+      "version": "2.1",
       "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "who": "SI tools",
+      "notes": "Checklist approval applies to Version 2.1 only."
     },
-    "curriculum": {
+    {
+      "version": "2.1",
       "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
-    },
-    "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
-    },
-    "founder_review": {
       "who": "Founder",
-      "date": "December 29, 2026",
-      "notes": "No changes requested."
+      "notes": "No changes requested for Version 2.1; not approval of this revision."
     }
-  },
-  "released_pdf_sha256": "d86dd52709d81ac3d735713040598cf6f0a51a0569c96a94f4d900f6e1d44893"
+  ],
+  "candidate_status": {
+    "status": "candidate under review",
+    "display": "Candidate under review. Not cleared or released. December 29, 2026 checklist approval applies to Version 2.1 only."
+  }
 }

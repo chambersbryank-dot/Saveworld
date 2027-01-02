@@ -604,5 +604,43 @@ class LocalizedEditions(unittest.TestCase):
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
 
+class TaskAlignment1059(unittest.TestCase):
+    """Each planted regression has to fail on its own; missing final PDF fails closed."""
+    def paths(self, td, sheet):
+        return (td/f"data/teacher-sheets/en/{sheet}.json", td/f"{sheet}.html",
+                td/f"assets/teacher-sheets/{sheet}-teacher-sheet.pdf")
+
+    def test_source_render_and_planted_task_regressions(self):
+        from teacher_sheet_task_alignment import check_task_alignment
+        cases = (
+            ("Mangroves", "46 × 250 million = 11,500 million", "45 × 250 million = 11,250 million"),
+            ("Mangroves", "2-D hydrodynamic analyses coupled with economic models", "probabilistic, process-based valuation"),
+            ("Tubbataha_Reefs", "in the background and data table", "in the background"),
+            ("Surfrider_Foundation", "bring volunteers into coastal conservation", "bring new people into the community"),
+            ("Surfrider_Foundation", "conditional lower bound, not the actual minimum", "actual minimum"),
+        )
+        for sheet, current, old in cases:
+            with self.subTest(sheet=sheet, plant=old), tempfile.TemporaryDirectory() as d:
+                td = Path(d)
+                files = self.paths(td, sheet)
+                for f in files:
+                    f.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(ROOT/f.relative_to(td), f)
+                self.assertEqual(check_task_alignment(td,sheet), [])
+                # Revert the corrected item in just one artifact, leave other copies valid.
+                original=files[0].read_text(encoding="utf-8")
+                self.assertIn(current,original)
+                files[0].write_text(original.replace(current,old,1),encoding="utf-8")
+                self.assertTrue(check_task_alignment(td,sheet))
+                files[0].write_text(original,encoding="utf-8")
+                original=files[1].read_text(encoding="utf-8")
+                self.assertIn(current,original)
+                files[1].write_text(original.replace(current,old,1),encoding="utf-8")
+                self.assertTrue(check_task_alignment(td,sheet))
+                files[1].write_text(original,encoding="utf-8")
+                files[2].unlink()
+                self.assertTrue(check_task_alignment(td,sheet))
+
+
 if __name__ == "__main__":
     unittest.main()
