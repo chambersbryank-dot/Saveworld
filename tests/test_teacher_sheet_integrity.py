@@ -1375,6 +1375,31 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_ar_he_teacher_index_loses_ltr_isolation_fails_strict_gate(self):
+        """A planted loss of LTR isolation on an English hub title must fail the gate."""
+        td = self._checkout()
+        try:
+            baseline = self.run_gate(td)
+            self.assertIn("Pass: every English title in the Arabic and Hebrew teacher-sheet indexes is isolated left-to-right.", baseline.stdout)
+            self.assertNotIn("FAIL TS-INDEX-BIDI:", baseline.stdout)
+            for lang in ("ar", "he"):
+                path = td / lang / "Teachers.html"
+                original = path.read_text(encoding="utf-8")
+                match = re.search(r"<!-- TS-INDEX:START -->.*?<!-- TS-INDEX:END -->", original, re.S)
+                self.assertIsNotNone(match, f"{lang}/Teachers.html is missing the teacher-sheet index")
+                block = match.group(0)
+                self.assertIn('<bdi dir="ltr">', block, f"{lang} index titles are not isolated")
+                planted = block.replace('<bdi dir="ltr">', "", 1).replace("</bdi>", "", 1)
+                self.assertNotEqual(planted, block)
+                path.write_text(original[:match.start()] + planted + original[match.end():], encoding="utf-8")
+                after = self.run_gate(td)
+                self.assertNotEqual(after.returncode, 0, after.stdout[-2000:] + after.stderr[-800:])
+                self.assertIn("FAIL TS-INDEX-BIDI:", after.stdout)
+                self.assertIn(f"{lang}/Teachers.html English title lacks LTR isolation", after.stdout)
+                path.write_text(original, encoding="utf-8")
+        finally:
+            shutil.rmtree(td)
+
     def test_workflow_runs_strict_on_every_pull_request(self):
         text = (ROOT / ".github/workflows/teacher-sheet-integrity.yml").read_text(encoding="utf-8")
         self.assertNotIn("continue-on-error", text)

@@ -788,7 +788,15 @@ def hub_block(lang='en'):
         title = d['title']
         items.append((title, href_page, href_pdf, state))
     items.sort(key=lambda x: x[0].lower())
-    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{E(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
+    # English titles stay left-to-right on the Arabic and Hebrew hubs. Without
+    # isolation, a trailing question mark takes the page direction and appears
+    # on the left of the English title.
+    def title_html(title):
+        escaped = E(title)
+        if lang in RTL:
+            return f'<bdi dir="ltr">{escaped}</bdi>'
+        return escaped
+    lis = ''.join(f'<li><a href="{E(pg)}#teachers">{title_html(t)}</a> <span class="ts-hub-pdf">(<a href="{E(pdf)}">PDF</a>)</span> <span class="ts-hub-status">{E(labels[state])}</span></li>' for t, pg, pdf, state in items)
     drafts = sum(state == 'draft' for _, _, _, state in items)
     direction = ' dir="rtl"' if lang in ('ar', 'he') else ''
     return ('<!-- TS-INDEX:START --><section class="sp-hub ts-hub" id="teacher-sheets" aria-labelledby="ts-hub-h"' + direction + '><style>.ts-hub{max-width:62rem;margin:1.5rem auto;padding:0 1rem}.ts-hub ul{columns:2 22rem;column-gap:2rem;padding-inline-start:1.2rem;margin:.6rem 0}.ts-hub li{break-inside:avoid;margin:.25rem 0;line-height:1.4}.ts-hub a{display:inline-block;padding:.2rem 0;min-height:44px;box-sizing:border-box}.ts-hub .ts-hub-pdf{white-space:nowrap}</style>'

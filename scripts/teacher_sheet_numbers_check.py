@@ -1137,6 +1137,74 @@ def load_baseline_ledger(root):
     return None
 
 
+TS_INDEX_RX = re.compile(r"<!-- TS-INDEX:START -->(.*?)<!-- TS-INDEX:END -->", re.S)
+TS_TITLE_LINK_RX = re.compile(r'<a href="([^"]+\.html#teachers)">(.*?)</a>', re.S)
+LTR_TITLE_RX = re.compile(r'^<bdi dir="ltr">(.+)</bdi>$', re.S)
+
+
+def teacher_index_isolation_problems(root):
+    """Arabic and Hebrew Teachers indexes must keep each English title left-to-right.
+
+    A trailing question mark is a neutral character. Without dir=ltr isolation it
+    follows the page direction and renders on the left of the English title.
+    """
+    problems = []
+    for lang in ("ar", "he"):
+        rel = f"{lang}/Teachers.html"
+        path = root / rel
+        if not path.exists():
+            problems.append(f"TS-INDEX-BIDI: missing {rel}")
+            continue
+        raw = path.read_text(encoding="utf-8")
+        match = TS_INDEX_RX.search(raw)
+        if not match:
+            problems.append(f"TS-INDEX-BIDI: {rel} is missing the teacher-sheet index")
+            continue
+        links = TS_TITLE_LINK_RX.findall(match.group(1))
+        if not links:
+            problems.append(f"TS-INDEX-BIDI: {rel} teacher-sheet index has no English titles")
+            continue
+        for href, inner in links:
+            isolated = LTR_TITLE_RX.match(inner.strip())
+            if isolated and isolated.group(1).strip():
+                continue
+            title = html.unescape(re.sub(r"<[^>]+>", "", inner)).strip()
+            problems.append(
+                f"TS-INDEX-BIDI: {rel} English title lacks LTR isolation: {title or href}"
+            )
+    return problems
+
+
+def ledger_listed_html_copies(root, entry, copies):
+    """Scan ledger-listed HTML copies that the sheet collector does not already read.
+
+    The Arabic and Hebrew Teachers hubs are listed on hub corrections, but they
+    are not topic pages, so a planted wrong value there would otherwise be missed.
+    """
+    seen = {(c.sheet, c.path) for c in copies}
+    extra = []
+    for copy in entry.get("copies") or []:
+        if copy.get("ref"):
+            continue
+        raw = copy.get("path") or ""
+        if not raw or " " in raw:
+            continue
+        for rel in expand_brace_path(raw):
+            if not rel.endswith(".html") or (entry["sheet"], rel) in seen:
+                continue
+            path = root / rel
+            if not path.is_file():
+                continue
+            lang = "en"
+            match = re.match(r"(ar|es|it|fr|he)/", rel)
+            if match:
+                lang = match.group(1)
+            extra.append(Copy(entry["sheet"], "ledger-html", "html", rel,
+                              path.read_text(encoding="utf-8"), lang=lang))
+            seen.add((entry["sheet"], rel))
+    return extra
+
+
 def closed_ledger_baseline_problems(root, ledger):
     """A closed correction stays closed. Reopening it or dropping its patterns fails."""
     baseline = load_baseline_ledger(root)
@@ -1232,7 +1300,7 @@ def run(root, args):
         if bad_pattern:
             P(f"[invalid] {e['id']} · {e['sheet']} · invalid wrong_pattern")
             continue
-        rows = ledger_hits(e, copies)
+        rows = ledger_hits(e, copies + ledger_listed_html_copies(root, e, copies))
         bad = [r for r in rows if r["state"] == "wrong value present"]
         status = e.get("status", "open")
         ledger_summary.append((e, rows, bad))
@@ -1656,6 +1724,16 @@ def run(root, args):
         else:
             P("  Pass: 2025 figures stay lower bounds; 56 percent is hypothetical; Task 2.2 and 3.2 caveats are present.")
 
+    # (l) Arabic and Hebrew Teachers indexes keep English titles left-to-right.
+    P("")
+    P("== (l) Arabic and Hebrew teacher-sheet index: English titles keep LTR isolation ==")
+    bidi_problems = teacher_index_isolation_problems(root)
+    if bidi_problems:
+        for msg in bidi_problems:
+            P(f"  FAIL {msg}")
+            problems.append(msg)
+    else:
+        P("  Pass: every English title in the Arabic and Hebrew teacher-sheet indexes is isolated left-to-right.")
 
     P("")
     P(f"== Summary: {len(problems)} problem(s) ==")
