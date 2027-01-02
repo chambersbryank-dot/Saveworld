@@ -2,7 +2,7 @@
 
 > **Read-only mirror of the Saving Planets Master Listings Tracker.** Owned and updated exclusively by **Chief of Staff**. ChatGPT and Claude must **never edit this file directly**; report new live URLs, status changes, discrepancies, or anything that needs updating to Chief of Staff via `DISPATCH.md` or a structured results report.
 
-**Last synced:** Fri Jan 1, 2027 (Zenodo teacher sheets, first 17 published). Previous sync: Thu Dec 31, 2026, after 7:50 PM HST (Internet Archive teacher sheets; 35/35 live).
+**Last synced:** Fri Jan 1, 2027 (Aerodynamics I translation distribution). Previous sync: Fri Jan 1, 2027 (Zenodo teacher sheets, first 17 published).
 
 Source: the Master Listings Tracker kept by Chief of Staff (baseline reconciled Dec 27, 2026, about 9:30 AM HST, against the Master Listings Tracker and the Google Doc mirror; previous reconciliations Dec 25, 2026, about 6:10 AM HST, for existing publication IDs named Dec 24, and Dec 23, 2026, about 4:30 PM HST), mirrored alongside the Google Doc mirror. This public copy carries only public-safe listing inventory fields: organization, resource, language, status, public URL, license, date, and short public-safe notes. Contact details, account details, and internal notes are intentionally left out.
 
@@ -12,15 +12,15 @@ All times are Pacific/Honolulu (HST).
 
 | Status | Rows |
 | :---- | ----: |
-| Published | 341 |
-| Pending | 61 |
+| Published | 348 |
+| Pending | 73 |
 | To submit | 6 |
-| On hold | 6 |
+| On hold | 9 |
 | Kept for later | 12 |
 | Other use | 4 |
-| **Total rows** | **430** |
+| **Total rows** | **452** |
 
-Headline: **341 Published**, **61 Pending**, **430 total rows**. Jan 1, 2027 HST, Zenodo teacher sheets: 17 English PDFs live, checksums verified at publication (rows 414–430). Dec 31, 2026 7:50 PM HST, Internet Archive teacher sheets: 35 live, 21 en, 5 es, 5 it, 4 ar (rows 379–413). Dec 31, 2026 5:45 PM HST, MERLOT per-language records: es 27, fr 27, it 27, ar 27, he 27 (135/135), RTL titles via RLE/PDF; all live MERLOT language editions are rows 244–378. Dec 31, 2026 9:48 AM HST, OER Commons published 21 courses; all 28 public, 0 pending. Dec 30, 2026 evening update (Chief of Staff): corrected PDF and DOCX files replaced on the four existing Tes resources (rows 9–12); Phytoplankton and Argo added as new Tes resources (rows 240–241), bringing Tes to 6 of 100. Capstone Design (AERO 490) published on MERLOT (row 242) and the Internet Archive (row 243); not submitted to OER Commons, held until OER Commons replies. Dec 30, 2026 Internet Archive update (Chief of Staff): 7 remaining Internet Archive courses published between 8:20 and 8:46 AM HST, CC BY-NC-SA 4.0, and moved from To submit to Published (rows 190–196); Internet Archive metadata rechecked at about 8:48 AM HST. All 28 approved Internet Archive courses are now live. Dec 30, 2026 update (Chief of Staff): 7 older OER Commons listings confirmed public again at 8:06 AM HST with their own generated covers and moved from Pending to Published (rows 1–3 and 18–21); 21 OER Commons courses remain pending. 10 translated Physics II and Propulsion OERSI records added to metadata.yml by PR #998 (Arabic, Spanish, Italian, French, Hebrew) were not yet imported at 8:06 AM HST and are recorded as Pending, awaiting import (rows 230–239). OERSI: 38 rows, 28 English Published and 10 translated Pending. Dec 29, 2026 course-listing update (Chief of Staff): 14 MERLOT courses published (rows 164–177); 12 Internet Archive course items live and md5-verified (rows 178–189), with 7 more not yet uploaded after the Internet Archive flagged the upload pace (rows 190–196, To submit, retry Dec 30, 2026); 21 OER Commons courses submitted for review (rows 22 and 23 moved from To submit to Pending, plus new rows 197–215), and the 7 older OER Commons listings moved from Published back to Pending because their generated covers were added on Dec 29 and editing an OER Commons listing re-triggers review; 14 OERSI records added in metadata.yml by PR #991 (28 records in total) and confirmed live in the OERSI index at about 4:25 PM HST (rows 216–229). Excluded: Capstone (in progress) and Aerodynamics I (held until translated). Dec 28, 2026 OERSI reconciliation: 13 English Year 1–2 courses confirmed live in the OERSI index and added as Published rows 151–163 (Calculus II, Calculus III, Differential Equations, General Chemistry I + Lab, Physics I + Lab, AERO 101, ENGR 120, ENGR 130, Statics, Dynamics, Mechanics of Materials, Linear Algebra, Circuits); Calculus I stays row 143, not duplicated. OERSI now has 14 rows, all Published, English (last verified Dec 28, 2026; first verified Dec 23, 2026). Dec 25, 2026 reconciliation recorded three existing items that were missing their own rows: Internet Archive Statics (saving-planets-statics-engr-211, published Dec 19), NCASE #674 (older STEM courses directory entry), and eCampusOntario Thermodynamics receipt #1666 (pending, submitted Dec 22). MERLOT Billion Oyster Project listing ID 824242522 and eduki Italy Billion Oyster material #2649538 were filled in on existing published rows. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
+Headline: **348 Published**, **73 Pending**, **452 total rows**. Jan 1, 2027 HST, Aerodynamics I (AERO 310) distribution: rows 431–452 added; existing Didactalia row 126 updated. Jan 1, 2027 HST, Zenodo teacher sheets: 17 English PDFs live, checksums verified at publication (rows 414–430). Dec 31, 2026 7:50 PM HST, Internet Archive teacher sheets: 35 live, 21 en, 5 es, 5 it, 4 ar (rows 379–413). Dec 31, 2026 5:45 PM HST, MERLOT per-language records: es 27, fr 27, it 27, ar 27, he 27 (135/135), RTL titles via RLE/PDF; all live MERLOT language editions are rows 244–378. Dec 31, 2026 9:48 AM HST, OER Commons published 21 courses; all 28 public, 0 pending. Dec 30, 2026 evening update (Chief of Staff): corrected PDF and DOCX files replaced on the four existing Tes resources (rows 9–12); Phytoplankton and Argo added as new Tes resources (rows 240–241), bringing Tes to 6 of 100. Capstone Design (AERO 490) published on MERLOT (row 242) and the Internet Archive (row 243); not submitted to OER Commons, held until OER Commons replies. Dec 30, 2026 Internet Archive update (Chief of Staff): 7 remaining Internet Archive courses published between 8:20 and 8:46 AM HST, CC BY-NC-SA 4.0, and moved from To submit to Published (rows 190–196); Internet Archive metadata rechecked at about 8:48 AM HST. All 28 approved Internet Archive courses are now live. Dec 30, 2026 update (Chief of Staff): 7 older OER Commons listings confirmed public again at 8:06 AM HST with their own generated covers and moved from Pending to Published (rows 1–3 and 18–21); 21 OER Commons courses remain pending. 10 translated Physics II and Propulsion OERSI records added to metadata.yml by PR #998 (Arabic, Spanish, Italian, French, Hebrew) were not yet imported at 8:06 AM HST and are recorded as Pending, awaiting import (rows 230–239). OERSI: 38 rows, 28 English Published and 10 translated Pending. Dec 29, 2026 course-listing update (Chief of Staff): 14 MERLOT courses published (rows 164–177); 12 Internet Archive course items live and md5-verified (rows 178–189), with 7 more not yet uploaded after the Internet Archive flagged the upload pace (rows 190–196, To submit, retry Dec 30, 2026); 21 OER Commons courses submitted for review (rows 22 and 23 moved from To submit to Pending, plus new rows 197–215), and the 7 older OER Commons listings moved from Published back to Pending because their generated covers were added on Dec 29 and editing an OER Commons listing re-triggers review; 14 OERSI records added in metadata.yml by PR #991 (28 records in total) and confirmed live in the OERSI index at about 4:25 PM HST (rows 216–229). Excluded: Capstone (in progress) and Aerodynamics I (held until translated). Dec 28, 2026 OERSI reconciliation: 13 English Year 1–2 courses confirmed live in the OERSI index and added as Published rows 151–163 (Calculus II, Calculus III, Differential Equations, General Chemistry I + Lab, Physics I + Lab, AERO 101, ENGR 120, ENGR 130, Statics, Dynamics, Mechanics of Materials, Linear Algebra, Circuits); Calculus I stays row 143, not duplicated. OERSI now has 14 rows, all Published, English (last verified Dec 28, 2026; first verified Dec 23, 2026). Dec 25, 2026 reconciliation recorded three existing items that were missing their own rows: Internet Archive Statics (saving-planets-statics-engr-211, published Dec 19), NCASE #674 (older STEM courses directory entry), and eCampusOntario Thermodynamics receipt #1666 (pending, submitted Dec 22). MERLOT Billion Oyster Project listing ID 824242522 and eduki Italy Billion Oyster material #2649538 were filled in on existing published rows. Dec 23, 2026 reconciliation: 8 listings verified live and moved from Pending to Published (6 eduki Italy/Spain teacher sheets, TES Copernicus Marine, OERSI Calculus I). "Pending" in the headline means submitted and waiting; "To submit", "On hold", "Kept for later" and "Other use" are listed separately.
 
 ## Overview by organization
 
@@ -41,24 +41,24 @@ Headline: **341 Published**, **61 Pending**, **430 total rows**. Jan 1, 2027 HST
 | ClimateEd Hub (Arizona State University, English) | 1 | 0 | 1 | — | EN |
 | CNDE (Morocco — UM6P / Fondation OCP / MESRSI) | 1 | 0 | 1 | — | FR · AR · EN |
 | ComPADRE (AAPT/APS) | 1 | 0 | 1 | — | EN |
-| Comparte Idea (Universidad Iberoamericana, Mexico, Spanish) | 1 | 0 | 1 | — | ES |
+| Comparte Idea (Universidad Iberoamericana, Mexico, Spanish) | 2 | 0 | 2 | — | ES |
 | Contacto Maestro (Colombia Aprende, Colombia, Spanish) | 1 | 0 | 0 | 1 To submit | ES |
 | Copernicus (EU) | 1 | 0 | 0 | 1 Other use | EN |
 | Curriki | 1 | 0 | 0 | 1 Kept for later | EN |
 | Didactalia | 14 | 14 | 0 | — | ES |
-| eCampusOntario Open Library | 12 | 0 | 12 | — | All 6 |
+| eCampusOntario Open Library | 13 | 0 | 13 | — | All 6 |
 | edge.il (Israel, Hebrew) | 1 | 0 | 0 | 1 Kept for later | HE |
 | eduki Italy (eduki.com/it) | 7 | 7 | 0 | — | IT |
 | eduki Spain (eduki.com/es) | 7 | 7 | 0 | — | ES |
 | EGU Educational Resources | 1 | 0 | 1 | — | EN |
 | ESA EcoEdDL (Ecological Society of America) | 1 | 0 | 1 | — | EN |
 | ESA Education / ESERO | 1 | 0 | 0 | 1 Other use | EN |
-| FRELIP (Free eLibrary Portal, Nigeria, English) | 1 | 0 | 1 | — | EN |
+| FRELIP (Free eLibrary Portal, Nigeria, English) | 2 | 0 | 1 | 1 On hold | EN |
 | GeoGebra | 2 | 1 | 0 | 1 On hold | EN |
 | Geographical Association (UK) | 1 | 0 | 0 | 1 Kept for later | EN |
 | GLOBE (NASA-led) | 1 | 0 | 0 | 1 Other use | EN |
 | Infiniscope (ASU) | 1 | 0 | 1 | — | EN |
-| Internet Archive | 59 | 59 | 0 | — | EN · ES · IT · AR |
+| Internet Archive | 60 | 60 | 0 | — | EN · ES · IT · AR |
 | Ireland National Resource Hub (National Forum for the Enhancement of Teaching and Learning in Higher Education) | 1 | 0 | 1 | — | EN |
 | Israel Ministry of Education — Pedagogical Space (Hebrew) | 1 | 0 | 1 | — | HE |
 | Israeli outreach, Dec 19 (emails sent) | 1 | 0 | 1 | — | HE |
@@ -69,22 +69,22 @@ Headline: **341 Published**, **61 Pending**, **430 total rows**. Jan 1, 2027 HST
 | Kuricula | 1 | 0 | 0 | 1 Kept for later | EN |
 | LibreTexts | 1 | 0 | 0 | 1 Kept for later | EN |
 | MAOR (מאו"ר, IUCC, Israel; via MERLOT login) | 1 | 0 | 0 | 1 On hold | HE |
-| MERLOT | 163 | 163 | 0 | — | EN · ES · FR · IT · AR · HE |
+| MERLOT | 169 | 169 | 0 | — | EN · ES · FR · IT · AR · HE |
 | NAAEE eePRO | 4 | 2 | 2 | — | EN |
 | National Library of Israel (NLI) | 1 | 0 | 1 | — | HE |
-| NCASE (National Coalition for Aviation and Space Education) | 2 | 2 | 0 | — | EN |
+| NCASE (National Coalition for Aviation and Space Education) | 3 | 2 | 1 | — | EN |
 | NCGE (National Council for Geographic Education) | 1 | 0 | 1 | — | EN |
-| OER Commons | 28 | 28 | 0 | — | All 6 |
+| OER Commons | 29 | 28 | 1 | — | All 6 |
 | OER World Map | 1 | 1 | 0 | — | EN |
-| OER.Directory (English) | 1 | 0 | 1 | — | EN |
-| OERSI | 38 | 28 | 10 | — | EN / AR · ES · IT · FR · HE |
+| OER.Directory (English) | 2 | 0 | 2 | — | EN |
+| OERSI | 44 | 28 | 16 | — | EN / AR · ES · IT · FR · HE |
 | OERTX | 1 | 0 | 0 | 1 Kept for later | EN |
 | OpenLearn Create (The Open University) | 1 | 0 | 1 | — | EN |
 | OpenNJ | 1 | 0 | 0 | 1 Kept for later | EN |
-| OpenStuff (חומר פתוח, Israel, Hebrew) | 2 | 1 | 1 | — | HE |
+| OpenStuff (חומר פתוח, Israel, Hebrew) | 3 | 1 | 1 | 1 On hold | HE |
 | OSF (Open Science Framework) | 1 | 0 | 0 | 1 Kept for later | EN · ES · AR |
 | Pagestec (France, French technology teachers' association) | 1 | 0 | 1 | — | FR |
-| Pavillon REN (Campus numérique Québec, French) | 1 | 0 | 1 | — | FR |
+| Pavillon REN (Campus numérique Québec, French) | 2 | 0 | 2 | — | FR |
 | pdfmath (Morocco) | 1 | 0 | 0 | 1 On hold | FR |
 | Procomún (INTEF, Spain) | 1 | 0 | 0 | 1 On hold | ES |
 | QUBES Hub | 2 | 2 | 0 | — | EN |
@@ -93,7 +93,7 @@ Headline: **341 Published**, **61 Pending**, **430 total rows**. Jan 1, 2027 HST
 | SERC Teach the Earth (Carleton College, English) | 1 | 0 | 1 | — | EN |
 | Share My Lesson (AFT) | 3 | 0 | 0 | 3 To submit | EN |
 | SIREC — Convenio Andrés Bello (Latin America, Spanish) | 1 | 0 | 1 | — | ES |
-| Smithsonian Learning Lab | 2 | 0 | 2 | — | EN |
+| Smithsonian Learning Lab | 3 | 0 | 2 | 1 On hold | EN |
 | Teach Earth (University Geoscience UK) | 1 | 0 | 1 | — | EN |
 | Teachers Pay Teachers (TpT) | 1 | 0 | 1 | — | EN |
 | Tes | 7 | 6 | 0 | 1 To submit | EN |
@@ -202,6 +202,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 93 | 12 Spanish items (8 courses + 4 teacher sheets) | ES | Pending | https://idea.ibero.mx/comparte/ | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | All 12 submitted by Dec 16, 2026, 9:39 PM HST (pending publication) | All 12 submitted; pending review. |
+| 443 | Aerodinámica I (AERO 310) (Spanish) | ES | Pending | https://idea.ibero.mx/comparte/?post_type=enlace&p=558 | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, ~2:23 PM HST | Submitted with the shortened Spanish description; pending review. ID 558. |
 
 ### Contacto Maestro (Colombia Aprende, Colombia, Spanish)
 
@@ -230,7 +231,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 123 | Cálculo II (MATH 111) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/calculo-ii-math-111-curso-gratuito-de-autoestudio/8ad2546a-d37f-415a-a7a6-ce318f207661 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
 | 124 | Física I + Laboratorio (PHYS 110/110L) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/fisica-i-laboratorio-phys-110110l-curso-gratuito/fab6be2d-1477-4dda-b396-c1a248e5d88e | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
 | 125 | Química General I + Lab (CHEM 110/110L) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/quimica-general-i-lab-chem-110110l-curso-gratuito/537cdbdb-174e-44ff-a58f-6fb09f350d43 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
-| 126 | Aerodinámica I (AERO 310) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/aerodinamica-i-aero-310-curso-gratuito-de/dddd20cb-6dd4-4719-b82c-b5a065e4c453 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
+| 126 | Aerodinámica I (AERO 310) (Spanish) | ES | Published | https://didactalia.net/en/community/materialeducativo/resource/aerodinamica-i-aero-310/dddd20cb-6dd4-4719-b82c-b5a065e4c453 | CC BY-NC-SA 4.0 | Live Dec 19, 2026; updated Jan 1, 2027, 2:04 PM HST | Existing listing updated and published Jan 1, 2027; no course cover (cover upload returned HTTP 403). |
 | 127 | Circuitos (ENGR 214 + ENGR 214L) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/circuitos-engr-214-engr-214l-curso-gratuito-de/6f5ecb46-1e10-4b87-98ec-133e61159d27<br>https://didactalia.net/en/community/materialeducativo/resource/circuitos-engr-214-engr-214l-curso-gratuito-de/6f5ecb46-1e10-4b87-98ec-133e61159d27 | CC BY-NC-SA 4.0 | Live Dec 19, 2026 | — |
 | 128 | Álgebra Lineal (MATH 230) (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/algebra-lineal-math-230-curso-universitario/2662f865-20fb-4bdc-96db-7a555b7a2941 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 9:51 AM HST | — |
 | 129 | Ecuaciones Diferenciales (Spanish) | ES | Published | https://didactalia.net/comunidad/materialeducativo/recurso/ecuaciones-diferenciales-curso-universitario/cb13949a-8610-400e-9c97-082c574536d6 | CC BY-NC-SA 4.0 | Live Dec 20, 2026, 9:51 AM HST | — |
@@ -256,6 +257,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 146 | Mechanics of Materials (ENGR 213) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:47 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1664. |
 | 147 | Dynamics (ENGR 212) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026, 6:48 AM HST (pending review) | Submitted; pending review (3 to 6 weeks). Confirmation ID 1665. |
 | 150 | Thermodynamics (ENGR 320) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 22, 2026 (receipt email) | Submitted; pending review. Confirmation ID 1666. Existing receipt, recorded Dec 25, 2026; not a new submission. |
+| 439 | Aerodynamics I (AERO 310) (full course) | All 6 | Pending | — | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, 1:56 PM HST | Submitted; awaiting review. Confirmation ID 1667. |
 
 ### edge.il (Israel, Hebrew)
 
@@ -310,6 +312,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 100 | 3 courses: Calculus I (MATH 110), Physics I + Lab (PHYS 110 + PHYS 110L), General Chemistry I (CHEM 110) | EN | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 17, 2026, about 9:22 AM HST (pending editorial review) | Pending review. |
+| 451 | Aerodynamics I (AERO 310) (not submitted) | EN | On hold | — | CC BY-NC-SA 4.0 (intended; not applied) | Skipped Jan 1, 2027 HST | Not submitted: no account or submission address available. |
 
 ### GeoGebra
 
@@ -364,6 +367,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 195 | Avionics & Systems Engineering (AERO 450) (course syllabus) | EN | Published | https://archive.org/details/saving-planets-avionics-systems-engineering-aero-450 | CC BY-NC-SA 4.0 | Uploaded Dec 30, 2026 | Live on Dec 30, 2026 (uploaded between 8:20 and 8:46 AM HST). Item and PDF present in the Internet Archive metadata, CC BY-NC-SA 4.0, rechecked at about 8:48 AM HST. |
 | 196 | Sustainable Aviation (AERO 470) (course syllabus) | EN | Published | https://archive.org/details/saving-planets-sustainable-aviation-aero-470 | CC BY-NC-SA 4.0 | Uploaded Dec 30, 2026 | Live on Dec 30, 2026 (uploaded between 8:20 and 8:46 AM HST). Item and PDF present in the Internet Archive metadata, CC BY-NC-SA 4.0, rechecked at about 8:48 AM HST. |
 | 243 | Capstone Design (AERO 490) (course syllabus) | EN | Published | https://archive.org/details/saving-planets-capstone-design-aero-490 | CC BY-NC-SA 4.0 | Uploaded Dec 30, 2026 HST | Live on Dec 30, 2026 HST. PDF md5 12219dd9ebefe67f88ed6748abaccdf9, CC BY-NC-SA 4.0. |
+| 437 | Aerodynamics I (AERO 310) (course syllabus) | EN | Published | https://archive.org/details/saving-planets-aerodynamics-i-aero-310 | CC BY-NC-SA 4.0 | Live Jan 1, 2027 HST | English course guide with links to all six language editions. |
 
 #### Internet Archive teacher sheets published Dec 31, 2026
 
@@ -501,6 +505,12 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 176 | Avionics & Systems Engineering (AERO 450) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243083 | CC BY-NC-SA 4.0 | Published Dec 29, 2026 | Published Dec 29, 2026 with its own generated course cover. |
 | 177 | Sustainable Aviation (AERO 470) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243084 | CC BY-NC-SA 4.0 | Published Dec 29, 2026 | Published Dec 29, 2026 with its own generated course cover. |
 | 242 | Capstone Design (AERO 490) | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243183 | CC BY-NC-SA 4.0 | Published Dec 30, 2026 HST | Published Dec 30, 2026 with its own generated course cover. |
+| 431 | AERO 310 — Aerodynamics I | EN | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243414 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:42 PM HST | MERLOT ID 824243414. |
+| 432 | AERO 310 — Aérodynamique I | FR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243415 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:44 PM HST | MERLOT ID 824243415. |
+| 433 | AERO 310 — Aerodinámica I | ES | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243416 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:46 PM HST | MERLOT ID 824243416. |
+| 434 | AERO 310 — Aerodynamics I | AR | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243417 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:48 PM HST | MERLOT ID 824243417. |
+| 435 | AERO 310 — Aerodinamica I | IT | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243419 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:50 PM HST | MERLOT ID 824243419. |
+| 436 | AERO 310 — Aerodynamics I | HE | Published | https://www.merlot.org/merlot/viewMaterial.htm?id=824243420 | CC BY-NC-SA 4.0 | Live Jan 1, 2027, 1:51 PM HST | MERLOT ID 824243420. |
 
 #### MERLOT per-language course records
 
@@ -669,6 +679,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 47 | A: Aerospace self-study path (Learn_Aero.html). B: Webb 2024 YR4 teacher sheet | EN | Published | https://ncase.org/programs/#ncase-resource-716<br>https://ncase.org/programs/#ncase-resource-717 | Course path CC BY-NC-SA 4.0; Webb sheet CC BY-SA 4.0 | Approved and published Dec 15, 2026 (email 4:30 AM HST); live pages verified Dec 16, 2026 | Two live items: https://ncase.org/programs/#ncase-resource-716 and https://ncase.org/programs/#ncase-resource-717 |
 | 149 | Saving Planets STEM Courses: free aerospace and STEM study track | EN | Published | https://ncase.org/programs/#ncase-resource-674 | CC BY-NC-SA 4.0 | Older directory entry (Nov 16, 2026); verified live Dec 25, 2026 | Existing publication, recorded Dec 25, 2026. Links to https://www.savingplanets.com/Courses.html. |
+| 440 | Aerodynamics I (AERO 310) | EN | Pending | — | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, 2:10 PM HST | Submitted; pending review. No submission ID shown. |
 
 ### NCGE (National Council for Geographic Education)
 
@@ -708,6 +719,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 213 | Linear Algebra (MATH 230) | All 6 | Published | https://oercommons.org/courses/linear-algebra-math-230 | CC BY-NC-SA 4.0 | Published Dec 31, 2026, 9:48 AM HST (submitted Dec 29, 2026) | Published Dec 31, 2026, 9:48 AM HST, confirmed by OER Commons publication notification ("Your resource is now searchable and shareable"). Submitted for review Dec 29, 2026 with its own generated course cover. |
 | 214 | Differential Equations (MATH 220) | All 6 | Published | https://oercommons.org/courses/differential-equations-math-220 | CC BY-NC-SA 4.0 | Published Dec 31, 2026, 9:48 AM HST (submitted Dec 29, 2026) | Published Dec 31, 2026, 9:48 AM HST, confirmed by OER Commons publication notification ("Your resource is now searchable and shareable"). Submitted for review Dec 29, 2026 with its own generated course cover. |
 | 215 | Programming for Engineers (ENGR 130) | All 6 | Published | https://oercommons.org/courses/programming-for-engineers-engr-130 | CC BY-NC-SA 4.0 | Published Dec 31, 2026, 9:48 AM HST (submitted Dec 29, 2026) | Published Dec 31, 2026, 9:48 AM HST, confirmed by OER Commons publication notification ("Your resource is now searchable and shareable"). Submitted for review Dec 29, 2026 with its own generated course cover. |
+| 438 | Aerodynamics I (AERO 310) (full course) | All 6 | Pending | https://oercommons.org/courses/aerodynamics-i-aero-310 | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, 1:33 PM HST | Submitted. |
 
 ### OER World Map
 
@@ -720,6 +732,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 97 | 11 courses: Calculus I, Calculus II, Calculus III, Physics I + Lab, General Chemistry I, Statics, Circuits (ENGR 214 + ENGR 214L), Differential Equations (MATH 220), Mechanics of Materials (ENGR 213), Dynamics (ENGR 212), Thermodynamics (ENGR 320) | EN | Pending | No record URLs yet | CC BY-NC-SA 4.0 | Submitted Dec 17, 2026, about 9:09 AM HST (6 courses), Dec 20, 2026 (2 courses) and Dec 22, 2026 (3 courses) (pending review) | Pending; no record URLs yet. 3 submitted Dec 22: Mechanics of Materials ENGR 213, Dynamics ENGR 212, Thermodynamics ENGR 320 (separate receipts, no unique ID). |
+| 441 | Aerodynamics I (AERO 310) | EN | Pending | No record URL yet | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, 2:15 PM HST | Submitted; pending review. No submission ID shown; other language links included in Additional Notes. |
 
 ### OERSI
 
@@ -763,6 +776,12 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | 237 | Propulsion (AERO 410) (course, Italian) | IT | Pending | — (course: https://www.savingplanets.com/it/Propulsion.html) | CC BY-NC-SA 4.0 | Metadata merged Dec 29, 2026, 6:13 PM HST (PR #998) | Submitted, awaiting OERSI import. Record added to metadata.yml by PR #998 as approved by Bryan on Dec 29, 2026 (localized course card). Direct OERSI check Dec 30, 2026, 8:06 AM HST: not imported (HTTP 404). |
 | 238 | Propulsion (AERO 410) (course, French) | FR | Pending | — (course: https://www.savingplanets.com/fr/Propulsion.html) | CC BY-NC-SA 4.0 | Metadata merged Dec 29, 2026, 6:13 PM HST (PR #998) | Submitted, awaiting OERSI import. Record added to metadata.yml by PR #998 as approved by Bryan on Dec 29, 2026 (localized course card). Direct OERSI check Dec 30, 2026, 8:06 AM HST: not imported (HTTP 404). |
 | 239 | Propulsion (AERO 410) (course, Hebrew) | HE | Pending | — (course: https://www.savingplanets.com/he/Propulsion.html) | CC BY-NC-SA 4.0 | Metadata merged Dec 29, 2026, 6:13 PM HST (PR #998) | Submitted, awaiting OERSI import. Record added to metadata.yml by PR #998 as approved by Bryan on Dec 29, 2026 (English course card because no Hebrew card exists for this course). Direct OERSI check Dec 30, 2026, 8:06 AM HST: not imported (HTTP 404). |
+| 444 | Aerodynamics I (AERO 310) (course, EN) | EN | Pending | — (course: https://www.savingplanets.com/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
+| 445 | Aerodynamics I (AERO 310) (course, FR) | FR | Pending | — (course: https://www.savingplanets.com/fr/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
+| 446 | Aerodynamics I (AERO 310) (course, ES) | ES | Pending | — (course: https://www.savingplanets.com/es/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
+| 447 | Aerodynamics I (AERO 310) (course, AR) | AR | Pending | — (course: https://www.savingplanets.com/ar/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
+| 448 | Aerodynamics I (AERO 310) (course, IT) | IT | Pending | — (course: https://www.savingplanets.com/it/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
+| 449 | Aerodynamics I (AERO 310) (course, HE) | HE | Pending | — (course: https://www.savingplanets.com/he/Aerodynamics_I.html) | CC BY-NC-SA 4.0 | Metadata merged Jan 1, 2027, 1:30 PM HST (PR #1058) | Awaiting OERSI harvest. Record added to metadata.yml by PR #1058. |
 
 ### OERTX
 
@@ -788,6 +807,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 90 | 11 Hebrew items still pending: 8 courses (Physics I + Lab, Calculus I, AERO 101, Calculus II, Calculus III, General Chemistry I + Lab, ENGR 120 (CAD), ENGR 130 (Python)) + 3 teacher sheets (Sargassum Watch, Webb 2024 YR4, Copernicus Marine) | HE | Pending | Post IDs: ?p=25219 Physics I; ?p=25222 Calculus I; ?p=25224 Sargassum Watch; ?p=25228 Webb 2024 YR4; ?p=25230 Copernicus Marine; ?p=25232 AERO 101; ?p=25234 Calculus II; ?p=25236 Calculus III; ?p=25238 General Chemistry I; ?p=25240 ENGR 120 (CAD); ?p=25242 ENGR 130 (Python) | Courses CC BY-NC-SA 4.0; sheets CC BY-SA 4.0 | Submitted Dec 16, 2026, about 8:23 PM HST (pending OpenStuff approval) | Pending OpenStuff approval. OpenStuff is the #1 priority organization. |
 | 91 | Coral Reef Watch (teacher sheet, Hebrew): הלבנת אלמוגים והתראות לוויין: דף למורה | HE | Published | https://openstuff.co.il/25226/ | CC BY-SA 4.0 (sheet licence) | Published Dec 20, 2026, 8:45 PM HST | License credit corrected Dec 29, 2026: the live credit line now reads CC BY-SA 4.0 (verified 1:31 PM HST). Link-only listing; link unchanged. |
+| 450 | Aerodynamics I (AERO 310) (Hebrew) (not submitted) | HE | On hold | — | CC BY-NC-SA 4.0 (intended; not applied) | Skipped Jan 1, 2027 HST | Not submitted: login needed. |
 
 ### OSF (Open Science Framework)
 
@@ -806,6 +826,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | # | Resource / course / sheet | Language | Status | Public URL / Profile URL | License | Date (HST) | Notes |
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 86 | Courses (Study Guides): Physics I, Calculus I, Calculus II, Calculus III, General Chemistry I, AERO 101, ENGR 120 (CAD), ENGR 130 (Programming), Circuits électriques, Équations différentielles, Statique (ENGR 211), Résistance des matériaux (ENGR 213), Dynamique (ENGR 212), Thermodynamique (ENGR 320) | FR | Pending | — | CC BY-NC-SA 4.0 | Submitted Dec 16, 2026 (8 courses), Dec 20, 2026 (2 courses) and Dec 22, 2026 (4 courses) (pending review) | 14 French courses pending review (8 submitted Dec 16, 2 on Dec 20, 4 on Dec 22: Statique ENGR 211, Résistance des matériaux ENGR 213, Dynamique ENGR 212, Thermodynamique ENGR 320; separate Dec 22 receipts, no unique ID). |
+| 442 | Aérodynamique I (AERO 310) (French) | FR | Pending | — | CC BY-NC-SA 4.0 | Submitted Jan 1, 2027, ~2:19 PM HST | Submitted with the shortened French description; pending review, about 10 business days before publication. No ID shown. |
 
 ### pdfmath (Morocco)
 
@@ -864,6 +885,7 @@ Rows are grouped by organization (A to Z). The `#` column is the row number in t
 | ----: | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 75 | Collection 1: 4 Middle School Earth & Space STEM Teacher Sheets | EN | Pending | https://learninglab.si.edu/collections/saving-planets-free-middle-school-earth-space-stem-teacher-sheets/PetXp9kfZhY0CE5j | CC BY-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. |
 | 76 | Collection 2: 4 Undergraduate / AP STEM Study Guides (Calculus I, Physics I + Lab, Gen Chem I + Lab, AERO 101) | EN | Pending | https://learninglab.si.edu/collections/undergraduate-ap-stem-study-guides-calculus-physics-chemistry-aerospace-saving-planets/dAtryoBZjHvxC7a5 | CC BY-NC-SA 4.0 | Submitted Dec 18, 2026 (In Review) | In Review. Dec 23, 2026: the Smithsonian engineering collection is still a draft, awaiting the rights certification (Monday, Dec 28 approval window). Not live. |
+| 452 | Aerodynamics I (AERO 310) (not submitted) | EN | On hold | — | CC BY-NC-SA 4.0 (intended; not applied) | Skipped Jan 1, 2027 HST | Not submitted; deferred. |
 
 ### Teach Earth (University Geoscience UK)
 

@@ -409,9 +409,14 @@ def review_status(d):
     return tl('Reviewed by a person: {0}. In progress: {1}.').format(parts, tl(' and ').join(left))
 def rule_rows(d):
     r = d['review']; f = r.get('founder_review')
+    ver = str(d.get('version') or '').strip()
+    hv = historic_founder_version(d, f)
+    rel_label = f"{tl('Release check')} (Version {ver})" if hv and ver else tl('Release check')
     rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
-            [tl('Release check'), tl('SI tools'), local_date(r['founder']['date']), tl('Approved under the Founder’s release checklist.')]]
-    if f: rows.append([tl('Founder review'), tl(f['who']), local_date(f.get('date')), tl(f.get('notes', ''))])
+            [rel_label, tl('SI tools'), local_date(r['founder']['date']), tl('Approved under the Founder’s release checklist.')]]
+    if f:
+        flabel = f"Version {hv} history" if hv else tl('Founder review')
+        rows.append([flabel, tl(f['who']), local_date(f.get('date')), tl(f.get('notes', ''))])
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
     if candidate_edition(d): return candidate_rows(d)
