@@ -3827,22 +3827,22 @@
         }
       ],
       "hosts": {
-        "source": "fixed in this PR (pending merge)",
-        "site": "fixed in this PR (pending merge & deploy)",
-        "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet (currently published PDF md5 b499f585c64eb8fbe509ae0e4decd6cb). Replace after scientific clearance; do not create a new item.",
+        "source": "fixed: English source v2.6 merged in PR #1041 (bc19c709fbc7c93fb42be9d4515559c325f3c271); released checklist stamp merged in PR #1067 (dc3380e14835769eddd6b6e4017b3e2b2d9e377b)",
+        "site": "verified live Jan 1, 2027, 4:38 PM HST, after PR #1067 merge dc3380e14835769eddd6b6e4017b3e2b2d9e377b: live English v2.6 PDF MD5 8ae1a99d8f30c862c9e05dbb3bbe4789, SHA-256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8; six language pages verified",
+        "Internet Archive": "replaced in place at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet: Ocean_Cleanup-teacher-sheet.pdf v2.6, verified Jan 1, 2027, 5:01 PM HST via https://archive.org/metadata/saving-planets-ocean-cleanup-teacher-sheet; MD5 8ae1a99d8f30c862c9e05dbb3bbe4789, 612031 bytes; old MD5 b499f585c64eb8fbe509ae0e4decd6cb no longer present; description updated to v2.6. Re-verified Jan 1, 2027, 5:02 PM HST; downloaded Internet Archive PDF SHA-256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8 matches the live site and the manifest.",
         "OER Commons": "not listed in TRACKER_MIRROR.md",
         "MERLOT": "not listed in TRACKER_MIRROR.md",
-        "Zenodo": "not listed in TRACKER_MIRROR.md",
+        "Zenodo": "not listed in TRACKER_MIRROR.md (rechecked Jan 1, 2027); no Zenodo Ocean Cleanup record and no external copy to replace",
         "eduki": "not listed in TRACKER_MIRROR.md",
         "OpenStuff": "not listed in TRACKER_MIRROR.md",
         "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
         "Tes": "removed; URL redirects to not-found as of Jan 1, 2027. Historical listing https://www.tes.com/en-ca/teaching-resource/the-ocean-cleanup-free-teacher-sheet-on-systems-that-catch-ocean-plastic-13672657 was an older Five W's edition, indexed Nov 19, 2026. This is distinct from candidate v2.4, v2.5 and v2.6. Do not claim an active listing."
       },
-      "status": "open",
+      "status": "closed",
       "caught": true,
       "fixed": true,
-      "replaced": false,
-      "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). No unresolved material content defect remains; status stays open with replaced=false solely until post-merge Internet Archive host replacement is verified.",
+      "replaced": true,
+      "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
       "content_disposition": "verified_fixed"
     },
     {
