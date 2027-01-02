@@ -103,6 +103,8 @@ def pdf_release_state(pdf):
         if (source_hash, pdf_hash) == EXISTING_BYTES.get(d['page']):
             return state
         if state == 'reviewed' and d.get('released_pdf_sha256') == pdf_hash:
+            if not current_approval_bound(d, _root_for(source)):
+                return 'draft'
             return state
     except (OSError, ValueError, TypeError, AttributeError):
         pass
@@ -178,6 +180,14 @@ def sheet_dates(page, data, src=None, root=None):
     return published or html_pub, modified or html_mod
 
 
+def _root_for(path):
+    resolved = Path(path).resolve()
+    for parent in resolved.parents:
+        if (parent / 'data/teacher-sheets/release-bindings.json').exists():
+            return parent
+    return ROOT
+
+
 def current_approval_bound(data, root=None):
     """True only when the current edition fingerprint matches the recorded approval."""
     if data.get('candidate_status'):
@@ -229,8 +239,27 @@ def promote_released_edition(source, pdf, approval):
         raise ValueError('promotion requires builder and independent GO receipts')
     if builder.get('seat') == independent.get('seat'):
         raise ValueError('promotion requires two distinct seats')
+    if builder.get('sha') != independent.get('sha'):
+        raise ValueError('promotion requires both GO receipts to name the same reviewed head')
+    if approval.get('reviewed_edition_sha256') != edition_hash:
+        raise ValueError('promotion requires the current edition fingerprint')
+    root = _root_for(src)
+    bindings_path = root / 'data/teacher-sheets/release-bindings.json'
+    bindings = json.loads(bindings_path.read_text(encoding='utf-8'))
+    stem = src.stem
+    recorded = (bindings.get('sheets') or {}).get(stem) or {}
+    if recorded.get('reviewed_edition_sha256') != edition_hash and approval.get('rebind_current_edition') is not True:
+        raise ValueError('promotion cannot leave a stale edition binding')
     data['released_pdf_sha256'] = pdf_hash
     src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    sheets = bindings.setdefault('sheets', {})
+    entry = dict(sheets.get(stem) or {})
+    entry['page'] = data.get('page') or f'{stem}.html'
+    entry['version'] = data.get('version')
+    entry['reviewed_edition_sha256'] = edition_hash
+    entry['released_pdf_sha256'] = pdf_hash
+    sheets[stem] = entry
+    bindings_path.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     return pdf_hash
 
 

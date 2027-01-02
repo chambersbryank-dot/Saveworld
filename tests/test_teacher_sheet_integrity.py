@@ -732,6 +732,55 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             problems = tsr.check_invariants(tmp)
             self.assertTrue(any("candidate PDF is listed" in p for p in problems), problems)
 
+    def test_promotion_transition_binds_the_reviewed_edition(self):
+        import hashlib
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            shutil.copy2(ROOT / "data/teacher-sheets/release-bindings.json", tmp / "data/teacher-sheets/release-bindings.json")
+            shutil.copy2(ROOT / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf", pdf)
+            data = json.loads(src.read_text(encoding="utf-8"))
+            history_before = json.dumps(data.get("review_history"), sort_keys=True)
+            data["lead"] = data["lead"] + " Material revision for the promotion transition."
+            src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            pdf.write_bytes(pdf.read_bytes() + b"\n% revised edition\n")
+            revised = json.loads(src.read_text(encoding="utf-8"))
+            self.assertFalse(tsr.current_approval_bound(revised, tmp))
+            head = "a" * 40
+            approval = {
+                "source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "edition_sha256": tsr.edition_fingerprint(revised),
+                "reviewed_edition_sha256": tsr.edition_fingerprint(revised),
+                "pdf_sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(),
+                "builder_go": {"seat": "Chief of Staff", "sha": head},
+                "independent_go": {"seat": "ChatGPT", "sha": head},
+                "rebind_current_edition": True,
+            }
+            stale = dict(approval)
+            stale.pop("rebind_current_edition")
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, stale)
+            distinct = dict(approval)
+            distinct["independent_go"] = {"seat": "ChatGPT", "sha": "b" * 40}
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, distinct)
+            tsr.promote_released_edition(src, pdf, approval)
+            promoted = json.loads(src.read_text(encoding="utf-8"))
+            binding = json.loads((tmp / "data/teacher-sheets/release-bindings.json").read_text(encoding="utf-8"))["sheets"]["GLOBE_Program"]
+            self.assertEqual(promoted["released_pdf_sha256"], approval["pdf_sha256"])
+            self.assertEqual(binding["reviewed_edition_sha256"], approval["edition_sha256"])
+            self.assertEqual(binding["released_pdf_sha256"], approval["pdf_sha256"])
+            self.assertTrue(tsr.current_approval_bound(promoted, tmp))
+            self.assertEqual(json.dumps(promoted.get("review_history"), sort_keys=True), history_before)
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            self.assertEqual(json.loads(src.read_text(encoding="utf-8"))["released_pdf_sha256"], approval["pdf_sha256"])
+
     def test_review_stamp_unbinds_when_edition_changes(self):
         ts_v2 = self._generator()
         sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))

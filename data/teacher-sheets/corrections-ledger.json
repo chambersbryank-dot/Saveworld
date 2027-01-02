@@ -4078,6 +4078,31 @@
       "replaced": false,
       "content_disposition": "fixed_pending_review",
       "note": "Hashes were not rewritten. Open until independent review. Planted test: test_planted_unmatched_pdf_sitemap_listing_fails."
+    },
+    {
+      "id": "TS-REL-004",
+      "sheet": "shared-generator",
+      "title": "Release promotion must bind the current edition and require one reviewed head",
+      "type": "release-gate",
+      "wrong_value": "promotion writes released_pdf_sha256 while the edition binding stays stale, and GO receipts need only be nonempty",
+      "correct_value": "Promotion requires both GO receipts to name the same reviewed head, requires the current edition fingerprint, fails closed on a stale binding, and writes the binding together with the PDF hash.",
+      "first_reported": "ChatGPT integration checkpoint on PR #1073, comment 8314103561, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "promotion leaves a stale edition binding"
+      ],
+      "fixed_patterns": [
+        "both GO receipts to name the same reviewed head"
+      ],
+      "copies": [
+        {"path": "scripts/teacher_sheet_release.py", "status": "fixed in this PR"},
+        {"path": "tests/test_teacher_sheet_integrity.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_promotion_transition_binds_the_reviewed_edition",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
     }
   ]
 }
