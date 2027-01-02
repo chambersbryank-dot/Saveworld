@@ -14,8 +14,8 @@ CSS = """
 @page{size:Letter;margin:16mm 15mm 18mm}
 html,body{margin:0;background:#fff}
 html body.pranjay.soln-page .teacher-box{background:#fff !important;border:0 !important;border-radius:0;padding:0 !important}
-.ts-key,.ts-student,.ts-cards{break-before:page;page-break-before:always}
-.ts-student>h3,.ts-cards>h3,.ts-key>h3{margin-top:0 !important;font-size:1.3em !important;break-after:avoid}
+.ts-key,.ts-student,.ts-cards,.ts-teacher-after{break-before:page;page-break-before:always}
+.ts-student>h3,.ts-cards>h3,.ts-key>h3,.ts-teacher-after>h3:first-child{margin-top:0 !important;font-size:1.3em !important;break-after:avoid}
 h3,h4{break-after:avoid} tr{break-inside:avoid}
 .ts-fig img,.ts-card img{max-width:100%;height:auto}.ts-card img{max-width:70%}.ts-fig,.ts-card{break-inside:avoid}
 .ts-qr{width:24mm;height:24mm}.ts-qrcell{width:30mm;text-align:center}

@@ -45,11 +45,11 @@
     ],
     [
       "What the study did",
-      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, vessel GPS data and deep-learning models to map industrial vessels and offshore energy structures in coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
+      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, publicly accessible AIS vessel tracking (distinct from private onboard GPS positional signals) and deep-learning models to map industrial vessel detections and offshore energy structures in sampled coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
     ],
     [
       "What it found",
-      "The paper reports that in 2017–2021, 72 to 76 percent of the world's industrial fishing vessels were not publicly tracked (industrial vessels in that 2017–2021 study window — not current counts, all small-scale boats, or automatically illegal vessels), and that 21 to 30 percent of transport and energy vessel activity is missing from public tracking systems [1]. Fishing decreased by 12 ± 1 percent at the start of the COVID-19 pandemic in 2020 and had not recovered to pre-pandemic levels by 2021 [1]. Wind turbines passed oil structures in number in 2021 [1]. The press release adds that for every 10 fishing vessels the study found, seven were in Asia and one was in Europe [2]."
+      "The paper reports that in 2017–2021, 72 to 76 percent of the world's industrial fishing vessel detections (sampled and modeled activity, not unique vessel hulls) were not publicly tracked in AIS during that 2017–2021 study window — not current counts, all small-scale boats, or automatically illegal vessels, and that 21 to 30 percent of transport and energy vessel activity is missing from public tracking systems [1]. Fishing decreased by 12 ± 1 percent at the start of the COVID-19 pandemic in 2020 and had not recovered to pre-pandemic levels by 2021 [1]. Wind turbines passed oil structures in number in 2021 [1]. The press release adds that for every 10 fishing vessels the study found, seven were in Asia and one was in Europe [2]."
     ],
     [
       "What \"not tracked\" does and does not mean",
@@ -250,7 +250,7 @@
   ],
   "further": "For teachers: source [1] is a scientific paper and this sheet used only its abstract. Source [2] is a press release written by the group that led the study, so compare its rounded numbers with the paper's ranges, as Task 1 does. The paper's \"72 to 76 percent\" and the press release's \"about 75 percent\" agree, but the press release says \"more than 25 percent\" of transport and energy activity is missing where the paper says 21 to 30 percent. This sheet uses the paper's numbers.",
   "page": "Global_Fishing_Watch.html",
-  "version": "2.1",
+  "version": "2.2",
   "sources_checked": "December 6, 2026",
   "plan_minutes": 60,
   "student_pages": [
@@ -272,7 +272,7 @@
             ],
             "rows": [
               [
-                "Industrial fishing vessels not publicly tracked",
+                "Industrial fishing vessel detections not publicly tracked (2017–2021)",
                 "72 to 76 percent (about 75)",
                 "[1][2]"
               ],
@@ -305,7 +305,7 @@
         },
         {
           "ol": [
-            "Practice: a port region has 200 industrial fishing vessels. Using 72 to 76 percent, how many are not publicly tracked? How many are tracked?",
+            "Practice: a sampled coastal region has 200 industrial fishing vessel detections. Using 72 to 76 percent, how many detections are not publicly tracked in AIS? How many are tracked?",
             "Why does the paper give a range while the press release says \"about 75 percent\"? Which is better for a scientist, and which for a headline?",
             "Change 2 million gigabytes to terabytes (1 terabyte = 1,000 gigabytes). What does that tell you about why a computer was needed?"
           ]
@@ -318,7 +318,7 @@
         },
         {
           "ol": [
-            "For every 10 fishing vessels found, 7 were in Asia and 1 was in Europe. If a practice survey found 500 vessels, how many would you expect in each? How many times as many are in Asia?",
+            "For every 10 fishing vessels found, 7 were in Asia and 1 was in Europe. If a practice survey recorded 500 fishing vessel detections, how many would you expect in each? How many times as many are in Asia?",
             "Practice: fishing was 100 units before the pandemic and fell 12 percent. What was it after? If it had recovered only to 94 by 2021, how far below the old level was it, as a percent?",
             "China fell 8 percent and elsewhere fell 14 percent. Why is it reasonable that the world fell 12 percent? Could the world have fallen 22 percent?"
           ]
@@ -419,17 +419,25 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "ecbc6efa25747543027a8af369fd268c65e6968c27d3eb6c0255c668716ac738"
+  "released_pdf_sha256": "ecbc6efa25747543027a8af369fd268c65e6968c27d3eb6c0255c668716ac738",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ]
 }

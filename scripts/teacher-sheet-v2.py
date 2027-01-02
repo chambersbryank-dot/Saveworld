@@ -350,14 +350,32 @@ def by_rule(d):
     r = d.get('review') or {}
     return any('checklist rule' in ((r.get(k) or {}).get('who') or '') for k in REQUIRED_REVIEW)
 def local_date(s):
-    m = re.fullmatch(r'December (\d{1,2}), (\d{4})', s or '')
-    form = {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}'}.get(_LANG[0]) if _LOCAL[0] else None
-    return form.format(m.group(1), m.group(2)) if m and form else (s or '')
+    m = re.fullmatch(r'(January|December) (\d{1,2}), (\d{4})', s or '')
+    months = {
+        'January': {'ar': '{0} يناير {1}', 'es': '{0} de enero de {1}', 'it': '{0} gennaio {1}'},
+        'December': {'ar': '{0} ديسمبر {1}', 'es': '{0} de diciembre de {1}', 'it': '{0} dicembre {1}'},
+    }
+    form = (months.get(m.group(1), {}).get(_LANG[0]) if m and _LOCAL[0] else None)
+    return form.format(m.group(2), m.group(3)) if m and form else (s or '')
+def historic_founder_version(d, f):
+    if not f: return None
+    fv = str(f.get('version') or '').strip()
+    if not fv:
+        m = re.search(r'Version\s+([0-9]+(?:\.[0-9]+)*)', f.get('notes') or '')
+        if m: fv = m.group(1)
+    if fv and fv != str(d.get('version') or '').strip():
+        return fv
+    return None
 def rule_status(d):
     r = d['review']; f = r.get('founder_review')
     out = tl('Checked against the named sources by SI and approved under the Founder’s release checklist, {0}. Teacher feedback is welcome.').format(local_date(r['founder']['date']))
     if f:
-        out = (tl('Reviewed by the Founder, {0}.').format(local_date(f['date'])) if f.get('date') else tl('Reviewed by the Founder.')) + ' ' + out
+        hv = historic_founder_version(d, f)
+        if hv:
+            hist = (f"Earlier Version {hv} was reviewed by the Founder, {local_date(f['date'])}." if f.get('date') else f"Earlier Version {hv} was reviewed by the Founder.")
+            out = out.replace(' Teacher feedback is welcome.', ' ' + hist + ' Teacher feedback is welcome.')
+        else:
+            out = (tl('Reviewed by the Founder, {0}.').format(local_date(f['date'])) if f.get('date') else tl('Reviewed by the Founder.')) + ' ' + out
     return out
 def candidate_edition(d):
     return bool(d.get('candidate_status'))
@@ -452,8 +470,8 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
                          f'<img src="{E(img_base + c["src"])}" alt="{E(c["alt"])}" loading="lazy">'
                          f'<p>{refs(c["caption"])}</p><p class="ts-credit">{refs(c["credit"])}</p></figure>')
             o.append('</div>')
-        o.append('<h3>' + tl('Support, challenge and access') + '</h3>' + table([tl('Need'), tl('What to offer')], d['support']))
-        o.append('<h3>' + tl('How to assess it') + '</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append('<div class="ts-teacher-after"><h3>' + tl('Support, challenge and access') + '</h3>' + table([tl('Need'), tl('What to offer')], d['support']))
+        o.append('<h3>' + tl('How to assess it') + '</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric') + '</div>')
         o.append(TS_PRINT_CSS)
         o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>' + blocks(d['answers_blocks'], img_base) + '</div>')
     else:

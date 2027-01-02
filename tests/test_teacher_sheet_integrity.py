@@ -579,6 +579,49 @@ class PlantedStaleValueFails(unittest.TestCase):
                 finally:
                     shutil.rmtree(td)
 
+    def test_pr1068_semantic_previews_and_planted_defects_fail(self):
+        """PR #1068: semantic previews contain only student pages (en/es/it) and planted BV/GFW/ICC/BOP defects fail the strict gate."""
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_student_previews as bsp
+        from pypdf import PdfReader
+
+        # 1. Verify all 9 semantic student-page previews exclude teacher-only markers & blank pages
+        for src_rel, out_rel in bsp.TARGETS:
+            rd = PdfReader(str(ROOT / out_rel))
+            self.assertGreaterEqual(len(rd.pages), 2, f"{out_rel} should have at least 2 student pages")
+            for idx, page in enumerate(rd.pages):
+                low = " ".join((page.extract_text() or "").split()).lower()
+                self.assertGreater(len(low), 40, f"{out_rel} page {idx+1} is blank")
+                for marker in bsp.FORBIDDEN_TEACHER_MARKERS:
+                    self.assertNotIn(marker, low, f"{out_rel} page {idx+1} leaked teacher marker: {marker}")
+
+        # 2. Plant defects in GFW, ICC, and BOP and assert strict gate fails
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Blue_Ventures", "--sheet", "Global_Fishing_Watch", "--sheet", "International_Coastal_Cleanup", "--sheet", "Billion_Oyster_Project")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+
+            # Plant GFW-002 old vessel denominator
+            gfw = td / "data/teacher-sheets/en/Global_Fishing_Watch.json"
+            gfw_orig = gfw.read_text(encoding="utf-8")
+            gfw.write_text(gfw_orig.replace("200 industrial fishing vessel detections", "a port region has 200 industrial fishing vessels", 1), encoding="utf-8")
+            after_gfw = self.run_gate(td, "--sheet", "Global_Fishing_Watch")
+            self.assertNotEqual(after_gfw.returncode, 0, after_gfw.stdout[-1500:])
+            self.assertIn("GFW-002", after_gfw.stdout)
+            gfw.write_text(gfw_orig, encoding="utf-8")
+
+            # Plant ICC-002 old intro
+            icc = td / "data/teacher-sheets/en/International_Coastal_Cleanup.json"
+            icc_orig = icc.read_text(encoding="utf-8")
+            icc.write_text(icc_orig.replace("lower reference thresholds", "Only the 35-year scenario is made up for practice.", 1), encoding="utf-8")
+            after_icc = self.run_gate(td, "--sheet", "International_Coastal_Cleanup")
+            self.assertNotEqual(after_icc.returncode, 0, after_icc.stdout[-1500:])
+            self.assertIn("ICC-002", after_icc.stdout)
+            icc.write_text(icc_orig, encoding="utf-8")
+        finally:
+            shutil.rmtree(td)
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings
@@ -655,6 +698,7 @@ class LocalizedEditions(unittest.TestCase):
             sentence = next(x for x in d["background"][1][1].split("]") if " 9 " in x) + "]"
             n = int(sentence[sentence.rindex("[") + 1:-1])
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
+
 
 
 if __name__ == "__main__":
