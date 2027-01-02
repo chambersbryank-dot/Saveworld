@@ -132,7 +132,7 @@
  "prep": [
   "Imprimid las páginas A y B para cada alumno, o proyectadlas. Guardad las páginas de la clave de respuestas hasta que el alumnado haya terminado.",
   "Abrid una vez la página de la NOAA sobre el método de 5 km para poder mostrar la tabla oficial de niveles de alerta [1].",
-  "Opcional: abrid el mapa actual de estrés térmico de NOAA Coral Reef Watch (ver la fuente 2 en Fuentes) para mostrar un ejemplo real al final."
+  "Opcional: abrid el mapa del área de alerta de blanqueamiento de máximo de 7 días de NOAA Coral Reef Watch (ver la fuente 2 en Fuentes) para mostrar un ejemplo real al final. Muestra el nivel de estrés térmico más alto de cada lugar en los últimos siete días, no el nivel de un solo día, y advierte del riesgo de blanqueamiento; no muestra el blanqueamiento observado [1][2]."
  ],
  "short": "Para 30 minutos: saltad Implicar y haced solo las tareas 1 y 2. En dos días: parad después de Explicar y empezad el segundo día con la tarea 2.",
  "support": [
@@ -270,7 +270,7 @@
      "namedate": 1
     },
     {
-     "p": "Datos de práctica: los doce números semanales son valores de práctica inventados para un arrecife imaginario. No son lecturas reales. Las reglas y la tabla de alertas son de la NOAA [1]. Para acortar los cálculos, cada número es el HotSpot de una semana y se suman directamente las semanas que cuentan. El método de la NOAA usa HotSpots diarios, cada uno dividido entre 7 [1]."
+     "p": "Datos de práctica: los doce números semanales son valores de práctica inventados para un arrecife imaginario. No son lecturas reales. Las reglas y la tabla de alertas son de la NOAA [1]. Supuesto del modelo de aula: el HotSpot de cada semana es el mismo los 7 días de esa semana, y el arrecife no tuvo HotSpots de 1 °C o más antes de la semana 1. Así los cálculos son cortos: cada número es el HotSpot de una semana y se suman directamente las semanas que cuentan. El método de la NOAA usa HotSpots diarios, cada uno dividido entre 7 [1]."
     },
     {
      "fig": {
@@ -475,7 +475,7 @@
    "h": "Tabla semana a semana (para la opción de la tabla coloreada)"
   },
   {
-   "p": "Modelo de aula sintético de semana constante (que supone que el HotSpot diario de cada semana se mantiene constante los 7 días), que muestra los criterios de alerta de un solo día para la misma fecha de la tabla de la NOAA en la página B del alumnado, distintos del área de alerta de blanqueamiento de máximo móvil de 7 días de la NOAA y del blanqueamiento observado en el arrecife [1]."
+   "p": "Modelo de aula sintético de semana constante (que supone que el HotSpot diario de cada semana se mantiene constante los 7 días y que no hubo HotSpots de 1 °C o más antes de la semana 1), que muestra los criterios de alerta de un solo día para la misma fecha de la tabla de la NOAA en la página B del alumnado, distintos del área de alerta de blanqueamiento de máximo móvil de 7 días de la NOAA y del blanqueamiento observado en el arrecife [1]."
   },
   {
    "table": {
@@ -573,6 +573,7 @@
  },
  "extension_required": true,
  "lang": "es",
+ "localized_edition": true,
  "slug": "coral-reef-watch-satellite-heat-stress-lesson-es",
  "keywords": [
   "ficha docente",
@@ -608,6 +609,6 @@
    "notes": "Version 2.0 (pilot draft). Later corrections were checked by SI."
   }
  },
- "translated_from_source_sha256": "726c7c0f9dd3ad38b261038b69f11cb92936637a28220e92cd35156d79334752",
+ "translated_from_source_sha256": "8d371fd33ce70aa9d38f5dcb3caf09e70afa14e79a9147f7eb4baaa0d45e0313",
  "translated_from_source_version": "2.2"
 }

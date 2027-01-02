@@ -119,12 +119,27 @@ def git(root, *args, binary=False):
     return p.stdout if binary else p.stdout.decode("utf-8", "replace")
 
 
+# Jan 1, 2027: French writes thousands with a narrow no-break space ("4 320", "440 856 000"), and pdftotext turns that
+# space into a plain one. In a French copy, join such groups with "." (which parse_number already reads as a French
+# thousands mark), so worked equations, answer specs, ledger patterns and parity read them as one number. JSON and Word
+# keep the narrow space itself; in PDF text a plain single space between digit groups is joined only within one line.
+FR_NNBSP = re.compile(r"(?<=\d)[\u202f\u00a0](?=\d{3}(?!\d))")
+FR_GROUPS = re.compile(r"(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d])")
+def fr_thousands(text, pdf=False):
+    text = FR_NNBSP.sub(".", text)
+    if pdf:
+        text = "\n".join(FR_GROUPS.sub(lambda m: m.group(0).replace(" ", "."), l) for l in text.split("\n"))
+    return text
+
+
 # ---------------------------------------------------------------- copies
 class Copy:
     def __init__(self, sheet, edition, kind, path, text, where="main", lang="en"):
         self.sheet, self.edition, self.kind, self.path = sheet, edition, kind, path
         self.where, self.lang = where, lang
         self.raw = text
+        if lang == "fr":
+            text = fr_thousands(text, pdf=kind == "pdf")
         self.text = flat(text)
         self.lines = [flat(l) for l in normalize(text).splitlines()]
 
@@ -1377,7 +1392,8 @@ def run(root, args):
             if not enp.exists():
                 continue
             en_nums = numbers_in("\n".join(json_strings(json.loads(enp.read_text(encoding="utf-8")), [])))
-            tr_nums = numbers_in("\n".join(json_strings(json.loads(pth.read_text(encoding="utf-8")), [])))
+            tr_txt = "\n".join(json_strings(json.loads(pth.read_text(encoding="utf-8")), []))
+            tr_nums = numbers_in(fr_thousands(tr_txt) if lang == "fr" else tr_txt)
             # also accept the rendered translation PDFs/DOCX of this sheet and language
             for c in by_sheet.get(pth.stem, []):
                 if c.lang == lang:

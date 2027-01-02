@@ -1,0 +1,465 @@
+{
+ "title": "Copernicus Marine : comment lire une prévision océanique gratuite ?",
+ "lead": "Une leçon de 60 minutes pour les élèves de 11 à 14 ans (de la 6e à la 4e). Les élèves utilisent les vrais chiffres d’une prévision océanique mondiale gratuite pour calculer la taille d’une grille et des tailles moyennes de téléchargement, et apprennent à distinguer ce que les scientifiques ont mesuré de ce qu’un modèle informatique a calculé.",
+ "glance": [
+  [
+   "Matière",
+   "Sciences de la Terre et de l’Univers (observation et prévision de l’océan), avec des mathématiques (multiplier et diviser de grands nombres, taux et conversions d’unités)"
+  ],
+  [
+   "Âge et niveau",
+   "De 11 à 14 ans (de la 6e à la 4e ; grades 6 à 8 aux États-Unis)"
+  ],
+  [
+   "Durée",
+   "60 minutes en classe, environ 15 minutes de préparation"
+  ],
+  [
+   "Contenu",
+   "Guide de l’enseignant, plan minuté, deux pages élève avec un tableau de chiffres réels, pistes de soutien, grille d’évaluation, corrigé, standards et sources. Versions PDF et Word modifiable."
+  ],
+  [
+   "Matériel",
+   "Tâches des élèves imprimées ou projetées, crayons, calculatrices"
+  ],
+  [
+   "Sécurité",
+   "En classe uniquement. Aucune précaution particulière."
+  ],
+  [
+   "Essai en classe",
+   "Pas encore essayée en classe."
+  ]
+ ],
+ "big_question": "Une prévision océanique gratuite annonce que l’eau sera chaude à 100 mètres de profondeur mardi prochain. Quelqu’un l’a-t-il mesuré, ou un ordinateur l’a-t-il calculé, et la différence compte-t-elle ?",
+ "goals": [
+  "Expliquer ce que fournit le service Copernicus Marine, qui le finance et qui l’exploite.",
+  "Utiliser les chiffres de la grille et de l’utilisation pour calculer des tailles et des moyennes, avec les unités.",
+  "Distinguer ce qui est mesuré de ce qu’un modèle calcule, et dire pourquoi cela compte quand on fait confiance à une prévision."
+ ],
+ "success": [
+  "Je peux dire ce que le service offre gratuitement et pourquoi c’est utile.",
+  "Je peux calculer combien de nombres contient une grille océanique mondiale.",
+  "Je peux classer des affirmations en « mesuré » et « calculé par un modèle »."
+ ],
+ "background": [
+  [
+   "Ce qu’est le service",
+   "Le service Copernicus Marine est le volet marin du programme Copernicus de l’Union européenne. Il fournit gratuitement des informations scientifiques en accès libre sur l’océan physique, la glace de mer et la biogéochimie de l’océan, à l’échelle mondiale et régionale [2]. La Commission européenne le finance et Mercator Ocean International l’exploite [2]."
+  ],
+  [
+   "Son utilisation",
+   "Un rapport daté du 28 avril 2026 indique qu’en 2025 le site web a reçu plus de 1,6 million de visites, et que les utilisateurs ont téléchargé près de 15 000 téraoctets de données et effectué plus de 11 milliards de requêtes [1]. Le rapport présente les visites, les téléchargements et les requêtes comme des comptages séparés [1]."
+  ],
+  [
+   "Un produit : la prévision océanique mondiale",
+   "Un produit, le Global Ocean Physics Analysis and Forecast, donne une prévision à 10 jours de la température, de la salinité et des courants de l’océan en 3D, ainsi que du niveau de la mer, de la profondeur de la couche de mélange et de la glace de mer, mise à jour chaque jour [3][4]. Ses pas de grille sont de 1/12 de degré, que les sources notent 1/12° (l’espacement physique varie avec la latitude ; ~8 km vers 30° de latitude), et il compte 50 niveaux de profondeur, de la surface jusqu’à 5 500 m selon la page du produit [3][4]. Une archive glissante de deux ans est disponible [4]."
+  ],
+  [
+   "Mesuré ou calculé",
+   "La page du produit indique comme source des modèles numériques, et liste les observations introduites dans le modèle (assimilation de données) : le niveau de la mer, la température de surface de la mer, les profils de température et de salinité mesurés sur place, et la concentration ou l’épaisseur de la glace de mer [3]. La prévision est donc un calcul qui part de mesures réelles et reste proche d’elles. Demandez-vous toujours quelle partie d’un nombre a été mesurée et quelle partie a été calculée."
+  ]
+ ],
+ "words": [
+  [
+   "prévision",
+   "Une estimation faite par ordinateur de ce que seront les conditions de l’océan dans le futur.",
+   "[3]"
+  ],
+  [
+   "modèle numérique",
+   "Un programme informatique qui calcule l’état de l’océan en des points d’une grille.",
+   "[3]"
+  ],
+  [
+   "assimilation de données",
+   "Introduire des mesures réelles dans un modèle pour qu’il reste proche de ce qui a été observé.",
+   "[3]"
+  ],
+  [
+   "grille",
+   "Des points régulièrement espacés où un modèle donne une valeur. Ici, tous les 1/12 de degré.",
+   "[3][4]"
+  ],
+  [
+   "téraoctet",
+   "Une unité de taille de données. 1 téraoctet vaut 1 000 gigaoctets, soit 1 000 000 mégaoctets.",
+   ""
+  ]
+ ],
+ "mistakes": [
+  "Prendre une prévision pour une mesure. La page du produit indique des modèles numériques comme type de source [3].",
+  "Diviser les requêtes par les visites comme si chaque requête venait d’une visite du site. Le rapport les compte séparément et ne dit pas comment elles sont liées [1].",
+  "Lire 1/12° comme « 1/12 de kilomètre ». L’unité est 1/12° de latitude ou de longitude ; l’espacement physique varie avec la latitude (~9,26 km en latitude et ~9,26 × cos(latitude) km en longitude, soit ~8 km vers ~30° de latitude, et non ~8 km partout) [3][4].",
+  "Croire qu’une taille moyenne de téléchargement dit ce que télécharge une requête typique. Une moyenne peut cacher quelques très gros téléchargements."
+ ],
+ "prereq": "Multiplier et diviser des nombres entiers et décimaux, convertir des unités et lire un court tableau.",
+ "plan": [
+  [
+   "Engager",
+   "7",
+   "Posez la grande question. Montrez les chiffres d’utilisation de 2025 et demandez ce que pourrait être un « téraoctet ».",
+   "Les élèves devinent qui utilise une prévision océanique gratuite et pourquoi."
+  ],
+  [
+   "Explorer",
+   "15",
+   "Distribuez la tâche 1. Les élèves calculent le téléchargement moyen par requête et par visite.",
+   "Les binômes comparent leurs réponses. Preuve : calculs terminés."
+  ],
+  [
+   "Expliquer",
+   "10",
+   "Présentez le service et le produit de prévision [1][2][3]. Dessinez une grille au tableau : 12 pas par degré.",
+   "Les élèves expliquent avec leurs mots ce qu’est une grille et ce que veut dire « assimilation »."
+  ],
+  [
+   "Approfondir",
+   "16",
+   "Donnez la tâche 2 (calculs sur la grille) et la tâche 3 (mesuré ou calculé ?).",
+   "Les élèves calculent la taille de la grille, puis classent les affirmations et justifient chacune."
+  ],
+  [
+   "Évaluer",
+   "12",
+   "Donnez la tâche de sortie. Revenez à la grande question.",
+   "Les élèves écrivent une affirmation avec deux nombres sourcés et une limite."
+  ]
+ ],
+ "prep": [
+  "Imprimez les pages élève A et B pour chaque élève, ou projetez-les. Gardez les pages du corrigé jusqu’à ce que les élèves aient terminé.",
+  "Ouvrez une fois la page du produit [3]. Elle indique la grille, les niveaux et les observations introduites dans le modèle."
+ ],
+ "short": "Pour une version de 30 minutes, faites la tâche 1 et la tâche de sortie. Pour l’étendre sur deux leçons, ajoutez une séance où les élèves dessinent une affiche montrant comment une mesure devient une prévision.",
+ "support": [
+  [
+   "Besoin de plus de soutien",
+   "Donnez la multiplication déjà posée avec les nombres remplis et autorisez la calculatrice. Proposez le début de phrase : « Un modèle est différent d’une mesure parce que… »."
+  ],
+  [
+   "Prêt pour plus de défi",
+   "Vérifiez la grille vous-même : (2 041 − 1) ÷ 12 = 170 degrés de latitude, et la page du produit donne une plage de latitude de −80° à 90°, soit aussi 170 degrés [3][4]. Expliquez pourquoi une grille de 2 041 lignes couvre 2 040 pas, comme une clôture de 2 041 poteaux a 2 040 intervalles."
+  ],
+  [
+   "Élèves allophones",
+   "Enseignez à l’avance prévision, océan, grille, mesure et modèle avec des images. Acceptez les schémas légendés et les réponses courtes."
+  ],
+  [
+   "Façons de montrer ses apprentissages",
+   "Réponse écrite, explication orale d’une minute, ou croquis légendé avec une phrase. Tous utilisent la même grille d’évaluation."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Critère",
+   "Très bien (3)",
+   "Acquis (2)",
+   "En cours (1)"
+  ],
+  "rows": [
+   [
+    "Calculs de taux et d’unités",
+    "Conversion d’unités, moyenne et raisonnement « strictement inférieur à la valeur de référence non arrondie » corrects, avec les unités.",
+    "Une erreur dans les étapes.",
+    "Méthode absente."
+   ],
+   [
+    "Calculs sur la grille",
+    "Colonnes, points par niveau et nombre total de valeurs corrects, et limite de l’espacement moyen énoncée.",
+    "Une erreur.",
+    "Méthode absente."
+   ],
+   [
+    "Mesuré ou calculé",
+    "Classe les quatre affirmations et explique pourquoi les mesures aident.",
+    "Classe trois ou quatre affirmations sans expliquer.",
+    "Classement absent."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Le service contribue à la sécurité maritime et au développement des énergies marines renouvelables, et ses données et prévisions sont gratuites pour tous [2]. Les marins, les pêcheurs et les gestionnaires du littoral peuvent utiliser les mêmes informations ouvertes que les scientifiques.",
+  "nature": "Les informations du service soutiennent la protection du milieu marin, le suivi du climat et le suivi de la pollution [2]. Un océan que l’on peut voir et prévoir est un océan dont on peut prendre soin."
+ },
+ "alignment": [
+  [
+   "CCSS 6.RP.A.3",
+   "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+   "Fort",
+   "Tâche 1 (taux, conversions d’unités et moyennes)."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Fort",
+   "Tâches 1 et 2 (lire le tableau et le transformer en nombres)."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fort",
+   "La tâche de sortie demande deux faits sourcés."
+  ],
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Partiel",
+   "Couvert : comment un vrai service surveille l’océan et partage ce qu’il trouve. Non couvert : les élèves conçoivent et testent leur propre méthode de surveillance."
+  ]
+ ],
+ "alignment_note": "Fort signifie un objectif principal de la leçon. Partiel signifie qu’une partie seulement du standard est traitée, et le tableau dit laquelle. Le texte des standards est cité en anglais, d’après nextgenscience.org et thecorestandards.org [5][6][7].",
+ "sources": [
+  [
+   "Copernicus Marine User Uptake in 2025: Growth, Reach and Real-World Impact (28 April 2026)",
+   "Copernicus Marine Service, Mercator Ocean International",
+   "https://marine.copernicus.eu/news/copernicus-marine-user-uptake-2025",
+   "Faits sur le service cités fidèlement"
+  ],
+  [
+   "About",
+   "Copernicus Marine Service",
+   "https://marine.copernicus.eu/about",
+   "Faits sur le service cités fidèlement"
+  ],
+  [
+   "Global Ocean Physics Analysis and Forecast (product GLOBAL_ANALYSISFORECAST_PHY_001_024)",
+   "Copernicus Marine Service",
+   "https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_PHY_001_024/description",
+   "Faits sur le produit cités fidèlement"
+  ],
+  [
+   "Product User Manual for GLOBAL_ANALYSISFORECAST_PHY_001_024, Issue 2.4 (July 2026)",
+   "Copernicus Marine Service",
+   "https://documentation.marine.copernicus.eu/PUM/CMEMS-GLO-PUM-001-024.pdf",
+   "Faits sur le produit cités fidèlement"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Texte du standard cité pour l’alignement"
+  ],
+  [
+   "Common Core State Standards: English Language Arts, Science and Technical Subjects, Grades 6-8 (RST.6-8.1, RST.6-8.7, RST.6-8.8)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/ELA-Literacy/RST/6-8/",
+   "Texte du standard cité pour l’alignement"
+  ],
+  [
+   "Common Core State Standards: Mathematics, Grade 6, Ratios and Proportional Relationships (6.RP.A.3)",
+   "Common Core State Standards Initiative",
+   "https://www.thecorestandards.org/Math/Content/6/RP/",
+   "Texte du standard cité pour l’alignement"
+  ]
+ ],
+ "site_links": [
+  [
+   "Service Copernicus Marine : la page de la leçon, avec ses cinq questions (qui, quoi, quand, où, pourquoi) et ses sources",
+   "fr/Copernicus_Marine.html"
+  ]
+ ],
+ "further": "Pour les enseignants : la page du produit et le manuel [3][4] listent chaque variable et chaque jeu de données. Deux détails diffèrent légèrement d’une page à l’autre : la page du produit donne une plage de latitude de −80° à 90°, tandis que le tableau récapitulatif du manuel indique 89°S à 90°N, et la page du produit donne une plage de profondeur de 0 à 5 500 m, alors qu’un extrait de recherche du document qualité du service décrit 0 à 5 000 m. Cette fiche utilise la page du produit et la taille de grille du manuel, et n’utilise pas les chiffres du document qualité, que cette fiche n’a pas ouvert. Le service publie aussi un Quality Information Document ; lisez-le avant de dire aux élèves à quel point une prévision est précise.",
+ "page": "Copernicus_Marine.html",
+ "version": "2.1",
+ "sources_checked": "6 décembre 2026",
+ "plan_minutes": 60,
+ "extension_required": true,
+ "student_pages": [
+  {
+   "title": "Page élève A : le service en chiffres",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Tous les nombres du tableau viennent des sources entre crochets. La tâche 3 utilise des affirmations d’entraînement inventées, signalées comme telles."
+    },
+    {
+     "table": {
+      "head": [
+       "Fait",
+       "Nombre",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Visites du site web en 2025",
+        "plus de 1,6 million",
+        "[1]"
+       ],
+       [
+        "Données téléchargées en 2025",
+        "près de 15 000 téraoctets",
+        "[1]"
+       ],
+       [
+        "Requêtes de données en 2025",
+        "plus de 11 milliards",
+        "[1]"
+       ],
+       [
+        "Pas de grille par degré, prévision mondiale",
+        "12 (1/12 de degré)",
+        "[3][4]"
+       ],
+       [
+        "Taille de la grille régulière de sortie (colonnes × lignes)",
+        "4 320 × 2 041",
+        "[4]"
+       ],
+       [
+        "Niveaux de profondeur",
+        "50, de 0 à 5 500 m",
+        "[3]"
+       ],
+       [
+        "Durée de la prévision",
+        "10 jours, mise à jour chaque jour",
+        "[3][4]"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tâche 1 : quelle est la taille d’un téléchargement moyen ?"
+    },
+    {
+     "ol": [
+      "Convertissez 15 000 téraoctets en mégaoctets (1 téraoctet = 1 000 000 mégaoctets). Divisez ensuite par 11 milliards de requêtes pour trouver le téléchargement moyen par requête.",
+      "Le rapport dit « près de » 15 000 téraoctets et « plus de » 11 milliards de requêtes. La vraie moyenne est-elle supérieure ou inférieure à la valeur de référence non arrondie ? Expliquez.",
+      "Divisez 11 milliards de requêtes par 1,6 million de visites. Pourquoi ne faut-il pas dire « chaque visite a fait autant de requêtes » ?"
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tâche 2 : la grille de prévision"
+    },
+    {
+     "ol": [
+      "Il y a 360 degrés autour du globe et 12 pas de grille par degré. Combien de colonnes de grille cela fait-il ? Est-ce que cela correspond au tableau ?",
+      "Multipliez les colonnes par les lignes (4 320 × 2 041) pour trouver le nombre de points de grille dans un niveau.",
+      "Multipliez par les 50 niveaux. Combien de valeurs une variable 3D, comme la température, contient-elle à un instant donné ? Écrivez la réponse en lettres.",
+      "Les niveaux vont de 0 à 5 500 m. Quel est l’espacement moyen entre les niveaux ? Les sources ne disent pas si l’espacement est régulier : dites ce que votre réponse vous apprend et ce qu’elle ne vous apprend pas."
+     ]
+    },
+    {
+     "writing": 3
+    }
+   ]
+  },
+  {
+   "title": "Page élève B : mesuré ou calculé, et la grande question",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Tâche 3 : mesuré ou calculé ?"
+    },
+    {
+     "ol": [
+      "Affirmations d’entraînement (inventées pour cette leçon). Écrivez M pour mesuré ou C pour calculé par un modèle : (A) « Un flotteur a relevé 4,5 °C à 1 000 m. » (B) « La prévision indique un courant de surface de 0,5 m/s dans cinq jours. » (C) « Un satellite a mesuré la température de surface de la mer ce matin. » (D) « Le niveau de la mer prévu pour demain en un point de grille. »",
+      "La page du produit liste le niveau de la mer, la température de surface de la mer et les profils mesurés sur place parmi les observations introduites dans le modèle [3]. Pourquoi introduire des mesures aiderait-il une prévision ?",
+      "Un pêcheur demande si la prévision à 10 jours est aussi fiable que celle de demain. Que lui diriez-vous, et de quelles informations auriez-vous besoin avant de décider ?"
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tâche de sortie : répondre à la grande question"
+    },
+    {
+     "ol": [
+      "Écrivez une affirmation pour dire si une prévision de ce service est une mesure ou un calcul. Incluez deux nombres avec leurs numéros de source, une limite et une phrase de raisonnement."
+     ]
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Pour l’enseignant uniquement. Gardez les pages du corrigé quand vous distribuez les pages élève."
+  },
+  {
+   "h": "Tâche 1"
+  },
+  {
+   "ol": [
+    "15 000 × 1 000 000 = 15 000 000 000 mégaoctets. 15 000 000 000 ÷ 11 000 000 000 ≈ 1,36 mégaoctet par requête.",
+    "Inférieure à la valeur de référence non arrondie d’environ 1,3636 mégaoctet par requête. Le rapport dit « près de » 15 000 téraoctets, donc le vrai total est inférieur à 15 000, et « plus de » 11 milliards de requêtes, donc le vrai nombre est supérieur à 11 milliards [1]. Un total plus petit divisé par un nombre plus grand est strictement inférieur à cette valeur non arrondie. Il n’est pas forcément inférieur au 1,36 arrondi, ni forcément juste un peu inférieur.",
+    "11 000 000 000 ÷ 1 600 000 ≈ 6 875. Le rapport présente les visites et les requêtes comme des comptages séparés et ne dit pas que chaque requête vient d’une visite du site [1] : la division ne décrit donc pas une visite."
+   ]
+  },
+  {
+   "h": "Tâche 2"
+  },
+  {
+   "ol": [
+    "360 × 12 = 4 320 colonnes, ce qui correspond au tableau [4].",
+    "4 320 × 2 041 = 8 817 120, soit environ 8,8 millions de points par niveau.",
+    "8 817 120 × 50 = 440 856 000 (environ 441 millions) emplacements possibles de la grille 3D, et non des observations de l’océan, car les cellules de terre et de fond marin sont masquées.",
+    "Dans un modèle hypothétique à espacement régulier, avec 50 niveaux de profondeur incluant les deux extrémités (0 m et 5 500 m), il y a 50 − 1 = 49 intervalles, donc 5 500 ÷ 49 ≈ 112,24 m en moyenne. Ce n’est qu’une moyenne : les sources ne disent pas que les niveaux sont régulièrement espacés, donc cela ne donne pas l’espacement à une profondeur précise."
+   ]
+  },
+  {
+   "h": "Tâche 3"
+  },
+  {
+   "ol": [
+    "A : M. B : C. C : M. D : C.",
+    "Les mesures maintiennent le calcul proche de ce qui se passe vraiment, pour que les erreurs ne grandissent pas sans contrôle. Les sources listent les données d’entrée mais ne donnent pas de chiffres de précision, donc la leçon ne dit pas de combien la prévision s’améliore.",
+    "Une bonne réponse dit que les prévisions sont en général moins sûres à plus long terme, que ces sources ne donnent pas de chiffres de précision pour le 10e jour par rapport au 1er, et que le pêcheur devrait consulter les documents qualité du service ou voir comment les prévisions passées se comparaient aux mesures."
+   ]
+  },
+  {
+   "h": "Tâche de sortie (bonne réponse)"
+  },
+  {
+   "p": "Une prévision de ce service est surtout un calcul maintenu proche de mesures réelles. La page du produit indique comme source des modèles numériques et liste les observations qui y sont introduites, comme la température de surface de la mer et les profils mesurés sur place [3], et la grille contient 440 856 000 emplacements possibles de la grille 3D (et non des observations de l’océan) pour une seule variable 3D, bien plus que ce que l’on pourrait mesurer directement. Une limite : ces sources ne disent pas quelle est la précision de la prévision à 10 jours, donc un utilisateur devrait consulter les documents qualité avant de s’y fier."
+  }
+ ],
+ "rubric_intro": "Notez chaque ligne de 1 à 3. Utilisez les lignes comme guide de discussion, pas comme une note pour toute la leçon.",
+ "design": "Conçue à rebours à partir des objectifs (Understanding by Design). Enseignée en cinq étapes (modèle 5E). Le soutien et le défi suivent les lignes directrices CAST de la conception universelle de l’apprentissage (UDL). Le contraste du texte respecte le niveau AA des WCAG 2.2.",
+ "endorse_note": "Cette fiche n’a pas été revue ni approuvée par le service Copernicus Marine, Mercator Ocean International, l’Union européenne, ni par les organisations NGSS ou Common Core.",
+ "extension": {
+  "notes": "Facultatif, après la tâche de sortie : laissez les élèves ouvrir l’un des visualiseurs de données gratuits listés sur la page d’accueil de Copernicus Marine et trouver une carte de la température de surface de la mer ou des courants océaniques. Demandez : cette carte est-elle une mesure ou une prévision, et comment le savoir ?",
+  "line": "Page d’accueil du service Copernicus Marine, avec ses visualiseurs de données gratuits pour débutants et experts. Pour le prolongement facultatif du plan de la leçon.",
+  "url": "https://marine.copernicus.eu/"
+ },
+ "review_required": [
+  "fact_check",
+  "curriculum",
+  "founder"
+ ],
+ "lang": "fr",
+ "slug": "copernicus-marine-ocean-forecast-grid-lesson-fr",
+ "keywords": [
+  "fiche enseignant",
+  "plan de leçon",
+  "collège",
+  "11-14 ans",
+  "leçon de 60 minutes",
+  "Copernicus Marine",
+  "prévision océanique",
+  "modèles numériques",
+  "océanographie",
+  "grands nombres",
+  "NGSS",
+  "Common Core"
+ ],
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "review": {},
+ "candidate_status": {
+  "status": "candidate under review",
+  "display": "Édition candidate en cours de relecture. Non validée ni publiée. L’approbation du 29 décembre 2026 s’applique à l’édition anglaise 2.1, pas à cette traduction."
+ },
+ "translated_from_source_sha256": "2baef8b6c3ae0008fde07b172a603726ea8a892431188e497bb69eb93e3fc769",
+ "translated_from_source_version": "2.1"
+}

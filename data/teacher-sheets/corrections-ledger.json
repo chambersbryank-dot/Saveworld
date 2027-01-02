@@ -112,6 +112,36 @@
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
      "edition": "tes-it-docx",
      "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
@@ -121,8 +151,8 @@
     "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
     "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
     "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "OpenStuff": "pending (Chief of Staff): the Hebrew item (?p=25230) is still in moderation and was not public on Jan 1, 2027, so its file could not be checked. Once it can be opened, compare it with docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf (sha256 67fe898938c5ed4e6825f16517915ae3d73984e79c5641a586441821605b8448) and replace it if it differs. Not contacted.",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf (sha256 54ad796f0f262e53699fea073519fe89d7ed36ccc1492c4e26b59cd7cac69a65) and replace it if it differs. Not contacted.",
     "Tes": "replaced: 2026-12-30 HST, Tes 13743418 (https://www.tes.com/teaching-resource/resource-13743418); PDF 1022.87 KB (md5 efae8a01a80ccb196437c0d02f714617) and DOCX 21.42 KB (md5 d1221b169528a57863130982205b949c) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
     "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
     "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
@@ -658,88 +688,144 @@
     "using weekly values here gives the same idea in fewer steps",
     "استخدام القيم الأسبوعية هنا يعطي الفكرة نفسها",
     "usar aquí valores semanales da la misma idea",
-    "usare qui valori settimanali"
+    "usare qui valori settimanali",
+    "current heat-stress map",
+    "خريطة الإجهاد الحراري الحالية",
+    "mapa actual de estrés térmico",
+    "attuale mappa dello stress termico",
+    "carte actuelle du stress thermique",
+    "מפת עקת החום הנוכחית"
    ],
    "fixed_patterns": [
     "Classroom model assumption",
     "نموذج صفّي",
-    "single-day"
+    "single-day",
+    "Hypothèse du modèle de classe",
+    "הנחת המודל הכיתתי",
+    "Supuesto del modelo de aula",
+    "Ipotesi del modello didattico",
+    "افتراض النموذج الصّ?فّ?ي"
    ],
    "copies": [
     {
      "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
      "edition": "English source v2.1",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
      "edition": "English Tes overlay",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
      "edition": "Arabic source",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
      "edition": "English site PDF",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
      "edition": "English Tes PDF",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
      "edition": "Arabic PDF",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
      "edition": "Spanish PDF (unmerged PR #793)",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
      "edition": "Italian PDF (unmerged PR #792)",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
      "edition": "json-es",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
      "edition": "tes-es-docx",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
      "edition": "json-it",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
      "edition": "tes-it-docx",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
+    },
+    {
+     "path": "Coral_Reef_Watch.html",
+     "edition": "English site page, For Teachers block",
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
+    },
+    {
+     "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.docx",
+     "edition": "English Tes Word",
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
+    },
+    {
+     "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.docx",
+     "edition": "Arabic Word",
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Coral_Reef_Watch.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Coral_Reef_Watch.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
-    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
-    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
+    "source": "fix in this PR (claude/coral-reef-watch-fr-he, open); earlier: fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3); the released_pdf_sha256 in the English source still names the old file, so the site PDF stays on an indexing hold until a reviewer records the new hash. Not contacted. Before this PR: replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
     "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
-    "MERLOT": "replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
-    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
-    "eduki": "replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
-    "Tes": "replaced: 2026-12-30 HST, Tes 13730837 (https://www.tes.com/teaching-resource/resource-13730837); PDF 1.08 MB (md5 73570a9cc5606822b12a3311b6b331d8) and DOCX 58.26 KB (md5 018a66b111317ee285e5055923d04ad1) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
-    "Internet Archive": "replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
-    "Arab Educators": "pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
-    "QUBES": "replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
+    "MERLOT": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with nothing to upload: the listing links to the live site PDF, which changes when the site is deployed; re-check the live md5 against assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
+    "Zenodo": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with a new version holding the rebuilt EN Tes PDF docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf (sha256 529c1b079b6bece59a6385822142558f7d47cb6a5cc4d3ef7d4b449085d37a82), ES PDF docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf (sha256 3b44217474e4ce689e0f520f07234b1debaa730b7e98c969299a3b86a451491e) and AR PDF docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf (sha256 142d0338161f710a8c19fd06ef326333aa3c1a07f89caf225c96766d0203e807). Not contacted. Before this PR: replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
+    "eduki": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt IT PDF docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf (sha256 2b378cd147021f1d477c5df9151f007d904dd9647008b38a9b7ad495f11924ab) and DOCX, and ES PDF docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf (sha256 3b44217474e4ce689e0f520f07234b1debaa730b7e98c969299a3b86a451491e) and DOCX. Not contacted. Before this PR: replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "link listing, no hosted file: Hebrew item 25226 links to savingplanets.com/he/Coral_Reef_Watch.html. Nothing to upload. If Chief of Staff later adds the Hebrew PDF from this PR there, use docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.pdf (sha256 e3469200be1aaea71024b68a4e5a5318d1a8ee744059304259aec4c43cf1a516). Before this PR: replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.pdf (sha256 ee613662185971350da52fc11e12c1e7764bfe7474dd5e6c0574456d374527a1) and replace it if it differs. Not contacted.",
+    "Tes": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt EN Tes PDF docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf (sha256 529c1b079b6bece59a6385822142558f7d47cb6a5cc4d3ef7d4b449085d37a82) and DOCX (Tes replacement waits for Bryan's go-ahead). Not contacted. Before this PR: replaced: 2026-12-30 HST, Tes 13730837 (https://www.tes.com/teaching-resource/resource-13730837); PDF 1.08 MB (md5 73570a9cc5606822b12a3311b6b331d8) and DOCX 58.26 KB (md5 018a66b111317ee285e5055923d04ad1) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
+    "Internet Archive": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt AR PDF docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf (sha256 142d0338161f710a8c19fd06ef326333aa3c1a07f89caf225c96766d0203e807); the account cannot replace files itself, so this still needs the drafted email Bryan sends. Not contacted. Before this PR: pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
+    "QUBES": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with a new version holding the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
    },
    "status": "open"
   },
@@ -1442,6 +1528,36 @@
      "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
      "edition": "tes-it-docx",
      "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
@@ -1451,8 +1567,8 @@
     "MERLOT": "replaced (link listing): MERLOT 824242467 links to the live savingplanets.com PDF, which is the corrected file (md5 8e23bb84b1932043ecb7eee15b9eb73b); checked Dec 29, 2026. Optional: description metadata is stale (says \"11 pages\" and \"version 2.1, draft for review\"; live PDF is 9 pages, approved Dec 29, 2026)",
     "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 efae8a01a80ccb196437c0d02f714617; ES PDF md5 3c333d256d2c32c856346e5252662ef6; AR PDF md5 e4da292943bfd23f4a9f736057f9a686",
     "eduki": "replaced: IT 2642259 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 e7b480fb8ef15ff1f1215787bf3521c6, 9 pages; A4 DOCX md5 98b174eb5d8eb6299ca70e0bc58ba525); verified about 1:57 PM HST; ES 2642459 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 794182bb223c276c40ef6cf2368d4174, 9 pages; A4 DOCX md5 1b7abe331a1e68ffe0b27c7a5079a2d9); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "not published: Hebrew item still pending OpenStuff approval (TRACKER_MIRROR.md row 90); nothing to replace until it is published",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
+    "OpenStuff": "pending (Chief of Staff): the Hebrew item (?p=25230) is still in moderation and was not public on Jan 1, 2027, so its file could not be checked. Once it can be opened, compare it with docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf (sha256 67fe898938c5ed4e6825f16517915ae3d73984e79c5641a586441821605b8448) and replace it if it differs. Not contacted.",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf (sha256 54ad796f0f262e53699fea073519fe89d7ed36ccc1492c4e26b59cd7cac69a65) and replace it if it differs. Not contacted.",
     "Tes": "replaced: 2026-12-30 HST, Tes 13743418 (https://www.tes.com/teaching-resource/resource-13743418); PDF 1022.87 KB (md5 efae8a01a80ccb196437c0d02f714617) and DOCX 21.42 KB (md5 d1221b169528a57863130982205b949c) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
     "Internet Archive": "replaced: https://archive.org/details/saving-planets-copernicus-marine-teacher-sheet (EN site PDF) md5 8e23bb84b1932043ecb7eee15b9eb73b. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
     "Arab Educators": "pending: Arabic resource 51 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it"
@@ -1489,7 +1605,12 @@
     "using weekly values here gives the same idea"
    ],
    "fixed_patterns": [
-    "Classroom model assumption"
+    "Classroom model assumption",
+    "Hypothèse du modèle de classe",
+    "הנחת המודל הכיתתי",
+    "Supuesto del modelo de aula",
+    "Ipotesi del modello didattico",
+    "افتراض النموذج الصّ?فّ?ي"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
@@ -1497,92 +1618,122 @@
     {
      "path": "data/teacher-sheets/en/Coral_Reef_Watch.json",
      "edition": "json-en",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/ar/Coral_Reef_Watch.json",
      "edition": "json-ar",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/tes/Coral_Reef_Watch.json",
      "edition": "json-tes-overlay",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf",
      "edition": "site-pdf-en",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.docx",
      "edition": "tes-ar-docx",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf",
      "edition": "tes-ar",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.docx",
      "edition": "tes-en-docx",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf",
      "edition": "tes-en",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "Coral_Reef_Watch.html",
      "edition": "site-html-en",
-     "status": "fixed in PR #975 (merged and deployed; live site PDF verified Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
      "edition": "tes-es (origin/claude/es-teacher-sheets@dd4fcf8658)",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
      "edition": "tes-it (origin/claude/it-teacher-sheets@7460ad69f3)",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
      "edition": "json-es",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
      "edition": "tes-es-docx",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
      "edition": "json-it",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
     },
     {
      "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
      "edition": "tes-it-docx",
-     "status": "fixed in repo on main by PR cos/es-it-flagship-corrections (ES/IT editions regenerated from the current English source); outside-host replacements recorded per host below (Dec 29, 2026)"
+     "status": "fixed in this PR (English 2.2 now states the classroom model assumption and names NOAA's 7-day maximum Bleaching Alert Area map, which shows bleaching risk, not observed bleaching; every edition rebuilt from it, pending merge); host replacement pending (Chief of Staff). Earlier status said fixed in PR #975, but the generic map wording and the unstated no-earlier-heat assumption were still on main on Jan 1, 2027"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Coral_Reef_Watch.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Coral_Reef_Watch.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.2, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
-    "source": "fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
-    "site": "replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
+    "source": "fix in this PR (claude/coral-reef-watch-fr-he, open); earlier: fixed on main (PR #975 merged Dec 29, 2026; ES/IT editions merged in PR #985)",
+    "site": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3); the released_pdf_sha256 in the English source still names the old file, so the site PDF stays on an indexing hold until a reviewer records the new hash. Not contacted. Before this PR: replaced: live https://www.savingplanets.com/assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf md5 7634fc24c35b71bcb9ae1fdd88710efe matches main (verified Dec 29, 2026)",
     "OER Commons": "not listed: TRACKER_MIRROR.md has no OER Commons teacher-sheet rows for this sheet",
-    "MERLOT": "replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
-    "Zenodo": "replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
-    "eduki": "replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
-    "OpenStuff": "replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
-    "jenseigne.fr": "not published: French sheet pending moderation (TRACKER_MIRROR.md row 89); nothing to replace until it is published",
-    "Tes": "replaced: 2026-12-30 HST, Tes 13730837 (https://www.tes.com/teaching-resource/resource-13730837); PDF 1.08 MB (md5 73570a9cc5606822b12a3311b6b331d8) and DOCX 58.26 KB (md5 018a66b111317ee285e5055923d04ad1) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
-    "Internet Archive": "replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
-    "Arab Educators": "pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
-    "QUBES": "replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
+    "MERLOT": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with nothing to upload: the listing links to the live site PDF, which changes when the site is deployed; re-check the live md5 against assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced (link listing): MERLOT 824242261 links to the live savingplanets.com PDF, which is the corrected file (md5 7634fc24c35b71bcb9ae1fdd88710efe); checked Dec 29, 2026",
+    "Zenodo": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with a new version holding the rebuilt EN Tes PDF docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf (sha256 529c1b079b6bece59a6385822142558f7d47cb6a5cc4d3ef7d4b449085d37a82), ES PDF docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf (sha256 3b44217474e4ce689e0f520f07234b1debaa730b7e98c969299a3b86a451491e) and AR PDF docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf (sha256 142d0338161f710a8c19fd06ef326333aa3c1a07f89caf225c96766d0203e807). Not contacted. Before this PR: replaced: https://zenodo.org/records/25772097 (DOI 10.5281/zenodo.25772097), new version v2 of record 25398362; 12 PDFs (EN Tes, ES, AR for the four flagship sheets), all md5-verified. This sheet: EN Tes PDF md5 73570a9cc5606822b12a3311b6b331d8; ES PDF md5 f4a4665b510dbf46498b47b59c30fd11; AR PDF md5 0c48a051b412987d9440ab4b9d3dd010",
+    "eduki": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt IT PDF docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf (sha256 2b378cd147021f1d477c5df9151f007d904dd9647008b38a9b7ad495f11924ab) and DOCX, and ES PDF docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf (sha256 3b44217474e4ce689e0f520f07234b1debaa730b7e98c969299a3b86a451491e) and DOCX. Not contacted. Before this PR: replaced: IT 2642345 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 72cf69bde723029768c892c638690d6f, 11 pages; A4 DOCX md5 c5f04e6cde255e759c857c5d05491c24); preview blur now set to page 8 (answer key start); verified about 1:57 PM HST; ES 2642483 A4 PDF and A4 DOCX uploaded and verified in the editor, still published and free, CC BY-SA kept (A4 PDF md5 315385758032783c43d659a647c00efc, 11 pages; A4 DOCX md5 356a1bc18bf5df06635a0d2b48286d38); verified about 2:09 PM HST. The US Letter PDF and DOCX uploaded earlier on Dec 29, 2026 were superseded by these A4 editions and removed from the listing. Dec 29, 2026",
+    "OpenStuff": "link listing, no hosted file: Hebrew item 25226 links to savingplanets.com/he/Coral_Reef_Watch.html. Nothing to upload. If Chief of Staff later adds the Hebrew PDF from this PR there, use docs/tes/he/coral-reef-watch-satellite-heat-stress-lesson-he.pdf (sha256 e3469200be1aaea71024b68a4e5a5318d1a8ee744059304259aec4c43cf1a516). Before this PR: replaced (link listing, no hosted file): Hebrew Coral Reef Watch 25226 https://openstuff.co.il/25226/ credit changed from CC BY-NC-SA 4.0 to CC BY-SA 4.0; live, verified Dec 29, 2026, 1:31 PM HST (link unchanged: savingplanets.com/he/Coral_Reef_Watch.html?sheet=1)",
+    "jenseigne.fr": "pending (Chief of Staff): the French item is still in moderation (no public address known on Jan 1, 2027), so its file could not be checked. Once it can be opened, compare it with docs/tes/fr/coral-reef-watch-satellite-heat-stress-lesson-fr.pdf (sha256 ee613662185971350da52fc11e12c1e7764bfe7474dd5e6c0574456d374527a1) and replace it if it differs. Not contacted.",
+    "Tes": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt EN Tes PDF docs/tes/coral-reef-watch-satellite-heat-stress-lesson.pdf (sha256 529c1b079b6bece59a6385822142558f7d47cb6a5cc4d3ef7d4b449085d37a82) and DOCX (Tes replacement waits for Bryan's go-ahead). Not contacted. Before this PR: replaced: 2026-12-30 HST, Tes 13730837 (https://www.tes.com/teaching-resource/resource-13730837); PDF 1.08 MB (md5 73570a9cc5606822b12a3311b6b331d8) and DOCX 58.26 KB (md5 018a66b111317ee285e5055923d04ad1) from main, uploaded with Bryan's go-ahead Dec 30, 2026, 10:32 PM HST; verified in the browser Dec 30, 2026 HST. Tes page shows last updated 31 December 2026 (UK date). Title and cover unchanged.",
+    "Internet Archive": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced: https://archive.org/details/saving-planets-coral-reef-watch-teacher-sheet (EN site PDF) md5 7634fc24c35b71bcb9ae1fdd88710efe. md5 re-checked against the Internet Archive metadata API Dec 29, 2026",
+    "Arab Educators": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with the rebuilt AR PDF docs/tes/ar/coral-reef-watch-satellite-heat-stress-lesson-ar.pdf (sha256 142d0338161f710a8c19fd06ef326333aa3c1a07f89caf225c96766d0203e807); the account cannot replace files itself, so this still needs the drafted email Bryan sends. Not contacted. Before this PR: pending: Arabic resource 49 not replaced; the account cannot replace files on an existing resource. An email asking Arab Educators to swap the file is drafted and waits for Bryan to send it",
+    "QUBES": "pending (Chief of Staff), Jan 1, 2027: after this PR merges and the GOs are in, replace with a new version holding the rebuilt English site PDF assets/teacher-sheets/Coral_Reef_Watch-teacher-sheet.pdf (sha256 85bd84e3d9651ae0ac7faab8af7edab1f8a179c6a9296549c03009b4142ac3e3). Not contacted. Before this PR: replaced: QUBES 6318 version 1.1 https://qubeshub.org/publications/6318/2 (DOI 10.25334/XQ1F-H894), hosted EN site PDF md5 7634fc24c35b71bcb9ae1fdd88710efe"
    },
    "status": "open",
    "caught": true,
@@ -3447,6 +3598,36 @@
      "path": "docs/tes/ar/copernicus-marine-ocean-forecast-grid-lesson-ar.docx",
      "edition": "Arabic Tes DOCX",
      "status": "fixed in this PR (pending merge); host replacement pending"
+    },
+    {
+     "path": "data/teacher-sheets/fr/Copernicus_Marine.json",
+     "edition": "French source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.pdf",
+     "edition": "French Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/fr/copernicus-marine-ocean-forecast-grid-lesson-fr.docx",
+     "edition": "French Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "data/teacher-sheets/he/Copernicus_Marine.json",
+     "edition": "Hebrew source",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.pdf",
+     "edition": "Hebrew Tes PDF",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
+    },
+    {
+     "path": "docs/tes/he/copernicus-marine-ocean-forecast-grid-lesson-he.docx",
+     "edition": "Hebrew Tes DOCX",
+     "status": "fixed in this PR (new edition built from the current English source 2.1, pending merge); host replacement pending (Chief of Staff)"
     }
    ],
    "hosts": {
@@ -3681,6 +3862,553 @@
     "site": "fixed in this PR (pending merge and deploy)",
     "Zenodo": "not published: Italian flagship new version of 25772097 held until release ready",
     "Tes": "not touched"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Billion_Oyster_Project",
+   "sheet": "Billion_Oyster_Project",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/billion-oyster-project-reef-restoration-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/billion-oyster-project-reef-restoration-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "dff2030b26f3c17aed5b5f8713a01524cd9a34067cbbe88ac39a9c04fcd31e68"
+    },
+    {
+     "path": "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "f852fda959457a94e930730ec630d133396c76edaba931135f1fe65375b9350e"
+    },
+    {
+     "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/billion-oyster-project-reef-restoration-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/billion-oyster-project-reef-restoration-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "76684303140e85ca6efdba0229eeb3eccf75398d1978d5edac6b2484b0f8949d"
+    },
+    {
+     "path": "docs/tes/it/preview/billion-oyster-project-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "05864a4bb25233a1d43426b8e86e51e739317e832f778770a0d6751836aa6f29"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Copernicus_Marine",
+   "sheet": "Copernicus_Marine",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Copernicus_Marine.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/copernicus-marine-ocean-forecast-grid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "c7c9f46599d79deb28718f5ea9010a428fd92c90a56f3ec3709aa6b3fe1b4538"
+    },
+    {
+     "path": "data/teacher-sheets/it/Copernicus_Marine.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/copernicus-marine-ocean-forecast-grid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "fe84632ddd3bc9f1dd64bc6723d72072f615252f07333f4b927fd2e83cf1b92f"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 400-401). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Coral_Reef_Watch",
+   "sheet": "Coral_Reef_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Coral_Reef_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/coral-reef-watch-satellite-heat-stress-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings; rebuilt again in claude/coral-reef-watch-fr-he for SHEETS-001f (same A4 layout and headings)",
+     "sha256": "3b44217474e4ce689e0f520f07234b1debaa730b7e98c969299a3b86a451491e"
+    },
+    {
+     "path": "data/teacher-sheets/it/Coral_Reef_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/coral-reef-watch-satellite-heat-stress-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings; rebuilt again in claude/coral-reef-watch-fr-he for SHEETS-001f (same A4 layout and headings)",
+     "sha256": "2b378cd147021f1d477c5df9151f007d904dd9647008b38a9b7ad495f11924ab"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 402-403). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Global_Fishing_Watch",
+   "sheet": "Global_Fishing_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Global_Fishing_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "09e87e90f4ac5264ad805dac349e006861017a018cbb118d7c2245bdef1dda23"
+    },
+    {
+     "path": "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "9ecc48d47bf6fb38ca217a97b61f1050c53249b4653d2bd77ec0538ebbd24990"
+    },
+    {
+     "path": "data/teacher-sheets/it/Global_Fishing_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "04e46314f530f62716070509fde7f1b676b93c811aeb4f418f3783c66e639a21"
+    },
+    {
+     "path": "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "aae40abb10612f5af727ebcd2ee60e2281028f7d6062d97eb80ca6201cefc4d5"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-International_Coastal_Cleanup",
+   "sheet": "International_Coastal_Cleanup",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "0b65c8272e24d407eab4d36792850eb70dde7aaac702cafa43d6568dcec23740"
+    },
+    {
+     "path": "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "f4c92c20f31732847454b8030b4d20f8ae3323c80551f3abf4791e905622dc68"
+    },
+    {
+     "path": "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "6f63eef763f8aa34a9d6fcbf3d72387c0c18dd0113480b7aac40e3652a32f75b"
+    },
+    {
+     "path": "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "314bdf23fd8bc145efbb7a6f2a7375c56f73cf2ad0097674c69dcf1a7a280458"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "holds the ES and IT PDFs (US Letter, English headings; TRACKER_MIRROR.md row 53). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md row 73). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Phytoplankton",
+   "sheet": "Phytoplankton",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Phytoplankton.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/phytoplankton-ocean-oxygen-claims-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "19ce1f3ea7a5284f69a29dcf8ee352ae08015113f04af71e5c1d118f10ddeaba"
+    },
+    {
+     "path": "docs/tes/es/preview/phytoplankton-preview-student-pages-es.pdf",
+     "edition": "tes-es-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "6609086f08ddc233254ab97961b5daee0611817fccde858f9b692bfc81904c5e"
+    },
+    {
+     "path": "data/teacher-sheets/it/Phytoplankton.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/phytoplankton-ocean-oxygen-claims-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "4a626d31ba905d22a6095f5f2cb533d57da1e2af5933010bc9bad72a34f45ce2"
+    },
+    {
+     "path": "docs/tes/it/preview/phytoplankton-preview-student-pages-it.pdf",
+     "edition": "tes-it-preview",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "7a576ca1b630f831be1eb5b091d819b1f97ae0d70bc12bc6aafbb6190ff1f50b"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "other hosts": "no eduki, Zenodo or Tes ES/IT row in TRACKER_MIRROR.md",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 412-413). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Sargassum_Watch",
+   "sheet": "Sargassum_Watch",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Sargassum_Watch.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/sargassum-seaweed-belt-satellite-tracking-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "fd0df1de8c9b884f534e7172523d43e8a007b62c3bf645dd08f4a85aa9c94123"
+    },
+    {
+     "path": "data/teacher-sheets/it/Sargassum_Watch.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/sargassum-seaweed-belt-satellite-tracking-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "c2aae8d9397b8f1ff98aec53a0e081b25a7a046cfb3ffdf3246f07922f5ccdb4"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 404-405). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
+  },
+  {
+   "id": "LOC-ESIT-Webb_2024_YR4",
+   "sheet": "Webb_2024_YR4",
+   "type": "grammar",
+   "title": "Spanish and Italian editions print English section headings on US Letter paper",
+   "wrong_value": "ES and IT PDF and Word files use English headings (for example At a glance, Review log, Answer Key) and US Letter paper (8.5 x 11 in)",
+   "correct_value": "Headings in Spanish and Italian (for example De un vistazo, Registro de revisiones, Clave de respuestas; In breve, Registro delle revisioni, Chiave delle risposte) on A4 paper (210 x 297 mm), as in the Argo editions (PR #1017). Wording and layout only: every number stays as in the English source.",
+   "derivation": {
+    "inputs": {},
+    "formula": "layout and heading check, no arithmetic change",
+    "result": "A4 595 x 842 pt; translated headings"
+   },
+   "wrong_patterns": [],
+   "fixed_patterns": [],
+   "first_reported": "Issue #871 handoff, 16 older ES/IT sheets with English headings and US Letter paper (Dec 31, 2026)",
+   "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/es/Webb_2024_YR4.json",
+     "edition": "json-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.docx",
+     "edition": "tes-es-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/es/james-webb-telescope-infrared-asteroid-lesson-es.pdf",
+     "edition": "tes-es",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "cae1f0e4d5df67d83645177b5851d5ed779d3bb0478b0d76a9f1c932fdd43d6b"
+    },
+    {
+     "path": "data/teacher-sheets/it/Webb_2024_YR4.json",
+     "edition": "json-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.docx",
+     "edition": "tes-it-docx",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged)"
+    },
+    {
+     "path": "docs/tes/it/james-webb-telescope-infrared-asteroid-lesson-it.pdf",
+     "edition": "tes-it",
+     "status": "fixed in PR (branch claude/es-it-sheets-a4, open; not merged): rebuilt on A4 with translated headings",
+     "sha256": "b4b7069edd5302c9efc09f979fa3ca5d297e435d0b838a2cfa359d3aa0dbc0cc"
+    }
+   ],
+   "hosts": {
+    "source": "fix in PR (branch claude/es-it-sheets-a4, open)",
+    "site": "not on the site: docs/ is not published to www.savingplanets.com (site-exclude)",
+    "Zenodo": "record 25772097 version 2 holds the ES PDF from main (US Letter, English headings); no IT file there. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "eduki": "to replace: Bryan approved replacing the eduki copies (Dec 31, 2026); Chief of Staff replaces after merge",
+    "Internet Archive": "holds the ES and IT PDFs from main (US Letter, English headings; TRACKER_MIRROR.md rows 406-407). This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead.",
+    "SIREC": "ES PDF submitted Dec 16, 2026 and pending review (TRACKER_MIRROR.md row 88); not replaced. This is a wording and paper-size fix only, so the ledger rule needs no external replacement; replacing it is redistribution pending and waits for Bryan's go-ahead."
    },
    "status": "open",
    "caught": true,
