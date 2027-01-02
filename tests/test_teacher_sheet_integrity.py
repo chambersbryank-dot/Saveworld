@@ -1456,6 +1456,8 @@ class FrenchHebrewPdfFlags(unittest.TestCase):
             pdf = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(pdf)
             pdf.check_pdf(str(pdf_path), data, "tes")
+            with self.assertRaises(SystemExit):
+                pdf.check_pdf(str(ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"), data, "tes")
             english = subprocess.run(
                 ["pdftotext", "-layout", str(ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"), "-"],
                 capture_output=True, text=True, check=True).stdout
