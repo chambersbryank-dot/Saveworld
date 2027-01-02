@@ -110,6 +110,8 @@ html body.toc-home #topnav .spn-dd:nth-last-child(-n+3) .spn-sub{
 }
 @media (max-width:767px){
   html, body{overflow-x:clip}
+}
+@media (max-width:1139px){
   html body.toc-home nav#topnav{
     left:0 !important;right:0 !important;width:100% !important;max-width:100% !important
   }
@@ -163,7 +165,7 @@ body.toc-home #topnav .spn-sub a:focus-visible{
   box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(16,24,40,.06)
 }
 body.toc-home #topnav .spn-sub a[aria-current]{color:#0a4f78 !important;font-weight:500 !important}
-@media (max-width:767px){
+@media (max-width:1139px){
   body.toc-home #topnav .spn-panel{
     background:rgba(238,238,238,.96) !important;color:#171717 !important;
     box-shadow:0 16px 36px rgba(16,24,40,.1) !important
@@ -493,7 +495,7 @@ body.toc-home footer{padding-bottom:5rem !important}
 body.toc-home footer.fv2{position:relative;isolation:isolate;overflow:visible}
 body.toc-home footer.fv2::before{
   content:"";position:absolute;z-index:0;left:-16%;top:-13.5rem;
-  width:min(1000px,192vw);aspect-ratio:1;height:auto;
+  width:min(1000px,calc(100% + 16%));aspect-ratio:1;height:auto;
   background:url("hero/earth-watermark.webp?v=20261129a") center/cover no-repeat;
   opacity:.12;mix-blend-mode:multiply;pointer-events:none;
   -webkit-mask-image:radial-gradient(circle at 58% 30%, #000 0%, #000 18%, transparent 36%);
@@ -505,7 +507,7 @@ html[dir=rtl] body.toc-home footer.fv2::before{
   mask-image:radial-gradient(circle at 42% 30%, #000 0%, #000 18%, transparent 36%)
 }
 @media (max-width:700px){
-  body.toc-home footer.fv2::before{top:-19rem;left:-22%;opacity:.12}
+  body.toc-home footer.fv2::before{top:-19rem;left:-22%;width:min(1000px,calc(100% + 22%));opacity:.12}
   html[dir=rtl] body.toc-home footer.fv2::before{left:auto;right:-22%}
 }
 body.toc-home footer.fv2{
