@@ -4,6 +4,7 @@
 Run: python3 -m unittest tests/test_teacher_sheet_integrity.py
 """
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -84,10 +85,15 @@ class PlantedStaleValueFails(unittest.TestCase):
         return td
 
     def run_gate(self, root, *extra):
+        env = os.environ.copy()
+        env.setdefault(
+            "INTEGRITY_BASELINE_LEDGER",
+            str(ROOT / "data/teacher-sheets/corrections-ledger.json"),
+        )
         return subprocess.run(
             [sys.executable, str(root / "scripts/teacher_sheet_numbers_check.py"), "--strict",
              "--root", str(root), *extra],
-            capture_output=True, text=True)
+            capture_output=True, text=True, env=env)
 
     def test_planted_stale_copernicus_value_fails_strict_gate(self):
         """Correct the stale Copernicus answer in a temp source, confirm that source is not
@@ -732,11 +738,58 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
                 removed["entries"] = [e for e in removed["entries"] if e["id"] != "MOTE-001"]
                 bad = mod.closed_ledger_baseline_problems(td, removed)
                 self.assertTrue(any("removed: MOTE-001" in p for p in bad), bad)
+                moved = json.loads(json.dumps(baseline))
+                for entry in moved["entries"]:
+                    if entry["id"] == "MOTE-001":
+                        entry["sheet"] = "Argo"
+                bad = mod.closed_ledger_baseline_problems(td, moved)
+                self.assertTrue(any("sheet changed: MOTE-001" in p for p in bad), bad)
+                dropped = json.loads(json.dumps(baseline))
+                for entry in dropped["entries"]:
+                    if entry["id"] == "MOTE-001":
+                        entry["copies"] = entry["copies"][:1]
+                bad = mod.closed_ledger_baseline_problems(td, dropped)
+                self.assertTrue(any("copies weakened: MOTE-001" in p for p in bad), bad)
+                os_environ["INTEGRITY_BASELINE_LEDGER"] = str(td / "missing-baseline.json")
+                bad = mod.closed_ledger_baseline_problems(td, baseline)
+                self.assertTrue(any("baseline unavailable" in p for p in bad), bad)
             finally:
                 if old is None:
                     os_environ.pop("INTEGRITY_BASELINE_LEDGER", None)
                 else:
                     os_environ["INTEGRITY_BASELINE_LEDGER"] = old
+        finally:
+            shutil.rmtree(td)
+
+
+    def test_translated_closed_phrases_fail_as_regressions(self):
+        plants = (
+            ("Posidonia_Meadows", "ar/Posidonia_Meadows.html",
+             "عمر مرج إيليتس 2,355 سنة وينمو 0.5 مم في السنة", "AMD-POS-001"),
+            ("Phoenix_Islands_Protected_Area", "es/Phoenix_Islands_Protected_Area.html",
+             "Kiribati reabrió la mayor parte en 2022.", "PIPA-002"),
+            ("Mote_Marine_Laboratory", "it/Mote_Marine_Laboratory.html",
+             "Il gruppo nato dalla deposizione mostra variazione.", "MOTE-001"),
+        )
+        for sheet, rel, phrase, entry_id in plants:
+            td = self._checkout()
+            try:
+                page = td / rel
+                page.write_text(page.read_text(encoding="utf-8") + "\n" + phrase + "\n", encoding="utf-8")
+                after = self.run_gate(td, "--sheet", sheet)
+                self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                self.assertIn(f"regression of a closed correction {entry_id}", after.stdout)
+                self.assertIn(rel, after.stdout)
+            finally:
+                shutil.rmtree(td)
+
+    def test_missing_manifest_fails_strict_gate(self):
+        td = self._checkout()
+        try:
+            (td / "data/teacher-sheets/released-manifest.json").unlink()
+            after = self.run_gate(td, "--sheet", "Mote_Marine_Laboratory")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("released-manifest.json not found", after.stdout)
         finally:
             shutil.rmtree(td)
 

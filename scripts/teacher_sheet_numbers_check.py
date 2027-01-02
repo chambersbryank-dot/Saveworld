@@ -1139,11 +1139,18 @@ def closed_ledger_baseline_problems(root, ledger):
     """A closed correction stays closed. Reopening it or dropping its patterns fails."""
     baseline = load_baseline_ledger(root)
     if baseline is None:
-        if os.environ.get("INTEGRITY_REQUIRE_BASELINE") == "1":
-            return ["closed-ledger baseline unavailable"]
-        return []
+        return ["closed-ledger baseline unavailable"]
     current = {e["id"]: e for e in ledger.get("entries", [])}
     problems = []
+
+    def copy_paths(entry):
+        paths = []
+        for copy in entry.get("copies") or []:
+            raw = copy.get("path") or ""
+            if raw:
+                paths.extend(expand_brace_path(raw))
+        return paths
+
     for entry in baseline.get("entries", []):
         if entry.get("status") != "closed":
             continue
@@ -1153,11 +1160,18 @@ def closed_ledger_baseline_problems(root, ledger):
             continue
         if now.get("status") != "closed":
             problems.append(f"closed correction reopened: {entry['id']}")
+        if now.get("sheet") != entry.get("sheet"):
+            problems.append(f"closed correction sheet changed: {entry['id']}")
         old_patterns = list(entry.get("wrong_patterns") or [])
         new_patterns = list(now.get("wrong_patterns") or [])
         missing = [p for p in old_patterns if p not in new_patterns]
         if missing:
             problems.append(f"closed correction patterns weakened: {entry['id']}")
+        old_copies = copy_paths(entry)
+        new_copies = set(copy_paths(now))
+        dropped = [p for p in old_copies if p not in new_copies]
+        if dropped:
+            problems.append(f"closed correction copies weakened: {entry['id']}")
     return problems
 
 
@@ -1417,6 +1431,7 @@ def run(root, args):
             problems.append(f"manifest: {len(changed)} changed, {len(missingf)} missing, {len(new)} new")
     else:
         P("  released-manifest.json not found")
+        problems.append("released-manifest.json not found")
 
     # (e) overlay precedence
     P("")
