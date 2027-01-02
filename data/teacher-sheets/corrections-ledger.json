@@ -3693,7 +3693,7 @@
       "type": "calculation",
       "title": "2025 lower bounds treated as exact 56%, 20 million kg, and a record year; later scope, goal, provenance, and practice-wording",
       "wrong_value": "Task 1 key/rubric asserts actual 56%, earlier 20 million kg, and 2025 exceeding all previous years combined. Task 2.2 prints 36,340 and 59,250 as exact measured masses. Task 3.2 prints ~9% and ~3% as measured percentages. The patch figure is worded as at least 79,000 tonnes, the 2030 aim as exactly one third, and Version 2.4 is shown beside a December 29, 2026 approval.",
-      "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. A 2018 study estimated about 79,000 metric tonnes of floating plastic in the study area (reported range 45,000-129,000 tonnes). Task 2.2 uses that central estimate as a stated practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. The 2030 aim is up to one third of river-borne plastic flow. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions. The exit share is unknown because scopes and periods differ. December 29, 2026 approval applies to Version 2.1 only; the current edition is a candidate under review.",
+      "correct_value": "The 2025 report gives strict lower bounds: over 25 million kg (>25,000 metric tonnes) and over 45 million kg (>45,000 metric tonnes). In a hypothetical practice example of exactly 25 million and 45 million kg, 25/45 = 55.555...% → 56% and earlier exactly 20 million kg. Real earlier amount, share and comparison are undetermined. A 2018 study estimated about 79,000 metric tonnes of floating plastic in the study area (reported range 45,000-129,000 tonnes). Task 2.2 uses that central estimate as a stated practice input: at least 36,340 tonnes of nets and strictly more than 59,250 tonnes of debris >5 cm, not exact measured masses. The 2030 aim is up to one third of river-borne plastic flow. Task 3.2 ~9% and ~3% are illustrative ratios of the 25,000-tonne benchmark to one third of modeled annual river emissions. The exit share is unknown because scopes and periods differ. December 29, 2026 approval applies to Version 2.1 only. Version 2.6 is released under the January 1, 2027 readiness report and Chief of Staff GO; the PDF uses the released checklist stamp.",
       "derivation": {
         "inputs": {
           "hyp_2025": 25,
@@ -3728,7 +3728,10 @@
         "the nets weigh 36,340 metric tons",
         "27M kg",
         "27 M kg",
-        "27 مليون كغ"
+        "27 مليون كغ",
+        "Candidate under review. Not cleared or released",
+        "approved under the Founder’s release checklist, December 29, 2026",
+        "Reviewed by the Founder, December 29, 2026. Checked against"
       ],
       "fixed_patterns": [
         "hypothetical practice example",
@@ -3736,12 +3739,13 @@
         "illustrative ratios",
         "about 79,000 metric tonnes of floating plastic in the study area",
         "up to one third of river-borne plastic flow",
-        "Candidate under review",
         "more than 25 million kg across aquatic environments in 2025 [1]",
         "floating plastic in the patch [2]",
         "A \"practice input\" or \"practice number\" is a sourced figure",
         "at least 36,340 metric tons of nets",
-        "These are not exact measured masses"
+        "These are not exact measured masses",
+        "approved under the Founder",
+        "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026."
       ],
       "first_reported": "Issue #871 comment 8275080542, Dec 31, 2026 HST archive receipt",
       "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
@@ -3749,17 +3753,17 @@
         {
           "path": "data/teacher-sheets/en/Ocean_Cleanup.json",
           "edition": "English source v2.6",
-          "status": "fixed in this PR (pending merge & deploy); tasks_intro now says a practice input is a sourced figure, not a made-up number"
+          "status": "candidate_status removed; generator prints the released checklist stamp"
         },
         {
           "path": "Ocean_Cleanup.html",
           "edition": "English site page and For Teachers block",
-          "status": "fixed in this PR (pending merge & deploy); indexing hold unchanged; Five W's When cites dated official sources; tasks_intro no longer says practice numbers are made up"
+          "status": "For Teachers block regenerated; candidate stamp removed"
         },
         {
           "path": "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf",
-          "edition": "English site PDF v2.6",
-          "status": "fixed in this PR (pending merge & deploy); sha256 81722b986ab9f22be1a97a90c2fe9920a402d01fe594eff5efe44c7514bd201c; md5 ba7de7a6797008250930b2917ba97ce5"
+          "edition": "English site PDF v2.6 released stamp",
+          "status": "rebuilt in PR #1067; sha256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8; md5 8ae1a99d8f30c862c9e05dbb3bbe4789"
         },
         {
           "path": "ar/Ocean_Cleanup.html",
@@ -3799,7 +3803,7 @@
         {
           "path": "Teachers.html",
           "edition": "English Teachers hub status",
-          "status": "fixed in this PR: Ocean Cleanup edition labeled Candidate under review"
+          "status": "Ocean Cleanup hub label changed from Candidate under review to Reviewed edition"
         },
         {
           "path": "index.html and {ar,es,fr,it,he}/index.html",
@@ -3823,22 +3827,23 @@
         }
       ],
       "hosts": {
-        "source": "fixed in this PR (pending merge)",
-        "site": "fixed in this PR (pending merge & deploy)",
-        "Internet Archive": "pending replacement at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet (currently published PDF md5 b499f585c64eb8fbe509ae0e4decd6cb). Replace after scientific clearance; do not create a new item.",
+        "source": "fixed: English source v2.6 merged in PR #1041 (bc19c709fbc7c93fb42be9d4515559c325f3c271); released checklist stamp merged in PR #1067 (dc3380e14835769eddd6b6e4017b3e2b2d9e377b)",
+        "site": "verified live Jan 1, 2027, 4:38 PM HST, after PR #1067 merge dc3380e14835769eddd6b6e4017b3e2b2d9e377b: live English v2.6 PDF MD5 8ae1a99d8f30c862c9e05dbb3bbe4789, SHA-256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8; six language pages verified",
+        "Internet Archive": "replaced in place at the same item ID https://archive.org/details/saving-planets-ocean-cleanup-teacher-sheet: Ocean_Cleanup-teacher-sheet.pdf v2.6, verified Jan 1, 2027, 5:01 PM HST via https://archive.org/metadata/saving-planets-ocean-cleanup-teacher-sheet; MD5 8ae1a99d8f30c862c9e05dbb3bbe4789, 612031 bytes; old MD5 b499f585c64eb8fbe509ae0e4decd6cb no longer present; description updated to v2.6. Re-verified Jan 1, 2027, 5:02 PM HST; downloaded Internet Archive PDF SHA-256 405e871840a948fd38be05fb26311887f9aa3ea445ac7762f8ed77f7bbb58ce8 matches the live site and the manifest.",
         "OER Commons": "not listed in TRACKER_MIRROR.md",
         "MERLOT": "not listed in TRACKER_MIRROR.md",
-        "Zenodo": "not listed in TRACKER_MIRROR.md",
+        "Zenodo": "not listed in TRACKER_MIRROR.md (rechecked Jan 1, 2027); no Zenodo Ocean Cleanup record and no external copy to replace",
         "eduki": "not listed in TRACKER_MIRROR.md",
         "OpenStuff": "not listed in TRACKER_MIRROR.md",
         "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
         "Tes": "removed; URL redirects to not-found as of Jan 1, 2027. Historical listing https://www.tes.com/en-ca/teaching-resource/the-ocean-cleanup-free-teacher-sheet-on-systems-that-catch-ocean-plastic-13672657 was an older Five W's edition, indexed Nov 19, 2026. This is distinct from candidate v2.4, v2.5 and v2.6. Do not claim an active listing."
       },
-      "status": "open",
+      "status": "closed",
       "caught": true,
-      "fixed": false,
-      "replaced": false,
-      "note": "Host replacement waits for independent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.6 is a candidate under review; December 29, 2026 approval is Version 2.1 history. The historical Tes listing is removed and is not an active host copy of v2.4, v2.5 or v2.6. Claude Duet NO-GO on 7ad78680: tasks_intro called sourced practice inputs made up; the gate missed an exact-mass Task 2.2 reversion and the short 27M kg homepage stat."
+      "fixed": true,
+      "replaced": true,
+      "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
+      "content_disposition": "verified_fixed"
     },
     {
       "id": "GLOBE-001",
