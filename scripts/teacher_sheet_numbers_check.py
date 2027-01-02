@@ -66,12 +66,24 @@ def flat(text):
     return re.sub(r"\s+", " ", normalize(text))
 
 
+class PdfReadError(Exception):
+    """pdftotext failed or returned no text. An unread PDF must not look clean."""
+
+
 def pdf_text(data_or_path):
     if isinstance(data_or_path, (bytes, bytearray)):
         p = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data_or_path, capture_output=True)
+        label = "PDF bytes"
     else:
         p = subprocess.run(["pdftotext", "-layout", str(data_or_path), "-"], capture_output=True)
-    return p.stdout.decode("utf-8", "replace")
+        label = str(data_or_path)
+    if p.returncode != 0:
+        err = p.stderr.decode("utf-8", "replace").strip() or f"exit {p.returncode}"
+        raise PdfReadError(f"{label}: pdftotext failed ({err})")
+    text = p.stdout.decode("utf-8", "replace")
+    if not text.strip():
+        raise PdfReadError(f"{label}: pdftotext returned empty text")
+    return text
 
 
 def docx_text(data):
@@ -213,13 +225,23 @@ def collect_copies(root, ledger):
         text = pdf_text(data) if p.suffix.lower() == ".pdf" else docx_text(data)
         kind = p.suffix.lower()[1:]
         copies.append(Copy(sheet, edition + ("" if kind == "pdf" else "-docx"), kind, rel, text, lang=lang))
-    # English HTML pages with the embedded sheet
+    # English HTML pages with the embedded sheet, plus every language topic page.
+    # Topic pages can repeat a ledger phrase outside the For Teachers block.
     for p in sorted((tsd / "en").glob("*.json")):
         h = root / f"{p.stem}.html"
         if h.exists():
-            t = html_sheet_text(h.read_text(encoding="utf-8"))
+            raw = h.read_text(encoding="utf-8")
+            t = html_sheet_text(raw)
             if t:
                 copies.append(Copy(p.stem, "site-html-en", "html", h.name, t))
+            copies.append(Copy(p.stem, "topic-html-en", "html", h.name, raw))
+        for lang in LANGS:
+            if lang == "en":
+                continue
+            loc = root / lang / f"{p.stem}.html"
+            if loc.exists():
+                copies.append(Copy(p.stem, f"topic-html-{lang}", "html",
+                                   str(loc.relative_to(root)), loc.read_text(encoding="utf-8"), lang=lang))
     # unmerged branch copies named in the ledger
     refs = {}
     for e in ledger.get("entries", []):
@@ -1033,10 +1055,137 @@ def check_pipa_items(root):
     return problems
 
 
+BRACE = re.compile(r"\{([^{}]+)\}")
+
+
+def expand_brace_path(path):
+    """Expand one ledger brace path such as {ar,es}/Sheet.html into concrete paths."""
+    match = BRACE.search(path)
+    if not match:
+        return [path]
+    out = []
+    for piece in match.group(1).split(","):
+        out.extend(expand_brace_path(path[:match.start()] + piece.strip() + path[match.end():]))
+    return out
+
+
+def required_copy_problems(root, ledger, wanted):
+    """Fail when a required local sheet copy is missing or its teacher-sheet block cannot be read."""
+    problems = []
+    tsd = root / "data/teacher-sheets"
+    sheets = sorted(p.stem for p in (tsd / "en").glob("*.json"))
+    if wanted:
+        sheets = [s for s in sheets if s in wanted]
+    for sheet in sheets:
+        html_path = root / f"{sheet}.html"
+        if not html_path.exists():
+            problems.append(f"missing required copy {sheet}.html")
+        elif not html_sheet_text(html_path.read_text(encoding="utf-8")):
+            problems.append(f"unreadable teacher-sheet block in {sheet}.html")
+        pdf_path = root / "assets/teacher-sheets" / f"{sheet}-teacher-sheet.pdf"
+        if not pdf_path.exists():
+            problems.append(f"missing required copy assets/teacher-sheets/{sheet}-teacher-sheet.pdf")
+        for lang in LANGS:
+            if lang == "en":
+                continue
+            src = tsd / lang / f"{sheet}.json"
+            if not src.exists():
+                continue
+            topic = root / lang / f"{sheet}.html"
+            if not topic.exists():
+                problems.append(f"missing required copy {lang}/{sheet}.html")
+    # A published copy that the baseline still has must not disappear. Ledger brace
+    # paths for translations that were never published are not treated as deletions.
+    baseline_ref = None
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if ref and git(root, "rev-parse", "--verify", "-q", ref + "^{commit}"):
+            baseline_ref = ref
+            break
+    if baseline_ref:
+        for entry in ledger.get("entries", []):
+            for copy in entry.get("copies") or []:
+                if copy.get("ref"):
+                    continue
+                raw = copy.get("path") or ""
+                if not raw or " " in raw:
+                    continue
+                for rel in expand_brace_path(raw):
+                    if (root / rel).exists():
+                        continue
+                    existed = git(root, "cat-file", "-e", f"{baseline_ref}:{rel}")
+                    if existed is not None:
+                        problems.append(f"missing ledger copy {entry['id']}: {rel}")
+    return problems
+
+
+def load_baseline_ledger(root):
+    """Trusted closed-ledger baseline: INTEGRITY_BASE_REF, else origin/main, else main."""
+    override = os.environ.get("INTEGRITY_BASELINE_LEDGER")
+    if override:
+        path = Path(override)
+        if path.exists():
+            return json.loads(path.read_text(encoding="utf-8"))
+        return None
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:data/teacher-sheets/corrections-ledger.json")
+        if blob:
+            return json.loads(blob)
+    return None
+
+
+def closed_ledger_baseline_problems(root, ledger):
+    """A closed correction stays closed. Reopening it or dropping its patterns fails."""
+    baseline = load_baseline_ledger(root)
+    if baseline is None:
+        return ["closed-ledger baseline unavailable"]
+    current = {e["id"]: e for e in ledger.get("entries", [])}
+    problems = []
+
+    def copy_paths(entry):
+        paths = []
+        for copy in entry.get("copies") or []:
+            raw = copy.get("path") or ""
+            if raw:
+                paths.extend(expand_brace_path(raw))
+        return paths
+
+    for entry in baseline.get("entries", []):
+        if entry.get("status") != "closed":
+            continue
+        now = current.get(entry["id"])
+        if now is None:
+            problems.append(f"closed correction removed: {entry['id']}")
+            continue
+        if now.get("status") != "closed":
+            problems.append(f"closed correction reopened: {entry['id']}")
+        if now.get("sheet") != entry.get("sheet"):
+            problems.append(f"closed correction sheet changed: {entry['id']}")
+        old_patterns = list(entry.get("wrong_patterns") or [])
+        new_patterns = list(now.get("wrong_patterns") or [])
+        missing = [p for p in old_patterns if p not in new_patterns]
+        if missing:
+            problems.append(f"closed correction patterns weakened: {entry['id']}")
+        old_copies = copy_paths(entry)
+        new_copies = set(copy_paths(now))
+        dropped = [p for p in old_copies if p not in new_copies]
+        if dropped:
+            problems.append(f"closed correction copies weakened: {entry['id']}")
+    return problems
+
+
 def run(root, args):
     ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
-    copies = collect_copies(root, ledger)
+    full_ledger = ledger
+    try:
+        copies = collect_copies(root, ledger)
+    except PdfReadError as exc:
+        copies = []
+        pdf_problem = f"unreadable PDF: {exc}"
+    else:
+        pdf_problem = None
     wanted = set(args.sheet or [])
     if wanted:
         known = {p.stem for p in (root / "data/teacher-sheets/en").glob("*.json")}
@@ -1046,6 +1195,10 @@ def run(root, args):
         copies = [c for c in copies if c.sheet in wanted]
         ledger = dict(ledger, entries=[e for e in ledger["entries"] if e["sheet"] in wanted])
     problems = []
+    if pdf_problem:
+        problems.append(pdf_problem)
+    problems.extend(required_copy_problems(root, ledger, wanted))
+    problems.extend(closed_ledger_baseline_problems(root, full_ledger))
     out = []
     P = out.append
     head = git(root, "rev-parse", "--short=10", "HEAD") or "?"
@@ -1080,6 +1233,10 @@ def run(root, args):
             P(f"    {mark:5} {r['copy']}  [{r['edition']}]" + (f"  e.g. \"{r['example'][:90]}\"" if r["example"] else ""))
         if bad and status != "closed":
             problems.append(f"{e['id']}: wrong value still present in {len(bad)} copy/copies")
+        if bad and status == "closed":
+            # A closed correction stays closed. If the wrong pattern returns in any copy,
+            # that is a regression, not a note, and the gate must fail.
+            problems.append(f"regression of a closed correction {e['id']}")
         if not rows:
             P("    (no copies of this sheet found)")
 
@@ -1090,7 +1247,7 @@ def run(root, args):
     eq_results = defaultdict(lambda: defaultdict(set))
     seen_bad = set()
     for c in copies:
-        if c.kind == "missing-ref":
+        if c.kind == "missing-ref" or str(c.edition).startswith("topic-html"):
             continue
         for m in CHAIN_RE.finditer(c.text):
             if LEFT_CONT.search(c.text[max(0, m.start() - 30): m.start()]):
@@ -1274,6 +1431,7 @@ def run(root, args):
             problems.append(f"manifest: {len(changed)} changed, {len(missingf)} missing, {len(new)} new")
     else:
         P("  released-manifest.json not found")
+        problems.append("released-manifest.json not found")
 
     # (e) overlay precedence
     P("")
@@ -1467,7 +1625,11 @@ def main():
     if shutil.which("pdftotext") is None:
         print("pdftotext (poppler-utils) is required", file=sys.stderr)
         return 0 if args.report else 2
-    text, problems = run(Path(args.root).resolve(), args)
+    try:
+        text, problems = run(Path(args.root).resolve(), args)
+    except PdfReadError as exc:
+        print(f"unreadable PDF: {exc}")
+        return 0 if args.report else 1
     print(text)
     if args.report:
         return 0
