@@ -1220,6 +1220,16 @@ def run(root, args):
     P("== (c) Corrections ledger: wrong values still present ==")
     ledger_summary = []
     for e in ledger["entries"]:
+        bad_pattern = False
+        for ptn in e.get("wrong_patterns") or []:
+            try:
+                re.compile(ptn)
+            except re.error:
+                problems.append(f"{e['id']}: invalid wrong_pattern")
+                bad_pattern = True
+        if bad_pattern:
+            P(f"[invalid] {e['id']} · {e['sheet']} · invalid wrong_pattern")
+            continue
         rows = ledger_hits(e, copies)
         bad = [r for r in rows if r["state"] == "wrong value present"]
         status = e.get("status", "open")
@@ -1237,6 +1247,34 @@ def run(root, args):
             # A closed correction stays closed. If the wrong pattern returns in any copy,
             # that is a regression, not a note, and the gate must fail.
             problems.append(f"regression of a closed correction {e['id']}")
+        for pattern in e.get("wrong_patterns") or []:
+            try:
+                compiled = re.compile(pattern, re.I)
+            except re.error:
+                continue
+            if compiled.search(e.get("correct_value") or ""):
+                problems.append(f"{e['id']}: wrong pattern matches correct_value")
+                break
+        if not (e.get("wrong_patterns") or []):
+            # Follow-through rows with no wrong phrase are still detectable: each
+            # sheet copy must keep a recorded fixed value for its language.
+            fixed = e.get("fixed_patterns") or []
+            srcp = root / "data/teacher-sheets/en" / f"{e['sheet']}.json"
+            src_text = srcp.read_text(encoding="utf-8") if srcp.exists() else ""
+            if not fixed or not any(re.search(p, src_text, re.I) for p in fixed):
+                problems.append(
+                    f"{e['id']}: fixed value missing from English source "
+                    f"data/teacher-sheets/en/{e['sheet']}.json"
+                )
+            for rel in (
+                f"{e['sheet']}.html",
+                f"assets/teacher-sheets/{e['sheet']}-teacher-sheet.pdf",
+            ):
+                copy = next((c for c in copies if c.id == rel and c.sheet == e["sheet"]), None)
+                if copy is None:
+                    continue
+                if not fixed or not any(re.search(p, copy.text, re.I) for p in fixed):
+                    problems.append(f"{e['id']}: fixed value missing from {rel}")
         if not rows:
             P("    (no copies of this sheet found)")
 

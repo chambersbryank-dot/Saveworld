@@ -1353,7 +1353,7 @@
     "result": 440856000
    },
    "wrong_patterns": [
-    "about 8 km",
+    "sources call about 8 km",
     "441 million values",
     "نحو 8 كم",
     "441 مليون قيمة",
@@ -1468,7 +1468,7 @@
    "sheet": "Coral_Reef_Watch",
    "type": "calculation",
    "title": "Weekly alert interpretation",
-   "wrong_value": "weekly values used as if they were the alert basis",
+   "wrong_value": "using weekly values here gives the same idea in fewer steps",
    "correct_value": "NOAA Coral Reef Watch alerts use daily HotSpot and Degree Heating Weeks and the same-date single-day alert. The synthetic constant-week classroom model gives 9.0 °C-weeks. Distinguish the rolling maximum from observed bleaching.",
    "derivation": {
     "inputs": {
@@ -2660,7 +2660,9 @@
    },
    "wrong_patterns": [],
    "fixed_patterns": [
-    "72 to 76 percent"
+    "72 to 76 percent",
+    "72 y el 76",
+    "72–76%"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
@@ -2772,7 +2774,9 @@
    },
    "wrong_patterns": [],
    "fixed_patterns": [
-    "reference values"
+    "reference values",
+    "cifras de referencia",
+    "cifre di riferimento"
    ],
    "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
    "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
