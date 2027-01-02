@@ -7,7 +7,11 @@ content (teacher notes, support/access table, grading rubric, answer key) or is 
 """
 import re
 from pathlib import Path
-from pypdf import PdfReader, PdfWriter
+try:
+    from pypdf import PdfReader, PdfWriter
+except ImportError:  # CI unit tests mock PdfReader; the builder itself still needs pypdf.
+    PdfReader = None
+    PdfWriter = None
 
 STUDENT_HEADING_PREFIXES = (
     "student page",
@@ -48,6 +52,8 @@ FORBIDDEN_TEACHER_MARKERS = (
 )
 
 def select_student_pages(pdf_path: Path):
+    if PdfReader is None:
+        raise RuntimeError("pypdf is required to read teacher-sheet PDFs")
     reader = PdfReader(str(pdf_path))
     selected = []
     in_student = False
@@ -79,6 +85,8 @@ def select_student_pages(pdf_path: Path):
 
 def build_preview(src_pdf: Path, out_pdf: Path):
     reader, indices = select_student_pages(src_pdf)
+    if PdfWriter is None:
+        raise RuntimeError("pypdf is required to write student preview PDFs")
     writer = PdfWriter()
     for idx in indices:
         writer.add_page(reader.pages[idx])
