@@ -27,7 +27,7 @@ EDITION_KEYS = {
     "keywords", "extension", "extension_required", "released_pdf_sha256",
 }
 # Keys that describe the edition rather than the lesson content.
-LABEL_KEYS = {"version", "sources_checked"}
+LABEL_KEYS = {"version", "sources_checked", "date_published", "date_modified"}
 
 
 def load_overlay(root, sheet):

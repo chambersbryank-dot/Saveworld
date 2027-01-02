@@ -45,7 +45,7 @@
     ],
     [
       "How the station recovers water",
-      "Advanced dehumidifiers capture moisture that crew breath and sweat release into the cabin air [1]. The system collects wastewater and sends it to the Water Processor Assembly, which produces drinkable water [1]. The Urine Processor Assembly recovers water from urine by vacuum distillation [1]."
+      "Advanced dehumidifiers capture moisture that crew breath and sweat release into the cabin air [1]. The system collects wastewater and sends it to the Water Processor Assembly, which produces drinkable water [1]. The Urine Processor Assembly recovers water from urine by vacuum distillation and sends that distillate to the Water Processor Assembly for final treatment into potable water (the distillate is not directly drinkable without WPA processing) [1]."
     ],
     [
       "The upgrade that reached 98 percent",
@@ -237,8 +237,8 @@
   ],
   "further": "For teachers: source [1] is a short NASA article with photos of astronauts servicing the Brine Processor Assembly. The gallon-to-liter conversion (about 3.8 liters) is a standard unit fact, not from the article.",
   "page": "ISS_Water_Recovery.html",
-  "version": "2.1",
-  "sources_checked": "December 18, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "student_pages": [
     {
@@ -387,6 +387,12 @@
     },
     {
       "p": "Reaching 98 percent matters because before the Brine Processor Assembly, the station recovered only 93 to 94 percent of its water, and now it loses about 2 pounds of every 100 [1]. That means about a third as much water to replace, which counts on long missions where resupply is not possible [1]. One limit is that the article gives the recovery rate but not the test data behind the claim that the water is cleaner than tap water."
+    },
+    {
+      "h": "Challenge answer"
+    },
+    {
+      "p": "At 99 percent recovery, the practice crew loses 1 percent of 4,380 gallons = 43.8 gallons. Going from 98 to 99 percent saves 87.6 − 43.8 = 43.8 gallons, which is one quarter of the 175.2 gallons saved by going from 94 to 98 percent (262.8 − 87.6)."
     }
   ],
   "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
@@ -406,17 +412,27 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "3842ed2aab06d2614f1e8a7a4acd89f814e6043ef93c530d9f50f7f2cbe66265"
+  "released_pdf_sha256": "38fea2ffcc62a47de84c22dcf6e59a4ce47cc987c5d17a8e3372b386cd42e448",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ],
+  "date_published": "December 18, 2026",
+  "date_modified": "January 1, 2027"
 }

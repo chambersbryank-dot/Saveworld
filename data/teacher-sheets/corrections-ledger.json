@@ -3844,6 +3844,482 @@
       "replaced": true,
       "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
       "content_disposition": "verified_fixed"
+    },
+    {
+      "id": "GLOBE-001",
+      "sheet": "GLOBE_Program",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "calculation",
+      "title": "Whole-pixel 1,000 m square gives 1,156 vs 10,000 (8.65x), not 9x; satellite match within 15 min & nearby location",
+      "wrong_value": "1,000 m square gives 9x whole Landsat/Sentinel-2 pixels; satellite match at same place and same moment",
+      "correct_value": "900 m square gives 900 vs 8,100 (9x exact, ideal alignment), while 1,000 m gives ceil(1000/30)^2=1,156 vs 10,000 (8.65x); GLOBE Clouds pairs within 15 min and nearby location; Dec 7 snapshot preserved.",
+      "wrong_patterns": [
+        "same place at the same moment",
+        "same time and place",
+        "How many Landsat pixels would cover a square kilometer (1,000 m by 1,000 m)?"
+      ],
+      "fixed_patterns": [
+        "900 m by 900 m square",
+        "within 15 minutes"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/GLOBE_Program.json",
+          "status": "fixed"
+        },
+        {
+          "path": "GLOBE_Program.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/globe-program-clouds-satellite-match-lesson.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/globe-program-clouds-satellite-match-lesson.docx",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "900 m by 900 m square",
+        "within 15 minutes"
+      ]
+    },
+    {
+      "id": "ISS-001",
+      "sheet": "ISS_Water_Recovery",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Clarify UPA vacuum distillate goes to WPA for final treatment; add 99% challenge answer",
+      "wrong_value": "Urine Processor Assembly recovers water from urine by vacuum distillation (without noting WPA final treatment); no challenge answer",
+      "correct_value": "UPA sends vacuum distillate to WPA for final treatment into potable water; challenge answer added (43.8 gal lost at 99%, saving 43.8 gal vs 175.2 gal from 94->98%).",
+      "wrong_patterns": [
+        "turns urine directly into drinkable water",
+        "99 percent saves 175.2 gallons"
+      ],
+      "fixed_patterns": [
+        "sends that distillate to the Water Processor Assembly",
+        "43.8 gallons"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/ISS_Water_Recovery.json",
+          "status": "fixed"
+        },
+        {
+          "path": "ISS_Water_Recovery.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/ISS_Water_Recovery-teacher-sheet.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/iss-water-recovery-98-percent-lesson.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/iss-water-recovery-98-percent-lesson.docx",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "175.2 gallons saved by going from 94 to 98 percent",
+        "sends that distillate to the Water Processor Assembly"
+      ]
+    },
+    {
+      "id": "RARE-001",
+      "sheet": "Rare_Fish_Forever",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Task 1 full ban wording; Task 3.1 pooled 97% stable or increased; Task 3.3/exit reliability and learner-choice framing",
+      "wrong_value": "Full ban: fish recover fastest; at some sites they grew; many measurements guarantee reliability; managed access is the best design",
+      "correct_value": "Removing fishing pressure gives chance of recovery (not controlled design comparison); pooled 97% stable or increased in Philippines/Indonesia after 3 yr cannot establish split/increase; reliability depends on sampling design/controls; exit frames defensible learner preference.",
+      "wrong_patterns": [
+        "Full ban: benefit, fish recover fastest",
+        "at some they grew",
+        "Managed access with a reserve is the best design."
+      ],
+      "fixed_patterns": [
+        "removing fishing pressure gives fish a chance to recover",
+        "pooled figure that cannot by itself establish",
+        "Accept any defensible learner choice"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Rare_Fish_Forever.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Rare_Fish_Forever.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Rare_Fish_Forever-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "SALT-001",
+      "sheet": "Salt_Marshes",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "calculation",
+      "title": "Task 1.3 strict >300 threshold (min integer 301); NOAA fisheries OR disjunction; NOAA blue carbon groups mangroves and salt marshes",
+      "wrong_value": "300 is a minimum; food, refuge AND nursery / nursery alone >75%; salt marshes alone store 3-5x carbon",
+      "correct_value": ">75% of 400 is >300 (strict lower threshold; min integer 301); essential food, refuge, or nursery habitat; mangroves and salt marshes store 3-5x more carbon per acre.",
+      "wrong_patterns": [
+        "so 300 is a minimum",
+        "essential food source, refuge and nursery for more than 75 percent",
+        "Salt marshes are a nursery for more than 75 percent"
+      ],
+      "fixed_patterns": [
+        "minimum integer is 301",
+        "essential food, refuge, or nursery habitat",
+        "mangroves and salt marshes store three to five times more carbon"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Salt_Marshes.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Salt_Marshes.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Salt_Marshes-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "SEAGRASS-001",
+      "sheet": "Seagrass",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "calculation",
+      "title": "Date 2009 Waycott et al. (through 2006) 110 km2/yr and 29%; distinguish site-median logarithmic loss ln(At/A0)/t from classroom discrete model",
+      "wrong_value": "7% of world seagrasses lost each year as current discrete loss without 2006 cutoff or log-rate distinction",
+      "correct_value": "Waycott et al. (2009, PNAS; observations through 2006) site-median logarithmic loss ln(At/A0)/t = -7%/yr (exp(-0.07)=0.9324, 10-yr 0.4966, half-life 9.90 yr) vs classroom discrete toy model (0.93^10=0.484, half-life 9.55 yr).",
+      "wrong_patterns": [
+        "about 7 percent of the world's seagrasses are lost each year"
+      ],
+      "fixed_patterns": [
+        "Waycott et al., 2009",
+        "9.90 years"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Seagrass.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Seagrass.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Seagrass-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "Waycott et al., 2009",
+        "9.90 years"
+      ]
+    },
+    {
+      "id": "MOTE-002",
+      "sheet": "Mote_Marine_Laboratory",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "provenance",
+      "title": "Qualify Version 2.1 Dec 29 Founder review as historic on Version 2.2",
+      "wrong_value": "Version 2.2 stamped 'Reviewed by the Founder, December 29, 2026' without qualifying Version 2.1",
+      "correct_value": "Version 2.2 stamped with January 1, 2027 SI checklist check and explicit 'Earlier Version 2.1 was reviewed by the Founder, December 29, 2026.'",
+      "wrong_patterns": [
+        "Reviewed by the Founder, December 29, 2026. Checked against"
+      ],
+      "fixed_patterns": [
+        "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026."
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Mote_Marine_Laboratory.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Mote_Marine_Laboratory.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Mote_Marine_Laboratory-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026."
+      ],
+      "required_patterns_kind": "html"
+    },
+    {
+      "id": "CABO-002",
+      "sheet": "Cabo_Pulmo",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Align plan/rubric to gross revenue per business; Task 3 controls include other no-take core zones; extension distinguishes discrete vs log growth",
+      "wrong_value": "Plan and rubric said 'income per person'; Task 3 said 'without full protection'; extension conflated 30% discrete with log rate",
+      "correct_value": "Plan and rubric say 'gross revenue per business'; Task 3 notes comparison areas include other no-take core zones; extension distinguishes hypothetical discrete 1.3^10 model from study's log growth rate.",
+      "wrong_patterns": [
+        "income per person",
+        "without full protection over the same ten years"
+      ],
+      "fixed_patterns": [
+        "gross revenue per business",
+        "other no-take core zones",
+        "logarithmic growth rate"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Cabo_Pulmo.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Cabo_Pulmo.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Cabo_Pulmo-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "KELP-002",
+      "sheet": "Kelp_Forests",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Data table >50 km2 is multiyear mapped footprint (single-year peak 14.9); plan uses branching food web",
+      "wrong_value": "Data table said 'historic maximum over 50'; plan said linear 'food chain: sea star, urchin, kelp, abalone'",
+      "correct_value": "Data table states 'multiyear mapped footprint >50 (single-year peak 14.9)'; plan uses branching food web (kelp -> urchins -> sunflower sea stars; drift kelp -> red abalone).",
+      "wrong_patterns": [
+        "historic maximum over 50",
+        "Draw the food chain: sea star, urchin, kelp, abalone."
+      ],
+      "fixed_patterns": [
+        "multiyear mapped footprint >50 (single-year peak 14.9)",
+        "branching food web"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Kelp_Forests.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Kelp_Forests.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Kelp_Forests-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "TSU-002",
+      "sheet": "Tsunami_Early_Warning",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Qualify tsunami causes (landslides/weather), NOAA remote event mode, and first >=1 cm row (1.3 cm)",
+      "wrong_value": "Only earthquakes/volcanoes; only triggered event mode; 'Highlight the 1 cm row'",
+      "correct_value": "Includes landslides and certain weather events; event mode triggered automatically or remotely by warning centers; support highlights first row >=1 cm (1.3 cm at 75 s).",
+      "wrong_patterns": [
+        "Highlight the 1 cm row in the table.",
+        "Tsunamis are giant waves caused by earthquakes or volcanic eruptions under the sea [2]."
+      ],
+      "fixed_patterns": [
+        "first row reaching 1 cm or more (1.3 cm at 75 s)",
+        "landslides, or certain weather events",
+        "remotely by warning centers"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Tsunami_Early_Warning.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Tsunami_Early_Warning.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Tsunami_Early_Warning-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "CRF-002",
+      "sheet": "Coral_Restoration_Foundation",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059)",
+      "type": "factual",
+      "title": "Task 1.3 illustrative size comparison only; Task 2.2 2-3 yr mixed cohorts; Task 2.3 aggregate area vs count cannot establish individual growth",
+      "wrong_value": "61.7/100 m2 treated as coverage ratio; up to 4 years causal allocation; surviving colonies grew so each covers more area",
+      "correct_value": "Illustrative size comparison only (live coral tissue vs project footprint); 2-to-3-year photomosaics across mixed 2021-2023 cohorts with severe bleaching; aggregate 37% area vs 6.9% count cannot by itself establish individual growth trajectories.",
+      "wrong_patterns": [
+        "The surviving colonies grew, so each one covers more area than it did when planted",
+        "the colonies were up to four years in the water"
+      ],
+      "fixed_patterns": [
+        "illustrative size comparison only",
+        "cannot by itself establish individual colony growth trajectories"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Coral_Restoration_Foundation.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Coral_Restoration_Foundation-teacher-sheet.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "TS-REL-1072",
+      "sheet": "GLOBE_Program",
+      "date_found": "2027-01-02",
+      "found_by": "ChatGPT independent review (#1073) and Chief of Staff correction list (#1072)",
+      "type": "release",
+      "title": "Routine PDF builds must not rewrite released_pdf_sha256",
+      "wrong_value": "A routine web PDF rebuild called sync_released_pdf_sha256 and wrote the new PDF hash into the source, granting historical approval to changed bytes.",
+      "correct_value": "Routine builds leave released_pdf_sha256 unchanged. Rebuilt GLOBE and Mote PDFs stay unmatched until explicit review-backed promotion.",
+      "wrong_patterns": [
+        "sync_released_pdf_sha256\\(f'data/teacher-sheets/en/"
+      ],
+      "fixed_patterns": [
+        "Refuse to rewrite approval evidence during a routine build."
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2-pdf.py",
+          "status": "fixed"
+        },
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_sync_released_pdf_sha256_and_planted_mismatch_fails",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "TS-DATE-1072",
+      "sheet": "GLOBE_Program",
+      "date_found": "2027-01-02",
+      "found_by": "ChatGPT independent review (#1073) and Chief of Staff root-cause note",
+      "type": "metadata",
+      "title": "datePublished and dateModified must not fall back to sources_checked",
+      "wrong_value": "LearningResource dates used sources_checked when date_published or date_modified was missing, so a later source check reset first-publication or invented a modification date.",
+      "correct_value": "JSON-LD uses only explicit date_published and date_modified. A missing field is omitted. The ten #1072 sheets keep their verified first-publication dates and explicit January 1, 2027 modification dates.",
+      "wrong_patterns": [
+        "d\\.get\\('date_published'\\) or d\\['sources_checked'\\]"
+      ],
+      "fixed_patterns": [
+        "Never infer them from sources_checked."
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2.py",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_date_published_preserved_separately_from_sources_checked",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     }
   ]
 }

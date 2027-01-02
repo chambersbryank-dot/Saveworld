@@ -45,7 +45,7 @@
     ],
     [
       "From the ground to satellites",
-      "GLOBE Satellite Match connects volunteers' ground observations with satellite data taken at the same time and place [1]. Cloud observations are matched to geostationary satellites (GOES, Meteosat and Himawari) and to polar-orbiting missions such as PACE, NOAA-20 (JPSS) and the wider Earth Observing System [1]. Land cover observations are matched to Landsat 8 and 9 images, with 30-meter resolution, and to Sentinel-2 images, with 10-meter resolution [1]."
+      "GLOBE Satellite Match pairs a ground observation with satellite data of a nearby location taken close in time. For GLOBE Clouds, that pairing is within 15 minutes of a satellite overpass; land-cover protocols differ [1]. Cloud observations are matched to geostationary satellites (GOES, Meteosat and Himawari) and to polar-orbiting missions such as PACE, NOAA-20 (JPSS) and the wider Earth Observing System [1]. Land cover observations are matched to Landsat 8 and 9 images, with 30-meter resolution, and to Sentinel-2 images, with 10-meter resolution [1]."
     ],
     [
       "Why ground reports still matter",
@@ -60,7 +60,7 @@
     ],
     [
       "satellite match",
-      "Pairing a ground observation with a satellite image of the same place at the same time.",
+      "Pairing a ground observation with a satellite image of a nearby location taken close in time (for GLOBE Clouds, within 15 minutes of satellite overpass; land-cover protocols differ) [1].",
       "[1]"
     ],
     [
@@ -130,7 +130,7 @@
     ],
     [
       "Ready for more challenge",
-      "A Landsat pixel is 30 m on a side. How many Landsat pixels would cover a square kilometer (1,000 m by 1,000 m)? How many Sentinel-2 pixels? Explain why the second number is 9 times the first."
+      "A Landsat pixel is 30 m on a side and a Sentinel-2 pixel is 10 m on a side. Assuming ideal grid alignment, how many whole pixels of each cover a 900 m by 900 m square? Explain why the second count is exactly 9 times the first. (Bonus: why does a 1,000 m square give ceil(1000/30)^2 = 1,156 vs 10,000 whole covering pixels, a ratio of ~8.65, even though the area ratio is 9?)"
     ],
     [
       "Multilingual learners",
@@ -238,10 +238,10 @@
       "GLOBE_Program.html"
     ]
   ],
-  "further": "For teachers: source [1] lists every satellite GLOBE matches and explains the Satellite Comparison email. The home page counts in source [2] are a live counter, so the numbers your students see will be higher than the ones on this sheet, which are from December 7, 2026 (by December 10 they had already grown). Students under 13 who use the GLOBE Observer app should be supervised by an adult, as the topic page notes.",
+  "further": "For teachers: source [1] lists every satellite GLOBE matches and explains the Satellite Comparison email. The home page counts in source [2] are a live counter, so the numbers your students see will be higher than the ones on this sheet, which are from December 7, 2026 (by December 10 they had already grown). Students under 13 who use the GLOBE Observer app should be supervised by an adult, as the topic page notes. Note: the December 7, 2026 homepage totals are preserved as a historical recorded snapshot (not reproducibly reverified from an archived capture, because the live counter is dynamic and cannot be queried retroactively).",
   "page": "GLOBE_Program.html",
-  "version": "2.1",
-  "sources_checked": "December 18, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "student_pages": [
     {
@@ -341,7 +341,7 @@
           "ol": [
             "Practice reports, made up for this lesson. Cloud cover in percent, ground observer then satellite: (A) thin, wispy high clouds: 25 and 0. (B) clouds over snowy ground: 75 and 30. (C) thick low clouds: 100 and 100. (D) clear sky: 0 and 0. (E) scattered puffy clouds: 50 and 45. Which reports differ by more than 20 percentage points?",
             "Use the Satellite Match page [1] to give a reason for each big difference.",
-            "Why does GLOBE match a ground report to a satellite image taken at the same time and place [1]?"
+            "Why does GLOBE Clouds match a ground report to a satellite overpass of a nearby location within 15 minutes, and why do land-cover matches follow a different protocol [1]?"
           ]
         },
         {
@@ -392,7 +392,7 @@
       "ol": [
         "A (25 points) and B (45 points). C, D and E differ by 0, 0 and 5 points.",
         "A: thin cirrus clouds are hard for satellites to resolve [1]. B: white clouds over snow are hard to tell apart from the snow below [1].",
-        "Clouds move and change, so a ground report only helps check the satellite if both describe the same place at the same moment [1]."
+        "Clouds move and change, so GLOBE Clouds pairs a ground report with a satellite overpass of a nearby location within 15 minutes (land-cover matches do not require that 15-minute window) [1]."
       ]
     },
     {
@@ -400,6 +400,12 @@
     },
     {
       "p": "NASA wants ground reports because satellites can struggle with thin cirrus clouds and white clouds over snow, and ground observations fill those gaps [1]. GLOBE has 1,298,466 citizen scientists in 127 countries [2], so many people can add reports. One limit is that one ground report shows only one spot, while a satellite sees a wide area, so the two views work best together."
+    },
+    {
+      "h": "Challenge answer"
+    },
+    {
+      "p": "For an ideally aligned 900 m by 900 m square: Landsat (30 m) needs (900 ÷ 30)² = 30² = 900 pixels; Sentinel-2 (10 m) needs (900 ÷ 10)² = 90² = 8,100 pixels; 8,100 ÷ 900 = 9 exactly. For a 1,000 m square, 1,000 is not divisible by 30, so full whole-pixel coverage requires ceil(1,000/30)² = 34² = 1,156 Landsat pixels versus 10,000 Sentinel-2 pixels (ratio ≈ 8.65), whereas fractional area equivalents still stand in a 9:1 ratio."
     }
   ],
   "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
@@ -419,17 +425,27 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "29c0e408de86f5935d658564aef488fbe703aec8ed186e1efaa07cca853b6fd5"
+  "released_pdf_sha256": "d43161a781050265f8ad6ced5e8b0debf0fbce0223bfe85cde5e5c6a18d76318",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ],
+  "date_published": "October 16, 2026",
+  "date_modified": "January 1, 2027"
 }

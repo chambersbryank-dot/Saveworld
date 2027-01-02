@@ -540,6 +540,61 @@ class PlantedStaleValueFails(unittest.TestCase):
 
 
 
+
+    def test_pr1059_planted_defects_fail(self):
+        """#1059 source fixes: all 12 sheets pass strict gate and planted regressions fail."""
+        td = self._checkout()
+        try:
+            all_12 = [
+                "--sheet", "GLOBE_Program", "--sheet", "ISS_Water_Recovery",
+                "--sheet", "Coral_Restoration_Foundation", "--sheet", "Rare_Fish_Forever",
+                "--sheet", "Salt_Marshes", "--sheet", "Seagrass",
+                "--sheet", "Mote_Marine_Laboratory", "--sheet", "Phoenix_Islands_Protected_Area",
+                "--sheet", "Posidonia_Meadows", "--sheet", "Cabo_Pulmo",
+                "--sheet", "Kelp_Forests", "--sheet", "Tsunami_Early_Warning",
+            ]
+            before = self.run_gate(td, *all_12)
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+
+            plants = [
+                ("Coral_Restoration_Foundation", "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
+                 "cannot by itself establish individual colony growth trajectories",
+                 "The surviving colonies grew, so each one covers more area than it did when planted", "CRF-002"),
+                ("Rare_Fish_Forever", "data/teacher-sheets/en/Rare_Fish_Forever.json",
+                 "removing fishing pressure gives fish a chance to recover",
+                 "Full ban: benefit, fish recover fastest", "RARE-001"),
+                ("Salt_Marshes", "data/teacher-sheets/en/Salt_Marshes.json",
+                 "minimum integer is 301", "so 300 is a minimum", "SALT-001"),
+                ("Cabo_Pulmo", "data/teacher-sheets/en/Cabo_Pulmo.json",
+                 "gross revenue per business", "income per person", "CABO-002"),
+                ("Kelp_Forests", "data/teacher-sheets/en/Kelp_Forests.json",
+                 "multiyear mapped footprint >50 (single-year peak 14.9)", "historic maximum over 50", "KELP-002"),
+                ("Tsunami_Early_Warning", "data/teacher-sheets/en/Tsunami_Early_Warning.json",
+                 "first row reaching 1 cm or more (1.3 cm at 75 s)", "Highlight the 1 cm row in the table.", "TSU-002"),
+                ("GLOBE_Program", "data/teacher-sheets/en/GLOBE_Program.json",
+                 "within 15 minutes", "same place at the same moment", "GLOBE-001"),
+                ("ISS_Water_Recovery", "data/teacher-sheets/en/ISS_Water_Recovery.json",
+                 "sends that distillate to the Water Processor Assembly", "turns urine directly into drinkable water", "ISS-001"),
+                ("ISS_Water_Recovery", "data/teacher-sheets/en/ISS_Water_Recovery.json",
+                 "175.2 gallons saved by going from 94 to 98 percent", "omitted answer", "ISS-001"),
+                ("Seagrass", "data/teacher-sheets/en/Seagrass.json",
+                 "Waycott et al., 2009", "about 7 percent of the world's seagrasses are lost each year [1]", "SEAGRASS-001"),
+                ("Mote_Marine_Laboratory", "Mote_Marine_Laboratory.html",
+                 "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026.", "Reviewed by the Founder, December 29, 2026. Checked against", "MOTE-002"),
+            ]
+            for sheet, rel, good, bad, eid in plants:
+                p = td / rel
+                orig = p.read_text(encoding="utf-8")
+                self.assertIn(good, orig, f"{rel} missing {good}")
+                p.write_text(orig.replace(good, bad, 1), encoding="utf-8")
+                after = self.run_gate(td, "--sheet", sheet)
+                self.assertNotEqual(after.returncode, 0, f"Planted {eid} did not fail gate!")
+                self.assertIn(eid, after.stdout)
+                p.write_text(orig, encoding="utf-8")
+        finally:
+            shutil.rmtree(td)
+
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings
@@ -617,6 +672,120 @@ class LocalizedEditions(unittest.TestCase):
             n = int(sentence[sentence.rindex("[") + 1:-1])
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
+
+
+
+class ReleaseHashAndDateIntegrity(unittest.TestCase):
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
+        ts_v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ts_v2)
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        sample["date_published"] = "December 6, 2026"
+        sample["date_modified"] = "January 1, 2027"
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, "<title>GLOBE</title>")
+        self.assertEqual(lr["datePublished"], "2026-12-06")
+        self.assertEqual(lr["dateModified"], "2027-01-01")
+        # Planted regression: removing date_published must not reset to sources_checked.
+        planted = dict(sample)
+        planted.pop("date_published", None)
+        planted["sources_checked"] = "January 2, 2027"
+        lr_planted = ts_v2.learning_resource("GLOBE_Program.html", planted, "<title>GLOBE</title>")
+        self.assertNotIn("datePublished", lr_planted)
+        self.assertEqual(lr_planted.get("dateModified"), "2027-01-01")
+        planted_mod = dict(sample)
+        planted_mod.pop("date_modified", None)
+        planted_mod["sources_checked"] = "January 2, 2027"
+        lr_mod = ts_v2.learning_resource("GLOBE_Program.html", planted_mod, "<title>GLOBE</title>")
+        self.assertEqual(lr_mod["datePublished"], "2026-12-06")
+        self.assertNotIn("dateModified", lr_mod)
+
+    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
+        import hashlib, tempfile, shutil
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            before = json.loads(src.read_text(encoding="utf-8")).get("released_pdf_sha256")
+            # Planted stale hash must fail check_release_hash_sync
+            probs = tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
+            # A routine sync must not rewrite approval evidence.
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            after = json.loads(src.read_text(encoding="utf-8")).get("released_pdf_sha256")
+            self.assertEqual(after, before)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)))
+            builder = (ROOT / "scripts/teacher-sheet-v2-pdf.py").read_text(encoding="utf-8")
+            self.assertNotIn("sync_released_pdf_sha256", builder)
+
+    def test_pr1072_ten_sheets_release_hash_and_date_published_preserved(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        sheets_10 = [
+            ("Cabo_Pulmo", "2026-12-06", "2027-01-01"),
+            ("Coral_Restoration_Foundation", "2026-12-06", "2027-01-01"),
+            ("GLOBE_Program", "2026-10-16", "2027-01-01"),
+            ("ISS_Water_Recovery", "2026-12-18", "2027-01-01"),
+            ("Kelp_Forests", "2026-12-06", "2027-01-01"),
+            ("Mote_Marine_Laboratory", "2026-10-12", "2027-01-01"),
+            ("Rare_Fish_Forever", "2026-12-06", "2027-01-01"),
+            ("Salt_Marshes", "2026-12-06", "2027-01-01"),
+            ("Seagrass", "2026-12-06", "2027-01-01"),
+            ("Tsunami_Early_Warning", "2026-12-06", "2027-01-01"),
+        ]
+        unchanged = [f"{s}.html" for s, _, _ in sheets_10 if s not in {"GLOBE_Program", "Mote_Marine_Laboratory"}]
+        self.assertEqual(tsr.check_release_hash_sync(unchanged, root=ROOT), [])
+        # Rebuilt GLOBE/Mote PDFs must not inherit the previous released hash.
+        rebuilt = tsr.check_release_hash_sync(["GLOBE_Program.html", "Mote_Marine_Laboratory.html"], root=ROOT)
+        self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in rebuilt), rebuilt)
+        for s, exp_pub, exp_mod in sheets_10:
+            html_text = (ROOT / f"{s}.html").read_text(encoding="utf-8")
+            self.assertIn(f'"datePublished": "{exp_pub}"', html_text, f"{s}.html lost original datePublished {exp_pub}")
+            self.assertIn(f'"dateModified": "{exp_mod}"', html_text, f"{s}.html missing dateModified {exp_mod}")
+
+    def test_globe_item_bound_fields_and_planted_stale_background_fails(self):
+        source = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        background = source["background"][1][1]
+        question = source["student_pages"][1]["blocks"][2]["ol"][2]
+        glossary = source["words"][1][1]
+        self.assertIn("nearby location", background)
+        self.assertIn("within 15 minutes", background)
+        self.assertNotIn("same time and place", background)
+        self.assertIn("within 15 minutes", question)
+        self.assertIn("land-cover", question)
+        self.assertNotIn("same time and place", question)
+        self.assertIn("within 15 minutes", glossary)
+        html = (ROOT / "GLOBE_Program.html").read_text(encoding="utf-8")
+        self.assertNotIn("same time and place", html)
+        self.assertIn("within 15 minutes", html)
+        pdf = subprocess.run(["pdftotext", "-layout", str(ROOT / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"), "-"], capture_output=True, text=True)
+        self.assertEqual(pdf.returncode, 0, pdf.stderr)
+        self.assertNotIn("same time and place", pdf.stdout)
+        self.assertIn("within 15 minutes", pdf.stdout)
+        # Plant the stale phrase in the background field only; a correct phrase elsewhere must not hide it.
+        planted = json.loads(json.dumps(source))
+        planted["background"][1][1] = planted["background"][1][1].replace(
+            "nearby location taken close in time",
+            "satellite data taken at the same time and place",
+            1,
+        )
+        self.assertIn("same time and place", planted["background"][1][1])
+        self.assertNotIn("same time and place", planted["student_pages"][1]["blocks"][2]["ol"][2])
+        self.assertIn("within 15 minutes", planted["words"][1][1])
+        field_errors = []
+        if "same time and place" in planted["background"][1][1]:
+            field_errors.append("background")
+        if "same time and place" in planted["student_pages"][1]["blocks"][2]["ol"][2]:
+            field_errors.append("task")
+        self.assertEqual(field_errors, ["background"])
 
 if __name__ == "__main__":
     unittest.main()

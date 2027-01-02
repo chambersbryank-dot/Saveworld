@@ -603,6 +603,16 @@ def _plain(s):
 def iso_date(s):
     import datetime
     return datetime.datetime.strptime(s, '%B %d, %Y').date().isoformat()
+def _learning_dates(d):
+    """Use only explicit publication and modification dates. Never infer them from sources_checked."""
+    out = {}
+    published = d.get('date_published')
+    modified = d.get('date_modified')
+    if published:
+        out['datePublished'] = iso_date(published)
+    if modified:
+        out['dateModified'] = iso_date(modified)
+    return out
 def topic_name(src, d):
     m = re.search(r'<script type="application/ld\+json">(\{(?:(?!</script>).)*?"@type": ?"Article"(?:(?!</script>).)*?)</script>', src, re.S)
     if m:
@@ -629,7 +639,7 @@ def learning_resource(page, d, src):
           'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
           'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
           'educationalAlignment': al,
-          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          **_learning_dates(d),
           'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
     if os.path.exists(pdf_path(page)):
         lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}

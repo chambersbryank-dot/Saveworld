@@ -264,7 +264,8 @@ async def build(pages, variant='web'):
             except TypeError: await pg.pdf(**kw)
             if layer:
                 await stamp_footer(pg, out, d)
-            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant); print('pdf', out)
+            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant)
+            print('pdf', out)
         await b.close()
 if __name__ == '__main__':
     args = sys.argv[1:]
