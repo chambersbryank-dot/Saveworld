@@ -16,6 +16,7 @@ Usage
   --write                 write the generated editions into the repository (release step).
   --record-derivatives    write data/teacher-sheets/derivatives.json (keeps any recorded
                           translated_from values already stored there).
+  --candidate-build       update only candidate records and refresh the derivative inventory.
   --skip-pdf              compare JSON/HTML only (no Chrome needed).
 
 Nothing here edits sheet wording. A generated edition that differs from the committed one is
@@ -181,10 +182,18 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--record-derivatives", action="store_true")
+    ap.add_argument("--candidate-build", action="store_true")
     ap.add_argument("--skip-pdf", action="store_true")
     args = ap.parse_args()
     os.chdir(ROOT)
     chosen = sheets(args.sheet)
+
+    if args.candidate_build:
+        from teacher_sheet_release import candidate_build
+        result = candidate_build(ROOT, args.sheet)
+        print(f"candidate records: {len(result['candidate_records']['sheets'])} sheets")
+        print(f"derivatives: {result['derivatives']['unlinked']} unlinked, {result['derivatives']['stale']} stale")
+        return 0
 
     if args.record_derivatives:
         rows = derivatives(None)

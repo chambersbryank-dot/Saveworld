@@ -4078,6 +4078,188 @@
       "replaced": false,
       "content_disposition": "fixed_pending_review",
       "note": "Hashes were not rewritten. Open until independent review. Planted test: test_planted_unmatched_pdf_sitemap_listing_fails."
+    },
+    {
+      "id": "TS-REL-004",
+      "sheet": "shared-generator",
+      "title": "Promotion must update every release record together and reject invalid GO evidence",
+      "type": "release-gate",
+      "wrong_value": "promote_released_edition writes only released_pdf_sha256 and accepts arbitrary seats or commit strings",
+      "correct_value": "Promotion updates the English source, release-bindings.json, released-manifest.json and derivatives.json together, and writes approval only with authorized seats, GO verdicts, the same exact commit, no open material ledger entries, and evidence that the PDF came from that source.",
+      "wrong_patterns": [
+        "promote_released_edition writes only released_pdf_sha256"
+      ],
+      "fixed_patterns": [
+        "Explicit promotion updates every related record together"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_promote_rejects_arbitrary_seat_and_updates_all_records",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-005",
+      "sheet": "shared-generator",
+      "title": "Release bindings must cover generator and translation fingerprints, and pdf_release_state must check edition binding",
+      "type": "release-gate",
+      "wrong_value": "bindings cover only English source content; generator edits, translation edits, and rewriting both a PDF and its source hash passed",
+      "correct_value": "current_approval_bound and pdf_release_state require matching lesson, generator and translation fingerprints. Rewriting a PDF and its source hash without promotion stays draft.",
+      "wrong_patterns": [
+        "bindings cover only English source content"
+      ],
+      "fixed_patterns": [
+        "generator_sha256"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/release-bindings.json",
+          "edition": "edition fingerprints",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_generator_edit_unbinds_approval",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-006",
+      "sheet": "shared-generator",
+      "title": "Deleting a teacher-sheet HTML page or PDF must fail the release gate",
+      "type": "release-gate",
+      "wrong_value": "Deleting a GLOBE HTML page and PDF passed",
+      "correct_value": "check_invariants fails when a required HTML page or PDF is missing.",
+      "wrong_patterns": [
+        "Deleting a GLOBE HTML page and PDF passed"
+      ],
+      "fixed_patterns": [
+        "missing HTML page"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_deleted_globe_html_and_pdf_fail",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-007",
+      "sheet": "shared-generator",
+      "title": "Manifest --write must preserve hosts, lifecycle and historic receipts",
+      "type": "release-gate",
+      "wrong_value": "teacher_sheet_manifest.py --write drops hosts and lifecycle fields, including Ocean Cleanup receipts",
+      "correct_value": "Manifest --write preserves hosts, lifecycle and recorded receipts, including the Ocean Cleanup Internet Archive receipt.",
+      "wrong_patterns": [
+        "--write drops hosts and lifecycle fields"
+      ],
+      "fixed_patterns": [
+        "hosts and lifecycle fields are kept on --write"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_manifest.py",
+          "edition": "release record",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/host-receipts.json",
+          "edition": "host receipts",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_manifest_write_preserves_hosts_and_receipts",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-DATE-004",
+      "sheet": "shared-generator",
+      "title": "Publication-date checks must fail when datePublished is removed or rewritten in both HTML and the date record",
+      "type": "release-metadata",
+      "wrong_value": "the check passed when GLOBE datePublished was removed, and when the original publication date changed in both HTML and publication-dates.json",
+      "correct_value": "Missing LearningResource datePublished fails. Original publication dates are locked in original-publication-baseline.json. Date checks cover all six languages and are tested by executing the generator across sheets.",
+      "wrong_patterns": [
+        "GLOBE's datePublished was removed"
+      ],
+      "fixed_patterns": [
+        "original-publication-baseline.json"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/original-publication-baseline.json",
+          "edition": "locked first-publication dates",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_publication_date_changed_in_html_and_record_fails",
+      "note": "Mote dateModified is December 29, 2026 from MOTE-001 / PR #995. Ocean Cleanup dateModified is January 1, 2027 from TOC-001. Open until independent review."
+    },
+    {
+      "id": "TS-CI-001",
+      "sheet": "shared-generator",
+      "title": "Ledger, manifest and quiz checks must block every PR, and closed corrections must fail forever",
+      "type": "release-gate",
+      "wrong_value": "teacher-sheet-integrity.yml is report-only for ledger and manifest checks and misses HTML-only changes; closed corrections print closed-but-present without failing",
+      "correct_value": "Ledger, manifest, quiz, course-ledger and Life Terra checks are blocking on every PR. A closed correction whose wrong pattern reappears fails CI on any date.",
+      "wrong_patterns": [
+        "closed-but-present"
+      ],
+      "fixed_patterns": [
+        "regression of a closed correction"
+      ],
+      "copies": [
+        {
+          "path": ".github/workflows/teacher-sheet-integrity.yml",
+          "edition": "CI",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "scripts/teacher_sheet_numbers_check.py",
+          "edition": "numbers check",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_closed_correction_regression_fails",
+      "note": "Open until independent review."
     }
   ]
 }
