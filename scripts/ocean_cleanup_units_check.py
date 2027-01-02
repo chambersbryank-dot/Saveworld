@@ -19,6 +19,7 @@ from pathlib import Path
 LEDGER = "data/teacher-sheets/corrections-ledger.json"
 ID = "TOC-002"
 SEP = r"[\s_\-]+"
+GROUPED_65M = r"65(?:[,\.\s\u00a0]000){2}" + SEP
 SIXTY_FIVE = {
  "it": r"(?:sessantacinque|sessanta[\s\-]+cinque|65)" + SEP + r"milioni" + SEP + r"di" + SEP,
  "en": r"(?:sixty" + SEP + r"five|65)" + SEP + r"(?:million|m)" + SEP,
@@ -26,6 +27,7 @@ SIXTY_FIVE = {
  "fr": r"(?:soixante" + SEP + r"cinq|65)" + SEP + r"millions" + SEP + r"(?:de" + SEP + r")?",
  "he": r"(?:שישים\s+וחמישה|חמישה\s+ושישים|65)" + SEP + r"מיליון" + SEP,
  "ar": r"(?:خمسة\s+وست(?:ون|ين)|65)" + SEP + r"(?:مليون|ملايين)" + SEP + r"(?:من\s+ال?)?",
+ "grouped": GROUPED_65M + r"(?:(?:di|de|of|du|من\s+ال?)\s+)?",
 }
 ALL_DIST = "(?:" + "|".join([
  r"chilometr(?:i|o)", r"kilometr(?:i|o)", r"kilomet(?:er|re)s?",
@@ -42,12 +44,25 @@ PATTERNS.append(re.compile(r"(?<!\d)65\s*\+?\s*[m]\+?\s*" + ALL_DIST, re.I))
 # Also catch the same mistake with another quantity when the immediate context
 # describes the mass of trash removed by The Ocean Cleanup.
 OTHER_AMOUNT = re.compile(
- r"(?:\d+(?:[.,]\d+)?|seventy|settanta)" + SEP +
- r"(?:milioni" + SEP + r"di|million|millions" + SEP + r"de|millones" + SEP + r"de|مليون|מיליון)" + SEP +
+ r"(?:(?:\d+(?:[.,]\d+)?|seventy|settanta)" + SEP +
+ r"(?:milioni" + SEP + r"di|million|millions" + SEP + r"de|millones" + SEP + r"de|مليون|מיליון)|"
+ r"\d{1,3}(?:[,\.\s\u00a0]000){2})" + SEP +
  ALL_DIST, re.I)
 WASTE_AFTER = re.compile(
  r"^" + SEP + r"(?:(?:di|de|of|du)\s+)?"
  r"(?:rifiuti|plastica|trash|waste|plastic|basura|plástico|déchets|plastique|نفايات|النفايات|بلاستيك|פסולת|פלסטיק)", re.I)
+
+# Context terms identifying Ocean Cleanup / aquatic waste removal claims so
+# unrelated legitimate distances (e.g. spacecraft distances) are never flagged.
+TOC_CONTEXT = re.compile(
+ r"(?:ocean\s*cleanup|theoceancleanup|interceptor|"
+ r"rifiuti|plastica|trash|waste|plastic|basura|plástico|déchets|plastique|"
+ r"نفايات|بلاستيك|פסולת|פלסטיק|"
+ r"aquatic|acquatic|acuátic|aquatique|مائية|מימיים|"
+ r"sixty[-\s]+five[-\s]+million[-\s]+kilograms|fact-sixty-five|fact-sessantacinque|"
+ r"kilograms?|chilogramm|kilogramos?|kilogrammes?|كيلوغرام|קילוגרם)",
+ re.I,
+)
 
 TITLES = {
  "en": "Sixty-Five Million Kilograms",
@@ -68,6 +83,14 @@ BODY = {
 COMBINED = re.compile("|".join("(?:"+p.pattern+")" for p in PATTERNS), re.I)
 OFFICE = {".docx", ".xlsx", ".pptx", ".odt", ".epub", ".zip"}
 
+# Inline formatting tags may split a single word (e.g. kilo<b>meters</b>);
+# strip them without inserting a space. Structural block tags separate paragraphs.
+INLINE_TAG = re.compile(
+ r"</?(?:b|strong|em|i|u|s|span|bdi|bdo|a|font|small|mark|sub|sup|code|abbr)\b[^<>]{0,300}>",
+ re.I,
+)
+BLOCK_TAG = re.compile(r"</?(?:p|li|td|th|tr|br|hr|section|article|header|footer|dd|dt|caption)\b[^<>]{0,300}>", re.I)
+
 def normalize(s):
  if "\\u" in s:
   s = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s)
@@ -78,13 +101,11 @@ def normalize(s):
  s = unicodedata.normalize("NFC", s)
  s = s.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
  s = re.sub("[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u061c]", "", s)
- # Inline markup may split a quantity from its unit.
  if "<" in s:
-  s = re.sub(r"</?(?:b|strong|em|i|span|bdi|bdo|a|br|font)\b[^<>]{0,300}>", " ", s, flags=re.I)
+  s = INLINE_TAG.sub("", s)
+  s = BLOCK_TAG.sub("\n", s)
  return s
 
-# Decode encoded content only when present in a file. Literal distance words are
-# sufficient for ordinary copies; encoded files are decoded before the search.
 LITERAL_DIST = re.compile(
  r"chilometr|kilomet|kil[oó]metr|kilom[eè]tr|km|קילומטר|ק[״\"']?מ|كيلومتر|كم", re.I)
 
@@ -92,66 +113,77 @@ DIST_WORDS = (
  "chilometr", "kilomet", "kilómetr", "kilomètr", "km",
  "קילומטר", "ק״מ", 'ק"מ', "كيلومتر", "كم",
 )
-ENCODED = re.compile(
- r"\\u([0-9a-fA-F]{4})")
-
+ENCODED = re.compile(r"\\u([0-9a-fA-F]{4})")
 PERCENT_RUN = re.compile(r"(?:%[0-9A-Fa-f]{2})+")
 PERCENT_MARKER = re.compile(
  r"%(?:63|43)(?:h|%68)|%(?:6b|4b)(?:i|m|%69|%6d)|"
  r"%(?:d7)(?:%a7|%90)|%(?:d9)(?:%83)", re.I)
 
 def candidates(text):
- s=text
+ s = text
  if "\\u" in s:
-  s=ENCODED.sub(lambda m:chr(int(m.group(1),16)),s)
+  s = ENCODED.sub(lambda m: chr(int(m.group(1), 16)), s)
  if "&#" in s:
-  s=html.unescape(s)
+  s = html.unescape(s)
  elif "&nbsp;" in s:
-  s=s.replace("&nbsp;"," ")
+  s = s.replace("&nbsp;", " ")
  if "%" in s and PERCENT_MARKER.search(s):
-  s=PERCENT_RUN.sub(lambda m: urllib.parse.unquote(m.group()),s)
+  s = PERCENT_RUN.sub(lambda m: urllib.parse.unquote(m.group()), s)
+ if "<" in s:
+  s = INLINE_TAG.sub("", s)
+  s = BLOCK_TAG.sub("\n", s)
  return s
 
 def distance_matches(s):
- low=s.lower()
- # Lowercasing can change length for a few Unicode characters.
- if len(low)!=len(s):
+ low = s.lower()
+ if len(low) != len(s):
   yield from LITERAL_DIST.finditer(s)
   return
- positions=[]
+ positions = []
  for word in DIST_WORDS:
-  i=low.find(word)
-  while i!=-1:
-   # Abbreviated units also occur inside unrelated words; retain relevant context.
-   prev=low[max(0,i-70):i]
-   if ("mil" in prev or "m" in prev[-8:] or "مليون" in prev or "ملايين" in prev or "מיליון" in prev):
+  i = low.find(word)
+  while i != -1:
+   prev = low[max(0, i-70):i]
+   if ("mil" in prev or "000" in prev or "m" in prev[-8:] or "مليون" in prev or "ملايين" in prev or "מיליון" in prev):
     positions.append(i)
-   i=low.find(word,i+len(word))
+   i = low.find(word, i+len(word))
  for i in sorted(set(positions)):
-  m=LITERAL_DIST.match(s,i)
+  m = LITERAL_DIST.match(s, i)
   if m:
    yield m
 
+def block_context(chunk, start, end):
+ line_start = chunk.rfind("\n", 0, start)
+ line_start = 0 if line_start == -1 else line_start + 1
+ line_end = chunk.find("\n", end)
+ line_end = len(chunk) if line_end == -1 else line_end
+ return chunk[max(line_start, start - 320):min(line_end, end + 320)]
+
 def violations(text):
- s=candidates(text)
- found=[]
- last_end=-1
+ s = candidates(text)
+ found = []
+ last_end = -1
  for a in distance_matches(s):
   if a.start() < last_end:
    continue
-  previous=s[max(0,a.start()-100):a.start()].lower()
-  if "mil" not in previous and "مليون" not in previous and "ملايين" not in previous and "מיליון" not in previous and "m" not in previous:
+  previous = s[max(0, a.start()-100):a.start()].lower()
+  if (
+   "mil" not in previous and "000" not in previous
+   and "مليون" not in previous and "ملايين" not in previous
+   and "מיליון" not in previous and "m" not in previous
+  ):
    continue
-  left=max(0,a.start()-500)
-  right=min(len(s),a.end()+300)
-  chunk=normalize(s[left:right])
-  last_end=a.end()+150
+  left = max(0, a.start()-500)
+  right = min(len(s), a.end()+300)
+  chunk = normalize(s[left:right])
+  last_end = a.end()+150
   for m in COMBINED.finditer(chunk):
-   found.append(m.group(0))
+   if TOC_CONTEXT.search(block_context(chunk, m.start(), m.end())):
+    found.append(m.group(0))
   for m in OTHER_AMOUNT.finditer(chunk):
-   after=chunk[m.end():m.end()+50]
+   after = chunk[m.end():m.end()+50]
    if WASTE_AFTER.match(after):
-    context=chunk[max(0,m.start()-180):m.end()+180].lower()
+    context = block_context(chunk, m.start(), m.end()).lower()
     if "ocean cleanup" in context or "theoceancleanup" in context:
      found.append(m.group(0))
  return list(dict.fromkeys(found))
@@ -178,7 +210,6 @@ def extract(name, data):
     elif low in {".xml", ".txt", ".csv", ".json", ".html", ".htm", ".xhtml", ".js", ".md", ".rels"}:
      t = z.read(n).decode("utf8", "replace")
      if low in {".xml", ".rels"}:
-      # Word may split one word across runs; preserve word boundaries between paragraphs.
       t = re.sub(r"</(?:w:p|a:p|row|si)>", "\n", t)
       t = re.sub(r"<[^<>]{0,1000}>", "", t)
      chunks.append(t)
@@ -205,18 +236,18 @@ def required_paths():
 class ScriptParser(HTMLParser):
  def __init__(self):
   super().__init__(convert_charrefs=False)
-  self.scripts=[]
-  self.current=None
- def handle_starttag(self,tag,attrs):
-  if tag=="script":
-   self.current=[]
- def handle_data(self,data):
+  self.scripts = []
+  self.current = None
+ def handle_starttag(self, tag, attrs):
+  if tag == "script":
+   self.current = []
+ def handle_data(self, data):
   if self.current is not None:
    self.current.append(data)
- def handle_endtag(self,tag):
-  if tag=="script" and self.current is not None:
+ def handle_endtag(self, tag):
+  if tag == "script" and self.current is not None:
    self.scripts.append("".join(self.current))
-   self.current=None
+   self.current = None
 
 def arcade_items(s):
  items = []
@@ -229,7 +260,7 @@ def arcade_items(s):
   elif isinstance(x, list):
    for v in x:
     walk(v)
- parser=ScriptParser()
+ parser = ScriptParser()
  parser.feed(s)
  parser.close()
  for script in parser.scripts:
@@ -260,7 +291,6 @@ def check(root):
  except (OSError, ValueError, KeyError, TypeError, AttributeError) as ex:
   fail(f"cannot read ledger: {ex}")
 
- cache = {}
  for l in TITLES:
   p = prefix(l)
   af, ar, cs = p+"Amazing_Facts.html", p+"Myth_or_Fact_Arcade.html", f"assets/data/export/facts.{l}.csv"
@@ -279,12 +309,9 @@ def check(root):
      fail(f"{cs}: fact does not state {BODY[l]}")
     anchor = row.get("permalink", "").split("#")[-1]
     card = re.search(r'<div class="w-card" id="' + re.escape(anchor) + r'"[^>]*>(.*?)</div>\s*(?:<div class="w-card"|<!--|</div>)', a, re.S)
-    # The English Amazing Facts page had no separate card for this fact before
-    # TOC-002; its English CSV, arcade card and dated statistics retain the fact.
-    english_card_absent = l == "en" and f'id="{anchor}"' not in a and f"<h3>{title}</h3>" not in a
-    if not anchor or (not card and not english_card_absent):
+    if not anchor or not card:
      fail(f"{af}: card or anchor for CSV permalink is missing")
-    elif card:
+    else:
      c = card.group(1)
      if f"<h3>{title}</h3>" not in c:
       fail(f"{af}: incorrect card title")
@@ -318,7 +345,6 @@ def check(root):
   return errors, 0
 
  def scan(rel):
-  # The ledger records the original error as historical evidence.
   if rel == LEDGER:
    return []
   path = root/rel
@@ -327,7 +353,6 @@ def check(root):
     return violations(str(path.readlink()))
    if not path.is_file():
     raise OSError("file is missing")
-   ext=path.suffix.lower()
    data = path.read_bytes()
    text = extract(rel, data)
    if text is None:

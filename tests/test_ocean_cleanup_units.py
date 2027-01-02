@@ -65,31 +65,50 @@ class OceanCleanupUnitsTest(unittest.TestCase):
   restored = self.run_gate("restored")
   self.assertEqual(restored.returncode, 0, restored.stdout + restored.stderr)
 
- def test_planted_TOC_002_other_languages_and_future_course_fail(self):
+ def test_planted_TOC_002_other_languages_numerals_and_markup_fail(self):
   p = self.root / "Future_Course.html"
   for lang, (start, unit) in DISTANCES.items():
    with self.subTest(language=lang):
-    p.write_text(f"<p>{start}{unit}</p>", encoding="utf8")
+    p.write_text(f"<p>The Ocean Cleanup: {start}{unit} of trash</p>", encoding="utf8")
     errors, _ = gate.check(self.root)
     self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
   numeric = [
-   "65 milioni di ", "65 million ", "65 millones de ",
-   "65 millions de ", "65 مليون ", "٦٥ مليون ", "65 מיליון ",
+   "The Ocean Cleanup: 65 milioni di ", "The Ocean Cleanup: 65 million ",
+   "The Ocean Cleanup: 65 millones de ", "The Ocean Cleanup: 65 millions de ",
+   "The Ocean Cleanup: 65 مليون ", "The Ocean Cleanup: ٦٥ مليون ",
+   "The Ocean Cleanup: 65 מיליון ",
   ]
   for start in numeric:
    with self.subTest(numeric=start):
-    self.assertTrue(gate.violations(start + "k" + "m"))
-  encoded = "Sessantacinque milioni di " + "&#99;" + "hilometri"
+    self.assertTrue(gate.violations(start + "k" + "m of trash"))
+  encoded = "The Ocean Cleanup: Sessantacinque milioni di " + "&#99;" + "hilometri di rifiuti"
   self.assertTrue(gate.violations(encoded))
-  self.assertTrue(gate.violations("Sessantacinque <b>milioni</b> di " + "chilo" + "metri"))
-  self.assertTrue(gate.violations("Ocean Cleanup reported 70 million " + "kilo" + "meters of trash."))
+  self.assertTrue(gate.violations("The Ocean Cleanup: Sessantacinque <b>milioni</b> di " + "chilo" + "metri di rifiuti"))
+  # Grouped raw numerals and split inline tags inside the unit word
+  self.assertTrue(gate.violations("The Ocean Cleanup removed 65,000,000 " + "kilo" + "meters of trash."))
+  self.assertTrue(gate.violations("The Ocean Cleanup ha rimosso 65.000.000 " + "chilo" + "metri di rifiuti."))
+  self.assertTrue(gate.violations("The Ocean Cleanup removed 65 million " + "kilo<b>" + "meters</b> of trash."))
+  self.assertTrue(gate.violations("The Ocean Cleanup removed 70 million " + "kilo" + "meters of trash."))
+  # Verify file-level check catches grouped numeral and split tag in HTML
+  for variant in [
+   "<p>The Ocean Cleanup removed 65,000,000 " + "kilo" + "meters of trash.</p>",
+   "<p>The Ocean Cleanup removed 65 million " + "kilo<b>" + "meters</b> of trash.</p>",
+  ]:
+   with self.subTest(variant=variant):
+    p.write_text(variant, encoding="utf8")
+    errors, _ = gate.check(self.root)
+    self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
   p.unlink()
   errors, _ = gate.check(self.root)
   self.assertEqual(errors, [])
 
  def test_legitimate_distances_are_allowed(self):
+  self.assertEqual(gate.violations("A spacecraft is 65 million " + "kilo" + "meters from Earth."), [])
+  self.assertEqual(gate.violations("Una navicella è a 65 milioni di " + "chilo" + "metri dalla Terra."), [])
   p = self.root / "Distance_Lesson.html"
   p.write_text(
+   "<p>A spacecraft is 65 million " + "kilo" + "meters from Earth.</p>"
+   "<p>Una navicella è a 65 milioni di " + "chilo" + "metri dalla Terra.</p>"
    "<p>1,5 milioni di chilometri dalla Terra.</p>"
    "<p>65 km</p><p>The patch covers 1.6 million square kilometers.</p>"
    "<p>The Ocean Cleanup: 57 milioni di chilometri quadrati di oceano.</p>",
@@ -97,8 +116,17 @@ class OceanCleanupUnitsTest(unittest.TestCase):
   errors, _ = gate.check(self.root)
   self.assertEqual(errors, [])
 
+ def test_english_amazing_facts_card_anchor_required(self):
+  p = self.root / "Amazing_Facts.html"
+  original = p.read_text(encoding="utf8")
+  self.assertIn('id="fact-sixty-five-million-kilograms"', original)
+  p.write_text(original.replace('id="fact-sixty-five-million-kilograms"', 'id="fact-removed"'), encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Amazing_Facts.html: card or anchor" in e for e in errors), errors)
+  p.write_text(original, encoding="utf8")
+
  def test_missing_required_files_and_ledger_fail_closed(self):
-  for rel in [gate.LEDGER, "it/Amazing_Facts.html", "assets/data/export/facts.ar.csv"]:
+  for rel in [gate.LEDGER, "Amazing_Facts.html", "it/Amazing_Facts.html", "assets/data/export/facts.ar.csv"]:
    with self.subTest(file=rel):
     p = self.root / rel
     original = p.read_bytes()
