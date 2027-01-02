@@ -4,9 +4,18 @@ An explicit draft or incomplete review must not enter the PDF sitemap. Two
 already-listed legacy editions have founder/fact approval but incomplete
 curriculum review. Preserve only their exact existing source bytes for this
 narrow safeguard; they are not newly approved and any revision needs review.
+
+Jan 2, 2027: a routine build never grants a changed artifact historical
+approval. Candidate editions stay ineligible. Hash promotion is a separate,
+review-backed transition. First publication, source-check, and substantive
+modification dates stay distinct.
 """
+import argparse
 import hashlib
 import json
+import re
+import sys
+from datetime import datetime
 from pathlib import Path
 
 BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
@@ -21,6 +30,19 @@ EXISTING_BYTES = {
     'Sargassum_Watch.html': (LEGACY_LISTED['Sargassum_Watch.html'], 'c6e23c1a12c90069d16afd38fc9629373f0ad09a2cf39c0dcb90a5b780b97bfc'),
     'Webb_2024_YR4.html': (LEGACY_LISTED['Webb_2024_YR4.html'], '2f8b2d57929a7b751f92a19978e36d6fa8f096959552663d0c982762f7d9df5e'),
 }
+# Edition metadata is not lesson content. Changing a source-check date must not
+# by itself unbind a historical approval or rewrite first-publication dates.
+METADATA_KEYS = {
+    'review', 'review_history', 'review_required', 'released_pdf_sha256',
+    'candidate_status', 'sources_checked', 'date_published', 'date_modified',
+    'translated_from_source_sha256', 'translated_from_source_version',
+    'reviewed_edition_sha256',
+}
+LR_DATES = re.compile(
+    r'"datePublished":\s*"([^"]+)".*?"dateModified":\s*"([^"]+)"',
+    re.S,
+)
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def release_state(source):
@@ -57,6 +79,13 @@ def pdf_release_state(pdf):
     source = source_for_pdf(pdf)
     if source is None:
         return 'draft'
+    try:
+        raw = Path(source).read_bytes()
+        d = json.loads(raw)
+        if d.get('candidate_status'):
+            return 'draft'
+    except (OSError, ValueError, TypeError, AttributeError):
+        return 'draft'
     state = release_state(source)
     if state == 'draft':
         return state
@@ -79,24 +108,126 @@ def pdf_release_state(pdf):
 def pdf_sitemap_eligible(pdf):
     return pdf_release_state(pdf) != 'draft'
 
+
+def edition_fingerprint(data):
+    """Hash lesson content only. Review stamps, hashes, and dates are metadata."""
+    payload = {k: v for k, v in data.items() if k not in METADATA_KEYS}
+    raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+    return hashlib.sha256(raw.encode('utf-8')).hexdigest()
+
+
+def _long_date(value):
+    if not value:
+        return None
+    text = str(value).strip()
+    for fmt in ('%B %d, %Y', '%Y-%m-%d'):
+        try:
+            return datetime.strptime(text, fmt).strftime('%B %-d, %Y')
+        except ValueError:
+            continue
+    return None
+
+
+def load_publication_dates(root=None):
+    path = Path(root or ROOT) / 'data/teacher-sheets/publication-dates.json'
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding='utf-8')).get('sheets') or {}
+
+
+def load_release_bindings(root=None):
+    path = Path(root or ROOT) / 'data/teacher-sheets/release-bindings.json'
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding='utf-8')).get('sheets') or {}
+
+
+def html_jsonld_dates(src):
+    if not src:
+        return None, None
+    match = LR_DATES.search(src)
+    if not match:
+        return None, None
+    return _long_date(match.group(1)), _long_date(match.group(2))
+
+
+def sheet_dates(page, data, src=None, root=None):
+    """Return (date_published, date_modified) as long-form dates.
+
+    Never infer either date from sources_checked. Prefer explicit source fields,
+    then the verified publication-dates record, then dates already published in
+    the page JSON-LD. Omit a date rather than inventing one from a recheck.
+    """
+    stem = Path(page).name.replace('.html', '')
+    recorded = load_publication_dates(root).get(stem) or {}
+    published = _long_date(data.get('date_published')) or _long_date(recorded.get('date_published'))
+    modified = _long_date(data.get('date_modified')) or _long_date(recorded.get('date_modified'))
+    html_pub, html_mod = html_jsonld_dates(src)
+    return published or html_pub, modified or html_mod
+
+
+def current_approval_bound(data, root=None):
+    """True only when the current edition fingerprint matches the recorded approval."""
+    if data.get('candidate_status'):
+        return False
+    stem = Path(data.get('page') or '').name.replace('.html', '')
+    recorded = (load_release_bindings(root).get(stem) or {}).get('reviewed_edition_sha256')
+    if not recorded:
+        return False
+    return recorded == edition_fingerprint(data)
+
+
 def sync_released_pdf_sha256(source, pdf):
-    """Update released_pdf_sha256 in an English source JSON when the sheet is reviewed (not a candidate)."""
+    """Refuse to rewrite approval evidence during a routine build."""
+    return None
+
+
+def promote_released_edition(source, pdf, approval):
+    """Write released_pdf_sha256 only after exact-edition review receipts match.
+
+    approval must name the source hash, edition fingerprint, PDF hash, builder GO
+    and independent GO. A missing or mismatched receipt fails closed.
+    """
     src = Path(source)
     pdf_p = Path(pdf)
     if not src.exists() or not pdf_p.exists():
-        return None
-    d = json.loads(src.read_text(encoding='utf-8'))
-    if d.get('candidate_status') or release_state(src) != 'reviewed':
-        return None
-    new_sha = hashlib.sha256(pdf_p.read_bytes()).hexdigest()
-    if d.get('released_pdf_sha256') != new_sha:
-        d['released_pdf_sha256'] = new_sha
-        src.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-    return new_sha
+        raise ValueError('promotion requires the exact source and PDF')
+    if not isinstance(approval, dict):
+        raise ValueError('promotion requires an approval receipt')
+    raw = src.read_bytes()
+    data = json.loads(raw)
+    if data.get('candidate_status'):
+        raise ValueError('candidate editions are ineligible for release promotion')
+    if release_state(src) != 'reviewed':
+        raise ValueError('promotion requires a reviewed source')
+    source_hash = hashlib.sha256(raw).hexdigest()
+    pdf_hash = hashlib.sha256(pdf_p.read_bytes()).hexdigest()
+    edition_hash = edition_fingerprint(data)
+    required = {
+        'source_sha256': source_hash,
+        'edition_sha256': edition_hash,
+        'pdf_sha256': pdf_hash,
+    }
+    for key, expected in required.items():
+        if approval.get(key) != expected:
+            raise ValueError(f'promotion receipt {key} does not match the exact edition')
+    builder = approval.get('builder_go') or {}
+    independent = approval.get('independent_go') or {}
+    if not (builder.get('seat') and builder.get('sha') and independent.get('seat') and independent.get('sha')):
+        raise ValueError('promotion requires builder and independent GO receipts')
+    if builder.get('seat') == independent.get('seat'):
+        raise ValueError('promotion requires two distinct seats')
+    data['released_pdf_sha256'] = pdf_hash
+    src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return pdf_hash
 
 
 def check_release_hash_sync(pages, root='.'):
-    """Return problem messages for any reviewed English sheet whose built site PDF falls back to draft."""
+    """Return problems for reviewed sheets whose PDF is not the approved artifact.
+
+    Candidates are ineligible and must not be treated as reviewed. This checker
+    never repairs a hash.
+    """
     base = Path(root)
     problems = []
     for page in pages:
@@ -108,6 +239,8 @@ def check_release_hash_sync(pages, root='.'):
             continue
         d = json.loads(src.read_text(encoding='utf-8'))
         if d.get('candidate_status'):
+            if base.resolve() == Path('.').resolve() and pdf_sitemap_eligible(pdf):
+                problems.append(f'{stem}: candidate edition is sitemap-eligible')
             continue
         if release_state(src) != 'reviewed':
             problems.append(f'{stem}: source release_state is {release_state(src)}, expected reviewed')
@@ -116,7 +249,83 @@ def check_release_hash_sync(pages, root='.'):
         recorded = d.get('released_pdf_sha256')
         if recorded != actual:
             problems.append(f'{stem}: released_pdf_sha256 mismatch (source={recorded}, pdf={actual})')
-        # Also verify pdf_release_state directly when running from repo root
         if base.resolve() == Path('.').resolve() and pdf_release_state(pdf) != 'reviewed':
             problems.append(f'{stem}: pdf_release_state returned {pdf_release_state(pdf)}, expected reviewed')
     return problems
+
+
+def check_invariants(root='.'):
+    """Fail-closed checks for dates, candidate eligibility, and build/promotion split."""
+    base = Path(root)
+    problems = []
+    generator = (base / 'scripts/teacher-sheet-v2.py').read_text(encoding='utf-8')
+    pdf_builder = (base / 'scripts/teacher-sheet-v2-pdf.py').read_text(encoding='utf-8')
+    if "d.get('date_published') or d['sources_checked']" in generator or 'd.get("date_published") or d["sources_checked"]' in generator:
+        problems.append('generator infers datePublished from sources_checked')
+    if "d.get('date_modified') or d['sources_checked']" in generator or 'd.get("date_modified") or d["sources_checked"]' in generator:
+        problems.append('generator infers dateModified from sources_checked')
+    if 'sync_released_pdf_sha256' in pdf_builder:
+        problems.append('routine PDF build still calls sync_released_pdf_sha256')
+    dates = load_publication_dates(base)
+    bindings = load_release_bindings(base)
+    if not dates:
+        problems.append('publication-dates.json is missing or empty')
+    if not bindings:
+        problems.append('release-bindings.json is missing or empty')
+    for src in sorted((base / 'data/teacher-sheets/en').glob('*.json')):
+        data = json.loads(src.read_text(encoding='utf-8'))
+        stem = src.stem
+        page = data.get('page') or f'{stem}.html'
+        recorded = dates.get(stem) or {}
+        if not recorded.get('date_published') or not recorded.get('date_modified'):
+            problems.append(f'{stem}: missing verified publication dates')
+        html_path = base / page
+        if html_path.exists():
+            html_pub, html_mod = html_jsonld_dates(html_path.read_text(encoding='utf-8'))
+            if html_pub and recorded.get('date_published') and html_pub != _long_date(recorded.get('date_published')):
+                problems.append(f'{stem}: published datePublished {html_pub} != recorded {recorded.get("date_published")}')
+            if html_mod and recorded.get('date_modified') and html_mod != _long_date(recorded.get('date_modified')):
+                problems.append(f'{stem}: published dateModified {html_mod} != recorded {recorded.get("date_modified")}')
+        pdf = base / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
+        if data.get('candidate_status'):
+            if pdf.exists() and base.resolve() == Path('.').resolve() and pdf_sitemap_eligible(str(pdf.relative_to(base)) if base.resolve() == Path('.').resolve() else pdf):
+                problems.append(f'{stem}: candidate edition is eligible for released stamp or sitemap')
+            sitemap = base / 'sitemap-teacher-sheets.xml'
+            if sitemap.exists() and f'{stem}-teacher-sheet.pdf' in sitemap.read_text(encoding='utf-8'):
+                problems.append(f'{stem}: candidate PDF is listed in sitemap-teacher-sheets.xml')
+            continue
+        binding = bindings.get(stem) or {}
+        if binding.get('reviewed_edition_sha256') != edition_fingerprint(data):
+            problems.append(f'{stem}: current edition fingerprint is not bound to the recorded approval')
+    return problems
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description='Teacher-sheet release invariants and explicit promotion')
+    parser.add_argument('--check', action='store_true', help='fail closed on date, candidate, and promotion invariants')
+    parser.add_argument('--promote', action='store_true')
+    parser.add_argument('--source')
+    parser.add_argument('--pdf')
+    parser.add_argument('--approval')
+    parser.add_argument('--root', default='.')
+    args = parser.parse_args(argv)
+    if args.check:
+        problems = check_invariants(args.root)
+        if problems:
+            print('\n'.join(problems))
+            return 1
+        print('teacher-sheet release invariants: 0 problems')
+        return 0
+    if args.promote:
+        if not (args.source and args.pdf and args.approval):
+            print('promotion requires --source, --pdf and --approval', file=sys.stderr)
+            return 2
+        approval = json.loads(Path(args.approval).read_text(encoding='utf-8'))
+        print(promote_released_edition(args.source, args.pdf, approval))
+        return 0
+    parser.print_help()
+    return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main())

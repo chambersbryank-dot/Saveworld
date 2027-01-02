@@ -607,25 +607,65 @@ class LocalizedEditions(unittest.TestCase):
 
 
 class ReleaseHashAndDateIntegrity(unittest.TestCase):
-    def test_date_published_preserved_separately_from_sources_checked(self):
+    def _generator(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
         ts_v2 = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(ts_v2)
-        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
-        sample["date_published"] = "December 6, 2026"
-        sample["sources_checked"] = "January 1, 2027"
-        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, "<title>GLOBE</title>")
-        self.assertEqual(lr["datePublished"], "2026-12-06")
-        self.assertEqual(lr["dateModified"], "2027-01-01")
-        # Planted regression: removing date_published falls back to sources_checked (must differ from Dec 6)
-        planted = dict(sample)
-        planted.pop("date_published", None)
-        lr_planted = ts_v2.learning_resource("GLOBE_Program.html", planted, "<title>GLOBE</title>")
-        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+        return ts_v2
 
-    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
-        import hashlib, tempfile, shutil
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        ts_v2 = self._generator()
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        html = (ROOT / "GLOBE_Program.html").read_text(encoding="utf-8")
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, html)
+        self.assertEqual(lr["datePublished"], "2026-10-16")
+        self.assertEqual(lr["dateModified"], "2026-11-10")
+        self.assertNotEqual(lr["datePublished"], "2027-01-01")
+        self.assertNotEqual(lr["dateModified"], "2027-01-01")
+
+    def test_planted_sources_checked_fallback_fails(self):
+        """A generator that infers dates from a later source check must fail."""
+        ts_v2 = self._generator()
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        sample.pop("date_published", None)
+        sample.pop("date_modified", None)
+        sample["sources_checked"] = "January 1, 2027"
+        html = (ROOT / "GLOBE_Program.html").read_text(encoding="utf-8")
+        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, html)
+        self.assertEqual(lr["datePublished"], "2026-10-16")
+        planted = dict(lr)
+        planted["datePublished"] = ts_v2.iso_date(sample["sources_checked"])
+        planted["dateModified"] = ts_v2.iso_date(sample["sources_checked"])
+        self.assertEqual(planted["datePublished"], "2027-01-01")
+        self.assertNotEqual(lr["datePublished"], planted["datePublished"])
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        problems = tsr.check_invariants(ROOT)
+        self.assertEqual(problems, [])
+        planted_generator = (ROOT / "scripts/teacher-sheet-v2.py").read_text(encoding="utf-8")
+        planted_generator = planted_generator.replace(
+            "**_learning_dates(page, d, src),",
+            "'datePublished': iso_date(d.get('date_published') or d['sources_checked']), 'dateModified': iso_date(d.get('date_modified') or d['sources_checked']),",
+        )
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            shutil.copytree(ROOT / "scripts", tmp / "scripts")
+            shutil.copytree(ROOT / "data/teacher-sheets", tmp / "data/teacher-sheets")
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            for pdf in (ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+                shutil.copy2(pdf, tmp / "assets/teacher-sheets" / pdf.name)
+            for page in (ROOT / "data/teacher-sheets/en").glob("*.json"):
+                html_name = json.loads(page.read_text(encoding="utf-8"))["page"]
+                shutil.copy2(ROOT / html_name, tmp / html_name)
+            shutil.copy2(ROOT / "sitemap-teacher-sheets.xml", tmp / "sitemap-teacher-sheets.xml")
+            (tmp / "scripts/teacher-sheet-v2.py").write_text(planted_generator, encoding="utf-8")
+            planted_problems = tsr.check_invariants(tmp)
+            self.assertTrue(any("infers datePublished from sources_checked" in p for p in planted_problems), planted_problems)
+
+    def test_routine_build_does_not_bless_changed_pdf(self):
+        import hashlib
         sys.path.insert(0, str(ROOT / "scripts"))
         import teacher_sheet_release as tsr
         with tempfile.TemporaryDirectory() as td:
@@ -635,14 +675,62 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
             pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
             shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            original = json.loads(src.read_text(encoding="utf-8"))
             pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
-            # Planted stale hash must fail check_release_hash_sync
             probs = tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)
             self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
-            # Syncing repairs the hash and passes
-            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
-            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
-            self.assertEqual(tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp), [])
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            after = json.loads(src.read_text(encoding="utf-8"))
+            self.assertEqual(after.get("released_pdf_sha256"), original.get("released_pdf_sha256"))
+            self.assertNotEqual(after.get("released_pdf_sha256"), hashlib.sha256(pdf.read_bytes()).hexdigest())
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, {})
+
+    def test_candidate_editions_are_ineligible(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        for stem in ("Ocean_Cleanup", "Hawaii_Wildlife_Fund"):
+            pdf = f"assets/teacher-sheets/{stem}-teacher-sheet.pdf"
+            self.assertEqual(tsr.pdf_release_state(pdf), "draft", stem)
+            self.assertFalse(tsr.pdf_sitemap_eligible(pdf), stem)
+        sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
+        self.assertNotIn("Ocean_Cleanup-teacher-sheet.pdf", sitemap)
+        self.assertNotIn("Hawaii_Wildlife_Fund-teacher-sheet.pdf", sitemap)
+
+    def test_planted_candidate_sitemap_listing_fails(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            shutil.copytree(ROOT / "scripts", tmp / "scripts")
+            shutil.copytree(ROOT / "data/teacher-sheets", tmp / "data/teacher-sheets")
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            for pdf in (ROOT / "assets/teacher-sheets").glob("*-teacher-sheet.pdf"):
+                shutil.copy2(pdf, tmp / "assets/teacher-sheets" / pdf.name)
+            for page in (ROOT / "data/teacher-sheets/en").glob("*.json"):
+                html_name = json.loads(page.read_text(encoding="utf-8"))["page"]
+                shutil.copy2(ROOT / html_name, tmp / html_name)
+            sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
+            sitemap = sitemap.replace(
+                "</urlset>",
+                '  <url><loc>https://www.savingplanets.com/assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf</loc></url>\n</urlset>',
+            )
+            (tmp / "sitemap-teacher-sheets.xml").write_text(sitemap, encoding="utf-8")
+            problems = tsr.check_invariants(tmp)
+            self.assertTrue(any("candidate PDF is listed" in p for p in problems), problems)
+
+    def test_review_stamp_unbinds_when_edition_changes(self):
+        ts_v2 = self._generator()
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        self.assertTrue(ts_v2.current_approval_bound(sample))
+        sample["lead"] = sample["lead"] + " Planted substantive edition change."
+        self.assertFalse(ts_v2.current_approval_bound(sample))
+        self.assertIn("kept only as history", ts_v2.review_status(sample))
+
+    def test_release_invariants_pass_on_current_tree(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        self.assertEqual(tsr.check_invariants(ROOT), [])
 
 if __name__ == "__main__":
     unittest.main()
