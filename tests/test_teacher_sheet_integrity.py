@@ -604,5 +604,45 @@ class LocalizedEditions(unittest.TestCase):
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
 
+
+
+class ReleaseHashAndDateIntegrity(unittest.TestCase):
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
+        ts_v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ts_v2)
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        sample["date_published"] = "December 6, 2026"
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, "<title>GLOBE</title>")
+        self.assertEqual(lr["datePublished"], "2026-12-06")
+        self.assertEqual(lr["dateModified"], "2027-01-01")
+        # Planted regression: removing date_published falls back to sources_checked (must differ from Dec 6)
+        planted = dict(sample)
+        planted.pop("date_published", None)
+        lr_planted = ts_v2.learning_resource("GLOBE_Program.html", planted, "<title>GLOBE</title>")
+        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+
+    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
+        import hashlib, tempfile, shutil
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            # Planted stale hash must fail check_release_hash_sync
+            probs = tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
+            # Syncing repairs the hash and passes
+            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
+            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
+            self.assertEqual(tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp), [])
+
 if __name__ == "__main__":
     unittest.main()

@@ -78,3 +78,45 @@ def pdf_release_state(pdf):
 
 def pdf_sitemap_eligible(pdf):
     return pdf_release_state(pdf) != 'draft'
+
+def sync_released_pdf_sha256(source, pdf):
+    """Update released_pdf_sha256 in an English source JSON when the sheet is reviewed (not a candidate)."""
+    src = Path(source)
+    pdf_p = Path(pdf)
+    if not src.exists() or not pdf_p.exists():
+        return None
+    d = json.loads(src.read_text(encoding='utf-8'))
+    if d.get('candidate_status') or release_state(src) != 'reviewed':
+        return None
+    new_sha = hashlib.sha256(pdf_p.read_bytes()).hexdigest()
+    if d.get('released_pdf_sha256') != new_sha:
+        d['released_pdf_sha256'] = new_sha
+        src.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return new_sha
+
+
+def check_release_hash_sync(pages, root='.'):
+    """Return problem messages for any reviewed English sheet whose built site PDF falls back to draft."""
+    base = Path(root)
+    problems = []
+    for page in pages:
+        stem = page[:-5] if page.endswith('.html') else page
+        src = base / 'data/teacher-sheets/en' / f'{stem}.json'
+        pdf = base / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
+        if not src.exists() or not pdf.exists():
+            problems.append(f'{stem}: missing source or PDF')
+            continue
+        d = json.loads(src.read_text(encoding='utf-8'))
+        if d.get('candidate_status'):
+            continue
+        if release_state(src) != 'reviewed':
+            problems.append(f'{stem}: source release_state is {release_state(src)}, expected reviewed')
+            continue
+        actual = hashlib.sha256(pdf.read_bytes()).hexdigest()
+        recorded = d.get('released_pdf_sha256')
+        if recorded != actual:
+            problems.append(f'{stem}: released_pdf_sha256 mismatch (source={recorded}, pdf={actual})')
+        # Also verify pdf_release_state directly when running from repo root
+        if base.resolve() == Path('.').resolve() and pdf_release_state(pdf) != 'reviewed':
+            problems.append(f'{stem}: pdf_release_state returned {pdf_release_state(pdf)}, expected reviewed')
+    return problems
