@@ -635,6 +635,24 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertNotEqual(after_icc.returncode, 0, after_icc.stdout[-1500:])
             self.assertIn("ICC-002", after_icc.stdout)
             icc.write_text(icc_orig, encoding="utf-8")
+
+            # Plant BV-002 bad paired-control wording
+            bv = td / "data/teacher-sheets/en/Blue_Ventures.json"
+            bv_orig = bv.read_text(encoding="utf-8")
+            bv.write_text(bv_orig.replace("Of the 36 focal closures, 17 were independent", "Comparing 17 independent no-ban control sites with 19 regional-ban closures", 1), encoding="utf-8")
+            after_bv = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertNotEqual(after_bv.returncode, 0, after_bv.stdout[-1500:])
+            self.assertIn("BV-002", after_bv.stdout)
+            bv.write_text(bv_orig, encoding="utf-8")
+
+            # Plant BOP-002 stale review provenance in Billion_Oyster_Project.html
+            bop = td / "Billion_Oyster_Project.html"
+            bop_orig = bop.read_text(encoding="utf-8")
+            bop.write_text(bop_orig.replace("Checked against the named sources by SI", "Reviewed by a person: fact check, curriculum review and Founder approval", 1), encoding="utf-8")
+            after_bop = self.run_gate(td, "--sheet", "Billion_Oyster_Project")
+            self.assertNotEqual(after_bop.returncode, 0, after_bop.stdout[-1500:])
+            self.assertIn("BOP-002", after_bop.stdout)
+            bop.write_text(bop_orig, encoding="utf-8")
         finally:
             shutil.rmtree(td)
 
@@ -716,6 +734,86 @@ class LocalizedEditions(unittest.TestCase):
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
 
+
+
+
+class ReleaseHashAndDateIntegrity(unittest.TestCase):
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
+        ts_v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ts_v2)
+        sample = json.loads((ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json").read_text(encoding="utf-8"))
+        sample["date_published"] = "December 6, 2026"
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("Global_Fishing_Watch.html", sample, "<title>GFW</title>")
+        self.assertEqual(lr["datePublished"], "2026-12-06")
+        self.assertEqual(lr["dateModified"], "2027-01-01")
+        planted = dict(sample)
+        planted.pop("date_published", None)
+        lr_planted = ts_v2.learning_resource("Global_Fishing_Watch.html", planted, "<title>GFW</title>")
+        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+
+    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
+        import hashlib, tempfile, shutil
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/Global_Fishing_Watch.json"
+            pdf = tmp / "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json", src)
+            pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            probs = tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
+            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
+            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
+            self.assertEqual(tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp), [])
+
+    def test_pr1068_four_en_site_pdfs_match_source_release_hash(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        pages = [
+            "Blue_Ventures.html",
+            "Global_Fishing_Watch.html",
+            "International_Coastal_Cleanup.html",
+            "Billion_Oyster_Project.html",
+        ]
+        self.assertEqual(tsr.check_release_hash_sync(pages, root=ROOT), [])
+
+    def test_preview_builder_fails_closed_on_blank_and_teacher_content(self):
+        from unittest import mock
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_student_previews as bsp
+
+        class FakePage:
+            def __init__(self, text):
+                self._text = text
+            def extract_text(self):
+                return self._text
+
+        class FakeReader:
+            def __init__(self, pages):
+                self.pages = [FakePage(t) for t in pages]
+
+        # Negative fixture 1: blank-only PDF fails closed
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader(["   ", ""])):
+            with self.assertRaises(RuntimeError):
+                bsp.select_student_pages(Path("blank.pdf"))
+
+        # Negative fixture 2: student page leaking teacher-only content fails closed
+        leaked = "Student page A: practice data\nTask 1: compute the percent.\nFor teachers only. Answer key: 42."
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader([leaked])):
+            with self.assertRaises(RuntimeError):
+                bsp.select_student_pages(Path("leaked.pdf"))
+
+        # Negative fixture 3: trailing blank page is excluded, clean student page selected
+        clean = "Student page A: practice data\nTask 1: compute the percent using the table."
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader([clean, "   "])):
+            _, idxs = bsp.select_student_pages(Path("clean.pdf"))
+            self.assertEqual(idxs, [0])
 
 if __name__ == "__main__":
     unittest.main()

@@ -33,7 +33,7 @@
   ],
   "big_question": "Un titolo dice: «Il 75% dei pescherecci industriali del mondo è nascosto». Nascosto a chi? Come lo sappiamo? Possiamo fidarci di quel numero?",
   "goals": [
-    "Spiegare come immagini satellitari, segnali GPS delle imbarcazioni e apprendimento automatico siano stati combinati per individuare imbarcazioni che non compaiono sulle mappe pubbliche.",
+    "Spiegare come immagini satellitari, tracciamento pubblico AIS (che trasmette posizioni GPS di bordo) e apprendimento automatico siano stati combinati per individuare rilevazioni di pescherecci industriali che non compaiono sulle mappe pubbliche.",
     "Usare i dati reali dello studio per lavorare con percentuali, intervalli e rapporti.",
     "Riscrivere un titolo in modo che corrisponda a ciò che lo studio ha misurato, precisando chi ha contato, dove e quando."
   ],
@@ -53,7 +53,7 @@
     ],
     [
       "I risultati",
-      "Secondo l’articolo, il 72–76% dei pescherecci industriali del mondo non compare nei sistemi pubblici di monitoraggio e manca anche il 21–30% dell’attività delle navi del trasporto e del settore energetico [1]. All’inizio della pandemia di COVID-19 nel 2020, la pesca è calata del 12 ± 1% e nel 2021 non era ancora tornata ai livelli precedenti alla pandemia [1]. Nel 2021 le turbine eoliche hanno superato per numero le strutture petrolifere [1]. Il comunicato aggiunge che, ogni 10 pescherecci individuati, sette erano in Asia e uno in Europa [2]."
+      "L’articolo riporta che, nel 2017–2021, tra il 72% e il 76% delle rilevazioni di pescherecci industriali nelle acque costiere campionate non compariva nei sistemi pubblici di tracciamento. Tali sistemi non registravano neppure tra il 21% e il 30% delle rilevazioni di navi da trasporto e del settore energetico [1]. La pesca è calata del 12 ± 1% all’inizio della pandemia di COVID-19, nel 2020, e nel 2021 non era ancora tornata al livello precedente [1]. Nel 2021 le turbine eoliche hanno superato in numero le strutture petrolifere [1]. Secondo il comunicato stampa, ogni 10 rilevazioni di pescherecci, sette si trovavano in Asia e una in Europa [2]."
     ],
     [
       "Che cosa significa «non monitorato»",
@@ -386,7 +386,7 @@
       "ol": [
         "500 × 0,7 = 350 in Asia e 500 × 0,1 = 50 in Europa. In Asia sono 7 volte tanti quanti in Europa.",
         "100 × (1 − 0,12) = 88. 100 − 94 = 6: il 6% sotto il livello iniziale [1].",
-        "Il dato mondiale combina le due aree: deve stare tra l’8% e il 14%, come il 12% [2]. Non può essere il 22%, maggiore di entrambi, perché le variazioni percentuali di gruppi diversi non si sommano."
+        "Il dato mondiale combina le due aree: deve stare tra l’8% e il 14%, come il 12% [2]. Non può essere il 22%, maggiore di entrambi, perché le variazioni percentuali di gruppi diversi non si sommano. Soluzione della sfida: se la Cina è calata dell’8%, il resto del mondo del 14% e il totale mondiale del 12%, risolvendo 8w + 14(1 − w) = 12 si ottiene w = 1/3 (~33%) in Cina; per l’intervallo 12 ± 1% (11–13%) con gli stessi estremi regionali, w varia da 1/6 (al 13%) a 1/2 (all’11%) [1]."
       ]
     },
     {
@@ -395,15 +395,15 @@
     {
       "ol": [
         "Vanno verificati tutti e quattro gli elementi.",
-        "Global Fishing Watch ha guidato lo studio con partner universitari. Ha combinato immagini satellitari, dati GPS e apprendimento profondo. Ha esaminato le acque costiere di sei continenti, dove si concentra oltre tre quarti dell’attività industriale, dal 2017 al 2021 [1][2].",
-        "Per esempio: «Uno studio su Nature sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% dei pescherecci industriali non era monitorato pubblicamente». Global Fishing Watch ha scritto il comunicato [2]. Nature, rivista con revisione tra pari, ha pubblicato l’articolo [1]."
+        "Global Fishing Watch ha guidato lo studio con partner universitari. Ha combinato immagini satellitari, tracciamento pubblico AIS (con posizioni GPS di bordo) e apprendimento profondo. Ha esaminato le acque costiere di sei continenti, dove si concentra oltre tre quarti dell’attività industriale, dal 2017 al 2021 [1][2].",
+        "Per esempio: «Uno studio su Nature sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% delle rilevazioni di pescherecci industriali non era monitorato pubblicamente». Global Fishing Watch ha scritto il comunicato [2]. Nature, rivista con revisione tra pari, ha pubblicato l’articolo [1]."
       ]
     },
     {
       "h": "Compito finale (esempio di risposta ben motivata)"
     },
     {
-      "p": "Uno studio sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% dei pescherecci industriali non era monitorato pubblicamente [1]. I ricercatori hanno analizzato 2 milioni di gigabyte di immagini satellitari [2]. Un limite: «non monitorato pubblicamente» non significa «illegale», perché non tutte le imbarcazioni devono trasmettere la propria posizione [2]."
+      "p": "Uno studio sulle acque costiere dal 2017 al 2021 ha rilevato che il 72–76% delle rilevazioni di pescherecci industriali non era monitorato pubblicamente [1]. I ricercatori hanno analizzato 2 milioni di gigabyte di immagini satellitari [2]. Un limite: «non monitorato pubblicamente» non significa «illegale», perché non tutte le imbarcazioni devono trasmettere la propria posizione [2]."
     }
   ],
   "rubric_intro": "Assegnate a ogni riga un punteggio da 1 a 3. Usate le righe come guida per la conversazione, non come voto dell'intera lezione.",
@@ -454,5 +454,5 @@
   ],
   "localized_edition": true,
   "translated_from_source_version": "2.2",
-  "translated_from_source_sha256": "ef866f77a732b3fc72f9fb72e12e88938f0c11e03b96834698a7d4265a8b707b"
+  "translated_from_source_sha256": "44dc01e6cb28c578c9cb91dac3e30dad0393ca266d8e8108eeb2c94be12ed9f1"
 }

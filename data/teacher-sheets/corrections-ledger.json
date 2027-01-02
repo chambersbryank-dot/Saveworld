@@ -3858,7 +3858,8 @@
       "wrong_patterns": [
         "Modeled octopus closure net earnings \\(28 closures\\)",
         "so the study can tell whether the closure, not something else, caused the change",
-        "Across 36 closures, landings rose 718% and income doubled"
+        "Across 36 closures, landings rose 718% and income doubled",
+        "Comparing 17 independent no-ban control sites with 19 regional-ban closures"
       ],
       "fixed_patterns": [
         "Mean 30-day octopus fishery income \\(28 closure events\\)",
@@ -3907,8 +3908,9 @@
       },
       "status": "open",
       "caught": true,
-      "fixed": false,
-      "replaced": false
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "GFW-002",
@@ -3977,7 +3979,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "ICC-002",
@@ -4045,7 +4052,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "BOP-002",
@@ -4112,7 +4124,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     }
   ]
 }

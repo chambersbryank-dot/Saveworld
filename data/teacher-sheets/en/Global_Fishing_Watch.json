@@ -29,7 +29,7 @@
   ],
   "big_question": "A headline says \"75 percent of the world's industrial fishing vessels are hidden.\" Hidden from whom, how do we know, and can we trust the number?",
   "goals": [
-    "Explain how satellites, boat GPS signals and computer learning were combined to find boats that do not show up on public maps.",
+    "Explain how satellites, publicly broadcast AIS vessel tracking (carrying onboard GPS positions) and computer learning were combined to find industrial vessel detections that do not show up on public maps.",
     "Work with percents, ranges and ratios using the study's real numbers.",
     "Rewrite a headline so it matches what the study measured, including who counted, where and when."
   ],
@@ -45,7 +45,7 @@
     ],
     [
       "What the study did",
-      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, publicly accessible AIS vessel tracking (distinct from private onboard GPS positional signals) and deep-learning models to map industrial vessel detections and offshore energy structures in sampled coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
+      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, publicly accessible AIS vessel tracking (broadcasting onboard GPS positions, rather than a private-vs-public GPS substitute) and deep-learning models to map industrial vessel detections and offshore energy structures in sampled coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
     ],
     [
       "What it found",
@@ -372,7 +372,7 @@
       "ol": [
         "200 × 0.72 = 144 and 200 × 0.76 = 152, so 144 to 152 are not publicly tracked. Tracked: 200 − 152 = 48 up to 200 − 144 = 56, so 48 to 56.",
         "The paper reports the uncertainty as a range, 72 to 76 percent [1], which is better for scientists. A press release rounds to \"about 75 percent\" [2], which is easier to say and remember, but loses the range.",
-        "2,000,000 ÷ 1,000 = 2,000 terabytes. That is far too much for people to look through by hand, so the researchers used machine learning to find vessels [2]."
+        "2,000,000 ÷ 1,000 = 2,000 terabytes. That is far too much for people to look through by hand, so the researchers used machine learning to find vessel detections [2]."
       ]
     },
     {
@@ -382,7 +382,7 @@
       "ol": [
         "500 × 0.7 = 350 in Asia and 500 × 0.1 = 50 in Europe. Asia has 7 times as many as Europe.",
         "100 × (1 − 0.12) = 88. 100 − 94 = 6, so 6 percent below the old level [1].",
-        "A world figure is a mix of the two regions, so it must lie between 8 and 14 percent, and 12 does [2]. It could not be 22, because that is larger than both, and percent changes from different groups do not add."
+        "A world figure is a mix of the two regions, so it must lie between 8 and 14 percent, and 12 does [2]. It could not be 22, because that is larger than both, and percent changes from different groups do not add. Challenge key: if China fell 8%, elsewhere fell 14%, and the world fell 12%, solving 8w + 14(1 − w) = 12 gives w = 1/3 (~33%) of starting fishing in China; for the paper's 12 ± 1% range (11–13%) with the same regional endpoints, w ranges from 1/6 (at 13%) to 1/2 (at 11%) [1]."
       ]
     },
     {
@@ -391,15 +391,15 @@
     {
       "ol": [
         "All four need checking.",
-        "The study was led by Global Fishing Watch with university partners, used satellite imagery, GPS data and deep learning, covered coastal waters across six continents where more than three-quarters of industrial activity is concentrated, and covers 2017 to 2021 [1][2].",
-        "For example: \"A Nature study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked.\" The press release was written by Global Fishing Watch [2]. The paper was published in the peer-reviewed journal Nature [1]."
+        "The study was led by Global Fishing Watch with university partners, used satellite imagery, publicly broadcast AIS tracking (carrying GPS positions) and deep learning, covered coastal waters across six continents where more than three-quarters of industrial activity is concentrated, and covers 2017 to 2021 [1][2].",
+        "For example: \"A Nature study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessel detections were not publicly tracked.\" The press release was written by Global Fishing Watch [2]. The paper was published in the peer-reviewed journal Nature [1]."
       ]
     },
     {
       "h": "Exit task (strong answer)"
     },
     {
-      "p": "A study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked [1]. The researchers analyzed 2 million gigabytes of satellite imagery [2]. One limit is that \"not publicly tracked\" does not mean illegal, because not all boats are required to broadcast their position [2]."
+      "p": "A study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessel detections were not publicly tracked [1]. The researchers analyzed 2 million gigabytes of satellite imagery [2]. One limit is that \"not publicly tracked\" does not mean illegal, because not all boats are required to broadcast their position [2]."
     }
   ],
   "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
@@ -431,7 +431,7 @@
       "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "ecbc6efa25747543027a8af369fd268c65e6968c27d3eb6c0255c668716ac738",
+  "released_pdf_sha256": "38c29f4f58233c52687e833dfbd8719cfa48a4723c87a3f8a280dfa96d85bf6b",
   "review_history": [
     {
       "version": "2.1",

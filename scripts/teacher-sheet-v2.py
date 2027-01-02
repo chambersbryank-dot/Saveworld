@@ -624,7 +624,7 @@ def learning_resource(page, d, src):
           'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
           'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
           'educationalAlignment': al,
-          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          'datePublished': iso_date(d.get('date_published') or d['sources_checked']), 'dateModified': iso_date(d.get('date_modified') or d['sources_checked']),
           'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
     if os.path.exists(pdf_path(page)):
         lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}
