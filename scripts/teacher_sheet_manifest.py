@@ -44,6 +44,15 @@ PRESERVE_TOP = (
 )
 
 
+def configure(root):
+    """Point manifest paths at a checkout. Tests use this for scratch promotions."""
+    global ROOT, MAN, LEDGER, RECEIPTS
+    ROOT = Path(root).resolve()
+    MAN = ROOT / "data/teacher-sheets/released-manifest.json"
+    LEDGER = ROOT / "data/teacher-sheets/corrections-ledger.json"
+    RECEIPTS = ROOT / "data/teacher-sheets/host-receipts.json"
+
+
 def normalize_pdf_text(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
@@ -230,7 +239,9 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--verify", action="store_true")
     ap.add_argument("--sheet", action="append", default=[])
+    ap.add_argument("--root", default=str(ROOT))
     args = ap.parse_args()
+    configure(args.root)
     old = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {"files": []}
     rows = pdfs(old.get("files"), candidate=True)
     if args.sheet:

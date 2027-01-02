@@ -152,7 +152,9 @@ def pdf_release_state(pdf):
             binding = (load_release_bindings(root).get(Path(d.get('page') or '').stem) or {})
             if binding.get('released_pdf_sha256') and binding.get('released_pdf_sha256') != pdf_hash:
                 return 'draft'
-            if current_approval_bound(d, root) or identical_to_approved_edition(src, pdf, root):
+            # Byte-identical English PDFs stay historical artifacts. Current
+            # eligibility also requires the reviewed generator and translation fingerprints.
+            if current_approval_bound(d, root):
                 return state
             return 'draft'
     except (OSError, ValueError, TypeError, AttributeError):
@@ -287,6 +289,53 @@ def current_approval_bound(data, root=None):
     return True
 
 
+NOT_CLEARED = 'Earlier approval is kept only as history. Current edition is not cleared.'
+
+
+def current_review_claim(data, root=None, pdf=None):
+    """True when the public checklist claim belongs to this edition.
+
+    A review recorded with edition_sha256 is current only for that edition, including
+    the final artifact prepared before promotion. A legacy review stays current only
+    while the approved PDF bytes and dependency fingerprints still match.
+    """
+    if data.get('candidate_status'):
+        return False
+    stem = Path(data.get('page') or '').name.replace('.html', '')
+    edition = edition_fingerprint(data)
+    recorded_review = (data.get('review') or {}).get('edition_sha256')
+    if recorded_review:
+        return recorded_review == edition
+    if not current_approval_bound(data, root):
+        return False
+    binding = load_release_bindings(root).get(stem) or {}
+    if binding.get('reviewed_edition_sha256') != edition:
+        return False
+    pdf_path = Path(pdf) if pdf else Path(root or ROOT) / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
+    if not pdf_path.exists():
+        return False
+    approved = data.get('released_pdf_sha256')
+    return bool(approved) and approved == sha256_file(pdf_path)
+
+
+def pdf_plain_text(path):
+    import subprocess
+    proc = subprocess.run(['pdftotext', '-layout', str(path), '-'], capture_output=True)
+    if proc.returncode != 0:
+        raise ValueError(f'pdftotext failed for {path}')
+    text = proc.stdout.decode('utf-8', 'replace')
+    if not text.strip():
+        raise ValueError(f'pdftotext returned empty text for {path}')
+    return text
+
+
+def pdf_content_sha256(path):
+    import hashlib as _hashlib
+    import re as _re
+    text = _re.sub(r'\s+', ' ', pdf_plain_text(path)).strip()
+    return _hashlib.sha256(text.encode('utf-8')).hexdigest()
+
+
 def sync_released_pdf_sha256(source, pdf):
     """Refuse to rewrite approval evidence during a routine build."""
     return None
@@ -295,8 +344,8 @@ def sync_released_pdf_sha256(source, pdf):
 def identical_to_approved_edition(source, pdf, root=None):
     """True when current PDF bytes and lesson content match the previously approved edition.
 
-    Generator or translation fingerprint drift does not invent a new approval. It only
-    means the shared rebind path must refresh those fingerprints for identical bytes.
+    This is historical artifact identity only. Current release eligibility also
+    requires matching generator and translation fingerprints.
     """
     src = Path(source)
     pdf_p = Path(pdf)
@@ -320,11 +369,14 @@ def identical_to_approved_edition(source, pdf, root=None):
     return True
 
 
-def rebind_identical_approved_editions(root=None):
-    """Refresh generator and translation fingerprints for byte-identical approved PDFs.
+def rebind_identical_approved_editions(root=None, equivalent_generator_migration=False):
+    """Refresh generator fingerprints only for an explicit equivalent migration.
 
-    This never writes a new PDF approval, never changes released_pdf_sha256, and never
-    promotes a candidate or a PDF whose bytes differ from the approved hash.
+    Byte-identical English PDFs keep historical identity. Unreviewed translation
+    drift is never rebound. A generator change stays unbound unless this call is
+    an explicit equivalent-generator migration and the translation fingerprint
+    still matches the recorded approval. This never writes a new PDF approval,
+    never changes released_pdf_sha256, and never promotes a candidate.
     """
     base = Path(root or ROOT)
     bind_path = base / 'data/teacher-sheets/release-bindings.json'
@@ -343,13 +395,22 @@ def rebind_identical_approved_editions(root=None):
             skipped.append({'sheet': src.stem, 'reason': 'not identical to the previously approved edition'})
             continue
         entry = dict(sheets.get(src.stem) or {})
+        current_trans = translation_fingerprint(src.stem, base)
+        recorded_trans = entry.get('translation_sha256')
+        if recorded_trans and recorded_trans != current_trans:
+            skipped.append({'sheet': src.stem, 'reason': 'unreviewed translation drift cannot be rebound'})
+            continue
+        recorded_gen = entry.get('generator_sha256')
+        if recorded_gen and recorded_gen != gen and not equivalent_generator_migration:
+            skipped.append({'sheet': src.stem, 'reason': 'generator change requires an equivalent-migration receipt'})
+            continue
         entry['page'] = data.get('page') or f'{src.stem}.html'
         entry['version'] = data.get('version')
         entry['reviewed_edition_sha256'] = edition_fingerprint(data)
         entry['released_pdf_sha256'] = data.get('released_pdf_sha256')
         entry['source_sha256'] = sha256_file(src)
         entry['generator_sha256'] = gen
-        entry['translation_sha256'] = translation_fingerprint(src.stem, base)
+        entry['translation_sha256'] = current_trans
         sheets[src.stem] = entry
         rebound.append(src.stem)
     bind_path.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
@@ -461,6 +522,7 @@ def promote_released_edition(source, pdf, approval, root=None):
         'edition_sha256': edition_hash,
         'pdf_sha256': pdf_hash,
         'generator_sha256': gen_hash,
+        'translation_sha256': trans_hash,
     }
     for key, expected in required.items():
         if approval.get(key) != expected:
@@ -488,6 +550,15 @@ def promote_released_edition(source, pdf, approval, root=None):
     html = base / (data.get('page') or f'{src.stem}.html')
     if not html.exists():
         raise ValueError('promotion requires the published HTML page')
+    if not current_review_claim(data, base, pdf_p):
+        raise ValueError('promotion requires a review bound to the current edition')
+    pdf_text = pdf_plain_text(pdf_p)
+    founder_date = ((data.get('review') or {}).get('founder') or {}).get('date')
+    if NOT_CLEARED in pdf_text or not founder_date or founder_date not in pdf_text:
+        raise ValueError('promotion requires the final PDF stamp for the current edition')
+    content_hash = pdf_content_sha256(pdf_p)
+    if approval.get('content_sha256') and approval.get('content_sha256') != content_hash:
+        raise ValueError('promotion receipt content_sha256 does not match the exact PDF text')
 
     bind_path = base / 'data/teacher-sheets/release-bindings.json'
     bindings = json.loads(bind_path.read_text(encoding='utf-8')) if bind_path.exists() else {'sheets': {}}
@@ -495,40 +566,80 @@ def promote_released_edition(source, pdf, approval, root=None):
     if recorded.get('reviewed_edition_sha256') and recorded.get('reviewed_edition_sha256') != edition_hash and approval.get('rebind_current_edition') is not True:
         raise ValueError('promotion cannot leave a stale edition binding')
 
-    data['released_pdf_sha256'] = pdf_hash
-    src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-
-    sheets = bindings.setdefault('sheets', {})
-    sheets[src.stem] = {
-        'page': data.get('page') or f'{src.stem}.html',
-        'version': data.get('version'),
-        'reviewed_edition_sha256': edition_hash,
-        'released_pdf_sha256': pdf_hash,
-        'source_sha256': source_hash,
-        'generator_sha256': gen_hash,
-        'translation_sha256': trans_hash,
-        'commit': commit,
-    }
-    bind_path.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-
     man_path = base / 'data/teacher-sheets/released-manifest.json'
-    if man_path.exists():
-        man = json.loads(man_path.read_text(encoding='utf-8'))
-        wanted = f'assets/teacher-sheets/{src.stem}-teacher-sheet.pdf'
-        for row in man.get('files', []):
-            if row.get('path') == wanted or (row.get('sheet') == src.stem and str(row.get('path', '')).startswith('assets/teacher-sheets/')):
-                row['sha256'] = pdf_hash
-                row['bytes'] = pdf_p.stat().st_size
-                row['lifecycle'] = 'release_ready'
-                row['reviewer_gos'] = [
-                    {'reviewer': builder.get('seat') or builder.get('reviewer'), 'role': 'builder',
-                     'verdict': 'GO', 'commit': commit},
-                    {'reviewer': independent.get('seat') or independent.get('reviewer'), 'role': 'independent GO',
-                     'verdict': 'GO', 'commit': commit},
-                ]
+    if not man_path.exists():
+        raise ValueError('promotion requires released-manifest.json')
+    man = json.loads(man_path.read_text(encoding='utf-8'))
+    wanted = f'assets/teacher-sheets/{src.stem}-teacher-sheet.pdf'
+    manifest_row = None
+    for row in man.get('files', []):
+        if row.get('path') == wanted:
+            manifest_row = row
+            break
+    if manifest_row is None:
+        raise ValueError('promotion requires the manifest row for the reviewed PDF')
+
+    der_path = base / 'data/teacher-sheets/derivatives.json'
+    snapshots = {
+        src: src.read_bytes(),
+        bind_path: bind_path.read_bytes() if bind_path.exists() else None,
+        man_path: man_path.read_bytes(),
+        der_path: der_path.read_bytes() if der_path.exists() else None,
+    }
+
+    def restore():
+        for path, raw in snapshots.items():
+            if raw is None:
+                if path.exists():
+                    path.unlink()
+            else:
+                path.write_bytes(raw)
+
+    try:
+        data['released_pdf_sha256'] = pdf_hash
+        src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        written_source_hash = sha256_file(src)
+
+        sheets = bindings.setdefault('sheets', {})
+        sheets[src.stem] = {
+            'page': data.get('page') or f'{src.stem}.html',
+            'version': data.get('version'),
+            'reviewed_edition_sha256': edition_hash,
+            'released_pdf_sha256': pdf_hash,
+            'source_sha256': written_source_hash,
+            'generator_sha256': gen_hash,
+            'translation_sha256': trans_hash,
+            'content_sha256': content_hash,
+            'commit': commit,
+        }
+        bind_path.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+        manifest_row['sha256'] = pdf_hash
+        manifest_row['content_sha256'] = content_hash
+        manifest_row['bytes'] = pdf_p.stat().st_size
+        manifest_row['lifecycle'] = 'release_ready'
+        manifest_row['reviewer_gos'] = [
+            {'reviewer': builder.get('seat') or builder.get('reviewer'), 'role': 'builder',
+             'verdict': 'GO', 'commit': commit},
+            {'reviewer': independent.get('seat') or independent.get('reviewer'), 'role': 'independent GO',
+             'verdict': 'GO', 'commit': commit},
+        ]
+        for host in manifest_row.get('hosts') or []:
+            hosted = host.get('hosted_content_hash')
+            if hosted and hosted != content_hash:
+                host['status'] = 'redistribution_pending'
         man_path.write_text(json.dumps(man, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
-    refresh_derivatives(base, preserve_translated_from=True)
+        refresh_derivatives(base, preserve_translated_from=True)
+        written = json.loads(man_path.read_text(encoding='utf-8'))
+        checked = next(row for row in written.get('files', []) if row.get('path') == wanted)
+        if checked.get('sha256') != pdf_hash or checked.get('content_sha256') != pdf_content_sha256(pdf_p):
+            raise ValueError('promotion left the manifest content hash out of date')
+        if sha256_file(pdf_p) != pdf_hash:
+            raise ValueError('promotion changed the reviewed PDF bytes')
+    except Exception:
+        restore()
+        raise
     return pdf_hash
 
 
@@ -673,13 +784,22 @@ def check_invariants(root='.'):
         problems.append('routine PDF build still calls sync_released_pdf_sha256')
     dates = load_publication_dates(base)
     bindings = load_release_bindings(base)
+    baseline_path = base / 'data/teacher-sheets/original-publication-baseline.json'
     baseline = load_original_publication_baseline(base)
     if not dates:
         problems.append('publication-dates.json is missing or empty')
     if not bindings:
         problems.append('release-bindings.json is missing or empty')
-    if (base / 'data/teacher-sheets/original-publication-baseline.json').exists() and not baseline:
+    if not baseline_path.exists() or not baseline:
         problems.append('original-publication-baseline.json is missing or empty')
+    sitemap = base / 'sitemap-teacher-sheets.xml'
+    if not sitemap.exists():
+        problems.append('sitemap-teacher-sheets.xml is missing')
+        sitemap_text = ''
+    else:
+        sitemap_text = sitemap.read_text(encoding='utf-8')
+    listed_pdfs = set(re.findall(r'assets/teacher-sheets/([A-Za-z0-9_]+)-teacher-sheet\.pdf', sitemap_text))
+    eligible_pdfs = set()
     for src in sorted((base / 'data/teacher-sheets/en').glob('*.json')):
         data = json.loads(src.read_text(encoding='utf-8'))
         stem = src.stem
@@ -688,7 +808,9 @@ def check_invariants(root='.'):
         locked = baseline.get(stem) or {}
         if not recorded.get('date_published') or not recorded.get('date_modified'):
             problems.append(f'{stem}: missing verified publication dates')
-        if locked.get('date_published') and recorded.get('date_published') != locked.get('date_published'):
+        if not locked.get('date_published'):
+            problems.append(f'{stem}: missing locked original publication record')
+        elif recorded.get('date_published') and recorded.get('date_published') != locked.get('date_published'):
             problems.append(f'{stem}: original publication date changed from locked baseline')
         if recorded.get('sources_checked') and recorded.get('date_published') == recorded.get('sources_checked'):
             problems.append(f'{stem}: datePublished equals sources_checked')
@@ -708,7 +830,9 @@ def check_invariants(root='.'):
                 problems.append(f'{stem}: LearningResource datePublished missing')
             elif recorded.get('date_published') and html_pub != _long_date(recorded.get('date_published')):
                 problems.append(f'{stem}: published datePublished {html_pub} != recorded {recorded.get("date_published")}')
-            if html_mod and recorded.get('date_modified') and html_mod != _long_date(recorded.get('date_modified')):
+            if not html_mod:
+                problems.append(f'{stem}: LearningResource dateModified missing')
+            elif recorded.get('date_modified') and html_mod != _long_date(recorded.get('date_modified')):
                 problems.append(f'{stem}: published dateModified {html_mod} != recorded {recorded.get("date_modified")}')
             art_pub, art_mod = html_article_dates(html)
             if art_pub and recorded.get('date_published') and art_pub != _long_date(recorded.get('date_published')):
@@ -720,6 +844,7 @@ def check_invariants(root='.'):
                 continue
             loc = _page_path(base, lang, page)
             if not loc.exists():
+                problems.append(f'{stem}: missing {lang} topic page {lang}/{page}')
                 continue
             loc_html = loc.read_text(encoding='utf-8')
             art_pub, art_mod = html_article_dates(loc_html)
@@ -728,22 +853,29 @@ def check_invariants(root='.'):
             if art_mod and recorded.get('date_modified') and art_mod != _long_date(recorded.get('date_modified')):
                 problems.append(f'{stem}: {lang} dateModified {art_mod} != recorded {recorded.get("date_modified")}')
             lr_pub, lr_mod = html_jsonld_dates(loc_html)
-            if lr_pub and recorded.get('date_published') and lr_pub != _long_date(recorded.get('date_published')):
-                problems.append(f'{stem}: {lang} LearningResource datePublished {lr_pub} != recorded {recorded.get("date_published")}')
-            if lr_mod and recorded.get('date_modified') and lr_mod != _long_date(recorded.get('date_modified')):
-                problems.append(f'{stem}: {lang} LearningResource dateModified {lr_mod} != recorded {recorded.get("date_modified")}')
+            # Translated topic pages without a teacher-sheet LearningResource are not sheet editions.
+            if LR_BLOCK.search(loc_html):
+                if not lr_pub or not lr_mod:
+                    problems.append(f'{stem}: {lang} LearningResource dates missing')
+                if lr_pub and recorded.get('date_published') and lr_pub != _long_date(recorded.get('date_published')):
+                    problems.append(f'{stem}: {lang} LearningResource datePublished {lr_pub} != recorded {recorded.get("date_published")}')
+                if lr_mod and recorded.get('date_modified') and lr_mod != _long_date(recorded.get('date_modified')):
+                    problems.append(f'{stem}: {lang} LearningResource dateModified {lr_mod} != recorded {recorded.get("date_modified")}')
             if recorded.get('sources_checked') and lr_pub and lr_pub == _long_date(recorded.get('sources_checked')) and lr_pub != _long_date(recorded.get('date_published')):
                 problems.append(f'{stem}: {lang} LearningResource datePublished equals sources_checked')
         pdf = base / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
-        sitemap = base / 'sitemap-teacher-sheets.xml'
-        listed = sitemap.exists() and f'{stem}-teacher-sheet.pdf' in sitemap.read_text(encoding='utf-8')
+        listed = stem in listed_pdfs
         if not pdf.exists():
             problems.append(f'{stem}: missing PDF')
         else:
             pdf_arg = str(pdf.relative_to(base)) if base.resolve() == Path('.').resolve() else str(pdf)
             eligible = pdf_sitemap_eligible(pdf_arg) if base.resolve() == Path('.').resolve() else pdf_release_state(pdf) != 'draft'
+            if eligible:
+                eligible_pdfs.add(stem)
             if listed and not eligible:
                 problems.append(f'{stem}: ineligible PDF is listed in sitemap-teacher-sheets.xml')
+            if eligible and sitemap.exists() and not listed:
+                problems.append(f'{stem}: eligible PDF is missing from sitemap-teacher-sheets.xml')
         if data.get('candidate_status'):
             if pdf.exists() and pdf_release_state(str(pdf) if base.resolve() != Path('.').resolve() else str(pdf.relative_to(base))) != 'draft':
                 problems.append(f'{stem}: candidate edition is eligible for released stamp or sitemap')
@@ -776,6 +908,8 @@ def check_invariants(root='.'):
                 # Candidate inventory flags these; blocking happens in the numbers check
                 # against the previously recorded allow-list.
                 pass
+    if sitemap.exists() and listed_pdfs != eligible_pdfs:
+        problems.append('sitemap-teacher-sheets.xml does not match the eligible PDF set')
     return problems
 
 
@@ -798,7 +932,9 @@ def main(argv=None):
     parser.add_argument('--draft-report', action='store_true')
     parser.add_argument('--recognize-identical', action='store_true')
     parser.add_argument('--rebind-identical', action='store_true',
-                        help='refresh generator/translation fingerprints for byte-identical approved PDFs')
+                        help='refresh generator fingerprints for byte-identical approved PDFs')
+    parser.add_argument('--equivalent-generator-migration', action='store_true',
+                        help='allow an explicit generator-fingerprint refresh when translations are unchanged')
     parser.add_argument('--source')
     parser.add_argument('--pdf')
     parser.add_argument('--approval')
@@ -821,7 +957,8 @@ def main(argv=None):
         print(draft_report(args.root))
         return 0
     if args.rebind_identical:
-        result = rebind_identical_approved_editions(args.root)
+        result = rebind_identical_approved_editions(
+            args.root, equivalent_generator_migration=args.equivalent_generator_migration)
         print(f"rebound identical approved editions: {len(result['rebound'])}")
         for row in result['skipped']:
             print(f"{row['sheet']}: {row['reason']}")

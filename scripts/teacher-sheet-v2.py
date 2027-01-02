@@ -12,7 +12,7 @@ sheets) keeps working unchanged.
 Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every file in data/teacher-sheets/en)
 Idempotent."""
 import json, re, sys, os, html, glob
-from teacher_sheet_release import pdf_release_state, sheet_dates, current_approval_bound
+from teacher_sheet_release import pdf_release_state, sheet_dates, current_approval_bound, current_review_claim
 E = lambda s: html.escape(str(s), quote=True)
 _CITE = re.compile(r'\s*((?:\[\d+\])+)')
 _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
@@ -398,7 +398,7 @@ def current_pdf_cleared(d):
     return os.path.exists(pdf) and pdf_release_state(pdf) == 'reviewed'
 def review_status(d):
     if candidate_edition(d): return candidate_status_text(d)
-    if not current_approval_bound(d) or not current_pdf_cleared(d):
+    if not current_review_claim(d):
         return 'Earlier approval is kept only as history. Current edition is not cleared.'
     if by_rule(d): return rule_status(d)
     r = d.get('review') or {}
@@ -426,7 +426,7 @@ def rule_rows(d):
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
     if candidate_edition(d): return candidate_rows(d)
-    if not current_approval_bound(d) or not current_pdf_cleared(d):
+    if not current_review_claim(d):
         rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
                 [tl('Current edition'), '', '', 'Earlier approval is kept only as history. Current edition is not cleared.']]
         return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]

@@ -788,16 +788,12 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             distinct["independent_go"] = {"seat": "ChatGPT", "sha": "b" * 40}
             with self.assertRaises(ValueError):
                 tsr.promote_released_edition(src, pdf, distinct)
-            tsr.promote_released_edition(src, pdf, approval)
-            promoted = json.loads(src.read_text(encoding="utf-8"))
-            binding = json.loads((tmp / "data/teacher-sheets/release-bindings.json").read_text(encoding="utf-8"))["sheets"]["GLOBE_Program"]
-            self.assertEqual(promoted["released_pdf_sha256"], approval["pdf_sha256"])
-            self.assertEqual(binding["reviewed_edition_sha256"], approval["edition_sha256"])
-            self.assertEqual(binding["released_pdf_sha256"], approval["pdf_sha256"])
-            self.assertTrue(tsr.current_approval_bound(promoted, tmp))
-            self.assertEqual(json.dumps(promoted.get("review_history"), sort_keys=True), history_before)
-            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
-            self.assertEqual(json.loads(src.read_text(encoding="utf-8"))["released_pdf_sha256"], approval["pdf_sha256"])
+            approval["translation_sha256"] = tsr.translation_fingerprint("GLOBE_Program", tmp)
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, approval)
+            unchanged = json.loads(src.read_text(encoding="utf-8"))
+            self.assertNotEqual(unchanged.get("released_pdf_sha256"), approval["pdf_sha256"])
+            self.assertEqual(json.dumps(unchanged.get("review_history"), sort_keys=True), history_before)
 
     def test_review_stamp_unbinds_when_edition_changes(self):
         ts_v2 = self._generator()
@@ -1097,6 +1093,270 @@ class SharedReleaseAndDateCorrections(unittest.TestCase):
         self.assertIn("Hawaii_Wildlife_Fund", drafts)
         self.assertIn("Copernicus_Marine", drafts)
 
+    def _write_text_pdf(self, path, text):
+        safe = text.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
+        stream = f"BT /F1 12 Tf 72 720 Td ({safe}) Tj ET".encode("latin-1", "replace")
+        objects = [
+            b"1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj\n",
+            b"2 0 obj<< /Type /Pages /Kids [3 0 R] /Count 1 >>endobj\n",
+            b"3 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>endobj\n",
+            b"4 0 obj<< /Length %d >>stream\n" % len(stream) + stream + b"\nendstream endobj\n",
+            b"5 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj\n",
+        ]
+        out = bytearray(b"%PDF-1.4\n")
+        offsets = [0]
+        for obj in objects:
+            offsets.append(len(out))
+            out.extend(obj)
+        xref = len(out)
+        out.extend(f"xref\n0 {len(offsets)}\n".encode())
+        out.extend(b"0000000000 65535 f \n")
+        for off in offsets[1:]:
+            out.extend(f"{off:010d} 00000 n \n".encode())
+        out.extend(f"trailer<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode())
+        Path(path).write_bytes(out)
+
+    def test_release_lifecycle_updates_public_outputs_and_manifest(self):
+        import hashlib
+        import importlib.util
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        cwd = Path.cwd()
+        try:
+            src = td / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = td / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            data = json.loads(src.read_text(encoding="utf-8"))
+            before_pdf = pdf.read_bytes()
+            import os
+            os.chdir(td)
+            sys.path.insert(0, str(td / "scripts"))
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "reviewed")
+            data["lead"] = data["lead"] + " Material revision for the release lifecycle."
+            data["sources_checked"] = "January 2, 2027"
+            history = list(data.get("review_history") or [])
+            history.append({"version": data.get("version"), "who": "Earlier approval", "date": data["review"]["founder"]["date"], "notes": "Kept only as history."})
+            data["review_history"] = history
+            data["version"] = "2.2"
+            src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            changed = json.loads(src.read_text(encoding="utf-8"))
+            self.assertFalse(tsr.current_review_claim(changed, td, pdf))
+            spec = importlib.util.spec_from_file_location("ts_v2_life", Path("scripts/teacher-sheet-v2.py"))
+            ts_v2 = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(ts_v2)
+            self.assertIn("kept only as history", ts_v2.review_status(changed))
+            self.assertIn("not cleared", ts_v2.review_rows(changed)[1][3])
+            changed["review"] = {
+                "edition_sha256": tsr.edition_fingerprint(changed),
+                "fact_check": {"date": "January 2, 2027", "who": "Lifecycle fixture review"},
+                "curriculum": {"date": "January 2, 2027", "who": "Lifecycle fixture review"},
+                "founder": {"date": "January 2, 2027", "who": "Lifecycle fixture review"},
+            }
+            src.write_text(json.dumps(changed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            final = json.loads(src.read_text(encoding="utf-8"))
+            self.assertTrue(tsr.current_review_claim(final, td, pdf))
+            stamp = ts_v2.review_status(final)
+            self.assertIn("January 2, 2027", stamp)
+            self.assertNotIn("December 29, 2026", stamp)
+            self.assertIn("January 2, 2027", ts_v2.review_rows(final)[1][2])
+            self._write_text_pdf(pdf, "Current edition review January 2, 2027")
+            self.assertNotEqual(pdf.read_bytes(), before_pdf)
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "draft")
+            head = "c" * 40
+            approval = {
+                "commit": head,
+                "source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "edition_sha256": tsr.edition_fingerprint(final),
+                "reviewed_edition_sha256": tsr.edition_fingerprint(final),
+                "pdf_sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(),
+                "content_sha256": tsr.pdf_content_sha256(pdf),
+                "generator_sha256": tsr.generator_fingerprint(td),
+                "translation_sha256": tsr.translation_fingerprint("GLOBE_Program", td),
+                "pdf_source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "builder_go": {"seat": "Chief of Staff", "sha": head, "verdict": "GO"},
+                "independent_go": {"seat": "ChatGPT", "sha": head, "verdict": "GO"},
+                "rebind_current_edition": True,
+            }
+            tsr.promote_released_edition(src, pdf, approval, root=td)
+            promoted = json.loads(src.read_text(encoding="utf-8"))
+            man = json.loads((td / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
+            row = next(item for item in man["files"] if item["path"] == "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf")
+            self.assertEqual(row["sha256"], approval["pdf_sha256"])
+            self.assertEqual(row["content_sha256"], tsr.pdf_content_sha256(pdf))
+            self.assertEqual(row["lifecycle"], "release_ready")
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "reviewed")
+            self.assertTrue(tsr.pdf_sitemap_eligible(str(pdf)))
+            self.assertIn("January 2, 2027", ts_v2.review_status(promoted))
+            pdf_text = tsr.pdf_plain_text(pdf)
+            self.assertIn("January 2, 2027", pdf_text)
+            self.assertNotIn("Current edition is not cleared", pdf_text)
+            if (ROOT / "docs/tes").exists():
+                shutil.copytree(ROOT / "docs/tes", td / "docs/tes", dirs_exist_ok=True)
+            verify = subprocess.run(
+                [sys.executable, str(td / "scripts/teacher_sheet_manifest.py"), "--verify", "--sheet", "GLOBE_Program", "--root", str(td)],
+                capture_output=True, text=True)
+            self.assertEqual(verify.returncode, 0, verify.stdout + verify.stderr)
+            hub = ts_v2.hub_block()
+            self.assertIn("GLOBE_Program.html", hub)
+        finally:
+            import os
+            os.chdir(cwd)
+            shutil.rmtree(td)
+
+    def test_failed_promotion_leaves_release_records_unchanged(self):
+        import hashlib
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = td / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            before = {
+                "source": src.read_bytes(),
+                "bindings": (td / "data/teacher-sheets/release-bindings.json").read_bytes(),
+                "manifest": (td / "data/teacher-sheets/released-manifest.json").read_bytes(),
+                "derivatives": (td / "data/teacher-sheets/derivatives.json").read_bytes(),
+            }
+            data = json.loads(src.read_text(encoding="utf-8"))
+            head = "d" * 40
+            approval = {
+                "commit": head,
+                "source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "edition_sha256": tsr.edition_fingerprint(data),
+                "pdf_sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(),
+                "generator_sha256": tsr.generator_fingerprint(td),
+                "translation_sha256": tsr.translation_fingerprint("GLOBE_Program", td),
+                "content_sha256": "0" * 64,
+                "pdf_source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "builder_go": {"seat": "Chief of Staff", "sha": head, "verdict": "GO"},
+                "independent_go": {"seat": "ChatGPT", "sha": head, "verdict": "GO"},
+            }
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, approval, root=td)
+            self.assertEqual(src.read_bytes(), before["source"])
+            self.assertEqual((td / "data/teacher-sheets/release-bindings.json").read_bytes(), before["bindings"])
+            self.assertEqual((td / "data/teacher-sheets/released-manifest.json").read_bytes(), before["manifest"])
+            self.assertEqual((td / "data/teacher-sheets/derivatives.json").read_bytes(), before["derivatives"])
+        finally:
+            shutil.rmtree(td)
+
+    def test_translation_drift_stays_ineligible_and_cannot_rebind(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        try:
+            path = td / "data/teacher-sheets/es/Global_Fishing_Watch.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            data["lead"] = data.get("lead", "") + " planted translation drift"
+            path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            pdf = td / "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf"
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "draft")
+            result = tsr.rebind_identical_approved_editions(td)
+            self.assertNotIn("Global_Fishing_Watch", result["rebound"])
+            self.assertTrue(any(row["sheet"] == "Global_Fishing_Watch" and "translation drift" in row["reason"] for row in result["skipped"]))
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "draft")
+            sample = json.loads((td / "data/teacher-sheets/en/Global_Fishing_Watch.json").read_text(encoding="utf-8"))
+            self.assertFalse(tsr.current_approval_bound(sample, td))
+        finally:
+            shutil.rmtree(td)
+
+    def test_generator_drift_stays_ineligible_until_equivalent_migration(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        try:
+            gen = td / "scripts/teacher-sheet-v2.py"
+            gen.write_text(gen.read_text(encoding="utf-8") + "\n# planted generator edit\n", encoding="utf-8")
+            pdf = td / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "draft")
+            refused = tsr.rebind_identical_approved_editions(td)
+            self.assertNotIn("GLOBE_Program", refused["rebound"])
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "draft")
+            migrated = tsr.rebind_identical_approved_editions(td, equivalent_generator_migration=True)
+            self.assertIn("GLOBE_Program", migrated["rebound"])
+            self.assertEqual(tsr.pdf_release_state(str(pdf)), "reviewed")
+        finally:
+            shutil.rmtree(td)
+
+    def test_missing_baseline_locale_learning_resource_date_and_sitemap_fail(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        plants = []
+        td = self._checkout()
+        try:
+            (td / "data/teacher-sheets/original-publication-baseline.json").unlink()
+            plants.append(("baseline", tsr.check_invariants(td)))
+        finally:
+            shutil.rmtree(td)
+        td = self._checkout()
+        try:
+            (td / "fr/Posidonia_Meadows.html").unlink()
+            plants.append(("locale", tsr.check_invariants(td)))
+        finally:
+            shutil.rmtree(td)
+        td = self._checkout()
+        try:
+            html_path = td / "ar/Posidonia_Meadows.html"
+            html = html_path.read_text(encoding="utf-8")
+            marker = '"@type": "LearningResource"'
+            start = html.find(marker)
+            self.assertGreater(start, 0)
+            end = html.find("</script>", start)
+            block = html[start:end].replace('"dateModified": "2026-12-30"', "", 1)
+            html_path.write_text(html[:start] + block + html[end:], encoding="utf-8")
+            plants.append(("lr", tsr.check_invariants(td)))
+        finally:
+            shutil.rmtree(td)
+        td = self._checkout()
+        try:
+            (td / "sitemap-teacher-sheets.xml").unlink()
+            plants.append(("sitemap", tsr.check_invariants(td)))
+        finally:
+            shutil.rmtree(td)
+        self.assertTrue(any("original-publication-baseline.json is missing" in p for p in plants[0][1]), plants[0][1])
+        self.assertTrue(any("missing fr topic page" in p for p in plants[1][1]), plants[1][1])
+        self.assertTrue(any("LearningResource dates missing" in p or "LearningResource dateModified" in p for p in plants[2][1]), plants[2][1])
+        self.assertTrue(any("sitemap-teacher-sheets.xml is missing" in p for p in plants[3][1]), plants[3][1])
+
+    def _plant_wrong_phrase(self, sheet, phrase):
+        td = self._checkout()
+        src = td / "data/teacher-sheets/en" / f"{sheet}.json"
+        data = json.loads(src.read_text(encoding="utf-8"))
+        data["lead"] = data.get("lead", "") + " " + phrase
+        src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        env = dict(**{k: v for k, v in __import__("os").environ.items()})
+        env["INTEGRITY_BASELINE_LEDGER"] = str(ROOT / "data/teacher-sheets/corrections-ledger.json")
+        proc = subprocess.run(
+            [sys.executable, str(td / "scripts/teacher_sheet_numbers_check.py"), "--strict",
+             "--root", str(td), "--sheet", sheet],
+            capture_output=True, text=True, env=env)
+        shutil.rmtree(td)
+        return proc
+
+    def test_planted_crf_unrounded_cube_removed_fails(self):
+        proc = self._plant_wrong_phrase(
+            "Coral_Restoration_Foundation",
+            "0.65 × 0.65 × 0.65 = 0.275, so about 27 percent",
+        )
+        self.assertNotEqual(proc.returncode, 0, proc.stdout[-1500:])
+        self.assertIn("CRF-001", proc.stdout)
+
+    def test_planted_gfw_scope_drift_fails(self):
+        proc = self._plant_wrong_phrase(
+            "Global_Fishing_Watch",
+            "72 to 76 percent of all fishing vessels are illegal today",
+        )
+        self.assertNotEqual(proc.returncode, 0, proc.stdout[-1500:])
+        self.assertIn("AMD-GFW-001", proc.stdout)
+
+    def test_planted_icc_reference_threshold_as_exact_average_fails(self):
+        proc = self._plant_wrong_phrase(
+            "International_Coastal_Cleanup",
+            "21 pounds per volunteer is the exact average",
+        )
+        self.assertNotEqual(proc.returncode, 0, proc.stdout[-1500:])
+        self.assertIn("AMD-ICC-001", proc.stdout)
+
     def test_rebind_identical_does_not_approve_changed_pdfs(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import teacher_sheet_release as tsr
@@ -1135,9 +1395,14 @@ class SharedReleaseAndDateCorrections(unittest.TestCase):
             has_patterns = bool(entry.get("wrong_patterns") or entry.get("fixed_patterns"))
             if named:
                 method = str(named).rsplit(".", 1)[-1].rsplit("::", 1)[-1]
-                if method not in suite_names and not has_patterns:
+                script = None
+                for token in str(named).replace("python3", " ").split():
+                    if token.endswith(".py") and (ROOT / token).exists():
+                        script = token
+                        break
+                if method not in suite_names and script is None:
                     missing.append(entry["id"])
-            elif not has_patterns:
+            elif entry["id"] in {"CRF-001", "AMD-GFW-001", "AMD-ICC-001"} or not has_patterns:
                 missing.append(entry["id"])
         self.assertEqual(missing, [])
 
