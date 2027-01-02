@@ -141,5 +141,32 @@ class OceanCleanupUnitsTest(unittest.TestCase):
   errors, _ = gate.check(self.root)
   self.assertTrue(any("missing or duplicate ledger entry" in e for e in errors))
 
+ def test_ungrouped_numeral_block_boundaries_and_heading_context(self):
+  self.assertEqual(
+   gate.violations("The Ocean Cleanup removed 65000000 " + "kilo" + "meters of trash."),
+   ["65000000 " + "kilo" + "meters"],
+  )
+  self.assertEqual(
+   gate.violations(
+    "<div>The Ocean Cleanup removed trash.</div>"
+    "<div>A spacecraft is 65 million " + "kilo" + "meters from Earth.</div>"
+   ),
+   [],
+  )
+  self.assertEqual(
+   gate.violations(
+    "<h3>Sixty-Five Million " + "Kilo" + "meters</h3>"
+    "<p>The Ocean Cleanup removed trash.</p>"
+   ),
+   ["Sixty-Five Million " + "Kilo" + "meters"],
+  )
+  self.assertEqual(
+   gate.violations(
+    "<div><h3>Sixty-Five Million " + "Kilo" + "meters</h3></div>"
+    "<div><p>The Ocean Cleanup removed trash.</p></div>"
+   ),
+   [],
+  )
+
 if __name__ == "__main__":
  unittest.main()

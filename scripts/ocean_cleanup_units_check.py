@@ -19,7 +19,7 @@ from pathlib import Path
 LEDGER = "data/teacher-sheets/corrections-ledger.json"
 ID = "TOC-002"
 SEP = r"[\s_\-]+"
-GROUPED_65M = r"65(?:[,\.\s\u00a0]000){2}" + SEP
+GROUPED_65M = r"65(?:[,\.\s\u00a0]?000){2}" + SEP
 SIXTY_FIVE = {
  "it": r"(?:sessantacinque|sessanta[\s\-]+cinque|65)" + SEP + r"milioni" + SEP + r"di" + SEP,
  "en": r"(?:sixty" + SEP + r"five|65)" + SEP + r"(?:million|m)" + SEP,
@@ -46,7 +46,7 @@ PATTERNS.append(re.compile(r"(?<!\d)65\s*\+?\s*[m]\+?\s*" + ALL_DIST, re.I))
 OTHER_AMOUNT = re.compile(
  r"(?:(?:\d+(?:[.,]\d+)?|seventy|settanta)" + SEP +
  r"(?:milioni" + SEP + r"di|million|millions" + SEP + r"de|millones" + SEP + r"de|مليون|מיליון)|"
- r"\d{1,3}(?:[,\.\s\u00a0]000){2})" + SEP +
+ r"\d{1,3}(?:[,\.\s\u00a0]?000){2})" + SEP +
  ALL_DIST, re.I)
 WASTE_AFTER = re.compile(
  r"^" + SEP + r"(?:(?:di|de|of|du)\s+)?"
@@ -89,7 +89,20 @@ INLINE_TAG = re.compile(
  r"</?(?:b|strong|em|i|u|s|span|bdi|bdo|a|font|small|mark|sub|sup|code|abbr)\b[^<>]{0,300}>",
  re.I,
 )
-BLOCK_TAG = re.compile(r"</?(?:p|li|td|th|tr|br|hr|section|article|header|footer|dd|dt|caption)\b[^<>]{0,300}>", re.I)
+CONTAINER_TAG = re.compile(r"</?(?:div|section|article|li|td|th|tr|header|footer|aside|main|nav|blockquote|figure|table|ul|ol|dl|hr)\b[^<>]{0,300}>", re.I)
+HEADING_OPEN = re.compile(r"<h[1-6]\b[^<>]{0,300}>", re.I)
+HEADING_CLOSE = re.compile(r"</h[1-6]>", re.I)
+PARA_TAG = re.compile(r"</?(?:p|br|dd|dt|caption)\b[^<>]{0,300}>", re.I)
+MEDIA_TAG = re.compile(r"</?(?:picture|source|img|svg|path|button|textarea)\b[^<>]{0,1200}>", re.I)
+
+def strip_tags(s):
+ s = INLINE_TAG.sub("", s)
+ s = MEDIA_TAG.sub("", s)
+ s = CONTAINER_TAG.sub("\x1d", s)
+ s = HEADING_OPEN.sub("\n\x1e", s)
+ s = HEADING_CLOSE.sub("\n", s)
+ s = PARA_TAG.sub("\n", s)
+ return s
 
 def normalize(s):
  if "\\u" in s:
@@ -102,8 +115,7 @@ def normalize(s):
  s = s.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
  s = re.sub("[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u061c]", "", s)
  if "<" in s:
-  s = INLINE_TAG.sub("", s)
-  s = BLOCK_TAG.sub("\n", s)
+  s = strip_tags(s)
  return s
 
 LITERAL_DIST = re.compile(
@@ -130,8 +142,7 @@ def candidates(text):
  if "%" in s and PERCENT_MARKER.search(s):
   s = PERCENT_RUN.sub(lambda m: urllib.parse.unquote(m.group()), s)
  if "<" in s:
-  s = INLINE_TAG.sub("", s)
-  s = BLOCK_TAG.sub("\n", s)
+  s = strip_tags(s)
  return s
 
 def distance_matches(s):
@@ -153,11 +164,29 @@ def distance_matches(s):
    yield m
 
 def block_context(chunk, start, end):
- line_start = chunk.rfind("\n", 0, start)
- line_start = 0 if line_start == -1 else line_start + 1
- line_end = chunk.find("\n", end)
- line_end = len(chunk) if line_end == -1 else line_end
- return chunk[max(line_start, start - 320):min(line_end, end + 320)]
+ c_start = chunk.rfind("\x1d", 0, start)
+ c_start = 0 if c_start == -1 else c_start + 1
+ c_end = chunk.find("\x1d", end)
+ c_end = len(chunk) if c_end == -1 else c_end
+ line_start = chunk.rfind("\n", c_start, start)
+ line_start = c_start if line_start == -1 else line_start + 1
+ line_end = chunk.find("\n", end, c_end)
+ line_end = c_end if line_end == -1 else line_end
+ ctx_start, ctx_end = line_start, line_end
+ # Associate a heading with its own card/body context inside the same container (stopping at the next heading or container break).
+ if chunk[line_start:line_start + 1] == "\x1e":
+  next_h = chunk.find("\x1e", line_end, c_end)
+  ctx_end = c_end if next_h == -1 else next_h
+ else:
+  prev = line_start - 1
+  while prev >= c_start and chunk[prev] in "\n\r ":
+   prev -= 1
+  if prev >= c_start:
+   prev_start = chunk.rfind("\n", c_start, prev)
+   prev_start = c_start if prev_start == -1 else prev_start + 1
+   if chunk[prev_start:prev_start + 1] == "\x1e":
+    ctx_start = prev_start
+ return chunk[max(ctx_start, start - 320):min(ctx_end, end + 320)]
 
 def violations(text):
  s = candidates(text)
