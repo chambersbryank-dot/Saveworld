@@ -1512,9 +1512,16 @@ def run(root, args):
     P("== (f) Translation derivatives linked to the English source version ==")
     der = root / "data/teacher-sheets/derivatives.json"
     recorded = {}
-    if der.exists():
+    if not der.exists():
+        P("  derivatives.json missing")
+        problems.append("derivatives.json missing")
+    else:
         for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
             recorded[d["path"]] = d
+    missing_derivatives = missing_derivative_paths(root, recorded)
+    for rel in missing_derivatives:
+        P(f"  MISSING DERIVATIVE {rel}")
+        problems.append(f"MISSING DERIVATIVE {rel}")
     unlinked = stale_der = linked = 0
     for lang in LANGS:
         if lang == "en":
@@ -1703,6 +1710,28 @@ def stale_allow_paths(data):
 
 def initial_stale_allow_paths(data):
     return [row.get("path") for row in (data.get("initial_stale_translations") or []) if row.get("path")]
+
+
+def missing_derivative_paths(root, recorded=None):
+    """Recorded derivative files, and derivatives on the base branch, must still exist."""
+    paths = set(recorded or {})
+    if recorded is None:
+        der = root / "data/teacher-sheets/derivatives.json"
+        if der.exists():
+            for row in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+                if row.get("path"):
+                    paths.add(row["path"])
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:data/teacher-sheets/derivatives.json")
+        if not blob:
+            continue
+        for row in json.loads(blob).get("derivatives", []):
+            if row.get("path"):
+                paths.add(row["path"])
+        break
+    return sorted(rel for rel in paths if rel and not (root / rel).exists())
 
 
 def translation_link_state(root):

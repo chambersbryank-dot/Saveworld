@@ -1382,5 +1382,17 @@ class CopyCoverageAndClosedBaseline(unittest.TestCase):
         self.assertIn("--strict --allow-open-list", text)
         self.assertIn("scripts/quiz-sweep.py", text)
 
+    def test_deleted_recorded_translation_fails_strict_gate(self):
+        td = self._checkout()
+        try:
+            target = td / "data/teacher-sheets/es/Argo.json"
+            self.assertTrue(target.exists())
+            target.unlink()
+            after = self.run_gate(td, "--strict", "--allow-open-list", "--sheet", "Argo")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertIn("MISSING DERIVATIVE data/teacher-sheets/es/Argo.json", after.stdout)
+        finally:
+            shutil.rmtree(td)
+
 if __name__ == "__main__":
     unittest.main()
