@@ -3839,6 +3839,62 @@
    "fixed": false,
    "replaced": false,
    "note": "Host replacement waits for independent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.6 is a candidate under review; December 29, 2026 approval is Version 2.1 history. The historical Tes listing is removed and is not an active host copy of v2.4, v2.5 or v2.6. Claude Duet NO-GO on 7ad78680: tasks_intro called sourced practice inputs made up; the gate missed an exact-mass Task 2.2 reversion and the short 27M kg homepage stat."
+  },
+  {
+   "id": "TOC-002",
+   "sheet": "Ocean_Cleanup",
+   "type": "wording",
+   "title": "Ocean Cleanup trash removed is measured in kilograms, not kilometers",
+   "wrong_value": "Sessantacinque milioni di chilometri",
+   "correct_value": "Sessantacinque milioni di chilogrammi",
+   "source_url": "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/",
+   "source_urls": [
+    "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/",
+    "https://theoceancleanup.com/updates/2025-in-review-the-ocean-cleanup/",
+    "https://theoceancleanup.com/"
+   ],
+   "wrong_patterns": [
+    "Sessantacinque[\\s-]+milioni[\\s-]+di[\\s-]+chilometri",
+    "(?<!\\d)65[\\s-]+milioni[\\s-]+di[\\s-]+chilometri"
+   ],
+   "fixed_patterns": [
+    "Sessantacinque milioni di chilogrammi"
+   ],
+   "first_reported": "Chief of Staff correction following PR #1041, Jan 1, 2027 HST",
+   "owner": "Chief of Staff builds; Claude gives the independent review",
+   "copies": [
+    {
+     "path": "i18n/it.json",
+     "edition": "Italian",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "it/Amazing_Facts.html",
+     "edition": "Italian",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "it/Myth_or_Fact_Arcade.html",
+     "edition": "Italian",
+     "status": "fixed in this PR (pending merge and deploy)"
+    },
+    {
+     "path": "assets/data/export/facts.it.csv",
+     "edition": "Italian",
+     "status": "fixed in this PR (pending merge and deploy)"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR (pending merge)",
+    "site": "fixed in this PR (pending merge and deploy)",
+    "external": "Translation correction; no teacher-sheet PDF or Word copy in the repository contains this title."
+   },
+   "status": "closed",
+   "caught": true,
+   "fixed": true,
+   "replaced": false,
+   "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest.test_planted_TOC_002_kilometers_fails",
+   "note": "Translation correction only. The October 13, 2026 press release says over 65 million kilograms of trash had been removed from aquatic ecosystems as of October 2026. The 2025 figure (over 25 million kilograms) is annual. The Ocean Cleanup homepage shows 70M+ kilograms removed from the environment; Saving Planets recorded that counter on November 28, 2026. These are different dates and metrics; no number changed. The site-wide gate scripts/ocean_cleanup_units_check.py enforces this correction in all six languages. Closed for the corrected repository copies; live deployment is still to be verified after merge."
   }
  ]
 }

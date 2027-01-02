@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+"""TOC-002: The Ocean Cleanup's removed trash is mass, never distance."""
+import argparse
+import csv
+import html
+import io
+import json
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import urllib.parse
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+LEDGER = "data/teacher-sheets/corrections-ledger.json"
+ID = "TOC-002"
+SEP = r"[\s_\-]+"
+SIXTY_FIVE = {
+ "it": r"(?:sessantacinque|sessanta[\s\-]+cinque|65)" + SEP + r"milioni" + SEP + r"di" + SEP,
+ "en": r"(?:sixty" + SEP + r"five|65)" + SEP + r"(?:million|m)" + SEP,
+ "es": r"(?:sesenta" + SEP + r"y" + SEP + r"cinco|65)" + SEP + r"millones" + SEP + r"(?:de" + SEP + r")?",
+ "fr": r"(?:soixante" + SEP + r"cinq|65)" + SEP + r"millions" + SEP + r"(?:de" + SEP + r")?",
+ "he": r"(?:שישים\s+וחמישה|חמישה\s+ושישים|65)" + SEP + r"מיליון" + SEP,
+ "ar": r"(?:خمسة\s+وست(?:ون|ين)|65)" + SEP + r"(?:مليون|ملايين)" + SEP + r"(?:من\s+ال?)?",
+}
+ALL_DIST = "(?:" + "|".join([
+ r"chilometr(?:i|o)", r"kilometr(?:i|o)", r"kilomet(?:er|re)s?",
+ r"kil[oó]metros?", r"kilom[eè]tres?", r"km",
+ r"קילומטר(?:ים)?", r"ק[״\"']?מ", r"كيلومتر(?:ات)?", r"كم",
+]) + r")(?!\w)"
+
+PATTERNS = [
+ re.compile(r"(?<!\d)" + prefix + ALL_DIST, re.I)
+ for prefix in SIXTY_FIVE.values()
+]
+PATTERNS.append(re.compile(r"(?<!\d)65\s*\+?\s*[m]\+?\s*" + ALL_DIST, re.I))
+
+# Also catch the same mistake with another quantity when the immediate context
+# describes the mass of trash removed by The Ocean Cleanup.
+OTHER_AMOUNT = re.compile(
+ r"(?:\d+(?:[.,]\d+)?|seventy|settanta)" + SEP +
+ r"(?:milioni" + SEP + r"di|million|millions" + SEP + r"de|millones" + SEP + r"de|مليون|מיליון)" + SEP +
+ ALL_DIST, re.I)
+WASTE_AFTER = re.compile(
+ r"^" + SEP + r"(?:(?:di|de|of|du)\s+)?"
+ r"(?:rifiuti|plastica|trash|waste|plastic|basura|plástico|déchets|plastique|نفايات|النفايات|بلاستيك|פסולת|פלסטיק)", re.I)
+
+TITLES = {
+ "en": "Sixty-Five Million Kilograms",
+ "it": "Sessantacinque milioni di chilogrammi",
+ "es": "Sesenta y cinco millones de kilogramos",
+ "fr": "Soixante-cinq millions de kilogrammes",
+ "ar": "خمسة وستون مليون كيلوغرام",
+ "he": "שישים וחמישה מיליון קילוגרם",
+}
+BODY = {
+ "en": "65 million kilograms",
+ "it": "65 milioni di chilogrammi",
+ "es": "65 millones de kilogramos",
+ "fr": "65 millions de kilogrammes",
+ "ar": "65 مليون كيلوغرام",
+ "he": "65 מיליון קילוגרם",
+}
+COMBINED = re.compile("|".join("(?:"+p.pattern+")" for p in PATTERNS), re.I)
+OFFICE = {".docx", ".xlsx", ".pptx", ".odt", ".epub", ".zip"}
+
+def normalize(s):
+ if "\\u" in s:
+  s = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s)
+ if "%" in s:
+  s = urllib.parse.unquote(s)
+ if "&" in s:
+  s = html.unescape(s)
+ s = unicodedata.normalize("NFC", s)
+ s = s.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+ s = re.sub("[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u061c]", "", s)
+ # Inline markup may split a quantity from its unit.
+ if "<" in s:
+  s = re.sub(r"</?(?:b|strong|em|i|span|bdi|bdo|a|br|font)\b[^<>]{0,300}>", " ", s, flags=re.I)
+ return s
+
+# Decode encoded content only when present in a file. Literal distance words are
+# sufficient for ordinary copies; encoded files are decoded before the search.
+LITERAL_DIST = re.compile(
+ r"chilometr|kilomet|kil[oó]metr|kilom[eè]tr|km|קילומטר|ק[״\"']?מ|كيلومتر|كم", re.I)
+
+DIST_WORDS = (
+ "chilometr", "kilomet", "kilómetr", "kilomètr", "km",
+ "קילומטר", "ק״מ", 'ק"מ', "كيلومتر", "كم",
+)
+ENCODED = re.compile(
+ r"\\u([0-9a-fA-F]{4})")
+
+PERCENT_RUN = re.compile(r"(?:%[0-9A-Fa-f]{2})+")
+PERCENT_MARKER = re.compile(
+ r"%(?:63|43)(?:h|%68)|%(?:6b|4b)(?:i|m|%69|%6d)|"
+ r"%(?:d7)(?:%a7|%90)|%(?:d9)(?:%83)", re.I)
+
+def candidates(text):
+ s=text
+ if "\\u" in s:
+  s=ENCODED.sub(lambda m:chr(int(m.group(1),16)),s)
+ if "&#" in s:
+  s=html.unescape(s)
+ elif "&nbsp;" in s:
+  s=s.replace("&nbsp;"," ")
+ if "%" in s and PERCENT_MARKER.search(s):
+  s=PERCENT_RUN.sub(lambda m: urllib.parse.unquote(m.group()),s)
+ return s
+
+def distance_matches(s):
+ low=s.lower()
+ # Lowercasing can change length for a few Unicode characters.
+ if len(low)!=len(s):
+  yield from LITERAL_DIST.finditer(s)
+  return
+ positions=[]
+ for word in DIST_WORDS:
+  i=low.find(word)
+  while i!=-1:
+   # Abbreviated units also occur inside unrelated words; retain relevant context.
+   prev=low[max(0,i-70):i]
+   if ("mil" in prev or "m" in prev[-8:] or "مليون" in prev or "ملايين" in prev or "מיליון" in prev):
+    positions.append(i)
+   i=low.find(word,i+len(word))
+ for i in sorted(set(positions)):
+  m=LITERAL_DIST.match(s,i)
+  if m:
+   yield m
+
+def violations(text):
+ s=candidates(text)
+ found=[]
+ last_end=-1
+ for a in distance_matches(s):
+  if a.start() < last_end:
+   continue
+  previous=s[max(0,a.start()-100):a.start()].lower()
+  if "mil" not in previous and "مليون" not in previous and "ملايين" not in previous and "מיליון" not in previous and "m" not in previous:
+   continue
+  left=max(0,a.start()-500)
+  right=min(len(s),a.end()+300)
+  chunk=normalize(s[left:right])
+  last_end=a.end()+150
+  for m in COMBINED.finditer(chunk):
+   found.append(m.group(0))
+  for m in OTHER_AMOUNT.finditer(chunk):
+   after=chunk[m.end():m.end()+50]
+   if WASTE_AFTER.match(after):
+    context=chunk[max(0,m.start()-180):m.end()+180].lower()
+    if "ocean cleanup" in context or "theoceancleanup" in context:
+     found.append(m.group(0))
+ return list(dict.fromkeys(found))
+
+def pdf_text(data):
+ if not shutil.which("pdftotext"):
+  raise RuntimeError("pdftotext is required")
+ r = subprocess.run(["pdftotext", "-", "-"], input=data, capture_output=True, timeout=60)
+ if r.returncode:
+  raise RuntimeError("cannot extract PDF: " + r.stderr.decode("utf8", "replace").strip())
+ return r.stdout.decode("utf8", "replace")
+
+def extract(name, data):
+ ext = Path(name).suffix.lower()
+ if ext == ".pdf":
+  return pdf_text(data)
+ if ext in OFFICE:
+  chunks = []
+  with zipfile.ZipFile(io.BytesIO(data)) as z:
+   for n in z.namelist():
+    low = Path(n).suffix.lower()
+    if low in OFFICE or low == ".pdf":
+     chunks.append(extract(n, z.read(n)))
+    elif low in {".xml", ".txt", ".csv", ".json", ".html", ".htm", ".xhtml", ".js", ".md", ".rels"}:
+     t = z.read(n).decode("utf8", "replace")
+     if low in {".xml", ".rels"}:
+      # Word may split one word across runs; preserve word boundaries between paragraphs.
+      t = re.sub(r"</(?:w:p|a:p|row|si)>", "\n", t)
+      t = re.sub(r"<[^<>]{0,1000}>", "", t)
+     chunks.append(t)
+  return "\n".join(chunks)
+ if b"\0" in data[:1024]:
+  return None
+ try:
+  return data.decode("utf8")
+ except UnicodeDecodeError:
+  return None
+
+def prefix(lang):
+ return "" if lang == "en" else lang + "/"
+
+def required_paths():
+ paths = []
+ for l in TITLES:
+  p = prefix(l)
+  paths += [p+"Amazing_Facts.html", p+"Myth_or_Fact_Arcade.html", f"assets/data/export/facts.{l}.csv"]
+  if l != "en":
+   paths.append(f"i18n/{l}.json")
+ return paths
+
+def arcade_items(s):
+ items = []
+ def walk(x):
+  if isinstance(x, dict):
+   if "c" in x and "e" in x:
+    items.append(x)
+   for v in x.values():
+    walk(v)
+  elif isinstance(x, list):
+   for v in x:
+    walk(v)
+ for m in re.finditer(r"<script\b[^>]*>(.*?)<\/script>", s, re.S | re.I):
+  try:
+   walk(json.loads(m.group(1)))
+  except (ValueError, TypeError):
+   continue
+ return items
+
+def check(root):
+ root = Path(root)
+ errors = []
+ def fail(msg):
+  errors.append(f"{ID}: {msg}")
+ try:
+  ledger = json.loads((root/LEDGER).read_text(encoding="utf8"))
+  entries = [e for e in ledger["entries"] if e.get("id") == ID]
+  if len(entries) != 1:
+   fail("missing or duplicate ledger entry")
+  else:
+   e = entries[0]
+   for key in ("wrong_value", "correct_value", "wrong_patterns", "fixed_patterns", "copies", "test"):
+    if not e.get(key):
+     fail(f"ledger entry missing {key}")
+   test = e.get("test", "")
+   if not test or not (root/test.split("::")[0]).is_file():
+    fail("ledger regression test is missing")
+ except (OSError, ValueError, KeyError, TypeError, AttributeError) as ex:
+  fail(f"cannot read ledger: {ex}")
+
+ cache = {}
+ for l in TITLES:
+  p = prefix(l)
+  af, ar, cs = p+"Amazing_Facts.html", p+"Myth_or_Fact_Arcade.html", f"assets/data/export/facts.{l}.csv"
+  try:
+   a = (root/af).read_text(encoding="utf8")
+   b = (root/ar).read_text(encoding="utf8")
+   with (root/cs).open(encoding="utf-8-sig", newline="") as f:
+    rows = list(csv.DictReader(f))
+   title = TITLES[l]
+   matching = [r for r in rows if r.get("title") == title]
+   if len(matching) != 1:
+    fail(f"{cs}: expected one row titled {title}")
+   else:
+    row = matching[0]
+    if BODY[l] not in row.get("fact", ""):
+     fail(f"{cs}: fact does not state {BODY[l]}")
+    anchor = row.get("permalink", "").split("#")[-1]
+    card = re.search(r'<div class="w-card" id="' + re.escape(anchor) + r'"[^>]*>(.*?)</div>\s*(?:<div class="w-card"|<!--|</div>)', a, re.S)
+    # The English Amazing Facts page had no separate card for this fact before
+    # TOC-002; its English CSV, arcade card and dated statistics retain the fact.
+    english_card_absent = l == "en" and f'id="{anchor}"' not in a and f"<h3>{title}</h3>" not in a
+    if not anchor or (not card and not english_card_absent):
+     fail(f"{af}: card or anchor for CSV permalink is missing")
+    elif card:
+     c = card.group(1)
+     if f"<h3>{title}</h3>" not in c:
+      fail(f"{af}: incorrect card title")
+     if BODY[l] not in c:
+      fail(f"{af}: card does not state {BODY[l]}")
+     if html.escape(title, quote=True) not in re.findall(r'data-dt-title="([^"]*)"', c):
+      fail(f"{af}: citation title is missing or incorrect")
+     if row.get("permalink") not in html.unescape(c):
+      fail(f"{af}: citation link does not match CSV")
+    items = [x for x in arcade_items(b) if x.get("h") == "Amazing_Facts.html#"+anchor]
+    if len(items) != 1:
+     fail(f"{ar}: expected one arcade card linked to the fact")
+    elif items[0].get("e") != title or BODY[l] not in items[0].get("c", "") or items[0].get("m") != 0:
+     fail(f"{ar}: incorrect title, unit or answer for the fact")
+   if l != "en":
+    tr = json.loads((root/f"i18n/{l}.json").read_text(encoding="utf8"))
+    if tr.get(TITLES["en"]) != title:
+     fail(f"i18n/{l}.json: incorrect or missing translation")
+  except (OSError, ValueError, KeyError, TypeError, AttributeError) as ex:
+   fail(f"{l}: cannot check required copies: {ex}")
+
+ try:
+  listing = subprocess.run(
+   ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+   cwd=root, capture_output=True, check=True)
+  files = sorted(set(x for x in listing.stdout.decode("utf8").split("\0") if x))
+  if not files:
+   fail("repository file list is empty")
+ except (OSError, subprocess.CalledProcessError) as ex:
+  fail(f"cannot list repository files: {ex}")
+  return errors, 0
+
+ def scan(rel):
+  # The ledger records the original error as historical evidence.
+  if rel == LEDGER:
+   return []
+  path = root/rel
+  try:
+   if path.is_symlink():
+    return violations(str(path.readlink()))
+   if not path.is_file():
+    raise OSError("file is missing")
+   ext=path.suffix.lower()
+   data = path.read_bytes()
+   text = extract(rel, data)
+   if text is None:
+    return []
+   return violations(text)
+  except (OSError, RuntimeError, zipfile.BadZipFile, subprocess.TimeoutExpired) as ex:
+   return [f"cannot scan file: {ex}"]
+
+ with ThreadPoolExecutor(max_workers=6) as pool:
+  for rel, found in zip(files, pool.map(scan, files)):
+   for v in found:
+    fail(f"{rel}: {v}")
+ return errors, len(files)
+
+def main():
+ ap = argparse.ArgumentParser(description=__doc__)
+ ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent)
+ args = ap.parse_args()
+ errors, count = check(args.root.resolve())
+ if errors:
+  for e in errors:
+   print("FAIL " + e)
+  print(f"{ID}: FAIL ({len(errors)} problem(s); {count} files scanned)")
+  return 1
+ print(f"{ID}: PASS ({count} files scanned; required cards checked in en, ar, es, it, fr, he)")
+ return 0
+
+if __name__ == "__main__":
+ sys.exit(main())
