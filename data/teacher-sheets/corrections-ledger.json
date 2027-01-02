@@ -3839,6 +3839,72 @@
    "fixed": false,
    "replaced": false,
    "note": "Host replacement waits for independent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.6 is a candidate under review; December 29, 2026 approval is Version 2.1 history. The historical Tes listing is removed and is not an active host copy of v2.4, v2.5 or v2.6. Claude Duet NO-GO on 7ad78680: tasks_intro called sourced practice inputs made up; the gate missed an exact-mass Task 2.2 reversion and the short 27M kg homepage stat."
+  },
+  {
+   "id": "BV-002",
+   "sheet": "Blue_Ventures",
+   "type": "wording",
+   "title": "Data table labels the +132% mean octopus fishery income as modeled closure net earnings",
+   "wrong_value": "Data table row: Modeled octopus closure net earnings (28 closures) | +132%",
+   "correct_value": "Data table row: Mean 30-day octopus fishery income (28 closure events) | +132%. Oliver et al. 2015 (PLOS ONE, doi 10.1371/journal.pone.0129075): mean 30-day octopus-fishery income in the 28 examined closure events rose from $597 to $1,407 (+132%). Modeled net earnings are a separate result (27 of 36 closures positive) and are not the +132% figure.",
+   "derivation": {
+    "inputs": {
+     "mean_before": 597,
+     "mean_after": 1407
+    },
+    "formula": "1407/597",
+    "result": "2.357x, +132% mean octopus fishery income"
+   },
+   "wrong_patterns": [
+    "Modeled octopus closure net earnings \\(28 closures\\)"
+   ],
+   "fixed_patterns": [
+    "Mean 30-day octopus fishery income \\(28 closure events\\)"
+   ],
+   "first_reported": "Chief of Staff builder self-review, Jan 1, 2027 HST, while preparing the builder readiness report for issue #1059",
+   "owner": "Chief of Staff applies as builder; Claude independent check",
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Blue_Ventures.json",
+     "edition": "English source v2.1",
+     "status": "fixed in this PR (pending merge & deploy)"
+    },
+    {
+     "path": "Blue_Ventures.html",
+     "edition": "English site page, For Teachers block",
+     "status": "fixed in this PR (pending merge & deploy)"
+    },
+    {
+     "path": "assets/teacher-sheets/Blue_Ventures-teacher-sheet.pdf",
+     "edition": "English site PDF",
+     "status": "fixed in this PR (pending merge & deploy); rebuilt, sha256 e90aee2b06cd60071f23d19c68e4493d090763389a9efca6bfdbd2dfe4bac93d"
+    },
+    {
+     "path": "docs/tes/",
+     "edition": "Tes PDF/DOCX",
+     "status": "no copy exists: no Tes edition or overlay for this sheet"
+    },
+    {
+     "path": "data/teacher-sheets/{ar,es,it,fr,he}/Blue_Ventures.json",
+     "edition": "teacher-sheet translations",
+     "status": "no copy exists: the teacher sheet is English only"
+    }
+   ],
+   "hosts": {
+    "source": "fixed in this PR",
+    "site": "pending merge & deploy",
+    "OER Commons": "not listed in TRACKER_MIRROR.md",
+    "MERLOT": "not listed in TRACKER_MIRROR.md",
+    "Zenodo": "not listed in TRACKER_MIRROR.md",
+    "eduki": "not listed in TRACKER_MIRROR.md",
+    "OpenStuff": "not listed in TRACKER_MIRROR.md",
+    "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+    "Tes": "not listed in TRACKER_MIRROR.md"
+   },
+   "status": "open",
+   "caught": true,
+   "fixed": false,
+   "replaced": false
   }
  ]
 }

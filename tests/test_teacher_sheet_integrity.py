@@ -526,6 +526,59 @@ class PlantedStaleValueFails(unittest.TestCase):
 
 
 
+    def test_planted_stale_blue_ventures_table_label_fails_strict_gate(self):
+        """Plant BV-002's old table label (income +132% called modeled net earnings) and prove the strict gate fails."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Blue_Ventures.json"
+
+            def source_flagged(output):
+                section, hit = None, False
+                for l in output.splitlines():
+                    if l.startswith("[") and "BV-002" in l:
+                        section = "BV-002"
+                    elif l.startswith("["):
+                        section = None
+                    if section == "BV-002" and l.strip().startswith("WRONG") and "data/teacher-sheets/en/Blue_Ventures.json" in l:
+                        hit = True
+                return hit
+
+            before = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
+
+            text = src.read_text(encoding="utf-8")
+            fixed = "Mean 30-day octopus fishery income (28 closure events)"
+            self.assertIn(fixed, text)
+            src.write_text(text.replace(fixed, "Modeled octopus closure net earnings (28 closures)"), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
+        finally:
+            shutil.rmtree(td)
+
+    def test_unlinked_gfw_icc_bop_translations_fail_strict_gate(self):
+        """The es/it translations of GFW, ICC and BOP must stay linked to their English source version."""
+        for sheet in ("Global_Fishing_Watch", "International_Coastal_Cleanup", "Billion_Oyster_Project"):
+            with self.subTest(sheet=sheet):
+                td = self._checkout()
+                try:
+                    before = self.run_gate(td, "--sheet", sheet)
+                    self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+                    self.assertIn("linked and current: 2; stale: 0; unlinked: 0", before.stdout)
+                    dp = td / "data/teacher-sheets/derivatives.json"
+                    d = json.loads(dp.read_text(encoding="utf-8"))
+                    for row in d["derivatives"]:
+                        if row["sheet"] == sheet and row["kind"] == "translation source":
+                            row["translated_from_source_sha256"] = None
+                            row["translated_from_source_version"] = None
+                    dp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+                    after = self.run_gate(td, "--sheet", sheet)
+                    self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                    self.assertIn("unlinked: 2", after.stdout)
+                finally:
+                    shutil.rmtree(td)
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings
