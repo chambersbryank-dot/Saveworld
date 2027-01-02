@@ -2,6 +2,7 @@
 """TOC-002: The Ocean Cleanup's removed trash is mass, never distance."""
 import argparse
 import csv
+from html.parser import HTMLParser
 import html
 import io
 import json
@@ -201,6 +202,22 @@ def required_paths():
    paths.append(f"i18n/{l}.json")
  return paths
 
+class ScriptParser(HTMLParser):
+ def __init__(self):
+  super().__init__(convert_charrefs=False)
+  self.scripts=[]
+  self.current=None
+ def handle_starttag(self,tag,attrs):
+  if tag=="script":
+   self.current=[]
+ def handle_data(self,data):
+  if self.current is not None:
+   self.current.append(data)
+ def handle_endtag(self,tag):
+  if tag=="script" and self.current is not None:
+   self.scripts.append("".join(self.current))
+   self.current=None
+
 def arcade_items(s):
  items = []
  def walk(x):
@@ -212,9 +229,12 @@ def arcade_items(s):
   elif isinstance(x, list):
    for v in x:
     walk(v)
- for m in re.finditer(r"<script\b[^>]*>(.*?)<\/script>", s, re.S | re.I):
+ parser=ScriptParser()
+ parser.feed(s)
+ parser.close()
+ for script in parser.scripts:
   try:
-   walk(json.loads(m.group(1)))
+   walk(json.loads(script))
   except (ValueError, TypeError):
    continue
  return items
