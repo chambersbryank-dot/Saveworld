@@ -168,5 +168,28 @@ class OceanCleanupUnitsTest(unittest.TestCase):
    [],
   )
 
+ def test_nested_card_unicode_digits_and_travel_distance(self):
+  nested = (
+   "<article><h3>Sixty-Five Million " + "Kilo" + "meters</h3>"
+   "<div><p>The Ocean Cleanup removed trash.</p></div></article>"
+  )
+  self.assertTrue(gate.violations(nested), nested)
+  arabic = "The Ocean Cleanup removed ٦٥٠٠٠٠٠٠ " + "ك" + "م of trash."
+  self.assertTrue(gate.violations(arabic), arabic)
+  travel = "The Ocean Cleanup vehicle traveled 65 million " + "kilo" + "meters, not a mass of trash."
+  self.assertEqual(gate.violations(travel), [])
+  # Planted nested-card defect must fail the file gate.
+  p = self.root / "Future_Course.html"
+  p.write_text(nested, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
+  p.write_text(arabic, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
+  p.write_text("<p>" + travel + "</p>", encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertEqual(errors, [])
+  p.unlink()
+
 if __name__ == "__main__":
  unittest.main()

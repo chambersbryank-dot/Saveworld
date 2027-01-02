@@ -131,6 +131,19 @@ PERCENT_MARKER = re.compile(
  r"%(?:63|43)(?:h|%68)|%(?:6b|4b)(?:i|m|%69|%6d)|"
  r"%(?:d7)(?:%a7|%90)|%(?:d9)(?:%83)", re.I)
 
+DIGIT_TRANS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+TRAVEL = re.compile(
+ r"(?:travel+ed|travels|traveling|travelling|journey|distance|from earth|"
+ r"dalla terra|desde la tierra|de la terre|من الأرض|מכדור הארץ)",
+ re.I,
+)
+MASS_PRED = re.compile(
+ r"(?:removed|collect(?:ed|s)|intercept(?:ed|s)|recover(?:ed|s)|caught|"
+ r"rimosso|rimossi|recogid|récupér|أزال|הסיר)",
+ re.I,
+)
+NEGATED_MASS = re.compile(r"not a mass|non una massa|no una masa|pas une masse", re.I)
+
 def candidates(text):
  s = text
  if "\\u" in s:
@@ -141,9 +154,47 @@ def candidates(text):
   s = s.replace("&nbsp;", " ")
  if "%" in s and PERCENT_MARKER.search(s):
   s = PERCENT_RUN.sub(lambda m: urllib.parse.unquote(m.group()), s)
+ # Normalize Unicode digits before any numeral or unit discovery.
+ s = s.translate(DIGIT_TRANS)
  if "<" in s:
   s = strip_tags(s)
  return s
+
+class CardParser(HTMLParser):
+ """Collect text of each article/section and each card-like div."""
+ def __init__(self):
+  super().__init__(convert_charrefs=True)
+  self.stack = []
+  self.cards = []
+ def handle_starttag(self, tag, attrs):
+  classes = " ".join(v for k, v in attrs if k == "class" and v)
+  is_card = tag in {"article", "section"} or (tag == "div" and "card" in classes)
+  self.stack.append([tag, is_card, []])
+ def handle_endtag(self, tag):
+  if not self.stack:
+   return
+  node = self.stack.pop()
+  text = " ".join(node[2])
+  if node[1] and text.strip():
+   self.cards.append(text)
+  if self.stack:
+   self.stack[-1][2].append(text)
+ def handle_data(self, data):
+  if self.stack:
+   self.stack[-1][2].append(data)
+  elif data.strip():
+   self.cards.append(data)
+
+def card_texts(text):
+ if "<" not in text:
+  return []
+ parser = CardParser()
+ try:
+  parser.feed(text)
+  parser.close()
+ except Exception:
+  return []
+ return parser.cards
 
 def distance_matches(s):
  low = s.lower()
@@ -188,9 +239,38 @@ def block_context(chunk, start, end):
     ctx_start = prev_start
  return chunk[max(ctx_start, start - 320):min(ctx_end, end + 320)]
 
+def _sentence(chunk, start, end):
+ left = max(chunk.rfind(".", 0, start), chunk.rfind("!", 0, start), chunk.rfind("?", 0, start), chunk.rfind("\n", 0, start))
+ right_candidates = [i for i in (chunk.find(".", end), chunk.find("!", end), chunk.find("?", end), chunk.find("\n", end)) if i != -1]
+ right = min(right_candidates) if right_candidates else len(chunk)
+ return chunk[left + 1:right]
+
+def _travel_not_mass(chunk, start, end):
+ sentence = _sentence(chunk, start, end)
+ if NEGATED_MASS.search(sentence) and TRAVEL.search(sentence):
+  return True
+ return bool(TRAVEL.search(sentence)) and not MASS_PRED.search(sentence)
+
+def _scan_chunk(chunk, found):
+ for m in COMBINED.finditer(chunk):
+  if _travel_not_mass(chunk, m.start(), m.end()):
+   continue
+  if TOC_CONTEXT.search(block_context(chunk, m.start(), m.end())):
+   found.append(m.group(0))
+ for m in OTHER_AMOUNT.finditer(chunk):
+  after = chunk[m.end():m.end()+50]
+  if WASTE_AFTER.match(after):
+   context = block_context(chunk, m.start(), m.end()).lower()
+   if "ocean cleanup" in context or "theoceancleanup" in context:
+    found.append(m.group(0))
+
 def violations(text):
- s = candidates(text)
  found = []
+ # Nested cards keep heading and body together. Scan each card as one unit.
+ for card in card_texts(text):
+  card_norm = normalize(candidates(card) if "<" in card else card.translate(DIGIT_TRANS))
+  _scan_chunk(card_norm, found)
+ s = candidates(text)
  last_end = -1
  for a in distance_matches(s):
   if a.start() < last_end:
@@ -206,15 +286,7 @@ def violations(text):
   right = min(len(s), a.end()+300)
   chunk = normalize(s[left:right])
   last_end = a.end()+150
-  for m in COMBINED.finditer(chunk):
-   if TOC_CONTEXT.search(block_context(chunk, m.start(), m.end())):
-    found.append(m.group(0))
-  for m in OTHER_AMOUNT.finditer(chunk):
-   after = chunk[m.end():m.end()+50]
-   if WASTE_AFTER.match(after):
-    context = block_context(chunk, m.start(), m.end()).lower()
-    if "ocean cleanup" in context or "theoceancleanup" in context:
-     found.append(m.group(0))
+  _scan_chunk(chunk, found)
  return list(dict.fromkeys(found))
 
 def pdf_text(data):

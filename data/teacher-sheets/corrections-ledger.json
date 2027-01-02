@@ -1,6 +1,6 @@
 {
   "title": "Saving Planets teacher-sheet corrections ledger",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "baseline": "origin/main ff75a14548",
   "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
   "status_values": {
@@ -3900,6 +3900,40 @@
       "replaced": false,
       "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest.test_planted_TOC_002_kilometers_fails",
       "note": "Translation correction only. The October 13, 2026 press release says over 65 million kilograms of trash had been removed from aquatic ecosystems as of October 2026. The 2025 figure (over 25 million kilograms) is annual. The Ocean Cleanup homepage shows 70M+ kilograms removed from the environment; Saving Planets recorded that counter on November 28, 2026. These are different dates and metrics; no number changed. The site-wide gate scripts/ocean_cleanup_units_check.py enforces this correction in all six languages. Closed for the corrected repository copies; live deployment is still to be verified after merge."
+    },
+    {
+      "id": "TOC-002-GATE",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Ocean Cleanup units gate must bind nested cards, Unicode digits, and travel distance",
+      "wrong_value": "flat HTML delimiters, numeral search before Unicode normalization, and broad Ocean Cleanup context",
+      "correct_value": "Scan each card as one unit, normalize Unicode digits before discovery, and allow a legitimate travel distance that is not a mass claim.",
+      "first_reported": "ChatGPT NO-GO on PR #1066, comment 8296887571, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "flat block delimiters lose nested semantics"
+      ],
+      "fixed_patterns": [
+        "normalize Unicode digits before candidate discovery"
+      ],
+      "copies": [
+        {
+          "path": "scripts/ocean_cleanup_units_check.py",
+          "edition": "units gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "tests/test_ocean_cleanup_units.py",
+          "edition": "planted fixtures",
+          "status": "fixed in this PR"
+        }
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_nested_card_unicode_digits_and_travel_distance",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "note": "Italian kilogram content is unchanged. Open until independent review."
     }
   ]
 }
