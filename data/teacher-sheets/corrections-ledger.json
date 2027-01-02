@@ -1,6 +1,6 @@
 {
   "title": "Saving Planets teacher-sheet corrections ledger",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "baseline": "origin/main ff75a14548",
   "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
   "status_values": {
@@ -3844,6 +3844,176 @@
       "replaced": true,
       "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
       "content_disposition": "verified_fixed"
+    },
+    {
+      "id": "TOC-002",
+      "sheet": "Ocean_Cleanup",
+      "type": "wording",
+      "title": "Ocean Cleanup trash removed is measured in kilograms, not kilometers",
+      "wrong_value": "Sessantacinque milioni di chilometri",
+      "correct_value": "Sessantacinque milioni di chilogrammi",
+      "source_url": "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/",
+      "source_urls": [
+        "https://theoceancleanup.com/press/press-releases/first-interceptor-in-philippines-successfully-operating-in-meycauayan-river/",
+        "https://theoceancleanup.com/updates/2025-in-review-the-ocean-cleanup/",
+        "https://theoceancleanup.com/"
+      ],
+      "wrong_patterns": [
+        "Sessantacinque[\\s-]+milioni[\\s-]+di[\\s-]+chilometri",
+        "(?<!\\d)65[\\s-]+milioni[\\s-]+di[\\s-]+chilometri"
+      ],
+      "fixed_patterns": [
+        "Sessantacinque milioni di chilogrammi"
+      ],
+      "first_reported": "Chief of Staff correction following PR #1041, Jan 1, 2027 HST",
+      "owner": "Chief of Staff builds; Claude gives the independent review",
+      "copies": [
+        {
+          "path": "i18n/it.json",
+          "edition": "Italian",
+          "status": "fixed in this PR (pending merge and deploy)"
+        },
+        {
+          "path": "it/Amazing_Facts.html",
+          "edition": "Italian",
+          "status": "fixed in this PR (pending merge and deploy)"
+        },
+        {
+          "path": "it/Myth_or_Fact_Arcade.html",
+          "edition": "Italian",
+          "status": "fixed in this PR (pending merge and deploy)"
+        },
+        {
+          "path": "assets/data/export/facts.it.csv",
+          "edition": "Italian",
+          "status": "fixed in this PR (pending merge and deploy)"
+        },
+        {
+          "path": "Amazing_Facts.html",
+          "edition": "English Amazing Facts",
+          "status": "fixed"
+        }
+      ],
+      "hosts": {
+        "source": "fixed in this PR (pending merge)",
+        "site": "fixed in this PR (pending merge and deploy)",
+        "external": "Translation correction; no teacher-sheet PDF or Word copy in the repository contains this title."
+      },
+      "status": "closed",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest.test_planted_TOC_002_kilometers_fails",
+      "note": "Translation correction only. The October 13, 2026 press release says over 65 million kilograms of trash had been removed from aquatic ecosystems as of October 2026. The 2025 figure (over 25 million kilograms) is annual. The Ocean Cleanup homepage shows 70M+ kilograms removed from the environment; Saving Planets recorded that counter on November 28, 2026. These are different dates and metrics; no number changed. The site-wide gate scripts/ocean_cleanup_units_check.py enforces this correction in all six languages. Closed for the corrected repository copies; live deployment is still to be verified after merge."
+    },
+    {
+      "id": "TOC-002-GATE",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Ocean Cleanup units gate must bind nested cards, Unicode digits, and travel distance",
+      "wrong_value": "flat HTML delimiters, numeral search before Unicode normalization, and broad Ocean Cleanup context",
+      "correct_value": "Scan each card as one unit, normalize Unicode digits before discovery, and allow a legitimate travel distance that is not a mass claim.",
+      "first_reported": "ChatGPT NO-GO on PR #1066, comment 8296887571, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "flat block delimiters lose nested semantics"
+      ],
+      "fixed_patterns": [
+        "normalize Unicode digits before candidate discovery"
+      ],
+      "copies": [
+        {
+          "path": "scripts/ocean_cleanup_units_check.py",
+          "edition": "units gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "tests/test_ocean_cleanup_units.py",
+          "edition": "planted fixtures",
+          "status": "fixed in this PR"
+        }
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_nested_card_unicode_digits_and_travel_distance",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "note": "Italian kilogram content is unchanged. Open until independent review."
+    },
+    {
+      "id": "TOC-002-VOID",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Units gate must keep card hierarchy when a card contains a void image tag",
+      "wrong_value": "A void img tag was pushed onto the parser stack, so a nested card with an ordinary image was missed.",
+      "correct_value": "Void elements do not enter the stack, end tags close the matching ancestor, and a w-card or article with an image still binds its heading to its body.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "void img tag breaks card association"
+      ],
+      "fixed_patterns": [
+        "Void elements do not enter the stack"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
+    },
+    {
+      "id": "TOC-002-SECTION",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Units gate must not combine unrelated heading and body inside a section",
+      "wrong_value": "A section was treated as one card, so a separate heading and a separate Ocean Cleanup sentence were blocked together.",
+      "correct_value": "Only article and card containers bind a heading to a body. A section with separate children is not one claim.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "section treated as one card"
+      ],
+      "fixed_patterns": [
+        "Only article and card containers bind a heading to a body"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
+    },
+    {
+      "id": "TOC-002-TRAVEL",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Travel kilometers must not be blocked by a later unrelated collection verb",
+      "wrong_value": "A sentence that said a vehicle traveled 65 million kilometers and collected trash was blocked as a mass claim.",
+      "correct_value": "The mass predicate binds to the numeric quantity and unit. Kilometers governed by traveled are not a trash-mass claim.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "travel sentence blocked by later collected verb"
+      ],
+      "fixed_patterns": [
+        "The mass predicate binds to the numeric quantity and unit"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
     }
   ]
 }

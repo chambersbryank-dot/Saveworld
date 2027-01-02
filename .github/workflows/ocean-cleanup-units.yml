@@ -1,0 +1,21 @@
+name: Ocean Cleanup unit regression
+# TOC-002: blocking check on every pull request, in all six languages and all courses.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  units:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for pdftotext
+        run: command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Ocean Cleanup trash is measured in kilograms
+        run: python3 scripts/ocean_cleanup_units_check.py
+      - name: TOC-002 planted-error tests
+        run: python3 -m unittest discover -s tests -p test_ocean_cleanup_units.py -v
