@@ -358,10 +358,9 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   font-weight:400 !important
 }
 
-/* The inline critical CSS turns the bar into a closed drawer up to 1139px (panel hidden, 413-449px tall),
-   while styles.css already hides the menu button from 768px. Result: only the logo showed, and the
-   bar's frosted ::before (pranjay.css) blurred the top half of the page. Same reset Undergraduate Studies uses. */
-@media (min-width:768px){
+/* Desktop two-row bar from the measured 1140 px fit. Below that the compact menu stays,
+   matching styles.css, site.js and the inline critical CSS. */
+@media (min-width:1140px){
   #topnav .spn{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:1rem;align-items:center;max-width:1280px;margin:0 auto}
   #topnav .spn-panel{display:contents;position:static;opacity:1;visibility:visible;transform:none;max-height:none;overflow:visible;background:transparent;box-shadow:none;padding:0}
   #topnav .spn-toggle{display:none}
@@ -373,11 +372,6 @@ html body.pranjay.crs-page:has(.crs:is([data-course="aero101"],[data-course="pro
   #topnav .spn-sub{display:block;position:absolute;visibility:hidden}
   #topnav .spn-ls-n{display:none}
   #topnav .spn-ls-c{display:inline}
-}
-/* Narrow tablets: let the language row wrap instead of running past the right edge. */
-@media (min-width:768px) and (max-width:1139px){
-  #topnav .spn-util{flex-wrap:wrap;row-gap:.25rem}
-  #topnav .spn-main{flex-wrap:wrap}
 }
 
 /* Glossary (AERO 101 and 410): title stays bold (h2 in the fold). Terms and
