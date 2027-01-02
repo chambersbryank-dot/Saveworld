@@ -1564,6 +1564,7 @@ class ReleaseRecordAndGate(unittest.TestCase):
         ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
         whales = next(e for e in ledger["entries"] if e["id"] == "Z8-WHALES-001")
         whales["status"] = "open"
+        whales["fixed"] = False
         open_ids = [e["id"] for e in ledger["entries"] if e.get("sheet") == "Whales_Ocean_Gardeners" and e.get("status") == "open"]
         self.assertIn("Z8-WHALES-001", open_ids)
         head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
@@ -1579,30 +1580,43 @@ class ReleaseRecordAndGate(unittest.TestCase):
     def test_jan1_zenodo_receipts_are_recorded_and_survive_regeneration(self):
         import hashlib
         from teacher_sheet_manifest import merge_host_rows, load_receipts
+        from teacher_sheet_manifest import content_sha256
 
         receipts = load_receipts()
         self.assertEqual(len(receipts), 17)
         man = json.loads((ROOT / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
         ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
         by_path = {f["path"]: f for f in man["files"]}
+        receipt_blob = (ROOT / "data/teacher-sheets/host-receipts.json").read_bytes()
         for rec in receipts:
-            pdf = ROOT / rec["path"]
-            data = pdf.read_bytes()
-            self.assertEqual(hashlib.md5(data).hexdigest(), rec["md5"], rec["sheet"])
-            self.assertEqual(hashlib.sha256(data).hexdigest(), rec["sha256"], rec["sheet"])
+            # The Jan 1 receipt is historical evidence. It stays intact even if
+            # the current site PDF later changes.
+            self.assertRegex(rec.get("md5") or "", r"^[a-f0-9]{32}$", rec["sheet"])
+            self.assertRegex(rec.get("sha256") or "", r"^[a-f0-9]{64}$", rec["sheet"])
+            self.assertRegex(rec.get("hosted_content_hash") or "", r"^[a-f0-9]{64}$", rec["sheet"])
+            self.assertEqual(rec.get("date_checked"), "2027-01-01", rec["sheet"])
+            self.assertTrue(rec.get("listing_url"), rec["sheet"])
             row = by_path[rec["path"]]
             zen = next(h for h in row["hosts"] if h.get("host") == "Zenodo" and h.get("language") == "en")
             self.assertEqual(zen.get("listing_url"), rec["listing_url"], rec["sheet"])
             self.assertEqual(zen.get("date_checked"), "2027-01-01", rec["sheet"])
             self.assertEqual(zen.get("hosted_content_hash"), rec.get("hosted_content_hash"), rec["sheet"])
-            self.assertEqual(zen.get("status"), "live_verified", rec["sheet"])
-            self.assertIsNone(row.get("lifecycle"))
+            current = content_sha256(ROOT / rec["path"])
+            if current == rec.get("hosted_content_hash"):
+                self.assertEqual(zen.get("status"), "live_verified", rec["sheet"])
+            else:
+                self.assertEqual(zen.get("status"), "redistribution_pending", rec["sheet"])
+                self.assertNotEqual(zen.get("status"), "live_verified", rec["sheet"])
 
             regenerated = merge_host_rows(
-                row["sheet"], row["language"], row["path"], ledger, row.get("hosts"), receipts
+                row["sheet"], row["language"], row["path"], ledger, row.get("hosts"), receipts, current
             )
             kept = next(h for h in regenerated if h.get("host") == "Zenodo")
             self.assertEqual(kept.get("listing_url"), rec["listing_url"], rec["sheet"])
+            self.assertEqual(kept.get("hosted_content_hash"), rec.get("hosted_content_hash"), rec["sheet"])
+            self.assertEqual(kept.get("date_checked"), "2027-01-01", rec["sheet"])
+
+        self.assertEqual((ROOT / "data/teacher-sheets/host-receipts.json").read_bytes(), receipt_blob)
 
         # Planted drop: ledger-only seeding loses the Argo receipt.
         argo = by_path["assets/teacher-sheets/Argo-teacher-sheet.pdf"]
@@ -1610,6 +1624,107 @@ class ReleaseRecordAndGate(unittest.TestCase):
         zen = next(h for h in dropped if h.get("host") == "Zenodo")
         self.assertIsNone(zen.get("listing_url"))
         self.assertIn("not listed", zen.get("note") or "")
+
+        # Planted mismatch: a changed site artifact keeps the old receipt and is not current.
+        rec = next(r for r in receipts if r["sheet"] == "Argo")
+        pending = merge_host_rows(
+            "Argo", "en", rec["path"], ledger, [], receipts, "0" * 64
+        )
+        zen = next(h for h in pending if h.get("host") == "Zenodo")
+        self.assertEqual(zen.get("hosted_content_hash"), rec["hosted_content_hash"])
+        self.assertEqual(zen.get("status"), "redistribution_pending")
+        self.assertEqual(hashlib.sha256((ROOT / rec["path"]).read_bytes()).hexdigest(), rec["sha256"])
+
+    def test_website_release_lifecycle_keeps_host_replacement_pending(self):
+        """Corrected site artifact can be release-ready while the old host receipt stays pending."""
+        import hashlib
+        import importlib.util
+        from teacher_sheet_manifest import (
+            content_sha256, load_receipts, merge_host_rows, receipt_closes_host,
+        )
+
+        spec = importlib.util.spec_from_file_location("release_gate", ROOT / "scripts/release_gate.py")
+        gate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gate)
+
+        pdf = ROOT / "assets/teacher-sheets/Argo-teacher-sheet.pdf"
+        current = content_sha256(pdf)
+        receipts = load_receipts()
+        receipt = next(r for r in receipts if r["sheet"] == "Argo" and r["host"] == "Zenodo")
+        receipt_before = json.loads((ROOT / "data/teacher-sheets/host-receipts.json").read_text(encoding="utf-8"))
+        ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+
+        # A fixed correction may stay open while host replacement is pending.
+        pending_ledger = json.loads(json.dumps(ledger))
+        argo_entry = next(e for e in pending_ledger["entries"] if e["id"] == "AMD-ARGO-001")
+        self.assertEqual(argo_entry.get("fixed"), True)
+        self.assertEqual(argo_entry.get("replaced"), False)
+        argo_entry["status"] = "open"
+        self.assertEqual(gate.open_entry_problems(pending_ledger, "Argo"), [])
+        gfw = next(e for e in ledger["entries"] if e["id"] == "AMD-GFW-001")
+        self.assertEqual(gfw.get("status"), "open")
+        self.assertEqual(gfw.get("fixed"), True)
+        self.assertEqual(gfw.get("replaced"), False)
+        self.assertEqual(gate.open_entry_problems(ledger, "Global_Fishing_Watch"), [])
+
+        # Plant: an unresolved scientific finding still blocks website release.
+        blocked_ledger = json.loads(json.dumps(pending_ledger))
+        next(e for e in blocked_ledger["entries"] if e["id"] == "AMD-ARGO-001")["fixed"] = False
+        blocked = gate.open_entry_problems(blocked_ledger, "Argo")
+        self.assertTrue(any("AMD-ARGO-001" in p for p in blocked), blocked)
+
+        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        gos = [
+            {"reviewer": "Chief of Staff", "verdict": "GO", "commit": head, "role": "builder"},
+            {"reviewer": "ChatGPT", "verdict": "GO", "commit": head, "role": "independent"},
+        ]
+        self.assertEqual(gate.approval_problems(gos, head, "assets/teacher-sheets/Argo-teacher-sheet.pdf"), [])
+
+        # Plant: a GO pinned to a different artifact commit does not clear release.
+        mismatched = [
+            {"reviewer": "Chief of Staff", "verdict": "GO", "commit": "0" * 40, "role": "builder"},
+            {"reviewer": "ChatGPT", "verdict": "GO", "commit": head, "role": "independent"},
+        ]
+        bad_go = gate.approval_problems(mismatched, head, "assets/teacher-sheets/Argo-teacher-sheet.pdf")
+        self.assertTrue(any("not pinned" in p for p in bad_go), bad_go)
+
+        # Corrected artifact: old receipt survives, and parity stays pending.
+        corrected_hash = "a" * 64
+        self.assertNotEqual(corrected_hash, receipt["hosted_content_hash"])
+        hosts = merge_host_rows("Argo", "en", receipt["path"], ledger, [], receipts, corrected_hash)
+        zen = next(h for h in hosts if h.get("host") == "Zenodo")
+        self.assertEqual(zen.get("listing_url"), receipt["listing_url"])
+        self.assertEqual(zen.get("hosted_content_hash"), receipt["hosted_content_hash"])
+        self.assertEqual(zen.get("date_checked"), "2027-01-01")
+        self.assertEqual(zen.get("status"), "redistribution_pending")
+        site_row = {
+            "path": receipt["path"],
+            "content_sha256": corrected_hash,
+            "hosts": hosts,
+            "lifecycle": "release_ready",
+        }
+        self.assertEqual(gate.host_parity_problems(site_row), [])
+
+        # Plant: the stale host copy cannot be called current.
+        stale = json.loads(json.dumps(site_row))
+        next(h for h in stale["hosts"] if h.get("host") == "Zenodo")["status"] = "live_verified"
+        stale_problems = gate.host_parity_problems(stale)
+        self.assertTrue(any("stale host copy called current" in p for p in stale_problems), stale_problems)
+
+        # Plant: a fake receipt does not close the host, and regeneration does not close it.
+        fake = dict(receipt, sha256="b" * 64, md5="c" * 32, hosted_content_hash=corrected_hash, status="live_verified")
+        self.assertFalse(receipt_closes_host(fake, pdf.read_bytes(), current))
+        self.assertFalse(receipt_closes_host(receipt, pdf.read_bytes() + b"\n% corrected\n", corrected_hash))
+        self.assertEqual(zen.get("status"), "redistribution_pending")
+
+        # Only a receipt that matches the current artifact closes that host.
+        self.assertTrue(receipt_closes_host(receipt, pdf.read_bytes(), current))
+        tes_receipt = dict(receipt, host="Tes")
+        self.assertFalse(receipt_closes_host(tes_receipt, pdf.read_bytes(), current))
+
+        receipt_after = json.loads((ROOT / "data/teacher-sheets/host-receipts.json").read_text(encoding="utf-8"))
+        self.assertEqual(receipt_after, receipt_before)
+        self.assertEqual(hashlib.sha256(pdf.read_bytes()).hexdigest(), receipt["sha256"])
 
     def test_teachers_hub_uses_correction_label_in_six_languages(self):
         expected = {

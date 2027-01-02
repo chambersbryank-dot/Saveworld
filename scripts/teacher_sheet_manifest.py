@@ -115,7 +115,47 @@ def apply_recorded_receipt(row, receipt):
     return row
 
 
-def merge_host_rows(sheet, lang, path, ledger, prev_hosts=None, receipts=None):
+def apply_host_parity(row, content_sha256):
+    """Keep a historical receipt, and mark the host pending when the site artifact moved on.
+
+    A receipt records the host copy that was checked. It is not rewritten when the
+    site PDF changes. If the hosted content hash no longer matches the current
+    artifact, the host is redistribution_pending and is not current.
+    """
+    hosted = row.get("hosted_content_hash")
+    if not hosted or not content_sha256:
+        return row
+    if hosted == content_sha256:
+        return row
+    row["status"] = "redistribution_pending"
+    return row
+
+
+def receipt_closes_host(receipt, pdf_bytes, content_sha256):
+    """A host closes only when a new receipt matches the current artifact.
+
+    The historical receipt stays as evidence of the earlier host copy. A receipt
+    with missing hashes, or hashes from a different file, does not close the host.
+    Tes receipts do not close a site host.
+    """
+    if not isinstance(receipt, dict):
+        return False
+    if receipt.get("host") == "Tes":
+        return False
+    if not receipt.get("listing_url") or not receipt.get("hosted_content_hash"):
+        return False
+    if not receipt.get("sha256") or not receipt.get("md5"):
+        return False
+    if receipt.get("hosted_content_hash") != content_sha256:
+        return False
+    if receipt.get("sha256") != hashlib.sha256(pdf_bytes).hexdigest():
+        return False
+    if receipt.get("md5") != hashlib.md5(pdf_bytes).hexdigest():
+        return False
+    return receipt.get("status") == "live_verified"
+
+
+def merge_host_rows(sheet, lang, path, ledger, prev_hosts=None, receipts=None, content_sha256=None):
     """Seed hosts from the ledger, then keep recorded publication receipts."""
     rows = host_rows_for_sheet(sheet, lang, ledger)
     by_key = {(row["host"], row["language"]): row for row in rows}
@@ -140,6 +180,9 @@ def merge_host_rows(sheet, lang, path, ledger, prev_hosts=None, receipts=None):
             continue
         if not row.get("listing_url"):
             apply_recorded_receipt(row, prev)
+    if content_sha256:
+        for row in rows:
+            apply_host_parity(row, content_sha256)
     return rows
 
 
@@ -177,7 +220,9 @@ def pdfs(old_files=None):
                 if prev.get("content_sha256") == content_sha256(p)
                 else []
             ),
-            "hosts": merge_host_rows(sheet, lang, rel, ledger, prev.get("hosts"), receipts),
+            "hosts": merge_host_rows(
+                sheet, lang, rel, ledger, prev.get("hosts"), receipts, content_sha256(p)
+            ),
         })
     return rows
 

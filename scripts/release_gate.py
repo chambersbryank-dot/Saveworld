@@ -5,7 +5,9 @@
 
 Exit 0 only when the sheet+language is release_ready at the given commit:
   * the checkout is that commit and the checked files are clean
-  * no open ledger entry for that sheet
+  * no unresolved content correction for that sheet
+  * an open row whose correction is fixed may stay open while host replacement is pending
+  * a host whose receipt no longer matches the current artifact is not current
   * the strict numbers check passes for that sheet
   * manifest byte hash and content hash match the built PDF
   * the builder readiness report and one independent GO are recorded
@@ -81,14 +83,52 @@ def commit_pin_ok(recorded, commit):
     return names == ["data/teacher-sheets/released-manifest.json"]
 
 
+def content_correction_unresolved(entry):
+    """Website release waits for the correction, not for later host replacement.
+
+    An open row blocks release while the scientific, translation, or content
+    correction is unresolved. Once that correction is fixed, the row may stay
+    open until every host is replaced. Closing the ledger is a separate step.
+    """
+    if entry.get("status") != "open":
+        return False
+    # fixed=False means the correction itself is unfinished. An open row whose
+    # correction is already fixed, or whose wrong value is gone and the row is
+    # waiting on host replacement, does not block the website release.
+    if entry.get("fixed") is False:
+        return True
+    return False
+
+
 def open_entry_problems(ledger, sheet):
     open_ids = [
         e["id"] for e in ledger.get("entries", [])
-        if e.get("sheet") == sheet and e.get("status") == "open"
+        if e.get("sheet") == sheet and content_correction_unresolved(e)
     ]
     if open_ids:
-        return ["open ledger entries: " + ", ".join(open_ids)]
+        return ["unresolved ledger entries: " + ", ".join(open_ids)]
     return []
+
+
+def host_parity_problems(row):
+    """A stale host copy cannot be recorded as current."""
+    problems = []
+    content = row.get("content_sha256")
+    for host in row.get("hosts") or []:
+        if host.get("host") == "Tes":
+            continue
+        hosted = host.get("hosted_content_hash")
+        if not hosted or not content or hosted == content:
+            continue
+        if host.get("status") in ("live_verified", "complete", "current"):
+            problems.append(
+                f"stale host copy called current for {row.get('path')} {host.get('host')}"
+            )
+        elif host.get("status") != "redistribution_pending":
+            problems.append(
+                f"host parity pending for {row.get('path')} {host.get('host')}"
+            )
+    return problems
 
 
 def approval_problems(gos, commit, path):
@@ -143,12 +183,22 @@ def main():
     ledger = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
     open_entries = open_entry_problems(ledger, args.sheet)
     man = json.loads((ROOT / "data/teacher-sheets/released-manifest.json").read_text(encoding="utf-8"))
-    rows = [f for f in man.get("files", []) if f.get("sheet") == args.sheet and f.get("language", "en") == args.lang]
+    matching = [
+        f for f in man.get("files", [])
+        if f.get("sheet") == args.sheet and f.get("language", "en") == args.lang
+    ]
+    site_rows = [
+        f for f in matching
+        if str(f.get("path") or "").startswith("assets/teacher-sheets/")
+    ]
+    # Website release checks the site PDF. Tes editions stay a separate host
+    # whenever that site PDF exists.
+    rows = site_rows or matching
     problems = []
     problems.extend(open_entries)
     strict = subprocess.run(
         [sys.executable, str(ROOT / "scripts/teacher_sheet_numbers_check.py"),
-         "--strict", "--allow-open-list", "--sheet", args.sheet],
+         "--strict", "--sheet", args.sheet],
         cwd=ROOT, capture_output=True, text=True)
     if strict.returncode != 0:
         problems.append(f"strict gate failed for {args.sheet}")
@@ -194,6 +244,7 @@ def main():
         elif current != recorded:
             problems.append(f"manifest content hash does not match built PDF {row['path']}")
         problems.extend(approval_problems(row.get("reviewer_gos") or [], commit, row["path"]))
+        problems.extend(host_parity_problems(row))
         life = row.get("lifecycle")
         if life != "release_ready":
             problems.append(f"{row['path']} lifecycle is {life!r}, not release_ready")
