@@ -1,0 +1,37 @@
+name: Header fit regression
+# NAV-768-001: fail if the tablet header brand overlaps language/nav controls
+# or the document is wider than the viewport. The planted-error step restores
+# the old 768 px two-row nowrap header and must fail the fit assertions.
+on:
+  pull_request:
+    paths:
+      - 'styles.css'
+      - 'site.js'
+      - 'assets/pranjay.css'
+      - 'assets/home-pranjay.css'
+      - 'assets/mobile-fix.css'
+      - 'scripts/test-header-fit.py'
+      - 'scripts/build-critical.py'
+      - 'Teachers.html'
+      - '*/Teachers.html'
+      - 'index.html'
+      - '*/index.html'
+      - '.github/workflows/header-fit.yml'
+      - 'data/corrections-ledger.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  header:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Chromium
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Header fit, cold/settled/scrolled
+        run: python3 scripts/test-header-fit.py
+      - name: Planted 768 px header must fail the gate
+        run: python3 scripts/test-header-fit.py --plant
