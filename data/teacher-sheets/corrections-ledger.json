@@ -3839,6 +3839,215 @@
    "fixed": false,
    "replaced": false,
    "note": "Host replacement waits for independent review. Valid arithmetic that does not treat the lower bounds as exact is kept. Version 2.6 is a candidate under review; December 29, 2026 approval is Version 2.1 history. The historical Tes listing is removed and is not an active host copy of v2.4, v2.5 or v2.6. Claude Duet NO-GO on 7ad78680: tasks_intro called sourced practice inputs made up; the gate missed an exact-mass Task 2.2 reversion and the short 27M kg homepage stat."
+  },
+  {
+   "id": "MANG-001",
+   "sheet": "Mangroves",
+   "title": "Task 2.2 answer cites absent background wording",
+   "type": "wording",
+   "wrong_value": "Answer cites probabilistic, process-based valuation from original abstract, not worksheet background",
+   "correct_value": "Task 2.2 quotes its actual background: 2-D hydrodynamic analyses coupled with economic models; to estimate; if they were lost.",
+   "first_reported": "Jan 1, 2027 HST; issue #1059 comment 8293882832",
+   "owner": "ChatGPT builder; Chief of Staff independent review and host reconciliation",
+   "wrong_patterns": [
+    "probabilistic, process-based valuation"
+   ],
+   "fixed_patterns": [
+    "2-D hydrodynamic analyses coupled with economic models"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Mangroves.json",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "Mangroves.html",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "assets/teacher-sheets/Mangroves-teacher-sheet.pdf",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    }
+   ],
+   "hosts": {
+    "source": "candidate",
+    "site": "v2.1 live; corrected candidate v2.2 pending review",
+    "Internet Archive": "v2.1 https://archive.org/details/saving-planets-mangroves-teacher-sheet ; verify in-place replacement after clearance",
+    "Zenodo": "v2.1 https://zenodo.org/records/25874674 ; corrected version after clearance only",
+    "Tes": "not listed; no Tes-specific package"
+   },
+   "status": "open"
+  },
+  {
+   "id": "MANG-002",
+   "sheet": "Mangroves",
+   "title": "Task 1.1 discrete lower bound and ratio; Task 2.1 property loss scope",
+   "type": "calculation",
+   "wrong_value": "$11.25 billion described as smallest, at least 17 percent of unknown worldwide total; property damage and people combined",
+   "correct_value": "More than 45 distinct stretches means at least 46. More than $250M each implies total exceeds $11.5B. $11.5B / $65B = 17.6923% of the reference only. Actual global share unknown. Paper Table 1 reports property damage avoided separately from people protected.",
+   "first_reported": "Jan 1, 2027 HST; issue #1059 comment 8293882832",
+   "owner": "ChatGPT builder; Chief of Staff independent review and host reconciliation",
+   "wrong_patterns": [
+    "11[.]25 billion",
+    "at least about 17 percent",
+    "counts damage to property as well as people"
+   ],
+   "fixed_patterns": [
+    "11[.]5 billion",
+    "actual worldwide share cannot be inferred",
+    "estimate of property damage avoided"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Mangroves.json",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "Mangroves.html",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "assets/teacher-sheets/Mangroves-teacher-sheet.pdf",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    }
+   ],
+   "hosts": {
+    "source": "candidate",
+    "site": "v2.1 live; corrected candidate v2.2 pending review",
+    "Internet Archive": "v2.1 https://archive.org/details/saving-planets-mangroves-teacher-sheet ; verify in-place replacement after clearance",
+    "Zenodo": "v2.1 https://zenodo.org/records/25874674 ; corrected version after clearance only",
+    "Tes": "not listed; no Tes-specific package"
+   },
+   "status": "open"
+  },
+  {
+   "id": "TUB-001",
+   "sheet": "Tubbataha_Reefs",
+   "title": "Task 3.1 names incomplete evidence location",
+   "type": "wording",
+   "wrong_value": "Question asks both park sizes in background only",
+   "correct_value": "Question specifies background and data table; UNESCO 96,828 ha and IUCN 130,028 ha are available in those sections.",
+   "first_reported": "Jan 1, 2027 HST; issue #1059 comment 8293955343",
+   "owner": "ChatGPT builder; Chief of Staff independent review and host reconciliation",
+   "wrong_patterns": [
+    "park size are in the background, who"
+   ],
+   "fixed_patterns": [
+    "in the background and data table"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Tubbataha_Reefs.json",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "Tubbataha_Reefs.html",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "assets/teacher-sheets/Tubbataha_Reefs-teacher-sheet.pdf",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    }
+   ],
+   "hosts": {
+    "source": "candidate",
+    "site": "v2.1 live; corrected candidate v2.2 pending review",
+    "Internet Archive": "v2.1 https://archive.org/details/saving-planets-tubbataha-reefs-teacher-sheet ; verify in-place replacement after clearance",
+    "Zenodo": "v2.1 https://zenodo.org/records/25875403 ; corrected version after clearance only",
+    "Tes": "not listed; no Tes-specific package"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SURF-002",
+   "sheet": "Surfrider_Foundation",
+   "title": "Task 3.2 answer absent from background",
+   "type": "wording",
+   "wrong_value": "Answer names reasons not in assigned background",
+   "correct_value": "Background and answers both name conservation involvement, practical lessons, intercepting plastics and policy evidence; students may name any two.",
+   "first_reported": "Jan 1, 2027 HST; issue #1059 comment 8294021561",
+   "owner": "ChatGPT builder; Chief of Staff independent review and host reconciliation",
+   "wrong_patterns": [
+    "bring new people into the community, give hands-on learning"
+   ],
+   "fixed_patterns": [
+    "bring volunteers into coastal conservation"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Surfrider_Foundation.json",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "Surfrider_Foundation.html",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "assets/teacher-sheets/Surfrider_Foundation-teacher-sheet.pdf",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    }
+   ],
+   "hosts": {
+    "source": "candidate",
+    "site": "v2.1 live; corrected candidate v2.2 pending review",
+    "Internet Archive": "v2.1 https://archive.org/details/saving-planets-surfrider-foundation-teacher-sheet ; verify in-place replacement after clearance",
+    "Zenodo": "v2.1 https://zenodo.org/records/25875313 ; corrected version after clearance only",
+    "Tes": "not listed; no Tes-specific package"
+   },
+   "status": "open"
+  },
+  {
+   "id": "SURF-003",
+   "sheet": "Surfrider_Foundation",
+   "title": "Task 2.2 treats model lower bound as actual minimum",
+   "type": "calculation",
+   "wrong_value": "785,132 cataloged items at the smallest; ignores >800,000 and possible rounding",
+   "correct_value": "Assuming exact 25% for practice, 196,283 / 0.25 = 785,132 conditional lower bound only; reported total >800,000 and stated percentage may be rounded.",
+   "first_reported": "Jan 1, 2027 HST; issue #1059 comment 8294021561",
+   "owner": "ChatGPT builder; Chief of Staff independent review and host reconciliation",
+   "wrong_patterns": [
+    "cataloged items at the smallest"
+   ],
+   "fixed_patterns": [
+    "conditional lower bound, not the actual minimum"
+   ],
+   "copies": [
+    {
+     "path": "data/teacher-sheets/en/Surfrider_Foundation.json",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "Surfrider_Foundation.html",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    },
+    {
+     "path": "assets/teacher-sheets/Surfrider_Foundation-teacher-sheet.pdf",
+     "edition": "English candidate v2.2",
+     "status": "corrected locally; pending independent GO, merge, deployment"
+    }
+   ],
+   "hosts": {
+    "source": "candidate",
+    "site": "v2.1 live; corrected candidate v2.2 pending review",
+    "Internet Archive": "v2.1 https://archive.org/details/saving-planets-surfrider-foundation-teacher-sheet ; verify in-place replacement after clearance",
+    "Zenodo": "v2.1 https://zenodo.org/records/25875313 ; corrected version after clearance only",
+    "Tes": "not listed; no Tes-specific package"
+   },
+   "status": "open"
   }
  ]
 }

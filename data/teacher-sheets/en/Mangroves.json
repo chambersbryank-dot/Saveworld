@@ -86,7 +86,7 @@
   "mistakes": [
     "Saying mangroves stop all flooding. The study finds they reduce flood damage and the number of people flooded [2].",
     "Treating $65 billion as money collected or spent. It is a modeled estimate of damages averted [2].",
-    "Dividing $65 billion by 15 million people to get a value \"per person\". The two numbers measure different things, property damage and people flooded [2].",
+    "Dividing $65 billion by 15 million people to get a value \"per person\". The two numbers measure different things: modeled avoided property damage and additional people flooded [2].",
     "Using the carbon numbers for mangroves alone. NOAA gives them for mangroves and salt marshes together [3]."
   ],
   "prereq": "Finding a percent of a number, reading \"more than\" as a lower bound and ranking a list.",
@@ -106,7 +106,7 @@
     [
       "Explain",
       "10",
-      "Read the background together [1][2][3]. Stop on \"exceeding\", \"if they were lost\" and \"estimate\".",
+      "Read the background together [1][2][3]. Stop on \"exceeding\", \"if they were lost\" and \"to estimate\".",
       "Students underline the words that show a number is modeled."
     ],
     [
@@ -176,7 +176,7 @@
     [
       "Task 1: lower bounds and tides",
       [
-        "More than 45 stretches each get more than $250 million a year. What is the smallest total they could add up to, in billions of dollars? What percent of $65 billion is that, at least [2]?",
+        "More than 45 distinct stretches each receive more than $250 million per year. At least 46 stretches meet that threshold. Calculate a strict lower bound for their total in billions of dollars. Compare this bound with the $65 billion reference value (not the unknown exact worldwide total). Can you infer their actual percentage of the worldwide benefit [2]?",
         "At least how many times are most mangroves flooded in a year, and in ten years [1]?",
         "Practice: one acre of tropical forest stores 100 units of carbon. Using \"three to five times more\", what range could an acre of mangroves and salt marsh store [3]?"
       ]
@@ -207,15 +207,15 @@
   "answers": [
     [
       "Task 1",
-      "1. 45 × 250 million = 11,250 million, or $11.25 billion. 11.25 ÷ 65 = 0.173, so at least about 17 percent [2]. 2. Twice a day × 365 days = 730 times a year at least, and 7,300 in ten years [1]. 3. 100 × 3 = 300 and 100 × 5 = 500, so 300 to 500 units [3]."
+      "1. 46 × 250 million = 11,500 million, or $11.5 billion. Because each stretch exceeds $250 million, the total exceeds $11.5 billion. 11.5 ÷ 65 = 0.177 (about 17.7 percent of the $65 billion reference value). The actual worldwide total also exceeds $65 billion, so the actual worldwide share cannot be inferred from these thresholds [2]. 2. Twice a day × 365 days = 730 times a year at least, and 7,300 in ten years [1]. 3. 100 × 3 = 300 and 100 × 5 = 500, so 300 to 500 units [3]."
     ],
     [
       "Task 2",
-      "1. 65,000,000,000 ÷ 15,000,000 = about $4,333. It is not a fair value of a person because the $65 billion counts damage to property as well as people, and the 15 million is the number of extra people flooded, not the people that the money protects [2]. 2. \"estimates\", \"probabilistic, process-based valuation\", and \"if mangroves were lost\" show a model [2]. 3. For example: \"A global model estimates that mangroves reduce flood damage by more than $65 billion a year and that 15 million more people would be flooded each year without them.\" [2]"
+      "1. 65,000,000,000 ÷ 15,000,000 = about $4,333. It is not a fair value of a person because the $65 billion is an estimate of property damage avoided, not a monetary value assigned to people, and the 15 million is the number of extra people flooded, not the people that the money protects [2]. 2. \"2-D hydrodynamic analyses coupled with economic models\", \"to estimate\", and \"if they were lost\" show a model [2]. 3. For example: \"A global model estimates that mangroves reduce flood damage by more than $65 billion a year and that 15 million more people would be flooded each year without them.\" [2]"
     ],
     [
       "Task 3",
-      "1. India [2]. 2. The study measures economic benefit as averted damage to people and property [2]. A likely reason is that a coast with very valuable property can rank high for money even when fewer people live there, but the abstract does not give the reason, so this is reasoning, not a finding. 3. For example: \"NOAA says mangroves and salt marshes together remove carbon at a rate 10 times greater than tropical forests.\" [3]"
+      "1. India [2]. 2. The study reports economic benefit as avoided property damage and reports the number of people protected separately [2]. A likely reason is that a coast with very valuable property can rank high for money even when fewer people live there, but the abstract does not give the reason, so this is reasoning, not a finding. 3. For example: \"NOAA says mangroves and salt marshes together remove carbon at a rate 10 times greater than tropical forests.\" [3]"
     ],
     [
       "Exit task (strong answer)",
@@ -250,7 +250,7 @@
     "rows": [
       [
         "Lower bounds and tides",
-        "$11.25 billion, at least 17 percent, 730 and 7,300 and 300 to 500 correct.",
+        "More than $11.5 billion; about 17.7 percent of the reference value only (actual worldwide share unknown); 730 and 7,300 and 300 to 500 correct.",
         "One slip.",
         "Method missing."
       ],
@@ -310,19 +310,19 @@
       "What is a \"mangrove\" forest?",
       "NOAA National Ocean Service",
       "https://oceanservice.noaa.gov/facts/mangroves.html",
-      "Facts quoted factually; page read December 6, 2026"
+      "Facts quoted factually; page read January 1, 2027"
     ],
     [
       "The Global Flood Protection Benefits of Mangroves (Scientific Reports, 2020)",
       "Menéndez and colleagues",
       "https://doi.org/10.1038/s41598-020-61136-6",
-      "Abstract read through Europe PMC; figures quoted factually"
+      "Abstract and Table 1 checked January 1, 2027 (PubMed PMID 32157114 and publisher paper); figures reported factually."
     ],
     [
       "Blue Carbon",
       "NOAA Office for Coastal Management",
       "https://coast.noaa.gov/states/fast-facts/blue-carbon.html",
-      "One fact quoted factually; page read December 6, 2026"
+      "One fact quoted factually; page read January 1, 2027"
     ],
     [
       "MS-ESS3-2 Earth and Human Activity",
@@ -355,10 +355,10 @@
       "Mangroves.html"
     ]
   ],
-  "further": "For teachers: sources [1] and [3] are NOAA pages and source [2] is a peer-reviewed paper used through its abstract. The paper's dollar and people numbers are model estimates for the world, not measurements. Task 2 shows why dividing one by the other is not meaningful. NOAA's carbon facts group mangroves and salt marshes together, so the sheet does not give a number for mangroves alone.",
+  "further": "For teachers: sources [1] and [3] are NOAA pages and source [2] is a peer-reviewed paper used through its abstract. The paper’s dollar and people numbers are model estimates for the world, not measurements. Table 1 reports avoided property damage separately from affected people. Task 1 uses the rounded $65 billion reference only; dividing two lower bounds does not establish a worldwide share. Task 2 shows why dividing one by the other is not meaningful. NOAA's carbon facts group mangroves and salt marshes together, so the sheet does not give a number for mangroves alone.",
   "page": "Mangroves.html",
-  "version": "2.1",
-  "sources_checked": "December 6, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "review_required": [
@@ -366,24 +366,23 @@
     "curriculum",
     "founder"
   ],
-  "review": {
-    "fact_check": {
+  "review": {},
+  "review_history": [
+    {
+      "version": "2.1",
       "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "who": "SI tools",
+      "notes": "Checklist approval applies to Version 2.1 only."
     },
-    "curriculum": {
+    {
+      "version": "2.1",
       "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
-    },
-    "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
-    },
-    "founder_review": {
       "who": "Founder",
-      "date": "December 29, 2026",
-      "notes": "No changes requested."
+      "notes": "No changes requested for Version 2.1; not approval of this revision."
     }
-  },
-  "released_pdf_sha256": "1bf1bc2457a8cfc36d58dec57dd7a5eb0b76a7b12f3590dafc66e0040de6cfa5"
+  ],
+  "candidate_status": {
+    "status": "candidate under review",
+    "display": "Candidate under review. Not cleared or released. December 29, 2026 checklist approval applies to Version 2.1 only."
+  }
 }
