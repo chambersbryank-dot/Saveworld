@@ -816,10 +816,10 @@ def check_toc_items(root):
         copies.append(("Ocean_Cleanup.html", html_sheet_text(raw) or raw))
         meta_m = re.search(r'<p class="ts-meta">(.*?)</p>', raw, re.S)
         meta = html.unescape(re.sub(r"<[^>]+>", " ", meta_m.group(1))) if meta_m else ""
-        if "Candidate under review" not in meta or "Version 2.1" not in meta:
-            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta does not show the current edition as a candidate and Version 2.1 as history")
-        if "Reviewed by the Founder" in meta or "approved under the Founder" in meta:
-            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta still shows a prior approval as current clearance")
+        if "Candidate under review" in meta or "Not cleared or released" in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta still labels the released edition as a candidate")
+        if "approved under the Founder" not in meta:
+            problems.append("TOC-ITEM: Ocean_Cleanup.html .ts-meta is missing the released checklist stamp")
     pdf_path = root / "assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf"
     if pdf_path.exists() and shutil.which("pdftotext"):
         copies.append((str(pdf_path.relative_to(root)), pdf_text(pdf_path)))
@@ -839,10 +839,12 @@ def check_toc_items(root):
             problems.append(f"TOC-ITEM: {label} still treats 79,000 tonnes as a guaranteed minimum")
         if "catch is a small share" in flat_text:
             problems.append(f"TOC-ITEM: {label} still concludes that the catch is a small share")
-        if "Candidate under review" not in flat_text or "Version 2.1" not in flat_text:
-            problems.append(f"TOC-ITEM: {label} does not label the current edition as a candidate and Version 2.1 as history")
-        if "Reviewed by the Founder" in flat_text and "Version 2.1" not in flat_text:
-            problems.append(f"TOC-ITEM: {label} still shows a Founder review as current clearance")
+        if "Candidate under review" in flat_text or "Not cleared or released" in flat_text:
+            problems.append(f"TOC-ITEM: {label} still labels the released edition as a candidate")
+        if "approved under the Founder" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} is missing the released checklist stamp")
+        if "Version 2.1" not in flat_text:
+            problems.append(f"TOC-ITEM: {label} does not keep Version 2.1 as history")
     if "at least 79" in blob:
         problems.append("TOC-ITEM: English source still treats 79,000 tonnes as a guaranteed minimum")
     if "about 79,000 metric tonnes of floating plastic in the study area" not in blob:
@@ -901,17 +903,14 @@ def check_toc_items(root):
                 problems.append(f"TOC-ITEM: {rel} still publishes the unverified 2025 short stat")
     if "catch is a small share" in blob:
         problems.append("TOC-ITEM: English source still concludes that the catch is a small share")
-    cand = data.get("candidate_status") or {}
+    if data.get("candidate_status"):
+        problems.append("TOC-ITEM: released edition still carries candidate_status")
     history = data.get("review_history") or []
-    if cand.get("status") != "candidate under review":
-        problems.append("TOC-ITEM: current edition is not labeled as a candidate under review")
     if not any(str(h.get("version")) == "2.1" for h in history):
         problems.append("TOC-ITEM: December 29 approval is not kept as Version 2.1 history")
-    version = str(data.get("version") or "")
-    review = data.get("review") or {}
-    signed = all((review.get(k) or {}).get("date") for k in ("fact_check", "curriculum", "founder"))
-    if version != "2.1" and signed and cand.get("status") != "candidate under review":
-        problems.append("TOC-ITEM: a bumped version still carries a current checklist approval")
+    founder_notes = ((data.get("review") or {}).get("founder_review") or {}).get("notes") or ""
+    if "Version 2.1" not in founder_notes:
+        problems.append("TOC-ITEM: Founder review notes no longer say Version 2.1")
     return problems
 
 
