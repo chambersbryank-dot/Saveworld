@@ -557,6 +557,16 @@ class PlantedStaleValueFails(unittest.TestCase):
                  "multiyear mapped footprint >50 (single-year peak 14.9)", "historic maximum over 50", "KELP-002"),
                 ("Tsunami_Early_Warning", "data/teacher-sheets/en/Tsunami_Early_Warning.json",
                  "first row reaching 1 cm or more (1.3 cm at 75 s)", "Highlight the 1 cm row in the table.", "TSU-002"),
+                ("GLOBE_Program", "data/teacher-sheets/en/GLOBE_Program.json",
+                 "within 15 minutes", "same place at the same moment", "GLOBE-001"),
+                ("ISS_Water_Recovery", "data/teacher-sheets/en/ISS_Water_Recovery.json",
+                 "sends that distillate to the Water Processor Assembly", "turns urine directly into drinkable water", "ISS-001"),
+                ("ISS_Water_Recovery", "data/teacher-sheets/en/ISS_Water_Recovery.json",
+                 "175.2 gallons saved by going from 94 to 98 percent", "omitted answer", "ISS-001"),
+                ("Seagrass", "data/teacher-sheets/en/Seagrass.json",
+                 "Waycott et al., 2009", "about 7 percent of the world's seagrasses are lost each year [1]", "SEAGRASS-001"),
+                ("Mote_Marine_Laboratory", "Mote_Marine_Laboratory.html",
+                 "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026.", "Reviewed by the Founder, December 29, 2026. Checked against", "MOTE-002"),
             ]
             for sheet, rel, good, bad, eid in plants:
                 p = td / rel
@@ -648,6 +658,67 @@ class LocalizedEditions(unittest.TestCase):
             n = int(sentence[sentence.rindex("[") + 1:-1])
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
+
+
+
+class ReleaseHashAndDateIntegrity(unittest.TestCase):
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
+        ts_v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ts_v2)
+        sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        sample["date_published"] = "December 6, 2026"
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("GLOBE_Program.html", sample, "<title>GLOBE</title>")
+        self.assertEqual(lr["datePublished"], "2026-12-06")
+        self.assertEqual(lr["dateModified"], "2027-01-01")
+        # Planted regression: removing date_published falls back to sources_checked (must differ from Dec 6)
+        planted = dict(sample)
+        planted.pop("date_published", None)
+        lr_planted = ts_v2.learning_resource("GLOBE_Program.html", planted, "<title>GLOBE</title>")
+        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+
+    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
+        import hashlib, tempfile, shutil
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            # Planted stale hash must fail check_release_hash_sync
+            probs = tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
+            # Syncing repairs the hash and passes
+            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
+            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
+            self.assertEqual(tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp), [])
+
+    def test_pr1072_ten_sheets_release_hash_and_date_published_preserved(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        sheets_10 = [
+            ("Cabo_Pulmo", "2026-12-06", "2027-01-01"),
+            ("Coral_Restoration_Foundation", "2026-12-06", "2027-01-01"),
+            ("GLOBE_Program", "2026-12-18", "2027-01-01"),
+            ("ISS_Water_Recovery", "2026-12-18", "2027-01-01"),
+            ("Kelp_Forests", "2026-12-06", "2027-01-01"),
+            ("Mote_Marine_Laboratory", "2026-12-06", "2026-12-06"),
+            ("Rare_Fish_Forever", "2026-12-06", "2027-01-01"),
+            ("Salt_Marshes", "2026-12-06", "2027-01-01"),
+            ("Seagrass", "2026-12-06", "2027-01-01"),
+            ("Tsunami_Early_Warning", "2026-12-06", "2027-01-01"),
+        ]
+        self.assertEqual(tsr.check_release_hash_sync([f"{s}.html" for s, _, _ in sheets_10], root=ROOT), [])
+        for s, exp_pub, exp_mod in sheets_10:
+            html_text = (ROOT / f"{s}.html").read_text(encoding="utf-8")
+            self.assertIn(f'"datePublished": "{exp_pub}"', html_text, f"{s}.html lost original datePublished {exp_pub}")
+            self.assertIn(f'"dateModified": "{exp_mod}"', html_text, f"{s}.html missing dateModified {exp_mod}")
 
 if __name__ == "__main__":
     unittest.main()

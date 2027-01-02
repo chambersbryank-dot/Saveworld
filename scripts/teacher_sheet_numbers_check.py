@@ -399,12 +399,15 @@ def rx(p):
 def ledger_hits(entry, copies):
     wrong = [rx(p) for p in entry.get("wrong_patterns", [])]
     fixed = [rx(p) for p in entry.get("fixed_patterns", [])]
+    required = [rx(p) for p in entry.get("required_patterns", [])]
     rows = []
     for c in copies:
         if c.sheet != entry["sheet"] or c.kind == "missing-ref":
             continue
         w = [m.group(0) for p in wrong for m in p.finditer(c.text)]
         f = [m.group(0) for p in fixed for m in p.finditer(c.text)]
+        missing_req = ([p.pattern for p in required if not p.search(c.text)]
+                       if (required and c.kind == entry.get("required_patterns_kind", "json") and c.lang == "en" and c.where == "main") else [])
         if c.lang == "ar" and not w:
             # pdftotext puts stray spaces inside Arabic words; match Arabic patterns without spaces.
             tw = c.text.replace(" ", "")
@@ -415,12 +418,15 @@ def ledger_hits(entry, copies):
                      for m in [re.search(p.pattern.replace(" ", ""), tw, re.I)] if m]
         if w:
             state = "wrong value present"
+        elif missing_req:
+            state = "missing required pattern"
         elif f:
             state = "fixed value present"
         else:
             state = "neither value found"
+        ex = w[0] if w else (missing_req[0] if missing_req else (f[0] if f else ""))
         rows.append({"copy": c.id, "edition": c.edition, "state": state,
-                     "wrong_hits": len(w), "fixed_hits": len(f), "example": (w[0] if w else (f[0] if f else ""))})
+                     "wrong_hits": len(w) + len(missing_req), "fixed_hits": len(f), "example": ex})
     return rows
 
 
@@ -1068,7 +1074,7 @@ def run(root, args):
     ledger_summary = []
     for e in ledger["entries"]:
         rows = ledger_hits(e, copies)
-        bad = [r for r in rows if r["state"] == "wrong value present"]
+        bad = [r for r in rows if r["state"] in ("wrong value present", "missing required pattern")]
         status = e.get("status", "open")
         ledger_summary.append((e, rows, bad))
         flag = "OPEN" if bad and status != "closed" else ("clear" if not bad else "closed-but-present")

@@ -3879,7 +3879,16 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "900 m by 900 m square",
+        "within 15 minutes"
+      ]
     },
     {
       "id": "ISS-001",
@@ -3890,7 +3899,10 @@
       "title": "Clarify UPA vacuum distillate goes to WPA for final treatment; add 99% challenge answer",
       "wrong_value": "Urine Processor Assembly recovers water from urine by vacuum distillation (without noting WPA final treatment); no challenge answer",
       "correct_value": "UPA sends vacuum distillate to WPA for final treatment into potable water; challenge answer added (43.8 gal lost at 99%, saving 43.8 gal vs 175.2 gal from 94->98%).",
-      "wrong_patterns": [],
+      "wrong_patterns": [
+        "turns urine directly into drinkable water",
+        "99 percent saves 175.2 gallons"
+      ],
       "fixed_patterns": [
         "sends that distillate to the Water Processor Assembly",
         "43.8 gallons"
@@ -3917,7 +3929,16 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "175.2 gallons saved by going from 94 to 98 percent",
+        "sends that distillate to the Water Processor Assembly"
+      ]
     },
     {
       "id": "RARE-001",
@@ -3952,7 +3973,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "SALT-001",
@@ -3987,7 +4013,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "SEAGRASS-001",
@@ -3999,7 +4030,7 @@
       "wrong_value": "7% of world seagrasses lost each year as current discrete loss without 2006 cutoff or log-rate distinction",
       "correct_value": "Waycott et al. (2009, PNAS; observations through 2006) site-median logarithmic loss ln(At/A0)/t = -7%/yr (exp(-0.07)=0.9324, 10-yr 0.4966, half-life 9.90 yr) vs classroom discrete toy model (0.93^10=0.484, half-life 9.55 yr).",
       "wrong_patterns": [
-        "about 7 percent of the world's seagrasses are lost each year [1]"
+        "about 7 percent of the world's seagrasses are lost each year"
       ],
       "fixed_patterns": [
         "Waycott et al., 2009",
@@ -4019,7 +4050,16 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "Waycott et al., 2009",
+        "9.90 years"
+      ]
     },
     {
       "id": "MOTE-002",
@@ -4050,7 +4090,16 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "required_patterns": [
+        "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026."
+      ],
+      "required_patterns_kind": "html"
     },
     {
       "id": "CABO-002",
@@ -4084,7 +4133,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "KELP-002",
@@ -4117,7 +4171,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "TSU-002",
@@ -4151,7 +4210,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     },
     {
       "id": "CRF-002",
@@ -4184,7 +4248,12 @@
           "status": "fixed"
         }
       ],
-      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail"
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1059_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     }
   ]
 }

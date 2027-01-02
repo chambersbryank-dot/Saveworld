@@ -264,7 +264,11 @@ async def build(pages, variant='web'):
             except TypeError: await pg.pdf(**kw)
             if layer:
                 await stamp_footer(pg, out, d)
-            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant); print('pdf', out)
+            os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant)
+            if variant == 'web':
+                from teacher_sheet_release import sync_released_pdf_sha256
+                sync_released_pdf_sha256(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', out)
+            print('pdf', out)
         await b.close()
 if __name__ == '__main__':
     args = sys.argv[1:]

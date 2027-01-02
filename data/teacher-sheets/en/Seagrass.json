@@ -160,17 +160,17 @@
         "[2]"
       ],
       [
-        "Seagrass loss rate since 1980",
+        "Seagrass loss rate, 1980–2006 (historical)",
         "110 km² a year",
         "[3]"
       ],
       [
-        "Known seagrass area gone since 1879",
+        "Known seagrass area gone, 1879–2006 (historical)",
         "29 percent",
         "[3]"
       ],
       [
-        "Median yearly decline: before 1940, and since 1990",
+        "Median yearly decline (historical through 2006): before 1940, and 1990–2006",
         "0.9 percent, and 7 percent",
         "[3]"
       ]
@@ -191,7 +191,7 @@
         "Practice: start with 100 square kilometers of meadow and lose 7 percent of what is left each year. Make a table for years 1, 2, 5 and 10.",
         "Now try the wrong way: lose 7 percent of the original 100 each year. How much is left after 10 years? How different is it?",
         "About how many years until half is gone at 7 percent a year? Use your table.",
-        "The paper reports a loss of 110 km² a year since 1980. At that rate, how much area is lost in 10 years? Why is this a different kind of rate from \"7 percent a year\"?"
+        "The paper reports a historical loss of 110 km² a year from 1980 through 2006. At that rate, how much area is lost in 10 years? Why is this a different kind of rate from \"7 percent a year\"?"
       ]
     ],
     [
@@ -328,7 +328,7 @@
       "Accelerating loss of seagrasses across the globe threatens coastal ecosystems (PNAS, 2009)",
       "Waycott and colleagues",
       "https://doi.org/10.1073/pnas.0905620106",
-      "Abstract read through Europe PMC; figures quoted factually"
+      "PNAS 2009 open-access text and Methods checked; historical figures (through 2006) and logarithmic rate quoted factually"
     ],
     [
       "MS-LS2-4 Ecosystems: Interactions, Energy, and Dynamics",
@@ -361,7 +361,7 @@
       "Seagrass.html"
     ]
   ],
-  "further": "For teachers: source [3] is a scientific paper and this sheet used only its abstract, because the full text did not load when the sheet was checked. NOAA's blue carbon page and this paper both describe a 215-study assessment and a 7 percent yearly loss, so they appear to be the same work, but the NOAA page does not name the paper. The paper's rate is a median across study sites, so treat \"7 percent a year\" as a typical site rate rather than an exact global figure.",
+  "further": "For teachers: source [3] (Waycott et al., 2009, PNAS) analyzes 215 studies through 2006 and calculates site decline using a continuous logarithmic rate (exp(−0.07t)). NOAA's blue carbon page and this paper both describe a 215-study assessment and a 7 percent yearly loss, so they appear to be the same work, though the NOAA page does not name the paper. Because the paper's rate is a historical site median through 2006, treat \"7 percent a year\" as a typical historical site rate rather than a current global discrete figure.",
   "page": "Seagrass.html",
   "version": "2.2",
   "sources_checked": "January 1, 2027",
@@ -392,7 +392,7 @@
       "version": "2.1"
     }
   },
-  "released_pdf_sha256": "7cd0cf50df7e18ad1406aa07047a650ffbc06894a3db353004f63c4b933d345d",
+  "released_pdf_sha256": "feec08af052841859d2db397026f00b7dee051c89ec1eab939699bb4e2cd6a9e",
   "review_history": [
     {
       "version": "2.1",
@@ -400,5 +400,6 @@
       "who": "SI tools",
       "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
     }
-  ]
+  ],
+  "date_published": "December 6, 2026"
 }
