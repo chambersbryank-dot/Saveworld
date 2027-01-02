@@ -548,7 +548,7 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
 
             text = src.read_text(encoding="utf-8")
-            fixed = "Mean 30-day octopus fishery income (28 closure events)"
+            fixed = "Mean 30-day octopus fishery income (28 closure events, PPP 2011 int'l $)"
             self.assertIn(fixed, text)
             src.write_text(text.replace(fixed, "Modeled octopus closure net earnings (28 closures)"), encoding="utf-8")
             after = self.run_gate(td, "--sheet", "Blue_Ventures")
@@ -581,19 +581,35 @@ class PlantedStaleValueFails(unittest.TestCase):
 
     def test_pr1068_semantic_previews_and_planted_defects_fail(self):
         """PR #1068: semantic previews contain only student pages (en/es/it) and planted BV/GFW/ICC/BOP defects fail the strict gate."""
-        import sys
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import build_student_previews as bsp
-        from pypdf import PdfReader
-
-        # 1. Verify all 9 semantic student-page previews exclude teacher-only markers & blank pages
-        for src_rel, out_rel in bsp.TARGETS:
-            rd = PdfReader(str(ROOT / out_rel))
-            self.assertGreaterEqual(len(rd.pages), 2, f"{out_rel} should have at least 2 student pages")
-            for idx, page in enumerate(rd.pages):
-                low = " ".join((page.extract_text() or "").split()).lower()
+        forbidden = (
+            "for teachers only", "teacher only.", "solo para docentes", "solo para el profesorado",
+            "solo per docenti", "solo per l’insegnante", "solo per l'insegnante",
+            "answer key", "clave de respuestas", "chiave delle risposte",
+            "how to assess it", "cómo evaluarlo", "come valutarlo",
+            "support, challenge and access", "apoyo, reto y accesibilidad", "supporto, sfida e accessibilità",
+            "optional hands-on extension", "extensión práctica opcional", "estensione pratica facoltativa",
+            "teacher background", "common mistakes and how to fix them",
+            "errores frecuentes y cómo corregirlos", "errori comuni e come correggerli",
+        )
+        previews = [
+            "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+            "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+            "docs/tes/preview/international-coastal-cleanup-preview-student-pages.pdf",
+            "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+            "docs/tes/preview/billion-oyster-project-preview-student-pages.pdf",
+            "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/billion-oyster-project-preview-student-pages-it.pdf",
+        ]
+        for out_rel in previews:
+            txt = subprocess.run(["pdftotext", str(ROOT / out_rel), "-"], check=True, capture_output=True, text=True).stdout
+            pages = [p for p in txt.split("") if p.strip()]
+            self.assertGreaterEqual(len(pages), 2, f"{out_rel} should have at least 2 student pages")
+            for idx, pg in enumerate(pages):
+                low = " ".join(pg.split()).lower()
                 self.assertGreater(len(low), 40, f"{out_rel} page {idx+1} is blank")
-                for marker in bsp.FORBIDDEN_TEACHER_MARKERS:
+                for marker in forbidden:
                     self.assertNotIn(marker, low, f"{out_rel} page {idx+1} leaked teacher marker: {marker}")
 
         # 2. Plant defects in GFW, ICC, and BOP and assert strict gate fails
