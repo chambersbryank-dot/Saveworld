@@ -3846,7 +3846,7 @@
       "type": "wording",
       "title": "Data table labels the +132% mean octopus fishery income as modeled closure net earnings",
       "wrong_value": "Data table row: Modeled octopus closure net earnings (28 closures) | +132%",
-      "correct_value": "Mean 30-day octopus fishery income across 28 examined closure events (not 36 closures) rose from $597 to $1,407 in PPP-adjusted 2011 international dollars (+136% in Results §3.2; +132% in abstract). 17 independent no-ban control sites vs 19 regional-ban closures showed no statistically significant change at controls, strengthening inference without proving exclusive causation. Version bumped to 2.2 with Dec 29 v2.1 approval preserved as history.",
+      "correct_value": "Mean 30-day octopus fishery income across 28 examined closure events (not 36 closures) rose from $597 to $1,407 in PPP-adjusted 2011 international dollars (+136% in Results §3.2; +132% in abstract). Of 36 focal closures, 17 were independent of a regional shutdown and 19 extended one; each focal closure was matched to a comparable control. In the income subset n=28, 14 were no-ban and 14 were ban. No-ban controls did not significantly change (p = 0.25); ban controls increased (+88%, p = 0.043). Observational inference only; not exclusive causation.",
       "derivation": {
         "inputs": {
           "mean_before": 597,
@@ -3920,12 +3920,19 @@
       "type": "factual",
       "title": "72-76% denominator is industrial vessel detections (2017-2021 sampled/modeled AIS), not unique hulls; ES/IT localization and semantic student previews",
       "wrong_value": "Published 72-76% over unique industrial fishing vessels and hypothetical 200/500 vessels; conflated GPS with public AIS; ES/IT PDFs had English chrome and non-semantic previews.",
-      "correct_value": "Paolo et al. (2024) calculates 72-76% over industrial fishing vessel detections (2017-2021 sampled/modeled activity, not unique hulls), distinguishing private GPS from public AIS reporting. ES/IT PDFs localized with localized_edition=true and previews selected semantically.",
+      "correct_value": "Paolo et al. (2024) calculates 72-76% over industrial fishing vessel detections (2017-2021 sampled/modeled activity, not unique hulls). Publicly broadcast AIS carries onboard GPS positions; the teaching distinction is absence of a publicly accessible AIS report, not GPS inactivity. ES/IT PDFs localized with localized_edition=true and previews selected semantically.",
       "wrong_patterns": [
         "a port region has 200 industrial fishing vessels",
         "If a practice survey found 500 vessels",
         "200 barcos pesqueros industriales",
-        "200 pescherecci industriali"
+        "200 pescherecci industriali",
+        "Fishing vessels found: Asia and Europe, per 10",
+        "how a boat can be seen without a GPS signal",
+        "Buques pesqueros detectados en Asia y Europa, de cada 10",
+        "cómo detectar un barco sin GPS",
+        "Ogni 10 pescherecci individuati, 7 erano in Asia",
+        "come vedere una barca senza segnale GPS",
+        "segnale GPS privato di bordo"
       ],
       "fixed_patterns": [
         "200 industrial fishing vessel detections",
@@ -3998,7 +4005,11 @@
       "wrong_patterns": [
         "Only the 35-year scenario is made up for practice.",
         "Solo el supuesto de 35 años es un dato inventado para practicar.",
-        "Solo l’ipotesi dei 35 anni è un dato inventato per esercitarsi."
+        "Solo l’ipotesi dei 35 anni è un dato inventato per esercitarsi.",
+        "Tu respuesta a la pregunta 2 de la tarea 1 es un total de varios años",
+        "La risposta alla domanda 2 del Compito 1 è un totale pluriennale",
+        "el 80 % del plástico que los ríos transportan al océano",
+        "l’80% della plastica trasportata in mare dai fiumi"
       ],
       "fixed_patterns": [
         "lower reference thresholds",
@@ -4069,7 +4080,10 @@
       "wrong_value": "ES/IT PDFs printed unverified 'Reviewed by a person' stamp; 225M/yr lacked net-vs-gross mortality caveat; narrative did not distinguish 2026 impact report indicators from Dec 6 homepage snapshot.",
       "correct_value": "Narrative dates Dec 6, 2026 homepage snapshot (48 species, 3.2M lb) alongside 2026 impact report (66 species, 3.35M lb, 19.58 cumulative acres); 225M/yr is explicitly net average increase; ES/IT PDFs rebuilt with SI checklist stamp and localized chrome.",
       "wrong_patterns": [
-        "Reviewed by a person: fact check, curriculum review and Founder approval"
+        "Reviewed by a person: fact check, curriculum review and Founder approval",
+        "19,58 acres acumulados de arrecife \\(el informe",
+        "especies\\)s restaurados solo en 2026",
+        "especies\\)s en total"
       ],
       "fixed_patterns": [
         "66 marine species",

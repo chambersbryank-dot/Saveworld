@@ -49,7 +49,7 @@
     ],
     [
       "Che cosa ha fatto lo studio",
-      "Global Fishing Watch ha guidato lo studio con ricercatori di University of Wisconsin-Madison, Duke University, UC Santa Barbara e SkyTruth. Il gruppo ha unito immagini satellitari, dati pubblici di tracciamento AIS (distinti dal segnale GPS privato di bordo) e modelli di apprendimento profondo per mappare imbarcazioni industriali e strutture energetiche in mare nelle acque costiere dal 2017 al 2021 [1][2]. Ha analizzato 2 milioni di gigabyte di immagini satellitari nelle acque di sei continenti, dove si concentra oltre tre quarti dell’attività industriale [2]."
+      "Global Fishing Watch ha guidato lo studio con ricercatori di University of Wisconsin-Madison, Duke University, UC Santa Barbara e SkyTruth. Il gruppo ha unito immagini satellitari, dati pubblici di tracciamento AIS (che trasmettono posizioni GPS di bordo, non un sostituto privato rispetto al GPS pubblico) e modelli di apprendimento profondo per mappare imbarcazioni industriali e strutture energetiche in mare nelle acque costiere dal 2017 al 2021 [1][2]. Ha analizzato 2 milioni di gigabyte di immagini satellitari nelle acque di sei continenti, dove si concentra oltre tre quarti dell’attività industriale [2]."
     ],
     [
       "I risultati",
@@ -110,8 +110,8 @@
     [
       "Spiegare",
       "10",
-      "Presentate gruppo e studio [1][2][3]. Distinguete segnali GPS e immagini satellitari.",
-      "Spiegano con parole loro come vedere una barca senza segnale GPS."
+      "Presentate gruppo e studio [1][2][3]. Distinguete i rapporti AIS di accesso pubblico e le immagini satellitari.",
+      "Spiegano con parole loro come vedere una barca che non ha un rapporto AIS di accesso pubblico."
     ],
     [
       "Approfondire",
@@ -130,7 +130,7 @@
     "Stampate le pagine A e B per tutti, o proiettatele. Tenete le soluzioni da parte finché non hanno finito.",
     "Aprite una volta il riassunto dell’articolo e il comunicato [1][2]."
   ],
-  "short": "In 30 minuti: Compito 1 e compito finale. In due lezioni: nella seconda, fate preparare un cartellone su come un satellite possa trovare una barca senza segnale GPS.",
+  "short": "In 30 minuti: Compito 1 e compito finale. In due lezioni: nella seconda, fate preparare un cartellone su come un satellite possa trovare una barca senza un rapporto AIS di accesso pubblico.",
   "support": [
     [
       "Ha bisogno di più supporto",
@@ -276,7 +276,7 @@
             ],
             "rows": [
               [
-                "Pescherecci industriali non monitorati pubblicamente",
+                "Rilevamenti di pescherecci industriali non monitorati pubblicamente (2017–2021)",
                 "72–76% (circa 75%)",
                 "[1][2]"
               ],
@@ -291,7 +291,7 @@
                 "[1][2]"
               ],
               [
-                "Pescherecci individuati in Asia e in Europa, ogni 10",
+                "Rilevamenti di pescherecci in Asia e in Europa, ogni 10",
                 "7 in Asia, 1 in Europa",
                 "[2]"
               ],
@@ -322,7 +322,7 @@
         },
         {
           "ol": [
-            "Ogni 10 pescherecci individuati, 7 erano in Asia e 1 in Europa. Se in un’indagine di esercizio ne trovassi 500, quanti ne prevedresti in ciascuna zona? Quante volte sono più numerosi in Asia?",
+            "Ogni 10 rilevamenti di pescherecci, 7 erano in Asia e 1 in Europa. Se in un’indagine di esercizio registrassi 500 rilevamenti di pescherecci, quanti ne prevedresti in ciascuna zona? Quante volte sono più numerosi in Asia?",
             "Esercizio: prima della pandemia la pesca era a 100 unità. Poi è calata del 12%. A quanto è scesa? Se nel 2021 fosse risalita solo a 94, di quale percentuale sarebbe rimasta sotto il livello iniziale?",
             "Il calo è stato dell’8% in Cina e del 14% altrove. Perché è plausibile un calo mondiale del 12%? Avrebbe potuto essere del 22%?"
           ]
@@ -454,5 +454,5 @@
   ],
   "localized_edition": true,
   "translated_from_source_version": "2.2",
-  "translated_from_source_sha256": "44dc01e6cb28c578c9cb91dac3e30dad0393ca266d8e8108eeb2c94be12ed9f1"
+  "translated_from_source_sha256": "8cc64a9176b9e9634e75cdce2cbf2c48bd348b5983e555880d192c0402d17037"
 }

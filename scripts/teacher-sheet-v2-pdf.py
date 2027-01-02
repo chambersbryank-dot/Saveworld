@@ -266,8 +266,8 @@ async def build(pages, variant='web'):
                 await stamp_footer(pg, out, d)
             os.unlink(tmp); stamp(out, d); check_pdf(out, d, 'tes' if variant in ('tes', 'ar', 'it', 'es') else variant)
             if variant == 'web':
-                from teacher_sheet_release import sync_released_pdf_sha256
-                sync_released_pdf_sha256(f'data/teacher-sheets/en/{page.replace(".html", "")}.json', out)
+                # Routine builds must not rewrite released_pdf_sha256.
+                pass
             print('pdf', out)
         await b.close()
 if __name__ == '__main__':

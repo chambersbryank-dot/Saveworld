@@ -653,8 +653,113 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertNotEqual(after_bop.returncode, 0, after_bop.stdout[-1500:])
             self.assertIn("BOP-002", after_bop.stdout)
             bop.write_text(bop_orig, encoding="utf-8")
+
+            # Locale-bound plants of the cycle-2 remaining fields
+            plants = [
+                ("data/teacher-sheets/es/Global_Fishing_Watch.json", "Global_Fishing_Watch",
+                 "Detecciones de buques pesqueros en Asia y Europa, de cada 10",
+                 "Buques pesqueros detectados en Asia y Europa, de cada 10", "GFW-002"),
+                ("data/teacher-sheets/it/Global_Fishing_Watch.json", "Global_Fishing_Watch",
+                 "Rilevamenti di pescherecci industriali non monitorati pubblicamente (2017–2021)",
+                 "Ogni 10 pescherecci individuati, 7 erano in Asia", "GFW-002"),
+                ("data/teacher-sheets/es/International_Coastal_Cleanup.json", "International_Coastal_Cleanup",
+                 "Tu respuesta a la pregunta 2 de la tarea 1 usa el umbral inferior de referencia de 400 millones de libras a lo largo de varios años",
+                 "Tu respuesta a la pregunta 2 de la tarea 1 es un total de varios años", "ICC-002"),
+                ("data/teacher-sheets/it/International_Coastal_Cleanup.json", "International_Coastal_Cleanup",
+                 "La risposta alla domanda 2 del Compito 1 usa la soglia inferiore di riferimento di 400 milioni di libbre su molti anni",
+                 "La risposta alla domanda 2 del Compito 1 è un totale pluriennale", "ICC-002"),
+                ("data/teacher-sheets/es/Billion_Oyster_Project.json", "Billion_Oyster_Project",
+                 "19,58 acres de arrecifes restaurados solo en 2026",
+                 "19,58 acres acumulados de arrecife (el informe de impacto de 2026 recoge además 66 especies y 3,35 millones de libras de conchas; los ejercicios usan la captura fechada del 6 de diciembre de 2026 de la portada: 3,2 millones de libras y 48 especies)s restaurados solo en 2026",
+                 "BOP-002"),
+            ]
+            for rel, sheet, good, bad, code in plants:
+                path = td / rel
+                orig = path.read_text(encoding="utf-8")
+                self.assertIn(good, orig, rel)
+                path.write_text(orig.replace(good, bad, 1), encoding="utf-8")
+                after = self.run_gate(td, "--sheet", sheet)
+                self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                self.assertIn(code, after.stdout)
+                path.write_text(orig, encoding="utf-8")
         finally:
             shutil.rmtree(td)
+
+    def test_pr1068_locale_bound_source_and_artifact_fields(self):
+        """Exact designated fields and rebuilt artifacts, not a sitewide substring."""
+        checks = {
+            "data/teacher-sheets/en/Global_Fishing_Watch.json": [
+                "Fishing vessel detections found: Asia and Europe, per 10",
+                "how a boat can be seen when it has no publicly accessible AIS report",
+            ],
+            "data/teacher-sheets/es/Global_Fishing_Watch.json": [
+                "Detecciones de buques pesqueros en Asia y Europa, de cada 10",
+                "¿cuántas detecciones esperarías en cada región?",
+            ],
+            "data/teacher-sheets/it/Global_Fishing_Watch.json": [
+                "Rilevamenti di pescherecci industriali non monitorati pubblicamente (2017–2021)",
+                "500 rilevamenti di pescherecci",
+            ],
+            "data/teacher-sheets/es/International_Coastal_Cleanup.json": [
+                "umbral inferior de referencia de 400 millones de libras a lo largo de varios años",
+                "macroplásticos fluviales",
+            ],
+            "data/teacher-sheets/it/International_Coastal_Cleanup.json": [
+                "soglia inferiore di riferimento di 400 milioni di libbre su molti anni",
+                "macroplastica fluviale",
+            ],
+            "data/teacher-sheets/es/Billion_Oyster_Project.json": [
+                "19,58 acres de arrecifes restaurados solo en 2026",
+                "19,58 acres de arrecifes restaurados en total [6]",
+            ],
+        }
+        stale = [
+            "Fishing vessels found: Asia and Europe, per 10",
+            "without a GPS signal",
+            "Buques pesqueros detectados en Asia y Europa, de cada 10",
+            "Ogni 10 pescherecci individuati, 7 erano in Asia",
+            "es un total de varios años",
+            "è un totale pluriennale",
+            "especies)s restaurados",
+            "señal GPS privado",
+            "segnale GPS privato",
+        ]
+        for rel, needles in checks.items():
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            for needle in needles:
+                self.assertIn(needle, text, f"{rel} missing {needle}")
+            for bad in stale:
+                self.assertNotIn(bad, text, f"{rel} still has {bad}")
+        artifacts = [
+            "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.pdf",
+            "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+            "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+            "docs/tes/international-coastal-cleanup-plastic-data-lesson.pdf",
+            "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+            "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+            "docs/tes/billion-oyster-project-reef-restoration.pdf",
+            "docs/tes/es/billion-oyster-project-reef-restoration-es.pdf",
+            "docs/tes/it/billion-oyster-project-reef-restoration-it.pdf",
+            "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+            "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+            "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+            "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+        ]
+        for rel in artifacts:
+            txt = subprocess.run(["pdftotext", str(ROOT / rel), "-"], check=True, capture_output=True, text=True).stdout
+            for bad in stale:
+                self.assertNotIn(bad, txt, f"{rel} still has {bad}")
+        # Positive artifact checks for the corrected designated fields
+        def flat(rel):
+            txt = subprocess.run(["pdftotext", str(ROOT / rel), "-"], check=True, capture_output=True, text=True).stdout
+            return " ".join(txt.split())
+        self.assertIn("Detecciones de buques pesqueros en Asia y Europa", flat("docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf"))
+        self.assertIn("Rilevamenti di pescherecci industriali non monitorati pubblicamente", flat("docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf"))
+        self.assertIn("umbral inferior de referencia", flat("docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf"))
+        self.assertIn("soglia inferiore di riferimento", flat("docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf"))
+        self.assertIn("19,58 acres de arrecifes restaurados solo en 2026", flat("docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf"))
 
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
@@ -768,20 +873,20 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
             probs = tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp)
             self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
-            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
-            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
-            self.assertEqual(tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp), [])
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            after = json.loads(src.read_text(encoding="utf-8"))
+            self.assertEqual(after.get("released_pdf_sha256"), json.loads((ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json").read_text(encoding="utf-8")).get("released_pdf_sha256"))
+            self.assertTrue(tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp))
 
-    def test_pr1068_four_en_site_pdfs_match_source_release_hash(self):
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import teacher_sheet_release as tsr
-        pages = [
-            "Blue_Ventures.html",
-            "Global_Fishing_Watch.html",
-            "International_Coastal_Cleanup.html",
-            "Billion_Oyster_Project.html",
-        ]
-        self.assertEqual(tsr.check_release_hash_sync(pages, root=ROOT), [])
+    def test_pr1068_rebuilt_pdfs_do_not_inherit_old_release_hash(self):
+        import hashlib
+        for stem in ("Global_Fishing_Watch", "International_Coastal_Cleanup", "Billion_Oyster_Project"):
+            src = json.loads((ROOT / f"data/teacher-sheets/en/{stem}.json").read_text(encoding="utf-8"))
+            actual = hashlib.sha256((ROOT / f"assets/teacher-sheets/{stem}-teacher-sheet.pdf").read_bytes()).hexdigest()
+            self.assertNotEqual(src.get("released_pdf_sha256"), actual, stem)
+        bv = json.loads((ROOT / "data/teacher-sheets/en/Blue_Ventures.json").read_text(encoding="utf-8"))
+        bv_pdf = hashlib.sha256((ROOT / "assets/teacher-sheets/Blue_Ventures-teacher-sheet.pdf").read_bytes()).hexdigest()
+        self.assertEqual(bv.get("released_pdf_sha256"), bv_pdf)
 
     def test_preview_builder_fails_closed_on_blank_and_teacher_content(self):
         from unittest import mock
