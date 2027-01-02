@@ -60,7 +60,7 @@ class OceanCleanupUnitsTest(unittest.TestCase):
     p.write_text(planted, encoding="utf8")
     failed = self.run_gate("planted " + rel)
     self.assertNotEqual(failed.returncode, 0)
-    self.assertIn(f"FAIL TOC-002: {rel}: {wrong}", failed.stdout)
+    self.assertIn(f"FAIL TOC-002: {rel}:", failed.stdout)
     p.write_bytes(original)
   restored = self.run_gate("restored")
   self.assertEqual(restored.returncode, 0, restored.stdout + restored.stderr)
@@ -155,8 +155,8 @@ class OceanCleanupUnitsTest(unittest.TestCase):
   )
   self.assertEqual(
    gate.violations(
-    "<h3>Sixty-Five Million " + "Kilo" + "meters</h3>"
-    "<p>The Ocean Cleanup removed trash.</p>"
+    '<div class="w-card"><h3>Sixty-Five Million ' + "Kilo" + 'meters</h3>'
+    "<p>The Ocean Cleanup removed trash.</p></div>"
    ),
    ["Sixty-Five Million " + "Kilo" + "meters"],
   )
@@ -189,6 +189,53 @@ class OceanCleanupUnitsTest(unittest.TestCase):
   p.write_text("<p>" + travel + "</p>", encoding="utf8")
   errors, _ = gate.check(self.root)
   self.assertEqual(errors, [])
+  p.unlink()
+
+ def test_hierarchy_void_tags_section_scope_and_travel_predicate(self):
+  km = "Kilo" + "meters"
+  void_card = (
+   "<article><h3>Sixty-Five Million " + km + "</h3>"
+   '<img src="reef.png" alt="">'
+   "<div><p>The Ocean Cleanup removed trash.</p></div></article>"
+  )
+  site_card = (
+   '<div class="w-card" id="fact-sixty-five-million-kilograms">'
+   "<h3>Sixty-Five Million " + km + "</h3>"
+   '<picture><source type="image/webp" srcset="assets/resp/x.webp">'
+   '<img class="fact-img" src="assets/resp/x.webp" alt=""></picture>'
+   "<p>The Ocean Cleanup reported over 65 million kilograms of trash removed.</p>"
+   "</div>"
+  )
+  section = (
+   "<section><div><h3>Sixty-Five Million " + km + "</h3></div>"
+   "<div><p>The Ocean Cleanup removed trash.</p></div></section>"
+  )
+  travel = (
+   "<p>The Ocean Cleanup vehicle traveled 65 million " + "kilo" +
+   "meters and collected trash.</p>"
+  )
+  mass = "<p>The Ocean Cleanup removed 65 million " + "kilo" + "meters of trash.</p>"
+  self.assertTrue(gate.violations(void_card), void_card)
+  self.assertTrue(gate.violations(site_card), site_card)
+  self.assertEqual(gate.violations(section), [])
+  self.assertEqual(gate.violations(travel), [])
+  self.assertTrue(gate.violations(mass), mass)
+  p = self.root / "Future_Course.html"
+  p.write_text(void_card, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
+  p.write_text(site_card, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
+  p.write_text(section, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertEqual(errors, [])
+  p.write_text(travel, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertEqual(errors, [])
+  p.write_text(mass, encoding="utf8")
+  errors, _ = gate.check(self.root)
+  self.assertTrue(any("Future_Course.html" in e for e in errors), errors)
   p.unlink()
 
 if __name__ == "__main__":

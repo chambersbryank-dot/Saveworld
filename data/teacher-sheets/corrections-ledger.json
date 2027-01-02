@@ -3939,6 +3939,81 @@
       "fixed": true,
       "replaced": false,
       "note": "Italian kilogram content is unchanged. Open until independent review."
+    },
+    {
+      "id": "TOC-002-VOID",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Units gate must keep card hierarchy when a card contains a void image tag",
+      "wrong_value": "A void img tag was pushed onto the parser stack, so a nested card with an ordinary image was missed.",
+      "correct_value": "Void elements do not enter the stack, end tags close the matching ancestor, and a w-card or article with an image still binds its heading to its body.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "void img tag breaks card association"
+      ],
+      "fixed_patterns": [
+        "Void elements do not enter the stack"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
+    },
+    {
+      "id": "TOC-002-SECTION",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Units gate must not combine unrelated heading and body inside a section",
+      "wrong_value": "A section was treated as one card, so a separate heading and a separate Ocean Cleanup sentence were blocked together.",
+      "correct_value": "Only article and card containers bind a heading to a body. A section with separate children is not one claim.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "section treated as one card"
+      ],
+      "fixed_patterns": [
+        "Only article and card containers bind a heading to a body"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
+    },
+    {
+      "id": "TOC-002-TRAVEL",
+      "sheet": "Ocean_Cleanup",
+      "type": "gate",
+      "title": "Travel kilometers must not be blocked by a later unrelated collection verb",
+      "wrong_value": "A sentence that said a vehicle traveled 65 million kilometers and collected trash was blocked as a mass claim.",
+      "correct_value": "The mass predicate binds to the numeric quantity and unit. Kilometers governed by traveled are not a trash-mass claim.",
+      "first_reported": "ChatGPT cycle-3 NO-GO on PR #1066, comment 8298510067, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "travel sentence blocked by later collected verb"
+      ],
+      "fixed_patterns": [
+        "The mass predicate binds to the numeric quantity and unit"
+      ],
+      "copies": [
+        {"path": "scripts/ocean_cleanup_units_check.py", "status": "fixed in this PR"},
+        {"path": "tests/test_ocean_cleanup_units.py", "status": "fixed in this PR"}
+      ],
+      "test": "tests/test_ocean_cleanup_units.py::OceanCleanupUnitsTest::test_hierarchy_void_tags_section_scope_and_travel_predicate",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false
     }
   ]
 }

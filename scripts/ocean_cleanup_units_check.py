@@ -160,41 +160,100 @@ def candidates(text):
   s = strip_tags(s)
  return s
 
-class CardParser(HTMLParser):
- """Collect text of each article/section and each card-like div."""
+VOID_TAGS = frozenset({
+ "area", "base", "br", "col", "embed", "hr", "img", "input", "link",
+ "meta", "param", "source", "track", "wbr",
+})
+HEADING_TAGS = frozenset({"h1", "h2", "h3", "h4", "h5", "h6"})
+
+class HtmlNode:
+ def __init__(self, tag, attrs=None):
+  self.tag = tag
+  self.attrs = dict(attrs or [])
+  self.children = []
+  self.chunks = []
+ def classes(self):
+  return set((self.attrs.get("class") or "").split())
+ def text(self):
+  parts = list(self.chunks)
+  for child in self.children:
+   parts.append(child.text())
+  return " ".join(p for p in parts if p)
+
+def is_card(node):
+ if node.tag == "article":
+  return True
+ classes = node.classes()
+ return node.tag == "div" and ("w-card" in classes or "card" in classes)
+
+class HierarchyParser(HTMLParser):
+ """Parse real element hierarchy. Void tags never enter the stack."""
  def __init__(self):
   super().__init__(convert_charrefs=True)
-  self.stack = []
-  self.cards = []
+  self.root = HtmlNode("[document]")
+  self.stack = [self.root]
  def handle_starttag(self, tag, attrs):
-  classes = " ".join(v for k, v in attrs if k == "class" and v)
-  is_card = tag in {"article", "section"} or (tag == "div" and "card" in classes)
-  self.stack.append([tag, is_card, []])
+  node = HtmlNode(tag, attrs)
+  self.stack[-1].children.append(node)
+  if tag not in VOID_TAGS:
+   self.stack.append(node)
+ def handle_startendtag(self, tag, attrs):
+  self.stack[-1].children.append(HtmlNode(tag, attrs))
  def handle_endtag(self, tag):
-  if not self.stack:
+  if tag in VOID_TAGS or len(self.stack) == 1:
    return
-  node = self.stack.pop()
-  text = " ".join(node[2])
-  if node[1] and text.strip():
-   self.cards.append(text)
-  if self.stack:
-   self.stack[-1][2].append(text)
+  for i in range(len(self.stack) - 1, 0, -1):
+   if self.stack[i].tag == tag:
+    del self.stack[i:]
+    return
+  # Unmatched end tag: leave the stack unchanged.
  def handle_data(self, data):
-  if self.stack:
-   self.stack[-1][2].append(data)
-  elif data.strip():
-   self.cards.append(data)
+  if data:
+   self.stack[-1].chunks.append(data)
 
-def card_texts(text):
- if "<" not in text:
-  return []
- parser = CardParser()
- try:
-  parser.feed(text)
-  parser.close()
- except Exception:
-  return []
- return parser.cards
+def parse_html(text):
+ # Inline tags may split a unit word; remove them before building the hierarchy.
+ text = INLINE_TAG.sub("", text)
+ parser = HierarchyParser()
+ parser.feed(text)
+ parser.close()
+ return parser.root
+
+def walk_nodes(node):
+ yield node
+ for child in node.children:
+  yield from walk_nodes(child)
+
+def card_fields(node):
+ headings = []
+ body = []
+ def collect(n, is_root=False):
+  if not is_root and is_card(n):
+   return
+  if n.tag in HEADING_TAGS:
+   headings.append(n.text())
+   return
+  body.extend(n.chunks)
+  for child in n.children:
+   collect(child)
+ collect(node, True)
+ return headings, " ".join(p for p in body if p)
+
+def field_nodes(root):
+ """Yield non-card text fields: paragraphs, list items, and loose text."""
+ fields = []
+ def collect(n, inside_card=False):
+  card_here = is_card(n)
+  if n.tag in {"p", "li", "td", "th", "figcaption", "blockquote", "dd", "dt"} and not inside_card:
+   fields.append(n.text())
+  elif n.chunks and not inside_card and n.tag not in HEADING_TAGS and not card_here:
+   loose = " ".join(n.chunks).strip()
+   if loose:
+    fields.append(loose)
+  for child in n.children:
+   collect(child, inside_card or card_here)
+ collect(root)
+ return fields
 
 def distance_matches(s):
  low = s.lower()
@@ -245,49 +304,91 @@ def _sentence(chunk, start, end):
  right = min(right_candidates) if right_candidates else len(chunk)
  return chunk[left + 1:right]
 
-def _travel_not_mass(chunk, start, end):
- sentence = _sentence(chunk, start, end)
- if NEGATED_MASS.search(sentence) and TRAVEL.search(sentence):
-  return True
- return bool(TRAVEL.search(sentence)) and not MASS_PRED.search(sentence)
+TRAVEL_GOVERNS = re.compile(
+ r"(?:travel+ed|travels|traveling|travelling|journey(?:ed|s)?|distance)"
+ r"(?:\s+\w+){0,4}\s*$",
+ re.I,
+)
+MASS_GOVERNS = re.compile(
+ r"(?:removed|collect(?:ed|s)|intercept(?:ed|s)|recover(?:ed|s)|caught|"
+ r"rimosso|rimossi|ha rimosso|recogid[oa]s?|récupér\w*|أزال|הסיר)"
+ r"(?:\s+\w+){0,3}\s*$",
+ re.I,
+)
 
-def _scan_chunk(chunk, found):
- for m in COMBINED.finditer(chunk):
-  if _travel_not_mass(chunk, m.start(), m.end()):
+def _norm_field(text):
+ s = candidates(text) if text else ""
+ return normalize(s) if s else ""
+
+def _quantity_is_travel(field, start):
+ before = field[max(0, start - 64):start]
+ return bool(TRAVEL_GOVERNS.search(before) or TRAVEL.search(before))
+
+def _quantity_is_mass(field, start, end):
+ if _quantity_is_travel(field, start):
+  return False
+ before = field[max(0, start - 48):start]
+ after = field[end:end + 48]
+ if WASTE_AFTER.match(after) or MASS_GOVERNS.search(before):
+  return True
+ return False
+
+def _distance_hits(field):
+ hits = []
+ for m in COMBINED.finditer(field):
+  hits.append(m)
+ for m in OTHER_AMOUNT.finditer(field):
+  hits.append(m)
+ return hits
+
+def _scan_field(field, found, advisory, *, card_heading=False):
+ text = _norm_field(field)
+ if not text:
+  return
+ for m in _distance_hits(text):
+  hit = m.group(0)
+  if card_heading:
+   found.append(hit)
    continue
-  if TOC_CONTEXT.search(block_context(chunk, m.start(), m.end())):
-   found.append(m.group(0))
- for m in OTHER_AMOUNT.finditer(chunk):
-  after = chunk[m.end():m.end()+50]
-  if WASTE_AFTER.match(after):
-   context = block_context(chunk, m.start(), m.end()).lower()
-   if "ocean cleanup" in context or "theoceancleanup" in context:
-    found.append(m.group(0))
+  if _quantity_is_travel(text, m.start()):
+   continue
+  if _quantity_is_mass(text, m.start(), m.end()):
+   found.append(hit)
+   continue
+  if TOC_CONTEXT.search(text):
+   advisory.append(hit)
 
 def violations(text):
  found = []
- # Nested cards keep heading and body together. Scan each card as one unit.
- for card in card_texts(text):
-  card_norm = normalize(candidates(card) if "<" in card else card.translate(DIGIT_TRANS))
-  _scan_chunk(card_norm, found)
- s = candidates(text)
- last_end = -1
- for a in distance_matches(s):
-  if a.start() < last_end:
-   continue
-  previous = s[max(0, a.start()-100):a.start()].lower()
-  if (
-   "mil" not in previous and "000" not in previous
-   and "مليون" not in previous and "ملايين" not in previous
-   and "מיליון" not in previous and "m" not in previous
-  ):
-   continue
-  left = max(0, a.start()-500)
-  right = min(len(s), a.end()+300)
-  chunk = normalize(s[left:right])
-  last_end = a.end()+150
-  _scan_chunk(chunk, found)
+ advisory = []
+ _scan_document(text, found, advisory)
  return list(dict.fromkeys(found))
+
+def advisories(text):
+ found = []
+ advisory = []
+ _scan_document(text, found, advisory)
+ return list(dict.fromkeys(advisory))
+
+def _scan_document(text, found, advisory):
+ if "<" in text:
+  try:
+   root = parse_html(text)
+  except Exception:
+   root = None
+  if root is not None:
+   for node in walk_nodes(root):
+    if not is_card(node):
+     continue
+    headings, body = card_fields(node)
+    for heading in headings:
+     _scan_field(heading, found, advisory, card_heading=True)
+    _scan_field(body, found, advisory)
+   for field in field_nodes(root):
+    _scan_field(field, found, advisory)
+   return
+ plain = _norm_field(text)
+ _scan_field(plain, found, advisory)
 
 def pdf_text(data):
  if not shutil.which("pdftotext"):
