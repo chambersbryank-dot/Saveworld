@@ -507,6 +507,20 @@ class PlantedStaleValueFails(unittest.TestCase):
             self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
             self.assertIn("TOC-ITEM", after.stdout)
             self.assertIn("candidate", after.stdout.lower())
+            # Also plant stale Dec 29 Founder approval on Version 2.6 without historic qualification
+            data.pop("candidate_status", None)
+            src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            html.write_text(
+                html.read_text(encoding="utf-8").replace(
+                    "Candidate under review. Not cleared or released. Approved under the Founder",
+                    "Reviewed by the Founder, December 29, 2026. Checked against the named sources by SI and approved under the Founder’s release checklist, December 29, 2026",
+                    1,
+                ),
+                encoding="utf-8",
+            )
+            stale = self.run_gate(td, "--sheet", "Ocean_Cleanup")
+            self.assertNotEqual(stale.returncode, 0, stale.stdout[-1500:])
+            self.assertIn("stale Dec 29", stale.stdout)
         finally:
             shutil.rmtree(td)
 

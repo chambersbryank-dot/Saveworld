@@ -911,6 +911,16 @@ def check_toc_items(root):
     founder_notes = ((data.get("review") or {}).get("founder_review") or {}).get("notes") or ""
     if "Version 2.1" not in founder_notes:
         problems.append("TOC-ITEM: Founder review notes no longer say Version 2.1")
+    oc_html = (root / "Ocean_Cleanup.html").read_text(encoding="utf-8")
+    for stale_stamp in (
+        "Reviewed by the Founder, December 29, 2026. Checked against",
+        "approved under the Founder’s release checklist, December 29, 2026",
+        "approved under the Founder's release checklist, December 29, 2026",
+    ):
+        if stale_stamp in oc_html:
+            problems.append(f"TOC-ITEM: Ocean_Cleanup.html carries stale Dec 29 Founder/checklist approval on v{data.get('version')}: {stale_stamp}")
+    if "Earlier Version 2.1 was reviewed by the Founder, December 29, 2026." not in oc_html:
+        problems.append("TOC-ITEM: Ocean_Cleanup.html does not qualify Version 2.1 Founder review as historic")
     return problems
 
 
