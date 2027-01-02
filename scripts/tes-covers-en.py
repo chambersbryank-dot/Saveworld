@@ -2,7 +2,10 @@
 """Dec 18, 2026: English 800x600 Tes listing covers for new Tes editions (Phytoplankton, Argo), in the house cover style
 (see scripts/tes-covers-ar.py): navy-to-teal background, yellow kicker, white bold title, yellow subtitle, dark footer band
 with a yellow rule. Text on the left, the drawing on the right. Own artwork drawn in code; no photos, no web addresses, no QR codes.
-Covers: Phytoplankton, Argo, Global Fishing Watch, GLOBE Program, ISS Water Recovery (Dec 18). Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
+Covers: Phytoplankton, Argo, Global Fishing Watch, GLOBE Program, ISS Water Recovery (Dec 18).
+Jan 1, 2027: nine further English Tes editions (Coral Restoration Foundation, Mangroves, Mote Marine Laboratory,
+Phoenix Islands Protected Area, Posidonia Meadows, Rare Fish Forever, Salt Marshes, Seagrass, Tubbataha Reefs).
+Output: docs/tes/covers/<name>-tes-cover-800x600.png. Needs Python Playwright and Chrome.
 Usage: python3 scripts/tes-covers-en.py"""
 import asyncio, math, os, random
 
@@ -104,6 +107,102 @@ def iss():
     o += f'<text x="{cx}" y="{cy+14}" text-anchor="middle" font-family="Liberation Sans,Arial" font-weight="700" font-size="46" fill="#f2cf63">98%</text>'
     return o
 
+def water():
+    o = stripes()
+    o += '<path d="M370 250 Q440 238 500 250 T620 250 T740 250 T860 250 L860 500 L370 500Z" fill="#0f6b7d" opacity=".55"/>'
+    o += '<path d="M370 262 Q440 250 500 262 T620 262 T740 262 T860 262" stroke="#bfe6ea" stroke-width="2" fill="none" opacity=".7"/>'
+    return o
+
+def coral_branch(x, y, s=1.0):
+    return (f'<path d="M{x} {y} v{-40*s} m0 {18*s} l{-16*s} {-18*s} m{16*s} {8*s} l{16*s} {-20*s} m{-16*s} {28*s} l{-10*s} {-8*s}" '
+            f'stroke="#f2a36b" stroke-width="{7*s:.1f}" fill="none" stroke-linecap="round"/>'
+            f'<circle cx="{x}" cy="{y-40*s:.0f}" r="{5*s:.1f}" fill="#f2cf63"/>')
+
+def crf():
+    o = water()
+    o += '<ellipse cx="640" cy="430" rx="150" ry="28" fill="#c9a36a" opacity=".7"/>'
+    for x, y, s in ((560, 430, 1.1), (620, 438, 1.3), (690, 428, 1.0), (740, 440, 0.9)):
+        o += coral_branch(x, y, s)
+    o += '<rect x="500" y="300" width="280" height="10" rx="3" fill="#8fb4e8" opacity=".8"/>'
+    o += ''.join(f'<line x1="{x}" y1="310" x2="{x}" y2="360" stroke="#8fb4e8" stroke-width="2"/>' for x in range(520, 770, 28))
+    o += ''.join(f'<circle cx="{x}" cy="368" r="7" fill="#f2a36b"/>' for x in range(520, 770, 28))
+    return o
+
+def mangroves():
+    o = water()
+    def tree(x, h):
+        t = f'<rect x="{x-6}" y="{250-h}" width="12" height="{h+40}" fill="#6b4a2a"/>'
+        t += f'<ellipse cx="{x}" cy="{250-h}" rx="38" ry="22" fill="#2f8a4e"/>'
+        t += ''.join(f'<path d="M{x} {270} Q{x+dx} {310} {x+dx*1.4:.0f} {360}" stroke="#8a6238" stroke-width="3" fill="none"/>' for dx in (-28, -12, 12, 28))
+        return t
+    o += tree(540, 90) + tree(640, 120) + tree(740, 80)
+    return o
+
+def mote():
+    o = water()
+    o += coral_branch(560, 430, 1.2) + coral_branch(680, 440, 1.4)
+    random.seed(3)
+    for _ in range(18):
+        cx, cy, r = random.uniform(500, 780), random.uniform(180, 280), random.uniform(4, 8)
+        o += f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r:.1f}" fill="#f2cf63" opacity=".85"/>'
+    o += '<text x="640" y="160" text-anchor="middle" font-family="Liberation Sans,Arial" font-weight="700" font-size="22" fill="#f2cf63">spawn</text>'
+    return o
+
+def pipa():
+    o = water()
+    o += '<ellipse cx="640" cy="340" rx="120" ry="48" fill="#d8c48a"/>'
+    o += '<ellipse cx="640" cy="340" rx="70" ry="26" fill="#2f8a4e"/>'
+    o += '<path d="M500 300 Q640 250 780 300" stroke="#f2cf63" stroke-width="3" fill="none" stroke-dasharray="8 6"/>'
+    o += '<path d="M470 390 L500 390 L492 404 L478 404Z" fill="#3d5566"/>'
+    o += '<rect x="478" y="376" width="14" height="14" fill="#3d5566"/>'
+    return o
+
+def posidonia():
+    o = water()
+    o += '<ellipse cx="640" cy="455" rx="170" ry="22" fill="#c9a36a" opacity=".65"/>'
+    for x in range(500, 790, 16):
+        h = 70 + (x % 48)
+        o += f'<path d="M{x} 450 Q{x+8} {450-h/2:.0f} {x-4} {450-h}" stroke="#3cb371" stroke-width="4" fill="none"/>'
+    return o
+
+def rare():
+    o = water()
+    o += '<rect x="500" y="280" width="280" height="160" rx="12" fill="none" stroke="#f2cf63" stroke-width="3" stroke-dasharray="10 8"/>'
+    def fish(x, y, c):
+        return (f'<ellipse cx="{x}" cy="{y}" rx="22" ry="10" fill="{c}"/>'
+                f'<polygon points="{x-22},{y} {x-36},{y-10} {x-36},{y+10}" fill="{c}"/>'
+                f'<circle cx="{x+10}" cy="{y-2}" r="2" fill="#0b2d4a"/>')
+    o += fish(560, 340, "#9fd3f0") + fish(640, 370, "#f2cf63") + fish(710, 330, "#6fd6b3")
+    o += fish(600, 400, "#e9eef5") + fish(680, 300, "#9be38f")
+    return o
+
+def saltmarsh():
+    o = stripes()
+    o += '<path d="M370 300 Q500 280 640 300 T860 290 L860 500 L370 500Z" fill="#3d6b4f" opacity=".7"/>'
+    o += '<path d="M370 340 Q520 320 680 345 T860 330 L860 500 L370 500Z" fill="#2a4f3a"/>'
+    for x in range(420, 820, 18):
+        o += f'<path d="M{x} 420 Q{x+6} 360 {x-2} 310" stroke="#9be38f" stroke-width="3" fill="none"/>'
+    o += '<ellipse cx="700" cy="390" rx="50" ry="12" fill="#4a7ea8" opacity=".7"/>'
+    return o
+
+def seagrass():
+    o = water()
+    o += '<ellipse cx="640" cy="455" rx="170" ry="22" fill="#c9a36a" opacity=".65"/>'
+    for x in range(490, 800, 14):
+        h = 55 + (x % 40)
+        o += f'<path d="M{x} 448 Q{x-10} {448-h/2:.0f} {x+6} {448-h}" stroke="#2bb38a" stroke-width="3.5" fill="none"/>'
+    o += '<text x="640" y="180" text-anchor="middle" font-family="Liberation Sans,Arial" font-weight="700" font-size="42" fill="#f2cf63">0.1%</text>'
+    return o
+
+def tubbataha():
+    o = water()
+    o += '<ellipse cx="600" cy="360" rx="90" ry="36" fill="#d8c48a"/>'
+    o += '<ellipse cx="600" cy="360" rx="50" ry="18" fill="#1f7a8c"/>'
+    o += '<ellipse cx="730" cy="400" rx="70" ry="28" fill="#d8c48a"/>'
+    o += '<ellipse cx="730" cy="400" rx="38" ry="14" fill="#1f7a8c"/>'
+    o += coral_branch(560, 430, 0.8) + coral_branch(760, 440, 0.7)
+    return o
+
 COVERS = [
     ('phytoplankton', phyto, '#0a2a4a', '#0d5c70', ['Phytoplankton:', 'Who Makes the Oxygen?'],
      'Fact-check ocean oxygen claims', 'with NOAA and NASA numbers', 'Made, or left over? Estimate, or fact?'),
@@ -115,6 +214,24 @@ COVERS = [
      'Percents, averages and pixel area', 'with GLOBE\'s real numbers', 'What can the ground see that a satellite misses?'),
     ('iss-water-recovery', iss, '#0a1f3a', '#0b4a66', ['ISS Water Recovery:', 'How Does the Station', 'Reach 98 Percent?'],
      'Percents and water budgets', 'with NASA\'s real numbers', 'Measured fact, or an expert\'s judgment?'),
+    ('coral-restoration-foundation', crf, '#0a2a4a', '#0d5c70', ['Coral Restoration', 'Foundation: How Many', 'Planted Corals Survive?'],
+     'Counts, percents and survival', 'with CRF and review numbers', 'Why can two survival rates both be true?'),
+    ('mangroves', mangroves, '#0a2a4a', '#0d5c70', ['Mangroves: What Does', '"$65 Billion of Flood', 'Protection" Really Mean?'],
+     'Percents, ratios and ranks', 'with NOAA and study numbers', 'What does a headline number measure?'),
+    ('mote-marine-laboratory', mote, '#0a2a4a', '#0d5c70', ['Mote Marine Laboratory:', 'Clones, Spawning and', 'Reef Restoration'],
+     'Clones, spawning and variety', 'with a classroom card model', 'Why restore with both methods?'),
+    ('phoenix-islands', pipa, '#0a2a4a', '#0d5c70', ['Phoenix Islands:', 'Did Closing the Ocean', 'to Fishing Work?'],
+     'Percents, areas and rates', 'from UNESCO, IUCN and tracking', 'Is the area still closed today?'),
+    ('posidonia-meadows', posidonia, '#0a2a4a', '#0d5c70', ['Posidonia Meadows:', 'How Old Is a Seagrass,', 'and How Do We Know?'],
+     'Rates, ratios and percents', 'from field and genetics papers', 'Fact, estimate, or prediction?'),
+    ('rare-fish-forever', rare, '#0a2a4a', '#0d5c70', ['Rare Fish Forever:', 'Sharing the Sea', 'With a Reserve'],
+     'Ratios and percents', 'from Rare program results', 'What can the numbers prove?'),
+    ('salt-marshes', saltmarsh, '#0a2a4a', '#0d5c70', ['Salt Marshes: How Much', 'Can a Muddy Wetland', 'Really Protect?'],
+     'Rates, ratios and percents', 'from NOAA and a flood study', 'Measurement, or model estimate?'),
+    ('seagrass', seagrass, '#0a2a4a', '#0d5c70', ['Seagrass Meadows:', 'How Can 0.1 Percent', 'Matter So Much?'],
+     'Ratios and repeated percents', 'with NOAA and study numbers', 'What does 7 percent a year add up to?'),
+    ('tubbataha-reefs', tubbataha, '#0a2a4a', '#0d5c70', ['Tubbataha Reefs: Why Do', 'Two Trusted Sources Give', 'Two Different Sizes?'],
+     'Units, ratios and percents', 'from UNESCO and IUCN figures', 'What if two sources disagree?'),
 ]
 
 def page(name, art, c1, c2, title, sub1, sub2, small):

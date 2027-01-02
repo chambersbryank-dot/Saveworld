@@ -65,13 +65,15 @@ def paper(d): return ('A4', 210, 297, 595, 842) if lang_of(d) in ('it', 'es') el
 # Dec 16, 2026 (owner, 23:25 HST): English Tes editions use only the sheet's own fonts too, so rebuilds match on any machine.
 CSS_TES_EN = ("""
 @font-face{font-family:SPMath;src:url("@K@KaTeX_Main-Regular.woff2") format("woff2");unicode-range:U+2190-21FF,U+2200-22FF,U+2300-23FF,U+25A0-25FF}
+/* Jan 1, 2027: latin/latin-ext woff2 files omit subscripts (CO₂) and some superscripts (km⁵). The full Montserrat TTF has those glyphs and still embeds as Montserrat. */
+@font-face{font-family:SPMont;font-style:normal;font-weight:500 800;src:url("@M@Montserrat.ttf") format("truetype");unicode-range:U+2070,U+2074-2079,U+2080-2089}
 html body.pranjay.soln-page .teacher-box,html body.pranjay.soln-page .teacher-box *{font-family:SPMont,SPMath,serif !important}
 /* Dec 18, 2026 (owner review): slightly tighter Sources list and review-log table, and the review log is never split across pages */
 html body.pranjay.soln-page .teacher-box .ts-sources{line-height:1.28;margin:.2rem 0 .35rem}
 html body.pranjay.soln-page .teacher-box .ts-sources li{margin:.08rem 0;padding:0 .3rem}
 html body.pranjay.soln-page .teacher-box .ts-review{break-inside:avoid}
 html body.pranjay.soln-page .teacher-box .ts-review td,html body.pranjay.soln-page .teacher-box .ts-review th{padding-top:.18rem;padding-bottom:.18rem;line-height:1.3}
-""").replace('@K@', 'file://' + os.getcwd() + '/assets/vendor/katex/fonts/')
+""").replace('@K@', 'file://' + os.getcwd() + '/assets/vendor/katex/fonts/').replace('@M@', 'file://' + os.getcwd() + '/assets/fonts/og/')
 FOOT_OK = {'ar': r'\+(NotoNaskhArabic|Montserrat|KaTeX_Main)', 'en': r'\+(Montserrat|KaTeX_Main)', 'it': r'\+(Montserrat|KaTeX_Main)', 'es': r'\+(Montserrat|KaTeX_Main)'}
 def check_pdf(out, d, variant='tes'):
     """Dec 16, 2026: Arabic and English Tes PDFs use only the sheet's own fonts (Noto Naskh Arabic for Arabic, Montserrat,

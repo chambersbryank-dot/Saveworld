@@ -218,6 +218,9 @@ with zipfile.ZipFile(out + '.tmp', 'w', zipfile.ZIP_DEFLATED) as zout:
         if i.filename == 'word/document.xml':
             x = data.decode('utf8')
             x = re.sub(r'(<wp:docPr descr="([^"]*)"[^>]*/>.*?<pic:cNvPr descr=")[^"]*(")', lambda m: m.group(1) + m.group(2) + m.group(3), x, flags=re.S)
+            # Jan 1, 2027: a superscript source number right after a worked result (100²) was read as 1002.
+            # A space before the citation keeps the printed equation and the citation as separate tokens.
+            x = re.sub(r'(</w:t></w:r>)(<w:hyperlink w:anchor="ts-src-)', r'\1<w:r><w:t xml:space="preserve"> </w:t></w:r>\2', x)
             data = x.encode('utf8')
         zout.writestr(i, data)
 os.replace(out + '.tmp', out)
