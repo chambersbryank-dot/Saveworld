@@ -683,15 +683,24 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
         spec.loader.exec_module(ts_v2)
         sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
         sample["date_published"] = "December 6, 2026"
+        sample["date_modified"] = "January 1, 2027"
         sample["sources_checked"] = "January 1, 2027"
         lr = ts_v2.learning_resource("GLOBE_Program.html", sample, "<title>GLOBE</title>")
         self.assertEqual(lr["datePublished"], "2026-12-06")
         self.assertEqual(lr["dateModified"], "2027-01-01")
-        # Planted regression: removing date_published falls back to sources_checked (must differ from Dec 6)
+        # Planted regression: removing date_published must not reset to sources_checked.
         planted = dict(sample)
         planted.pop("date_published", None)
+        planted["sources_checked"] = "January 2, 2027"
         lr_planted = ts_v2.learning_resource("GLOBE_Program.html", planted, "<title>GLOBE</title>")
-        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+        self.assertNotIn("datePublished", lr_planted)
+        self.assertEqual(lr_planted.get("dateModified"), "2027-01-01")
+        planted_mod = dict(sample)
+        planted_mod.pop("date_modified", None)
+        planted_mod["sources_checked"] = "January 2, 2027"
+        lr_mod = ts_v2.learning_resource("GLOBE_Program.html", planted_mod, "<title>GLOBE</title>")
+        self.assertEqual(lr_mod["datePublished"], "2026-12-06")
+        self.assertNotIn("dateModified", lr_mod)
 
     def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
         import hashlib, tempfile, shutil
@@ -705,13 +714,17 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
             shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
             pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            before = json.loads(src.read_text(encoding="utf-8")).get("released_pdf_sha256")
             # Planted stale hash must fail check_release_hash_sync
             probs = tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)
             self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
-            # Syncing repairs the hash and passes
-            new_sha = tsr.sync_released_pdf_sha256(src, pdf)
-            self.assertEqual(new_sha, hashlib.sha256(pdf.read_bytes()).hexdigest())
-            self.assertEqual(tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp), [])
+            # A routine sync must not rewrite approval evidence.
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            after = json.loads(src.read_text(encoding="utf-8")).get("released_pdf_sha256")
+            self.assertEqual(after, before)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in tsr.check_release_hash_sync(["GLOBE_Program.html"], root=tmp)))
+            builder = (ROOT / "scripts/teacher-sheet-v2-pdf.py").read_text(encoding="utf-8")
+            self.assertNotIn("sync_released_pdf_sha256", builder)
 
     def test_pr1072_ten_sheets_release_hash_and_date_published_preserved(self):
         sys.path.insert(0, str(ROOT / "scripts"))

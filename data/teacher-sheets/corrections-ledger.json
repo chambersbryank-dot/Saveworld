@@ -4260,6 +4260,66 @@
       "fixed": true,
       "replaced": false,
       "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "TS-REL-1072",
+      "sheet": "GLOBE_Program",
+      "date_found": "2027-01-02",
+      "found_by": "ChatGPT independent review (#1073) and Chief of Staff correction list (#1072)",
+      "type": "release",
+      "title": "Routine PDF builds must not rewrite released_pdf_sha256",
+      "wrong_value": "A routine web PDF rebuild called sync_released_pdf_sha256 and wrote the new PDF hash into the source, granting historical approval to changed bytes.",
+      "correct_value": "Routine builds leave released_pdf_sha256 unchanged. Rebuilt GLOBE and Mote PDFs stay unmatched until explicit review-backed promotion.",
+      "wrong_patterns": [
+        "sync_released_pdf_sha256\\(f'data/teacher-sheets/en/"
+      ],
+      "fixed_patterns": [
+        "Refuse to rewrite approval evidence during a routine build."
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2-pdf.py",
+          "status": "fixed"
+        },
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_sync_released_pdf_sha256_and_planted_mismatch_fails",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "TS-DATE-1072",
+      "sheet": "GLOBE_Program",
+      "date_found": "2027-01-02",
+      "found_by": "ChatGPT independent review (#1073) and Chief of Staff root-cause note",
+      "type": "metadata",
+      "title": "datePublished and dateModified must not fall back to sources_checked",
+      "wrong_value": "LearningResource dates used sources_checked when date_published or date_modified was missing, so a later source check reset first-publication or invented a modification date.",
+      "correct_value": "JSON-LD uses only explicit date_published and date_modified. A missing field is omitted. The ten #1072 sheets keep their verified first-publication dates and explicit January 1, 2027 modification dates.",
+      "wrong_patterns": [
+        "d\\.get\\('date_published'\\) or d\\['sources_checked'\\]"
+      ],
+      "fixed_patterns": [
+        "Never infer them from sources_checked."
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2.py",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_date_published_preserved_separately_from_sources_checked",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     }
   ]
 }

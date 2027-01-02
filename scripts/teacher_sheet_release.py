@@ -80,19 +80,8 @@ def pdf_sitemap_eligible(pdf):
     return pdf_release_state(pdf) != 'draft'
 
 def sync_released_pdf_sha256(source, pdf):
-    """Update released_pdf_sha256 in an English source JSON when the sheet is reviewed (not a candidate)."""
-    src = Path(source)
-    pdf_p = Path(pdf)
-    if not src.exists() or not pdf_p.exists():
-        return None
-    d = json.loads(src.read_text(encoding='utf-8'))
-    if d.get('candidate_status') or release_state(src) != 'reviewed':
-        return None
-    new_sha = hashlib.sha256(pdf_p.read_bytes()).hexdigest()
-    if d.get('released_pdf_sha256') != new_sha:
-        d['released_pdf_sha256'] = new_sha
-        src.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-    return new_sha
+    """Refuse to rewrite approval evidence during a routine build."""
+    return None
 
 
 def check_release_hash_sync(pages, root='.'):

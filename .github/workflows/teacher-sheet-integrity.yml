@@ -33,3 +33,5 @@ jobs:
         run: python3 scripts/teacher_sheet_manifest.py --verify
       - name: Overlay and planted-stale tests
         run: python3 -m unittest tests/test_teacher_sheet_integrity.py
+      - name: Routine builds must not rewrite release hashes
+        run: python3 -c "from pathlib import Path; t=Path('scripts/teacher-sheet-v2-pdf.py').read_text(); assert 'sync_released_pdf_sha256' not in t"
