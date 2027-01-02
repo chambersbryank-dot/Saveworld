@@ -3967,7 +3967,7 @@
     {
      "path": "sitemap-teacher-sheets.xml",
      "edition": "PDF sitemap",
-     "status": "fixed in this PR: Ocean Cleanup and Hawaii Wildlife Fund candidate PDFs removed"
+     "status": "fixed in this PR: Hawaii Wildlife Fund candidate PDF removed; Ocean Cleanup restored after #1067 released stamp"
     }
    ],
    "status": "open",
@@ -3975,7 +3975,7 @@
    "fixed": true,
    "replaced": false,
    "content_disposition": "fixed_pending_review",
-   "note": "wrong_patterns for the sitemap listing are checked by test_planted_candidate_sitemap_listing_fails, not by a sitewide substring that would also match source JSON. Open until independent review."
+   "note": "Ocean Cleanup is no longer a candidate after #1067. Hawaii Wildlife Fund remains a candidate and stays sitemap-ineligible. Open until independent review."
   },
   {
    "id": "TS-REV-001",

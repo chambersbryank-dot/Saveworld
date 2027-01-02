@@ -703,13 +703,12 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
     def test_candidate_editions_are_ineligible(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import teacher_sheet_release as tsr
-        for stem in ("Ocean_Cleanup", "Hawaii_Wildlife_Fund"):
-            pdf = f"assets/teacher-sheets/{stem}-teacher-sheet.pdf"
-            self.assertEqual(tsr.pdf_release_state(pdf), "draft", stem)
-            self.assertFalse(tsr.pdf_sitemap_eligible(pdf), stem)
+        pdf = "assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf"
+        self.assertEqual(tsr.pdf_release_state(pdf), "draft")
+        self.assertFalse(tsr.pdf_sitemap_eligible(pdf))
         sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
-        self.assertNotIn("Ocean_Cleanup-teacher-sheet.pdf", sitemap)
         self.assertNotIn("Hawaii_Wildlife_Fund-teacher-sheet.pdf", sitemap)
+        self.assertIn("Ocean_Cleanup-teacher-sheet.pdf", sitemap)
 
     def test_planted_candidate_sitemap_listing_fails(self):
         sys.path.insert(0, str(ROOT / "scripts"))
@@ -727,7 +726,7 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             sitemap = (ROOT / "sitemap-teacher-sheets.xml").read_text(encoding="utf-8")
             sitemap = sitemap.replace(
                 "</urlset>",
-                '  <url><loc>https://www.savingplanets.com/assets/teacher-sheets/Ocean_Cleanup-teacher-sheet.pdf</loc></url>\n</urlset>',
+                '  <url><loc>https://www.savingplanets.com/assets/teacher-sheets/Hawaii_Wildlife_Fund-teacher-sheet.pdf</loc></url>\n</urlset>',
             )
             (tmp / "sitemap-teacher-sheets.xml").write_text(sitemap, encoding="utf-8")
             problems = tsr.check_invariants(tmp)
