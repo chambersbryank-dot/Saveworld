@@ -475,8 +475,8 @@ def render(d, head_html, actions_html, standards_html, pdf_href=None, base='', p
                          f'<img src="{E(img_base + c["src"])}" alt="{E(c["alt"])}" loading="lazy">'
                          f'<p>{refs(c["caption"])}</p><p class="ts-credit">{refs(c["credit"])}</p></figure>')
             o.append('</div>')
-        o.append('<h3>' + tl('Support, challenge and access') + '</h3>' + table([tl('Need'), tl('What to offer')], d['support']))
-        o.append('<h3>' + tl('How to assess it') + '</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric'))
+        o.append('<div class="ts-teacher-after"><h3>' + tl('Support, challenge and access') + '</h3>' + table([tl('Need'), tl('What to offer')], d['support']))
+        o.append('<h3>' + tl('How to assess it') + '</h3>' + (f'<p>{refs(d["rubric_intro"])}</p>' if d.get('rubric_intro') else '') + table(d['rubric']['head'], d['rubric']['rows'], 'ts-table ts-rubric') + '</div>')
         o.append(TS_PRINT_CSS)
         o.append(f'<div class="ts-key"><h3>{E(answer_key_label(page, d))}</h3>' + blocks(d['answers_blocks'], img_base) + '</div>')
     else:
@@ -629,7 +629,7 @@ def learning_resource(page, d, src):
           'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
           'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
           'educationalAlignment': al,
-          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          'datePublished': iso_date(d.get('date_published') or d['sources_checked']), 'dateModified': iso_date(d.get('date_modified') or d['sources_checked']),
           'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
     if os.path.exists(pdf_path(page)):
         lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}

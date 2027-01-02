@@ -1333,8 +1333,10 @@ def run(root, args):
                 continue
             rel = str(pth.relative_to(root))
             srcp = root / "data/teacher-sheets/en" / pth.name
-            rec = recorded.get(rel, {}).get("translated_from_source_sha256")
-            if not rec:
+            row = recorded.get(rel)
+            if row is not None:
+                rec = row.get("translated_from_source_sha256")
+            else:
                 rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
             if not rec:
                 unlinked += 1

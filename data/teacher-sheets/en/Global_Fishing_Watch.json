@@ -29,7 +29,7 @@
   ],
   "big_question": "A headline says \"75 percent of the world's industrial fishing vessels are hidden.\" Hidden from whom, how do we know, and can we trust the number?",
   "goals": [
-    "Explain how satellites, boat GPS signals and computer learning were combined to find boats that do not show up on public maps.",
+    "Explain how satellites, publicly broadcast AIS vessel tracking (carrying onboard GPS positions) and computer learning were combined to find industrial vessel detections that do not show up on public maps.",
     "Work with percents, ranges and ratios using the study's real numbers.",
     "Rewrite a headline so it matches what the study measured, including who counted, where and when."
   ],
@@ -45,11 +45,11 @@
     ],
     [
       "What the study did",
-      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, vessel GPS data and deep-learning models to map industrial vessels and offshore energy structures in coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
+      "A study led by Global Fishing Watch, with researchers from the University of Wisconsin-Madison, Duke University, UC Santa Barbara and SkyTruth, combined satellite imagery, publicly accessible AIS vessel tracking (broadcasting onboard GPS positions, rather than a private-vs-public GPS substitute) and deep-learning models to map industrial vessel detections and offshore energy structures in sampled coastal waters from 2017 to 2021 [1][2]. It analyzed 2 million gigabytes of satellite imagery in waters across six continents where more than three-quarters of industrial activity is concentrated [2]."
     ],
     [
       "What it found",
-      "The paper reports that in 2017–2021, 72 to 76 percent of the world's industrial fishing vessels were not publicly tracked (industrial vessels in that 2017–2021 study window — not current counts, all small-scale boats, or automatically illegal vessels), and that 21 to 30 percent of transport and energy vessel activity is missing from public tracking systems [1]. Fishing decreased by 12 ± 1 percent at the start of the COVID-19 pandemic in 2020 and had not recovered to pre-pandemic levels by 2021 [1]. Wind turbines passed oil structures in number in 2021 [1]. The press release adds that for every 10 fishing vessels the study found, seven were in Asia and one was in Europe [2]."
+      "The paper reports that in 2017–2021, 72 to 76 percent of the world's industrial fishing vessel detections (sampled and modeled activity, not unique vessel hulls) were not publicly tracked in AIS during that 2017–2021 study window — not current counts, all small-scale boats, or automatically illegal vessels, and that 21 to 30 percent of transport and energy vessel activity is missing from public tracking systems [1]. Fishing decreased by 12 ± 1 percent at the start of the COVID-19 pandemic in 2020 and had not recovered to pre-pandemic levels by 2021 [1]. Wind turbines passed oil structures in number in 2021 [1]. The press release adds that for every 10 fishing vessels the study found, seven were in Asia and one was in Europe [2]."
     ],
     [
       "What \"not tracked\" does and does not mean",
@@ -106,8 +106,8 @@
     [
       "Explain",
       "10",
-      "Introduce the group and the study [1][2][3]. Explain GPS signals versus satellite pictures.",
-      "Students explain in their own words how a boat can be seen without a GPS signal."
+      "Introduce the group and the study [1][2][3]. Explain publicly accessible AIS reports versus satellite pictures.",
+      "Students explain in their own words how a boat can be seen when it has no publicly accessible AIS report."
     ],
     [
       "Elaborate",
@@ -126,7 +126,7 @@
     "Print Student pages A and B for each student, or project them. Keep the Answer Key pages back until students have finished.",
     "Open the paper's abstract and the press release once [1][2]."
   ],
-  "short": "For a 30-minute version, do Task 1 and the exit task. To stretch to two lessons, add a day where students make a poster that explains how a satellite can find a boat with no GPS signal.",
+  "short": "For a 30-minute version, do Task 1 and the exit task. To stretch to two lessons, add a day where students make a poster that explains how a satellite can find a boat with no publicly accessible AIS report.",
   "support": [
     [
       "Needs more support",
@@ -250,7 +250,7 @@
   ],
   "further": "For teachers: source [1] is a scientific paper and this sheet used only its abstract. Source [2] is a press release written by the group that led the study, so compare its rounded numbers with the paper's ranges, as Task 1 does. The paper's \"72 to 76 percent\" and the press release's \"about 75 percent\" agree, but the press release says \"more than 25 percent\" of transport and energy activity is missing where the paper says 21 to 30 percent. This sheet uses the paper's numbers.",
   "page": "Global_Fishing_Watch.html",
-  "version": "2.1",
+  "version": "2.2",
   "sources_checked": "December 6, 2026",
   "plan_minutes": 60,
   "student_pages": [
@@ -272,7 +272,7 @@
             ],
             "rows": [
               [
-                "Industrial fishing vessels not publicly tracked",
+                "Industrial fishing vessel detections not publicly tracked (2017–2021)",
                 "72 to 76 percent (about 75)",
                 "[1][2]"
               ],
@@ -287,7 +287,7 @@
                 "[1][2]"
               ],
               [
-                "Fishing vessels found: Asia and Europe, per 10",
+                "Fishing vessel detections found: Asia and Europe, per 10",
                 "7 in Asia, 1 in Europe",
                 "[2]"
               ],
@@ -305,7 +305,7 @@
         },
         {
           "ol": [
-            "Practice: a port region has 200 industrial fishing vessels. Using 72 to 76 percent, how many are not publicly tracked? How many are tracked?",
+            "Practice: a sampled coastal region has 200 industrial fishing vessel detections. Using 72 to 76 percent, how many detections are not publicly tracked in AIS? How many are tracked?",
             "Why does the paper give a range while the press release says \"about 75 percent\"? Which is better for a scientist, and which for a headline?",
             "Change 2 million gigabytes to terabytes (1 terabyte = 1,000 gigabytes). What does that tell you about why a computer was needed?"
           ]
@@ -318,7 +318,7 @@
         },
         {
           "ol": [
-            "For every 10 fishing vessels found, 7 were in Asia and 1 was in Europe. If a practice survey found 500 vessels, how many would you expect in each? How many times as many are in Asia?",
+            "For every 10 fishing vessel detections found, 7 were in Asia and 1 was in Europe. If a practice survey recorded 500 fishing vessel detections, how many would you expect in each? How many times as many are in Asia?",
             "Practice: fishing was 100 units before the pandemic and fell 12 percent. What was it after? If it had recovered only to 94 by 2021, how far below the old level was it, as a percent?",
             "China fell 8 percent and elsewhere fell 14 percent. Why is it reasonable that the world fell 12 percent? Could the world have fallen 22 percent?"
           ]
@@ -372,7 +372,7 @@
       "ol": [
         "200 × 0.72 = 144 and 200 × 0.76 = 152, so 144 to 152 are not publicly tracked. Tracked: 200 − 152 = 48 up to 200 − 144 = 56, so 48 to 56.",
         "The paper reports the uncertainty as a range, 72 to 76 percent [1], which is better for scientists. A press release rounds to \"about 75 percent\" [2], which is easier to say and remember, but loses the range.",
-        "2,000,000 ÷ 1,000 = 2,000 terabytes. That is far too much for people to look through by hand, so the researchers used machine learning to find vessels [2]."
+        "2,000,000 ÷ 1,000 = 2,000 terabytes. That is far too much for people to look through by hand, so the researchers used machine learning to find vessel detections [2]."
       ]
     },
     {
@@ -382,7 +382,7 @@
       "ol": [
         "500 × 0.7 = 350 in Asia and 500 × 0.1 = 50 in Europe. Asia has 7 times as many as Europe.",
         "100 × (1 − 0.12) = 88. 100 − 94 = 6, so 6 percent below the old level [1].",
-        "A world figure is a mix of the two regions, so it must lie between 8 and 14 percent, and 12 does [2]. It could not be 22, because that is larger than both, and percent changes from different groups do not add."
+        "A world figure is a mix of the two regions, so it must lie between 8 and 14 percent, and 12 does [2]. It could not be 22, because that is larger than both, and percent changes from different groups do not add. Challenge key: if China fell 8%, elsewhere fell 14%, and the world fell 12%, solving 8w + 14(1 − w) = 12 gives w = 1/3 (~33%) of starting fishing in China; for the paper's 12 ± 1% range (11–13%) with the same regional endpoints, w ranges from 1/6 (at 13%) to 1/2 (at 11%) [1]."
       ]
     },
     {
@@ -391,15 +391,15 @@
     {
       "ol": [
         "All four need checking.",
-        "The study was led by Global Fishing Watch with university partners, used satellite imagery, GPS data and deep learning, covered coastal waters across six continents where more than three-quarters of industrial activity is concentrated, and covers 2017 to 2021 [1][2].",
-        "For example: \"A Nature study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked.\" The press release was written by Global Fishing Watch [2]. The paper was published in the peer-reviewed journal Nature [1]."
+        "The study was led by Global Fishing Watch with university partners, used satellite imagery, publicly broadcast AIS tracking (carrying GPS positions) and deep learning, covered coastal waters across six continents where more than three-quarters of industrial activity is concentrated, and covers 2017 to 2021 [1][2].",
+        "For example: \"A Nature study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessel detections were not publicly tracked.\" The press release was written by Global Fishing Watch [2]. The paper was published in the peer-reviewed journal Nature [1]."
       ]
     },
     {
       "h": "Exit task (strong answer)"
     },
     {
-      "p": "A study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessels were not publicly tracked [1]. The researchers analyzed 2 million gigabytes of satellite imagery [2]. One limit is that \"not publicly tracked\" does not mean illegal, because not all boats are required to broadcast their position [2]."
+      "p": "A study of coastal waters from 2017 to 2021 found that 72 to 76 percent of industrial fishing vessel detections were not publicly tracked [1]. The researchers analyzed 2 million gigabytes of satellite imagery [2]. One limit is that \"not publicly tracked\" does not mean illegal, because not all boats are required to broadcast their position [2]."
     }
   ],
   "rubric_intro": "Score each row 1 to 3. Use the rows as a conversation guide, not a grade for the whole lesson.",
@@ -419,17 +419,25 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "ecbc6efa25747543027a8af369fd268c65e6968c27d3eb6c0255c668716ac738"
+  "released_pdf_sha256": "38c29f4f58233c52687e833dfbd8719cfa48a4723c87a3f8a280dfa96d85bf6b",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ]
 }

@@ -3844,6 +3844,311 @@
       "replaced": true,
       "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
       "content_disposition": "verified_fixed"
+    },
+    {
+      "id": "BV-002",
+      "sheet": "Blue_Ventures",
+      "type": "wording",
+      "title": "Data table labels the +132% mean octopus fishery income as modeled closure net earnings",
+      "wrong_value": "Data table row: Modeled octopus closure net earnings (28 closures) | +132%",
+      "correct_value": "Mean 30-day octopus fishery income across 28 examined closure events (not 36 closures) rose from $597 to $1,407 in PPP-adjusted 2011 international dollars (+136% in Results §3.2; +132% in abstract). Of 36 focal closures, 17 were independent of a regional shutdown and 19 extended one; each focal closure was matched to a comparable control. In the income subset n=28, 14 were no-ban and 14 were ban. No-ban controls did not significantly change (p = 0.25); ban controls increased (+88%, p = 0.043). Observational inference only; not exclusive causation.",
+      "derivation": {
+        "inputs": {
+          "mean_before": 597,
+          "mean_after": 1407
+        },
+        "formula": "1407/597",
+        "result": "2.357x, +132% mean octopus fishery income"
+      },
+      "wrong_patterns": [
+        "Modeled octopus closure net earnings \\(28 closures\\)",
+        "so the study can tell whether the closure, not something else, caused the change",
+        "Across 36 closures, landings rose 718% and income doubled",
+        "Comparing 17 independent no-ban control sites with 19 regional-ban closures"
+      ],
+      "fixed_patterns": [
+        "Mean 30-day octopus fishery income \\(28 closure events\\)",
+        "PPP-adjusted 2011 international dollars",
+        "17 independent no-ban control sites"
+      ],
+      "first_reported": "Chief of Staff builder self-review, Jan 1, 2027 HST, while preparing the builder readiness report for issue #1059",
+      "owner": "Chief of Staff applies as builder; Claude independent check",
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Blue_Ventures.json",
+          "edition": "English source v2.1",
+          "status": "fixed in this PR (pending merge & deploy)"
+        },
+        {
+          "path": "Blue_Ventures.html",
+          "edition": "English site page, For Teachers block",
+          "status": "fixed in this PR (pending merge & deploy)"
+        },
+        {
+          "path": "assets/teacher-sheets/Blue_Ventures-teacher-sheet.pdf",
+          "edition": "English site PDF",
+          "status": "fixed in this PR (pending merge & deploy); rebuilt, sha256 e90aee2b06cd60071f23d19c68e4493d090763389a9efca6bfdbd2dfe4bac93d"
+        },
+        {
+          "path": "docs/tes/",
+          "edition": "Tes PDF/DOCX",
+          "status": "no copy exists: no Tes edition or overlay for this sheet"
+        },
+        {
+          "path": "data/teacher-sheets/{ar,es,it,fr,he}/Blue_Ventures.json",
+          "edition": "teacher-sheet translations",
+          "status": "no copy exists: the teacher sheet is English only"
+        }
+      ],
+      "hosts": {
+        "source": "fixed in this PR",
+        "site": "pending merge & deploy",
+        "OER Commons": "not listed in TRACKER_MIRROR.md",
+        "MERLOT": "not listed in TRACKER_MIRROR.md",
+        "Zenodo": "not listed in TRACKER_MIRROR.md",
+        "eduki": "not listed in TRACKER_MIRROR.md",
+        "OpenStuff": "not listed in TRACKER_MIRROR.md",
+        "jenseigne.fr": "not listed in TRACKER_MIRROR.md",
+        "Tes": "not listed in TRACKER_MIRROR.md"
+      },
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "GFW-002",
+      "sheet": "Global_Fishing_Watch",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059 addendum)",
+      "type": "factual",
+      "title": "72-76% denominator is industrial vessel detections (2017-2021 sampled/modeled AIS), not unique hulls; ES/IT localization and semantic student previews",
+      "wrong_value": "Published 72-76% over unique industrial fishing vessels and hypothetical 200/500 vessels; conflated GPS with public AIS; ES/IT PDFs had English chrome and non-semantic previews.",
+      "correct_value": "Paolo et al. (2024) calculates 72-76% over industrial fishing vessel detections (2017-2021 sampled/modeled activity, not unique hulls). Publicly broadcast AIS carries onboard GPS positions; the teaching distinction is absence of a publicly accessible AIS report, not GPS inactivity. ES/IT PDFs localized with localized_edition=true and previews selected semantically.",
+      "wrong_patterns": [
+        "a port region has 200 industrial fishing vessels",
+        "If a practice survey found 500 vessels",
+        "200 barcos pesqueros industriales",
+        "200 pescherecci industriali",
+        "Fishing vessels found: Asia and Europe, per 10",
+        "how a boat can be seen without a GPS signal",
+        "Buques pesqueros detectados en Asia y Europa, de cada 10",
+        "cómo detectar un barco sin GPS",
+        "Ogni 10 pescherecci individuati, 7 erano in Asia",
+        "come vedere una barca senza segnale GPS",
+        "segnale GPS privato di bordo"
+      ],
+      "fixed_patterns": [
+        "200 industrial fishing vessel detections",
+        "500 fishing vessel detections",
+        "200 detecciones de barcos pesqueros industriales",
+        "200 rilevamenti di pescherecci industriali"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Global_Fishing_Watch.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/es/Global_Fishing_Watch.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/it/Global_Fishing_Watch.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Global_Fishing_Watch.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "ICC-002",
+      "sheet": "International_Coastal_Cleanup",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059 addendum)",
+      "type": "factual",
+      "title": "Lower reference thresholds (400M lb, 19M volunteers) and 35-yr period are classroom examples; Meijer 2021 is riverine macroplastic model; rubric separated from Student Page B",
+      "wrong_value": "Intro said only 35-year scenario was made up; Task 2.2 called 181,000 t a total over many years; rubric shared Student Page B and previews included teacher pages.",
+      "correct_value": "Both lower reference thresholds and assumed 35-year period are classroom reference examples (not exact totals, averages, or % removed); Meijer et al. 2021 is a riverine macroplastic model; Support/Rubric start on a dedicated teacher page (.ts-teacher-after) and previews contain only semantic student pages.",
+      "wrong_patterns": [
+        "Only the 35-year scenario is made up for practice.",
+        "Solo el supuesto de 35 años es un dato inventado para practicar.",
+        "Solo l’ipotesi dei 35 anni è un dato inventato per esercitarsi.",
+        "Tu respuesta a la pregunta 2 de la tarea 1 es un total de varios años",
+        "La risposta alla domanda 2 del Compito 1 è un totale pluriennale",
+        "el 80 % del plástico que los ríos transportan al océano",
+        "l’80% della plastica trasportata in mare dai fiumi"
+      ],
+      "fixed_patterns": [
+        "lower reference thresholds",
+        "riverine macroplastic",
+        "umbrales mínimos de referencia",
+        "soglie minime di riferimento"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/International_Coastal_Cleanup.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/es/International_Coastal_Cleanup.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/it/International_Coastal_Cleanup.json",
+          "status": "fixed"
+        },
+        {
+          "path": "International_Coastal_Cleanup.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/International_Coastal_Cleanup-teacher-sheet.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/international-coastal-cleanup-plastic-data-lesson.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/preview/international-coastal-cleanup-preview-student-pages.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
+    },
+    {
+      "id": "BOP-002",
+      "sheet": "Billion_Oyster_Project",
+      "date_found": "2027-01-01",
+      "found_by": "ChatGPT independent review (#1059 addendum)",
+      "type": "factual",
+      "title": "Distinguish Dec 6, 2026 homepage snapshot from 2026 impact report (66 species, 3.35M lb, 19.58 cumulative acres); 225M/yr is net average increase; ES/IT SI provenance",
+      "wrong_value": "ES/IT PDFs printed unverified 'Reviewed by a person' stamp; 225M/yr lacked net-vs-gross mortality caveat; narrative did not distinguish 2026 impact report indicators from Dec 6 homepage snapshot.",
+      "correct_value": "Narrative dates Dec 6, 2026 homepage snapshot (48 species, 3.2M lb) alongside 2026 impact report (66 species, 3.35M lb, 19.58 cumulative acres); 225M/yr is explicitly net average increase; ES/IT PDFs rebuilt with SI checklist stamp and localized chrome.",
+      "wrong_patterns": [
+        "Reviewed by a person: fact check, curriculum review and Founder approval",
+        "19,58 acres acumulados de arrecife \\(el informe",
+        "especies\\)s restaurados solo en 2026",
+        "especies\\)s en total"
+      ],
+      "fixed_patterns": [
+        "66 marine species",
+        "3.35 million pounds",
+        "net average increase",
+        "aumento neto medio",
+        "aumento netto medio"
+      ],
+      "copies": [
+        {
+          "path": "data/teacher-sheets/en/Billion_Oyster_Project.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/es/Billion_Oyster_Project.json",
+          "status": "fixed"
+        },
+        {
+          "path": "data/teacher-sheets/it/Billion_Oyster_Project.json",
+          "status": "fixed"
+        },
+        {
+          "path": "Billion_Oyster_Project.html",
+          "status": "fixed"
+        },
+        {
+          "path": "assets/teacher-sheets/Billion_Oyster_Project-teacher-sheet.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/billion-oyster-project-reef-restoration.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/billion-oyster-project-reef-restoration-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/billion-oyster-project-reef-restoration-it.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/preview/billion-oyster-project-preview-student-pages.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+          "status": "fixed"
+        },
+        {
+          "path": "docs/tes/it/preview/billion-oyster-project-preview-student-pages-it.pdf",
+          "status": "fixed"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::PlantedStaleValueFails::test_pr1068_semantic_previews_and_planted_defects_fail",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review"
     }
   ]
 }

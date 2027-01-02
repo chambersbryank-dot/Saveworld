@@ -540,6 +540,247 @@ class PlantedStaleValueFails(unittest.TestCase):
 
 
 
+    def test_planted_stale_blue_ventures_table_label_fails_strict_gate(self):
+        """Plant BV-002's old table label (income +132% called modeled net earnings) and prove the strict gate fails."""
+        td = self._checkout()
+        try:
+            src = td / "data/teacher-sheets/en/Blue_Ventures.json"
+
+            def source_flagged(output):
+                section, hit = None, False
+                for l in output.splitlines():
+                    if l.startswith("[") and "BV-002" in l:
+                        section = "BV-002"
+                    elif l.startswith("["):
+                        section = None
+                    if section == "BV-002" and l.strip().startswith("WRONG") and "data/teacher-sheets/en/Blue_Ventures.json" in l:
+                        hit = True
+                return hit
+
+            before = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+            self.assertFalse(source_flagged(before.stdout), before.stdout[-2000:])
+
+            text = src.read_text(encoding="utf-8")
+            fixed = "Mean 30-day octopus fishery income (28 closure events, PPP 2011 int'l $)"
+            self.assertIn(fixed, text)
+            src.write_text(text.replace(fixed, "Modeled octopus closure net earnings (28 closures)"), encoding="utf-8")
+            after = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+            self.assertTrue(source_flagged(after.stdout), after.stdout[-2000:])
+        finally:
+            shutil.rmtree(td)
+
+    def test_unlinked_gfw_icc_bop_translations_fail_strict_gate(self):
+        """The es/it translations of GFW, ICC and BOP must stay linked to their English source version."""
+        for sheet in ("Global_Fishing_Watch", "International_Coastal_Cleanup", "Billion_Oyster_Project"):
+            with self.subTest(sheet=sheet):
+                td = self._checkout()
+                try:
+                    before = self.run_gate(td, "--sheet", sheet)
+                    self.assertEqual(before.returncode, 0, before.stdout[-2000:])
+                    self.assertIn("linked and current: 2; stale: 0; unlinked: 0", before.stdout)
+                    dp = td / "data/teacher-sheets/derivatives.json"
+                    d = json.loads(dp.read_text(encoding="utf-8"))
+                    for row in d["derivatives"]:
+                        if row["sheet"] == sheet and row["kind"] == "translation source":
+                            row["translated_from_source_sha256"] = None
+                            row["translated_from_source_version"] = None
+                    dp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+                    for lang in ("es", "it"):
+                        src = td / "data/teacher-sheets" / lang / f"{sheet}.json"
+                        data = json.loads(src.read_text(encoding="utf-8"))
+                        data["translated_from_source_sha256"] = None
+                        data["translated_from_source_version"] = None
+                        src.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                    after = self.run_gate(td, "--sheet", sheet)
+                    self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                    self.assertIn("unlinked: 2", after.stdout)
+                finally:
+                    shutil.rmtree(td)
+
+    def test_pr1068_semantic_previews_and_planted_defects_fail(self):
+        """PR #1068: semantic previews contain only student pages (en/es/it) and planted BV/GFW/ICC/BOP defects fail the strict gate."""
+        forbidden = (
+            "for teachers only", "teacher only.", "solo para docentes", "solo para el profesorado",
+            "solo per docenti", "solo per l’insegnante", "solo per l'insegnante",
+            "answer key", "clave de respuestas", "chiave delle risposte",
+            "how to assess it", "cómo evaluarlo", "come valutarlo",
+            "support, challenge and access", "apoyo, reto y accesibilidad", "supporto, sfida e accessibilità",
+            "optional hands-on extension", "extensión práctica opcional", "estensione pratica facoltativa",
+            "teacher background", "common mistakes and how to fix them",
+            "errores frecuentes y cómo corregirlos", "errori comuni e come correggerli",
+        )
+        previews = [
+            "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+            "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+            "docs/tes/preview/international-coastal-cleanup-preview-student-pages.pdf",
+            "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+            "docs/tes/preview/billion-oyster-project-preview-student-pages.pdf",
+            "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/billion-oyster-project-preview-student-pages-it.pdf",
+        ]
+        for out_rel in previews:
+            txt = subprocess.run(["pdftotext", str(ROOT / out_rel), "-"], check=True, capture_output=True, text=True).stdout
+            pages = [p for p in txt.split("") if p.strip()]
+            self.assertGreaterEqual(len(pages), 2, f"{out_rel} should have at least 2 student pages")
+            for idx, pg in enumerate(pages):
+                low = " ".join(pg.split()).lower()
+                self.assertGreater(len(low), 40, f"{out_rel} page {idx+1} is blank")
+                for marker in forbidden:
+                    self.assertNotIn(marker, low, f"{out_rel} page {idx+1} leaked teacher marker: {marker}")
+
+        # 2. Plant defects in GFW, ICC, and BOP and assert strict gate fails
+        td = self._checkout()
+        try:
+            before = self.run_gate(td, "--sheet", "Blue_Ventures", "--sheet", "Global_Fishing_Watch", "--sheet", "International_Coastal_Cleanup", "--sheet", "Billion_Oyster_Project")
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+
+            # Plant GFW-002 old vessel denominator
+            gfw = td / "data/teacher-sheets/en/Global_Fishing_Watch.json"
+            gfw_orig = gfw.read_text(encoding="utf-8")
+            gfw.write_text(gfw_orig.replace("200 industrial fishing vessel detections", "a port region has 200 industrial fishing vessels", 1), encoding="utf-8")
+            after_gfw = self.run_gate(td, "--sheet", "Global_Fishing_Watch")
+            self.assertNotEqual(after_gfw.returncode, 0, after_gfw.stdout[-1500:])
+            self.assertIn("GFW-002", after_gfw.stdout)
+            gfw.write_text(gfw_orig, encoding="utf-8")
+
+            # Plant ICC-002 old intro
+            icc = td / "data/teacher-sheets/en/International_Coastal_Cleanup.json"
+            icc_orig = icc.read_text(encoding="utf-8")
+            icc.write_text(icc_orig.replace("lower reference thresholds", "Only the 35-year scenario is made up for practice.", 1), encoding="utf-8")
+            after_icc = self.run_gate(td, "--sheet", "International_Coastal_Cleanup")
+            self.assertNotEqual(after_icc.returncode, 0, after_icc.stdout[-1500:])
+            self.assertIn("ICC-002", after_icc.stdout)
+            icc.write_text(icc_orig, encoding="utf-8")
+
+            # Plant BV-002 bad paired-control wording
+            bv = td / "data/teacher-sheets/en/Blue_Ventures.json"
+            bv_orig = bv.read_text(encoding="utf-8")
+            bv.write_text(bv_orig.replace("Of the 36 focal closures, 17 were independent", "Comparing 17 independent no-ban control sites with 19 regional-ban closures", 1), encoding="utf-8")
+            after_bv = self.run_gate(td, "--sheet", "Blue_Ventures")
+            self.assertNotEqual(after_bv.returncode, 0, after_bv.stdout[-1500:])
+            self.assertIn("BV-002", after_bv.stdout)
+            bv.write_text(bv_orig, encoding="utf-8")
+
+            # Plant BOP-002 stale review provenance in Billion_Oyster_Project.html
+            bop = td / "Billion_Oyster_Project.html"
+            bop_orig = bop.read_text(encoding="utf-8")
+            bop.write_text(bop_orig.replace("Checked against the named sources by SI", "Reviewed by a person: fact check, curriculum review and Founder approval", 1), encoding="utf-8")
+            after_bop = self.run_gate(td, "--sheet", "Billion_Oyster_Project")
+            self.assertNotEqual(after_bop.returncode, 0, after_bop.stdout[-1500:])
+            self.assertIn("BOP-002", after_bop.stdout)
+            bop.write_text(bop_orig, encoding="utf-8")
+
+            # Locale-bound plants of the cycle-2 remaining fields
+            plants = [
+                ("data/teacher-sheets/es/Global_Fishing_Watch.json", "Global_Fishing_Watch",
+                 "Detecciones de buques pesqueros en Asia y Europa, de cada 10",
+                 "Buques pesqueros detectados en Asia y Europa, de cada 10", "GFW-002"),
+                ("data/teacher-sheets/it/Global_Fishing_Watch.json", "Global_Fishing_Watch",
+                 "Rilevamenti di pescherecci industriali non monitorati pubblicamente (2017–2021)",
+                 "Ogni 10 pescherecci individuati, 7 erano in Asia", "GFW-002"),
+                ("data/teacher-sheets/es/International_Coastal_Cleanup.json", "International_Coastal_Cleanup",
+                 "Tu respuesta a la pregunta 2 de la tarea 1 usa el umbral inferior de referencia de 400 millones de libras a lo largo de varios años",
+                 "Tu respuesta a la pregunta 2 de la tarea 1 es un total de varios años", "ICC-002"),
+                ("data/teacher-sheets/it/International_Coastal_Cleanup.json", "International_Coastal_Cleanup",
+                 "La risposta alla domanda 2 del Compito 1 usa la soglia inferiore di riferimento di 400 milioni di libbre su molti anni",
+                 "La risposta alla domanda 2 del Compito 1 è un totale pluriennale", "ICC-002"),
+                ("data/teacher-sheets/es/Billion_Oyster_Project.json", "Billion_Oyster_Project",
+                 "19,58 acres de arrecifes restaurados solo en 2026",
+                 "19,58 acres acumulados de arrecife (el informe de impacto de 2026 recoge además 66 especies y 3,35 millones de libras de conchas; los ejercicios usan la captura fechada del 6 de diciembre de 2026 de la portada: 3,2 millones de libras y 48 especies)s restaurados solo en 2026",
+                 "BOP-002"),
+            ]
+            for rel, sheet, good, bad, code in plants:
+                path = td / rel
+                orig = path.read_text(encoding="utf-8")
+                self.assertIn(good, orig, rel)
+                path.write_text(orig.replace(good, bad, 1), encoding="utf-8")
+                after = self.run_gate(td, "--sheet", sheet)
+                self.assertNotEqual(after.returncode, 0, after.stdout[-1500:])
+                self.assertIn(code, after.stdout)
+                path.write_text(orig, encoding="utf-8")
+        finally:
+            shutil.rmtree(td)
+
+    def test_pr1068_locale_bound_source_and_artifact_fields(self):
+        """Exact designated fields and rebuilt artifacts, not a sitewide substring."""
+        checks = {
+            "data/teacher-sheets/en/Global_Fishing_Watch.json": [
+                "Fishing vessel detections found: Asia and Europe, per 10",
+                "how a boat can be seen when it has no publicly accessible AIS report",
+            ],
+            "data/teacher-sheets/es/Global_Fishing_Watch.json": [
+                "Detecciones de buques pesqueros en Asia y Europa, de cada 10",
+                "¿cuántas detecciones esperarías en cada región?",
+            ],
+            "data/teacher-sheets/it/Global_Fishing_Watch.json": [
+                "Rilevamenti di pescherecci industriali non monitorati pubblicamente (2017–2021)",
+                "500 rilevamenti di pescherecci",
+            ],
+            "data/teacher-sheets/es/International_Coastal_Cleanup.json": [
+                "umbral inferior de referencia de 400 millones de libras a lo largo de varios años",
+                "macroplásticos fluviales",
+            ],
+            "data/teacher-sheets/it/International_Coastal_Cleanup.json": [
+                "soglia inferiore di riferimento di 400 milioni di libbre su molti anni",
+                "macroplastica fluviale",
+            ],
+            "data/teacher-sheets/es/Billion_Oyster_Project.json": [
+                "19,58 acres de arrecifes restaurados solo en 2026",
+                "19,58 acres de arrecifes restaurados en total [6]",
+            ],
+        }
+        stale = [
+            "Fishing vessels found: Asia and Europe, per 10",
+            "without a GPS signal",
+            "Buques pesqueros detectados en Asia y Europa, de cada 10",
+            "Ogni 10 pescherecci individuati, 7 erano in Asia",
+            "es un total de varios años",
+            "è un totale pluriennale",
+            "especies)s restaurados",
+            "señal GPS privado",
+            "segnale GPS privato",
+        ]
+        for rel, needles in checks.items():
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            for needle in needles:
+                self.assertIn(needle, text, f"{rel} missing {needle}")
+            for bad in stale:
+                self.assertNotIn(bad, text, f"{rel} still has {bad}")
+        artifacts = [
+            "docs/tes/global-fishing-watch-satellite-fishing-vessels-lesson.pdf",
+            "docs/tes/es/global-fishing-watch-satellite-fishing-vessels-lesson-es.pdf",
+            "docs/tes/it/global-fishing-watch-satellite-fishing-vessels-lesson-it.pdf",
+            "docs/tes/international-coastal-cleanup-plastic-data-lesson.pdf",
+            "docs/tes/es/international-coastal-cleanup-plastic-data-lesson-es.pdf",
+            "docs/tes/it/international-coastal-cleanup-plastic-data-lesson-it.pdf",
+            "docs/tes/billion-oyster-project-reef-restoration.pdf",
+            "docs/tes/es/billion-oyster-project-reef-restoration-es.pdf",
+            "docs/tes/it/billion-oyster-project-reef-restoration-it.pdf",
+            "docs/tes/preview/global-fishing-watch-preview-student-pages.pdf",
+            "docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf",
+            "docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf",
+            "docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf",
+            "docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf",
+        ]
+        for rel in artifacts:
+            txt = subprocess.run(["pdftotext", str(ROOT / rel), "-"], check=True, capture_output=True, text=True).stdout
+            for bad in stale:
+                self.assertNotIn(bad, txt, f"{rel} still has {bad}")
+        # Positive artifact checks for the corrected designated fields
+        def flat(rel):
+            txt = subprocess.run(["pdftotext", str(ROOT / rel), "-"], check=True, capture_output=True, text=True).stdout
+            return " ".join(txt.split())
+        self.assertIn("Detecciones de buques pesqueros en Asia y Europa", flat("docs/tes/es/preview/global-fishing-watch-preview-student-pages-es.pdf"))
+        self.assertIn("Rilevamenti di pescherecci industriali non monitorati pubblicamente", flat("docs/tes/it/preview/global-fishing-watch-preview-student-pages-it.pdf"))
+        self.assertIn("umbral inferior de referencia", flat("docs/tes/es/preview/international-coastal-cleanup-preview-student-pages-es.pdf"))
+        self.assertIn("soglia inferiore di riferimento", flat("docs/tes/it/preview/international-coastal-cleanup-preview-student-pages-it.pdf"))
+        self.assertIn("19,58 acres de arrecifes restaurados solo en 2026", flat("docs/tes/es/preview/billion-oyster-project-preview-student-pages-es.pdf"))
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings
@@ -617,6 +858,87 @@ class LocalizedEditions(unittest.TestCase):
             n = int(sentence[sentence.rindex("[") + 1:-1])
             self.assertEqual(d["sources"][n - 1][2], "https://argo.ucsd.edu/how-do-floats-work/", lang)
 
+
+
+
+
+class ReleaseHashAndDateIntegrity(unittest.TestCase):
+    def test_date_published_preserved_separately_from_sources_checked(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ts_v2", ROOT / "scripts/teacher-sheet-v2.py")
+        ts_v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ts_v2)
+        sample = json.loads((ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json").read_text(encoding="utf-8"))
+        sample["date_published"] = "December 6, 2026"
+        sample["sources_checked"] = "January 1, 2027"
+        lr = ts_v2.learning_resource("Global_Fishing_Watch.html", sample, "<title>GFW</title>")
+        self.assertEqual(lr["datePublished"], "2026-12-06")
+        self.assertEqual(lr["dateModified"], "2027-01-01")
+        planted = dict(sample)
+        planted.pop("date_published", None)
+        lr_planted = ts_v2.learning_resource("Global_Fishing_Watch.html", planted, "<title>GFW</title>")
+        self.assertNotEqual(lr_planted["datePublished"], "2026-12-06")
+
+    def test_sync_released_pdf_sha256_and_planted_mismatch_fails(self):
+        import hashlib, tempfile, shutil
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/Global_Fishing_Watch.json"
+            pdf = tmp / "assets/teacher-sheets/Global_Fishing_Watch-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json", src)
+            pdf.write_bytes(b"%PDF-1.4\nnew-rebuilt-bytes\n")
+            probs = tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp)
+            self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in probs), probs)
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            after = json.loads(src.read_text(encoding="utf-8"))
+            self.assertEqual(after.get("released_pdf_sha256"), json.loads((ROOT / "data/teacher-sheets/en/Global_Fishing_Watch.json").read_text(encoding="utf-8")).get("released_pdf_sha256"))
+            self.assertTrue(tsr.check_release_hash_sync(["Global_Fishing_Watch.html"], root=tmp))
+
+    def test_pr1068_rebuilt_pdfs_do_not_inherit_old_release_hash(self):
+        import hashlib
+        for stem in ("Global_Fishing_Watch", "International_Coastal_Cleanup", "Billion_Oyster_Project"):
+            src = json.loads((ROOT / f"data/teacher-sheets/en/{stem}.json").read_text(encoding="utf-8"))
+            actual = hashlib.sha256((ROOT / f"assets/teacher-sheets/{stem}-teacher-sheet.pdf").read_bytes()).hexdigest()
+            self.assertNotEqual(src.get("released_pdf_sha256"), actual, stem)
+        bv = json.loads((ROOT / "data/teacher-sheets/en/Blue_Ventures.json").read_text(encoding="utf-8"))
+        bv_pdf = hashlib.sha256((ROOT / "assets/teacher-sheets/Blue_Ventures-teacher-sheet.pdf").read_bytes()).hexdigest()
+        self.assertEqual(bv.get("released_pdf_sha256"), bv_pdf)
+
+    def test_preview_builder_fails_closed_on_blank_and_teacher_content(self):
+        from unittest import mock
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_student_previews as bsp
+
+        class FakePage:
+            def __init__(self, text):
+                self._text = text
+            def extract_text(self):
+                return self._text
+
+        class FakeReader:
+            def __init__(self, pages):
+                self.pages = [FakePage(t) for t in pages]
+
+        # Negative fixture 1: blank-only PDF fails closed
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader(["   ", ""])):
+            with self.assertRaises(RuntimeError):
+                bsp.select_student_pages(Path("blank.pdf"))
+
+        # Negative fixture 2: student page leaking teacher-only content fails closed
+        leaked = "Student page A: practice data\nTask 1: compute the percent.\nFor teachers only. Answer key: 42."
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader([leaked])):
+            with self.assertRaises(RuntimeError):
+                bsp.select_student_pages(Path("leaked.pdf"))
+
+        # Negative fixture 3: trailing blank page is excluded, clean student page selected
+        clean = "Student page A: practice data\nTask 1: compute the percent using the table."
+        with mock.patch.object(bsp, "PdfReader", return_value=FakeReader([clean, "   "])):
+            _, idxs = bsp.select_student_pages(Path("clean.pdf"))
+            self.assertEqual(idxs, [0])
 
 if __name__ == "__main__":
     unittest.main()
