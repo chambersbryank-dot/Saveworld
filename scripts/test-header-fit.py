@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""NAV-768-001: the shared header must fit without brand/control overlap or document overflow.
+"""NAV-768-001 / NAV-768-002: the shared header must fit without brand/control overlap,
+document overflow, or a stale course sticky offset.
 
-Normal run fails if the 768 px overlap or horizontal overflow returns.
+Normal run fails if the 768 px overlap, horizontal overflow, or course --spn-h
+mismatch returns.
 --plant injects the old 768 px two-row nowrap header and must fail.
+--plant-offset injects the stale course 768 px --spn-h !important rule and must
+fail specifically on the sticky-offset mismatch.
 """
 from __future__ import annotations
 
@@ -28,9 +32,16 @@ PAGES = [
     "Ocean_Cleanup.html",
     "fr/Teachers.html",
     "es/Teachers.html",
+    "ar/Calculus_I.html",
+    "he/Calculus_I.html",
+    "fr/Calculus_I.html",
+    "index.html",
+    "ar/index.html",
 ]
 WIDTHS = [390, 767, 768, 769, 1139, 1140, 1141, 1280]
 DESKTOP = 1140
+OLD_COURSE_RULE = "@media (min-width:768px){:root{--spn-h:136px!important;--nav-height:136px!important}"
+NEW_COURSE_RULE = "@media (min-width:1140px){:root{--spn-h:136px;--nav-height:136px}"
 
 MEASURE = r"""
 () => {
@@ -76,6 +87,10 @@ PLANT_CSS = """
 }
 """
 
+PLANT_OFFSET_CSS = """
+@media (min-width:768px){:root{--spn-h:136px!important;--nav-height:136px!important}}
+"""
+
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
@@ -96,6 +111,35 @@ def launch(p):
     return p.chromium.launch(args=["--no-sandbox"])
 
 
+def source_guard():
+    errors = []
+    lock_files = 0
+    for path in ROOT.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        rel = path.relative_to(ROOT).as_posix()
+        if OLD_COURSE_RULE in text or "--spn-h:136px!important" in text:
+            errors.append(f"{rel}: stale course --spn-h 768 px !important rule is still present")
+        if 'id="crs-earth-lock"' in text:
+            lock_files += 1
+            if NEW_COURSE_RULE not in text:
+                errors.append(f"{rel}: crs-earth-lock is missing the 1140 px --spn-h rule")
+    if lock_files != 192:
+        errors.append(f"expected 192 crs-earth-lock copies, found {lock_files}")
+    return errors
+
+
+def offset_error(path, width, state, measurement):
+    spn_px = measurement["spnH"].replace("px", "")
+    try:
+        if abs(float(spn_px) - measurement["headerH"]) > 2:
+            return (
+                f"{path} {width}px {state}: --spn-h {measurement['spnH']} != header height {measurement['headerH']}"
+            )
+    except ValueError:
+        return f"{path} {width}px {state}: --spn-h is {measurement['spnH']!r}"
+    return None
+
+
 def check_fit(page, path, width, state):
     m = page.evaluate(MEASURE)
     errors = []
@@ -109,6 +153,10 @@ def check_fit(page, path, width, state):
         errors.append(f"{path} {width}px {state}: compact menu button is hidden")
     if width >= DESKTOP and m["toggle"] != "none":
         errors.append(f"{path} {width}px {state}: desktop menu button is still visible")
+    if state != "cold":
+        mismatch = offset_error(path, width, state, m)
+        if mismatch:
+            errors.append(mismatch)
     return errors, m
 
 
@@ -155,7 +203,7 @@ def interact(page, path, width):
     return errors
 
 
-def run(plant=False):
+def run(plant=False, plant_offset=False):
     from playwright.sync_api import sync_playwright
 
     missing = [p for p in PAGES if not (ROOT / p).exists()]
@@ -163,10 +211,15 @@ def run(plant=False):
         print("FAIL missing pages:", ", ".join(missing))
         return 1
 
+    failures = []
+    if not plant and not plant_offset:
+        failures.extend(source_guard())
+
     httpd = serve()
     port = httpd.server_address[1]
-    failures = []
     measurements = []
+    planted = plant or plant_offset
+    plant_css = PLANT_OFFSET_CSS if plant_offset else PLANT_CSS
     try:
         with sync_playwright() as p:
             browser = launch(p)
@@ -175,35 +228,27 @@ def run(plant=False):
                     page = browser.new_page(viewport={"width": width, "height": 900})
                     url = f"http://127.0.0.1:{port}/{path}"
                     page.goto(url, wait_until="domcontentloaded")
-                    if plant:
-                        page.add_style_tag(content=PLANT_CSS)
+                    if planted:
+                        page.add_style_tag(content=plant_css)
                     cold_err, cold = check_fit(page, path, width, "cold")
                     failures.extend(cold_err)
                     page.wait_for_load_state("load")
                     page.wait_for_timeout(400)
-                    if plant:
-                        page.add_style_tag(content=PLANT_CSS)
+                    if planted:
+                        page.add_style_tag(content=plant_css)
                     settled_err, settled = check_fit(page, path, width, "settled")
                     failures.extend(settled_err)
                     page.evaluate("window.scrollTo(0, 480)")
                     page.wait_for_timeout(200)
                     scrolled_err, scrolled = check_fit(page, path, width, "scrolled")
                     failures.extend(scrolled_err)
-                    measured = page.evaluate(
-                        "({h: document.getElementById('topnav').offsetHeight, spn: getComputedStyle(document.documentElement).getPropertyValue('--spn-h').trim()})"
-                    )
-                    spn_px = measured["spn"].replace("px", "")
-                    try:
-                        if abs(float(spn_px) - measured["h"]) > 2:
-                            failures.append(
-                                f"{path} {width}px scrolled: --spn-h {measured['spn']} != header height {measured['h']}"
-                            )
-                    except ValueError:
-                        failures.append(f"{path} {width}px scrolled: --spn-h is {measured['spn']!r}")
-                    if not plant and width in (390, 768, 1140, 1280) and path in (
+                    if not planted and width in (390, 768, 1140, 1280) and path in (
                         "ar/Teachers.html",
                         "he/Teachers.html",
                         "fr/Teachers.html",
+                        "ar/Calculus_I.html",
+                        "he/Calculus_I.html",
+                        "fr/Calculus_I.html",
                     ):
                         failures.extend(interact(page, path, width))
                     measurements.append(
@@ -240,21 +285,42 @@ def run(plant=False):
             return 1
         print("PLANTED ERROR WAS NOT DETECTED")
         return 2
+    if plant_offset:
+        if failures:
+            print("PLANTED OFFSET ERROR DETECTED:")
+            for f in failures[:20]:
+                print(" ", f)
+            print(f"plant-offset failures: {len(failures)}")
+            genuine = [f for f in failures if "--spn-h" in f and "header height" in f]
+            if not genuine:
+                print("PLANTED OFFSET DID NOT RESTORE THE STICKY-OFFSET MISMATCH")
+                return 2
+            return 1
+        print("PLANTED OFFSET ERROR WAS NOT DETECTED")
+        return 2
     if failures:
         print("FAILURES:")
         for f in failures:
             print(" ", f)
         return 1
-    print("PASS: no brand/control intersection and document scrollWidth <= clientWidth")
+    print("PASS: no brand/control intersection, document scrollWidth <= clientWidth, and --spn-h matches header height")
     return 0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--plant", action="store_true", help="inject the old 768 px header and require a failure")
+    ap.add_argument(
+        "--plant-offset",
+        action="store_true",
+        help="inject the stale course 768 px --spn-h rule and require a sticky-offset failure",
+    )
     args = ap.parse_args()
-    rc = run(plant=args.plant)
-    if args.plant:
+    if args.plant and args.plant_offset:
+        print("FAIL: use only one plant mode")
+        sys.exit(1)
+    rc = run(plant=args.plant, plant_offset=args.plant_offset)
+    if args.plant or args.plant_offset:
         # The planted layout must make the gate fail. Exit 0 only when the defect is caught.
         sys.exit(0 if rc == 1 else 1)
     sys.exit(rc)

@@ -56,6 +56,35 @@
       "regression_test": "scripts/test-header-fit.py",
       "planted_error_test": "python3 scripts/test-header-fit.py --plant",
       "status": "closed"
+    },
+    {
+      "id": "NAV-768-002",
+      "title": "Course pages keep a 768 px --spn-h !important override after the compact header starts at 1140 px",
+      "type": "layout",
+      "wrong_value": "The precritical <style id=\"crs-earth-lock\"> block on 192 course and study-hub pages still contains @media (min-width:768px){:root{--spn-h:136px!important;--nav-height:136px!important}}. After the shared compact header, AR Calculus I at 768 px measures a 56 px settled header and a 48 px scrolled header, while computed --spn-h and --nav-height stay 136 px because the !important rule overrides the live site.js measurement.",
+      "correct_value": "The course lock applies the 136 px desktop offset only from 1140 px, without !important, matching the shared header. At 390, 767, 768, 769, 1139, 1140, 1141 and 1280 px, computed --spn-h must match the live header height on course pages, homepages and the previously verified teacher/facts pages.",
+      "derivation": {
+        "measured_on": "PR #1076 head 9c4e615f78f80e6ffb8f15f1a9f1a2424d1a0234, headless Chromium, Jan 2, 2027",
+        "ar_calculus_i_768_settled": {"headerH": 56, "spnH": "136px", "navHeight": "136px", "inlineSpn": "56px"},
+        "ar_calculus_i_768_scrolled": {"headerH": 48, "spnH": "136px"},
+        "affected_copies": 192,
+        "review": "https://github.com/chambersbryank-dot/Saveworld/pull/1076#issuecomment-8311108542"
+      },
+      "first_reported": "ChatGPT independent review of PR #1076, Jan 2, 2027, https://github.com/chambersbryank-dot/Saveworld/pull/1076#issuecomment-8311108542",
+      "owner": "Chief of Staff",
+      "fix": "Guarded exact-block migration of the 192 crs-earth-lock copies: the desktop --spn-h rule now starts at min-width 1140 px and no longer uses !important. Desktop hero padding stays 160 px. The five translated Linear Algebra copies keep their unrelated footer clip rule. scripts/test-header-fit.py now inventories all 192 copies, samples AR/HE/FR Calculus I and the homepages, and plants only the stale course offset rule.",
+      "wrong_patterns": [
+        "@media (min-width:768px){:root{--spn-h:136px!important;--nav-height:136px!important}"
+      ],
+      "fixed_patterns": [
+        "@media (min-width:1140px){:root{--spn-h:136px;--nav-height:136px}"
+      ],
+      "copies": [
+        {"path": "192 HTML files with style#crs-earth-lock, 32 per language", "status": "fixed in this PR; live after merge and deploy"}
+      ],
+      "regression_test": "scripts/test-header-fit.py",
+      "planted_error_test": "python3 scripts/test-header-fit.py --plant-offset",
+      "status": "closed"
     }
   ]
 }
