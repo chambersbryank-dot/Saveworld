@@ -85,6 +85,38 @@
       "regression_test": "scripts/test-header-fit.py",
       "planted_error_test": "python3 scripts/test-header-fit.py --plant-offset",
       "status": "closed"
+    },
+    {
+      "id": "NAV-768-003",
+      "title": "Page-local critical styles still switch the desktop header on at 768 px",
+      "type": "layout",
+      "wrong_value": "Eight page-local critical style families still contain a header-specific @media (min-width:768px) desktop block that sets #topnav .spn to display:grid, hides .spn-toggle, and shows the two-row .spn-main. At 768 px on the reviewed head, AR Undergraduate Studies measured a 904 px settled header with the compact toggle hidden. The same giant header appeared on HE Undergraduate Studies, FR From Classroom to Solution, AR Formula Help, Match, Myth vs Fact, Orbits Guide, Solutions, Space, and HE World Map.",
+      "correct_value": "Those header-specific desktop blocks start at min-width 1140 px. In the compact band the menu toggle stays visible and the settled header stays near the compact closed-bar height. The sitewide gate inventories desktop-mode selectors in CSS and all non-archived inline style blocks and rejects desktop-display overrides that apply from 768 px through 1139 px.",
+      "derivation": {
+        "measured_on": "PR #1076 head 6213293e9a3943d19d5f81c029d56abb1deb9282, headless Chromium, Jan 2, 2027",
+        "ar_undergraduate_studies_768": {"settledHeaderH": 904, "scrolledHeaderH": 896, "toggle": "none"},
+        "he_world_map_768": {"settledHeaderH": 581, "toggle": "none"},
+        "ar_solutions_768": {"settledHeaderH": 485, "toggle": "none"},
+        "affected_copies_at_review": 67,
+        "review": "https://github.com/chambersbryank-dot/Saveworld/pull/1076#issuecomment-8312428355"
+      },
+      "first_reported": "ChatGPT independent targeted re-review of PR #1076, Jan 2, 2027, https://github.com/chambersbryank-dot/Saveworld/pull/1076#issuecomment-8312428355",
+      "owner": "Chief of Staff",
+      "fix": "Guarded exact-block migration of the page-local header media queries from 768 px to 1140 px. Other rules in sol-reserve and wm-hero-crit are unchanged. he/World_Map.html changes only that shared-header breakpoint. The six archive/mission-log copies are untouched. scripts/test-header-fit.py now inventories desktop-mode selectors sitewide without a rigid page count, samples the eight style families, checks actual header size, and plants only the old page-local desktop block.",
+      "wrong_patterns": [
+        "@media (min-width:768px){#topnav .spn{display:grid",
+        "@media (min-width:768px){html body.sol-page #topnav .spn{display:grid"
+      ],
+      "fixed_patterns": [
+        "@media (min-width:1140px){#topnav .spn{display:grid",
+        "@media (min-width:1140px){html body.sol-page #topnav .spn{display:grid"
+      ],
+      "copies": [
+        {"path": "learn-hero-crit, courses-hero-crit, match-hero-crit, myth-hero-crit, orbits-hero-crit, sol-reserve, space-nav-crit, wm-hero-crit", "status": "fixed in this PR; live after merge and deploy"}
+      ],
+      "regression_test": "scripts/test-header-fit.py",
+      "planted_error_test": "python3 scripts/test-header-fit.py --plant-local",
+      "status": "closed"
     }
   ]
 }

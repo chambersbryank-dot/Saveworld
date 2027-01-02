@@ -1,8 +1,8 @@
 name: Header fit regression
-# NAV-768-001 / NAV-768-002: fail if the tablet header brand overlaps
-# language/nav controls, the document is wider than the viewport, or a course
-# page keeps the stale 768 px --spn-h override. The planted-error steps restore
-# the old 768 px header and the stale course sticky offset.
+# NAV-768-001 / NAV-768-002 / NAV-768-003: fail if the tablet header brand
+# overlaps language/nav controls, the document is wider than the viewport, a
+# course page keeps the stale 768 px --spn-h override, or a page-local style
+# still switches the desktop header on in the compact band.
 on:
   pull_request:
     paths:
@@ -27,7 +27,7 @@ permissions:
 jobs:
   header:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install Chromium
@@ -40,3 +40,5 @@ jobs:
         run: python3 scripts/test-header-fit.py --plant
       - name: Planted course sticky offset must fail the gate
         run: python3 scripts/test-header-fit.py --plant-offset
+      - name: Planted page-local desktop header must fail the gate
+        run: python3 scripts/test-header-fit.py --plant-local
