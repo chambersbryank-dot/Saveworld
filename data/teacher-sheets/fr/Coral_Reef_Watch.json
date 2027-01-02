@@ -1,0 +1,599 @@
+{
+ "page": "Coral_Reef_Watch.html",
+ "title": "Coral Reef Watch : lire une alerte de chaleur envoyée par satellite",
+ "version": "2.2",
+ "sources_checked": "13 décembre 2026",
+ "lead": "Une leçon de 60 minutes pour les élèves de 11 à 14 ans (de la 6e à la 4e). Les élèves utilisent la méthode de la NOAA pour additionner le stress thermique de l’océan, semaine après semaine, et décident quand un récif a besoin d’une alerte.",
+ "glance": [
+  [
+   "Matière",
+   "Sciences de la Terre et de l’Univers, avec des mathématiques (nombres décimaux et expressions)"
+  ],
+  [
+   "Âge et niveau",
+   "De 11 à 14 ans (de la 6e à la 4e ; grades 6 à 8 aux États-Unis)"
+  ],
+  [
+   "Durée",
+   "60 minutes en classe, environ 15 minutes de préparation"
+  ],
+  [
+   "Contenu",
+   "Guide de l’enseignant, plan minuté, deux pages élève avec un graphique, un tableau des niveaux d’alerte, pistes de soutien, grille d’évaluation, corrigé, standards et sources. Versions PDF et Word modifiable."
+  ],
+  [
+   "Matériel",
+   "Tâches des élèves imprimées ou projetées, crayons, calculatrices (facultatif)"
+  ],
+  [
+   "Sécurité",
+   "En classe uniquement. Aucune précaution particulière."
+  ],
+  [
+   "Essai en classe",
+   "Pas encore essayée en classe."
+  ]
+ ],
+ "big_question": "Comment un satellite peut-il avertir qu’un récif corallien est en danger avant que les coraux ne deviennent blancs ?",
+ "goals": [
+  "Expliquer ce qu’est le blanchissement des coraux et pourquoi la chaleur de l’océan le provoque.",
+  "Calculer une valeur de degrés-semaines de chauffe (DHW) à partir d’un modèle de classe fictif à semaines constantes, construit à partir de relevés quotidiens de stress thermique.",
+  "Utiliser le tableau des niveaux d’alerte de la NOAA pour décider quelle alerte un récif doit recevoir, et justifier ce choix avec des preuves."
+ ],
+ "success": [
+  "Je peux dire en une phrase pourquoi les coraux deviennent blancs quand l’eau est trop chaude.",
+  "Je peux additionner seulement les relevés qui comptent et trouver le bon nombre de degrés-semaines de chauffe.",
+  "Je peux nommer le niveau d’alerte et montrer la ligne du tableau qui le prouve."
+ ],
+ "background": [
+  [
+   "Ce qu’est le blanchissement",
+   "Quand l’eau est trop chaude, les coraux expulsent les minuscules algues qui vivent dans leurs tissus et deviennent entièrement blancs [3]. Un corail blanchi n’est pas mort. Il peut se rétablir si le stress ne dure pas, mais il est plus fragile et peut mourir si la chaleur continue [3]. La hausse de la température de l’océan due au changement climatique est la première cause du blanchissement ; le ruissellement, la pollution, un fort ensoleillement et les marées extrêmement basses peuvent aussi le provoquer [3]. Tout blanchissement ne vient pas de la chaleur : en janvier 2010, une eau froide a fait blanchir des coraux dans les Keys de Floride [3]."
+  ],
+  [
+   "Ce que mesure Coral Reef Watch",
+   "Le programme Coral Reef Watch de la NOAA produit chaque jour des cartes satellitaires à une résolution de 5 km, avec des données de 1985 à aujourd’hui [2]. Ces produits permettent de surveiller directement 95 % des récifs coralliens du monde [2]. Deux mesures comptent dans cette leçon. Le HotSpot indique de combien la surface de la mer est plus chaude aujourd’hui que pendant le mois habituellement le plus chaud à cet endroit (HotSpot = SST − MMM, où SST est la température de surface de la mer et MMM la moyenne mensuelle maximale) [1]. Les degrés-semaines de chauffe (DHW, Degree Heating Weeks) additionnent les HotSpots de 1 °C ou plus sur les 12 dernières semaines : ils mesurent donc à la fois l’intensité et la durée de la chaleur [1]."
+  ],
+  [
+   "Pourquoi le total sur 12 semaines compte",
+   "Les coraux réagissent à la chaleur qui s’accumule dans le temps, pas à une seule journée chaude [1]. La NOAA indique que des DHW supérieurs à 4 °C-semaines provoquent un blanchissement important des coraux, et que des valeurs supérieures à 8 °C-semaines ont causé un blanchissement grave et une forte mortalité [1]. Dans son tableau d’alerte mis à jour en décembre 2023, la NOAA place les niveaux d’alerte 3, 4 et 5 à 12, 16 et 20 °C-semaines [1]. L’exemple de la NOAA : des HotSpots quotidiens de 1,0, 2,0, 0,8 et 1,2 °C donnent 0,6 °C-semaine, parce que 0,8 est inférieur à 1 °C et ne compte pas, et que chaque valeur quotidienne est divisée par 7 [1]."
+  ],
+  [
+   "Pourquoi c’est important pour les gens",
+   "Les récifs coralliens ne couvrent que 1 % de l’océan, mais ils abritent au moins 25 % de la vie marine du monde [4]. Ils protègent les côtes des vagues, des tempêtes et des inondations, et rapportent des milliards de dollars aux économies locales grâce au tourisme et à la pêche [4]. En 2005, les États-Unis ont perdu en un an la moitié de leurs récifs coralliens des Caraïbes lors d’un blanchissement massif [3]."
+  ]
+ ],
+ "words": [
+  [
+   "blanchissement des coraux",
+   "Quand des coraux stressés expulsent les algues qui vivent en eux et deviennent blancs.",
+   "[3]"
+  ],
+  [
+   "température de surface de la mer (SST)",
+   "La température de la couche tout en haut de l’océan.",
+   "[1]"
+  ],
+  [
+   "moyenne mensuelle maximale (MMM)",
+   "La température habituelle du mois le plus chaud à un endroit, en moyenne sur de nombreuses années.",
+   "[1]"
+  ],
+  [
+   "HotSpot",
+   "De combien de degrés aujourd’hui est plus chaud que la MMM.",
+   "[1]"
+  ],
+  [
+   "degrés-semaines de chauffe (DHW)",
+   "Le total, sur 12 semaines, du stress thermique qui compte (HotSpots de 1 °C ou plus). Unité : °C-semaines.",
+   "[1]"
+  ]
+ ],
+ "mistakes": [
+  "Additionner tous les nombres du tableau. Seuls les HotSpots de 1 °C ou plus comptent dans les DHW [1]. Faites entourer les relevés qui comptent avant d’additionner.",
+  "Croire qu’un corail blanchi est mort. Il est vivant mais stressé, et peut se rétablir si la chaleur cesse [3].",
+  "Ne lire que les DHW. Les niveaux d’alerte demandent aussi que le HotSpot du jour soit d’au moins 1 °C [1]. Un récif peut avoir des DHW élevés et afficher quand même « Pas de stress » aujourd’hui (voir la tâche 3)."
+ ],
+ "prereq": "Additionner des nombres décimaux à un chiffre après la virgule, lire un tableau, et savoir que les êtres vivants ont besoin de conditions comprises dans certaines limites.",
+ "plan_minutes": 60,
+ "plan": [
+  [
+   "Engager",
+   "8",
+   "Lisez à voix haute : en 2005, les États-Unis ont perdu en un an la moitié de leurs récifs coralliens des Caraïbes [3]. Posez la grande question. N’expliquez pas encore.",
+   "Les élèves écrivent une prédiction en une ligne : « Un satellite pourrait nous avertir en… »."
+  ],
+  [
+   "Explorer",
+   "12",
+   "Distribuez la page élève A et regardez ensemble le tableau d’exercice (tâche 1). Demandez : quelles semaines ont été plus chaudes que d’habitude ? Lesquelles l’ont été beaucoup plus ?",
+   "Les binômes entourent chaque semaine dont le HotSpot est de 1,0 ou plus. Preuve : des cercles aux bons endroits."
+  ],
+  [
+   "Expliquer",
+   "12",
+   "Présentez le HotSpot, les DHW et la règle du 1 °C avec les mots à enseigner. Faites l’exemple de la NOAA au tableau (1,0, 2,0, 0,8, 1,2 donnent 0,6) [1].",
+   "Les élèves expliquent avec leurs mots pourquoi 0,8 est laissé de côté."
+  ],
+  [
+   "Approfondir",
+   "16",
+   "Montrez le tableau des niveaux d’alerte de la NOAA (page élève B). Demandez l’alerte à la semaine 9, puis à la semaine 12.",
+   "Les élèves calculent les DHW, choisissent le niveau et écrivent la ligne qui le prouve."
+  ],
+  [
+   "Évaluer",
+   "12",
+   "Donnez la tâche de sortie. Rendez les prédictions.",
+   "Les élèves répondent à la grande question en trois phrases avec deux nombres et un numéro de source, puis révisent leur prédiction."
+  ]
+ ],
+ "prep": [
+  "Imprimez les pages élève A et B pour chaque élève, ou projetez-les. Gardez les pages du corrigé jusqu’à ce que les élèves aient terminé.",
+  "Ouvrez une fois la page de méthodologie 5 km de la NOAA pour pouvoir montrer le tableau d’alerte officiel [1].",
+  "Facultatif : ouvrez la carte de la zone d’alerte au blanchissement (maximum sur 7 jours) de NOAA Coral Reef Watch (voir la source 2 dans Sources) pour montrer un exemple réel à la fin. Elle montre le niveau de stress thermique le plus élevé à chaque endroit sur les sept derniers jours, et non le niveau d’un seul jour, et elle avertit d’un risque de blanchissement ; elle ne montre pas le blanchissement observé [1][2]."
+ ],
+ "short": "Pour une version de 30 minutes, sautez l’étape Engager et faites seulement les tâches 1 et 2. Pour la répartir sur deux jours, arrêtez-vous après Expliquer et commencez le deuxième jour par la tâche 2.",
+ "support": [
+  [
+   "Besoin de plus de soutien",
+   "Donnez le tableau avec les semaines qui comptent déjà grisées. Proposez le début de phrase : « La semaine 8 ne compte pas parce que… ». Autorisez la calculatrice."
+  ],
+  [
+   "Prêt pour plus de défi",
+   "Utilisez l’exemple quotidien de la NOAA (1,0, 2,0, 0,8, 1,2) et montrez pourquoi diviser par 7 donne 0,6 °C-semaine [1]. Puis demandez : pourquoi la NOAA utiliserait-elle des valeurs quotidiennes plutôt que des valeurs hebdomadaires ?"
+  ],
+  [
+   "Élèves allophones",
+   "Enseignez à l’avance les mots blanchissement, chaleur et alerte avec une image de corail sain et de corail blanchi. Acceptez des tableaux légendés et des phrases courtes."
+  ],
+  [
+   "Façons de montrer ses apprentissages",
+   "Réponse écrite, explication orale d’une minute, ou tableau en couleurs qui montre le niveau d’alerte de chaque semaine. Tous utilisent la même grille d’évaluation."
+  ]
+ ],
+ "rubric": {
+  "head": [
+   "Critère",
+   "Très bien (3)",
+   "Acquis (2)",
+   "En cours (1)"
+  ],
+  "rows": [
+   [
+    "Calcul",
+    "DHW correct de 9,0, en n’additionnant que les semaines qui comptent.",
+    "Petite erreur, mais la règle du 1 °C est appliquée.",
+    "Additionne toutes les valeurs, ou pas de total."
+   ],
+   [
+    "Utilisation du tableau",
+    "Niveau correct aux semaines 9 et 12, avec la ligne nommée.",
+    "Un niveau correct.",
+    "Niveau deviné sans le tableau."
+   ],
+   [
+    "Explication",
+    "Explique l’accumulation de la chaleur dans le temps et cite deux nombres avec leurs sources.",
+    "Explique l’idée, un nombre cité.",
+    "Répète la question ou ne donne aucune preuve."
+   ]
+  ]
+ },
+ "planet": {
+  "people": "Les communautés côtières comptent sur les récifs pour se protéger des vagues, des tempêtes et des inondations, et pour les revenus du tourisme et de la pêche [4]. Des alertes précoces aident les gestionnaires de récifs à agir avant que les dégâts soient faits.",
+  "nature": "Les récifs abritent au moins 25 % de la vie marine du monde [4]. Un système d’alerte qui surveille chaque jour 95 % des récifs du monde [2] aide à protéger cette vie, ce qui fait partie de la santé de toute notre planète."
+ },
+ "alignment": [
+  [
+   "NGSS MS-ESS3-3",
+   "Apply scientific principles to design a method for monitoring and minimizing a human impact on the environment.",
+   "Partiel",
+   "Couvert : comment fonctionne une vraie méthode de surveillance, à partir du réchauffement de l’océan, première cause du blanchissement [3]. Non couvert : les élèves ne conçoivent ni ne testent leur propre méthode."
+  ],
+  [
+   "CCSS RST.6-8.7",
+   "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+   "Fort",
+   "Les élèves passent des règles écrites aux tableaux de données et d’alerte."
+  ],
+  [
+   "CCSS RST.6-8.1",
+   "Cite specific textual evidence to support analysis of science and technical texts.",
+   "Fort",
+   "La tâche de sortie demande deux nombres sourcés."
+  ],
+  [
+   "CCSS 6.EE.B.6",
+   "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem.",
+   "Partiel",
+   "Couvert : lire HotSpot = SST − MMM et un total cumulé. Non couvert : les élèves n’écrivent pas leurs propres expressions."
+  ]
+ ],
+ "alignment_note": "Fort signifie un objectif principal de la leçon. Partiel signifie qu’une partie seulement du standard est traitée, et le tableau dit laquelle. Le texte des standards est cité en anglais, d’après nextgenscience.org, y compris les liens avec le Common Core qui y sont listés [5][6].",
+ "sources": [
+  [
+   "NOAA Coral Reef Watch 5km Methodology Page",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/methodology.php",
+   "Œuvre du gouvernement des États-Unis, domaine public"
+  ],
+  [
+   "NOAA Coral Reef Watch Daily 5km Satellite Coral Bleaching Heat Stress Monitoring Products (Version 3.1)",
+   "NOAA Coral Reef Watch",
+   "https://coralreefwatch.noaa.gov/product/5km/",
+   "Œuvre du gouvernement des États-Unis, domaine public"
+  ],
+  [
+   "What is coral bleaching?",
+   "NOAA National Ocean Service (page updated September 23, 2026)",
+   "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+   "Œuvre du gouvernement des États-Unis, domaine public"
+  ],
+  [
+   "Corals Tutorial: Why are coral reefs important?",
+   "NOAA National Ocean Service",
+   "https://oceanservice.noaa.gov/education/tutorial_corals/coral07_importance.html",
+   "Œuvre du gouvernement des États-Unis, domaine public"
+  ],
+  [
+   "MS-ESS3-3 Earth and Human Activity",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-3-earth-and-human-activity",
+   "Texte du standard cité pour l’alignement"
+  ],
+  [
+   "MS-ESS3-2 Earth and Human Activity (lists the Common Core connections RST.6-8.1, RST.6-8.7 and 6.EE.B.6)",
+   "NGSS Lead States, nextgenscience.org",
+   "https://www.nextgenscience.org/pe/ms-ess3-2-earth-and-human-activity",
+   "Texte du standard cité pour l’alignement"
+  ]
+ ],
+ "site_links": [
+  [
+   "Coral Reef Watch (NOAA) : la page de la leçon, avec ses cinq questions (qui, quoi, quand, où, pourquoi) et ses sources",
+   "fr/Coral_Reef_Watch.html"
+  ]
+ ],
+ "further": "Pour les enseignants : la source [1] donne l’explication complète de la NOAA sur le HotSpot et les DHW, avec son exemple résolu. La source [3] est une explication courte et facile à lire que les élèves peuvent utiliser.",
+ "review_required": [
+  "fact_check",
+  "curriculum",
+  "founder"
+ ],
+ "student_pages": [
+  {
+   "title": "Page élève A : quelles semaines comptent ?",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "p": "Données d’exercice : les douze nombres hebdomadaires sont des valeurs inventées pour un récif imaginaire. Ce ne sont pas de vrais relevés. Les règles et le tableau d’alerte sont ceux de la NOAA [1]. Hypothèse du modèle de classe : le HotSpot de chaque semaine reste le même les 7 jours de cette semaine, et le récif n’a eu aucun HotSpot de 1 °C ou plus avant la semaine 1. Le calcul reste ainsi court : chaque nombre est le HotSpot d’une semaine, et on additionne directement les semaines qui comptent. La méthode de la NOAA utilise des HotSpots quotidiens, chacun divisé par 7 [1]."
+    },
+    {
+     "fig": {
+      "src": "assets/teacher-sheets/img/Coral_Reef_Watch/fr/fig-hotspot-weeks.png",
+      "w": 80,
+      "alt": "Diagramme en barres du HotSpot hebdomadaire d’un récif imaginaire, semaines 1 à 12. Les barres indiquent 0, 0,5, 1,0, 1,5, 2,0, 2,0, 1,5, 0,8, 1,0, 0, 0 et 0 degré Celsius. Une ligne rouge en pointillés marque 1 degré Celsius. Le titre du graphique indique que les valeurs sont inventées."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Semaine",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12"
+      ],
+      "rows": [
+       [
+        "HotSpot (°C)",
+        "0",
+        "0.5",
+        "1.0",
+        "1.5",
+        "2.0",
+        "2.0",
+        "1.5",
+        "0.8",
+        "1.0",
+        "0",
+        "0",
+        "0"
+       ]
+      ],
+      "cls": "ts-table ts-data"
+     }
+    },
+    {
+     "h": "Tâche 1 : quelles semaines comptent ?"
+    },
+    {
+     "ol": [
+      "Entoure chaque semaine dont le HotSpot est de 1,0 °C ou plus.",
+      "Combien de semaines as-tu entourées ? ______",
+      "Pourquoi la semaine 8 (0,8 °C) ne compte-t-elle pas ? Utilise la règle du 1 °C."
+     ]
+    },
+    {
+     "writing": 2
+    },
+    {
+     "h": "Tâche 2 : additionner le stress thermique"
+    },
+    {
+     "ol": [
+      "Additionne les HotSpots que tu as entourés de la semaine 1 à la semaine 9. Ce total est le DHW à la fin de la semaine 9, en °C-semaines. DHW = ______ °C-semaines",
+      "Le HotSpot de la semaine 9 est de 1,0 °C. Utilise le tableau d’alerte de la page élève B pour nommer le niveau d’alerte à la semaine 9 : ______________________",
+      "Que dit la NOAA sur ce que ce niveau signifie pour les coraux ?"
+     ]
+    },
+    {
+     "writing": 2
+    }
+   ]
+  },
+  {
+   "title": "Page élève B : le tableau d’alerte et les semaines calmes",
+   "blocks": [
+    {
+     "namedate": 1
+    },
+    {
+     "h": "Le tableau d’alerte de la NOAA"
+    },
+    {
+     "table": {
+      "head": [
+       "Niveau de stress",
+       "Règle (HotSpot et DHW)",
+       "Ce que cela signifie selon la NOAA"
+      ],
+      "rows": [
+       [
+        "Pas de stress",
+        "HotSpot de 0 ou moins",
+        "Pas de stress thermique aujourd’hui"
+       ],
+       [
+        "Veille de blanchissement",
+        "HotSpot supérieur à 0 mais inférieur à 1",
+        "Plus chaud que d’habitude"
+       ],
+       [
+        "Avertissement de blanchissement",
+        "HotSpot de 1 ou plus et DHW supérieur à 0, inférieur à 4",
+        "Risque de blanchissement possible"
+       ],
+       [
+        "Niveau d’alerte 1",
+        "HotSpot de 1 ou plus et DHW de 4 à moins de 8",
+        "Risque de blanchissement de tout le récif"
+       ],
+       [
+        "Niveau d’alerte 2",
+        "HotSpot de 1 ou plus et DHW de 8 à moins de 12",
+        "Risque de blanchissement de tout le récif, avec mortalité des coraux sensibles à la chaleur"
+       ],
+       [
+        "Niveau d’alerte 3",
+        "HotSpot de 1 ou plus et DHW de 12 à moins de 16",
+        "Risque de mortalité de plusieurs espèces"
+       ],
+       [
+        "Niveau d’alerte 4",
+        "HotSpot de 1 ou plus et DHW de 16 à moins de 20",
+        "Risque de mortalité grave de plusieurs espèces (plus de 50 % des coraux)"
+       ],
+       [
+        "Niveau d’alerte 5",
+        "HotSpot de 1 ou plus et DHW de 20 ou plus",
+        "Risque de mortalité presque totale (plus de 80 % des coraux)"
+       ]
+      ],
+      "cls": "ts-table ts-ref-table",
+      "caption": "Niveaux de stress thermique liés au blanchissement des coraux, tels que mis à jour par NOAA Coral Reef Watch en décembre 2023 [1]. Formulation raccourcie."
+     }
+    },
+    {
+     "h": "Tâche 3 : les semaines calmes"
+    },
+    {
+     "ol": [
+      "À la semaine 12, le HotSpot est de 0. La fenêtre de 12 semaines couvre toujours les semaines 1 à 12. Quel est le DHW à la semaine 12 ? ______ °C-semaines",
+      "Quel niveau d’alerte le récif reçoit-il à la semaine 12, et pourquoi est-il différent de celui de la semaine 9 ?",
+      "Un gestionnaire de récif devrait-il cesser de s’inquiéter à la semaine 12 ? Donne une raison."
+     ]
+    },
+    {
+     "writing": 3
+    },
+    {
+     "h": "Tâche de sortie : répondre à la grande question"
+    },
+    {
+     "p": "En trois phrases, explique comment un satellite peut avertir qu’un récif est en danger avant que les coraux ne deviennent blancs. Utilise deux nombres et écris le numéro de la source après chacun, comme ceci : [1]."
+    },
+    {
+     "writing": 5
+    }
+   ]
+  }
+ ],
+ "answers_blocks": [
+  {
+   "p": "Pour l’enseignant uniquement. Gardez les pages du corrigé quand vous distribuez les pages élève."
+  },
+  {
+   "h": "Tâche 1"
+  },
+  {
+   "ol": [
+    "Les semaines 3, 4, 5, 6, 7 et 9. La semaine 8 ne compte pas parce que 0,8 est inférieur au seuil de 1 °C [1].",
+    "Six semaines.",
+    "La semaine 8 est à 0,8 °C. La NOAA laisse de côté les HotSpots inférieurs à 1 °C, donc on ne l’additionne pas [1]."
+   ]
+  },
+  {
+   "h": "Tâche 2"
+  },
+  {
+   "ol": [
+    "1,0 + 1,5 + 2,0 + 2,0 + 1,5 + 1,0 = 9,0 °C-semaines dans ce modèle fictif à semaines constantes. (La NOAA calcule un HotSpot quotidien et un DHW quotidien sur 84 jours en additionnant les HotSpots quotidiens ≥ 1 °C divisés par 7, et elle attribue les critères d’alerte d’un seul jour pour la même date, ainsi qu’une zone d’alerte au blanchissement au maximum glissant sur 7 jours : c’est une alerte de stress thermique, pas un blanchissement observé directement [1].)",
+    "Le HotSpot est de 1,0 et le DHW de 9,0, ce qui est entre 8 et 12 : le récif est donc au niveau d’alerte 2 [1].",
+    "NOAA : risque de blanchissement de tout le récif, avec mortalité des coraux sensibles à la chaleur [1]."
+   ]
+  },
+  {
+   "h": "Tâche 3"
+  },
+  {
+   "ol": [
+    "9,0 °C-semaines. La chaleur des semaines 3 à 9 est toujours dans la fenêtre de 12 semaines.",
+    "Pas de stress. Le HotSpot du jour est de 0, et chaque niveau d’alerte demande un HotSpot de 1 ou plus [1]. À la semaine 9, le HotSpot était de 1,0 et le DHW de 9,0.",
+    "Un gestionnaire devrait continuer à surveiller. La NOAA note que le stress thermique des trois derniers mois a pu nuire aux coraux, même si leur rétablissement a peut-être commencé [1]."
+   ]
+  },
+  {
+   "h": "Tâche de sortie (bonne réponse)"
+  },
+  {
+   "p": "Un satellite mesure chaque jour la température de surface de la mer et la compare au mois habituellement le plus chaud [1]. Coral Reef Watch additionne la chaleur en trop sur 12 semaines, et la NOAA indique que des totaux supérieurs à 4 °C-semaines provoquent un blanchissement important des coraux [1]. Comme le total augmente semaine après semaine, les gestionnaires peuvent être avertis avant que les coraux ne deviennent blancs."
+  },
+  {
+   "h": "Tableau semaine par semaine (pour l’option du tableau en couleurs)"
+  },
+  {
+   "p": "Modèle de classe fictif à semaines constantes (en supposant que le HotSpot quotidien de chaque semaine reste le même les 7 jours, et qu’il n’y a eu aucun HotSpot de 1 °C ou plus avant la semaine 1). Il montre les critères d’alerte d’un seul jour pour la même date, d’après le tableau de la NOAA de la page élève B. Ce n’est ni la zone d’alerte au blanchissement au maximum glissant sur 7 jours de la NOAA, ni le blanchissement observé sur le récif [1]."
+  },
+  {
+   "table": {
+    "head": [
+     "Semaine",
+     "HotSpot (°C)",
+     "DHW cumulé (°C-semaines)",
+     "Niveau d’alerte cette semaine-là"
+    ],
+    "rows": [
+     [
+      "1",
+      "0.0",
+      "0.0",
+      "Pas de stress"
+     ],
+     [
+      "2",
+      "0.5",
+      "0.0",
+      "Veille de blanchissement"
+     ],
+     [
+      "3",
+      "1.0",
+      "1.0",
+      "Avertissement de blanchissement"
+     ],
+     [
+      "4",
+      "1.5",
+      "2.5",
+      "Avertissement de blanchissement"
+     ],
+     [
+      "5",
+      "2.0",
+      "4.5",
+      "Niveau d’alerte 1"
+     ],
+     [
+      "6",
+      "2.0",
+      "6.5",
+      "Niveau d’alerte 1"
+     ],
+     [
+      "7",
+      "1.5",
+      "8.0",
+      "Niveau d’alerte 2"
+     ],
+     [
+      "8",
+      "0.8",
+      "8.0",
+      "Veille de blanchissement"
+     ],
+     [
+      "9",
+      "1.0",
+      "9.0",
+      "Niveau d’alerte 2"
+     ],
+     [
+      "10",
+      "0.0",
+      "9.0",
+      "Pas de stress"
+     ],
+     [
+      "11",
+      "0.0",
+      "9.0",
+      "Pas de stress"
+     ],
+     [
+      "12",
+      "0.0",
+      "9.0",
+      "Pas de stress"
+     ]
+    ],
+    "cls": "ts-table ts-data"
+   }
+  }
+ ],
+ "rubric_intro": "Notez chaque ligne de 1 à 3. Utilisez les lignes comme guide de discussion, pas comme une note pour toute la leçon.",
+ "design": "Conçue à rebours à partir des objectifs (Understanding by Design). Enseignée en cinq étapes (modèle 5E). Le soutien et le défi suivent les lignes directrices CAST de la conception universelle de l’apprentissage (UDL). Le contraste du texte respecte le niveau AA des WCAG 2.2.",
+ "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "endorse_note": "Cette fiche n’a pas été revue ni approuvée par la NOAA, ni par les organisations NGSS ou Common Core.",
+ "extension": {
+  "notes": "Facultatif, après la tâche de sortie : ouvrez les cartes quotidiennes gratuites de stress thermique à 5 km de NOAA Coral Reef Watch. Demandez aux élèves de trouver une zone de récifs, de lire son niveau d’alerte actuel et de le comparer au tableau d’alerte de la page élève B.",
+  "line": "Produits quotidiens de stress thermique à 5 km de NOAA Coral Reef Watch, cartes gratuites sans compte. Pour le prolongement facultatif du plan de la leçon.",
+  "url": "https://coralreefwatch.noaa.gov/product/5km/"
+ },
+ "extension_required": true,
+ "lang": "fr",
+ "slug": "coral-reef-watch-satellite-heat-stress-lesson-fr",
+ "keywords": [
+  "fiche enseignant",
+  "plan de leçon",
+  "collège",
+  "11-14 ans",
+  "leçon de 60 minutes",
+  "Coral Reef Watch",
+  "blanchissement des coraux",
+  "récifs coralliens",
+  "satellites",
+  "nombres décimaux",
+  "NGSS",
+  "Common Core"
+ ],
+ "candidate_status": {
+  "status": "candidate under review",
+  "display": "Édition candidate en cours de relecture. Non validée ni publiée. L’approbation du 29 décembre 2026 s’applique à l’édition anglaise 2.2, pas à cette traduction."
+ },
+ "review": {},
+ "translated_from_source_sha256": "8d371fd33ce70aa9d38f5dcb3caf09e70afa14e79a9147f7eb4baaa0d45e0313",
+ "translated_from_source_version": "2.2"
+}

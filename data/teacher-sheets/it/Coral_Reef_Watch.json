@@ -132,7 +132,7 @@
  "prep": [
   "Stampate le Pagine studente A e B per ogni studente, oppure proiettatele. Tenete da parte le pagine della chiave delle risposte finché gli studenti non hanno finito.",
   "Aprite una volta la pagina della NOAA sul metodo a 5 km, così potete mostrare la tabella ufficiale dei livelli di allerta [1].",
-  "Facoltativo: aprite l'attuale mappa dello stress termico di NOAA Coral Reef Watch (vedi la fonte 2 in Fonti) per mostrare un esempio reale alla fine."
+  "Facoltativo: aprite la mappa dell'area di allerta sbiancamento del massimo di 7 giorni di NOAA Coral Reef Watch (vedi la fonte 2 in Fonti) per mostrare un esempio reale alla fine. Mostra il livello di stress termico più alto in ogni luogo negli ultimi sette giorni, non il livello di un solo giorno, e avverte del rischio di sbiancamento; non mostra lo sbiancamento osservato [1][2]."
  ],
  "short": "Per 30 minuti: saltate Coinvolgere e svolgete solo i Compiti 1 e 2. Su due giorni: fermatevi dopo Spiegare e ripartite dal Compito 2.",
  "support": [
@@ -270,7 +270,7 @@
      "namedate": 1
     },
     {
-     "p": "Dati di esercizio: i dodici numeri settimanali sono valori di esercizio inventati per una barriera immaginaria. Non sono letture reali. Le regole e la tabella dei livelli di allerta sono della NOAA [1]. Per rendere i calcoli brevi, ogni numero è l'HotSpot di una settimana e si sommano direttamente le settimane che contano. Il metodo della NOAA usa HotSpot giornalieri, ciascuno diviso per 7 [1]."
+     "p": "Dati di esercizio: i dodici numeri settimanali sono valori di esercizio inventati per una barriera immaginaria. Non sono letture reali. Le regole e la tabella dei livelli di allerta sono della NOAA [1]. Ipotesi del modello didattico: l'HotSpot di ogni settimana è lo stesso in tutti i 7 giorni di quella settimana, e la barriera non ha avuto HotSpot di 1 °C o più prima della settimana 1. Così i calcoli restano brevi: ogni numero è l'HotSpot di una settimana e si sommano direttamente le settimane che contano. Il metodo della NOAA usa HotSpot giornalieri, ciascuno diviso per 7 [1]."
     },
     {
      "fig": {
@@ -475,7 +475,7 @@
    "h": "Tabella settimana per settimana (per l'opzione della tabella colorata)"
   },
   {
-   "p": "Modello didattico sintetico a settimana costante (che presuppone che l'HotSpot giornaliero di ogni settimana resti costante per tutti i 7 giorni), che mostra i criteri di allerta di un solo giorno per la stessa data della tabella NOAA nella Pagina studente B, distinti dall'area di allerta sbiancamento del massimo mobile di 7 giorni della NOAA e dallo sbiancamento osservato sulla barriera [1]."
+   "p": "Modello didattico sintetico a settimana costante (che presuppone che l'HotSpot giornaliero di ogni settimana resti costante per tutti i 7 giorni e che non ci siano stati HotSpot di 1 °C o più prima della settimana 1), che mostra i criteri di allerta di un solo giorno per la stessa data della tabella NOAA nella Pagina studente B, distinti dall'area di allerta sbiancamento del massimo mobile di 7 giorni della NOAA e dallo sbiancamento osservato sulla barriera [1]."
   },
   {
    "table": {
@@ -609,6 +609,6 @@
    "notes": "Version 2.0 (pilot draft). Later corrections were checked by SI."
   }
  },
- "translated_from_source_sha256": "726c7c0f9dd3ad38b261038b69f11cb92936637a28220e92cd35156d79334752",
+ "translated_from_source_sha256": "8d371fd33ce70aa9d38f5dcb3caf09e70afa14e79a9147f7eb4baaa0d45e0313",
  "translated_from_source_version": "2.2"
 }
