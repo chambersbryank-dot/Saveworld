@@ -798,10 +798,15 @@ class GenericLedgerPlantedErrors(unittest.TestCase):
         return td
 
     def run_gate(self, root, *extra):
+        env = os.environ.copy()
+        env.setdefault(
+            "INTEGRITY_BASELINE_LEDGER",
+            str(ROOT / "data/teacher-sheets/corrections-ledger.json"),
+        )
         return subprocess.run(
             [sys.executable, str(root / "scripts/teacher_sheet_numbers_check.py"), "--strict",
              "--root", str(root), *extra],
-            capture_output=True, text=True)
+            capture_output=True, text=True, env=env)
 
     def test_useless_pattern_is_caught_by_self_check(self):
         """A pattern that cannot match the published wrong value must be rejected."""
@@ -905,7 +910,7 @@ class GenericLedgerPlantedErrors(unittest.TestCase):
                 self.assertTrue(entry.get("fixed_patterns"), f"{entry['id']} has no wrong_patterns or fixed_patterns")
             else:
                 self.assertTrue(plant and pattern_catches_plant(entry, plant), f"{entry['id']} has no valid plant")
-                if not patterns_catch_published_wrong(entry) and entry["id"] != "AMD-CRW-001":
+                if not patterns_catch_published_wrong(entry):
                     self.fail(f"{entry['id']} patterns do not catch published_wrong or wrong_value")
             with self.subTest(entry=entry["id"]):
                 td = self._checkout_for_ledger(ledger)
