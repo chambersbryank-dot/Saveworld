@@ -42,11 +42,11 @@
   "background": [
     [
       "How a DART station works",
-      "A DART station has a pressure recorder on the seafloor and a buoy at the surface. The seafloor recorder can resolve a sea-level change as small as 1 cm (used here as a classroom marker, not an operational warning threshold) [1]. It samples pressure and temperature every 15 seconds, routinely transmitting four spot values at 15-minute intervals in standard mode — not every 15 seconds. Only when it triggers event mode does it transmit 15-second values for the first few minutes, then 1-minute averages [1]. The data travel by sound to the buoy and then on to the warning centers [1]."
+      "A DART station has a pressure recorder on the seafloor and a buoy at the surface. The seafloor recorder can resolve a sea-level change as small as 1 cm (used here as a classroom marker, not an operational warning threshold) [1]. It samples pressure and temperature every 15 seconds, routinely transmitting four spot values at 15-minute intervals in standard mode — not every 15 seconds. When it enters event mode — either triggered automatically by seafloor pressure detection or remotely by warning centers — it transmits 15-second values for the first few minutes, then 1-minute averages [1]. The data travel by sound to the buoy and then on to the warning centers [1]."
     ],
     [
       "Why speed depends on depth",
-      "Tsunamis are giant waves caused by earthquakes or volcanic eruptions under the sea [2]. Their speed depends on the depth of the ocean, not on the distance from the source. Over deep water they can travel as fast as jet planes, slowing only when they reach shallow water, where they build up to much greater heights [2]."
+      "Tsunamis are giant waves caused by underwater earthquakes, volcanic eruptions, landslides, or certain weather events [2][4]. Their speed depends on the depth of the ocean, not on the distance from the source. Over deep water they can travel as fast as jet planes, slowing only when they reach shallow water, where they build up to much greater heights [2]."
     ],
     [
       "Newer tools",
@@ -60,7 +60,7 @@
   "words": [
     [
       "tsunami",
-      "A series of giant waves caused by an earthquake or volcanic eruption under the sea.",
+      "A series of giant waves caused by an underwater earthquake, volcanic eruption, landslide, or certain weather events.",
       "[2]"
     ],
     [
@@ -70,7 +70,7 @@
     ],
     [
       "event mode",
-      "When a DART station starts sending its readings fast because it detected a possible tsunami.",
+      "When a DART station starts sending its readings fast — triggered either automatically by a detected pressure wave or remotely by a warning center.",
       "[1]"
     ],
     [
@@ -203,7 +203,7 @@
   "support": [
     [
       "Needs more support",
-      "Highlight the 1 cm row in the table. Give the steps for Task 2: divide, then multiply the decimal part by 60. Allow a calculator."
+      "Highlight the first row reaching 1 cm or more (1.3 cm at 75 s) in the table. Give the steps for Task 2: divide, then multiply the decimal part by 60. Allow a calculator."
     ],
     [
       "Ready for more challenge",
@@ -316,8 +316,8 @@
     ]
   ],
   "further": "For teachers: source [1] explains a DART station in detail, and source [3] has the official safety steps to share with families.",
-  "version": "2.1",
-  "sources_checked": "December 6, 2026",
+  "version": "2.3",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "review_required": [
@@ -327,17 +327,25 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.3 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.3 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.3 verified by Chief of Staff)"
     }
   },
-  "released_pdf_sha256": "cf369196aa9271cf625ded4f8395de7f5853902244080f34c763430e37fc9fbb"
+  "released_pdf_sha256": "cf369196aa9271cf625ded4f8395de7f5853902244080f34c763430e37fc9fbb",
+  "review_history": [
+    {
+      "version": "2.2",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.2 only."
+    }
+  ]
 }

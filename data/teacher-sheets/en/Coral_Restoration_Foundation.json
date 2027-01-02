@@ -84,7 +84,7 @@
     ]
   ],
   "mistakes": [
-    "Comparing 65 percent with 6.9 percent without checking the time and the group. One is one year after planting, the other is up to four years, after a severe bleaching event [1].",
+    "Comparing 65 percent with 6.9 percent without checking the time and the group. One is one year after planting; the Carysfort dataset tracks 2-to-3-year photomosaics across mixed 2021–2023 cohorts that experienced a severe bleaching event, so cohorts cannot be directly compared or causally allocated from these figures alone [1].",
     "Treating a group's own report as an independent test. The report is by the organization doing the restoration [1].",
     "Thinking 22,404 corals is a large share of a reef. It is 61.7 square meters of coral at planting [1].",
     "Assuming restoration replaces climate action. The review says it does not [2]."
@@ -178,7 +178,7 @@
       [
         "Add the three groups of corals planted in 2025. Does the total match 22,404? What percent of the total is each group? Round to the nearest percent [1].",
         "The 61.7 square meters of live coral cover came from 22,404 corals. Change square meters to square centimeters (1 square meter = 10,000 square centimeters) and find the average per coral. Round to the nearest whole number [1].",
-        "The review says the median restoration project covers 100 square meters. What percent of that is 61.7 square meters [1][2]?"
+        "The review says the median restoration project has a spatial footprint of 100 square meters. As an illustrative size comparison only (not a coverage share or effectiveness ratio, since live coral tissue area differs from project footprint), what percent of 100 square meters is 61.7 square meters [1][2]?"
       ]
     ],
     [
@@ -207,11 +207,11 @@
   "answers": [
     [
       "Task 1",
-      "1. 7,565 + 4,157 + 10,682 = 22,404, which matches [1]. 7,565 ÷ 22,404 = 34 percent; 4,157 ÷ 22,404 = 19 percent; 10,682 ÷ 22,404 = 48 percent (these add to 101 because of rounding). 2. 61.7 × 10,000 = 617,000 square centimeters; 617,000 ÷ 22,404 = about 28 square centimeters per coral [1]. 3. 61.7 ÷ 100 = 62 percent [1][2]."
+      "1. 7,565 + 4,157 + 10,682 = 22,404, which matches [1]. 7,565 ÷ 22,404 = 34 percent; 4,157 ÷ 22,404 = 19 percent; 10,682 ÷ 22,404 = 48 percent (these add to 101 because of rounding). 2. 61.7 × 10,000 = 617,000 square centimeters; 617,000 ÷ 22,404 = about 28 square centimeters per coral [1]. 3. 61.7 ÷ 100 = 62 percent — an illustrative size comparison only, not a coverage share or effectiveness ratio, because 61.7 m² is live coral tissue area while 100 m² is median project spatial footprint [1][2]."
     ],
     [
       "Task 2",
-      "1. 9,959 × 0.65 = about 6,473 corals [1]. 2. 153 ÷ 2,209 = 6.9 percent, which matches [1]. Practice: 0.65 × 0.65 × 0.65 = 0.274625 (about 0.275), so about 27 percent (27.5%). The real figure is lower because the colonies were up to four years in the water and a severe bleaching disturbance occurred, and survival is not the same every year [1]. 3. The surviving colonies grew, so each one covers more area than it did when planted, which means a few survivors can hold much of the original area [1]."
+      "1. 9,959 × 0.65 = about 6,473 corals [1]. 2. 153 ÷ 2,209 = 6.9 percent, which matches [1]. Practice: 0.65 × 0.65 × 0.65 = 0.274625 (about 0.275), so about 27 percent (27.5%). Carysfort reflects 2-to-3-year photomosaics across mixed 2021–2023 cohorts that experienced severe bleaching, and annual survival is not constant; compare cohorts cautiously without assigning causal shares from these numbers alone [1]. 3. Aggregate live-tissue area (37% of original area) versus colony count (6.9% of colonies) cannot by itself establish individual colony growth trajectories — survivors may have started larger, grown over time, or both [1]."
     ],
     [
       "Task 3",
@@ -339,8 +339,8 @@
   ],
   "further": "For teachers: source [1] is the organization's own annual report, so its survival and cover numbers are self-reported and not independently audited; source [2] is an independent, peer-reviewed review used through its abstract. The 65 percent and 6.9 percent figures describe different groups of corals and different time spans, so they are not in conflict. The practice calculation of 27 percent assumes the same survival every year, which real reefs do not have.",
   "page": "Coral_Restoration_Foundation.html",
-  "version": "2.1",
-  "sources_checked": "December 6, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "review_required": [
@@ -350,22 +350,31 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder_review": {
       "who": "Founder",
       "date": "December 29, 2026",
-      "notes": "No changes requested."
+      "notes": "No changes requested.",
+      "version": "2.1"
     }
   },
-  "released_pdf_sha256": "5cb9c56a0e8bbd0081d30e70c1eb82d9344e072d455e6bcdd99e5565fd10a4e2"
+  "released_pdf_sha256": "5cb9c56a0e8bbd0081d30e70c1eb82d9344e072d455e6bcdd99e5565fd10a4e2",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ]
 }

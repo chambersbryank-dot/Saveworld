@@ -526,6 +526,51 @@ class PlantedStaleValueFails(unittest.TestCase):
 
 
 
+
+    def test_pr1059_planted_defects_fail(self):
+        """#1059 source fixes: all 12 sheets pass strict gate and planted regressions fail."""
+        td = self._checkout()
+        try:
+            all_12 = [
+                "--sheet", "GLOBE_Program", "--sheet", "ISS_Water_Recovery",
+                "--sheet", "Coral_Restoration_Foundation", "--sheet", "Rare_Fish_Forever",
+                "--sheet", "Salt_Marshes", "--sheet", "Seagrass",
+                "--sheet", "Mote_Marine_Laboratory", "--sheet", "Phoenix_Islands_Protected_Area",
+                "--sheet", "Posidonia_Meadows", "--sheet", "Cabo_Pulmo",
+                "--sheet", "Kelp_Forests", "--sheet", "Tsunami_Early_Warning",
+            ]
+            before = self.run_gate(td, *all_12)
+            self.assertEqual(before.returncode, 0, before.stdout[-2500:])
+
+            plants = [
+                ("Coral_Restoration_Foundation", "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
+                 "cannot by itself establish individual colony growth trajectories",
+                 "The surviving colonies grew, so each one covers more area than it did when planted", "CRF-002"),
+                ("Rare_Fish_Forever", "data/teacher-sheets/en/Rare_Fish_Forever.json",
+                 "removing fishing pressure gives fish a chance to recover",
+                 "Full ban: benefit, fish recover fastest", "RARE-001"),
+                ("Salt_Marshes", "data/teacher-sheets/en/Salt_Marshes.json",
+                 "minimum integer is 301", "so 300 is a minimum", "SALT-001"),
+                ("Cabo_Pulmo", "data/teacher-sheets/en/Cabo_Pulmo.json",
+                 "gross revenue per business", "income per person", "CABO-002"),
+                ("Kelp_Forests", "data/teacher-sheets/en/Kelp_Forests.json",
+                 "multiyear mapped footprint >50 (single-year peak 14.9)", "historic maximum over 50", "KELP-002"),
+                ("Tsunami_Early_Warning", "data/teacher-sheets/en/Tsunami_Early_Warning.json",
+                 "first row reaching 1 cm or more (1.3 cm at 75 s)", "Highlight the 1 cm row in the table.", "TSU-002"),
+            ]
+            for sheet, rel, good, bad, eid in plants:
+                p = td / rel
+                orig = p.read_text(encoding="utf-8")
+                self.assertIn(good, orig, f"{rel} missing {good}")
+                p.write_text(orig.replace(good, bad, 1), encoding="utf-8")
+                after = self.run_gate(td, "--sheet", sheet)
+                self.assertNotEqual(after.returncode, 0, f"Planted {eid} did not fail gate!")
+                self.assertIn(eid, after.stdout)
+                p.write_text(orig, encoding="utf-8")
+        finally:
+            shutil.rmtree(td)
+
+
 class NumbersCheckFalsePositives(unittest.TestCase):
     def test_json_strings_skips_released_pdf_sha256(self):
         from teacher_sheet_numbers_check import json_strings

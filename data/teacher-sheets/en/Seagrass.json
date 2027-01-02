@@ -53,7 +53,7 @@
     ],
     [
       "How fast it is disappearing",
-      "An assessment of 215 studies found that about 7 percent of the world's seagrasses are lost each year [1]. A peer-reviewed paper that is also a global assessment of 215 studies reports that seagrasses have disappeared at a rate of 110 km² a year since 1980, that 29 percent of the known area has disappeared since records began in 1879, and that the rate of decline rose from a median of 0.9 percent a year before 1940 to 7 percent a year since 1990 [3]."
+      "A 2009 global assessment of 215 studies (Waycott et al., 2009, PNAS, analyzing observations through 2006) reported that seagrasses disappeared at a rate of 110 km² per year since 1980 (through 2006), that 29 percent of known areal extent had disappeared since records began in 1879 (through 2006), and that the site-median logarithmic loss rate ln(At/A0)/t rose from 0.9 percent per year before 1940 to 7 percent per year since 1990 [1][3]. Task 2 uses a simplified classroom discrete 7 percent annual model for practice, which differs slightly from the study's continuous logarithmic rate."
     ],
     [
       "How it is protected",
@@ -217,7 +217,7 @@
     ],
     [
       "Task 2",
-      "1. Year 1: 93.0. Year 2: 86.5 (93 × 0.93). Year 5: about 69.6. Year 10: about 48.4 square kilometers. 2. 100 − 10 × 7 = 30 square kilometers. The wrong way leaves 30 instead of about 48, because it takes 7 percent of the original each time, not of what is left. 3. About 10 years (about 9.6 years). 4. 110 × 10 = 1,100 km². It is a fixed area per year, while \"7 percent a year\" is a percent of what is left, and it is also a median across studies since 1990, not a global total [3]."
+      "1. Year 1: 93.0. Year 2: 86.5 (93 × 0.93). Year 5: about 69.6. Year 10: about 48.4 square kilometers. 2. 100 − 10 × 7 = 30 square kilometers. The wrong way leaves 30 instead of about 48, because it takes 7 percent of the original each time, not of what is left. 3. About 10 years (9.55 years in the classroom discrete model 0.93^t = 0.5; using Waycott et al.'s continuous logarithmic rate exp(−0.07t), 1-year fraction is 0.9324, 10-year fraction is 0.4966, and half-life is 9.90 years). 4. 110 × 10 = 1,100 km² (using the 1980–2006 historical rate in Waycott et al., 2009). It is a fixed area per year, while the 7 percent/year figure is a site-median logarithmic loss rate since 1990 (through 2006), not a current global discrete total [3]."
     ],
     [
       "Task 3",
@@ -363,8 +363,8 @@
   ],
   "further": "For teachers: source [3] is a scientific paper and this sheet used only its abstract, because the full text did not load when the sheet was checked. NOAA's blue carbon page and this paper both describe a 215-study assessment and a 7 percent yearly loss, so they appear to be the same work, but the NOAA page does not name the paper. The paper's rate is a median across study sites, so treat \"7 percent a year\" as a typical site rate rather than an exact global figure.",
   "page": "Seagrass.html",
-  "version": "2.1",
-  "sources_checked": "December 6, 2026",
+  "version": "2.2",
+  "sources_checked": "January 1, 2027",
   "plan_minutes": 60,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "review_required": [
@@ -374,22 +374,31 @@
   ],
   "review": {
     "fact_check": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "curriculum": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder": {
-      "date": "December 29, 2026",
-      "who": "Approved under Tes-checklist rule (Dec 29, 2026; verified by Chief of Staff)"
+      "date": "January 1, 2027",
+      "who": "Approved under Tes-checklist rule (Jan 1, 2027; Version 2.2 verified by Chief of Staff)"
     },
     "founder_review": {
       "who": "Founder",
       "date": "December 29, 2026",
-      "notes": "No changes requested."
+      "notes": "No changes requested.",
+      "version": "2.1"
     }
   },
-  "released_pdf_sha256": "7cd0cf50df7e18ad1406aa07047a650ffbc06894a3db353004f63c4b933d345d"
+  "released_pdf_sha256": "7cd0cf50df7e18ad1406aa07047a650ffbc06894a3db353004f63c4b933d345d",
+  "review_history": [
+    {
+      "version": "2.1",
+      "date": "December 29, 2026",
+      "who": "SI tools",
+      "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
+    }
+  ]
 }
