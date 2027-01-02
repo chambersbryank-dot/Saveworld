@@ -45,7 +45,7 @@
     ],
     [
       "From the ground to satellites",
-      "GLOBE Satellite Match connects volunteers' ground observations with satellite data taken at the same time and place [1]. Cloud observations are matched to geostationary satellites (GOES, Meteosat and Himawari) and to polar-orbiting missions such as PACE, NOAA-20 (JPSS) and the wider Earth Observing System [1]. Land cover observations are matched to Landsat 8 and 9 images, with 30-meter resolution, and to Sentinel-2 images, with 10-meter resolution [1]."
+      "GLOBE Satellite Match pairs a ground observation with satellite data of a nearby location taken close in time. For GLOBE Clouds, that pairing is within 15 minutes of a satellite overpass; land-cover protocols differ [1]. Cloud observations are matched to geostationary satellites (GOES, Meteosat and Himawari) and to polar-orbiting missions such as PACE, NOAA-20 (JPSS) and the wider Earth Observing System [1]. Land cover observations are matched to Landsat 8 and 9 images, with 30-meter resolution, and to Sentinel-2 images, with 10-meter resolution [1]."
     ],
     [
       "Why ground reports still matter",
@@ -341,7 +341,7 @@
           "ol": [
             "Practice reports, made up for this lesson. Cloud cover in percent, ground observer then satellite: (A) thin, wispy high clouds: 25 and 0. (B) clouds over snowy ground: 75 and 30. (C) thick low clouds: 100 and 100. (D) clear sky: 0 and 0. (E) scattered puffy clouds: 50 and 45. Which reports differ by more than 20 percentage points?",
             "Use the Satellite Match page [1] to give a reason for each big difference.",
-            "Why does GLOBE match a ground report to a satellite image taken at the same time and place [1]?"
+            "Why does GLOBE Clouds match a ground report to a satellite overpass of a nearby location within 15 minutes, and why do land-cover matches follow a different protocol [1]?"
           ]
         },
         {
@@ -446,5 +446,6 @@
       "notes": "December 29, 2026 checklist approval applies to Version 2.1 only."
     }
   ],
-  "date_published": "December 18, 2026"
+  "date_published": "October 16, 2026",
+  "date_modified": "January 1, 2027"
 }

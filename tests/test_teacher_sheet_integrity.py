@@ -705,20 +705,60 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
         sheets_10 = [
             ("Cabo_Pulmo", "2026-12-06", "2027-01-01"),
             ("Coral_Restoration_Foundation", "2026-12-06", "2027-01-01"),
-            ("GLOBE_Program", "2026-12-18", "2027-01-01"),
+            ("GLOBE_Program", "2026-10-16", "2027-01-01"),
             ("ISS_Water_Recovery", "2026-12-18", "2027-01-01"),
             ("Kelp_Forests", "2026-12-06", "2027-01-01"),
-            ("Mote_Marine_Laboratory", "2026-12-06", "2026-12-06"),
+            ("Mote_Marine_Laboratory", "2026-10-12", "2027-01-01"),
             ("Rare_Fish_Forever", "2026-12-06", "2027-01-01"),
             ("Salt_Marshes", "2026-12-06", "2027-01-01"),
             ("Seagrass", "2026-12-06", "2027-01-01"),
             ("Tsunami_Early_Warning", "2026-12-06", "2027-01-01"),
         ]
-        self.assertEqual(tsr.check_release_hash_sync([f"{s}.html" for s, _, _ in sheets_10], root=ROOT), [])
+        unchanged = [f"{s}.html" for s, _, _ in sheets_10 if s not in {"GLOBE_Program", "Mote_Marine_Laboratory"}]
+        self.assertEqual(tsr.check_release_hash_sync(unchanged, root=ROOT), [])
+        # Rebuilt GLOBE/Mote PDFs must not inherit the previous released hash.
+        rebuilt = tsr.check_release_hash_sync(["GLOBE_Program.html", "Mote_Marine_Laboratory.html"], root=ROOT)
+        self.assertTrue(any("released_pdf_sha256 mismatch" in p for p in rebuilt), rebuilt)
         for s, exp_pub, exp_mod in sheets_10:
             html_text = (ROOT / f"{s}.html").read_text(encoding="utf-8")
             self.assertIn(f'"datePublished": "{exp_pub}"', html_text, f"{s}.html lost original datePublished {exp_pub}")
             self.assertIn(f'"dateModified": "{exp_mod}"', html_text, f"{s}.html missing dateModified {exp_mod}")
+
+    def test_globe_item_bound_fields_and_planted_stale_background_fails(self):
+        source = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
+        background = source["background"][1][1]
+        question = source["student_pages"][1]["blocks"][2]["ol"][2]
+        glossary = source["words"][1][1]
+        self.assertIn("nearby location", background)
+        self.assertIn("within 15 minutes", background)
+        self.assertNotIn("same time and place", background)
+        self.assertIn("within 15 minutes", question)
+        self.assertIn("land-cover", question)
+        self.assertNotIn("same time and place", question)
+        self.assertIn("within 15 minutes", glossary)
+        html = (ROOT / "GLOBE_Program.html").read_text(encoding="utf-8")
+        self.assertNotIn("same time and place", html)
+        self.assertIn("within 15 minutes", html)
+        pdf = subprocess.run(["pdftotext", "-layout", str(ROOT / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"), "-"], capture_output=True, text=True)
+        self.assertEqual(pdf.returncode, 0, pdf.stderr)
+        self.assertNotIn("same time and place", pdf.stdout)
+        self.assertIn("within 15 minutes", pdf.stdout)
+        # Plant the stale phrase in the background field only; a correct phrase elsewhere must not hide it.
+        planted = json.loads(json.dumps(source))
+        planted["background"][1][1] = planted["background"][1][1].replace(
+            "nearby location taken close in time",
+            "satellite data taken at the same time and place",
+            1,
+        )
+        self.assertIn("same time and place", planted["background"][1][1])
+        self.assertNotIn("same time and place", planted["student_pages"][1]["blocks"][2]["ol"][2])
+        self.assertIn("within 15 minutes", planted["words"][1][1])
+        field_errors = []
+        if "same time and place" in planted["background"][1][1]:
+            field_errors.append("background")
+        if "same time and place" in planted["student_pages"][1]["blocks"][2]["ol"][2]:
+            field_errors.append("task")
+        self.assertEqual(field_errors, ["background"])
 
 if __name__ == "__main__":
     unittest.main()
