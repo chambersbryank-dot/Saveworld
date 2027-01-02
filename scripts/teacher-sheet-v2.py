@@ -12,7 +12,7 @@ sheets) keeps working unchanged.
 Usage: python3 scripts/teacher-sheet-v2.py [Page.html ...]   (default: every file in data/teacher-sheets/en)
 Idempotent."""
 import json, re, sys, os, html, glob
-from teacher_sheet_release import pdf_release_state
+from teacher_sheet_release import pdf_release_state, sheet_dates, current_approval_bound, current_review_claim
 E = lambda s: html.escape(str(s), quote=True)
 _CITE = re.compile(r'\s*((?:\[\d+\])+)')
 _SEEN = {}   # citation number -> times cited so far in this render (ids ts-r<n>-<k>, for the back links in Sources)
@@ -392,8 +392,14 @@ def candidate_rows(d):
     for h in d.get('review_history') or []:
         rows.append([f"Version {h.get('version', '')} history", h.get('who', ''), local_date(h.get('date', '')), h.get('notes', '')])
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
+def current_pdf_cleared(d):
+    page = d.get('page') or ''
+    pdf = 'assets/teacher-sheets/' + page.replace('.html', '') + '-teacher-sheet.pdf'
+    return os.path.exists(pdf) and pdf_release_state(pdf) == 'reviewed'
 def review_status(d):
     if candidate_edition(d): return candidate_status_text(d)
+    if not current_review_claim(d):
+        return 'Earlier approval is kept only as history. Current edition is not cleared.'
     if by_rule(d): return rule_status(d)
     r = d.get('review') or {}
     req = required(d)
@@ -420,6 +426,10 @@ def rule_rows(d):
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
     if candidate_edition(d): return candidate_rows(d)
+    if not current_review_claim(d):
+        rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
+                [tl('Current edition'), '', '', 'Earlier approval is kept only as history. Current edition is not cleared.']]
+        return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
     if by_rule(d): return rule_rows(d)
     r = d.get('review') or {}
     checked = bool(r.get('fact_check', {}).get('date'))
@@ -603,6 +613,14 @@ def _plain(s):
 def iso_date(s):
     import datetime
     return datetime.datetime.strptime(s, '%B %d, %Y').date().isoformat()
+def _learning_dates(page, d, src):
+    published, modified = sheet_dates(page, d, src)
+    out = {}
+    if published:
+        out['datePublished'] = iso_date(published)
+    if modified:
+        out['dateModified'] = iso_date(modified)
+    return out
 def topic_name(src, d):
     m = re.search(r'<script type="application/ld\+json">(\{(?:(?!</script>).)*?"@type": ?"Article"(?:(?!</script>).)*?)</script>', src, re.S)
     if m:
@@ -629,7 +647,7 @@ def learning_resource(page, d, src):
           'license': d.get('license_url', CC_URL), 'teaches': [_plain(g) for g in d['goals']],
           'about': [{'@type': 'Thing', 'name': topic_name(src, d)}],
           'educationalAlignment': al,
-          'datePublished': iso_date(d['sources_checked']), 'dateModified': iso_date(d['sources_checked']),
+          **_learning_dates(page, d, src),
           'publisher': {'@id': SITE + '#organization'}, 'author': {'@id': SITE + '#organization'}}
     if os.path.exists(pdf_path(page)):
         lr['encoding'] = {'@type': 'MediaObject', 'name': d['title'] + ': teacher sheet (PDF)', 'contentUrl': SITE + pdf_path(page), 'encodingFormat': 'application/pdf'}

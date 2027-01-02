@@ -1,6 +1,6 @@
 {
   "title": "Saving Planets teacher-sheet corrections ledger",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "baseline": "origin/main ff75a14548",
   "purpose": "One record per known teacher-sheet correction, with every affected copy and host, so a fix is tracked until it is in the source, on the site and replaced on every host. Checked by scripts/teacher_sheet_numbers_check.py.",
   "status_values": {
@@ -958,10 +958,13 @@
       "first_reported": "PR #966 commit 42b683c7a1 (Dec 29, 2026)",
       "owner": "Chief of Staff",
       "status": "minor: printed value is correctly rounded",
-      "wrong_patterns": [],
+      "wrong_patterns": [
+        "0\\.65 × 0\\.65 × 0\\.65 = 0\\.275, so about 27 percent"
+      ],
       "fixed_patterns": [
         "0\\.274625"
       ],
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_crf_unrounded_cube_removed_fails",
       "copies": [
         {
           "path": "data/teacher-sheets/en/Coral_Restoration_Foundation.json",
@@ -2648,10 +2651,13 @@
         "formula": "scope check, no arithmetic change",
         "result": "72–76% (2017–21)"
       },
-      "wrong_patterns": [],
+      "wrong_patterns": [
+        "72 to 76 percent of all fishing vessels are illegal today"
+      ],
       "fixed_patterns": [
         "72 to 76 percent"
       ],
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_gfw_scope_drift_fails",
       "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
       "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
       "copies": [
@@ -2760,10 +2766,13 @@
         "formula": "comparison check",
         "result": "qualified reference thresholds"
       },
-      "wrong_patterns": [],
+      "wrong_patterns": [
+        "21 pounds per volunteer is the exact average"
+      ],
       "fixed_patterns": [
         "reference values"
       ],
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_icc_reference_threshold_as_exact_average_fails",
       "first_reported": "Bryan-approved Dec 29, 2026 efficiency amendment, outstanding material corrections at PR #966 head d2e81305f0",
       "owner": "correction worker applies in a Saveworld PR; Chief of Staff gate; Claude and ChatGPT independent checks",
       "copies": [
@@ -3844,6 +3853,570 @@
       "replaced": true,
       "note": "Version 2.6 content was approved on 42041e48 and merged as bc19c709. PR #1067 removed candidate_status and qualified Version 2.1 Founder review as historic while stamping v2.6 with the Jan 1, 2027 checklist check (ChatGPT targeted GO on 569261291cb89abb63c3afa3b8e15f64af379f0a). The site was verified live Jan 1, 2027, 4:38 PM HST. The Internet Archive replacement was verified Jan 1, 2027, 5:01 PM HST. TRACKER_MIRROR.md row 391 is the only listed external copy; Zenodo has no Ocean Cleanup record, and Tes resource 13672657 was removed. Fixed in every copy and replaced on every host; closed. The TOC-001 planted-error tests in tests/test_teacher_sheet_integrity.py and the Ocean Cleanup gate in scripts/teacher_sheet_numbers_check.py remain unchanged and enforced.",
       "content_disposition": "verified_fixed"
+    },
+    {
+      "id": "TS-DATE-001",
+      "sheet": "shared-generator",
+      "title": "JSON-LD datePublished must not be inferred from a later sources_checked recheck",
+      "type": "release-metadata",
+      "wrong_value": "datePublished falls back to sources_checked",
+      "correct_value": "datePublished comes from the verified first-publication date in publication-dates.json or an explicit date_published field. A source-check refresh must not reset it.",
+      "first_reported": "ChatGPT NO-GO on PR #1073, comment 8296884269, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "d.get('date_published') or d['sources_checked']"
+      ],
+      "fixed_patterns": [
+        "publication-dates.json"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2.py",
+          "edition": "shared generator",
+          "status": "fixed in this PR: datePublished no longer falls back to sources_checked"
+        },
+        {
+          "path": "data/teacher-sheets/publication-dates.json",
+          "edition": "verified first-publication record",
+          "status": "fixed in this PR: dates taken from currently published JSON-LD"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Open until independent review. Planted test: test_planted_sources_checked_fallback_fails."
+    },
+    {
+      "id": "TS-DATE-002",
+      "sheet": "shared-generator",
+      "title": "JSON-LD dateModified must not be inferred from sources_checked",
+      "type": "release-metadata",
+      "wrong_value": "dateModified falls back to sources_checked",
+      "correct_value": "dateModified comes from the verified substantive-modification date. A source-check-only refresh is not a modification.",
+      "first_reported": "ChatGPT NO-GO on PR #1073, comment 8296884269, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "d.get('date_modified') or d['sources_checked']"
+      ],
+      "fixed_patterns": [
+        "date_modified"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2.py",
+          "edition": "shared generator",
+          "status": "fixed in this PR: dateModified no longer falls back to sources_checked"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Open until independent review. Planted test: test_date_published_preserved_separately_from_sources_checked."
+    },
+    {
+      "id": "TS-REL-001",
+      "sheet": "shared-generator",
+      "title": "A routine PDF build must not rewrite released_pdf_sha256",
+      "type": "release-gate",
+      "wrong_value": "sync_released_pdf_sha256 writes the new PDF hash during a routine web build",
+      "correct_value": "Routine builds never modify approval evidence. Hash promotion is a separate review-backed transition bound to the exact source, edition fingerprint, PDF, and two GO receipts.",
+      "first_reported": "ChatGPT NO-GO on PR #1073, comment 8296884269, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "sync_released_pdf_sha256\\(f'data/teacher-sheets/en"
+      ],
+      "fixed_patterns": [
+        "promote_released_edition"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2-pdf.py",
+          "edition": "PDF builder",
+          "status": "fixed in this PR: routine web build no longer syncs released_pdf_sha256"
+        },
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR: promotion requires exact-edition approval receipts"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Open until independent review. Planted test: test_routine_build_does_not_bless_changed_pdf."
+    },
+    {
+      "id": "TS-REL-002",
+      "sheet": "shared-generator",
+      "title": "Candidate editions must stay ineligible for released stamp and sitemap distribution",
+      "type": "release-gate",
+      "wrong_value": "candidate_status sheets with a matching released_pdf_sha256 returned reviewed and entered the PDF sitemap",
+      "correct_value": "pdf_release_state returns draft for any candidate edition. Candidate PDFs are omitted from sitemap-teacher-sheets.xml.",
+      "first_reported": "ChatGPT NO-GO on PR #1073, comment 8296884269, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "candidate edition is sitemap-eligible",
+        "candidate PDF is listed in sitemap-teacher-sheets.xml"
+      ],
+      "fixed_patterns": [
+        "candidate editions are ineligible"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR: candidates are independently ineligible"
+        },
+        {
+          "path": "sitemap-teacher-sheets.xml",
+          "edition": "PDF sitemap",
+          "status": "fixed in this PR: Hawaii Wildlife Fund candidate PDF removed; Ocean Cleanup restored after #1067 released stamp"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Ocean Cleanup is no longer a candidate after #1067. Hawaii Wildlife Fund remains a candidate and stays sitemap-ineligible. Open until independent review."
+    },
+    {
+      "id": "TS-REV-001",
+      "sheet": "shared-generator",
+      "title": "Current review stamps must bind to the reviewed edition fingerprint",
+      "type": "release-gate",
+      "wrong_value": "historical review fields render as current approval after a substantive content change",
+      "correct_value": "current_approval_bound requires the lesson-content fingerprint to match release-bindings.json. A changed edition keeps earlier approval only as history.",
+      "first_reported": "ChatGPT NO-GO on PR #1073, comment 8296884269, Jan 1, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "historical review fields render as current approval"
+      ],
+      "fixed_patterns": [
+        "reviewed_edition_sha256"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher-sheet-v2.py",
+          "edition": "shared generator",
+          "status": "fixed in this PR: unbound editions render historical approval only"
+        },
+        {
+          "path": "data/teacher-sheets/release-bindings.json",
+          "edition": "edition fingerprints",
+          "status": "fixed in this PR: current reviewed sheets recorded"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Open until independent review. Planted test: test_review_stamp_unbinds_when_edition_changes."
+    },
+    {
+      "id": "TS-DATE-003",
+      "sheet": "shared-generator",
+      "title": "Date checks must read the teacher-sheet LearningResource block, not the topic-page Article block",
+      "type": "release-metadata",
+      "wrong_value": "checker reads the first JSON-LD dates, which can be the Article block while LearningResource still uses sources_checked",
+      "correct_value": "html_jsonld_dates reads only the LearningResource block. Published LearningResource datePublished and dateModified must match publication-dates.json.",
+      "first_reported": "Chief of Staff readiness check on PR #1073 head 5f70b59beba818d4b01a24157c9d94bed1fdff75, Jan 2, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "LearningResource dates still equal sources_checked"
+      ],
+      "fixed_patterns": [
+        "html_jsonld_dates reads only the LearningResource block"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "shared generator",
+          "status": "fixed in this PR: LearningResource dates checked separately from Article dates"
+        },
+        {
+          "path": "GLOBE_Program.html",
+          "edition": "English LearningResource JSON-LD",
+          "status": "fixed in this PR: datePublished 2026-10-16 and dateModified 2026-11-10 restored"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Open until independent review. Planted test: test_planted_stale_learning_resource_dates_fail."
+    },
+    {
+      "id": "TS-REL-003",
+      "sheet": "shared-generator",
+      "title": "A PDF whose bytes no longer match the approved hash must stay off the teacher-sheet sitemap",
+      "type": "release-gate",
+      "wrong_value": "unmatched reviewed PDF remains sitemap-listed",
+      "correct_value": "pdf_sitemap_eligible is false when the PDF hash does not match released_pdf_sha256, and check_invariants fails if that PDF is listed.",
+      "first_reported": "Chief of Staff readiness check on PR #1073 head 5f70b59beba818d4b01a24157c9d94bed1fdff75, Jan 2, 2027 HST",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "unmatched reviewed PDF remains sitemap-listed"
+      ],
+      "fixed_patterns": [
+        "ineligible PDF is listed in sitemap-teacher-sheets.xml"
+      ],
+      "copies": [
+        {
+          "path": "sitemap-teacher-sheets.xml",
+          "edition": "teacher-sheet PDF sitemap",
+          "status": "fixed in this PR: unmatched Copernicus, Phytoplankton, Sargassum, Webb and Whales PDFs removed"
+        },
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "shared generator",
+          "status": "fixed in this PR: listed ineligible PDFs fail --check"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "content_disposition": "fixed_pending_review",
+      "note": "Hashes were not rewritten. Open until independent review. Planted test: test_planted_unmatched_pdf_sitemap_listing_fails."
+    },
+    {
+      "id": "TS-REL-004",
+      "sheet": "shared-generator",
+      "title": "Promotion must update every release record together and reject invalid GO evidence",
+      "type": "release-gate",
+      "wrong_value": "promote_released_edition writes only released_pdf_sha256 and accepts arbitrary seats or commit strings",
+      "correct_value": "Promotion updates the English source, release-bindings.json, released-manifest.json and derivatives.json together, and writes approval only with authorized seats, GO verdicts, the same exact commit, no open material ledger entries, and evidence that the PDF came from that source.",
+      "wrong_patterns": [
+        "promote_released_edition writes only released_pdf_sha256"
+      ],
+      "fixed_patterns": [
+        "Explicit promotion updates every related record together"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_promote_rejects_arbitrary_seat_and_updates_all_records",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-005",
+      "sheet": "shared-generator",
+      "title": "Release bindings must cover generator and translation fingerprints, and pdf_release_state must check edition binding",
+      "type": "release-gate",
+      "wrong_value": "bindings cover only English source content; generator edits, translation edits, and rewriting both a PDF and its source hash passed",
+      "correct_value": "current_approval_bound and pdf_release_state require matching lesson, generator and translation fingerprints. Rewriting a PDF and its source hash without promotion stays draft.",
+      "wrong_patterns": [
+        "bindings cover only English source content"
+      ],
+      "fixed_patterns": [
+        "generator_sha256"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/release-bindings.json",
+          "edition": "edition fingerprints",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_generator_edit_unbinds_approval",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-006",
+      "sheet": "shared-generator",
+      "title": "Deleting a teacher-sheet HTML page or PDF must fail the release gate",
+      "type": "release-gate",
+      "wrong_value": "Deleting a GLOBE HTML page and PDF passed",
+      "correct_value": "check_invariants fails when a required HTML page or PDF is missing.",
+      "wrong_patterns": [
+        "Deleting a GLOBE HTML page and PDF passed"
+      ],
+      "fixed_patterns": [
+        "missing HTML page"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_deleted_globe_html_and_pdf_fail",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-007",
+      "sheet": "shared-generator",
+      "title": "Manifest --write must preserve hosts, lifecycle and historic receipts",
+      "type": "release-gate",
+      "wrong_value": "teacher_sheet_manifest.py --write drops hosts and lifecycle fields, including Ocean Cleanup receipts",
+      "correct_value": "Manifest --write preserves hosts, lifecycle and recorded receipts, including the Ocean Cleanup Internet Archive receipt.",
+      "wrong_patterns": [
+        "--write drops hosts and lifecycle fields"
+      ],
+      "fixed_patterns": [
+        "hosts and lifecycle fields are kept on --write"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_manifest.py",
+          "edition": "release record",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/host-receipts.json",
+          "edition": "host receipts",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_manifest_write_preserves_hosts_and_receipts",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-DATE-004",
+      "sheet": "shared-generator",
+      "title": "Publication-date checks must fail when datePublished is removed or rewritten in both HTML and the date record",
+      "type": "release-metadata",
+      "wrong_value": "the check passed when GLOBE datePublished was removed, and when the original publication date changed in both HTML and publication-dates.json",
+      "correct_value": "Missing LearningResource datePublished fails. Original publication dates are locked in original-publication-baseline.json. Date checks cover all six languages and are tested by executing the generator across sheets.",
+      "wrong_patterns": [
+        "GLOBE's datePublished was removed"
+      ],
+      "fixed_patterns": [
+        "original-publication-baseline.json"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "data/teacher-sheets/original-publication-baseline.json",
+          "edition": "locked first-publication dates",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_publication_date_changed_in_html_and_record_fails",
+      "note": "Mote dateModified is December 29, 2026 from MOTE-001 / PR #995. Ocean Cleanup dateModified is January 1, 2027 from TOC-001. Open until independent review."
+    },
+    {
+      "id": "TS-CI-001",
+      "sheet": "shared-generator",
+      "title": "Ledger, manifest and quiz checks must block every PR, and closed corrections must fail forever",
+      "type": "release-gate",
+      "wrong_value": "teacher-sheet-integrity.yml is report-only for ledger and manifest checks and misses HTML-only changes; closed corrections print closed-but-present without failing",
+      "correct_value": "Ledger, manifest, quiz, course-ledger and Life Terra checks are blocking on every PR. A closed correction whose wrong pattern reappears fails CI on any date.",
+      "wrong_patterns": [
+        "closed-but-present"
+      ],
+      "fixed_patterns": [
+        "regression of a closed correction"
+      ],
+      "copies": [
+        {
+          "path": ".github/workflows/teacher-sheet-integrity.yml",
+          "edition": "CI",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "scripts/teacher_sheet_numbers_check.py",
+          "edition": "numbers check",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_closed_correction_regression_fails",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-008",
+      "sheet": "shared-generator",
+      "title": "Release promotion must bind the current edition and require one reviewed head",
+      "type": "release-gate",
+      "wrong_value": "promotion writes released_pdf_sha256 while the edition binding stays stale, and GO receipts need only be nonempty",
+      "correct_value": "Promotion requires both GO receipts to name the same reviewed head, requires the current edition fingerprint, fails closed on a stale binding, and writes the binding together with the PDF hash.",
+      "first_reported": "ChatGPT integration checkpoint on PR #1073, comment 8314103561, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "promotion leaves a stale edition binding"
+      ],
+      "fixed_patterns": [
+        "both GO receipts to name the same reviewed head"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "tests/test_teacher_sheet_integrity.py",
+          "status": "fixed in this PR"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_promotion_transition_binds_the_reviewed_edition",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.ReleaseHashAndDateIntegrity.test_promotion_transition_binds_the_reviewed_edition"
+    },
+    {
+      "id": "TS-DATE-005",
+      "sheet": "shared-generator",
+      "title": "Translated LearningResource dates must follow the verified publication record",
+      "type": "release-metadata",
+      "wrong_value": "Posidonia translation LearningResource dates used the later source-check date December 31, 2026",
+      "correct_value": "All six languages keep original publication and substantive modification dates from publication-dates.json. Rechecking sources never resets datePublished.",
+      "wrong_patterns": [
+        "Posidonia translation LearningResource dates used the later source-check date"
+      ],
+      "fixed_patterns": [
+        "original-publication-baseline.json"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_translated_learning_resource_dates_fail",
+      "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-009",
+      "sheet": "shared-generator",
+      "title": "A new edition cannot inherit an earlier public approval stamp",
+      "type": "release-gate",
+      "wrong_value": "promotion left the old December 29 review stamp on a changed edition, and the pre-promotion PDF still said the current edition was not cleared",
+      "correct_value": "Current checklist claims bind to the current edition. Earlier approvals move to history. The final PDF stamp is prepared before exact review, and promotion rejects a PDF that still says the current edition is not cleared.",
+      "wrong_patterns": [
+        "promotion left the old December 29 review stamp"
+      ],
+      "fixed_patterns": [
+        "current_review_claim"
+      ],
+      "copies": [
+        {"path": "scripts/teacher_sheet_release.py", "status": "fixed in this PR"},
+        {"path": "scripts/teacher-sheet-v2.py", "status": "fixed in this PR"}
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_release_lifecycle_updates_public_outputs_and_manifest"
+    },
+    {
+      "id": "TS-REL-010",
+      "sheet": "shared-generator",
+      "title": "Promotion must update the manifest content hash and verify the release record",
+      "type": "release-gate",
+      "wrong_value": "promotion updated the PDF byte hash and left the old content_sha256, so manifest verification failed",
+      "correct_value": "Promotion writes the normalized PDF content hash with the source, bindings, manifest and derivatives, verifies the record, and restores every release record if validation fails.",
+      "wrong_patterns": [
+        "promotion updated the PDF byte hash and left the old content_sha256"
+      ],
+      "fixed_patterns": [
+        "content_sha256"
+      ],
+      "copies": [
+        {"path": "scripts/teacher_sheet_release.py", "status": "fixed in this PR"}
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_failed_promotion_leaves_release_records_unchanged"
+    },
+    {
+      "id": "TS-REL-011",
+      "sheet": "shared-generator",
+      "title": "Translation or generator drift cannot keep or regain current release eligibility",
+      "type": "release-gate",
+      "wrong_value": "a changed translation or generator left the English PDF reviewed, and rebind-identical restored current approval without new GO receipts",
+      "correct_value": "Current eligibility requires matching generator and translation fingerprints. Identical English bytes remain historical identity only. Rebind refuses unreviewed translation drift and refuses a generator change unless an equivalent migration is explicit.",
+      "wrong_patterns": [
+        "rebind-identical restored current approval without new GO receipts"
+      ],
+      "fixed_patterns": [
+        "unreviewed translation drift cannot be rebound"
+      ],
+      "copies": [
+        {"path": "scripts/teacher_sheet_release.py", "status": "fixed in this PR"}
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_translation_drift_stays_ineligible_and_cannot_rebind"
+    },
+    {
+      "id": "TS-REL-012",
+      "sheet": "shared-generator",
+      "title": "Missing publication baseline, locale page, LearningResource date or sitemap must fail closed",
+      "type": "release-gate",
+      "wrong_value": "deleting the publication baseline, a French topic page, an Arabic LearningResource dateModified, or the teacher-sheet sitemap returned 0 problems",
+      "correct_value": "check_invariants requires the locked baseline, every expected topic locale page, LearningResource dates on existing sheet editions, and the exact eligible sitemap set.",
+      "wrong_patterns": [
+        "returned 0 problems"
+      ],
+      "fixed_patterns": [
+        "original-publication-baseline.json is missing or empty"
+      ],
+      "copies": [
+        {"path": "scripts/teacher_sheet_release.py", "status": "fixed in this PR"}
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_missing_baseline_locale_learning_resource_date_and_sitemap_fail"
     }
   ]
 }

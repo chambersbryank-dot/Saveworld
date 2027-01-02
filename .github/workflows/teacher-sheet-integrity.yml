@@ -1,35 +1,37 @@
-name: Teacher-sheet integrity (report only)
-# Scientific gate for teacher sheets. REPORT ONLY for now: the job never fails the build.
-# Green SEO CI is not scientific approval. Switch the check to --strict after the open
-# corrections in data/teacher-sheets/corrections-ledger.json are merged.
+name: Teacher-sheet integrity
+# Blocking scientific gate for teacher sheets, quizzes, course correction ledgers
+# and the Life Terra newsletter correction. Runs on every pull request, including
+# HTML-only changes. Closed corrections fail forever. Report-only mode is gone.
 on:
   pull_request:
-    paths:
-      - 'data/teacher-sheets/**'
-      - 'docs/tes/**'
-      - 'assets/teacher-sheets/**'
-      - 'scripts/teacher_sheet_*.py'
-      - 'scripts/teacher-sheet-*.py'
-      - 'tests/test_teacher_sheet_integrity.py'
-      - '.github/workflows/teacher-sheet-integrity.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  report:
+  integrity:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Install pdftotext
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - name: Teacher-sheet numbers check (report mode)
-        continue-on-error: true
-        run: python3 scripts/teacher_sheet_numbers_check.py --report
-      - name: Released manifest
-        continue-on-error: true
+      - name: Teacher-sheet numbers check (strict, blocking)
+        env:
+          INTEGRITY_BASE_REF: origin/${{ github.base_ref }}
+        run: python3 scripts/teacher_sheet_numbers_check.py --strict --allow-open-list
+      - name: Released manifest (blocking)
         run: python3 scripts/teacher_sheet_manifest.py --verify
       - name: Overlay and planted-stale tests
         run: python3 -m unittest tests/test_teacher_sheet_integrity.py
+      - name: Release invariants (blocking)
+        run: python3 scripts/teacher_sheet_release.py --check
+      - name: Quiz sweep across all courses and six languages
+        run: python3 scripts/quiz-sweep.py
+      - name: Course correction ledgers
+        run: python3 scripts/course_ledger_holds_check.py
+      - name: Life Terra newsletter correction
+        run: python3 scripts/life_terra_correction_check.py
+      - name: Planted Life Terra error must fail
+        run: python3 scripts/life_terra_correction_check.py --plant

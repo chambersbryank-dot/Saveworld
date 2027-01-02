@@ -1045,6 +1045,7 @@ def check_pipa_items(root):
 def run(root, args):
     ledger_path = root / "data/teacher-sheets/corrections-ledger.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    full_ledger = ledger
     copies = collect_copies(root, ledger)
     wanted = set(args.sheet or [])
     if wanted:
@@ -1055,6 +1056,7 @@ def run(root, args):
         copies = [c for c in copies if c.sheet in wanted]
         ledger = dict(ledger, entries=[e for e in ledger["entries"] if e["sheet"] in wanted])
     problems = []
+    problems.extend(closed_ledger_baseline_problems(root, full_ledger))
     out = []
     P = out.append
     head = git(root, "rev-parse", "--short=10", "HEAD") or "?"
@@ -1089,6 +1091,8 @@ def run(root, args):
             P(f"    {mark:5} {r['copy']}  [{r['edition']}]" + (f"  e.g. \"{r['example'][:90]}\"" if r["example"] else ""))
         if bad and status != "closed":
             problems.append(f"{e['id']}: wrong value still present in {len(bad)} copy/copies")
+        if bad and status == "closed":
+            problems.append(f"regression of a closed correction {e['id']}")
         if not rows:
             P("    (no copies of this sheet found)")
 
@@ -1208,7 +1212,8 @@ def run(root, args):
                 hay = c.text + " " + c.raw
                 if c.kind == "json" and c.where == "main" and (root / c.path).exists():
                     hay += " " + (root / c.path).read_text(encoding="utf-8")  # sources are kept out of the number text
-                if not any(p.search(hay) for p in pats):
+                compact = re.sub(r"\s+", "", hay)
+                if not any(p.search(hay) or p.search(compact) for p in pats):
                     miss.append(c.id)
             P(f"    citation {cit['id']}: missing in {len(miss)} edition(s)")
             for h in miss:
@@ -1470,6 +1475,8 @@ def main():
     ap.add_argument("--json", help="write the report text is not JSON; reserved")
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
     ap.add_argument("--sheet", action="append", default=[], help="limit to one sheet (repeatable)")
+    ap.add_argument("--allow-open-list", action="store_true",
+                    help="in --strict mode, ignore only previously recorded open occurrences")
     args = ap.parse_args()
     if not args.report and not args.strict:
         args.strict = True
@@ -1480,7 +1487,192 @@ def main():
     print(text)
     if args.report:
         return 0
+    if args.allow_open_list:
+        problems = apply_open_allow_list(Path(args.root).resolve(), problems)
+        if problems:
+            print("Allow-list filtered remaining problem(s):")
+            for p in problems:
+                print(f"  - {p}")
+        else:
+            print("Allow-list: no remaining problems.")
     return 1 if problems else 0
+
+
+BRACE = re.compile(r"\{([^{}]+)\}")
+ALLOW_LIST_PATH = "data/teacher-sheets/strict-open-allow-list.json"
+
+
+def expand_brace_path(path):
+    match = BRACE.search(path)
+    if not match:
+        return [path]
+    out = []
+    for piece in match.group(1).split(","):
+        out.extend(expand_brace_path(path[:match.start()] + piece.strip() + path[match.end():]))
+    return out
+
+
+def load_baseline_ledger(root):
+    override = os.environ.get("INTEGRITY_BASELINE_LEDGER")
+    if override:
+        path = Path(override)
+        if path.exists():
+            return json.loads(path.read_text(encoding="utf-8"))
+        return None
+    for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+        if not ref:
+            continue
+        blob = git(root, "show", f"{ref}:data/teacher-sheets/corrections-ledger.json")
+        if blob:
+            return json.loads(blob)
+    return None
+
+
+def closed_ledger_baseline_problems(root, ledger):
+    baseline = load_baseline_ledger(root)
+    if baseline is None:
+        return ["closed-ledger baseline unavailable"]
+    current = {e["id"]: e for e in ledger.get("entries", [])}
+    problems = []
+
+    def copy_paths(entry):
+        paths = []
+        for copy in entry.get("copies") or []:
+            raw = copy.get("path") or ""
+            if raw:
+                paths.extend(expand_brace_path(raw))
+        return paths
+
+    for entry in baseline.get("entries", []):
+        if entry.get("status") != "closed":
+            continue
+        now = current.get(entry["id"])
+        if now is None:
+            problems.append(f"closed correction removed: {entry['id']}")
+            continue
+        if now.get("status") != "closed":
+            problems.append(f"closed correction reopened: {entry['id']}")
+        if now.get("sheet") != entry.get("sheet"):
+            problems.append(f"closed correction sheet changed: {entry['id']}")
+        old_patterns = list(entry.get("wrong_patterns") or [])
+        new_patterns = list(now.get("wrong_patterns") or [])
+        missing = [p for p in old_patterns if p not in new_patterns]
+        if missing:
+            problems.append(f"closed correction patterns weakened: {entry['id']}")
+        dropped = [p for p in copy_paths(entry) if p not in set(copy_paths(now))]
+        if dropped:
+            problems.append(f"closed correction copies weakened: {entry['id']}")
+    sitewide = root / "data/corrections-ledger.json"
+    if sitewide.exists():
+        site = json.loads(sitewide.read_text(encoding="utf-8"))
+        for ref in (os.environ.get("INTEGRITY_BASE_REF"), "origin/main", "main"):
+            blob = git(root, "show", f"{ref}:data/corrections-ledger.json")
+            if not blob:
+                continue
+            base_site = json.loads(blob)
+            current_site = {e["id"]: e for e in site.get("entries", [])}
+            for entry in base_site.get("entries", []):
+                if entry.get("status") != "closed":
+                    continue
+                now = current_site.get(entry["id"])
+                if now is None:
+                    problems.append(f"closed correction removed: {entry['id']}")
+                elif now.get("status") != "closed":
+                    problems.append(f"closed correction reopened: {entry['id']}")
+            break
+    return problems
+
+
+def apply_open_allow_list(root, problems):
+    """Ignore only previously recorded open occurrences. New or recurring ones fail.
+
+    Closed-correction regressions are never suppressed.
+    """
+    path = root / ALLOW_LIST_PATH
+    if not path.exists():
+        return problems + [f"allow-list missing: {ALLOW_LIST_PATH}"]
+    data = json.loads(path.read_text(encoding="utf-8"))
+    allowed = list(data.get("ids") or [])
+    initial = list(data.get("initial_ids") or [])
+    remaining = []
+    extra = [i for i in allowed if i not in initial]
+    if extra:
+        remaining.append("allow-list grew: " + ", ".join(extra))
+    ledger = json.loads((root / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
+    status = {e["id"]: e.get("status", "open") for e in ledger.get("entries", [])}
+    occurrences = data.get("occurrences") or {}
+    for i in allowed:
+        if i not in status:
+            remaining.append(f"allow-list names unknown ledger id {i}")
+        elif status[i] == "closed":
+            remaining.append(f"allow-list names closed ledger id {i}")
+    stale_allowed = [row.get("path") for row in (data.get("stale_translations") or []) if row.get("path")]
+    stale_initial = [row.get("path") for row in (data.get("initial_stale_translations") or []) if row.get("path")]
+    stale_extra = [p for p in stale_allowed if p not in stale_initial]
+    if stale_extra:
+        remaining.append("stale allow-list grew: " + ", ".join(stale_extra))
+    allowed_set = set(allowed)
+    stale_set = set(stale_allowed)
+    recorded_citations = set(data.get("recorded_citations") or [])
+    for p in problems:
+        if p.startswith("regression of a closed correction"):
+            remaining.append(p)
+            continue
+        if p.startswith("derivatives:"):
+            continue
+        if p in recorded_citations:
+            continue
+        matched = None
+        for i in allowed_set:
+            if p.startswith(i + ":") or p.startswith(i + " "):
+                matched = i
+                break
+        if matched:
+            recorded = set(occurrences.get(matched) or [])
+            # The problem line names the count, not each copy. Recheck copies below.
+            continue
+        remaining.append(p)
+    # New copies of an allowed open ID still fail.
+    copies = collect_copies(root, ledger)
+    for entry in ledger.get("entries", []):
+        if entry["id"] not in allowed_set:
+            continue
+        recorded = set(occurrences.get(entry["id"]) or [])
+        hits = [r["copy"] for r in ledger_hits(entry, copies) if r["state"] == "wrong value present"]
+        new = [c for c in hits if c not in recorded]
+        if new:
+            remaining.append(f"{entry['id']}: new occurrence in {', '.join(new)}")
+        missing_recorded = [c for c in recorded if c not in hits]
+        # A recorded occurrence that disappeared is fine; the list may shrink later.
+        _ = missing_recorded
+    der = root / "data/teacher-sheets/derivatives.json"
+    recorded_der = {}
+    if der.exists():
+        for d in json.loads(der.read_text(encoding="utf-8")).get("derivatives", []):
+            recorded_der[d["path"]] = d
+    current_bad = []
+    for lang in LANGS:
+        if lang == "en":
+            continue
+        folder = root / "data/teacher-sheets" / lang
+        if not folder.exists():
+            continue
+        for pth in sorted(folder.glob("*.json")):
+            rel = str(pth.relative_to(root))
+            srcp = root / "data/teacher-sheets/en" / pth.name
+            rec = recorded_der.get(rel, {}).get("translated_from_source_sha256")
+            if not rec:
+                rec = json.loads(pth.read_text(encoding="utf-8")).get("translated_from_source_sha256")
+            edition = recorded_der.get(rel, {}).get("translated_from_edition_sha256")
+            if not rec and not edition:
+                current_bad.append(rel)
+            elif rec and srcp.exists() and rec != hashlib.sha256(srcp.read_bytes()).hexdigest():
+                if recorded_der.get(rel, {}).get("link_status") != "linked, current":
+                    current_bad.append(rel)
+    new_bad = [rel for rel in current_bad if rel not in stale_set]
+    if new_bad:
+        remaining.append("new stale or unlinked translation: " + ", ".join(new_bad))
+    return remaining
 
 
 if __name__ == "__main__":
