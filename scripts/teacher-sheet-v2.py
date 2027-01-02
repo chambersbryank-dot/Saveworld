@@ -392,9 +392,13 @@ def candidate_rows(d):
     for h in d.get('review_history') or []:
         rows.append([f"Version {h.get('version', '')} history", h.get('who', ''), local_date(h.get('date', '')), h.get('notes', '')])
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
+def current_pdf_cleared(d):
+    page = d.get('page') or ''
+    pdf = 'assets/teacher-sheets/' + page.replace('.html', '') + '-teacher-sheet.pdf'
+    return os.path.exists(pdf) and pdf_release_state(pdf) == 'reviewed'
 def review_status(d):
     if candidate_edition(d): return candidate_status_text(d)
-    if not current_approval_bound(d):
+    if not current_approval_bound(d) or not current_pdf_cleared(d):
         return 'Earlier approval is kept only as history. Current edition is not cleared.'
     if by_rule(d): return rule_status(d)
     r = d.get('review') or {}
@@ -422,7 +426,7 @@ def rule_rows(d):
     return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]
 def review_rows(d):
     if candidate_edition(d): return candidate_rows(d)
-    if not current_approval_bound(d):
+    if not current_approval_bound(d) or not current_pdf_cleared(d):
         rows = [[tl('Draft and source check'), tl('SI tools'), d['sources_checked'], tl('Figures traced to the numbered sources.')],
                 [tl('Current edition'), '', '', 'Earlier approval is kept only as history. Current edition is not cleared.']]
         return rows + [[tl('Classroom trial'), '', '', tl('Not yet trialed.')]]

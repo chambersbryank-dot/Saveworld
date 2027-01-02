@@ -734,6 +734,71 @@ class ReleaseHashAndDateIntegrity(unittest.TestCase):
             problems = tsr.check_invariants(tmp)
             self.assertTrue(any("candidate PDF is listed" in p for p in problems), problems)
 
+    def test_promotion_transition_binds_the_reviewed_edition(self):
+        import hashlib
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "data/teacher-sheets/en").mkdir(parents=True)
+            (tmp / "assets/teacher-sheets").mkdir(parents=True)
+            src = tmp / "data/teacher-sheets/en/GLOBE_Program.json"
+            pdf = tmp / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf"
+            shutil.copy2(ROOT / "data/teacher-sheets/en/GLOBE_Program.json", src)
+            shutil.copy2(ROOT / "data/teacher-sheets/release-bindings.json", tmp / "data/teacher-sheets/release-bindings.json")
+            shutil.copy2(ROOT / "assets/teacher-sheets/GLOBE_Program-teacher-sheet.pdf", pdf)
+            shutil.copy2(ROOT / "GLOBE_Program.html", tmp / "GLOBE_Program.html")
+            shutil.copytree(ROOT / "scripts", tmp / "scripts")
+            for lang in ("ar", "es", "it", "fr", "he"):
+                src_lang = ROOT / "data/teacher-sheets" / lang / "GLOBE_Program.json"
+                if src_lang.exists():
+                    (tmp / "data/teacher-sheets" / lang).mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(src_lang, tmp / "data/teacher-sheets" / lang / "GLOBE_Program.json")
+            if (ROOT / "data/teacher-sheets/released-manifest.json").exists():
+                shutil.copy2(ROOT / "data/teacher-sheets/released-manifest.json", tmp / "data/teacher-sheets/released-manifest.json")
+            if (ROOT / "data/teacher-sheets/derivatives.json").exists():
+                shutil.copy2(ROOT / "data/teacher-sheets/derivatives.json", tmp / "data/teacher-sheets/derivatives.json")
+            if (ROOT / "data/teacher-sheets/corrections-ledger.json").exists():
+                shutil.copy2(ROOT / "data/teacher-sheets/corrections-ledger.json", tmp / "data/teacher-sheets/corrections-ledger.json")
+            data = json.loads(src.read_text(encoding="utf-8"))
+            history_before = json.dumps(data.get("review_history"), sort_keys=True)
+            data["lead"] = data["lead"] + " Material revision for the promotion transition."
+            src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            pdf.write_bytes(pdf.read_bytes() + b"\n% revised edition\n")
+            revised = json.loads(src.read_text(encoding="utf-8"))
+            self.assertFalse(tsr.current_approval_bound(revised, tmp))
+            head = "a" * 40
+            approval = {
+                "commit": head,
+                "source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "edition_sha256": tsr.edition_fingerprint(revised),
+                "reviewed_edition_sha256": tsr.edition_fingerprint(revised),
+                "pdf_sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(),
+                "generator_sha256": tsr.generator_fingerprint(tmp),
+                "pdf_source_sha256": hashlib.sha256(src.read_bytes()).hexdigest(),
+                "builder_go": {"seat": "Chief of Staff", "sha": head, "verdict": "GO"},
+                "independent_go": {"seat": "ChatGPT", "sha": head, "verdict": "GO"},
+                "rebind_current_edition": True,
+            }
+            stale = dict(approval)
+            stale.pop("rebind_current_edition")
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, stale)
+            distinct = dict(approval)
+            distinct["independent_go"] = {"seat": "ChatGPT", "sha": "b" * 40}
+            with self.assertRaises(ValueError):
+                tsr.promote_released_edition(src, pdf, distinct)
+            tsr.promote_released_edition(src, pdf, approval)
+            promoted = json.loads(src.read_text(encoding="utf-8"))
+            binding = json.loads((tmp / "data/teacher-sheets/release-bindings.json").read_text(encoding="utf-8"))["sheets"]["GLOBE_Program"]
+            self.assertEqual(promoted["released_pdf_sha256"], approval["pdf_sha256"])
+            self.assertEqual(binding["reviewed_edition_sha256"], approval["edition_sha256"])
+            self.assertEqual(binding["released_pdf_sha256"], approval["pdf_sha256"])
+            self.assertTrue(tsr.current_approval_bound(promoted, tmp))
+            self.assertEqual(json.dumps(promoted.get("review_history"), sort_keys=True), history_before)
+            self.assertIsNone(tsr.sync_released_pdf_sha256(src, pdf))
+            self.assertEqual(json.loads(src.read_text(encoding="utf-8"))["released_pdf_sha256"], approval["pdf_sha256"])
+
     def test_review_stamp_unbinds_when_edition_changes(self):
         ts_v2 = self._generator()
         sample = json.loads((ROOT / "data/teacher-sheets/en/GLOBE_Program.json").read_text(encoding="utf-8"))
@@ -881,6 +946,20 @@ class SharedReleaseAndDateCorrections(unittest.TestCase):
         finally:
             shutil.rmtree(td)
 
+    def test_planted_translated_learning_resource_dates_fail(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        try:
+            path = td / "fr/Posidonia_Meadows.html"
+            html = path.read_text(encoding="utf-8")
+            path.write_text(html.replace('"datePublished": "2026-10-13", "dateModified": "2026-12-30"',
+                                         '"datePublished": "2026-12-31", "dateModified": "2026-12-31"', 1), encoding="utf-8")
+            problems = tsr.check_invariants(td)
+            self.assertTrue(any("Posidonia_Meadows: fr" in p and "date" in p for p in problems), problems)
+        finally:
+            shutil.rmtree(td)
+
     def test_planted_publication_date_changed_in_html_and_record_fails(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import teacher_sheet_release as tsr
@@ -1018,12 +1097,47 @@ class SharedReleaseAndDateCorrections(unittest.TestCase):
         self.assertIn("Hawaii_Wildlife_Fund", drafts)
         self.assertIn("Copernicus_Marine", drafts)
 
+    def test_rebind_identical_does_not_approve_changed_pdfs(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import teacher_sheet_release as tsr
+        td = self._checkout()
+        try:
+            before = json.loads((td / "data/teacher-sheets/en/Copernicus_Marine.json").read_text(encoding="utf-8"))
+            result = tsr.rebind_identical_approved_editions(td)
+            self.assertIn("Argo", result["rebound"])
+            self.assertNotIn("Copernicus_Marine", result["rebound"])
+            self.assertNotIn("Hawaii_Wildlife_Fund", result["rebound"])
+            after = json.loads((td / "data/teacher-sheets/en/Copernicus_Marine.json").read_text(encoding="utf-8"))
+            self.assertEqual(after.get("released_pdf_sha256"), before.get("released_pdf_sha256"))
+            self.assertEqual(tsr.pdf_release_state(str(td / "assets/teacher-sheets/Copernicus_Marine-teacher-sheet.pdf")), "draft")
+        finally:
+            shutil.rmtree(td)
+
     def test_every_ledger_entry_has_a_planted_test(self):
         teacher = json.loads((ROOT / "data/teacher-sheets/corrections-ledger.json").read_text(encoding="utf-8"))
         site = json.loads((ROOT / "data/corrections-ledger.json").read_text(encoding="utf-8"))
         missing = []
+        loader = unittest.TestLoader()
+        suite_names = set()
+        for case in (OverlayCannotWin, PlantedStaleValueFails, NumbersCheckFalsePositives, LocalizedEditions, ReleaseHashAndDateIntegrity, SharedReleaseAndDateCorrections):
+            suite_names.update(loader.getTestCaseNames(case))
+        required_ids = {
+            "SHEETS-001a", "SHEETS-001b", "SHEETS-001c", "SHEETS-001d", "SHEETS-001e", "SHEETS-001f",
+            "SURF-001", "CRF-001", "PAPA-001-B", "AMD-PHY-001", "AMD-COP-002", "AMD-CRW-001",
+            "AMD-HMS-001", "AMD-TSU-001", "AMD-HWF-002", "AMD-BV-001", "AMD-CABO-001", "AMD-KELP-001",
+            "AMD-PAPA-002", "AMD-WEBB-001", "AMD-GFW-001", "AMD-ICC-001", "Z8-WHALES-001", "Z8-PHY-001",
+            "Z8-COP-001", "Z8-SARG-001", "Z8-WEBB-001",
+        }
+        found_ids = {entry["id"] for entry in teacher["entries"]}
+        self.assertTrue(required_ids <= found_ids, sorted(required_ids - found_ids))
         for entry in teacher["entries"] + site["entries"]:
-            if not (entry.get("wrong_patterns") or entry.get("fixed_patterns") or entry.get("planted_error_test") or entry.get("regression_test")):
+            named = entry.get("planted_error_test") or entry.get("regression_test") or entry.get("test")
+            has_patterns = bool(entry.get("wrong_patterns") or entry.get("fixed_patterns"))
+            if named:
+                method = str(named).rsplit(".", 1)[-1].rsplit("::", 1)[-1]
+                if method not in suite_names and not has_patterns:
+                    missing.append(entry["id"])
+            elif not has_patterns:
                 missing.append(entry["id"])
         self.assertEqual(missing, [])
 

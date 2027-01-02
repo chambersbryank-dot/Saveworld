@@ -152,7 +152,7 @@ def pdf_release_state(pdf):
             binding = (load_release_bindings(root).get(Path(d.get('page') or '').stem) or {})
             if binding.get('released_pdf_sha256') and binding.get('released_pdf_sha256') != pdf_hash:
                 return 'draft'
-            if current_approval_bound(d, root):
+            if current_approval_bound(d, root) or identical_to_approved_edition(src, pdf, root):
                 return state
             return 'draft'
     except (OSError, ValueError, TypeError, AttributeError):
@@ -279,10 +279,10 @@ def current_approval_bound(data, root=None):
     if not recorded or recorded != edition_fingerprint(data):
         return False
     gen = binding.get('generator_sha256')
-    if gen and gen != generator_fingerprint(root):
+    if not gen or gen != generator_fingerprint(root):
         return False
     trans = binding.get('translation_sha256')
-    if trans and trans != translation_fingerprint(stem, root):
+    if not trans or trans != translation_fingerprint(stem, root):
         return False
     return True
 
@@ -293,9 +293,14 @@ def sync_released_pdf_sha256(source, pdf):
 
 
 def identical_to_approved_edition(source, pdf, root=None):
-    """True when current PDF bytes match the previously approved hash."""
+    """True when current PDF bytes and lesson content match the previously approved edition.
+
+    Generator or translation fingerprint drift does not invent a new approval. It only
+    means the shared rebind path must refresh those fingerprints for identical bytes.
+    """
     src = Path(source)
     pdf_p = Path(pdf)
+    base = Path(root or _root_for(src))
     if not src.exists() or not pdf_p.exists():
         return False
     data = json.loads(src.read_text(encoding='utf-8'))
@@ -305,7 +310,50 @@ def identical_to_approved_edition(source, pdf, root=None):
     actual = sha256_file(pdf_p)
     if not approved or approved != actual:
         return False
-    return current_approval_bound(data, root or _root_for(src))
+    stem = src.stem
+    binding = load_release_bindings(base).get(stem) or {}
+    recorded = binding.get('reviewed_edition_sha256')
+    if not recorded or recorded != edition_fingerprint(data):
+        return False
+    if binding.get('released_pdf_sha256') and binding.get('released_pdf_sha256') != actual:
+        return False
+    return True
+
+
+def rebind_identical_approved_editions(root=None):
+    """Refresh generator and translation fingerprints for byte-identical approved PDFs.
+
+    This never writes a new PDF approval, never changes released_pdf_sha256, and never
+    promotes a candidate or a PDF whose bytes differ from the approved hash.
+    """
+    base = Path(root or ROOT)
+    bind_path = base / 'data/teacher-sheets/release-bindings.json'
+    bindings = json.loads(bind_path.read_text(encoding='utf-8')) if bind_path.exists() else {'sheets': {}}
+    sheets = bindings.setdefault('sheets', {})
+    rebound = []
+    skipped = []
+    gen = generator_fingerprint(base)
+    for src in sorted((base / 'data/teacher-sheets/en').glob('*.json')):
+        pdf = base / 'assets/teacher-sheets' / f'{src.stem}-teacher-sheet.pdf'
+        data = json.loads(src.read_text(encoding='utf-8'))
+        if data.get('candidate_status'):
+            skipped.append({'sheet': src.stem, 'reason': 'candidate edition remains ineligible until exact approval'})
+            continue
+        if not identical_to_approved_edition(src, pdf, base):
+            skipped.append({'sheet': src.stem, 'reason': 'not identical to the previously approved edition'})
+            continue
+        entry = dict(sheets.get(src.stem) or {})
+        entry['page'] = data.get('page') or f'{src.stem}.html'
+        entry['version'] = data.get('version')
+        entry['reviewed_edition_sha256'] = edition_fingerprint(data)
+        entry['released_pdf_sha256'] = data.get('released_pdf_sha256')
+        entry['source_sha256'] = sha256_file(src)
+        entry['generator_sha256'] = gen
+        entry['translation_sha256'] = translation_fingerprint(src.stem, base)
+        sheets[src.stem] = entry
+        rebound.append(src.stem)
+    bind_path.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return {'rebound': rebound, 'skipped': skipped}
 
 
 def recognize_identical_approved_editions(root=None):
@@ -332,7 +380,12 @@ def recognize_identical_approved_editions(root=None):
         if identical_to_approved_edition(src, pdf, base):
             recognized.append({'sheet': stem, 'pdf_sha256': actual, 'reason': 'identical to previously approved edition'})
         else:
-            reason = 'PDF bytes differ from the approved hash' if approved != actual else 'edition binding does not match the recorded approval'
+            if approved != actual:
+                reason = 'PDF bytes differ from the approved hash'
+            elif data.get('candidate_status'):
+                reason = 'candidate edition remains ineligible until exact approval'
+            else:
+                reason = 'edition binding does not match the recorded approval'
             drafts.append({'sheet': stem, 'reason': reason, 'pdf_sha256': actual, 'approved_pdf_sha256': approved})
     return {'recognized': recognized, 'drafts': drafts}
 
@@ -425,6 +478,10 @@ def promote_released_edition(source, pdf, approval, root=None):
         raise ValueError(why)
     if _seat_of(builder.get('seat') or builder.get('reviewer')) == _seat_of(independent.get('seat') or independent.get('reviewer')):
         raise ValueError('promotion requires two distinct seats')
+    if (builder.get('sha') or builder.get('commit')) != (independent.get('sha') or independent.get('commit')):
+        raise ValueError('promotion requires both GO receipts to name the same reviewed head')
+    if approval.get('reviewed_edition_sha256') and approval.get('reviewed_edition_sha256') != edition_hash:
+        raise ValueError('promotion requires the current edition fingerprint')
     material = open_material_ledger_problems(src.stem, base)
     if material:
         raise ValueError('; '.join(material))
@@ -432,11 +489,15 @@ def promote_released_edition(source, pdf, approval, root=None):
     if not html.exists():
         raise ValueError('promotion requires the published HTML page')
 
+    bind_path = base / 'data/teacher-sheets/release-bindings.json'
+    bindings = json.loads(bind_path.read_text(encoding='utf-8')) if bind_path.exists() else {'sheets': {}}
+    recorded = (bindings.get('sheets') or {}).get(src.stem) or {}
+    if recorded.get('reviewed_edition_sha256') and recorded.get('reviewed_edition_sha256') != edition_hash and approval.get('rebind_current_edition') is not True:
+        raise ValueError('promotion cannot leave a stale edition binding')
+
     data['released_pdf_sha256'] = pdf_hash
     src.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
-    bind_path = base / 'data/teacher-sheets/release-bindings.json'
-    bindings = json.loads(bind_path.read_text(encoding='utf-8')) if bind_path.exists() else {'sheets': {}}
     sheets = bindings.setdefault('sheets', {})
     sheets[src.stem] = {
         'page': data.get('page') or f'{src.stem}.html',
@@ -453,12 +514,9 @@ def promote_released_edition(source, pdf, approval, root=None):
     man_path = base / 'data/teacher-sheets/released-manifest.json'
     if man_path.exists():
         man = json.loads(man_path.read_text(encoding='utf-8'))
-        rel = str(pdf_p if not pdf_p.is_absolute() else pdf_p.relative_to(base))
-        if rel.startswith(str(base)):
-            rel = str(Path(rel).relative_to(base))
         wanted = f'assets/teacher-sheets/{src.stem}-teacher-sheet.pdf'
         for row in man.get('files', []):
-            if row.get('path') == wanted or row.get('sheet') == src.stem and str(row.get('path', '')).startswith('assets/teacher-sheets/'):
+            if row.get('path') == wanted or (row.get('sheet') == src.stem and str(row.get('path', '')).startswith('assets/teacher-sheets/')):
                 row['sha256'] = pdf_hash
                 row['bytes'] = pdf_p.stat().st_size
                 row['lifecycle'] = 'release_ready'
@@ -663,11 +721,19 @@ def check_invariants(root='.'):
             loc = _page_path(base, lang, page)
             if not loc.exists():
                 continue
-            art_pub, art_mod = html_article_dates(loc.read_text(encoding='utf-8'))
+            loc_html = loc.read_text(encoding='utf-8')
+            art_pub, art_mod = html_article_dates(loc_html)
             if art_pub and recorded.get('date_published') and art_pub != _long_date(recorded.get('date_published')):
                 problems.append(f'{stem}: {lang} datePublished {art_pub} != recorded {recorded.get("date_published")}')
             if art_mod and recorded.get('date_modified') and art_mod != _long_date(recorded.get('date_modified')):
                 problems.append(f'{stem}: {lang} dateModified {art_mod} != recorded {recorded.get("date_modified")}')
+            lr_pub, lr_mod = html_jsonld_dates(loc_html)
+            if lr_pub and recorded.get('date_published') and lr_pub != _long_date(recorded.get('date_published')):
+                problems.append(f'{stem}: {lang} LearningResource datePublished {lr_pub} != recorded {recorded.get("date_published")}')
+            if lr_mod and recorded.get('date_modified') and lr_mod != _long_date(recorded.get('date_modified')):
+                problems.append(f'{stem}: {lang} LearningResource dateModified {lr_mod} != recorded {recorded.get("date_modified")}')
+            if recorded.get('sources_checked') and lr_pub and lr_pub == _long_date(recorded.get('sources_checked')) and lr_pub != _long_date(recorded.get('date_published')):
+                problems.append(f'{stem}: {lang} LearningResource datePublished equals sources_checked')
         pdf = base / 'assets/teacher-sheets' / f'{stem}-teacher-sheet.pdf'
         sitemap = base / 'sitemap-teacher-sheets.xml'
         listed = sitemap.exists() and f'{stem}-teacher-sheet.pdf' in sitemap.read_text(encoding='utf-8')
@@ -685,12 +751,16 @@ def check_invariants(root='.'):
                 problems.append(f'{stem}: candidate PDF is listed in sitemap-teacher-sheets.xml')
             continue
         binding = bindings.get(stem) or {}
+        pdf_hash = sha256_file(pdf) if pdf.exists() else None
+        approved_hash = data.get('released_pdf_sha256')
+        unmatched_draft = bool(pdf_hash and approved_hash and pdf_hash != approved_hash)
         if binding.get('reviewed_edition_sha256') != edition_fingerprint(data):
             problems.append(f'{stem}: current edition fingerprint is not bound to the recorded approval')
-        if binding.get('generator_sha256') and binding.get('generator_sha256') != generator_fingerprint(base):
-            problems.append(f'{stem}: generator fingerprint is not bound to the recorded approval')
-        if binding.get('translation_sha256') and binding.get('translation_sha256') != translation_fingerprint(stem, base):
-            problems.append(f'{stem}: translation fingerprint is not bound to the recorded approval')
+        if not unmatched_draft:
+            if not binding.get('generator_sha256') or binding.get('generator_sha256') != generator_fingerprint(base):
+                problems.append(f'{stem}: generator fingerprint is not bound to the recorded approval')
+            if not binding.get('translation_sha256') or binding.get('translation_sha256') != translation_fingerprint(stem, base):
+                problems.append(f'{stem}: translation fingerprint is not bound to the recorded approval')
         if binding.get('source_sha256') and binding.get('released_pdf_sha256'):
             pdf_hash = sha256_file(pdf) if pdf.exists() else None
             src_hash = sha256_file(src)
@@ -727,6 +797,8 @@ def main(argv=None):
     parser.add_argument('--candidate-build', action='store_true')
     parser.add_argument('--draft-report', action='store_true')
     parser.add_argument('--recognize-identical', action='store_true')
+    parser.add_argument('--rebind-identical', action='store_true',
+                        help='refresh generator/translation fingerprints for byte-identical approved PDFs')
     parser.add_argument('--source')
     parser.add_argument('--pdf')
     parser.add_argument('--approval')
@@ -747,6 +819,12 @@ def main(argv=None):
         return 0
     if args.draft_report or args.recognize_identical:
         print(draft_report(args.root))
+        return 0
+    if args.rebind_identical:
+        result = rebind_identical_approved_editions(args.root)
+        print(f"rebound identical approved editions: {len(result['rebound'])}")
+        for row in result['skipped']:
+            print(f"{row['sheet']}: {row['reason']}")
         return 0
     if args.promote:
         if not (args.source and args.pdf and args.approval):

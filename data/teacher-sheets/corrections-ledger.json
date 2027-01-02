@@ -4260,6 +4260,65 @@
       "replaced": false,
       "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_closed_correction_regression_fails",
       "note": "Open until independent review."
+    },
+    {
+      "id": "TS-REL-008",
+      "sheet": "shared-generator",
+      "title": "Release promotion must bind the current edition and require one reviewed head",
+      "type": "release-gate",
+      "wrong_value": "promotion writes released_pdf_sha256 while the edition binding stays stale, and GO receipts need only be nonempty",
+      "correct_value": "Promotion requires both GO receipts to name the same reviewed head, requires the current edition fingerprint, fails closed on a stale binding, and writes the binding together with the PDF hash.",
+      "first_reported": "ChatGPT integration checkpoint on PR #1073, comment 8314103561, Jan 2, 2027",
+      "owner": "Chief of Staff",
+      "wrong_patterns": [
+        "promotion leaves a stale edition binding"
+      ],
+      "fixed_patterns": [
+        "both GO receipts to name the same reviewed head"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "status": "fixed in this PR"
+        },
+        {
+          "path": "tests/test_teacher_sheet_integrity.py",
+          "status": "fixed in this PR"
+        }
+      ],
+      "test": "tests/test_teacher_sheet_integrity.py::ReleaseHashAndDateIntegrity::test_promotion_transition_binds_the_reviewed_edition",
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.ReleaseHashAndDateIntegrity.test_promotion_transition_binds_the_reviewed_edition"
+    },
+    {
+      "id": "TS-DATE-005",
+      "sheet": "shared-generator",
+      "title": "Translated LearningResource dates must follow the verified publication record",
+      "type": "release-metadata",
+      "wrong_value": "Posidonia translation LearningResource dates used the later source-check date December 31, 2026",
+      "correct_value": "All six languages keep original publication and substantive modification dates from publication-dates.json. Rechecking sources never resets datePublished.",
+      "wrong_patterns": [
+        "Posidonia translation LearningResource dates used the later source-check date"
+      ],
+      "fixed_patterns": [
+        "original-publication-baseline.json"
+      ],
+      "copies": [
+        {
+          "path": "scripts/teacher_sheet_release.py",
+          "edition": "release gate",
+          "status": "fixed in this PR"
+        }
+      ],
+      "status": "open",
+      "caught": true,
+      "fixed": true,
+      "replaced": false,
+      "planted_error_test": "tests.test_teacher_sheet_integrity.SharedReleaseAndDateCorrections.test_planted_translated_learning_resource_dates_fail",
+      "note": "Open until independent review."
     }
   ]
 }
